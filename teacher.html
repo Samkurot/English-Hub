@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teacher Hub - English Hub</title>
+  <meta name="description" content="Voor docenten Engels: zoek een grammaticales, vergelijk niveaus en deel een les met je klas.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="preload" href="lessen/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="teacher">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="#inhoud" aria-current="page"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a class="nogniet" href="#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Vaardigheden <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="#werkbladen"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="#powerpoints"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/hub.js. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <div class="werkkop">
+        <div>
+          <h1 id="groet">Welkom</h1>
+          <p>Kies een les, deel hem met je klas en ga aan de slag.</p>
+        </div>
+        <button type="button" class="knop lijn" id="naar-zoek"><span class="i i-zoek" aria-hidden="true"></span>Zoek een les</button>
+      </div>
+
+      <div class="twee">
+        <!-- Een les kiezen en delen -->
+        <section class="kaart kiesles">
+          <h2>Kies een les voor je klas</h2>
+          <div class="velden">
+            <label class="veld">Niveau <select id="kies-niveau" autocomplete="off"></select></label>
+            <label class="veld">Les <select id="kies-les" autocomplete="off"></select></label>
+          </div>
+          <div class="gekozen">
+            <p><span class="niveau" id="les-niveau"></span> <span id="les-groep"></span></p>
+            <h3 id="les-titel" lang="en"></h3>
+            <p id="les-nl"></p>
+          </div>
+          <p class="zacht">Zo kan je lesuur van 50 minuten eruitzien:</p>
+          <ol class="tijd">
+            <li style="--min: 5"><b>Start</b><span>5 min</span></li>
+            <li style="--min: 10"><b>Uitleg</b><span>10 min</span></li>
+            <li style="--min: 20"><b>Oefenen in de Student Hub</b><span>20 min</span></li>
+            <li style="--min: 15"><b>Samen bespreken</b><span>15 min</span></li>
+          </ol>
+          <div class="knoppen">
+            <a class="knop" id="les-open" href="a1.html">Open de les</a>
+            <button type="button" class="knop lijn" id="les-kopieer"><span class="i i-link" aria-hidden="true"></span>Kopieer link voor je klas</button>
+          </div>
+        </section>
+
+        <!-- Hier komt de lesplanner -->
+        <section class="kaart leeg" id="lesplanner">
+          <div class="kaartkop"><h2>Deze week</h2><span class="straks">Komt later</span></div>
+          <p>Hier plan je straks je lessen per klas.</p>
+          <ul class="week" aria-hidden="true"><li>ma</li><li>di</li><li>wo</li><li>do</li><li>vr</li></ul>
+        </section>
+      </div>
+
+      <!-- Differentiatie: hetzelfde onderwerp op elk niveau -->
+      <section class="kaart" id="niveaus">
+        <div class="kaartkop">
+          <div>
+            <h2>Eén onderwerp, voor elk niveau</h2>
+            <p class="zacht">Handig als niet iedereen in je klas even ver is.</p>
+          </div>
+          <label class="veld">Onderwerp <select id="kies-onderwerp" autocomplete="off"></select></label>
+        </div>
+        <div class="verschil">
+          <div><h3 class="niveau">Pre-A1 en A1</h3><ul id="lessen-a1"></ul></div>
+          <div><h3 class="niveau">A2</h3><ul id="lessen-a2"></ul></div>
+          <div class="later"><h3 class="niveau">B1 en B2</h3><p>Deze niveaus komen later. Ze krijgen dezelfde onderwerpen, maar dan moeilijker.</p></div>
+        </div>
+      </section>
+
+      <!-- Alle lessen, met zoeken en een filter -->
+      <section class="kaart" id="grammatica">
+        <h2>Alle grammaticalessen</h2>
+        <div class="zoekbalk">
+          <label class="zoek"><span class="verborgen">Zoek een les</span><span class="i i-zoek" aria-hidden="true"></span><input type="search" id="zoek" placeholder="Zoek op onderwerp, zoals past simple" autocomplete="off" spellcheck="false"></label>
+          <div class="schakel" id="filter" role="group" aria-label="Kies een niveau">
+            <button type="button" value="" aria-pressed="true">Alles</button>
+            <button type="button" value="a1" aria-pressed="false">A1</button>
+            <button type="button" value="a2" aria-pressed="false">A2</button>
+          </div>
+        </div>
+        <p class="zacht" id="gevonden" role="status"></p>
+        <ul class="lijst" id="lijst"></ul>
+        <button type="button" class="knop lijn" id="toon-alles" hidden></button>
+      </section>
+
+      <!-- Hier komt het andere lesmateriaal -->
+      <section>
+        <h2 class="later-kop">Dit komt later</h2>
+        <ul class="tegels vier">
+          <li class="tegel" id="vaardigheden"><span class="vakje"><span class="i i-vaardigheden" aria-hidden="true"></span></span><div><h3>Vaardigheden</h3><p>Lezen, luisteren, schrijven en spreken.</p></div></li>
+          <li class="tegel" id="werkbladen"><span class="vakje"><span class="i i-werkblad" aria-hidden="true"></span></span><div><h3>Werkbladen</h3><p>Om te printen, met de antwoorden erbij.</p></div></li>
+          <li class="tegel" id="powerpoints"><span class="vakje"><span class="i i-scherm" aria-hidden="true"></span></span><div><h3>PowerPoints</h3><p>Uitleg voor op het digibord.</p></div></li>
+          <li class="tegel" id="toetsen"><span class="vakje"><span class="i i-toets" aria-hidden="true"></span></span><div><h3>Toetsen</h3><p>Kijk wat je klas al kan.</p></div></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. Er wordt niets bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+
+  <p class="briefje" id="briefje" role="status"></p>
+</body>
+</html>

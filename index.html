@@ -3,92 +3,149 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>English Hub</title>
-  <meta name="description" content="Oefen Engels in korte lessen met duidelijke uitleg. Voor niveau A1 en A2.">
-  <meta name="theme-color" content="#14304a">
+  <title>English Hub: Engels leren en lesgeven</title>
+  <meta name="description" content="Gratis lessen Engels voor docenten en leerlingen, met duidelijke uitleg en oefeningen. Van Pre-A1 tot en met A2.">
+  <meta name="theme-color" content="#0c2340">
   <link rel="icon" href="icoon.svg">
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/stijl.css">
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
 </head>
 <body>
-  <header class="kop">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Bovenkant: logo en menu -->
+  <header class="top donker">
     <div class="breed">
       <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Niveaus">
+      <nav aria-label="Hoofdmenu">
         <ul>
-          <li><a href="a1.html">A1</a></li>
-          <li><a href="a2.html">A2</a></li>
+          <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
+          <li><a href="student.html" lang="en">Student Hub</a></li>
+          <li><a href="#niveaus">Niveaus</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="held">
+  <main id="inhoud" tabindex="-1">
+
+    <!-- Het grote donkerblauwe vak -->
+    <section class="held donker">
       <div class="breed">
         <div>
-          <h1>Stap in en leer Engels</h1>
-          <p>Korte lessen met duidelijke uitleg. Je oefent zelf en je ziet meteen wat goed is.</p>
+          <h1>Engels leren en lesgeven op één plek</h1>
+          <p>Docenten vinden in de <span lang="en">Teacher Hub</span> lessen voor hun klas. Leerlingen oefenen in de <span lang="en">Student Hub</span> op hun eigen niveau.</p>
           <div class="knoppen">
-            <a class="knop" href="les.html?les=pre-a1/to-be">Begin met les 1</a>
-            <a class="knop rustig" href="#niveaus">Kies je niveau</a>
+            <a class="knop" href="teacher.html">Ik ben docent</a>
+            <a class="knop lijn" href="student.html">Ik ben leerling</a>
           </div>
+          <p class="klein">Nu al 107 grammaticalessen, van Pre-A1 tot en met A2.<br>Gratis en zonder account.</p>
+        </div>
+        <div class="beeld">
+          <img class="laptop" src="fotos/teacher-hub.webp" alt="Voorbeeld van de Teacher Hub op een laptop" width="1920" height="1200">
+          <img class="telefoon" src="fotos/student-hub.webp" alt="Voorbeeld van de Student Hub op een telefoon" width="468" height="960">
         </div>
       </div>
-      <div class="held-foto"><img src="fotos/londen.webp" alt="Een rode bus in Londen" width="960" height="720"></div>
     </section>
 
-    <section class="breed deel" id="niveaus">
-      <h2>Kies je niveau</h2>
-      <p>Weet je niet waar je moet beginnen? Vraag het aan je docent.</p>
-      <div class="niveaus">
-        <article class="niveaukaart" data-niveau="a1">
-          <img src="fotos/deur.webp" alt="" width="720" height="480">
-          <span class="bord" aria-hidden="true">A1</span>
-          <div class="niveaukaart-tekst">
-            <h3>A1: De basis</h3>
-            <p>Voor als je net begint. Je leert korte zinnen maken: over jezelf, over nu en over vroeger.</p>
-            <a class="knop" href="a1.html">Bekijk de 45 lessen</a>
-          </div>
+    <!-- De twee omgevingen -->
+    <section class="breed sectie">
+      <h2>Twee omgevingen, dezelfde lessen</h2>
+      <p class="intro">Docenten kiezen een les en delen hem met de klas. Leerlingen oefenen met diezelfde les.</p>
+      <div class="omgevingen">
+
+        <article class="omgeving donker">
+          <h3 lang="en">Teacher Hub</h3>
+          <p>Vind snel een les op het niveau van je klas.</p>
+          <ul>
+            <li><span class="i i-zoek" aria-hidden="true"></span>Zoek in alle grammaticalessen</li>
+            <li><span class="i i-vaardigheden" aria-hidden="true"></span>Hetzelfde onderwerp op A1 en A2</li>
+            <li><span class="i i-link" aria-hidden="true"></span>Deel een les met je klas</li>
+            <li><span class="i i-scherm" aria-hidden="true"></span>Toon de uitleg op je digibord</li>
+          </ul>
+          <p class="komt">Komt later: lesplanner, vaardigheden, werkbladen, PowerPoints en toetsen.</p>
+          <a class="knop" href="teacher.html">Open de Teacher Hub <span class="i i-pijl" aria-hidden="true"></span></a>
         </article>
-        <article class="niveaukaart" data-niveau="a2">
-          <img src="fotos/universiteit.webp" alt="" width="720" height="480">
-          <span class="bord" aria-hidden="true">A2</span>
-          <div class="niveaukaart-tekst">
-            <h3>A2: Een stap verder</h3>
-            <p>Voor als je de basis kent. Je leert langere zinnen maken en een verhaal vertellen.</p>
-            <a class="knop" href="a2.html">Bekijk de 62 lessen</a>
-          </div>
+
+        <article class="omgeving licht">
+          <h3 lang="en">Student Hub</h3>
+          <p>Oefen op je eigen niveau, in je eigen tempo.</p>
+          <ul>
+            <li><span class="i i-grammatica" aria-hidden="true"></span>107 lessen grammatica</li>
+            <li><span class="i i-uitleg" aria-hidden="true"></span>Korte uitleg met voorbeelden</li>
+            <li><span class="i i-voortgang" aria-hidden="true"></span>Oefeningen die steeds iets moeilijker worden</li>
+            <li><span class="i i-vink" aria-hidden="true"></span>Meteen zien wat goed is, en waarom</li>
+          </ul>
+          <p class="komt">Komt later: woorden, lezen, luisteren, schrijven, spreken, opdrachten en je voortgang.</p>
+          <a class="knop" href="student.html">Open de Student Hub <span class="i i-pijl" aria-hidden="true"></span></a>
         </article>
+
       </div>
     </section>
 
-    <section class="breed deel">
-      <h2>Zo werkt een les</h2>
-      <ol class="zo">
+    <!-- De route van Pre-A1 naar B2 -->
+    <section class="breed sectie" id="niveaus">
+      <h2>Van de eerste zinnen tot niveau B2</h2>
+      <ol class="ladder">
         <li>
-          <span class="nummer" aria-hidden="true">1</span>
-          <h3>Lees de uitleg</h3>
-          <p>Kort en duidelijk, met voorbeelden in het Engels en het Nederlands.</p>
+          <h3>Pre-A1 en A1</h3>
+          <p>De basis. Korte zinnen over jezelf, over nu en over vroeger.</p>
+          <a class="link" href="a1.html">Bekijk de 45 lessen</a>
         </li>
-        <li>
-          <span class="nummer" aria-hidden="true">2</span>
-          <h3>Oefen steeds iets moeilijker</h3>
-          <p>Je begint makkelijk en gaat stap voor stap verder. Je mag ook zelf kiezen.</p>
+        <li class="tot-hier">
+          <h3>A2</h3>
+          <p>Een stap verder. Langere zinnen maken en een verhaal vertellen.</p>
+          <a class="link" href="a2.html">Bekijk de 62 lessen</a>
         </li>
-        <li>
-          <span class="nummer" aria-hidden="true">3</span>
-          <h3>Lees waarom</h3>
-          <p>Na elk antwoord zie je of het goed is, en waarom.</p>
+        <li class="later">
+          <h3>B1</h3>
+          <p>Vertellen wat je vindt en waarom.</p>
+          <span class="straks">Komt later</span>
+        </li>
+        <li class="later">
+          <h3>B2</h3>
+          <p>Vlot praten en langere teksten begrijpen.</p>
+          <span class="straks">Komt later</span>
         </li>
       </ol>
     </section>
+
+    <!-- Waarom dit werkt in de klas -->
+    <section class="klas">
+      <div class="breed">
+        <img src="fotos/universiteit.webp" alt="Een oude Engelse universiteit met een groot grasveld" width="720" height="480" loading="lazy">
+        <div>
+          <h2>Gemaakt voor in de klas</h2>
+          <dl>
+            <div>
+              <dt>Duidelijke taal</dt>
+              <dd>Korte uitleg in eenvoudig Nederlands, met voorbeelden.</dd>
+            </div>
+            <div>
+              <dt>Goed leesbaar</dt>
+              <dd>Een rustig ontwerp en een prettig lettertype, ook als je dyslexie hebt.</dd>
+            </div>
+            <div>
+              <dt>Meteen feedback</dt>
+              <dd>Na elk antwoord lees je waarom het goed of fout is.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="voet">
+  <!-- Onderkant -->
+  <footer class="voet donker">
     <div class="breed">
       <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
-      <p><a href="fotos.html">Foto's en lettertype</a></p>
+      <ul>
+        <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
+        <li><a href="student.html" lang="en">Student Hub</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
     </div>
   </footer>
 </body>
