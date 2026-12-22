@@ -34,7 +34,7 @@ body {
 h1, h2 { line-height: 1.35; margin: 0; text-wrap: balance; }
 h1 { font-size: 1.35rem; margin-top: 1rem; }
 h2 { font-size: 1.2rem; }
-p { margin: 0.5rem 0; }
+p { margin: 0.5rem 0; text-wrap: pretty; }
 button, input { font: inherit; letter-spacing: inherit; word-spacing: inherit; color: inherit; }
 
 :focus-visible { outline: 3px solid var(--blauw); outline-offset: 3px; }
@@ -142,7 +142,7 @@ main { padding-bottom: 4rem; }
 
 /* ---------- Startpagina ---------- */
 
-.lessen { margin: 0.75rem 0 0; padding: 0; list-style: none; }
+.lessen { display: grid; gap: 1rem; margin: 0.75rem 0 0; padding: 0; list-style: none; }
 
 .les {
   display: block;
@@ -187,6 +187,8 @@ main { padding-bottom: 4rem; }
   padding: 0.1em 0.4em;
   border-radius: 8px;
   background: var(--blauw-licht);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 
@@ -217,7 +219,7 @@ main { padding-bottom: 4rem; }
 }
 
 .invoer {
-  width: 5.5em;
+  width: 6.2em;
   padding: 0.1em 0.4em;
   border: 2px solid var(--rand);
   border-radius: 8px;
@@ -233,6 +235,8 @@ main { padding-bottom: 4rem; }
   gap: 0.75rem;
   max-width: 30rem;
 }
+
+.keuzes.breed { grid-template-columns: 1fr; gap: 0.6rem; max-width: none; }
 
 .woord {
   display: inline-flex;
@@ -320,6 +324,7 @@ details[open] summary::before { content: "\2212"; content: "\2212" / ""; }
   h1 { font-size: 1.7rem; margin-top: 1.5rem; }
   h2 { font-size: 1.35rem; }
   .zin { font-size: 1.75rem; }
+  .keuzes.breed { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.75rem; }
   .voorbeelden li { grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: baseline; }
   .engels { font-size: 1.3rem; }
 }

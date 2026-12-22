@@ -30,9 +30,14 @@ function maakKnop(tekst, stijl, bijKlik) {
   return knop;
 }
 
+// Houdt twee woorden, zoals "is not", samen op één regel.
+function bijElkaar(tekst) {
+  return tekst.replace(/^(\S+) (\S+)$/, '$1\u00a0$2');
+}
+
 // Maakt van *woord* een vet Engels woord.
 function opmaak(tekst) {
-  return tekst.split('*').map((deel, i) => (i % 2 ? maak('b', { lang: 'en' }, deel) : deel));
+  return tekst.split('*').map((deel, i) => (i % 2 ? maak('b', { lang: 'en' }, bijElkaar(deel)) : deel));
 }
 
 // Maakt een Engelse zin. Op de plek van ___ komt het element dat je meegeeft.
@@ -80,6 +85,7 @@ function toonUitleg() {
 //   werkplek      wat de leerling ziet en kan doen
 //   toonAntwoord  zet het goede antwoord in beeld
 // Met goed(), fout(tekst) en tip(tekst) laat de vraag weten wat de leerling deed.
+// Bij goed(tekst) komt er een extra regel bij de feedback.
 
 function maakKiezen(vraag, oefening, { goed, fout }) {
   const plek = maak('span', { class: 'plek' }, maak('span', { class: 'verborgen', lang: 'nl' }, 'lege plek'));
@@ -95,10 +101,13 @@ function maakKiezen(vraag, oefening, { goed, fout }) {
     return knop;
   });
 
+  // Keuzes van meer woorden staan op een telefoon onder elkaar.
+  const stijl = oefening.opties.some((keuze) => keuze.includes(' ')) ? 'keuzes breed' : 'keuzes';
+
   return {
-    werkplek: maak('div', {}, zinMetPlek(vraag.zin, plek), maak('div', { class: 'keuzes' }, ...keuzes)),
+    werkplek: maak('div', {}, zinMetPlek(vraag.zin, plek), maak('div', { class: stijl }, ...keuzes)),
     toonAntwoord() {
-      plek.replaceWith(maak('b', { class: 'ingevuld' }, vraag.antwoord));
+      plek.replaceWith(maak('b', { class: 'ingevuld' }, bijElkaar(vraag.antwoord)));
       for (const knop of keuzes) {
         knop.setAttribute('aria-disabled', 'true');
         if (knop.textContent === vraag.antwoord) knop.classList.add('is-goed');
@@ -167,24 +176,30 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
 
 function maakTypen(vraag, oefening, { goed, fout, tip }) {
   const invoer = maak('input', {
-    class: 'invoer', type: 'text', lang: 'en', 'aria-label': 'Typ het woord dat ontbreekt',
+    class: 'invoer', type: 'text', lang: 'en', 'aria-label': 'Typ wat er ontbreekt',
     autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false',
   });
   const formulier = maak('form', {},
     zinMetPlek(vraag.zin, invoer),
     maak('div', { class: 'knoppen' }, maak('button', { type: 'submit', class: 'knop' }, 'Controleer')));
 
+  const ookGoed = new Map(Object.entries(vraag.ookGoed ?? {}));
+  const bijFout = new Map(Object.entries({ ...oefening.fout, ...vraag.fout }));
+
   invoer.addEventListener('input', () => invoer.removeAttribute('aria-invalid'));
   formulier.addEventListener('submit', (gebeurtenis) => {
     gebeurtenis.preventDefault();
-    // Hoofdletters, spaties en een punt achter het woord tellen niet als fout.
-    const getypt = invoer.value.toLowerCase().trim().replace(/[\s.,!?]+$/, '');
+    // Hoofdletters, extra spaties en een punt achter het antwoord tellen niet als fout.
+    // Telefoons maken van ' vaak een krul (\u2019). Dat is ook goed.
+    const getypt = invoer.value.toLowerCase().replace(/\u2019/g, "'").replace(/\s+/g, ' ')
+      .trim().replace(/[\s.,!?]+$/, '');
     if (getypt === vraag.antwoord) return goed();
+    if (ookGoed.has(getypt)) return goed(ookGoed.get(getypt));
     if (getypt) {
       invoer.setAttribute('aria-invalid', 'true');
-      fout(Object.keys(vraag.fout).includes(getypt) ? vraag.fout[getypt] : oefening.fout.anders);
+      fout(bijFout.get(getypt) ?? oefening.fout.anders);
     } else {
-      tip('Typ eerst een woord op de lege plek.');
+      tip('Typ eerst iets op de lege plek.');
     }
     // Telefoon: toetsenbord weg, zodat de uitleg zichtbaar is. Laptop: meteen verder typen.
     if (aanraakscherm.matches) invoer.blur();
@@ -195,7 +210,7 @@ function maakTypen(vraag, oefening, { goed, fout, tip }) {
     werkplek: maak('div', {}, formulier),
     invoer,
     toonAntwoord() {
-      formulier.replaceWith(zinMetPlek(vraag.zin, maak('b', { class: 'ingevuld' }, vraag.antwoord)));
+      formulier.replaceWith(zinMetPlek(vraag.zin, maak('b', { class: 'ingevuld' }, bijElkaar(vraag.antwoord))));
     },
   };
 }
@@ -247,7 +262,7 @@ function toonVraag(nr, vraagvak) {
   }
 
   const deel = soort.maak(vraag, oefening, {
-    goed: () => rondAf('Goed!', '\u2713'),
+    goed: (extra) => rondAf('Goed!', '\u2713', extra),
     tip: (tekst) => geefFeedback('tip', '', tekst),
     fout(tekst) {
       fouten += 1;
@@ -258,7 +273,7 @@ function toonVraag(nr, vraagvak) {
     },
   });
 
-  function rondAf(kop, teken) {
+  function rondAf(kop, teken, extra) {
     deel.toonAntwoord();
     vulBalk(vraagNummers[nr] + 1);
 
@@ -280,7 +295,7 @@ function toonVraag(nr, vraagvak) {
     // Wie Enter lang ingedrukt houdt, slaat de uitleg niet per ongeluk over.
     volgende.addEventListener('keydown', (toets) => { if (toets.repeat) toets.preventDefault(); });
 
-    const regels = [vraag.waarom];
+    const regels = extra ? [extra, vraag.waarom] : [vraag.waarom];
     if (soort.vertalingNa) regels.push(`In het Nederlands: ${vraag.vertaling}`);
     geefFeedback('is-goed', teken, kop, regels, volgende);
     volgende.focus({ preventScroll: true });
