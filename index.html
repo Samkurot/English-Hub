@@ -4,397 +4,92 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>English Hub</title>
+  <meta name="description" content="Oefen Engels in korte lessen met duidelijke uitleg. Voor niveau A1 en A2.">
+  <meta name="theme-color" content="#14304a">
   <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/stijl.css">
 </head>
 <body>
+  <header class="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+      <nav aria-label="Niveaus">
+        <ul>
+          <li><a href="a1.html">A1</a></li>
+          <li><a href="a2.html">A2</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    <h1 lang="en">English Hub</h1>
-    <p>Oefen Engels in korte lessen. Elke les duurt ongeveer 15 minuten.</p>
-    <p>Begin bij les 1, of kies wat je wilt oefenen.</p>
-
-    <h2 class="niveau">Niveau pre-A1 en A1</h2>
-
-    <section class="kaart">
-      <h3>Zijn <span lang="en">(to be)</span></h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/to-be">
-            <span class="les-nummer"><span class="verborgen">Les </span>1</span>
-            <b lang="en">To be: am, is, are</b>
-            <span>Ik ben, jij bent, hij is</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/to-be-not">
-            <span class="les-nummer"><span class="verborgen">Les </span>2</span>
-            <b lang="en">To be: am not, is not, are not</b>
-            <span>Met niet</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/to-be-questions">
-            <span class="les-nummer"><span class="verborgen">Les </span>3</span>
-            <b lang="en">Am I? Is she? Are you?</b>
-            <span>Vragen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/short-forms">
-            <span class="les-nummer"><span class="verborgen">Les </span>4</span>
-            <b lang="en">I'm, he's, isn't</b>
-            <span>Korte vormen</span>
-          </a>
-        </li>
-      </ul>
+    <section class="held">
+      <div class="breed">
+        <div>
+          <h1>Stap in en leer Engels</h1>
+          <p>Korte lessen met duidelijke uitleg. Je oefent zelf en je ziet meteen wat goed is.</p>
+          <div class="knoppen">
+            <a class="knop" href="les.html?les=pre-a1/to-be">Begin met les 1</a>
+            <a class="knop rustig" href="#niveaus">Kies je niveau</a>
+          </div>
+        </div>
+      </div>
+      <div class="held-foto"><img src="fotos/londen.webp" alt="Een rode bus in Londen" width="960" height="720"></div>
     </section>
 
-    <section class="kaart">
-      <h3>Mensen en dingen</h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/pronouns">
-            <span class="les-nummer"><span class="verborgen">Les </span>5</span>
-            <b lang="en">I, you, he, she, it, we, they</b>
-            <span>Ik, jij, hij, zij</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/a-an">
-            <span class="les-nummer"><span class="verborgen">Les </span>6</span>
-            <b lang="en">a, an</b>
-            <span>Een</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/plurals">
-            <span class="les-nummer"><span class="verborgen">Les </span>7</span>
-            <b lang="en">books, boxes, babies</b>
-            <span>Meer dan één</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/plurals-irregular">
-            <span class="les-nummer"><span class="verborgen">Les </span>8</span>
-            <b lang="en">men, children, feet</b>
-            <span>Bijzonder meervoud</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/a-or-the">
-            <span class="les-nummer"><span class="verborgen">Les </span>9</span>
-            <b lang="en">a, an, the</b>
-            <span>Een, de en het</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/this-that">
-            <span class="les-nummer"><span class="verborgen">Les </span>10</span>
-            <b lang="en">this, that, these, those</b>
-            <span>Dit, dat, deze, die</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/adjectives">
-            <span class="les-nummer"><span class="verborgen">Les </span>11</span>
-            <b lang="en">a red car, two red cars</b>
-            <span>Zeggen hoe iets is</span>
-          </a>
-        </li>
-      </ul>
+    <section class="breed deel" id="niveaus">
+      <h2>Kies je niveau</h2>
+      <p>Weet je niet waar je moet beginnen? Vraag het aan je docent.</p>
+      <div class="niveaus">
+        <article class="niveaukaart" data-niveau="a1">
+          <img src="fotos/deur.webp" alt="" width="720" height="480">
+          <span class="bord" aria-hidden="true">A1</span>
+          <div class="niveaukaart-tekst">
+            <h3>A1: De basis</h3>
+            <p>Voor als je net begint. Je leert korte zinnen maken: over jezelf, over nu en over vroeger.</p>
+            <a class="knop" href="a1.html">Bekijk de 45 lessen</a>
+          </div>
+        </article>
+        <article class="niveaukaart" data-niveau="a2">
+          <img src="fotos/universiteit.webp" alt="" width="720" height="480">
+          <span class="bord" aria-hidden="true">A2</span>
+          <div class="niveaukaart-tekst">
+            <h3>A2: Een stap verder</h3>
+            <p>Voor als je de basis kent. Je leert langere zinnen maken en een verhaal vertellen.</p>
+            <a class="knop" href="a2.html">Bekijk de 62 lessen</a>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="kaart">
-      <h3>Van wie en voor wie?</h3>
-      <ul class="lessen">
+    <section class="breed deel">
+      <h2>Zo werkt een les</h2>
+      <ol class="zo">
         <li>
-          <a class="les" href="les.html?les=pre-a1/my-your">
-            <span class="les-nummer"><span class="verborgen">Les </span>12</span>
-            <b lang="en">my, your, his, her, our, their</b>
-            <span>Mijn, jouw, zijn, haar</span>
-          </a>
+          <span class="nummer" aria-hidden="true">1</span>
+          <h3>Lees de uitleg</h3>
+          <p>Kort en duidelijk, met voorbeelden in het Engels en het Nederlands.</p>
         </li>
         <li>
-          <a class="les" href="les.html?les=pre-a1/possessive-s">
-            <span class="les-nummer"><span class="verborgen">Les </span>13</span>
-            <b lang="en">Tom's bike</b>
-            <span>De fiets van Tom</span>
-          </a>
+          <span class="nummer" aria-hidden="true">2</span>
+          <h3>Oefen steeds iets moeilijker</h3>
+          <p>Je begint makkelijk en gaat stap voor stap verder. Je mag ook zelf kiezen.</p>
         </li>
         <li>
-          <a class="les" href="les.html?les=pre-a1/mine-yours">
-            <span class="les-nummer"><span class="verborgen">Les </span>14</span>
-            <b lang="en">mine, yours, his, hers</b>
-            <span>Van mij, van jou</span>
-          </a>
+          <span class="nummer" aria-hidden="true">3</span>
+          <h3>Lees waarom</h3>
+          <p>Na elk antwoord zie je of het goed is, en waarom.</p>
         </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/me-him-her">
-            <span class="les-nummer"><span class="verborgen">Les </span>15</span>
-            <b lang="en">me, you, him, her, us, them</b>
-            <span>Mij, jou, hem, haar</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Hebben, er is en kunnen</h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/have-has">
-            <span class="les-nummer"><span class="verborgen">Les </span>16</span>
-            <b lang="en">have, has</b>
-            <span>Hebben</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/have-got">
-            <span class="les-nummer"><span class="verborgen">Les </span>17</span>
-            <b lang="en">have got, has got</b>
-            <span>Hebben op een andere manier</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/there-is">
-            <span class="les-nummer"><span class="verborgen">Les </span>18</span>
-            <b lang="en">There is, there are</b>
-            <span>Er is, er zijn</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/prepositions-place">
-            <span class="les-nummer"><span class="verborgen">Les </span>19</span>
-            <b lang="en">in, on, under, next to</b>
-            <span>Zeggen waar iets is</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/can">
-            <span class="les-nummer"><span class="verborgen">Les </span>20</span>
-            <b lang="en">can, can't</b>
-            <span>Kunnen en mogen</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Elke dag <span lang="en">(present simple)</span></h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/present-simple">
-            <span class="les-nummer"><span class="verborgen">Les </span>21</span>
-            <b lang="en">I play, she plays</b>
-            <span>Wat iemand vaak doet</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/present-simple-not">
-            <span class="les-nummer"><span class="verborgen">Les </span>22</span>
-            <b lang="en">don't, doesn't</b>
-            <span>Niet en geen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/present-simple-questions">
-            <span class="les-nummer"><span class="verborgen">Les </span>23</span>
-            <b lang="en">Do you? Does she?</b>
-            <span>Vragen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/question-words">
-            <span class="les-nummer"><span class="verborgen">Les </span>24</span>
-            <b lang="en">who, what, where, when, why, how</b>
-            <span>Wie, wat, waar, wanneer</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/always-never">
-            <span class="les-nummer"><span class="verborgen">Les </span>25</span>
-            <b lang="en">always, often, never</b>
-            <span>Altijd, vaak, nooit</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/prepositions-time">
-            <span class="les-nummer"><span class="verborgen">Les </span>26</span>
-            <b lang="en">at, on, in</b>
-            <span>Zeggen wanneer iets is</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Nu bezig <span lang="en">(present continuous)</span></h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/present-continuous">
-            <span class="les-nummer"><span class="verborgen">Les </span>27</span>
-            <b lang="en">I am reading</b>
-            <span>Wat iemand nu doet</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/present-continuous-questions">
-            <span class="les-nummer"><span class="verborgen">Les </span>28</span>
-            <b lang="en">He isn't sleeping. Are you sleeping?</b>
-            <span>Met niet, en vragen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/simple-or-continuous">
-            <span class="les-nummer"><span class="verborgen">Les </span>29</span>
-            <b lang="en">I read, I am reading</b>
-            <span>Elke dag of nu?</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Hoeveel?</h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/some-any">
-            <span class="les-nummer"><span class="verborgen">Les </span>30</span>
-            <b lang="en">some, any</b>
-            <span>Een paar, wat, geen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/much-many">
-            <span class="les-nummer"><span class="verborgen">Les </span>31</span>
-            <b lang="en">How much? How many?</b>
-            <span>Vragen hoeveel er is</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Doen, willen en moeten</h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/imperatives">
-            <span class="les-nummer"><span class="verborgen">Les </span>32</span>
-            <b lang="en">Sit down! Don't run! Let's go!</b>
-            <span>Zeggen wat iemand moet doen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/like-ing">
-            <span class="les-nummer"><span class="verborgen">Les </span>33</span>
-            <b lang="en">I like singing</b>
-            <span>Wat iemand graag doet</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/want-would-like">
-            <span class="les-nummer"><span class="verborgen">Les </span>34</span>
-            <b lang="en">I want to, I'd like to</b>
-            <span>Willen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/must-have-to">
-            <span class="les-nummer"><span class="verborgen">Les </span>35</span>
-            <b lang="en">must, mustn't, have to</b>
-            <span>Moeten en niet mogen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/and-but-because">
-            <span class="les-nummer"><span class="verborgen">Les </span>36</span>
-            <b lang="en">and, but, or, because, so</b>
-            <span>En, maar, of, omdat, dus</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Vergelijken</h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/comparatives">
-            <span class="les-nummer"><span class="verborgen">Les </span>37</span>
-            <b lang="en">bigger, more expensive</b>
-            <span>Groter, duurder</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/superlatives">
-            <span class="les-nummer"><span class="verborgen">Les </span>38</span>
-            <b lang="en">the biggest, the most expensive</b>
-            <span>De grootste, de duurste</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/adverbs">
-            <span class="les-nummer"><span class="verborgen">Les </span>39</span>
-            <b lang="en">slow, slowly</b>
-            <span>Hoe iemand iets doet</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Vroeger <span lang="en">(past simple)</span></h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/was-were">
-            <span class="les-nummer"><span class="verborgen">Les </span>40</span>
-            <b lang="en">was, were</b>
-            <span>Was en waren</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/past-regular">
-            <span class="les-nummer"><span class="verborgen">Les </span>41</span>
-            <b lang="en">I play, I played</b>
-            <span>Het is al gebeurd</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/past-irregular">
-            <span class="les-nummer"><span class="verborgen">Les </span>42</span>
-            <b lang="en">went, had, saw</b>
-            <span>Ging, had, zag</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/past-did">
-            <span class="les-nummer"><span class="verborgen">Les </span>43</span>
-            <b lang="en">I didn't go. Did you go?</b>
-            <span>Met niet, en vragen</span>
-          </a>
-        </li>
-        <li>
-          <a class="les" href="les.html?les=pre-a1/could">
-            <span class="les-nummer"><span class="verborgen">Les </span>44</span>
-            <b lang="en">could, couldn't</b>
-            <span>Kon en konden</span>
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section class="kaart">
-      <h3>Straks <span lang="en">(going to)</span></h3>
-      <ul class="lessen">
-        <li>
-          <a class="les" href="les.html?les=pre-a1/going-to">
-            <span class="les-nummer"><span class="verborgen">Les </span>45</span>
-            <b lang="en">I am going to</b>
-            <span>Wat iemand gaat doen</span>
-          </a>
-        </li>
-      </ul>
+      </ol>
     </section>
   </main>
+
+  <footer class="voet">
+    <div class="breed">
+      <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
+      <p><a href="fotos.html">Foto's en lettertype</a></p>
+    </div>
+  </footer>
 </body>
 </html>
