@@ -2,52 +2,90 @@
 <html lang="nl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A1: De basis - English Hub</title>
-  <meta name="description" content="45 lessen Engels op niveau A1, met uitleg en oefeningen.">
-  <meta name="theme-color" content="#14304a">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Grammatica A1 - English Hub</title>
+  <meta name="description" content="Engelse grammatica op niveau A1: 45 lessen met korte uitleg en oefeningen.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="icoon.svg">
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/stijl.css">
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
   <link rel="preload" href="lessen/overzicht.json" as="fetch" crossorigin>
   <script src="js/hulp.js" defer></script>
   <script src="js/niveau.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
 </head>
-<body data-niveau="a1">
-  <header class="kop">
-    <div class="breed">
-      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Niveaus">
-        <ul>
-          <li><a href="a1.html" aria-current="page">A1</a></li>
-          <li><a href="a2.html">A2</a></li>
-        </ul>
-      </nav>
-    </div>
+<body class="hub leerling" data-niveau="a1">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop licht">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <span lang="en">Student Hub</span>
   </header>
 
-  <section class="held niveau">
-    <div class="breed">
-      <div>
-        <h1>A1: De basis</h1>
-        <p>Voor als je net begint met Engels. 45&nbsp;lessen van ongeveer 15 minuten.</p>
+  <!-- Het zijmenu op een laptop. Hetzelfde menu staat in student.html, a1.html en a2.html. -->
+  <div class="zij licht">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Student Hub</p>
+
+    <nav aria-label="Menu van de Student Hub">
+      <ul>
+        <li><a href="student.html"><span class="i i-dashboard" aria-hidden="true"></span>Mijn overzicht</a></li>
+        <li><a class="nogniet" href="student.html#opdrachten"><span class="i i-opdracht" aria-hidden="true"></span>Opdrachten <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="student.html#voortgang"><span class="i i-voortgang" aria-hidden="true"></span>Voortgang <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-oefenen">Oefenen</p>
+      <ul aria-labelledby="menu-oefenen">
+        <li><a href="a1.html" aria-current="page"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a class="nogniet" href="student.html#woorden"><span class="i i-woorden" aria-hidden="true"></span>Woorden <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="student.html#lezen"><span class="i i-lezen" aria-hidden="true"></span>Lezen <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="student.html#luisteren"><span class="i i-luisteren" aria-hidden="true"></span>Luisteren <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="student.html#schrijven"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="student.html#spreken"><span class="i i-spreken" aria-hidden="true"></span>Spreken <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="teacher.html"><span class="i i-wissel" aria-hidden="true"></span><span>Ben je docent? Naar de <span lang="en">Teacher Hub</span></span></a>
+  </div>
+
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <div class="werkkop">
+        <div>
+          <h1>Grammatica A1</h1>
+          <p>De basis: 45 lessen van ongeveer 15 minuten.</p>
+        </div>
+        <nav class="schakel" aria-label="Kies je niveau">
+          <a href="a1.html" aria-current="page"><b>A1</b> De basis</a>
+          <a href="a2.html"><b>A2</b> Een stap verder</a>
+        </nav>
       </div>
-    </div>
-    <div class="held-foto"><img src="fotos/deur.webp" alt="" width="720" height="480"></div>
-  </section>
 
-  <main class="breed" id="inhoud">
-    <noscript>
-      <h1 class="deel">Deze pagina heeft JavaScript nodig</h1>
-      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
-    </noscript>
-  </main>
+      <!-- Snel naar een onderwerp. js/niveau.js zet hier de namen neer. -->
+      <nav class="snel" aria-label="Ga naar een onderwerp"><ul id="snel"></ul></nav>
 
-  <footer class="voet">
-    <div class="breed">
+      <!-- Hieronder zet js/niveau.js alle onderwerpen, met de lessen -->
+    </main>
+
+    <footer class="hubvoet">
       <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
-      <p><a href="fotos.html">Foto's en lettertype</a></p>
-    </div>
-  </footer>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+      <a class="link telefoonlink" href="teacher.html"><span>Ben je docent? Naar de <span lang="en">Teacher Hub</span></span></a>
+    </footer>
+  </div>
+
+  <!-- De balk onderaan op een telefoon -->
+  <nav class="onderbalk" aria-label="Snel naar">
+    <a href="student.html"><span class="i i-dashboard" aria-hidden="true"></span>Overzicht</a>
+    <a href="a1.html" aria-current="page"><span class="i i-grammatica" aria-hidden="true"></span>Oefenen</a>
+    <a href="student.html#opdrachten"><span class="i i-opdracht" aria-hidden="true"></span>Opdrachten</a>
+    <a href="student.html#voortgang"><span class="i i-voortgang" aria-hidden="true"></span>Voortgang</a>
+  </nav>
 </body>
 </html>

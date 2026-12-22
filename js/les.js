@@ -1,7 +1,8 @@
 'use strict';
 
-// English Hub: de lespagina. De hulpjes staan in hulp.js.
+// English Hub: een les, met uitleg en oefeningen.
 // Adres van een les: les.html?les=pre-a1/to-be  ->  bestand lessen/pre-a1/to-be.json
+// De hulpjes maak(), alleLessen() en begin() komen uit js/hulp.js.
 // Er wordt niets opgeslagen. Wie de pagina sluit, begint later opnieuw.
 
 const stappen = document.getElementById('stappen');
@@ -10,12 +11,28 @@ const minderBeweging = matchMedia('(prefers-reduced-motion: reduce)');
 const MOEILIJK = { 1: 'Makkelijk', 2: 'Gemiddeld', 3: 'Moeilijk' };
 
 let les;             // de inhoud van het lesbestand
-let plaats;          // de plaats in het overzicht: niveau, groep, nummer en de volgende les
+let plaats;          // de les in het overzicht: naam, voorbeeld, niveau, onderwerp en nummer
+let aantalLessen;    // hoeveel lessen dit niveau heeft
+let volgendeLes;     // de les die hierna komt
 let vraagNummers;    // per oefening: bij welke vraag de leerling is
 let naarVraag;       // brengt de leerling naar de vraag die nu op het scherm staat
 
 
 // ---------- Hulpjes ----------
+
+// Houdt twee woorden, zoals "is not", samen op één regel.
+function bijElkaar(tekst) {
+  return tekst.replace(/^(\S+) (\S+)$/, '$1\u00a0$2');
+}
+
+// Maakt van *woord* een vet Engels woord. Een los ' blijft bij het woord ervoor staan.
+function opmaak(tekst) {
+  return tekst.replace(/ '(?=\s|$)/g, "\u00a0'").split('*').map((deel, i) => (i % 2 ? maak('b', { lang: 'en' }, bijElkaar(deel)) : deel));
+}
+
+function hoofdletter(woord) {
+  return woord[0].toUpperCase() + woord.slice(1);
+}
 
 function maakKnop(tekst, stijl, bijKlik) {
   const knop = maak('button', { type: 'button', class: stijl }, tekst);
@@ -72,20 +89,20 @@ function maakUitleg() {
 function toonUitleg() {
   const { niveau, groep, nummer } = plaats;
   inhoud.replaceChildren(
-    maak('div', { class: 'leskop' },
+    maak('section', { class: 'lesvak donker' },
       maak('div', {},
-        maak('p', { class: 'kruimel' }, maak('a', { href: `${niveau.id}.html#${groep.id}` }, `${niveau.naam}: ${groep.kop}`)),
-        maak('div', { class: 'titel' },
-          maak('span', { class: 'bord', 'aria-hidden': 'true' }, `${nummer}`),
-          maak('h1', { tabindex: '-1' }, maak('span', { class: 'verborgen' }, `Les ${nummer}: `), maak('span', { lang: 'en' }, zonderSterren(les.titel)))),
-        maak('p', {}, ...opmaak(les.doel))),
-      maak('img', { class: 'lesfoto', src: `fotos/${niveau.id}-${groep.id}.webp`, alt: '', width: 720, height: 480 })),
+        maak('p', {}, maak('span', { class: 'niveau' }, niveau.naam), ` Les ${nummer} van ${aantalLessen}`),
+        maak('h1', { tabindex: '-1' }, maak('span', { class: 'verborgen' }, `Les ${nummer}: `), maak('span', { lang: 'en' }, plaats.titel)),
+        maak('p', {}, plaats.nl),
+        maak('p', { class: 'vb', lang: 'en' }, plaats.voorbeeld)),
+      maak('img', { src: `fotos/${niveau.id}-${groep.id}.webp`, alt: '', width: 720, height: 480 })),
+    maak('p', { class: 'doel' }, ...opmaak(les.doel)),
     ...maakUitleg(),
     maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: '#oefening-1' }, 'Begin met oefening 1')),
-    maak('h2', { class: 'deel' }, 'Of kies zelf een oefening'),
+    maak('h2', { class: 'kies' }, 'Of kies zelf een oefening'),
     maak('ul', { class: 'oefenkeuze' }, ...les.oefeningen.map((oefening, i) => maak('li', {},
       maak('a', { href: `#oefening-${i + 1}` },
-        rondNummer(i + 1, 'Oefening'),
+        maak('span', { class: 'vakje' }, maak('span', { class: 'verborgen' }, 'Oefening '), `${i + 1}`),
         maak('span', {}, ...opmaak(oefening.titel)),
         maak('span', {}, maakSterren(oefening), `, ${oefening.vragen.length} vragen`))))));
 }
@@ -140,7 +157,7 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
   const zin = maak('div', { class: 'woorden', role: 'group', 'aria-label': 'Jouw zin', lang: 'en' });
   const bank = maak('div', { class: 'woorden bank', role: 'group', 'aria-label': 'Losse woorden', lang: 'en' });
   const controleer = maakKnop('Controleer', 'knop', kijkNa);
-  const opnieuw = maakKnop('Opnieuw', 'knop rustig', () => { gekozen = []; teken(); });
+  const opnieuw = maakKnop('Opnieuw', 'knop lijn', () => { gekozen = []; teken(); });
 
   // Het laatste woord en het eindteken horen bij elkaar. Zo komt een punt nooit alleen op een regel.
   const metEindteken = (blokjes) => [...blokjes.slice(0, -1),
@@ -272,6 +289,7 @@ function toonOefening(nr) {
   const vraagvak = maak('section', { class: 'vraag' });
   inhoud.replaceChildren(
     maak('div', { class: 'oefenkop' },
+      maak('p', { class: 'waar' }, maak('span', { class: 'niveau' }, `Les ${plaats.nummer}`), ' ', maak('span', { lang: 'en' }, plaats.titel)),
       maak('p', { class: 'label' }, `Oefening ${nr + 1}`, maakSterren(oefening)),
       maak('h1', { tabindex: '-1' }, maak('span', { class: 'verborgen' }, `Oefening ${nr + 1}: `), ...opmaak(oefening.titel)),
       maak('p', {}, ...opmaak(oefening.opdracht))),
@@ -326,7 +344,7 @@ function toonVraag(nr, vraagvak) {
     fout(tekst) {
       fouten += 1;
       const antwoordKnop = fouten >= 2 && soort.antwoordKnop
-        ? maakKnop('Laat het antwoord zien', 'knop rustig', () => rondAf('Dit is het goede antwoord', ''))
+        ? maakKnop('Laat het antwoord zien', 'knop lijn', () => rondAf('Dit is het goede antwoord', ''))
         : null;
       geefFeedback('is-fout', '\u2717', 'Nog niet goed', [tekst, 'Probeer het nog een keer.'], antwoordKnop);
     },
@@ -372,33 +390,41 @@ function toonVraag(nr, vraagvak) {
 
 function toonKlaar() {
   vraagNummers.fill(0);
-  const { niveau, nummer, volgende } = plaats;
+  const { niveau, nummer, titel } = plaats;
+  const tekst = [maak('p', {}, `Goed geoefend. Je bent klaar met les ${nummer}: `, maak('b', { lang: 'en' }, titel), '.')];
   const knoppen = [
-    maak('a', { class: 'knop rustig', href: '#uitleg' }, 'Doe deze les nog een keer'),
-    maak('a', { class: 'knop rustig', href: `${niveau.id}.html` }, `Alle lessen van ${niveau.naam}`)];
-  const tekst = [maak('p', {}, `Goed geoefend. Je bent klaar met les ${nummer}.`)];
-  if (volgende) {
-    const naam = volgende.niveau === niveau ? `les ${volgende.nummer}` : `${volgende.niveau.naam}, les ${volgende.nummer}`;
-    tekst.push(maak('p', {}, `Hierna komt ${naam}: `, maak('b', { lang: 'en' }, volgende.titel), ` (${volgende.nl})`));
-    knoppen.unshift(maak('a', { class: 'knop', href: `les.html?les=${volgende.adres}` }, `Naar ${naam}`));
+    maak('a', { class: 'knop lijn', href: '#uitleg' }, 'Doe deze les nog een keer'),
+    maak('a', { class: 'knop lijn', href: `${niveau.id}.html` }, `Alle lessen van ${niveau.naam}`)];
+  if (volgendeLes) {
+    const naam = volgendeLes.niveau === niveau ? `les ${volgendeLes.nummer}` : `${volgendeLes.niveau.naam}, les ${volgendeLes.nummer}`;
+    tekst.push(maak('p', {}, `Hierna komt ${naam}: `, maak('b', { lang: 'en' }, volgendeLes.titel), '.'));
+    knoppen.unshift(maak('a', { class: 'knop', href: volgendeLes.adres }, `Naar ${naam}`));
   }
-  inhoud.replaceChildren(maak('div', { class: 'klaar' },
-    maak('img', { src: 'fotos/ballon.webp', alt: '', width: 720, height: 480 }),
-    maak('div', {}, maak('h1', { tabindex: '-1' }, 'Klaar!'), ...tekst, maak('div', { class: 'knoppen' }, ...knoppen))));
+  inhoud.replaceChildren(maak('section', { class: 'lesvak klaar donker' },
+    maak('div', {}, maak('h1', { tabindex: '-1' }, 'Klaar!'), ...tekst, maak('div', { class: 'knoppen' }, ...knoppen)),
+    maak('img', { src: 'fotos/ballon.webp', alt: '', width: 720, height: 480 })));
 }
 
+// De stappen bovenaan: eerst de uitleg, dan elke oefening. Bij een oefening staan sterren:
+// hoe meer sterren, hoe moeilijker. Actief is het scherm waar de leerling nu is.
 function toonStappen(actief) {
-  const stap = (adres, ...tekst) => {
-    const link = maak('a', { href: `#${adres}` }, ...tekst);
-    if (adres === actief) link.setAttribute('aria-current', 'step');
-    return maak('li', {}, link);
-  };
-  stappen.replaceChildren(maak('ol', {},
-    stap('uitleg', maak('span', { class: 'nummer regels' }), 'Uitleg'),
-    ...les.oefeningen.map(({ moeilijk }, i) => stap(`oefening-${i + 1}`,
-      rondNummer(i + 1, 'Oefening'),
-      maak('span', { class: 'verborgen' }, MOEILIJK[moeilijk]),
-      maak('span', { class: 'ster', 'aria-hidden': 'true' }, '\u2605'.repeat(moeilijk))))));
+  const rond = (...kinderen) => maak('span', { class: 'nummer' }, ...kinderen);
+  const adressen = ['uitleg', ...les.oefeningen.map((_, i) => `oefening-${i + 1}`), 'klaar'];
+  const hier = adressen.indexOf(actief);
+
+  stappen.replaceChildren(maak('ol', {}, ...adressen.slice(0, -1).map((adres, i) => {
+    const link = maak('a', { href: `#${adres}` });
+    if (i === 0) {
+      link.append(rond(icoon('uitleg')), 'Uitleg');
+    } else {
+      const { moeilijk } = les.oefeningen[i - 1];
+      link.append(rond(maak('span', { class: 'verborgen' }, 'Oefening '), `${i}`),
+        maak('span', { class: 'verborgen' }, MOEILIJK[moeilijk]),
+        maak('span', { class: 'ster', 'aria-hidden': 'true' }, '\u2605'.repeat(moeilijk)));
+    }
+    if (i === hier) link.setAttribute('aria-current', 'step');
+    return maak('li', i < hier ? { class: 'voorbij' } : {}, link);
+  })));
 }
 
 // Het deel na # in het adres bepaalt het scherm. Zo werkt ook de terugknop van de browser.
@@ -411,25 +437,19 @@ function toonScherm() {
   toonStappen(nr >= 0 || adres === 'klaar' ? adres : 'uitleg');
 }
 
-// Alle lessen op een rij, met bij elke les het niveau, de groep, het nummer en de volgende les.
-function zetOpRij(overzicht) {
-  const rij = overzicht.flatMap((niveau) => niveau.groepen
-    .flatMap((groep) => groep.lessen.map((l) => ({ ...l, adres: `${niveau.map}/${l.id}`, niveau, groep })))
-    .map((l, i) => ({ ...l, nummer: i + 1 })));
-  rij.forEach((l, i) => { l.volgende = rij[i + 1]; });
-  return rij;
-}
-
 begin(async (overzicht) => {
-  const adres = new URLSearchParams(location.search).get('les');
-  plaats = zetOpRij(overzicht).find((l) => l.adres === adres);
-  if (!plaats) return toonMelding('Deze les bestaat niet', 'Kies een les op de startpagina.');
-  les = await haal(`lessen/${adres}.json`);
+  const lessen = alleLessen(overzicht);
+  const code = new URLSearchParams(location.search).get('les');
+  plaats = lessen.find((l) => l.code === code);
+  if (!plaats) {
+    return toonMelding('Deze les bestaat niet', 'Misschien klopt de link niet helemaal. Kies zelf een les in de Student Hub.', 'student.html', 'Naar de Student Hub');
+  }
+  les = await haal(`lessen/${code}.json`);
+  aantalLessen = lessen.filter((l) => l.niveau === plaats.niveau).length;
+  volgendeLes = lessen[lessen.indexOf(plaats) + 1];
 
-  const { niveau, nummer } = plaats;
-  document.title = `Les ${nummer}: ${zonderSterren(les.titel)} - English Hub`;
-  document.body.dataset.niveau = niveau.id;
-  document.querySelector(`.kop a[href="${niveau.id}.html"]`)?.setAttribute('aria-current', 'true');
+  document.title = `Les ${plaats.nummer}: ${plaats.titel} - English Hub`;
+  document.getElementById('alle-lessen').href = `${plaats.niveau.id}.html#${plaats.groep.id}`;
   vraagNummers = les.oefeningen.map(() => 0);
   toonScherm();
   window.addEventListener('hashchange', () => {

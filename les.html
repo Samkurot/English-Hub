@@ -4,39 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Les - English Hub</title>
-  <meta name="theme-color" content="#14304a">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="icoon.svg">
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/stijl.css">
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/les.css">
   <link rel="preload" href="lessen/overzicht.json" as="fetch" crossorigin>
   <script src="js/hulp.js" defer></script>
   <script src="js/les.js" defer></script>
 </head>
 <body>
-  <header class="kop">
-    <div class="breed">
+  <!-- De balk bovenaan. js/les.js zet hier de stappen neer: uitleg, oefening 1, oefening 2 en zo verder. -->
+  <header class="lesbalk">
+    <div>
       <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Niveaus">
-        <ul>
-          <li><a href="a1.html">A1</a></li>
-          <li><a href="a2.html">A2</a></li>
-        </ul>
-      </nav>
+      <a class="link" id="alle-lessen" href="student.html">Alle lessen</a>
+      <nav class="stappen" id="stappen" aria-label="Stappen van de les"></nav>
     </div>
   </header>
 
-  <nav class="les route" id="stappen" aria-label="Stappen van de les"></nav>
-  <main class="les" id="inhoud">
+  <!-- js/les.js vult dit deel met de uitleg of met een oefening -->
+  <main id="inhoud">
     <noscript>
-      <h1 class="deel">Deze les heeft JavaScript nodig</h1>
+      <h1>Deze les heeft JavaScript nodig</h1>
       <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
     </noscript>
   </main>
 
-  <footer class="voet">
-    <div class="breed">
+  <footer class="lesvoet">
+    <div>
       <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
-      <p><a href="fotos.html">Foto's en lettertype</a></p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
     </div>
   </footer>
 </body>

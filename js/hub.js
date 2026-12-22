@@ -8,7 +8,7 @@
 //   dit bestand haalt de lessen op en laat de knoppen WERKEN.
 //
 // Alle lessen staan in lessen/overzicht.json.
-// De hulpjes maak(), haal() en begin() komen uit js/hulp.js.
+// De hulpjes maak(), alleLessen(), maakRij() en begin() komen uit js/hulp.js.
 
 
 // ==================== HULPJES ====================
@@ -16,26 +16,8 @@
 // Pakt een stukje van de pagina met zijn id.
 const pak = (id) => document.getElementById(id);
 
-// Maakt een icoontje. De tekeningen staan in css/huisstijl.css.
-const icoon = (naam) => maak('span', { class: `i i-${naam}`, 'aria-hidden': 'true' });
-
-// "1 les", maar "2 lessen"
-const telLessen = (aantal) => `${aantal} ${aantal === 1 ? 'les' : 'lessen'}`;
-
 // Haalt iets uit het adres, bijvoorbeeld a2 uit student.html?niveau=a2
 const uitAdres = (naam) => new URLSearchParams(location.search).get(naam);
-
-// Maakt van alle niveaus en onderwerpen één lange lijst met lessen.
-function alleLessen(niveaus) {
-  return niveaus.flatMap((niveau) => {
-    let nummer = 0;
-    return niveau.groepen.flatMap((groep) => groep.lessen.map((les) => {
-      nummer += 1;
-      const code = `${niveau.map}/${les.id}`;
-      return { ...les, code, nummer, groep, niveau, adres: `les.html?les=${code}` };
-    }));
-  });
-}
 
 
 // ==================== TEACHER HUB ====================
@@ -44,34 +26,37 @@ const NIVEAUNAAM = { a1: 'Pre-A1 en A1', a2: 'A2' };
 const EERST_ZICHTBAAR = 6;   // zoveel lessen staan er in de lijst, tot je op "Toon alle" klikt
 
 // Welke lessen horen bij welk stuk grammatica? Dit gebruiken we twee keer:
-// bij "Eén onderwerp, voor elk niveau" en bij het zoeken (op de Nederlandse en de Engelse naam).
+// bij "Eén onderwerp, voor elk niveau" en bij het zoeken.
+//   naam   de Engelse naam
+//   nl     de Nederlandse naam
+//   zoek   andere woorden waarop een docent kan zoeken
 const GRAMMATICA = [
-  { naam: 'Tegenwoordige tijd', engels: 'present simple, present continuous', lessen: ['present-simple', 'present-simple-not', 'present-simple-questions', 'present-continuous', 'present-continuous-questions', 'simple-or-continuous', 'state-verbs', 'how-often'] },
-  { naam: 'Verleden tijd', engels: 'past simple, past continuous', lessen: ['was-were', 'past-regular', 'past-irregular', 'past-did', 'past-irregular-2', 'past-questions', 'there-was', 'past-continuous', 'past-simple-or-continuous', 'used-to'] },
-  { naam: 'Voltooide tijd', engels: 'present perfect', lessen: ['present-perfect', 'present-perfect-not', 'ever-never', 'just-already-yet', 'for-since', 'perfect-or-past'] },
-  { naam: 'Toekomst', engels: 'toekomende tijd, future', lessen: ['going-to', 'will', 'present-continuous-future', 'will-or-going-to', 'shall'] },
-  { naam: 'To be', engels: 'verb to be', lessen: ['to-be', 'to-be-not', 'to-be-questions', 'short-forms', 'there-is', 'was-were', 'there-was'] },
-  { naam: 'Vragen stellen', engels: 'questions, vraagwoorden, wh-questions', lessen: ['to-be-questions', 'present-simple-questions', 'question-words', 'present-continuous-questions', 'much-many', 'past-did', 'past-questions', 'present-perfect-not', 'polite-requests', 'who-questions', 'how-long-which', 'tag-questions'] },
-  { naam: 'Ontkenningen', engels: 'negatives', lessen: ['to-be-not', 'present-simple-not', 'present-continuous-questions', 'past-did', 'present-perfect-not', 'dont-have-to', 'something-nothing'] },
-  { naam: 'Hulpwerkwoorden', engels: 'modals, modal verbs', lessen: ['can', 'must-have-to', 'could', 'should', 'dont-have-to', 'may-might', 'polite-requests', 'shall'] },
-  { naam: 'Werkwoord met to of ing', engels: 'gerund, infinitive', lessen: ['like-ing', 'want-would-like', 'verb-to', 'verb-ing', 'go-swimming', 'to-for-purpose', 'want-someone-to'] },
-  { naam: 'Onregelmatige werkwoorden', engels: 'irregular verbs', lessen: ['past-irregular', 'past-irregular-2'] },
-  { naam: 'Lidwoorden', engels: 'articles', lessen: ['a-an', 'a-or-the', 'the-or-nothing'] },
-  { naam: 'Meervoud', engels: 'plurals', lessen: ['plurals', 'plurals-irregular'] },
-  { naam: 'Voornaamwoorden', engels: 'pronouns', lessen: ['pronouns', 'this-that', 'me-him-her', 'one-ones', 'myself-yourself', 'something-nothing'] },
-  { naam: 'Van wie iets is', engels: 'bezit, possessives', lessen: ['my-your', 'possessive-s', 'mine-yours', 'possessive-of'] },
-  { naam: 'Hoeveelheden', engels: 'telbaar, ontelbaar, quantifiers, countable, uncountable', lessen: ['some-any', 'much-many', 'a-few-a-little', 'too-enough', 'too-much-too-many', 'all-every-both'] },
-  { naam: 'Bijvoeglijke naamwoorden', engels: 'adjectives', lessen: ['adjectives', 'bored-boring', 'adjective-order', 'look-like'] },
-  { naam: 'Bijwoorden', engels: 'adverbs', lessen: ['always-never', 'adverbs', 'how-often', 'maybe-probably', 'more-slowly', 'really-quite'] },
-  { naam: 'Vergelijken', engels: 'trappen van vergelijking, comparatives, superlatives', lessen: ['comparatives', 'superlatives', 'as-as', 'much-bigger', 'more-slowly'] },
-  { naam: 'Voorzetsels', engels: 'prepositions', lessen: ['prepositions-place', 'prepositions-time', 'prepositions-movement', 'in-bed-by-bus', 'good-at'] },
-  { naam: 'Voegwoorden', engels: 'verbindingswoorden, conjunctions, linking words', lessen: ['and-but-because', 'when-before-after', 'think-hope-say', 'first-then-finally'] },
-  { naam: 'Zinnen met if', engels: 'voorwaarde, conditionals', lessen: ['zero-conditional', 'first-conditional'] },
-  { naam: 'Lijdende vorm', engels: 'passive', lessen: ['passive-present', 'passive-past'] },
-  { naam: 'Bijzinnen', engels: 'betrekkelijke bijzin, relative clauses', lessen: ['who-which-where'] },
-  { naam: 'Gebiedende wijs', engels: 'imperative', lessen: ['imperatives'] },
-  { naam: 'Woordvolgorde', engels: 'word order', lessen: ['always-never', 'place-before-time', 'adjective-order'] },
-  { naam: 'Rangtelwoorden', engels: 'ordinal numbers', lessen: ['first-second-third'] },
+  { naam: 'Present tenses', nl: 'tegenwoordige tijd', zoek: 'present simple, present continuous', lessen: ['present-simple', 'present-simple-not', 'present-simple-questions', 'present-continuous', 'present-continuous-questions', 'simple-or-continuous', 'state-verbs', 'how-often'] },
+  { naam: 'Past tenses', nl: 'verleden tijd', zoek: 'past simple, past continuous, vroeger', lessen: ['was-were', 'past-regular', 'past-irregular', 'past-did', 'past-irregular-2', 'past-questions', 'there-was', 'past-continuous', 'past-simple-or-continuous', 'used-to'] },
+  { naam: 'Present perfect', nl: 'voltooide tijd', zoek: 'voltooid tegenwoordige tijd', lessen: ['present-perfect', 'present-perfect-not', 'ever-never', 'just-already-yet', 'for-since', 'perfect-or-past'] },
+  { naam: 'Future', nl: 'toekomende tijd', zoek: 'toekomst', lessen: ['going-to', 'will', 'present-continuous-future', 'will-or-going-to', 'shall'] },
+  { naam: 'To be', nl: 'zijn', zoek: 'verb to be', lessen: ['to-be', 'to-be-not', 'to-be-questions', 'short-forms', 'there-is', 'was-were', 'there-was'] },
+  { naam: 'Questions', nl: 'vragen', zoek: 'vragen stellen, vraagwoorden, wh-questions', lessen: ['to-be-questions', 'present-simple-questions', 'question-words', 'present-continuous-questions', 'much-many', 'past-did', 'past-questions', 'present-perfect-not', 'polite-requests', 'who-questions', 'how-long-which', 'tag-questions'] },
+  { naam: 'Negatives', nl: 'ontkenningen', zoek: 'negative, ontkennend', lessen: ['to-be-not', 'present-simple-not', 'present-continuous-questions', 'past-did', 'present-perfect-not', 'dont-have-to', 'something-nothing'] },
+  { naam: 'Modal verbs', nl: 'hulpwerkwoorden', zoek: 'modals', lessen: ['can', 'must-have-to', 'could', 'should', 'dont-have-to', 'may-might', 'polite-requests', 'shall'] },
+  { naam: 'Gerund and infinitive', nl: 'werkwoord met ing of to', zoek: 'ing-vorm, hele werkwoord, verb patterns', lessen: ['like-ing', 'want-would-like', 'verb-to', 'verb-ing', 'go-swimming', 'to-for-purpose', 'want-someone-to'] },
+  { naam: 'Irregular verbs', nl: 'onregelmatige werkwoorden', zoek: '', lessen: ['past-irregular', 'past-irregular-2'] },
+  { naam: 'Articles', nl: 'lidwoorden', zoek: '', lessen: ['a-an', 'a-or-the', 'the-or-nothing'] },
+  { naam: 'Plural nouns', nl: 'meervoud', zoek: 'plurals, zelfstandige naamwoorden', lessen: ['plurals', 'plurals-irregular'] },
+  { naam: 'Pronouns', nl: 'voornaamwoorden', zoek: '', lessen: ['pronouns', 'this-that', 'mine-yours', 'me-him-her', 'one-ones', 'myself-yourself', 'something-nothing'] },
+  { naam: 'Possessives', nl: 'bezit', zoek: 'van wie iets is', lessen: ['my-your', 'possessive-s', 'mine-yours', 'possessive-of'] },
+  { naam: 'Quantifiers', nl: 'hoeveelheden', zoek: 'telbaar, ontelbaar, countable, uncountable', lessen: ['some-any', 'much-many', 'a-few-a-little', 'too-enough', 'too-much-too-many', 'all-every-both'] },
+  { naam: 'Adjectives', nl: 'bijvoeglijke naamwoorden', zoek: '', lessen: ['adjectives', 'bored-boring', 'adjective-order', 'look-like'] },
+  { naam: 'Adverbs', nl: 'bijwoorden', zoek: '', lessen: ['always-never', 'adverbs', 'how-often', 'maybe-probably', 'too-enough', 'more-slowly', 'really-quite'] },
+  { naam: 'Comparison', nl: 'trappen van vergelijking', zoek: 'vergelijken, comparatives, superlatives', lessen: ['comparatives', 'superlatives', 'as-as', 'much-bigger', 'more-slowly'] },
+  { naam: 'Prepositions', nl: 'voorzetsels', zoek: '', lessen: ['prepositions-place', 'prepositions-time', 'prepositions-movement', 'in-bed-by-bus', 'good-at'] },
+  { naam: 'Conjunctions and linking words', nl: 'voegwoorden en signaalwoorden', zoek: 'verbindingswoorden', lessen: ['and-but-because', 'when-before-after', 'think-hope-say', 'first-then-finally'] },
+  { naam: 'Conditionals', nl: 'zinnen met if', zoek: 'voorwaarde', lessen: ['zero-conditional', 'first-conditional'] },
+  { naam: 'Passive', nl: 'lijdende vorm', zoek: 'passive voice, passief', lessen: ['passive-present', 'passive-past'] },
+  { naam: 'Relative clauses', nl: 'betrekkelijke bijzinnen', zoek: '', lessen: ['who-which-where'] },
+  { naam: 'Imperatives', nl: 'gebiedende wijs', zoek: '', lessen: ['imperatives'] },
+  { naam: 'Word order', nl: 'woordvolgorde', zoek: 'zinsbouw, sentence structure', lessen: ['always-never', 'place-before-time', 'adjective-order'] },
+  { naam: 'Ordinal numbers', nl: 'rangtelwoorden', zoek: '', lessen: ['first-second-third'] },
 ];
 
 function startTeacher(overzicht) {
@@ -101,9 +86,10 @@ function startLesKiezen(overzicht, lessen) {
     pak('kies-niveau').value = les.niveau.id;
     pak('kies-les').value = les.code;
     pak('les-niveau').textContent = les.niveau.naam;
-    pak('les-groep').textContent = `Les ${les.nummer}, ${les.groep.kop}`;
+    pak('les-nummer').textContent = `Les ${les.nummer} van ${lessen.filter((l) => l.niveau === les.niveau).length}`;
     pak('les-titel').textContent = les.titel;
     pak('les-nl').textContent = les.nl;
+    pak('les-voorbeeld').textContent = les.voorbeeld;
     pak('les-open').href = les.adres;
   }
 
@@ -142,8 +128,8 @@ function startOnderwerpen(lessen) {
   }
 
   const keuzelijst = pak('kies-onderwerp');
-  keuzelijst.append(...keuzes.map((onderwerp) => maak('option', {}, onderwerp.naam)));
-  keuzelijst.selectedIndex = Math.max(0, keuzes.findIndex((onderwerp) => onderwerp.naam === 'Verleden tijd'));
+  keuzelijst.append(...keuzes.map((onderwerp) => maak('option', {}, `${onderwerp.naam} (${onderwerp.nl})`)));
+  keuzelijst.selectedIndex = Math.max(0, keuzes.findIndex((onderwerp) => onderwerp.naam === 'Past tenses'));
   keuzelijst.addEventListener('change', () => toon(keuzes[keuzelijst.selectedIndex]));
   toon(keuzes[keuzelijst.selectedIndex]);
 }
@@ -155,14 +141,13 @@ function schoon(tekst) {
   return ` ${tekst.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()}`;
 }
 
-function maakRij(les) {
+// Een rij in de lijst: de les met zijn niveau, een voorbeeld en een knop om de link te kopiëren
+function maakLesrij(les) {
   const kopie = maak('button', { type: 'button', class: 'kopie', title: 'Kopieer link', 'aria-label': `Kopieer link van ${les.titel}` }, icoon('link'));
   kopie.addEventListener('click', () => kopieerLink(les));
 
-  return maak('li', {},
-    maak('span', { class: 'vakje' }, maak('span', { class: 'verborgen' }, 'Les '), `${les.nummer}`),
-    maak('a', { href: les.adres }, maak('b', { lang: 'en' }, les.titel), maak('span', {}, les.nl)),
-    maak('span', { class: 'waar' }, maak('span', { class: 'niveau' }, les.niveau.naam), les.groep.kop),
+  return maakRij(les,
+    [maak('span', { class: 'niveau' }, les.niveau.naam), maak('span', { lang: 'en' }, les.voorbeeld)],
     kopie,
     maak('span', { class: 'open', 'aria-hidden': 'true' }, 'Open'));
 }
@@ -170,8 +155,8 @@ function maakRij(les) {
 function startLijst(lessen) {
   // Bij elke les: alle woorden waarop je hem kunt vinden
   const zoekwoorden = new Map(lessen.map((les) => [les, schoon([
-    les.titel, les.nl, les.id, les.groep.kop, les.groep.engels, les.niveau.naam,
-    ...GRAMMATICA.filter((g) => g.lessen.includes(les.id)).flatMap((g) => [g.naam, g.engels]),
+    les.titel, les.nl, les.voorbeeld, les.id, les.niveau.naam,
+    ...GRAMMATICA.filter((g) => g.lessen.includes(les.id)).flatMap((g) => [g.naam, g.nl, g.zoek]),
   ].join(' '))]));
 
   let niveau = '';   // leeg is: alle niveaus
@@ -185,8 +170,8 @@ function startLijst(lessen) {
     const woorden = schoon(pak('zoek').value).trim().split(' ');
     const gevonden = lessen.filter((les) => (!niveau || les.niveau.id === niveau) && past(les, woorden));
 
-    pak('lijst').replaceChildren(...gevonden.slice(0, alles ? undefined : EERST_ZICHTBAAR).map(maakRij));
-    pak('gevonden').textContent = gevonden.length ? telLessen(gevonden.length) : 'Geen les gevonden. Probeer een ander woord, zoals vroeger of present perfect.';
+    pak('lijst').replaceChildren(...gevonden.slice(0, alles ? undefined : EERST_ZICHTBAAR).map(maakLesrij));
+    pak('gevonden').textContent = gevonden.length ? telLessen(gevonden.length) : 'Geen les gevonden. Probeer een ander woord, zoals past simple of voorzetsels.';
     pak('toon-alles').textContent = `Toon alle ${telLessen(gevonden.length)}`;
     pak('toon-alles').hidden = alles || gevonden.length <= EERST_ZICHTBAAR;
   }
@@ -240,20 +225,24 @@ async function startStudent(overzicht) {
   const niveau = overzicht.find((n) => n.id === uitAdres('niveau')) ?? overzicht[0];
   const lessen = alleLessen([niveau]);
   document.querySelector(`.schakel [data-niveau="${niveau.id}"]`).setAttribute('aria-current', 'true');
+  for (const link of document.querySelectorAll('[data-grammatica]')) link.href = `${niveau.id}.html`;
 
-  // Alle onderwerpen, met een foto. Een klik gaat naar dat onderwerp op de pagina van het niveau.
+  // Alle onderwerpen, met een foto. Een klik gaat naar dat onderwerp op de pagina Grammatica.
   pak('aantal').textContent = `Grammatica op niveau ${niveau.naam}: ${telLessen(lessen.length)}`;
   pak('onderwerpen').replaceChildren(...niveau.groepen.map((groep) => maak('li', {},
     maak('a', { href: `${niveau.id}.html#${groep.id}` },
       maak('img', { src: `fotos/${niveau.id}-${groep.id}.webp`, alt: '', width: 720, height: 480, loading: 'lazy' }),
-      maak('b', {}, groep.kop),
-      maak('span', {}, telLessen(groep.lessen.length))))));
+      maak('span', { class: 'naam' },
+        maak('b', { lang: 'en' }, groep.kop),
+        maak('span', {}, groep.nl),
+        maak('span', {}, telLessen(groep.lessen.length)))))));
 
   // Het grote vak: de eerste les van dit niveau
   const les = lessen[0];
   pak('les-nummer').textContent = `Begin hier: les 1 van ${lessen.length}`;
   pak('les-titel').textContent = les.titel;
   pak('les-nl').textContent = les.nl;
+  pak('les-voorbeeld').textContent = les.voorbeeld;
   pak('les-open').href = les.adres;
   pak('les-foto').src = `fotos/${HOOFDFOTO[niveau.id]}.webp`;
 

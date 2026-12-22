@@ -1,4 +1,4 @@
-/* English Hub: de indeling van de homepage en de twee dashboards.
+/* English Hub: de indeling van alle pagina's, behalve de les. De les heeft een eigen bestand: les.css.
    De kleuren, letters, knoppen en kaarten komen uit huisstijl.css.
    Bovenaan staat steeds hoe het eruitziet op een telefoon.
    Onderaan staat wat er verandert op een groter scherm. */
@@ -151,8 +151,7 @@
 /* ---------- Het werkvlak ---------- */
 
 .werk { display: grid; gap: 1.25rem; max-width: 84rem; margin-inline: auto; padding: 1.5rem max(1rem, env(safe-area-inset-left)) 1.5rem; }
-.werk section { scroll-margin-top: 4.5rem; }
-.leerling .werk section { scroll-margin-top: 1rem; }
+.werk section, .tegel { scroll-margin-top: 0.75rem; }
 .werk h2 { font-size: 1.3125rem; }
 .werkkop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
 .werkkop h1 { font-size: 1.85rem; }
@@ -173,11 +172,12 @@
 /* ---------- Kies een les voor je klas ---------- */
 
 .velden { display: grid; gap: 0.75rem; margin-top: 1rem; }
-.gekozen { min-height: 6.4rem; margin-block: 1.35rem 1.25rem; }
+.gekozen { min-height: 8.2rem; margin-block: 1.35rem 1.25rem; }
 .gekozen h3 { margin-top: 0.6rem; font-size: 1.85rem; line-height: 1.2; }
 .gekozen p { color: var(--zacht); }
 .gekozen .niveau { margin-right: 0.35rem; }
 #les-nl { margin-top: 0.2rem; }
+.gekozen .vb { color: var(--blauw-donker); }
 
 /* De tijdbalk: --min is het aantal minuten, van de 50.
    In een smalle kaart staan de delen onder elkaar, in een brede kaart naast elkaar. */
@@ -229,29 +229,35 @@
 .zoek input { height: 100%; padding-left: 2.9rem; }
 .zoekbalk .schakel > * { padding-inline: 1.2rem; }
 #gevonden { margin-top: 0.9rem; }
+#toon-alles { width: 100%; margin-top: 0.75rem; }
 
+
+/* ==================== EEN LIJST MET LESSEN ==================== */
+
+/* Deze lijst staat op teacher.html en op de pagina Grammatica (a1.html en a2.html) */
 .lijst { margin: 0.4rem -0.5rem 0; }
-.lijst li { position: relative; display: grid; grid-template-columns: 2.75rem 1fr 2.75rem; align-items: center; gap: 0.35rem 0.9rem; padding: 0.85rem 0.5rem; border-top: 1px solid var(--lijn); }
+.lijst li { position: relative; display: grid; grid-template-columns: 2.25rem 1fr; align-items: center; gap: 0.25rem 0.75rem; padding: 0.85rem 0.5rem; border-top: 1px solid var(--lijn); }
 .lijst .vakje, .lijst .kopie { grid-row: span 2; align-self: start; }
-.lijst a { align-self: end; line-height: 1.35; }
+.lijst .vakje { width: 2.25rem; height: 2.25rem; }
+.lijst a { align-self: end; line-height: 1.35; scroll-margin-block: 1rem 4.5rem; }
 .lijst b { display: block; }
 .lijst a span { color: var(--zacht); }
 /* De hele rij is de link naar de les. Alleen de knop met het schakeltje ligt erbovenop. */
 .lijst a::after { content: ""; position: absolute; inset: 0; }
 .lijst a:focus-visible { outline: none; }
 .lijst a:focus-visible::after { outline: 3px solid var(--blauw); outline-offset: -3px; }
-.lijst .waar { grid-column: 2; grid-row: 2; color: var(--zacht); }
-.lijst .waar .niveau { margin-right: 0.5rem; }
-.lijst .open { display: none; color: var(--blauw); font-weight: 700; }
-.kopie { position: relative; z-index: 1; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 10px; color: var(--blauw); }
-#toon-alles { width: 100%; margin-top: 0.75rem; }
+.lijst .vb { grid-column: 2; grid-row: 2; color: var(--blauw-donker); line-height: 1.35; }
+.lijst .vb .niveau { margin-right: 0.5rem; }
+.lijst .open, .lijst .i-pijl { display: none; color: var(--blauw); font-weight: 700; }
+.kopie { position: relative; z-index: 1; grid-column: 3; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 10px; color: var(--blauw); }
+
 
 /* ---------- Tegels met wat later komt ---------- */
 
 .later-kop { margin-top: 1rem; }
 .tegels { display: grid; gap: 0.75rem; margin-top: 0.9rem; }
 .tegels + .tegels { margin-top: 0.75rem; }
-.tegel { display: grid; grid-template-columns: 2.75rem 1fr; align-items: center; gap: 0.9rem; padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: var(--hoek); scroll-margin-top: 5.5rem; }
+.tegel { display: grid; grid-template-columns: 2.75rem 1fr; align-items: center; gap: 0.9rem; padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: var(--hoek); }
 .tegel h3 { font-size: 1.125rem; line-height: 1.25; }
 .tegel p { margin-top: 0.15rem; color: var(--zacht); line-height: 1.4; }
 /* Kwam je hier via het menu? Dan krijgt de tegel een duidelijke rand. */
@@ -274,7 +280,11 @@
 .verder img[src*="universiteit"] { object-position: 50% 45%; }
 .verder > div { min-height: 19rem; padding: 1.4rem 1.25rem 1.5rem; }
 .verder p { color: var(--op-navy); }
+.verder .vb { color: #fff; }
 .leerling .verder h2 { margin-top: 0.3rem; font-size: 1.85rem; }
+/* js/hub.js vult deze regels. De hoogte staat al vast, zodat er niets verspringt. (1lh = één regel) */
+.verder p, .verder h2 { min-height: 1lh; }
+.stops { min-height: 2.75rem; }
 
 /* De haltes: eerst uitleg, dan de oefeningen */
 .stops { display: flex; margin-block: 1.4rem 0.6rem; }
@@ -285,19 +295,53 @@
 .stops li:first-child a { border-color: #fff; background: #fff; color: var(--navy); }
 .stops + p { margin-bottom: 1.25rem; }
 
-/* ---------- Kies een onderwerp ---------- */
+/* ---------- Kies je grammatica ---------- */
 
-.onderwerpen { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; margin-top: 1rem; }
-.onderwerpen a { display: block; height: 100%; overflow: hidden; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); }
-.onderwerpen img { width: 100%; height: 6.5rem; object-fit: cover; }
-.onderwerpen b { display: block; padding: 0.75rem 0.9rem 0; line-height: 1.25; }
-.onderwerpen span { display: block; padding: 0.2rem 0.9rem 0.85rem; color: var(--zacht); }
+/* Op een telefoon: een lijst met een kleine foto. Op een groter scherm: kaarten met de foto bovenaan. */
+.onderwerpen { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.onderwerpen a { display: flex; height: 100%; overflow: hidden; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); line-height: 1.35; }
+.onderwerpen img { flex: none; width: 6rem; height: auto; object-fit: cover; }
+.onderwerpen img[src*="a1-moeten"] { object-position: 73% 50%; }
+.onderwerpen .naam { flex: 1; display: block; padding: 0.8rem 1rem; }
+.onderwerpen b, .onderwerpen b ~ span { display: block; }
+.onderwerpen b ~ span { color: var(--zacht); }
+
+/* ---------- De pagina Grammatica: alle lessen van een niveau ---------- */
+
+/* Knopjes om snel naar een onderwerp te gaan. Op een telefoon schuif je de rij opzij. */
+.snel { margin-inline: -1rem; overflow-x: auto; scroll-padding-inline: 1rem; scrollbar-width: none; }
+.snel ul { display: flex; align-items: center; gap: 0.5rem; width: max-content; padding: 0.25rem 1rem; }
+.snel a { display: flex; align-items: center; max-width: calc(100vw - 2rem); min-height: 2.75rem; padding: 0.35rem 1rem; border: 1px solid var(--lijn); border-radius: 1.5rem; background: var(--wit); color: var(--blauw-donker); font-weight: 700; line-height: 1.25; }
+
+/* Een onderwerp: een kleine foto met de naam, en daaronder de lessen */
+.groepkop { display: grid; grid-template-columns: 4.5rem 1fr; align-items: center; gap: 0 1rem; margin-bottom: 1.1rem; }
+.groepkop img { grid-row: span 2; width: 100%; height: 4.5rem; border-radius: 12px; object-fit: cover; }
+.groepkop p { color: var(--zacht); line-height: 1.35; }
+.kaart.groep { padding-bottom: 0.6rem; }
 
 /* ---------- De balk onderaan op een telefoon ---------- */
 
 .onderbalk { position: fixed; z-index: 15; inset: auto 0 0; display: flex; padding: 0 max(0.25rem, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(0.25rem, env(safe-area-inset-left)); border-top: 1px solid var(--lijn); background: var(--wit); }
 .onderbalk a { flex: 1 0 auto; display: grid; justify-items: center; align-content: center; gap: 0.15rem; min-height: 4.25rem; color: var(--zacht); font-size: 1rem; letter-spacing: 0; line-height: 1.2; }
 .onderbalk [aria-current] { color: var(--blauw-donker); font-weight: 700; }
+
+/* De balken blijven staan als je schuift. Met deze ruimte komt een knop er nooit achter terecht. */
+@media (max-width: 61.99rem) {
+  html:has(.telkop.donker) { scroll-padding-top: 4.75rem; }
+  html:has(.onderbalk) { scroll-padding-bottom: 5.25rem; }
+}
+
+
+/* ==================== FOTO'S EN LETTERTYPE (fotos.html) ==================== */
+
+.held.laag .breed { display: block; min-height: 0; padding-block: 6.5rem 2.75rem; }
+.bron { max-width: 46rem; }
+.bron p + p { margin-top: 0.75rem; }
+.bron a, .fotos a { color: var(--blauw); font-weight: 700; }
+.fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1.5rem 1rem; margin-top: 2rem; }
+.fotos img { width: 100%; height: 7rem; margin-bottom: 0.25rem; border-radius: 12px; object-fit: cover; }
+.fotos li { color: var(--zacht); line-height: 1.3; }
+.fotos a { display: block; padding-block: 0.35rem 0.15rem; }
 
 
 /* ==================== ALS JE ER MET DE MUIS OP STAAT ==================== */
@@ -309,6 +353,7 @@
   .zij.licht nav a:not([aria-current]):hover, .zij.licht .wissel:hover { background: var(--mist); color: var(--inkt); }
   .telkop button:hover, .sluit:hover { background: var(--navy-2); }
   .verschil a:hover, .lijst li:hover b { color: var(--blauw); }
+  .snel a:hover { border-color: var(--blauw); background: var(--blauw-licht); }
   .lijst li:hover { background: var(--mist); }
   .kopie:hover { background: var(--blauw-licht); }
   .onderwerpen a:hover { border-color: var(--blauw); }
@@ -343,7 +388,13 @@
   #toon-alles { width: auto; }
 
   .werkkop .schakel { width: auto; }
-  .onderwerpen { grid-template-columns: repeat(3, 1fr); }
+  .onderwerpen { grid-template-columns: repeat(3, 1fr); gap: 0.85rem; }
+  .onderwerpen a { display: block; }
+  .onderwerpen img { width: 100%; height: 6.5rem; }
+  .snel { margin-inline: 0; }
+  .snel ul { flex-wrap: wrap; width: auto; padding: 0; }
+  .groepkop { grid-template-columns: 7.5rem 1fr auto; }
+  .groepkop img { grid-row: auto; height: 5rem; }
   .verder { flex-direction: row; }
   .verder img { order: 0; width: 38%; height: auto; }
   .verder > div { flex: 1; padding: 1.9rem 2rem 2rem; }
@@ -371,19 +422,18 @@
   .zij { position: sticky; top: 0; height: 100vh; height: 100dvh; visibility: visible; transform: none; }
   .telkop, .sluit, .gordijn, .onderbalk, .telefoonlink { display: none; }
   .leerling .vlak { padding-bottom: 0; }
-  .werk section { scroll-margin-top: 1.5rem; }
   .verschil { grid-template-columns: repeat(3, 1fr); }
   .verschil .later { grid-column: auto; }
 
-  .lijst li { grid-template-columns: 2.75rem 1fr 15rem 2.75rem auto; gap: 0 1rem; padding-block: 0.7rem; }
-  .lijst .vakje, .lijst .kopie { grid-row: auto; align-self: center; }
-  .lijst .waar { grid-column: auto; grid-row: auto; }
-  .lijst .open { display: block; }
+  /* In de lijst krijgt het voorbeeld een eigen kolom */
+  .lijst li { grid-template-columns: 2.75rem 1.25fr 1fr; grid-auto-flow: column; gap: 0 1rem; padding-block: 0.7rem; }
+  .lijst .vakje, .lijst .vb, .lijst .kopie { grid-area: auto; align-self: center; }
+  .lijst .vakje { width: 2.75rem; height: 2.75rem; }
+  .lijst .open, .lijst .i-pijl { display: inline-block; }
 
   .tegels.vier { grid-template-columns: repeat(4, 1fr); }
   .tegels.vier .tegel, .tegels.vijf .tegel { grid-template-columns: 1fr; align-content: start; padding: 1.1rem; }
   .tegels.vijf { grid-template-columns: repeat(5, 1fr); }
-  .onderwerpen { grid-template-columns: repeat(4, 1fr); }
 }
 
 /* Vanaf een brede laptop: de les en de week staan naast elkaar */
@@ -394,6 +444,7 @@
   .week { flex: 1; grid-template-columns: 1fr; }
   .week li { grid-template-columns: 2.25rem 1fr; align-items: center; text-align: left; }
   .week li::after { height: 100%; }
+  .onderwerpen { grid-template-columns: repeat(4, 1fr); }
 }
 
 
