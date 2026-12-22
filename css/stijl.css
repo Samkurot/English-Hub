@@ -142,21 +142,28 @@ main { padding-bottom: 4rem; }
 
 /* ---------- Startpagina ---------- */
 
-.lessen { display: grid; gap: 1rem; margin: 0.75rem 0 0; padding: 0; list-style: none; }
+.niveau { margin-top: 1.75rem; }
+.kaart h3 { margin: 0; font-size: 1.1rem; line-height: 1.35; }
+.kaart h3 span { font-weight: 400; }
+
+.lessen { display: grid; gap: 0.25rem 1rem; margin: 0.6rem -0.6rem -0.4rem; padding: 0; list-style: none; }
 
 .les {
-  display: block;
-  padding: 1.1rem 1.25rem;
-  border: 2px solid var(--blauw);
-  border-radius: 14px;
-  background: var(--kaart);
-  color: var(--inkt);
+  display: grid;
+  grid-template-columns: 2.1rem 1fr;
+  align-content: start;
+  height: 100%;
+  padding: 0.5rem 0.6rem;
+  border-radius: 10px;
+  color: var(--inkt-zacht);
+  font-size: 1rem;
+  line-height: 1.5;
   text-decoration: none;
 }
 
-.les b { display: block; font-size: 1.25rem; }
-.les span { color: var(--inkt-zacht); }
-.niveau { margin-top: 1.75rem; }
+.les b { color: var(--blauw); font-size: 1.0625rem; text-wrap: balance; }
+.les > span:last-child { grid-column: 2; }
+.les-nummer { color: var(--inkt); font-weight: 700; }
 
 
 /* ---------- Uitleg ---------- */
@@ -206,6 +213,7 @@ main { padding-bottom: 4rem; }
 
 .zin { margin: 1rem 0; font-size: 1.4rem; line-height: 1.9; }
 .opgave { margin: 1rem 0 0.75rem; }
+.opgave + .opgave { margin-top: 0; }
 .klein { margin: 0.6rem 0; color: var(--inkt-zacht); font-size: 1rem; }
 
 .plek {
@@ -227,6 +235,7 @@ main { padding-bottom: 4rem; }
   text-align: center;
 }
 
+.invoer.lang { width: 10.6em; max-width: 100%; }
 .invoer[aria-invalid] { border-color: var(--oranje); background: var(--oranje-licht); }
 
 .keuzes {
@@ -237,6 +246,7 @@ main { padding-bottom: 4rem; }
 }
 
 .keuzes.breed { grid-template-columns: 1fr; gap: 0.6rem; max-width: none; }
+.keuzes.vier { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
 
 .woord {
   display: inline-flex;
@@ -273,7 +283,8 @@ main { padding-bottom: 4rem; }
 
 .zinvak > * { grid-area: 1 / 1; align-content: flex-start; }
 .ruimte { visibility: hidden; }
-.punt { margin-left: -0.35rem; font-size: 1.4rem; font-weight: 700; }
+.slot { display: inline-flex; align-items: center; }
+.punt { margin-left: 0.25rem; font-size: 1.4rem; font-weight: 700; }
 
 .feedback { border: 2px solid transparent; border-radius: 14px; }
 .vraag > .knoppen { scroll-margin-bottom: 1rem; }
@@ -325,6 +336,7 @@ details[open] summary::before { content: "\2212"; content: "\2212" / ""; }
   h2 { font-size: 1.35rem; }
   .zin { font-size: 1.75rem; }
   .keuzes.breed { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.75rem; }
+  .lessen { grid-template-columns: 1fr 1fr; }
   .voorbeelden li { grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: baseline; }
   .engels { font-size: 1.3rem; }
 }

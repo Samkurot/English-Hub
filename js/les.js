@@ -35,15 +35,21 @@ function bijElkaar(tekst) {
   return tekst.replace(/^(\S+) (\S+)$/, '$1\u00a0$2');
 }
 
-// Maakt van *woord* een vet Engels woord.
+// Maakt van *woord* een vet Engels woord. Een los ' blijft bij het woord ervoor staan.
 function opmaak(tekst) {
-  return tekst.split('*').map((deel, i) => (i % 2 ? maak('b', { lang: 'en' }, bijElkaar(deel)) : deel));
+  return tekst.replace(/ '(?=\s|$)/g, "\u00a0'").split('*').map((deel, i) => (i % 2 ? maak('b', { lang: 'en' }, bijElkaar(deel)) : deel));
 }
 
 // Maakt een Engelse zin. Op de plek van ___ komt het element dat je meegeeft.
 function zinMetPlek(zin, element) {
   const [voor, na] = zin.split('___');
-  return maak('p', { class: 'zin', lang: 'en' }, voor, element, na);
+  return maak('p', { class: 'zin', lang: 'en' }, ...opmaak(voor), element, ...opmaak(na));
+}
+
+// Het goede antwoord zoals het in de zin komt. Aan het begin van een zin met een hoofdletter.
+function ingevuld(vraag) {
+  const vooraan = /(^|[.!?] )___/.test(vraag.zin);
+  return maak('b', { class: 'ingevuld' }, bijElkaar(vooraan ? hoofdletter(vraag.antwoord) : vraag.antwoord));
 }
 
 // Schuift de pagina tot het element te zien is. Is het al te zien, dan gebeurt er niets.
@@ -73,7 +79,7 @@ function maakUitleg() {
 
 function toonUitleg() {
   inhoud.replaceChildren(
-    maak('h1', { tabindex: '-1', lang: 'en' }, les.titel),
+    maak('h1', { tabindex: '-1' }, ...opmaak(les.titel)),
     maak('p', {}, ...opmaak(les.doel)),
     ...maakUitleg(),
     maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: '#oefening-1' }, 'Begin met oefening 1')));
@@ -85,11 +91,12 @@ function toonUitleg() {
 //   werkplek      wat de leerling ziet en kan doen
 //   toonAntwoord  zet het goede antwoord in beeld
 // Met goed(), fout(tekst) en tip(tekst) laat de vraag weten wat de leerling deed.
-// Bij goed(tekst) komt er een extra regel bij de feedback.
+// Met goed([regels]) kies je zelf welke uitleg erbij komt. Anders is dat vraag.waarom.
 
 function maakKiezen(vraag, oefening, { goed, fout }) {
   const plek = maak('span', { class: 'plek' }, maak('span', { class: 'verborgen', lang: 'nl' }, 'lege plek'));
-  const keuzes = oefening.opties.map((woord) => {
+  const opties = vraag.opties ?? oefening.opties;
+  const keuzes = opties.map((woord) => {
     const knop = maakKnop(woord, 'woord', () => {
       if (knop.hasAttribute('aria-disabled')) return;
       if (woord === vraag.antwoord) return goed();
@@ -101,13 +108,15 @@ function maakKiezen(vraag, oefening, { goed, fout }) {
     return knop;
   });
 
-  // Keuzes van meer woorden staan op een telefoon onder elkaar.
-  const stijl = oefening.opties.some((keuze) => keuze.includes(' ')) ? 'keuzes breed' : 'keuzes';
+  // Lange keuzes staan op een telefoon onder elkaar. Vier keuzes staan twee aan twee.
+  let stijl = 'keuzes';
+  if (opties.length === 4) stijl += ' vier';
+  else if (opties.some((keuze) => keuze.length > 4)) stijl += ' breed';
 
   return {
     werkplek: maak('div', {}, zinMetPlek(vraag.zin, plek), maak('div', { class: stijl }, ...keuzes)),
     toonAntwoord() {
-      plek.replaceWith(maak('b', { class: 'ingevuld' }, bijElkaar(vraag.antwoord)));
+      plek.replaceWith(ingevuld(vraag));
       for (const knop of keuzes) {
         knop.setAttribute('aria-disabled', 'true');
         if (knop.textContent === vraag.antwoord) knop.classList.add('is-goed');
@@ -118,27 +127,34 @@ function maakKiezen(vraag, oefening, { goed, fout }) {
 
 function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
   const { woorden } = vraag;
+  const zonderPunt = (zin) => zin.toLowerCase().replace(/[.!?]$/, '');
   let gekozen = [];   // de nummers van de gekozen woorden, op volgorde
+  let gemaakteZin = vraag.antwoord;
 
   const zin = maak('div', { class: 'woorden', role: 'group', 'aria-label': 'Jouw zin', lang: 'en' });
   const bank = maak('div', { class: 'woorden bank', role: 'group', 'aria-label': 'Losse woorden', lang: 'en' });
   const controleer = maakKnop('Controleer', 'knop', kijkNa);
   const opnieuw = maakKnop('Opnieuw', 'knop rustig', () => { gekozen = []; teken(); });
 
+  // Het laatste woord en het eindteken horen bij elkaar. Zo komt een punt nooit alleen op een regel.
+  const metEindteken = (blokjes) => [...blokjes.slice(0, -1),
+    maak('span', { class: 'slot' }, blokjes.at(-1), maak('span', { class: 'punt' }, vraag.antwoord.slice(-1)))];
+
   // Onzichtbare woorden houden de ruimte vrij. Zo verspringt er niets tijdens het kiezen.
-  const ruimte = maak('div', { class: 'woorden ruimte', 'aria-hidden': 'true' },
-    ...woorden.map((woord) => maak('span', { class: 'woord' }, hoofdletter(woord))));
+  const volgordes = [vraag.antwoord, ...(vraag.ookGoed ?? [])].map((goedeZin) => goedeZin.slice(0, -1).split(' '));
+  const ruimte = [woorden, ...volgordes].map((rij) => maak('div', { class: 'woorden ruimte', 'aria-hidden': 'true' },
+    ...metEindteken(rij.map((woord) => maak('span', { class: 'woord' }, hoofdletter(woord))))));
 
   function teken() {
-    zin.replaceChildren(...gekozen.map((nummer, plaats) => {
+    const blokjes = gekozen.map((nummer, plaats) => {
       const woord = plaats === 0 ? hoofdletter(woorden[nummer]) : woorden[nummer];
       return maakKnop(woord, 'woord', () => {
         gekozen = gekozen.filter((n) => n !== nummer);
         teken();
         bank.children[nummer].focus();
       });
-    }));
-    if (gekozen.length === woorden.length) zin.append(maak('span', { class: 'punt' }, '.'));
+    });
+    zin.replaceChildren(...(gekozen.length === woorden.length ? metEindteken(blokjes) : blokjes));
     if (gekozen.length === 0) zin.append(maak('span', { class: 'klein', lang: 'nl' }, 'Kies het eerste woord.'));
 
     bank.replaceChildren(...woorden.map((woord, nummer) => {
@@ -154,50 +170,68 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
   function kijkNa() {
     if (gekozen.length < woorden.length) return tip('Gebruik eerst alle woorden.');
     const gemaakt = gekozen.map((nummer) => woorden[nummer].toLowerCase());
-    if (gemaakt.join(' ') === vraag.antwoord.toLowerCase().replace(/[.!?]$/, '')) return goed();
+    if (gemaakt.join(' ') === zonderPunt(vraag.antwoord)) return goed();
+    const andereVolgorde = vraag.ookGoed?.find((zin) => zonderPunt(zin) === gemaakt.join(' '));
+    if (andereVolgorde) {
+      gemaakteZin = andereVolgorde;
+      return goed([`Deze volgorde kan ook: *${vraag.antwoord}*`]);
+    }
     const { begintMet, anders } = oefening.fout;
     fout(begintMet?.woorden.includes(gemaakt[0]) ? begintMet.tekst : anders);
   }
 
   const doen = maak('div', {},
-    maak('div', { class: 'zinvak' }, ruimte, zin),
+    maak('div', { class: 'zinvak' }, ...ruimte, zin),
     maak('p', { class: 'klein' }, 'Foutje? Klik op het woord in je zin. Dan gaat het terug.'),
     bank,
     maak('div', { class: 'knoppen' }, controleer, opnieuw));
   teken();
 
   return {
-    werkplek: maak('div', {}, maak('p', { class: 'opgave' }, 'In het Nederlands: ', maak('b', {}, vraag.vertaling)), doen),
+    werkplek: maak('div', {}, doen),
     toonAntwoord() {
-      doen.replaceWith(maak('p', { class: 'zin', lang: 'en' }, maak('b', { class: 'ingevuld' }, vraag.antwoord)));
+      doen.replaceWith(maak('p', { class: 'zin', lang: 'en' }, maak('b', { class: 'ingevuld' }, gemaakteZin)));
     },
   };
 }
 
 function maakTypen(vraag, oefening, { goed, fout, tip }) {
+  // Het vak is bij elke vraag even breed. Zo verklapt het niet hoe lang het antwoord is.
+  const lang = oefening.vragen.some((v) => v.antwoord.length > 8);
   const invoer = maak('input', {
-    class: 'invoer', type: 'text', lang: 'en', 'aria-label': 'Typ wat er ontbreekt',
+    class: lang ? 'invoer lang' : 'invoer', type: 'text', lang: 'en', 'aria-label': 'Typ wat er ontbreekt',
     autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false',
   });
   const formulier = maak('form', {},
     zinMetPlek(vraag.zin, invoer),
     maak('div', { class: 'knoppen' }, maak('button', { type: 'submit', class: 'knop' }, 'Controleer')));
 
+  // Hoofdletters, extra spaties en een punt achter het antwoord tellen niet als fout.
+  // Telefoons maken van ' vaak een krul (\u2019). Dat is ook goed.
+  const netjes = (tekst) => tekst.toLowerCase().replace(/[\u2018\u2019`\u00b4]/g, "'").replace(/\s+/g, ' ')
+    .trim().replace(/[\s.,!?]+$/, '');
+  const zonderTeken = (tekst) => tekst.replaceAll("'", '');
+  const antwoord = netjes(vraag.antwoord);
   const ookGoed = new Map(Object.entries(vraag.ookGoed ?? {}));
   const bijFout = new Map(Object.entries({ ...oefening.fout, ...vraag.fout }));
+
+  function uitlegBij(getypt) {
+    if (bijFout.has(getypt)) return bijFout.get(getypt);
+    if (zonderTeken(getypt) === zonderTeken(antwoord)) {
+      return antwoord.includes("'") ? "Bijna goed. Er hoort een ' in. Kijk goed op welke plek." : "Bijna goed. Hier hoort geen ' in.";
+    }
+    return oefening.fout.anders;
+  }
 
   invoer.addEventListener('input', () => invoer.removeAttribute('aria-invalid'));
   formulier.addEventListener('submit', (gebeurtenis) => {
     gebeurtenis.preventDefault();
-    // Hoofdletters, extra spaties en een punt achter het antwoord tellen niet als fout.
-    // Telefoons maken van ' vaak een krul (\u2019). Dat is ook goed.
-    const getypt = invoer.value.toLowerCase().replace(/\u2019/g, "'").replace(/\s+/g, ' ')
-      .trim().replace(/[\s.,!?]+$/, '');
-    if (getypt === vraag.antwoord) return goed();
-    if (ookGoed.has(getypt)) return goed(ookGoed.get(getypt));
+    const getypt = netjes(invoer.value);
+    if (getypt === antwoord) return goed();
+    if (ookGoed.has(getypt)) return goed([ookGoed.get(getypt), vraag.waarom]);
     if (getypt) {
       invoer.setAttribute('aria-invalid', 'true');
-      fout(bijFout.get(getypt) ?? oefening.fout.anders);
+      fout(uitlegBij(getypt));
     } else {
       tip('Typ eerst iets op de lege plek.');
     }
@@ -210,17 +244,16 @@ function maakTypen(vraag, oefening, { goed, fout, tip }) {
     werkplek: maak('div', {}, formulier),
     invoer,
     toonAntwoord() {
-      formulier.replaceWith(zinMetPlek(vraag.zin, maak('b', { class: 'ingevuld' }, bijElkaar(vraag.antwoord))));
+      formulier.replaceWith(zinMetPlek(vraag.zin, ingevuld(vraag)));
     },
   };
 }
 
-// vertalingNa:   de vertaling komt pas na het antwoord, want die kan het antwoord verklappen.
-// antwoordKnop:  na twee fouten kan de leerling het goede antwoord bekijken.
+// antwoordKnop: na twee fouten kan de leerling het goede antwoord bekijken.
 const soorten = {
-  kiezen: { maak: maakKiezen, vertalingNa: true, antwoordKnop: false },
-  ordenen: { maak: maakOrdenen, vertalingNa: false, antwoordKnop: true },
-  typen: { maak: maakTypen, vertalingNa: true, antwoordKnop: true },
+  kiezen: { maak: maakKiezen, antwoordKnop: false },
+  ordenen: { maak: maakOrdenen, antwoordKnop: true },
+  typen: { maak: maakTypen, antwoordKnop: true },
 };
 
 
@@ -244,6 +277,13 @@ function toonVraag(nr, vraagvak) {
   const vraag = oefening.vragen[vraagNummers[nr]];
   let fouten = 0;
 
+  // De vertaling staat er vooraf als de leerling die nodig heeft. Anders komt hij pas na
+  // het antwoord, want de vertaling kan het antwoord verklappen.
+  const vertalingVooraf = oefening.vertalingVooraf ?? oefening.type === 'ordenen';
+  const opgave = [];
+  if (vertalingVooraf) opgave.push(maak('p', { class: 'opgave' }, 'In het Nederlands: ', maak('b', {}, vraag.vertaling)));
+  if (vraag.woord) opgave.push(maak('p', { class: 'opgave' }, `${oefening.woordUitleg ?? 'Gebruik dit woord'}: `, maak('b', { lang: 'en' }, vraag.woord)));
+
   const teller = maak('h2', { class: 'teller', tabindex: '-1' }, `Vraag ${vraagNummers[nr] + 1} van ${aantal}`);
   const vulling = maak('span');
   const balk = maak('div', { class: 'voortgang', 'aria-hidden': 'true' }, vulling);
@@ -262,7 +302,7 @@ function toonVraag(nr, vraagvak) {
   }
 
   const deel = soort.maak(vraag, oefening, {
-    goed: (extra) => rondAf('Goed!', '\u2713', extra),
+    goed: (regels) => rondAf('Goed!', '\u2713', regels),
     tip: (tekst) => geefFeedback('tip', '', tekst),
     fout(tekst) {
       fouten += 1;
@@ -273,7 +313,7 @@ function toonVraag(nr, vraagvak) {
     },
   });
 
-  function rondAf(kop, teken, extra) {
+  function rondAf(kop, teken, regels = [vraag.waarom]) {
     deel.toonAntwoord();
     vulBalk(vraagNummers[nr] + 1);
 
@@ -295,13 +335,12 @@ function toonVraag(nr, vraagvak) {
     // Wie Enter lang ingedrukt houdt, slaat de uitleg niet per ongeluk over.
     volgende.addEventListener('keydown', (toets) => { if (toets.repeat) toets.preventDefault(); });
 
-    const regels = extra ? [extra, vraag.waarom] : [vraag.waarom];
-    if (soort.vertalingNa) regels.push(`In het Nederlands: ${vraag.vertaling}`);
-    geefFeedback('is-goed', teken, kop, regels, volgende);
+    const vertaling = vertalingVooraf ? [] : [`In het Nederlands: ${vraag.vertaling}`];
+    geefFeedback('is-goed', teken, kop, [...regels, ...vertaling], volgende);
     volgende.focus({ preventScroll: true });
   }
 
-  vraagvak.replaceChildren(teller, balk, deel.werkplek, feedback, knoppen);
+  vraagvak.replaceChildren(teller, balk, ...opgave, deel.werkplek, feedback, knoppen);
   return deel.invoer && !aanraakscherm.matches ? deel.invoer : teller;
 }
 
@@ -366,7 +405,7 @@ async function start() {
     return toonMelding('De les kan niet worden geladen', 'Controleer je internet en probeer het nog een keer.');
   }
 
-  document.title = `${les.titel} - English Hub`;
+  document.title = `${les.titel.replaceAll('*', '')} - English Hub`;
   vraagNummers = les.oefeningen.map(() => 0);
   toonScherm();
   window.addEventListener('hashchange', () => {
