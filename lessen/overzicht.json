@@ -294,26 +294,49 @@
     "map": "b1",
     "groepen": [
       {
-        "id": "ooit",
-        "kop": "Present perfect",
-        "nl": "Voltooid tegenwoordige tijd",
+        "id": "nu",
+        "kop": "Present tenses",
+        "nl": "Tegenwoordige tijd",
         "lessen": [
-          { "id": "present-perfect-continuous", "titel": "Present perfect continuous", "nl": "Voltooid tegenwoordige tijd met ing: al een tijd bezig", "voorbeeld": "I have been waiting for an hour" },
-          { "id": "perfect-simple-or-continuous", "titel": "Present perfect simple or continuous", "nl": "Voltooid tegenwoordige tijd: klaar, of al een tijd bezig", "voorbeeld": "I have read it, I have been reading" },
-          { "id": "so-far-recently", "titel": "Present perfect: so far, recently", "nl": "Voltooid tegenwoordige tijd: tot nu toe, de laatste tijd", "voorbeeld": "I have read three books so far" }
+          { "id": "present-simple-b1", "titel": "Present simple", "nl": "Tegenwoordige tijd: feiten en gewoontes", "voorbeeld": "She works at night", "basis": true },
+          { "id": "present-continuous-b1", "titel": "Present continuous", "nl": "Tegenwoordige tijd met ing: iets is nu bezig", "voorbeeld": "She is working right now", "basis": true },
+          { "id": "simple-or-continuous-b1", "titel": "Present simple or continuous", "nl": "Tegenwoordige tijd: een gewoonte, of nu bezig?", "voorbeeld": "I work every day, I am working now", "basis": true }
         ]
       },
       {
         "id": "vroeger",
-        "kop": "Past tenses",
-        "nl": "Verleden tijd en voltooid verleden tijd",
+        "kop": "Past simple and past continuous",
+        "nl": "Verleden tijd",
         "lessen": [
+          { "id": "past-simple-b1", "titel": "Past simple", "nl": "Verleden tijd: het is gebeurd en voorbij", "voorbeeld": "I missed the train yesterday", "basis": true },
           { "id": "irregular-verbs-3", "titel": "Irregular verbs: three forms", "nl": "Onregelmatige werkwoorden: drie vormen", "voorbeeld": "choose, chose, chosen" },
+          { "id": "past-continuous-b1", "titel": "Past continuous", "nl": "Verleden tijd met ing: iets was toen bezig", "voorbeeld": "I was cooking at six", "basis": true },
+          { "id": "past-simple-or-continuous-b1", "titel": "Past simple or continuous", "nl": "Verleden tijd: iets was bezig, toen gebeurde er iets", "voorbeeld": "I was cooking when you called", "basis": true },
+          { "id": "used-to-would", "titel": "Past habits: used to, would", "nl": "Verleden tijd: wat je vroeger altijd deed", "voorbeeld": "Every summer we would go camping" }
+        ]
+      },
+      {
+        "id": "ooit",
+        "kop": "Present perfect",
+        "nl": "Voltooid tegenwoordige tijd",
+        "lessen": [
+          { "id": "present-perfect-b1", "titel": "Present perfect simple", "nl": "Voltooid tegenwoordige tijd: iets is gebeurd", "voorbeeld": "I have lost my keys", "basis": true },
+          { "id": "just-already-yet-b1", "titel": "Present perfect: ever, never, just, already, yet", "nl": "Ooit, nog nooit, net, al en nog niet", "voorbeeld": "I have already seen it", "basis": true },
+          { "id": "for-since-b1", "titel": "Present perfect: for, since", "nl": "Zeggen hoelang iets al zo is", "voorbeeld": "for ten years, since 2020", "basis": true },
+          { "id": "perfect-or-past-b1", "titel": "Present perfect or past simple", "nl": "Voltooid tegenwoordige tijd of verleden tijd", "voorbeeld": "I have lost it, I lost it yesterday", "basis": true },
+          { "id": "so-far-recently", "titel": "Present perfect: so far, recently", "nl": "Voltooid tegenwoordige tijd: tot nu toe, de laatste tijd", "voorbeeld": "I have read three books so far" },
+          { "id": "present-perfect-continuous", "titel": "Present perfect continuous", "nl": "Voltooid tegenwoordige tijd met ing: al een tijd bezig", "voorbeeld": "I have been waiting for an hour" },
+          { "id": "perfect-simple-or-continuous", "titel": "Present perfect simple or continuous", "nl": "Voltooid tegenwoordige tijd: klaar, of al een tijd bezig", "voorbeeld": "I have read it, I have been reading" }
+        ]
+      },
+      {
+        "id": "daarvoor",
+        "kop": "Past perfect",
+        "nl": "Voltooid verleden tijd",
+        "lessen": [
           { "id": "past-perfect", "titel": "Past perfect", "nl": "Voltooid verleden tijd: het was al gebeurd", "voorbeeld": "The train had left" },
           { "id": "past-perfect-or-past", "titel": "Past perfect or past simple", "nl": "Verleden tijd: wat gebeurde er eerst?", "voorbeeld": "When I arrived, she had left" },
-          { "id": "past-tenses", "titel": "Narrative tenses", "nl": "Verleden tijden in een verhaal", "voorbeeld": "It was raining, so I took the bus" },
-          { "id": "used-to-would", "titel": "Past habits: used to, would", "nl": "Verleden tijd: wat je vroeger altijd deed", "voorbeeld": "Every summer we would go camping" },
-          { "id": "was-going-to", "titel": "Future in the past: was going to", "nl": "Verleden tijd: iemand was het van plan", "voorbeeld": "I was going to call you" }
+          { "id": "past-tenses", "titel": "Narrative tenses", "nl": "Verleden tijden in een verhaal", "voorbeeld": "It was raining, so I took the bus" }
         ]
       },
       {
@@ -321,9 +344,13 @@
         "kop": "Future",
         "nl": "Toekomende tijd",
         "lessen": [
+          { "id": "will-b1", "titel": "Future: will", "nl": "Toekomende tijd: voorspellen, beloven en nu besluiten", "voorbeeld": "I'll help you", "basis": true },
+          { "id": "going-to-b1", "titel": "Future: going to", "nl": "Toekomende tijd: een plan, of je ziet het aankomen", "voorbeeld": "I am going to move", "basis": true },
+          { "id": "will-or-going-to-b1", "titel": "Future: will, going to or present continuous", "nl": "Toekomende tijd: welke vorm kies je?", "voorbeeld": "I'll help, I'm going to help, I'm helping", "basis": true },
           { "id": "present-simple-future", "titel": "Future: present simple", "nl": "Toekomende tijd: vaste tijden en roosters", "voorbeeld": "The train leaves at six" },
+          { "id": "as-soon-as-until", "titel": "Time clauses: as soon as, until, while", "nl": "Zinnen met zodra, totdat en terwijl", "voorbeeld": "Call me as soon as you get home" },
           { "id": "future-continuous", "titel": "Future continuous", "nl": "Toekomende tijd: wat dan bezig is", "voorbeeld": "I will be sleeping at ten" },
-          { "id": "as-soon-as-until", "titel": "Time clauses: as soon as, until, while", "nl": "Zinnen met zodra, totdat en terwijl", "voorbeeld": "Call me as soon as you get home" }
+          { "id": "was-going-to", "titel": "Future in the past: was going to", "nl": "Verleden tijd: iemand was het van plan", "voorbeeld": "I was going to call you" }
         ]
       },
       {
@@ -331,8 +358,11 @@
         "kop": "Conditionals and wishes",
         "nl": "Zinnen met als, en wensen",
         "lessen": [
+          { "id": "zero-conditional-b1", "titel": "Zero conditional", "nl": "Zinnen met if: het is altijd zo", "voorbeeld": "If you heat ice, it melts", "basis": true },
+          { "id": "first-conditional-b1", "titel": "First conditional", "nl": "Zinnen met if: het kan echt gebeuren", "voorbeeld": "If it rains, we will stay home", "basis": true },
           { "id": "second-conditional", "titel": "Second conditional", "nl": "Zinnen met if: als ik een boot had", "voorbeeld": "If I had a boat, I would sail to Spain" },
           { "id": "first-or-second-conditional", "titel": "First or second conditional", "nl": "Zinnen met if: kan het echt, of is het een droom?", "voorbeeld": "If it rains, if it rained" },
+          { "id": "third-conditional", "titel": "Third conditional", "nl": "Zinnen met if: het is te laat, het liep anders", "voorbeeld": "If I had known, I would have called you" },
           { "id": "unless-in-case", "titel": "Conditionals: unless, as long as, in case", "nl": "Zinnen met tenzij, zolang en voor het geval dat", "voorbeeld": "We'll go unless it rains" },
           { "id": "wish", "titel": "Wishes: I wish, if only", "nl": "Wensen: ik wou dat", "voorbeeld": "I wish I had more time" }
         ]
@@ -343,9 +373,12 @@
         "nl": "Hulpwerkwoorden",
         "lessen": [
           { "id": "able-to", "titel": "Modal verbs: could, was able to", "nl": "Hulpwerkwoorden: kon, het lukte", "voorbeeld": "We were able to find it" },
+          { "id": "must-have-to-b1", "titel": "Modal verbs: must, have to, mustn't, don't have to", "nl": "Hulpwerkwoorden: moeten, niet mogen en niet hoeven", "voorbeeld": "You mustn't tell him, you don't have to wait", "basis": true },
+          { "id": "should-b1", "titel": "Modal verbs: should", "nl": "Hulpwerkwoorden: raad geven", "voorbeeld": "You should ask for help", "basis": true },
+          { "id": "had-better-ought-to", "titel": "Modal verbs: had better, ought to", "nl": "Hulpwerkwoorden: je kunt beter, je hoort te", "voorbeeld": "You'd better hurry" },
+          { "id": "may-might-b1", "titel": "Modal verbs: may, might, could", "nl": "Hulpwerkwoorden: misschien gebeurt het", "voorbeeld": "It might be true", "basis": true },
           { "id": "must-be-cant-be", "titel": "Modals of deduction: must, might, can't", "nl": "Hulpwerkwoorden: het moet wel, het kan niet", "voorbeeld": "She must be tired" },
           { "id": "allowed-to", "titel": "Be allowed to, be supposed to", "nl": "Zeggen wat mag en wat eigenlijk moet", "voorbeeld": "We aren't allowed to eat here" },
-          { "id": "had-better-ought-to", "titel": "Modal verbs: had better, ought to", "nl": "Hulpwerkwoorden: je kunt beter, je hoort te", "voorbeeld": "You'd better hurry" },
           { "id": "would-rather-prefer", "titel": "Preferences: would rather, prefer", "nl": "Zeggen wat je liever wilt", "voorbeeld": "I'd rather stay at home" }
         ]
       },
@@ -354,9 +387,11 @@
         "kop": "Passive",
         "nl": "Lijdende vorm",
         "lessen": [
-          { "id": "passive-modals", "titel": "Passive: modal verbs", "nl": "Lijdende vorm: het moet worden gedaan", "voorbeeld": "It must be cleaned" },
+          { "id": "passive-present-b1", "titel": "Passive: present simple", "nl": "Lijdende vorm: het wordt gedaan", "voorbeeld": "The room is cleaned every day", "basis": true },
+          { "id": "passive-past-b1", "titel": "Passive: past simple", "nl": "Lijdende vorm: het werd gedaan", "voorbeeld": "The letter was sent last week", "basis": true },
           { "id": "passive-perfect", "titel": "Passive: present perfect", "nl": "Lijdende vorm: het is al gedaan", "voorbeeld": "It has been sold" },
           { "id": "passive-continuous", "titel": "Passive: present continuous", "nl": "Lijdende vorm: er wordt nu aan gewerkt", "voorbeeld": "It is being repaired" },
+          { "id": "passive-modals", "titel": "Passive: modal verbs", "nl": "Lijdende vorm: het moet worden gedaan", "voorbeeld": "It must be cleaned" },
           { "id": "have-something-done", "titel": "Causative: have something done", "nl": "Iets laten doen door iemand anders", "voorbeeld": "I had my hair cut" }
         ]
       },
@@ -365,6 +400,7 @@
         "kop": "Reported speech",
         "nl": "Indirecte rede",
         "lessen": [
+          { "id": "say-tell-b1", "titel": "Say or tell", "nl": "Zeggen en vertellen: say of tell", "voorbeeld": "She said hello, she told me a secret", "basis": true },
           { "id": "reported-statements", "titel": "Reported speech: statements", "nl": "Indirecte rede: vertellen wat iemand zei", "voorbeeld": "She said that she was tired" },
           { "id": "reported-questions", "titel": "Reported speech: questions", "nl": "Indirecte rede: vertellen wat iemand vroeg", "voorbeeld": "He asked me where I lived" },
           { "id": "reported-orders", "titel": "Reported speech: orders and requests", "nl": "Indirecte rede: wat iemand moest doen", "voorbeeld": "She told me to wait" },
@@ -372,10 +408,22 @@
         ]
       },
       {
+        "id": "vragen",
+        "kop": "Questions",
+        "nl": "Vragen",
+        "lessen": [
+          { "id": "questions-b1", "titel": "Question forms", "nl": "Vragen maken in alle tijden", "voorbeeld": "Where do you live? What have you done?", "basis": true },
+          { "id": "tag-questions-b1", "titel": "Tag questions", "nl": "Vraagjes achteraan: hè? toch?", "voorbeeld": "You've met her, haven't you?", "basis": true },
+          { "id": "who-for", "titel": "Questions ending in a preposition", "nl": "Vragen met een voorzetsel achteraan", "voorbeeld": "Who are you waiting for?" },
+          { "id": "indirect-questions", "titel": "Indirect questions", "nl": "Een vraag netjes inpakken", "voorbeeld": "Could you tell me where the station is?" }
+        ]
+      },
+      {
         "id": "die",
         "kop": "Relative clauses",
         "nl": "Bijvoeglijke bijzinnen",
         "lessen": [
+          { "id": "who-which-that-b1", "titel": "Relative clauses: who, which, that", "nl": "Bijvoeglijke bijzinnen: iemand die, iets dat", "voorbeeld": "the woman who lives next door", "basis": true },
           { "id": "whose-when", "titel": "Relative clauses: whose, where, when", "nl": "Bijvoeglijke bijzinnen: van wie, waar, waarop", "voorbeeld": "the boy whose bike is red" },
           { "id": "relative-without-who", "titel": "Relative clauses: leaving out who, that", "nl": "Bijvoeglijke bijzinnen: wanneer mag who weg?", "voorbeeld": "the film we saw" },
           { "id": "non-defining", "titel": "Non-defining relative clauses", "nl": "Bijvoeglijke bijzinnen met extra informatie", "voorbeeld": "My uncle, who lives in Rome, is a cook" }
@@ -387,13 +435,45 @@
         "nl": "Combinaties met werkwoorden",
         "lessen": [
           { "id": "gerund-or-infinitive", "titel": "Gerund or infinitive", "nl": "Een werkwoord met ing of met to", "voorbeeld": "I enjoy reading, I want to read" },
-          { "id": "stop-remember-try", "titel": "Gerund or infinitive: change of meaning", "nl": "Met ing of met to: een andere betekenis", "voorbeeld": "stop to eat, stop eating" },
           { "id": "gerund-as-subject", "titel": "Gerund as subject", "nl": "Zinnen die met een ing-woord beginnen", "voorbeeld": "Swimming is fun" },
           { "id": "easy-to", "titel": "Infinitive after adjectives", "nl": "Werkwoord met to: makkelijk om te leren", "voorbeeld": "It is easy to learn" },
-          { "id": "make-let", "titel": "Make, let and help", "nl": "Iemand iets laten doen", "voorbeeld": "My parents let me stay up late" },
           { "id": "what-to-do", "titel": "Question word + infinitive", "nl": "Weten wat je moet doen", "voorbeeld": "I don't know what to do" },
+          { "id": "stop-remember-try", "titel": "Gerund or infinitive: change of meaning", "nl": "Met ing of met to: een andere betekenis", "voorbeeld": "stop to eat, stop eating" },
+          { "id": "make-let", "titel": "Make, let and help", "nl": "Iemand iets laten doen", "voorbeeld": "My parents let me stay up late" },
           { "id": "give-it-to-me", "titel": "Verbs with two objects", "nl": "Iemand iets geven: twee manieren", "voorbeeld": "Give me the book, give it to me" },
           { "id": "phrasal-verbs-2", "titel": "More phrasal verbs", "nl": "Meer werkwoorden van twee of drie woorden", "voorbeeld": "give up, run out of, look forward to" }
+        ]
+      },
+      {
+        "id": "vergelijken",
+        "kop": "Comparison, adjectives and adverbs",
+        "nl": "Vergelijken en bijwoorden",
+        "lessen": [
+          { "id": "comparatives-b1", "titel": "Comparatives and superlatives", "nl": "Trappen van vergelijking: groter, de grootste", "voorbeeld": "better than, the most interesting", "basis": true },
+          { "id": "as-as-b1", "titel": "Comparison: as … as", "nl": "Vergelijken: net zo groot als, niet zo groot als", "voorbeeld": "not as easy as I thought", "basis": true },
+          { "id": "the-more-the-better", "titel": "Double comparatives", "nl": "Vergelijken: steeds groter, hoe meer hoe beter", "voorbeeld": "bigger and bigger, the more the better" },
+          { "id": "adverbs-b1", "titel": "Adjectives and adverbs", "nl": "Bijvoeglijke naamwoorden en bijwoorden", "voorbeeld": "a careful driver, she drives carefully", "basis": true },
+          { "id": "strong-adjectives", "titel": "Gradable and strong adjectives", "nl": "Gewone en sterke bijvoeglijke naamwoorden", "voorbeeld": "very cold, absolutely freezing" },
+          { "id": "still-any-more", "titel": "Adverbs: still, yet, any more", "nl": "Bijwoorden: nog steeds, nog niet, niet meer", "voorbeeld": "I still live here" },
+          { "id": "only-even-also", "titel": "Adverbs: only, even, also", "nl": "Bijwoorden: alleen, zelfs, ook", "voorbeeld": "I also like tea" },
+          { "id": "actually-fortunately", "titel": "Comment adverbs", "nl": "Bijwoorden die zeggen wat je ervan vindt", "voorbeeld": "actually, luckily, unfortunately" }
+        ]
+      },
+      {
+        "id": "mensen",
+        "kop": "Nouns, articles, pronouns and quantifiers",
+        "nl": "Naamwoorden, lidwoorden en hoeveelheden",
+        "lessen": [
+          { "id": "articles-b1", "titel": "Articles: a, an, the or no article", "nl": "Lidwoorden: een, de, of niets", "voorbeeld": "I play the piano, I like music", "basis": true },
+          { "id": "articles-places", "titel": "Articles with geographical names", "nl": "Lidwoorden bij landen, bergen en rivieren", "voorbeeld": "the Alps, Lake Garda, the Thames" },
+          { "id": "quantifiers-b1", "titel": "Quantifiers: much, many, a few, a little", "nl": "Hoeveelheden: veel, weinig, een paar, een beetje", "voorbeeld": "a few questions, too much noise", "basis": true },
+          { "id": "uncountable-nouns", "titel": "Uncountable nouns", "nl": "Woorden die je niet kunt tellen", "voorbeeld": "some advice, a piece of news" },
+          { "id": "most-of-none-of", "titel": "Quantifiers: most of, none of", "nl": "Hoeveelheden: de meeste, geen van", "voorbeeld": "most of my friends, none of us" },
+          { "id": "another-other", "titel": "Another, other, others", "nl": "Nog een, een andere, de andere", "voorbeeld": "another cup, the others" },
+          { "id": "each-other", "titel": "Reciprocal pronouns: each other", "nl": "Wederkerige voornaamwoorden: elkaar", "voorbeeld": "They help each other" },
+          { "id": "friend-of-mine", "titel": "Possessives: a friend of mine, my own", "nl": "Bezit: een vriend van mij, mijn eigen", "voorbeeld": "a friend of mine, my own room" },
+          { "id": "compound-nouns", "titel": "Compound nouns", "nl": "Samengestelde zelfstandige naamwoorden", "voorbeeld": "a bus stop, a toothbrush" },
+          { "id": "two-hour-film", "titel": "Compound adjectives", "nl": "Samengestelde bijvoeglijke naamwoorden", "voorbeeld": "a two-hour film" }
         ]
       },
       {
@@ -401,6 +481,7 @@
         "kop": "Prepositions",
         "nl": "Voorzetsels",
         "lessen": [
+          { "id": "prepositions-b1", "titel": "Prepositions: at, on, in", "nl": "Voorzetsels van tijd en plaats", "voorbeeld": "at six, on Monday, in July", "basis": true },
           { "id": "during-until-by", "titel": "Prepositions of time: during, until, by", "nl": "Voorzetsels van tijd: tijdens, tot, uiterlijk", "voorbeeld": "during the film, by Friday" },
           { "id": "depend-on", "titel": "Dependent prepositions: verbs and nouns", "nl": "Vaste voorzetsels: afhangen van, de reden voor", "voorbeeld": "It depends on the weather" },
           { "id": "by-without-instead", "titel": "Prepositions: by, without, instead of", "nl": "Voorzetsels: door te oefenen, zonder, in plaats van", "voorbeeld": "by practising, without looking" }
@@ -411,49 +492,14 @@
         "kop": "Linking words",
         "nl": "Verbindingswoorden",
         "lessen": [
-          { "id": "although-however", "titel": "Contrast: although, however, despite", "nl": "Tegenstelling: hoewel, toch, ondanks", "voorbeeld": "Although it was late, we went out" },
+          { "id": "conjunctions-b1", "titel": "Conjunctions: and, but, so, because, or", "nl": "Voegwoorden: en, maar, dus, omdat, of", "voorbeeld": "I was tired, so I went home", "basis": true },
           { "id": "because-of", "titel": "Cause and result: because of, therefore", "nl": "Oorzaak en gevolg: door, daarom", "voorbeeld": "We stayed in because of the rain" },
+          { "id": "although-however", "titel": "Contrast: although, however, despite", "nl": "Tegenstelling: hoewel, toch, ondanks", "voorbeeld": "Although it was late, we went out" },
           { "id": "as-since-whereas", "titel": "Linking words: as, since, whereas, even if", "nl": "Verbindingswoorden: omdat, terwijl, zelfs als", "voorbeeld": "As it was late, we went home" },
           { "id": "so-that", "titel": "Purpose: so that, in order to", "nl": "Doel: zodat, om te", "voorbeeld": "I whispered so that nobody heard me" },
           { "id": "so-such", "titel": "So and such", "nl": "Zo goed, zo een goede film", "voorbeeld": "so good, such a good film" },
           { "id": "either-neither-both", "titel": "Both, either and neither", "nl": "Allebei, een van de twee, geen van beide", "voorbeeld": "both English and French" },
           { "id": "as-like", "titel": "As and like", "nl": "Als en zoals", "voorbeeld": "He works as a cook, he runs like the wind" }
-        ]
-      },
-      {
-        "id": "mensen",
-        "kop": "Nouns, articles, pronouns and quantifiers",
-        "nl": "Naamwoorden, lidwoorden en hoeveelheden",
-        "lessen": [
-          { "id": "uncountable-nouns", "titel": "Uncountable nouns", "nl": "Woorden die je niet kunt tellen", "voorbeeld": "some advice, a piece of news" },
-          { "id": "compound-nouns", "titel": "Compound nouns", "nl": "Samengestelde zelfstandige naamwoorden", "voorbeeld": "a bus stop, a toothbrush" },
-          { "id": "articles-places", "titel": "Articles with geographical names", "nl": "Lidwoorden bij landen, bergen en rivieren", "voorbeeld": "the Alps, Lake Garda, the Thames" },
-          { "id": "each-other", "titel": "Reciprocal pronouns: each other", "nl": "Wederkerige voornaamwoorden: elkaar", "voorbeeld": "They help each other" },
-          { "id": "another-other", "titel": "Another, other, others", "nl": "Nog een, een andere, de andere", "voorbeeld": "another cup, the others" },
-          { "id": "most-of-none-of", "titel": "Quantifiers: most of, none of", "nl": "Hoeveelheden: de meeste, geen van", "voorbeeld": "most of my friends, none of us" },
-          { "id": "friend-of-mine", "titel": "Possessives: a friend of mine, my own", "nl": "Bezit: een vriend van mij, mijn eigen", "voorbeeld": "a friend of mine, my own room" },
-          { "id": "two-hour-film", "titel": "Compound adjectives", "nl": "Samengestelde bijvoeglijke naamwoorden", "voorbeeld": "a two-hour film" }
-        ]
-      },
-      {
-        "id": "vergelijken",
-        "kop": "Comparison, adjectives and adverbs",
-        "nl": "Vergelijken en bijwoorden",
-        "lessen": [
-          { "id": "the-more-the-better", "titel": "Double comparatives", "nl": "Vergelijken: steeds groter, hoe meer hoe beter", "voorbeeld": "bigger and bigger, the more the better" },
-          { "id": "strong-adjectives", "titel": "Gradable and strong adjectives", "nl": "Gewone en sterke bijvoeglijke naamwoorden", "voorbeeld": "very cold, absolutely freezing" },
-          { "id": "actually-fortunately", "titel": "Comment adverbs", "nl": "Bijwoorden die zeggen wat je ervan vindt", "voorbeeld": "actually, luckily, unfortunately" },
-          { "id": "still-any-more", "titel": "Adverbs: still, yet, any more", "nl": "Bijwoorden: nog steeds, nog niet, niet meer", "voorbeeld": "I still live here" },
-          { "id": "only-even-also", "titel": "Adverbs: only, even, also", "nl": "Bijwoorden: alleen, zelfs, ook", "voorbeeld": "I also like tea" }
-        ]
-      },
-      {
-        "id": "vragen",
-        "kop": "Questions",
-        "nl": "Vragen",
-        "lessen": [
-          { "id": "indirect-questions", "titel": "Indirect questions", "nl": "Een vraag netjes inpakken", "voorbeeld": "Could you tell me where the station is?" },
-          { "id": "who-for", "titel": "Questions ending in a preposition", "nl": "Vragen met een voorzetsel achteraan", "voorbeeld": "Who are you waiting for?" }
         ]
       }
     ]

@@ -2,683 +2,800 @@
   "id": "could",
   "niveau": "pre-a1",
   "titel": "Modal verbs: could, couldn't",
-  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand vroeger kon. Je kunt ook vriendelijk iets vragen.",
   "uitleg": [
-    {
-      "kop": "*could*: kon of konden",
+    { "kop": "*could*: kon of konden",
       "tekst": [
-        "*could* gebruik je voor vroeger. Het is bij iedereen hetzelfde."
-      ],
+        "~could~ gebruik je voor vroeger. Het is bij iedereen hetzelfde."],
+      "bouwplan": [
+        {"teken":"+","plan":"wie + ~could~ + ^hele werkwoord^","en":"He ~could~ ^swim^."}],
       "voorbeelden": [
-        { "en": "I *can* ski now.", "nl": "Ik kan nu skiën." },
-        { "en": "I *could* ski last year.", "nl": "Ik kon vorig jaar skiën." }
-      ]
-    },
-    {
-      "kop": "*couldn't*: kon niet of konden niet",
+        {"en":"I ~can~ ^ski^ now.","nl":"Ik kan nu skiën."},
+        {"en":"I ~could~ ^ski^ last year.","nl":"Ik kon vorig jaar skiën."}] },
+    { "kop": "*couldn't*: kon niet of konden niet",
       "tekst": [
-        "*couldn't* is kort voor *could not*."
-      ],
+        "~couldn't~ is kort voor *could not*."],
+      "bouwplan": [
+        {"teken":"-","plan":"wie + ~couldn't~ + ^hele werkwoord^","en":"He ~couldn't~ ^swim^."}],
       "voorbeelden": [
-        { "en": "She *couldn't* walk yesterday.", "nl": "Zij kon gisteren niet lopen." }
-      ]
-    },
-    {
-      "kop": "Dan het hele werkwoord",
+        {"en":"She ~couldn't~ ^walk^ yesterday.","nl":"Zij kon gisteren niet lopen."}] },
+    { "kop": "Dan het hele werkwoord",
       "tekst": [
-        "Achter *could* en *couldn't* komt het hele werkwoord."
-      ],
+        "Achter ~could~ en ~couldn't~ komt het hele werkwoord."],
       "voorbeelden": [
-        { "en": "We *could see* the beach.", "nl": "Wij konden het strand zien." }
-      ]
-    },
-    {
-      "kop": "Vriendelijk vragen: *Could you?*",
+        {"en":"We ~could~ ^see^ the beach.","nl":"Wij konden het strand zien."}] },
+    { "kop": "Vriendelijk vragen: *Could you?*",
       "tekst": [
-        "Met *could* vraag je ook vriendelijk om iets. Dan gaat het niet over vroeger."
-      ],
+        "Met ~could~ vraag je ook vriendelijk om iets. Dan gaat het niet over vroeger."],
+      "bouwplan": [
+        {"teken":"?","plan":"~Could~ + *you* + ^hele werkwoord^","en":"~Could~ you ^wait^, please?"}],
       "voorbeelden": [
-        { "en": "*Could* you help me, please?", "nl": "Zou je mij kunnen helpen, alsjeblieft?" }
-      ]
-    }
+        {"en":"~Could~ you ^help^ me, please?","nl":"Zou je mij kunnen helpen, alsjeblieft?"}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Lees de hele tekst. Welk woord past?",
-      "vragen": [
-        {
-          "zin": "I was tired, but I ___ sleep.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "couldn't",
-          "vertaling": "Ik was moe, maar ik kon niet slapen.",
-          "waarom": "Er staat *but*: maar. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "She ___ read when she was four.",
-          "opties": ["can", "could"],
-          "antwoord": "could",
-          "vertaling": "Zij kon lezen toen zij vier was.",
-          "waarom": "*When she was four*: dat is vroeger. Dan gebruik je *could*.",
-          "fout": {
-            "can": "*can* gaat over nu. Gaat de zin over nu?"
-          }
-        },
-        {
-          "zin": "It rained all day. We ___ play outside.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "couldn't",
-          "vertaling": "Het regende de hele dag. Wij konden niet buiten spelen.",
-          "waarom": "Het regende. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "My grandfather was very smart. He ___ speak five languages.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "could",
-          "vertaling": "Mijn opa was heel slim. Hij kon vijf talen spreken.",
-          "waarom": "Mijn opa was slim. Het lukte dus: *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "___ you open the door, please?",
-          "opties": ["could", "are", "have"],
-          "antwoord": "could",
-          "vertaling": "Zou je de deur kunnen opendoen, alsjeblieft?",
-          "waarom": "Je vraagt vriendelijk om hulp: *could*.",
-          "fout": {
-            "are": "Je vraagt vriendelijk om hulp. *are* past daar niet bij.",
-            "have": "Je vraagt vriendelijk om hulp. *have* past daar niet bij."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["We couldn't opened the door.", "We couldn't open the door.", "We couldn't opens the door."],
-          "antwoord": "We couldn't open the door.",
-          "vertaling": "Wij konden de deur niet openen.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *open*.",
-          "fout": {
-            "We couldn't opened the door.": "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *opened*.",
-            "We couldn't opens the door.": "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *opens*."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["Could you repeat that, please?", "Are you repeat that, please?", "Have you repeat that, please?"],
-          "antwoord": "Could you repeat that, please?",
-          "vertaling": "Kun je dat herhalen, alsjeblieft?",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *could*.",
-          "fout": {
-            "Are you repeat that, please?": "Je vraagt vriendelijk om hulp. *are* past daar niet bij.",
-            "Have you repeat that, please?": "Je vraagt vriendelijk om hulp. *have* past daar niet bij."
-          }
-        },
-        {
-          "opdracht": "Welke zin past hierbij?",
-          "van": "The lift was broken.",
-          "opties": ["We couldn't use it.", "We could use it."],
-          "antwoord": "We couldn't use it.",
-          "vertaling": "De lift was kapot.\nWij konden hem niet gebruiken.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *couldn't*.",
-          "fout": {
-            "We could use it.": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "It was dark. I ___ see anything.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "couldn't",
-          "vertaling": "Het was donker. Ik kon niets zien.",
-          "waarom": "Het was donker. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The music was too loud. I ___ hear you.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "couldn't",
-          "vertaling": "De muziek was te hard. Ik kon jou niet horen.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "He could ___ very fast when he was young.",
-          "opties": ["run", "ran"],
-          "antwoord": "run",
-          "vertaling": "Hij kon heel hard rennen toen hij jong was.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *run*.",
-          "fout": {
-            "ran": "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *ran*."
-          }
-        },
-        {
-          "zin": "I ___ swim now. Last year I couldn't.",
-          "opties": ["can", "could"],
-          "antwoord": "can",
-          "vertaling": "Ik kan nu zwemmen. Vorig jaar kon ik het niet.",
-          "waarom": "*Now*: dat is nu. Dan gebruik je *can*.",
-          "fout": {
-            "could": "*could* gaat over vroeger. Kijk naar het woord na *swim*."
-          }
-        },
-        {
-          "zin": "The test was easy. I ___ answer all the questions.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "could",
-          "vertaling": "De toets was makkelijk. Ik kon alle vragen beantwoorden.",
-          "waarom": "De toets was makkelijk. Het lukte dus: *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?"
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "He couldn't ___ his shoes.",
-          "foutWoord": "found",
-          "antwoord": "find",
-          "vertaling": "Hij kon zijn schoenen niet vinden.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *find*.",
-          "tip": "Het gaat over vroeger. Kijk goed naar elk werkwoord. Eén daarvan klopt niet."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "My aunt could ___ very well.",
-          "foutWoord": "sings",
-          "antwoord": "sing",
-          "vertaling": "Mijn tante kon heel goed zingen.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *sing*.",
-          "tip": "Het gaat over vroeger. Kijk goed naar elk werkwoord. Eén daarvan klopt niet."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "I was ill yesterday. I ___ come.",
-          "foutWoord": "can't",
-          "antwoord": "couldn't",
-          "vertaling": "Ik was gisteren ziek. Ik kon niet komen.",
-          "waarom": "Het gaat over gisteren. Dan gebruik je *couldn't*. *can't* gaat over nu.",
-          "tip": "Het gaat over vroeger. Kijk goed naar elk werkwoord. Eén daarvan klopt niet."
-        },
-        {
-          "zin": "We couldn't ___ the key.",
-          "opties": ["found", "find"],
-          "antwoord": "find",
-          "vertaling": "Wij konden de sleutel niet vinden.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *find*.",
-          "fout": {
-            "found": "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *found*."
-          }
-        },
-        {
-          "zin": "The box was too heavy. She ___ carry it.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "couldn't",
-          "vertaling": "De doos was te zwaar. Zij kon hem niet dragen.",
-          "waarom": "De doos was te zwaar. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "When I was two, I ___ ride a bike.",
-          "opties": ["could", "couldn't"],
-          "antwoord": "couldn't",
-          "vertaling": "Toen ik twee was, kon ik niet fietsen.",
-          "waarom": "Een kind van twee is te klein om te fietsen. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?"
-          }
-        },
-        {
-          "zin": "She could ___ her name when she was three.",
-          "opties": ["write", "wrote"],
-          "antwoord": "write",
-          "vertaling": "Zij kon haar naam schrijven toen zij drie was.",
-          "waarom": "Achter *could* en *couldn't* komt het hele werkwoord: *write*.",
-          "fout": {
-            "wrote": "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *wrote*."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een gewone zin.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["could", "couldn't"],
-          "tekst": "Je begint met *could* of *couldn't*. Zo begint een vraag. Begin met wie of wat."
-        },
-        "anders": "Begin met wie of wat. Dan komt *could* of *couldn't*. Dan het werkwoord. Dan de rest."
-      },
-      "vragen": [
-        {
-          "vertaling": "Ik kon zwemmen toen ik vijf was.",
-          "woorden": ["five", "could", "I", "I", "was", "when", "swim"],
-          "antwoord": "I could swim when I was five.",
-          "ookGoed": ["When I was five I could swim."],
-          "waarom": "Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *swim*. Dan wanneer: *when I was five*."
-        },
-        {
-          "vertaling": "Zij kon haar telefoon niet vinden.",
-          "woorden": ["phone", "she", "find", "couldn't", "her"],
-          "antwoord": "She couldn't find her phone.",
-          "waarom": "Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *find*. Dan de rest: *her phone*."
-        },
-        {
-          "vertaling": "Wij konden de zee zien.",
-          "woorden": ["could", "see", "we", "the", "sea"],
-          "antwoord": "We could see the sea.",
-          "waarom": "Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *see*. Dan de rest: *the sea*."
-        },
-        {
-          "vertaling": "Wij konden de docent niet horen.",
-          "woorden": ["the", "hear", "couldn't", "teacher", "we"],
-          "antwoord": "We couldn't hear the teacher.",
-          "waarom": "Eerst wie of wat: *we*. Dan *couldn't*. Dan het werkwoord: *hear*. Dan de rest: *the teacher*."
-        },
-        {
-          "vertaling": "Hij kon de fles niet openmaken.",
-          "woorden": ["open", "bottle", "the", "couldn't", "he"],
-          "antwoord": "He couldn't open the bottle.",
-          "waarom": "Eerst wie of wat: *he*. Dan *couldn't*. Dan het werkwoord: *open*. Dan de rest: *the bottle*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Zij konden het podium niet zien.",
-          "woorden": ["see", "they", "saw", "the", "couldn't", "stage"],
-          "over": "saw",
-          "antwoord": "They couldn't see the stage.",
-          "waarom": "Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *see*. Dan de rest: *the stage*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Ik kon de pizza ruiken.",
-          "woorden": ["smell", "can", "pizza", "I", "could", "the"],
-          "over": "can",
-          "antwoord": "I could smell the pizza.",
-          "waarom": "Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *smell*. Dan de rest: *the pizza*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Jij kon een kleur kiezen.",
-          "woorden": ["colour", "chose", "you", "could", "choose", "a"],
-          "over": "chose",
-          "antwoord": "You could choose a colour.",
-          "waarom": "Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *choose*. Dan de rest: *a colour*."
-        },
-        {
-          "vertaling": "Mijn broer kon piano spelen.",
-          "woorden": ["could", "play", "my", "the", "piano", "brother"],
-          "antwoord": "My brother could play the piano.",
-          "waarom": "Eerst wie of wat: *my brother*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *the piano*."
-        },
-        {
-          "vertaling": "Zij kon heel hard rennen.",
-          "woorden": ["fast", "she", "could", "run", "very"],
-          "antwoord": "She could run very fast.",
-          "waarom": "Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *run*. Dan de rest: *very fast*."
-        },
-        {
-          "vertaling": "Zij konden gisteren niet komen.",
-          "woorden": ["yesterday", "couldn't", "they", "come"],
-          "antwoord": "They couldn't come yesterday.",
-          "ookGoed": ["Yesterday they couldn't come."],
-          "waarom": "Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *come*. Dan wanneer: *yesterday*."
-        },
-        {
-          "vertaling": "Jij kon de muziek buiten horen.",
-          "woorden": ["the", "you", "outside", "hear", "could", "music"],
-          "antwoord": "You could hear the music outside.",
-          "ookGoed": ["Outside you could hear the music."],
-          "waarom": "Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *hear*. Dan de rest: *the music outside*."
-        },
-        {
-          "vertaling": "Ik kon hem niet verstaan.",
-          "woorden": ["him", "understand", "couldn't", "I"],
-          "antwoord": "I couldn't understand him.",
-          "waarom": "Eerst wie of wat: *I*. Dan *couldn't*. Dan het werkwoord: *understand*. Dan de rest: *him*."
-        },
-        {
-          "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*.",
-          "van": "I can't sleep.",
-          "vertaling": "Ik kon niet slapen.",
-          "woorden": ["sleep", "I", "couldn't"],
-          "antwoord": "I couldn't sleep.",
-          "waarom": "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*.",
-          "van": "He can play the guitar.",
-          "vertaling": "Hij kon gitaar spelen.",
-          "woorden": ["play", "he", "could", "guitar", "the"],
-          "antwoord": "He could play the guitar.",
-          "waarom": "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*.",
-          "van": "We can't find the station.",
-          "vertaling": "Wij konden het station niet vinden.",
-          "woorden": ["find", "station", "couldn't", "we", "the"],
-          "antwoord": "We couldn't find the station.",
-          "waarom": "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "vertaling": "Ik kon mijn bril niet vinden.",
-          "woorden": ["find", "glasses", "I", "my", "couldn't"],
-          "antwoord": "I couldn't find my glasses.",
-          "waarom": "Eerst wie of wat: *I*. Dan *couldn't*. Dan het werkwoord: *find*. Dan de rest: *my glasses*."
-        },
-        {
-          "vertaling": "De kinderen konden niet slapen.",
-          "woorden": ["children", "sleep", "couldn't", "the"],
-          "antwoord": "The children couldn't sleep.",
-          "waarom": "Eerst wie of wat: *the children*. Dan *couldn't*. Dan het werkwoord: *sleep*."
-        },
-        {
-          "vertaling": "Mijn oma kon heel goed koken.",
-          "woorden": ["well", "could", "very", "my", "grandmother", "cook"],
-          "antwoord": "My grandmother could cook very well.",
-          "waarom": "Eerst wie of wat: *my grandmother*. Dan *could*. Dan het werkwoord: *cook*. Dan de rest: *very well*."
-        },
-        {
-          "vertaling": "Hij kon lezen toen hij vijf was.",
-          "woorden": ["when", "he", "five", "could", "he", "read", "was"],
-          "antwoord": "He could read when he was five.",
-          "ookGoed": ["When he was five he could read."],
-          "waarom": "Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *read*. Dan wanneer: *when he was five*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ het goede woord",
-      "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.",
-      "fout": {
-        "not": "*not* alleen is niet genoeg. Kijk in de uitleg.",
-        "anders": "Typ *could* of *couldn't*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "My arm was broken. I ___ write.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "Mijn arm was gebroken. Ik kon niet schrijven.",
-          "waarom": "Mijn arm was gebroken. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "___ you close the window, please?",
-          "antwoord": "could",
-          "ookGoed": {
-            "can": "*can* kan hier ook. *could* klinkt vriendelijker."
-          },
-          "vertaling": "Zou je het raam kunnen dichtdoen, alsjeblieft?",
-          "waarom": "Je vraagt vriendelijk om hulp: *could*.",
-          "fout": {
-            "couldn't": "Er staat *please*. Je vraagt vriendelijk om hulp. Dan gebruik je geen *not*."
-          }
-        },
-        {
-          "zin": "The shop was open. We ___ buy milk.",
-          "antwoord": "could",
-          "vertaling": "De winkel was open. Wij konden melk kopen.",
-          "waarom": "De winkel was open. Het lukte dus: *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "My phone was broken. I ___ call you.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "Mijn telefoon was kapot. Ik kon je niet bellen.",
-          "waarom": "Met een kapotte telefoon lukt bellen niet. Dan gebruik je *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "The door was locked. He ___ go in.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "De deur was op slot. Hij kon niet naar binnen gaan.",
-          "waarom": "De deur was op slot. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "can",
-          "zin": "The window was open. The bird ___ fly out.",
-          "antwoord": "could",
-          "vertaling": "Het raam was open. De vogel kon naar buiten vliegen.",
-          "waarom": "Het raam was open. Het lukte dus. Dan gebruik je *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "can't",
-          "zin": "The snow was very deep. We ___ walk.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "De sneeuw was heel diep. Wij konden niet lopen.",
-          "waarom": "Er lag veel sneeuw. Het lukte niet. Dan gebruik je *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "could",
-          "zin": "He was only one. He ___ talk.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "Hij was pas één. Hij kon niet praten.",
-          "waarom": "Een kind van één kan nog niet praten. Dan gebruik je *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "She was very strong. She ___ lift a car.",
-          "antwoord": "could",
-          "vertaling": "Zij was heel sterk. Zij kon een auto optillen.",
-          "waarom": "Zij was heel sterk. Het lukte dus: *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "He was a good swimmer. He ___ swim for hours.",
-          "antwoord": "could",
-          "vertaling": "Hij was een goede zwemmer. Hij kon uren zwemmen.",
-          "waarom": "Bij een goede zwemmer lukt dat. Dan gebruik je *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "The water was too cold. We ___ swim.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "Het water was te koud. Wij konden niet zwemmen.",
-          "waarom": "Het water was te koud. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "The bus was full. I ___ sit down.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "De bus was vol. Ik kon niet gaan zitten.",
-          "waarom": "De bus was vol. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "___ I have some water, please?",
-          "antwoord": "could",
-          "ookGoed": {
-            "can": "*can* kan hier ook. *could* klinkt vriendelijker."
-          },
-          "vertaling": "Zou ik wat water mogen, alsjeblieft?",
-          "waarom": "Je vraagt vriendelijk om iets: *could*.",
-          "fout": {
-            "couldn't": "Er staat *please*. Je vraagt vriendelijk om iets. Dan gebruik je geen *not*."
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.",
-          "van": "She can dance.",
-          "vertaling": "Zij kon dansen.",
-          "antwoord": "She could dance.",
-          "waarom": "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.",
-          "van": "They can't come.",
-          "vertaling": "Zij konden niet komen.",
-          "antwoord": "They couldn't come.",
-          "waarom": "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.",
-          "van": "I can see the sea.",
-          "vertaling": "Ik kon de zee zien.",
-          "antwoord": "I could see the sea.",
-          "waarom": "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "zin": "___ you pass the salt, please?",
-          "antwoord": "could",
-          "ookGoed": {
-            "can": "*can* kan hier ook. *could* klinkt vriendelijker."
-          },
-          "vertaling": "Kun je het zout doorgeven, alsjeblieft?",
-          "waarom": "Je vraagt vriendelijk om hulp. Dan begin je met *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "It was a clear night. We ___ see the stars.",
-          "antwoord": "could",
-          "vertaling": "Het was een heldere nacht. Wij konden de sterren zien.",
-          "waarom": "De nacht was helder. Het lukte dus: *could*.",
-          "fout": {
-            "couldn't": "*couldn't* betekent: het lukte niet. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "The question was very difficult. I ___ answer it.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "De vraag was heel moeilijk. Ik kon hem niet beantwoorden.",
-          "waarom": "De vraag was heel moeilijk. Het lukte dus niet: *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        },
-        {
-          "zin": "The road was closed. We ___ drive home.",
-          "antwoord": "couldn't",
-          "ookGoed": {
-            "could not": "*could not* is de lange vorm van *couldn't*. Dat is ook goed."
-          },
-          "vertaling": "De weg was dicht. Wij konden niet naar huis rijden.",
-          "waarom": "De weg was dicht. Dan lukt naar huis rijden niet. Dan gebruik je *couldn't*.",
-          "fout": {
-            "could": "*could* betekent: het lukte. Past dat hier?",
-            "can": "*can* gaat over nu. Hier gaat het over vroeger.",
-            "can't": "*can't* gaat over nu. Hier gaat het over vroeger.",
-            "cannot": "*cannot* gaat over nu. Hier gaat het over vroeger."
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "tip": "Het gaat over vroeger. Kijk goed naar elk werkwoord. Eén daarvan klopt niet.",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"I was tired, but I ___ sleep.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Ik was moe, maar ik kon niet slapen.","waarom":"Er staat *but*: maar. Het lukte dus niet: *couldn't*.","fout":{"could":0}},
+          {"zin":"She ___ read when she was four.","opties":["can","could"],"antwoord":"could","vertaling":"Zij kon lezen toen zij vier was.","waarom":"*When she was four*: dat is vroeger. Dan gebruik je *could*.","fout":{"can":"*can* gaat over nu. Gaat de zin over nu?"}},
+          {"zin":"It rained all day. We ___ play outside.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het regende de hele dag. Wij konden niet buiten spelen.","waarom":1,"fout":{"could":0}},
+          {"zin":"My grandfather was very smart. He ___ speak five languages.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Mijn opa was heel slim. Hij kon vijf talen spreken.","waarom":"Mijn opa was slim. Het lukte dus: *could*.","fout":{"couldn't":2}},
+          {"zin":"___ you open the door, please?","opties":["are","have","could"],"antwoord":"could","vertaling":"Zou je de deur kunnen opendoen, alsjeblieft?","waarom":3,"fout":{"are":4,"have":5}},
+          {"zin":"It was dark. I ___ see anything.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het was donker. Ik kon niets zien.","waarom":6,"fout":{"could":0}},
+          {"zin":"He could ___ very fast when he was young.","opties":["run","ran"],"antwoord":"run","vertaling":"Hij kon heel hard rennen toen hij jong was.","waarom":7,"fout":{"ran":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *ran*."}},
+          {"zin":"I ___ swim now. Last year I couldn't.","opties":["can","could"],"antwoord":"can","vertaling":"Ik kan nu zwemmen. Vorig jaar kon ik het niet.","waarom":"*Now*: dat is nu. Dan gebruik je *can*.","fout":{"could":"*could* gaat over vroeger. Kijk naar het woord na *swim*."}},
+          {"zin":"The test was easy. I ___ answer all the questions.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De toets was makkelijk. Ik kon alle vragen beantwoorden.","waarom":8,"fout":{"couldn't":2}},
+          {"zin":"We couldn't ___ the key.","opties":["found","find"],"antwoord":"find","vertaling":"Wij konden de sleutel niet vinden.","waarom":9,"fout":{"found":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *found*."}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"We couldn't ___ the door.","opties":["open","opened","opens"],"antwoord":"open","vertaling":"Wij konden de deur niet openen.","waarom":10,"fout":{"opened":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *opened*.","opens":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *opens*."}},
+          {"zin":"___ you repeat that, please?","opties":["could","are","have"],"antwoord":"could","vertaling":"Kun je dat herhalen, alsjeblieft?","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *could*.","fout":{"are":4,"have":5}},
+          {"zin":"You could ___ a puzzle.","opties":["did","do","does"],"antwoord":"do","vertaling":"Jij kon een puzzel maken.","waarom":11,"fout":{"did":12,"does":13}},
+          {"zin":"___ you wait for me, please?","opties":["could","couldn't"],"antwoord":"could","vertaling":"Zou je op mij kunnen wachten, alsjeblieft?","waarom":3,"fout":{"couldn't":14}},
+          {"zin":"The girls could ___ skating.","opties":["went","goes","go"],"antwoord":"go","vertaling":"De meisjes konden schaatsen.","waarom":15,"fout":{"went":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *went*.","goes":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *goes*."}},
+          {"zin":"It rained all weekend. We ___ work in the garden.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het regende het hele weekend. Wij konden niet in de tuin werken.","waarom":1,"fout":{"could":0}},
+          {"zin":"Tom's leg was broken. He ___ climb a tree.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het been van Tom was gebroken. Hij kon niet in een boom klimmen.","waarom":16,"fout":{"could":0}},
+          {"zin":"He could ___ a report.","opties":["write","wrote","writes"],"antwoord":"write","vertaling":"Hij kon een verslag schrijven.","waarom":17,"fout":{"wrote":18,"writes":19}},
+          {"zin":"Emma was ill. She ___ come to school.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Emma was ziek. Zij kon niet naar school komen.","waarom":20,"fout":{"could":0}},
+          {"zin":"My mum couldn't ___ the door.","opties":["closed","close","closes"],"antwoord":"close","vertaling":"Mijn moeder kon de deur niet dichtdoen.","waarom":21,"fout":{"closed":22,"closes":23}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"He couldn't ___ his shoes.","foutWoord":"found","antwoord":"find","vertaling":"Hij kon zijn schoenen niet vinden.","waarom":9},
+          {"zin":"My aunt could ___ very well.","foutWoord":"sings","antwoord":"sing","vertaling":"Mijn tante kon heel goed zingen.","waarom":24},
+          {"zin":"I was ill yesterday. I ___ come.","foutWoord":"can't","antwoord":"couldn't","vertaling":"Ik was gisteren ziek. Ik kon niet komen.","waarom":"Het gaat over gisteren. Dan gebruik je *couldn't*. *can't* gaat over nu."},
+          {"zin":"I could ___ the grass.","foutWoord":"cuts","antwoord":"cut","vertaling":"Ik kon het gras maaien.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *cut*."},
+          {"zin":"My aunt couldn't ___ cards.","foutWoord":"played","antwoord":"play","vertaling":"Mijn tante kon niet kaarten.","waarom":25},
+          {"zin":"He could ___ the floor.","foutWoord":"sweeps","antwoord":"sweep","vertaling":"Hij kon de vloer vegen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *sweep*."},
+          {"zin":"They could ___ English.","foutWoord":"studied","antwoord":"study","vertaling":"Zij konden Engels leren.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *study*."},
+          {"zin":"You could ___ a picture.","foutWoord":"paints","antwoord":"paint","vertaling":"Jij kon een schilderij maken.","waarom":26},
+          {"zin":"My parents couldn't ___ the window.","foutWoord":"opened","antwoord":"open","vertaling":"Mijn ouders konden het raam niet opendoen.","waarom":10},
+          {"zin":"We could ___ in a play.","foutWoord":"acts","antwoord":"act","vertaling":"Wij konden in een toneelstuk spelen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *act*."}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The box was too heavy. She ___ carry it.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De doos was te zwaar. Zij kon hem niet dragen.","waarom":"De doos was te zwaar. Het lukte dus niet: *couldn't*.","fout":{"could":0}},
+          {"zin":"When I was two, I ___ ride a bike.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Toen ik twee was, kon ik niet fietsen.","waarom":"Een kind van twee is te klein om te fietsen. Het lukte dus niet: *couldn't*.","fout":{"could":0}},
+          {"zin":"The music was too loud. I ___ hear you.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De muziek was te hard. Ik kon jou niet horen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *couldn't*.","fout":{"could":0}},
+          {"zin":"She could ___ her name when she was three.","opties":["write","wrote"],"antwoord":"write","vertaling":"Zij kon haar naam schrijven toen zij drie was.","waarom":17,"fout":{"wrote":18}},
+          {"zin":"He could ___ a horse.","opties":["ride","rode","rides"],"antwoord":"ride","vertaling":"Hij kon op een paard rijden.","waarom":27,"fout":{"rode":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *rode*.","rides":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *rides*."}},
+          {"zin":"Tom's leg was broken. He ___ go to school.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het been van Tom was gebroken. Hij kon niet naar school gaan.","waarom":16,"fout":{"could":0}},
+          {"zin":"My sister was ill. She ___ do her homework.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Mijn zus was ziek. Zij kon haar huiswerk niet maken.","waarom":20,"fout":{"could":0}},
+          {"zin":"I could ___ the kitchen.","opties":["clean","cleaned","cleans"],"antwoord":"clean","vertaling":"Ik kon de keuken schoonmaken.","waarom":28,"fout":{"cleaned":29,"cleans":30}},
+          {"zin":"The supermarket was closed. We ___ buy water.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De supermarkt was dicht. Wij konden geen water kopen.","waarom":31,"fout":{"could":0}},
+          {"zin":"We could ___ a mountain.","opties":["climb","climbed","climbs"],"antwoord":"climb","vertaling":"Wij konden een berg beklimmen.","waarom":32,"fout":{"climbed":33,"climbs":34}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"The supermarket was closed. We ___ buy eggs.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De supermarkt was dicht. Wij konden geen eieren kopen.","waarom":31,"fout":{"could":0}},
+          {"zin":"They could ___ the bed.","opties":["made","make","makes"],"antwoord":"make","vertaling":"Zij konden het bed opmaken.","waarom":35,"fout":{"made":36,"makes":37}},
+          {"zin":"The supermarket was open. We ___ buy milk.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De supermarkt was open. Wij konden melk kopen.","waarom":38,"fout":{"couldn't":2}},
+          {"zin":"She could ___ her homework.","opties":["did","does","do"],"antwoord":"do","vertaling":"Zij kon haar huiswerk maken.","waarom":11,"fout":{"did":12,"does":13}},
+          {"zin":"Her phone was broken. She ___ phone you.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Haar telefoon was kapot. Zij kon jou niet bellen.","waarom":39,"fout":{"could":0}},
+          {"zin":"Tom and Lisa couldn't ___ a poem.","opties":["write","wrote","writes"],"antwoord":"write","vertaling":"Tom en Lisa konden geen gedicht schrijven.","waarom":17,"fout":{"wrote":18,"writes":19}},
+          {"zin":"It was very foggy outside. I ___ see the road.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het was heel mistig buiten. Ik kon de weg niet zien.","waarom":40,"fout":{"could":0}},
+          {"zin":"You could ___ the bus.","opties":["take","took","takes"],"antwoord":"take","vertaling":"Jij kon de bus nemen.","waarom":41,"fout":{"took":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *took*.","takes":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *takes*."}},
+          {"zin":"The music was very loud. We ___ hear you.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De muziek stond heel hard. Wij konden jou niet horen.","waarom":42,"fout":{"could":0}},
+          {"zin":"I could ___ a tree.","opties":["plant","planted","plants"],"antwoord":"plant","vertaling":"Ik kon een boom planten.","waarom":43,"fout":{"planted":44,"plants":45}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The supermarket was open. We ___ buy cheese.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De supermarkt was open. Wij konden kaas kopen.","waarom":38,"fout":{"couldn't":2}},
+          {"zin":"They could ___ the computer.","opties":["fixed","fixes","fix"],"antwoord":"fix","vertaling":"Zij konden de computer repareren.","waarom":46,"fout":{"fixed":47,"fixes":48}},
+          {"zin":"His phone was broken. He ___ phone you.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Zijn telefoon was kapot. Hij kon jou niet bellen.","waarom":39,"fout":{"could":0}},
+          {"zin":"Tom and Lisa couldn't ___ the drums.","opties":["played","plays","play"],"antwoord":"play","vertaling":"Tom en Lisa konden niet drummen.","waarom":25,"fout":{"played":49,"plays":50}},
+          {"zin":"She could ___ a horse.","opties":["drew","draws","draw"],"antwoord":"draw","vertaling":"Zij kon een paard tekenen.","waarom":51,"fout":{"drew":52,"draws":53}},
+          {"zin":"It was very dark outside. We ___ see the house.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het was heel donker buiten. Wij konden het huis niet zien.","waarom":6,"fout":{"could":0}},
+          {"zin":"The music was very loud. She ___ study.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De muziek stond heel hard. Zij kon niet leren.","waarom":42,"fout":{"could":0}},
+          {"zin":"You couldn't ___ on a farm.","opties":["work","worked","works"],"antwoord":"work","vertaling":"Jij kon niet op een boerderij werken.","waarom":54,"fout":{"worked":55,"works":56}},
+          {"zin":"The door was open. The rabbit ___ get out.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De deur was open. Het konijn kon naar buiten.","waarom":57,"fout":{"couldn't":2}},
+          {"zin":"My parents could ___ the cat.","opties":["feed","fed","feeds"],"antwoord":"feed","vertaling":"Mijn ouders konden de kat voeren.","waarom":58,"fout":{"fed":59,"feeds":60}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"She could ___ the computer.","foutWoord":"fixed","antwoord":"fix","vertaling":"Zij kon de computer repareren.","waarom":46},
+          {"zin":"I could ___ flowers.","foutWoord":"plants","antwoord":"plant","vertaling":"Ik kon bloemen planten.","waarom":43},
+          {"zin":"He could ___ at the party.","foutWoord":"danced","antwoord":"dance","vertaling":"Hij kon op het feest dansen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *dance*."},
+          {"zin":"My brother could ___ in the park.","foutWoord":"runs","antwoord":"run","vertaling":"Mijn broer kon in het park rennen.","waarom":7},
+          {"zin":"Tom and Lisa could ___ at home.","foutWoord":"stayed","antwoord":"stay","vertaling":"Tom en Lisa konden thuis blijven.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *stay*."},
+          {"zin":"The boy could ___ hockey.","foutWoord":"plays","antwoord":"play","vertaling":"De jongen kon hockeyen.","waarom":25},
+          {"zin":"Sam could ___ a cake.","foutWoord":"baked","antwoord":"bake","vertaling":"Sam kon een taart bakken.","waarom":61},
+          {"zin":"Lisa could ___ skating.","foutWoord":"goes","antwoord":"go","vertaling":"Lisa kon schaatsen.","waarom":15},
+          {"zin":"They could ___ for ten people.","foutWoord":"cooked","antwoord":"cook","vertaling":"Zij konden voor tien mensen koken.","waarom":62},
+          {"zin":"You could ___ a message.","foutWoord":"sends","antwoord":"send","vertaling":"Jij kon een bericht sturen.","waarom":63}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"He was six, and he ___ already read.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Hij was zes, en hij kon al lezen.","waarom":64,"fout":{"couldn't":2}},
+          {"zin":"He couldn't ___ a poem.","opties":["wrote","writes","write"],"antwoord":"write","vertaling":"Hij kon geen gedicht schrijven.","waarom":17,"fout":{"wrote":18,"writes":19}},
+          {"zin":"The test was easy. They ___ finish on time.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De toets was makkelijk. Zij konden op tijd klaar zijn.","waarom":8,"fout":{"couldn't":2}},
+          {"zin":"The children could ___ bread.","opties":["bake","baked","bakes"],"antwoord":"bake","vertaling":"De kinderen konden brood bakken.","waarom":61,"fout":{"baked":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *baked*.","bakes":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *bakes*."}},
+          {"zin":"The test was difficult. She ___ finish on time.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De toets was moeilijk. Zij kon niet op tijd klaar zijn.","waarom":65,"fout":{"could":0}},
+          {"zin":"We could ___ the bathroom.","opties":["cleaned","cleans","clean"],"antwoord":"clean","vertaling":"Wij konden de badkamer schoonmaken.","waarom":28,"fout":{"cleaned":29,"cleans":30}},
+          {"zin":"___ you read this text, please?","opties":["could","couldn't"],"antwoord":"could","vertaling":"Zou je deze tekst kunnen lezen, alsjeblieft?","waarom":3,"fout":{"couldn't":14}},
+          {"zin":"They could ___ a snowman.","opties":["build","built","builds"],"antwoord":"build","vertaling":"Zij konden een sneeuwpop maken.","waarom":66,"fout":{"built":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *built*.","builds":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *builds*."}},
+          {"zin":"It rained all day. We ___ work in the garden.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het regende de hele dag. Wij konden niet in de tuin werken.","waarom":1,"fout":{"could":0}},
+          {"zin":"She could ___ a tree.","opties":["climbed","climb","climbs"],"antwoord":"climb","vertaling":"Zij kon in een boom klimmen.","waarom":32,"fout":{"climbed":33,"climbs":34}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"The gate was open. The cat ___ get in.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Het hek was open. De kat kon naar binnen.","waarom":57,"fout":{"couldn't":2}},
+          {"zin":"We could ___ the question.","opties":["answered","answers","answer"],"antwoord":"answer","vertaling":"Wij konden de vraag beantwoorden.","waarom":67,"fout":{"answered":68,"answers":69}},
+          {"zin":"My brother was five, and he ___ already swim.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Mijn broer was vijf, en hij kon al zwemmen.","waarom":64,"fout":{"couldn't":2}},
+          {"zin":"He couldn't ___ in a choir.","opties":["sang","sing","sings"],"antwoord":"sing","vertaling":"Hij kon niet in een koor zingen.","waarom":24,"fout":{"sang":70,"sings":71}},
+          {"zin":"The test was easy. We ___ read every word.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De toets was makkelijk. Wij konden elk woord lezen.","waarom":8,"fout":{"couldn't":2}},
+          {"zin":"Lisa could ___ cartoons.","opties":["drew","draw","draws"],"antwoord":"draw","vertaling":"Lisa kon strips tekenen.","waarom":51,"fout":{"drew":52,"draws":53}},
+          {"zin":"The test was difficult. I ___ finish on time.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De toets was moeilijk. Ik kon niet op tijd klaar zijn.","waarom":65,"fout":{"could":0}},
+          {"zin":"They couldn't ___ a horse.","opties":["drew","draws","draw"],"antwoord":"draw","vertaling":"Zij konden geen paard tekenen.","waarom":51,"fout":{"drew":52,"draws":53}},
+          {"zin":"___ you help me, please?","opties":["could","couldn't"],"antwoord":"could","vertaling":"Zou je mij kunnen helpen, alsjeblieft?","waarom":3,"fout":{"couldn't":14}},
+          {"zin":"She could ___ in a shop.","opties":["work","worked","works"],"antwoord":"work","vertaling":"Zij kon in een winkel werken.","waarom":54,"fout":{"worked":55,"works":56}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"My brother's leg was broken. He ___ climb a tree.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het been van mijn broer was gebroken. Hij kon niet in een boom klimmen.","waarom":16,"fout":{"could":0}},
+          {"zin":"My dad couldn't ___ hockey.","opties":["play","played","plays"],"antwoord":"play","vertaling":"Mijn vader kon niet hockeyen.","waarom":25,"fout":{"played":49,"plays":50}},
+          {"zin":"You could ___ your bike.","opties":["fix","fixed","fixes"],"antwoord":"fix","vertaling":"Jij kon je fiets repareren.","waarom":46,"fout":{"fixed":47,"fixes":48}},
+          {"zin":"Lisa was ill. She ___ eat anything.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Lisa was ziek. Zij kon niets eten.","waarom":20,"fout":{"could":0}},
+          {"zin":"The shop was closed. We ___ buy eggs.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De winkel was dicht. Wij konden geen eieren kopen.","waarom":72,"fout":{"could":0}},
+          {"zin":"The boy couldn't ___ football.","opties":["played","play","plays"],"antwoord":"play","vertaling":"De jongen kon niet voetballen.","waarom":25,"fout":{"played":49,"plays":50}},
+          {"zin":"The shop was open. We ___ buy eggs.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De winkel was open. Wij konden eieren kopen.","waarom":73,"fout":{"couldn't":2}},
+          {"zin":"He could ___ a pizza.","opties":["order","ordered","orders"],"antwoord":"order","vertaling":"Hij kon een pizza bestellen.","waarom":74,"fout":{"ordered":75,"orders":76}},
+          {"zin":"My phone was broken. I ___ take photos.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Mijn telefoon was kapot. Ik kon geen foto's maken.","waarom":39,"fout":{"could":0}},
+          {"zin":"My friends couldn't ___ the door.","opties":["closed","closes","close"],"antwoord":"close","vertaling":"Mijn vrienden konden de deur niet dichtdoen.","waarom":21,"fout":{"closed":22,"closes":23}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"We could ___ apples.","foutWoord":"picked","antwoord":"pick","vertaling":"Wij konden appels plukken.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *pick*."},
+          {"zin":"She couldn't ___ cartoons.","foutWoord":"draws","antwoord":"draw","vertaling":"Zij kon geen strips tekenen.","waarom":51},
+          {"zin":"My sister could ___ in the lake.","foutWoord":"swam","antwoord":"swim","vertaling":"Mijn zus kon in het meer zwemmen.","waarom":77},
+          {"zin":"He could ___ the fence.","foutWoord":"paints","antwoord":"paint","vertaling":"Hij kon het hek verven.","waarom":26},
+          {"zin":"You could ___ a horse.","foutWoord":"rode","antwoord":"ride","vertaling":"Jij kon op een paard rijden.","waarom":27},
+          {"zin":"We could ___ on a farm.","foutWoord":"works","antwoord":"work","vertaling":"Wij konden op een boerderij werken.","waarom":54},
+          {"zin":"She couldn't ___ a treehouse.","foutWoord":"built","antwoord":"build","vertaling":"Zij kon geen boomhut bouwen.","waarom":66},
+          {"zin":"Emma could ___ a book.","foutWoord":"reads","antwoord":"read","vertaling":"Emma kon een boek lezen.","waarom":78},
+          {"zin":"I couldn't ___ a tree.","foutWoord":"climbed","antwoord":"climb","vertaling":"Ik kon niet in een boom klimmen.","waarom":32},
+          {"zin":"My aunt could ___ up early.","foutWoord":"gets","antwoord":"get","vertaling":"Mijn tante kon vroeg opstaan.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *get*."}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"It rained all day. We ___ have a picnic.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het regende de hele dag. Wij konden niet picknicken.","waarom":1,"fout":{"could":0}},
+          {"zin":"My sister couldn't ___ a tree.","opties":["climb","climbed","climbs"],"antwoord":"climb","vertaling":"Mijn zus kon niet in een boom klimmen.","waarom":32,"fout":{"climbed":33,"climbs":34}},
+          {"zin":"Sam's leg was broken. He ___ run.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het been van Sam was gebroken. Hij kon niet rennen.","waarom":16,"fout":{"could":0}},
+          {"zin":"You could ___ the shopping.","opties":["did","does","do"],"antwoord":"do","vertaling":"Jij kon boodschappen doen.","waarom":11,"fout":{"did":12,"does":13}},
+          {"zin":"My sister was ill. She ___ go to the party.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Mijn zus was ziek. Zij kon niet naar het feest gaan.","waarom":20,"fout":{"could":0}},
+          {"zin":"My parents couldn't ___ a fish.","opties":["caught","catch","catches"],"antwoord":"catch","vertaling":"Mijn ouders konden geen vis vangen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *catch*.","fout":{"caught":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *caught*.","catches":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *catches*."}},
+          {"zin":"The shop was closed. We ___ buy milk.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De winkel was dicht. Wij konden geen melk kopen.","waarom":72,"fout":{"could":0}},
+          {"zin":"I could ___ the roof.","opties":["fix","fixed","fixes"],"antwoord":"fix","vertaling":"Ik kon het dak repareren.","waarom":46,"fout":{"fixed":47,"fixes":48}},
+          {"zin":"The shop was open. We ___ buy cheese.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De winkel was open. Wij konden kaas kopen.","waarom":73,"fout":{"couldn't":2}},
+          {"zin":"We could ___ for ten people.","opties":["cooked","cooks","cook"],"antwoord":"cook","vertaling":"Wij konden voor tien mensen koken.","waarom":62,"fout":{"cooked":79,"cooks":80}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"It was very foggy outside. I ___ see the sign.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het was heel mistig buiten. Ik kon het bord niet zien.","waarom":40,"fout":{"could":0}},
+          {"zin":"I could ___ an email.","opties":["write","wrote","writes"],"antwoord":"write","vertaling":"Ik kon een e-mail schrijven.","waarom":17,"fout":{"wrote":18,"writes":19}},
+          {"zin":"The music was very loud. They ___ hear you.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De muziek stond heel hard. Zij konden jou niet horen.","waarom":42,"fout":{"could":0}},
+          {"zin":"We couldn't ___ to work.","opties":["cycled","cycles","cycle"],"antwoord":"cycle","vertaling":"Wij konden niet naar ons werk fietsen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *cycle*.","fout":{"cycled":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *cycled*.","cycles":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *cycles*."}},
+          {"zin":"The window was open. The cat ___ get in.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Het raam was open. De kat kon naar binnen.","waarom":57,"fout":{"couldn't":2}},
+          {"zin":"The girl could ___ her shoes.","opties":["cleaned","cleans","clean"],"antwoord":"clean","vertaling":"Het meisje kon haar schoenen poetsen.","waarom":28,"fout":{"cleaned":29,"cleans":30}},
+          {"zin":"Ben was five, and he ___ already ride a bike.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Ben was vijf, en hij kon al fietsen.","waarom":64,"fout":{"couldn't":2}},
+          {"zin":"My mum could ___ the tickets.","opties":["buy","bought","buys"],"antwoord":"buy","vertaling":"Mijn moeder kon de kaartjes kopen.","waarom":81,"fout":{"bought":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *bought*.","buys":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *buys*."}},
+          {"zin":"The test was easy. I ___ read every word.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De toets was makkelijk. Ik kon elk woord lezen.","waarom":8,"fout":{"couldn't":2}},
+          {"zin":"Our neighbours could ___ a plan.","opties":["made","makes","make"],"antwoord":"make","vertaling":"Onze buren konden een plan maken.","waarom":35,"fout":{"made":36,"makes":37}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"Amir couldn't ___ his bike.","foutWoord":"sells","antwoord":"sell","vertaling":"Amir kon zijn fiets niet verkopen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *sell*."},
+          {"zin":"You could ___ the tickets.","foutWoord":"bought","antwoord":"buy","vertaling":"Jij kon de kaartjes kopen.","waarom":81},
+          {"zin":"My parents couldn't ___ dinner.","foutWoord":"cooks","antwoord":"cook","vertaling":"Mijn ouders konden het avondeten niet klaarmaken.","waarom":62},
+          {"zin":"We could ___ bread.","foutWoord":"baked","antwoord":"bake","vertaling":"Wij konden brood bakken.","waarom":61},
+          {"zin":"My friends couldn't ___ basketball.","foutWoord":"plays","antwoord":"play","vertaling":"Mijn vrienden konden niet basketballen.","waarom":25},
+          {"zin":"She could ___ in a choir.","foutWoord":"sang","antwoord":"sing","vertaling":"Zij kon in een koor zingen.","waarom":24},
+          {"zin":"I could ___ a birthday card.","foutWoord":"makes","antwoord":"make","vertaling":"Ik kon een verjaardagskaart maken.","waarom":35},
+          {"zin":"My uncle couldn't ___ the guitar.","foutWoord":"played","antwoord":"play","vertaling":"Mijn oom kon geen gitaar spelen.","waarom":25},
+          {"zin":"He could ___ a story.","foutWoord":"writes","antwoord":"write","vertaling":"Hij kon een verhaal schrijven.","waarom":17},
+          {"zin":"They couldn't ___ the bill.","foutWoord":"paid","antwoord":"pay","vertaling":"Zij konden de rekening niet betalen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *pay*."}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The test was difficult. They ___ understand the text.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De toets was moeilijk. Zij konden de tekst niet begrijpen.","waarom":65,"fout":{"could":0}},
+          {"zin":"My brother could ___ a new game.","opties":["played","play","plays"],"antwoord":"play","vertaling":"Mijn broer kon een nieuw spel spelen.","waarom":25,"fout":{"played":49,"plays":50}},
+          {"zin":"___ you close the door, please?","opties":["could","couldn't"],"antwoord":"could","vertaling":"Zou je de deur kunnen dichtdoen, alsjeblieft?","waarom":3,"fout":{"couldn't":14}},
+          {"zin":"My grandma could ___ a joke.","opties":["told","tells","tell"],"antwoord":"tell","vertaling":"Mijn oma kon een mop vertellen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *tell*.","fout":{"told":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *told*.","tells":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *tells*."}},
+          {"zin":"It rained all weekend. We ___ paint the fence.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het regende het hele weekend. Wij konden het hek niet verven.","waarom":1,"fout":{"could":0}},
+          {"zin":"I couldn't ___ in a choir.","opties":["sang","sing","sings"],"antwoord":"sing","vertaling":"Ik kon niet in een koor zingen.","waarom":24,"fout":{"sang":70,"sings":71}},
+          {"zin":"Ben's leg was broken. He ___ run.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het been van Ben was gebroken. Hij kon niet rennen.","waarom":16,"fout":{"could":0}},
+          {"zin":"We could ___ the roof.","opties":["fix","fixed","fixes"],"antwoord":"fix","vertaling":"Wij konden het dak repareren.","waarom":46,"fout":{"fixed":47,"fixes":48}},
+          {"zin":"Emma was ill. She ___ go to the party.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Emma was ziek. Zij kon niet naar het feest gaan.","waarom":20,"fout":{"could":0}},
+          {"zin":"They could ___ the windows.","opties":["cleaned","clean","cleans"],"antwoord":"clean","vertaling":"Zij konden de ramen lappen.","waarom":28,"fout":{"cleaned":29,"cleans":30}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"My phone was broken. I ___ listen to music.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Mijn telefoon was kapot. Ik kon niet naar muziek luisteren.","waarom":39,"fout":{"could":0}},
+          {"zin":"He could ___ dinner.","opties":["cooked","cook","cooks"],"antwoord":"cook","vertaling":"Hij kon het avondeten klaarmaken.","waarom":62,"fout":{"cooked":79,"cooks":80}},
+          {"zin":"It was very dark outside. I ___ see the road.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het was heel donker buiten. Ik kon de weg niet zien.","waarom":6,"fout":{"could":0}},
+          {"zin":"They could ___ a postcard.","opties":["sent","send","sends"],"antwoord":"send","vertaling":"Zij konden een ansichtkaart sturen.","waarom":63,"fout":{"sent":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *sent*.","sends":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *sends*."}},
+          {"zin":"The music was very loud. They ___ hear the phone.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De muziek stond heel hard. Zij konden de telefoon niet horen.","waarom":42,"fout":{"could":0}},
+          {"zin":"She could ___ an English book.","opties":["reads","read"],"antwoord":"read","vertaling":"Zij kon een Engels boek lezen.","waarom":78,"fout":{"reads":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *reads*."}},
+          {"zin":"The door was open. The dog ___ get out.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De deur was open. De hond kon naar buiten.","waarom":57,"fout":{"couldn't":2}},
+          {"zin":"My brother couldn't ___ in the lake.","opties":["swam","swims","swim"],"antwoord":"swim","vertaling":"Mijn broer kon niet in het meer zwemmen.","waarom":77,"fout":{"swam":82,"swims":83}},
+          {"zin":"He was six, and he ___ already swim.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Hij was zes, en hij kon al zwemmen.","waarom":64,"fout":{"couldn't":2}},
+          {"zin":"You could ___ the rabbits.","opties":["fed","feeds","feed"],"antwoord":"feed","vertaling":"Jij kon de konijnen voeren.","waarom":58,"fout":{"fed":59,"feeds":60}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The shop was closed. We ___ buy fruit.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De winkel was dicht. Wij konden geen fruit kopen.","waarom":72,"fout":{"could":0}},
+          {"zin":"My uncle couldn't ___ in the lake.","opties":["swam","swims","swim"],"antwoord":"swim","vertaling":"Mijn oom kon niet in het meer zwemmen.","waarom":77,"fout":{"swam":82,"swims":83}},
+          {"zin":"The supermarket was open. We ___ buy water.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De supermarkt was open. Wij konden water kopen.","waarom":38,"fout":{"couldn't":2}},
+          {"zin":"She could ___ flowers.","opties":["plant","planted","plants"],"antwoord":"plant","vertaling":"Zij kon bloemen planten.","waarom":43,"fout":{"planted":44,"plants":45}},
+          {"zin":"Her phone was broken. She ___ send a message.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Haar telefoon was kapot. Zij kon geen bericht sturen.","waarom":39,"fout":{"could":0}},
+          {"zin":"You could ___ a drink.","opties":["ordered","orders","order"],"antwoord":"order","vertaling":"Jij kon iets te drinken bestellen.","waarom":74,"fout":{"ordered":75,"orders":76}},
+          {"zin":"It was very foggy outside. We ___ see the road.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het was heel mistig buiten. Wij konden de weg niet zien.","waarom":40,"fout":{"could":0}},
+          {"zin":"He couldn't ___ the fence.","opties":["painted","paint","paints"],"antwoord":"paint","vertaling":"Hij kon het hek niet verven.","waarom":26,"fout":{"painted":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *painted*.","paints":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *paints*."}},
+          {"zin":"The music was very loud. I ___ sleep.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De muziek stond heel hard. Ik kon niet slapen.","waarom":42,"fout":{"could":0}},
+          {"zin":"Lisa could ___ her English.","opties":["practise","practised","practises"],"antwoord":"practise","vertaling":"Lisa kon haar Engels oefenen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *practise*.","fout":{"practised":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *practised*.","practises":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *practises*."}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"My brother could ___ in the garden.","foutWoord":"works","antwoord":"work","vertaling":"Mijn broer kon in de tuin werken.","waarom":54},
+          {"zin":"You couldn't ___ the roof.","foutWoord":"fixed","antwoord":"fix","vertaling":"Jij kon het dak niet repareren.","waarom":46},
+          {"zin":"Tom and Lisa could ___ in a tent.","foutWoord":"sleeps","antwoord":"sleep","vertaling":"Tom en Lisa konden in een tent slapen.","waarom":84},
+          {"zin":"We couldn't ___ a mountain.","foutWoord":"climbed","antwoord":"climb","vertaling":"Wij konden geen berg beklimmen.","waarom":32},
+          {"zin":"The boy could ___ the bus.","foutWoord":"takes","antwoord":"take","vertaling":"De jongen kon de bus nemen.","waarom":41},
+          {"zin":"Sam could ___ breakfast.","foutWoord":"made","antwoord":"make","vertaling":"Sam kon het ontbijt klaarmaken.","waarom":35},
+          {"zin":"Lisa could ___ a postcard.","foutWoord":"sends","antwoord":"send","vertaling":"Lisa kon een ansichtkaart sturen.","waarom":63},
+          {"zin":"He couldn't ___ the kitchen.","foutWoord":"painted","antwoord":"paint","vertaling":"Hij kon de keuken niet verven.","waarom":26},
+          {"zin":"They could ___ fishing.","foutWoord":"goes","antwoord":"go","vertaling":"Zij konden vissen.","waarom":15},
+          {"zin":"You could ___ the train.","foutWoord":"took","antwoord":"take","vertaling":"Jij kon de trein nemen.","waarom":41}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"The test was easy. I ___ answer every question.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De toets was makkelijk. Ik kon elke vraag beantwoorden.","waarom":8,"fout":{"couldn't":2}},
+          {"zin":"I could ___ my bike.","opties":["fix","fixed","fixes"],"antwoord":"fix","vertaling":"Ik kon mijn fiets repareren.","waarom":46,"fout":{"fixed":47,"fixes":48}},
+          {"zin":"The test was difficult. We ___ understand the text.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De toets was moeilijk. Wij konden de tekst niet begrijpen.","waarom":65,"fout":{"could":0}},
+          {"zin":"We couldn't ___ to school.","opties":["walk","walked","walks"],"antwoord":"walk","vertaling":"Wij konden niet naar school lopen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *walk*.","fout":{"walked":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *walked*.","walks":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *walks*."}},
+          {"zin":"It rained all weekend. We ___ play outside.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het regende het hele weekend. Wij konden niet buiten spelen.","waarom":1,"fout":{"could":0}},
+          {"zin":"The boys could ___ the computer.","opties":["fixed","fix","fixes"],"antwoord":"fix","vertaling":"De jongens konden de computer repareren.","waarom":46,"fout":{"fixed":47,"fixes":48}},
+          {"zin":"Ben's leg was broken. He ___ go to school.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Het been van Ben was gebroken. Hij kon niet naar school gaan.","waarom":16,"fout":{"could":0}},
+          {"zin":"They could ___ the neighbours.","opties":["invited","invite","invites"],"antwoord":"invite","vertaling":"Zij konden de buren uitnodigen.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *invite*.","fout":{"invited":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *invited*.","invites":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *invites*."}},
+          {"zin":"Noor was ill. She ___ play the match.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"Noor was ziek. Zij kon de wedstrijd niet spelen.","waarom":20,"fout":{"could":0}},
+          {"zin":"Emma couldn't ___ yoga.","opties":["did","does","do"],"antwoord":"do","vertaling":"Emma kon geen yoga doen.","waarom":11,"fout":{"did":12,"does":13}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The gate was open. The bird ___ get in.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Het hek was open. De vogel kon naar binnen.","waarom":57,"fout":{"couldn't":2}},
+          {"zin":"Sam could ___ English.","opties":["spoke","speak","speaks"],"antwoord":"speak","vertaling":"Sam kon Engels spreken.","waarom":"Achter *could* en *couldn't* komt het hele werkwoord: *speak*.","fout":{"spoke":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *spoke*.","speaks":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *speaks*."}},
+          {"zin":"My brother was six, and he ___ already write his name.","opties":["could","couldn't"],"antwoord":"could","vertaling":"Mijn broer was zes, en hij kon al zijn naam schrijven.","waarom":64,"fout":{"couldn't":2}},
+          {"zin":"The test was easy. She ___ answer every question.","opties":["could","couldn't"],"antwoord":"could","vertaling":"De toets was makkelijk. Zij kon elke vraag beantwoorden.","waarom":8,"fout":{"couldn't":2}},
+          {"zin":"We couldn't ___ in a tent.","opties":["slept","sleep","sleeps"],"antwoord":"sleep","vertaling":"Wij konden niet in een tent slapen.","waarom":84,"fout":{"slept":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *slept*.","sleeps":"Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *sleeps*."}},
+          {"zin":"My brothers could ___ the question.","opties":["answered","answers","answer"],"antwoord":"answer","vertaling":"Mijn broers konden de vraag beantwoorden.","waarom":67,"fout":{"answered":68,"answers":69}},
+          {"zin":"The test was difficult. We ___ answer the last question.","opties":["could","couldn't"],"antwoord":"couldn't","vertaling":"De toets was moeilijk. Wij konden de laatste vraag niet beantwoorden.","waarom":65,"fout":{"could":0}},
+          {"zin":"They couldn't ___ basketball.","opties":["played","play","plays"],"antwoord":"play","vertaling":"Zij konden niet basketballen.","waarom":25,"fout":{"played":49,"plays":50}},
+          {"zin":"___ you spell your name, please?","opties":["could","couldn't"],"antwoord":"could","vertaling":"Zou je jouw naam kunnen spellen, alsjeblieft?","waarom":3,"fout":{"couldn't":14}},
+          {"zin":"Tom and Lisa could ___ the phone.","opties":["answered","answers","answer"],"antwoord":"answer","vertaling":"Tom en Lisa konden de telefoon opnemen.","waarom":67,"fout":{"answered":68,"answers":69}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["could","couldn't"],"tekst":"Je begint met *could* of *couldn't*. Zo begint een vraag. Begin met wie of wat."},"anders":"Begin met wie of wat. Dan komt *could* of *couldn't*. Dan het werkwoord. Dan de rest."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik kon zwemmen toen ik vijf was.","woorden":["five","could","I","I","was","when","swim"],"antwoord":"I could swim when I was five.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *swim*. Dan wanneer: *when I was five*.","ookGoed":["When I was five, I could swim."]},
+          {"vertaling":"Zij kon haar telefoon niet vinden.","woorden":["phone","she","find","couldn't","her"],"antwoord":"She couldn't find her phone.","waarom":"Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *find*. Dan de rest: *her phone*."},
+          {"vertaling":"Wij konden de zee zien.","woorden":["could","see","we","the","sea"],"antwoord":"We could see the sea.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *see*. Dan de rest: *the sea*."},
+          {"vertaling":"Hij kon de fles niet openmaken.","woorden":["open","bottle","the","couldn't","he"],"antwoord":"He couldn't open the bottle.","waarom":"Eerst wie of wat: *he*. Dan *couldn't*. Dan het werkwoord: *open*. Dan de rest: *the bottle*."},
+          {"vertaling":"Mijn broer kon piano spelen.","woorden":["could","play","my","the","piano","brother"],"antwoord":"My brother could play the piano.","waarom":"Eerst wie of wat: *my brother*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *the piano*."},
+          {"vertaling":"Zij konden gisteren niet komen.","woorden":["yesterday","couldn't","they","come"],"antwoord":"They couldn't come yesterday.","waarom":"Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *come*. Dan wanneer: *yesterday*.","ookGoed":["Yesterday they couldn't come."]},
+          {"vertaling":"Jij kon de muziek buiten horen.","woorden":["the","you","outside","hear","could","music"],"antwoord":"You could hear the music outside.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *hear*. Dan de rest: *the music outside*.","ookGoed":["Outside you could hear the music."]},
+          {"vertaling":"Ik kon hem niet verstaan.","woorden":["him","understand","couldn't","I"],"antwoord":"I couldn't understand him.","waarom":"Eerst wie of wat: *I*. Dan *couldn't*. Dan het werkwoord: *understand*. Dan de rest: *him*."},
+          {"vertaling":"De kinderen konden niet slapen.","woorden":["children","sleep","couldn't","the"],"antwoord":"The children couldn't sleep.","waarom":"Eerst wie of wat: *the children*. Dan *couldn't*. Dan het werkwoord: *sleep*."},
+          {"vertaling":"Mijn oma kon heel goed koken.","woorden":["well","could","very","my","grandmother","cook"],"antwoord":"My grandmother could cook very well.","waarom":"Eerst wie of wat: *my grandmother*. Dan *could*. Dan het werkwoord: *cook*. Dan de rest: *very well*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij konden het podium niet zien.","woorden":["see","they","saw","the","couldn't","stage"],"over":"saw","antwoord":"They couldn't see the stage.","waarom":"Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *see*. Dan de rest: *the stage*."},
+          {"vertaling":"Ik kon de pizza ruiken.","woorden":["smell","can","pizza","I","could","the"],"over":"can","antwoord":"I could smell the pizza.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *smell*. Dan de rest: *the pizza*."},
+          {"vertaling":"Jij kon een kleur kiezen.","woorden":["colour","chose","you","could","choose","a"],"over":"chose","antwoord":"You could choose a colour.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *choose*. Dan de rest: *a colour*."},
+          {"vertaling":"Hij kon op een paard rijden.","woorden":["rode","could","a","horse","ride","he"],"over":"rode","antwoord":"He could ride a horse.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *ride*. Dan de rest: *a horse*."},
+          {"vertaling":"Zij konden voor tien mensen koken.","woorden":["cooked","ten","they","cook","people","for","could"],"over":"cooked","antwoord":"They could cook for ten people.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *cook*. Dan de rest: *for ten people*."},
+          {"vertaling":"Mijn tante kon geen gitaar spelen.","woorden":["played","couldn't","aunt","the","guitar","my","play"],"over":"played","antwoord":"My aunt couldn't play the guitar.","waarom":"Eerst wie of wat: *my aunt*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *the guitar*."},
+          {"vertaling":"Jij kon je tas inpakken.","woorden":["could","bag","packed","your","you","pack"],"over":"packed","antwoord":"You could pack your bag.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *pack*. Dan de rest: *your bag*."},
+          {"vertaling":"De jongen kon niet kaarten.","woorden":["play","played","the","boy","couldn't","cards"],"over":"played","antwoord":"The boy couldn't play cards.","waarom":"Eerst wie of wat: *the boy*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *cards*."},
+          {"vertaling":"Wij konden een strip lezen.","woorden":["could","reads","a","we","read","comic"],"over":"reads","antwoord":"We could read a comic.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *read*. Dan de rest: *a comic*."},
+          {"vertaling":"Noor kon niet volleyballen.","woorden":["played","couldn't","play","Noor","volleyball"],"over":"played","antwoord":"Noor couldn't play volleyball.","waarom":"Eerst wie of wat: *Noor*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *volleyball*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Wij konden de docent niet horen.","woorden":["the","hear","couldn't","teacher","we"],"antwoord":"We couldn't hear the teacher.","waarom":"Eerst wie of wat: *we*. Dan *couldn't*. Dan het werkwoord: *hear*. Dan de rest: *the teacher*."},
+          {"vertaling":"Zij kon heel hard rennen.","woorden":["fast","she","could","run","very"],"antwoord":"She could run very fast.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *run*. Dan de rest: *very fast*."},
+          {"vertaling":"Ik kon mijn bril niet vinden.","woorden":["find","glasses","I","my","couldn't"],"antwoord":"I couldn't find my glasses.","waarom":"Eerst wie of wat: *I*. Dan *couldn't*. Dan het werkwoord: *find*. Dan de rest: *my glasses*."},
+          {"vertaling":"Hij kon lezen toen hij vijf was.","woorden":["when","he","five","could","he","read","was"],"antwoord":"He could read when he was five.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *read*. Dan wanneer: *when he was five*.","ookGoed":["When he was five, he could read."]},
+          {"vertaling":"Jij kon volleyballen.","woorden":["volleyball","could","you","play"],"antwoord":"You could play volleyball.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *volleyball*."},
+          {"vertaling":"Zij konden het gras maaien.","woorden":["cut","grass","the","they","could"],"antwoord":"They could cut the grass.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *cut*. Dan de rest: *the grass*."},
+          {"vertaling":"Wij konden de telefoon opnemen.","woorden":["could","we","the","answer","phone"],"antwoord":"We could answer the phone.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *answer*. Dan de rest: *the phone*."},
+          {"vertaling":"Noor kon de trein niet nemen.","woorden":["train","the","take","couldn't","Noor"],"antwoord":"Noor couldn't take the train.","waarom":"Eerst wie of wat: *Noor*. Dan *couldn't*. Dan het werkwoord: *take*. Dan de rest: *the train*."},
+          {"vertaling":"Ik kon een lijstje maken.","woorden":["make","a","list","could","I"],"antwoord":"I could make a list.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a list*."},
+          {"vertaling":"Lisa kon niet voetballen.","woorden":["couldn't","play","football","Lisa"],"antwoord":"Lisa couldn't play football.","waarom":"Eerst wie of wat: *Lisa*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *football*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij kon thuis blijven.","woorden":["could","at","he","home","stay"],"antwoord":"He could stay at home.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *stay*. Dan de rest: *at home*."},
+          {"vertaling":"Sam kon geen appels plukken.","woorden":["apples","couldn't","pick","Sam"],"antwoord":"Sam couldn't pick apples.","waarom":"Eerst wie of wat: *Sam*. Dan *couldn't*. Dan het werkwoord: *pick*. Dan de rest: *apples*."},
+          {"vertaling":"Zij kon een verhaal vertellen.","woorden":["story","tell","she","could","a"],"antwoord":"She could tell a story.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *tell*. Dan de rest: *a story*."},
+          {"vertaling":"Jij kon niet in een boom klimmen.","woorden":["a","tree","couldn't","you","climb"],"antwoord":"You couldn't climb a tree.","waarom":"Eerst wie of wat: *you*. Dan *couldn't*. Dan het werkwoord: *climb*. Dan de rest: *a tree*."},
+          {"vertaling":"Zij konden in een winkel werken.","woorden":["in","could","they","a","shop","work"],"antwoord":"They could work in a shop.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *work*. Dan de rest: *in a shop*."},
+          {"vertaling":"De jongens konden niet voor tien mensen koken.","woorden":["cook","the","people","ten","for","boys","couldn't"],"antwoord":"The boys couldn't cook for ten people.","waarom":"Eerst wie of wat: *the boys*. Dan *couldn't*. Dan het werkwoord: *cook*. Dan de rest: *for ten people*."},
+          {"vertaling":"Wij konden ons haar wassen.","woorden":["wash","could","our","we","hair"],"antwoord":"We could wash our hair.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *wash*. Dan de rest: *our hair*."},
+          {"vertaling":"Mijn oom kon niet vroeg opstaan.","woorden":["get","my","up","uncle","couldn't","early"],"antwoord":"My uncle couldn't get up early.","waarom":"Eerst wie of wat: *my uncle*. Dan *couldn't*. Dan het werkwoord: *get up*. Dan de rest: *early*."},
+          {"vertaling":"Ik kon mijn kamer opruimen.","woorden":["room","could","tidy","my","I"],"antwoord":"I could tidy my room.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *tidy*. Dan de rest: *my room*."},
+          {"vertaling":"Amir kon de bus niet nemen.","woorden":["couldn't","Amir","bus","take","the"],"antwoord":"Amir couldn't take the bus.","waarom":"Eerst wie of wat: *Amir*. Dan *couldn't*. Dan het werkwoord: *take*. Dan de rest: *the bus*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij kon haar kamer opruimen.","woorden":["tidy","she","tidied","her","room","could"],"over":"tidied","antwoord":"She could tidy her room.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *tidy*. Dan de rest: *her room*."},
+          {"vertaling":"Ik kon op een boerderij werken.","woorden":["work","could","on","I","farm","worked","a"],"over":"worked","antwoord":"I could work on a farm.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *work*. Dan de rest: *on a farm*."},
+          {"vertaling":"Hij kon naar zijn werk fietsen.","woorden":["to","could","work","cycle","cycled","he"],"over":"cycled","antwoord":"He could cycle to work.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *cycle*. Dan de rest: *to work*."},
+          {"vertaling":"Zij konden de vraag beantwoorden.","woorden":["answered","they","answer","question","could","the"],"over":"answered","antwoord":"They could answer the question.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *answer*. Dan de rest: *the question*."},
+          {"vertaling":"De jongens konden niet schaatsen.","woorden":["go","skating","boys","went","couldn't","the"],"over":"went","antwoord":"The boys couldn't go skating.","waarom":"Eerst wie of wat: *the boys*. Dan *couldn't*. Dan het werkwoord: *go*. Dan de rest: *skating*."},
+          {"vertaling":"Jij kon je schoenen poetsen.","woorden":["clean","shoes","cleaned","your","you","could"],"over":"cleaned","antwoord":"You could clean your shoes.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *clean*. Dan de rest: *your shoes*."},
+          {"vertaling":"Mijn broer kon geen boomhut bouwen.","woorden":["a","couldn't","built","my","brother","build","treehouse"],"over":"built","antwoord":"My brother couldn't build a treehouse.","waarom":"Eerst wie of wat: *my brother*. Dan *couldn't*. Dan het werkwoord: *build*. Dan de rest: *a treehouse*."},
+          {"vertaling":"Wij konden voor een toets leren.","woorden":["could","for","we","test","a","study","studied"],"over":"studied","antwoord":"We could study for a test.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *study*. Dan de rest: *for a test*."},
+          {"vertaling":"Lisa kon geen appels plukken.","woorden":["couldn't","apples","Lisa","picked","pick"],"over":"picked","antwoord":"Lisa couldn't pick apples.","waarom":"Eerst wie of wat: *Lisa*. Dan *couldn't*. Dan het werkwoord: *pick*. Dan de rest: *apples*."},
+          {"vertaling":"Zij kon tennissen.","woorden":["tennis","she","play","could","played"],"over":"played","antwoord":"She could play tennis.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *tennis*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij kon een ansichtkaart sturen.","woorden":["send","postcard","he","a","could"],"antwoord":"He could send a postcard.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *send*. Dan de rest: *a postcard*."},
+          {"vertaling":"Mijn broers konden geen yoga doen.","woorden":["yoga","do","brothers","my","couldn't"],"antwoord":"My brothers couldn't do yoga.","waarom":"Eerst wie of wat: *my brothers*. Dan *couldn't*. Dan het werkwoord: *do*. Dan de rest: *yoga*."},
+          {"vertaling":"Zij kon een pen lenen.","woorden":["could","a","she","pen","borrow"],"antwoord":"She could borrow a pen.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *borrow*. Dan de rest: *a pen*."},
+          {"vertaling":"Jij kon niet naar school lopen.","woorden":["to","walk","you","couldn't","school"],"antwoord":"You couldn't walk to school.","waarom":"Eerst wie of wat: *you*. Dan *couldn't*. Dan het werkwoord: *walk*. Dan de rest: *to school*."},
+          {"vertaling":"Het meisje kon bloemen planten.","woorden":["plant","the","flowers","could","girl"],"antwoord":"The girl could plant flowers.","waarom":"Eerst wie of wat: *the girl*. Dan *could*. Dan het werkwoord: *plant*. Dan de rest: *flowers*."},
+          {"vertaling":"Zij konden niet in een toneelstuk spelen.","woorden":["play","act","they","a","couldn't","in"],"antwoord":"They couldn't act in a play.","waarom":"Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *act*. Dan de rest: *in a play*."},
+          {"vertaling":"Mijn vader kon een filmpje maken.","woorden":["make","a","could","dad","my","video"],"antwoord":"My dad could make a video.","waarom":"Eerst wie of wat: *my dad*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a video*."},
+          {"vertaling":"De jongen kon skiën.","woorden":["skiing","boy","go","the","could"],"antwoord":"The boy could go skiing.","waarom":"Eerst wie of wat: *the boy*. Dan *could*. Dan het werkwoord: *go*. Dan de rest: *skiing*."},
+          {"vertaling":"De meisjes konden een gedicht schrijven.","woorden":["girls","the","poem","a","write","could"],"antwoord":"The girls could write a poem.","waarom":"Eerst wie of wat: *the girls*. Dan *could*. Dan het werkwoord: *write*. Dan de rest: *a poem*."},
+          {"vertaling":"Hij kon niet basketballen.","woorden":["basketball","couldn't","he","play"],"antwoord":"He couldn't play basketball.","waarom":"Eerst wie of wat: *he*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *basketball*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Ik kon een plan maken.","woorden":["plan","made","I","a","could","make"],"over":"made","antwoord":"I could make a plan.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a plan*."},
+          {"vertaling":"Mijn zus kon in de tuin werken.","woorden":["garden","the","could","worked","my","in","sister","work"],"over":"worked","antwoord":"My sister could work in the garden.","waarom":"Eerst wie of wat: *my sister*. Dan *could*. Dan het werkwoord: *work*. Dan de rest: *in the garden*."},
+          {"vertaling":"Mijn ouders konden hun fiets verkopen.","woorden":["could","bike","sold","parents","my","their","sell"],"over":"sold","antwoord":"My parents could sell their bike.","waarom":"Eerst wie of wat: *my parents*. Dan *could*. Dan het werkwoord: *sell*. Dan de rest: *their bike*."},
+          {"vertaling":"Jij kon niet in een winkel werken.","woorden":["in","you","worked","couldn't","a","work","shop"],"over":"worked","antwoord":"You couldn't work in a shop.","waarom":"Eerst wie of wat: *you*. Dan *couldn't*. Dan het werkwoord: *work*. Dan de rest: *in a shop*."},
+          {"vertaling":"Amir kon in de zee zwemmen.","woorden":["the","in","swim","Amir","sea","swam","could"],"over":"swam","antwoord":"Amir could swim in the sea.","waarom":"Eerst wie of wat: *Amir*. Dan *could*. Dan het werkwoord: *swim*. Dan de rest: *in the sea*.","ookGoed":["In the sea Amir could swim."]},
+          {"vertaling":"Wij konden niet met de trein reizen.","woorden":["by","we","travelled","train","travel","couldn't"],"over":"travelled","antwoord":"We couldn't travel by train.","waarom":"Eerst wie of wat: *we*. Dan *couldn't*. Dan het werkwoord: *travel*. Dan de rest: *by train*."},
+          {"vertaling":"Zij kon strips tekenen.","woorden":["could","draw","she","cartoons","drew"],"over":"drew","antwoord":"She could draw cartoons.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *draw*. Dan de rest: *cartoons*."},
+          {"vertaling":"Onze buren konden voetballen.","woorden":["played","neighbours","play","could","our","football"],"over":"played","antwoord":"Our neighbours could play football.","waarom":"Eerst wie of wat: *our neighbours*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *football*."},
+          {"vertaling":"Hij kon niet in een toneelstuk spelen.","woorden":["acted","in","couldn't","play","a","he","act"],"over":"acted","antwoord":"He couldn't act in a play.","waarom":"Eerst wie of wat: *he*. Dan *couldn't*. Dan het werkwoord: *act*. Dan de rest: *in a play*."},
+          {"vertaling":"Mijn moeder kon een verjaardagskaart maken.","woorden":["card","made","mum","a","could","birthday","my","make"],"over":"made","antwoord":"My mum could make a birthday card.","waarom":"Eerst wie of wat: *my mum*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a birthday card*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Mijn zus kon de tv uitzetten.","woorden":["off","the","could","sister","turn","my","TV"],"antwoord":"My sister could turn off the TV.","waarom":"Eerst wie of wat: *my sister*. Dan *could*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*.","ookGoed":["My sister could turn the TV off."]},
+          {"vertaling":"Zij kon de deur niet dichtdoen.","woorden":["the","she","close","couldn't","door"],"antwoord":"She couldn't close the door.","waarom":"Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *close*. Dan de rest: *the door*."},
+          {"vertaling":"Jij kon de kaartjes kopen.","woorden":["could","buy","tickets","the","you"],"antwoord":"You could buy the tickets.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *buy*. Dan de rest: *the tickets*."},
+          {"vertaling":"Zij konden Engels spreken.","woorden":["speak","they","English","could"],"antwoord":"They could speak English.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *speak*. Dan de rest: *English*."},
+          {"vertaling":"Mijn moeder kon niet in een tent slapen.","woorden":["tent","my","mum","a","couldn't","in","sleep"],"antwoord":"My mum couldn't sleep in a tent.","waarom":"Eerst wie of wat: *my mum*. Dan *couldn't*. Dan het werkwoord: *sleep*. Dan de rest: *in a tent*."},
+          {"vertaling":"Wij konden in de keuken dansen.","woorden":["in","the","we","could","kitchen","dance"],"antwoord":"We could dance in the kitchen.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *dance*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen we could dance."]},
+          {"vertaling":"Ik kon een boom planten.","woorden":["could","plant","a","I","tree"],"antwoord":"I could plant a tree.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *plant*. Dan de rest: *a tree*."},
+          {"vertaling":"Hij kon niet op een boerderij werken.","woorden":["work","he","a","farm","couldn't","on"],"antwoord":"He couldn't work on a farm.","waarom":"Eerst wie of wat: *he*. Dan *couldn't*. Dan het werkwoord: *work*. Dan de rest: *on a farm*."},
+          {"vertaling":"De kinderen konden hockeyen.","woorden":["could","play","children","hockey","the"],"antwoord":"The children could play hockey.","waarom":"Eerst wie of wat: *the children*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *hockey*."},
+          {"vertaling":"Mijn broer kon het ontbijt klaarmaken.","woorden":["breakfast","my","could","make","brother"],"antwoord":"My brother could make breakfast.","waarom":"Eerst wie of wat: *my brother*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *breakfast*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Tom kon in het park wandelen.","woorden":["walk","could","the","Tom","in","park"],"antwoord":"Tom could walk in the park.","waarom":"Eerst wie of wat: *Tom*. Dan *could*. Dan het werkwoord: *walk*. Dan de rest: *in the park*.","ookGoed":["In the park Tom could walk."]},
+          {"vertaling":"Zij konden niet in de tuin werken.","woorden":["garden","work","couldn't","they","in","the"],"antwoord":"They couldn't work in the garden.","waarom":"Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *work*. Dan de rest: *in the garden*."},
+          {"vertaling":"Mijn vrienden konden een bericht sturen.","woorden":["friends","could","send","message","my","a"],"antwoord":"My friends could send a message.","waarom":"Eerst wie of wat: *my friends*. Dan *could*. Dan het werkwoord: *send*. Dan de rest: *a message*."},
+          {"vertaling":"Wij konden niet naar school fietsen.","woorden":["school","cycle","couldn't","we","to"],"antwoord":"We couldn't cycle to school.","waarom":"Eerst wie of wat: *we*. Dan *couldn't*. Dan het werkwoord: *cycle*. Dan de rest: *to school*."},
+          {"vertaling":"Noor kon een Engels boek lezen.","woorden":["an","read","book","could","Noor","English"],"antwoord":"Noor could read an English book.","waarom":"Eerst wie of wat: *Noor*. Dan *could*. Dan het werkwoord: *read*. Dan de rest: *an English book*."},
+          {"vertaling":"Ik kon de keuken niet verven.","woorden":["paint","couldn't","kitchen","I","the"],"antwoord":"I couldn't paint the kitchen.","waarom":"Eerst wie of wat: *I*. Dan *couldn't*. Dan het werkwoord: *paint*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Lisa kon tennissen.","woorden":["tennis","could","play","Lisa"],"antwoord":"Lisa could play tennis.","waarom":"Eerst wie of wat: *Lisa*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *tennis*."},
+          {"vertaling":"Sam kon een puzzel maken.","woorden":["could","Sam","a","puzzle","do"],"antwoord":"Sam could do a puzzle.","waarom":"Eerst wie of wat: *Sam*. Dan *could*. Dan het werkwoord: *do*. Dan de rest: *a puzzle*."},
+          {"vertaling":"Onze buren konden een pizza bestellen.","woorden":["order","a","pizza","could","neighbours","our"],"antwoord":"Our neighbours could order a pizza.","waarom":"Eerst wie of wat: *our neighbours*. Dan *could*. Dan het werkwoord: *order*. Dan de rest: *a pizza*."},
+          {"vertaling":"Jij kon het dak niet repareren.","woorden":["roof","couldn't","the","you","fix"],"antwoord":"You couldn't fix the roof.","waarom":"Eerst wie of wat: *you*. Dan *couldn't*. Dan het werkwoord: *fix*. Dan de rest: *the roof*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Tom en Lisa konden nieuwe woorden leren.","woorden":["words","learned","learn","Tom","new","Lisa","could","and"],"over":"learned","antwoord":"Tom and Lisa could learn new words.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *could*. Dan het werkwoord: *learn*. Dan de rest: *new words*.","ookGoed":["Lisa and Tom could learn new words."]},
+          {"vertaling":"De meisjes konden op het feest dansen.","woorden":["party","girls","the","the","at","dance","danced","could"],"over":"danced","antwoord":"The girls could dance at the party.","waarom":"Eerst wie of wat: *the girls*. Dan *could*. Dan het werkwoord: *dance*. Dan de rest: *at the party*.","ookGoed":["At the party the girls could dance."]},
+          {"vertaling":"Wij konden niet in een boom klimmen.","woorden":["a","climb","couldn't","we","tree","climbed"],"over":"climbed","antwoord":"We couldn't climb a tree.","waarom":"Eerst wie of wat: *we*. Dan *couldn't*. Dan het werkwoord: *climb*. Dan de rest: *a tree*."},
+          {"vertaling":"Tom kon in de keuken helpen.","woorden":["in","help","Tom","helped","the","could","kitchen"],"over":"helped","antwoord":"Tom could help in the kitchen.","waarom":"Eerst wie of wat: *Tom*. Dan *could*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen Tom could help."]},
+          {"vertaling":"Zij kon geen foto's maken.","woorden":["took","couldn't","she","take","photos"],"over":"took","antwoord":"She couldn't take photos.","waarom":"Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *take*. Dan de rest: *photos*."},
+          {"vertaling":"Ik kon een sneeuwpop maken.","woorden":["snowman","I","build","could","built","a"],"over":"built","antwoord":"I could build a snowman.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *build*. Dan de rest: *a snowman*."},
+          {"vertaling":"Hij kon piano spelen.","woorden":["play","could","piano","the","he","played"],"over":"played","antwoord":"He could play the piano.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *the piano*."},
+          {"vertaling":"Zij konden het avondeten klaarmaken.","woorden":["cooked","cook","they","dinner","could"],"over":"cooked","antwoord":"They could cook dinner.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *cook*. Dan de rest: *dinner*."},
+          {"vertaling":"Jij kon hockeyen.","woorden":["play","could","you","hockey","played"],"over":"played","antwoord":"You could play hockey.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *hockey*."},
+          {"vertaling":"Wij konden iets te drinken bestellen.","woorden":["ordered","we","order","a","could","drink"],"over":"ordered","antwoord":"We could order a drink.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *order*. Dan de rest: *a drink*."}] },
+        { "soort": "ordenen", "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*.", "vragen": [
+          {"van":"I can't sleep.","vertaling":"Ik kon niet slapen.","woorden":["sleep","I","couldn't"],"antwoord":"I couldn't sleep.","waarom":85},
+          {"van":"He can play the guitar.","vertaling":"Hij kon gitaar spelen.","woorden":["play","he","could","guitar","the"],"antwoord":"He could play the guitar.","waarom":85},
+          {"van":"We can't find the station.","vertaling":"Wij konden het station niet vinden.","woorden":["find","station","couldn't","we","the"],"antwoord":"We couldn't find the station.","waarom":85},
+          {"van":"She can bake biscuits.","vertaling":"Zij kon koekjes bakken.","woorden":["bake","she","could","biscuits"],"antwoord":"She could bake biscuits.","waarom":85},
+          {"van":"You can read a book.","vertaling":"Jij kon een boek lezen.","woorden":["read","you","a","could","book"],"antwoord":"You could read a book.","waarom":85},
+          {"van":"Tom can't read an English book.","vertaling":"Tom kon geen Engels boek lezen.","woorden":["couldn't","an","Tom","English","book","read"],"antwoord":"Tom couldn't read an English book.","waarom":85},
+          {"van":"They can write an email.","vertaling":"Zij konden een e-mail schrijven.","woorden":["an","email","they","could","write"],"antwoord":"They could write an email.","waarom":85},
+          {"van":"The girl can't go skiing.","vertaling":"Het meisje kon niet skiën.","woorden":["girl","go","the","skiing","couldn't"],"antwoord":"The girl couldn't go skiing.","waarom":85},
+          {"van":"I can sell my bike.","vertaling":"Ik kon mijn fiets verkopen.","woorden":["sell","could","my","I","bike"],"antwoord":"I could sell my bike.","waarom":85},
+          {"van":"He can learn new words.","vertaling":"Hij kon nieuwe woorden leren.","woorden":["learn","words","could","new","he"],"antwoord":"He could learn new words.","waarom":85}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Emma kon een paard tekenen.","woorden":["a","horse","draw","Emma","could"],"antwoord":"Emma could draw a horse.","waarom":"Eerst wie of wat: *Emma*. Dan *could*. Dan het werkwoord: *draw*. Dan de rest: *a horse*."},
+          {"vertaling":"Zij konden geen strips tekenen.","woorden":["draw","cartoons","couldn't","they"],"antwoord":"They couldn't draw cartoons.","waarom":"Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *draw*. Dan de rest: *cartoons*."},
+          {"vertaling":"De jongens konden de ramen lappen.","woorden":["could","windows","the","clean","the","boys"],"antwoord":"The boys could clean the windows.","waarom":"Eerst wie of wat: *the boys*. Dan *could*. Dan het werkwoord: *clean*. Dan de rest: *the windows*."},
+          {"vertaling":"Mijn oom kon een verjaardagskaart maken.","woorden":["make","uncle","birthday","card","could","a","my"],"antwoord":"My uncle could make a birthday card.","waarom":"Eerst wie of wat: *my uncle*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a birthday card*."},
+          {"vertaling":"Amir kon een salade maken.","woorden":["a","Amir","make","salad","could"],"antwoord":"Amir could make a salad.","waarom":"Eerst wie of wat: *Amir*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a salad*."},
+          {"vertaling":"Zij kon het hek verven.","woorden":["fence","could","paint","she","the"],"antwoord":"She could paint the fence.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *paint*. Dan de rest: *the fence*."},
+          {"vertaling":"Jij kon een brief schrijven.","woorden":["letter","could","a","write","you"],"antwoord":"You could write a letter.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *write*. Dan de rest: *a letter*."},
+          {"vertaling":"Zij konden schaatsen.","woorden":["skating","they","go","could"],"antwoord":"They could go skating.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *go*. Dan de rest: *skating*."},
+          {"vertaling":"Mijn vader kon de computer niet repareren.","woorden":["fix","couldn't","dad","the","computer","my"],"antwoord":"My dad couldn't fix the computer.","waarom":"Eerst wie of wat: *my dad*. Dan *couldn't*. Dan het werkwoord: *fix*. Dan de rest: *the computer*."},
+          {"vertaling":"Wij konden onze fiets schoonmaken.","woorden":["could","clean","our","we","bike"],"antwoord":"We could clean our bike.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *clean*. Dan de rest: *our bike*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"De jongen kon niet op het feest dansen.","woorden":["boy","at","dance","couldn't","party","the","the"],"antwoord":"The boy couldn't dance at the party.","waarom":"Eerst wie of wat: *the boy*. Dan *couldn't*. Dan het werkwoord: *dance*. Dan de rest: *at the party*.","ookGoed":["At the party the boy couldn't dance."]},
+          {"vertaling":"Ik kon een vis vangen.","woorden":["fish","catch","I","a","could"],"antwoord":"I could catch a fish.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *catch*. Dan de rest: *a fish*."},
+          {"vertaling":"Hij kon in de keuken helpen.","woorden":["the","help","he","kitchen","could","in"],"antwoord":"He could help in the kitchen.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen he could help."]},
+          {"vertaling":"Zij kon haar fiets repareren.","woorden":["her","she","bike","fix","could"],"antwoord":"She could fix her bike.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *fix*. Dan de rest: *her bike*."},
+          {"vertaling":"Jij kon de buren helpen.","woorden":["could","neighbours","you","the","help"],"antwoord":"You could help the neighbours.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *help*. Dan de rest: *the neighbours*."},
+          {"vertaling":"Zij konden in het meer zwemmen.","woorden":["the","swim","lake","could","they","in"],"antwoord":"They could swim in the lake.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *swim*. Dan de rest: *in the lake*.","ookGoed":["In the lake they could swim."]},
+          {"vertaling":"Tom en Lisa konden de kat voeren.","woorden":["Lisa","the","and","Tom","could","cat","feed"],"antwoord":"Tom and Lisa could feed the cat.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *could*. Dan het werkwoord: *feed*. Dan de rest: *the cat*.","ookGoed":["Lisa and Tom could feed the cat."]},
+          {"vertaling":"Hij kon zijn fiets verkopen.","woorden":["could","bike","sell","his","he"],"antwoord":"He could sell his bike.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *sell*. Dan de rest: *his bike*."},
+          {"vertaling":"Zij kon met de trein reizen.","woorden":["train","by","travel","could","she"],"antwoord":"She could travel by train.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *travel*. Dan de rest: *by train*."},
+          {"vertaling":"Mijn broer kon niet kaarten.","woorden":["play","cards","couldn't","brother","my"],"antwoord":"My brother couldn't play cards.","waarom":"Eerst wie of wat: *my brother*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *cards*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Noor kon geen mop vertellen.","woorden":["tell","Noor","joke","a","couldn't","told"],"over":"told","antwoord":"Noor couldn't tell a joke.","waarom":"Eerst wie of wat: *Noor*. Dan *couldn't*. Dan het werkwoord: *tell*. Dan de rest: *a joke*."},
+          {"vertaling":"Zij kon het raam opendoen.","woorden":["window","opened","she","could","the","open"],"over":"opened","antwoord":"She could open the window.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *open*. Dan de rest: *the window*."},
+          {"vertaling":"Emma kon niet in een koor zingen.","woorden":["a","Emma","sing","in","couldn't","choir","sang"],"over":"sang","antwoord":"Emma couldn't sing in a choir.","waarom":"Eerst wie of wat: *Emma*. Dan *couldn't*. Dan het werkwoord: *sing*. Dan de rest: *in a choir*."},
+          {"vertaling":"Ik kon een taart bakken.","woorden":["bake","I","baked","a","cake","could"],"over":"baked","antwoord":"I could bake a cake.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *bake*. Dan de rest: *a cake*."},
+          {"vertaling":"Het meisje kon geen soep maken.","woorden":["make","the","couldn't","soup","girl","made"],"over":"made","antwoord":"The girl couldn't make soup.","waarom":"Eerst wie of wat: *the girl*. Dan *couldn't*. Dan het werkwoord: *make*. Dan de rest: *soup*."},
+          {"vertaling":"Hij kon thee zetten.","woorden":["tea","could","made","make","he"],"over":"made","antwoord":"He could make tea.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *tea*."},
+          {"vertaling":"Zij konden de rekening betalen.","woorden":["the","could","paid","they","pay","bill"],"over":"paid","antwoord":"They could pay the bill.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *pay*. Dan de rest: *the bill*."},
+          {"vertaling":"De jongens konden geen gedicht schrijven.","woorden":["couldn't","the","poem","boys","write","a","wrote"],"over":"wrote","antwoord":"The boys couldn't write a poem.","waarom":"Eerst wie of wat: *the boys*. Dan *couldn't*. Dan het werkwoord: *write*. Dan de rest: *a poem*."},
+          {"vertaling":"Jij kon in het meer zwemmen.","woorden":["swam","swim","could","lake","in","you","the"],"over":"swam","antwoord":"You could swim in the lake.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *swim*. Dan de rest: *in the lake*.","ookGoed":["In the lake you could swim."]},
+          {"vertaling":"Wij konden brood bakken.","woorden":["could","bake","we","bread","baked"],"over":"baked","antwoord":"We could bake bread.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *bake*. Dan de rest: *bread*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Jij kon gitaar spelen.","woorden":["play","you","the","guitar","could"],"antwoord":"You could play the guitar.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *the guitar*."},
+          {"vertaling":"Tom kon geen mop vertellen.","woorden":["couldn't","a","tell","joke","Tom"],"antwoord":"Tom couldn't tell a joke.","waarom":"Eerst wie of wat: *Tom*. Dan *couldn't*. Dan het werkwoord: *tell*. Dan de rest: *a joke*."},
+          {"vertaling":"Zij konden hun oma bellen.","woorden":["phone","they","could","grandma","their"],"antwoord":"They could phone their grandma.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *phone*. Dan de rest: *their grandma*."},
+          {"vertaling":"Mijn vrienden konden niet in de zee zwemmen.","woorden":["the","swim","in","friends","couldn't","sea","my"],"antwoord":"My friends couldn't swim in the sea.","waarom":"Eerst wie of wat: *my friends*. Dan *couldn't*. Dan het werkwoord: *swim*. Dan de rest: *in the sea*.","ookGoed":["In the sea my friends couldn't swim."]},
+          {"vertaling":"Wij konden de rekening betalen.","woorden":["pay","could","we","bill","the"],"antwoord":"We could pay the bill.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *pay*. Dan de rest: *the bill*."},
+          {"vertaling":"Ik kon pannenkoeken bakken.","woorden":["pancakes","make","could","I"],"antwoord":"I could make pancakes.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *pancakes*."},
+          {"vertaling":"Hij kon boodschappen doen.","woorden":["shopping","he","the","could","do"],"antwoord":"He could do the shopping.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *do*. Dan de rest: *the shopping*."},
+          {"vertaling":"Sam kon geen foto's maken.","woorden":["photos","take","Sam","couldn't"],"antwoord":"Sam couldn't take photos.","waarom":"Eerst wie of wat: *Sam*. Dan *couldn't*. Dan het werkwoord: *take*. Dan de rest: *photos*."},
+          {"vertaling":"Zij kon haar Engels oefenen.","woorden":["English","she","could","her","practise"],"antwoord":"She could practise her English.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *practise*. Dan de rest: *her English*."},
+          {"vertaling":"Onze buren konden geen taart bakken.","woorden":["cake","a","our","neighbours","bake","couldn't"],"antwoord":"Our neighbours couldn't bake a cake.","waarom":"Eerst wie of wat: *our neighbours*. Dan *couldn't*. Dan het werkwoord: *bake*. Dan de rest: *a cake*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij kon het hek niet verven.","woorden":["paint","the","she","couldn't","painted","fence"],"over":"painted","antwoord":"She couldn't paint the fence.","waarom":"Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *paint*. Dan de rest: *the fence*."},
+          {"vertaling":"Mijn broers konden geld sparen.","woorden":["save","my","saved","some","money","brothers","could"],"over":"saved","antwoord":"My brothers could save some money.","waarom":"Eerst wie of wat: *my brothers*. Dan *could*. Dan het werkwoord: *save*. Dan de rest: *some money*."},
+          {"vertaling":"Ik kon mijn vrienden niet uitnodigen.","woorden":["my","invite","friends","couldn't","invited","I"],"over":"invited","antwoord":"I couldn't invite my friends.","waarom":"Eerst wie of wat: *I*. Dan *couldn't*. Dan het werkwoord: *invite*. Dan de rest: *my friends*."},
+          {"vertaling":"Hij kon een Engels boek lezen.","woorden":["reads","read","an","he","book","English","could"],"over":"reads","antwoord":"He could read an English book.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *read*. Dan de rest: *an English book*."},
+          {"vertaling":"Mijn zus kon niet schaken.","woorden":["sister","my","played","chess","couldn't","play"],"over":"played","antwoord":"My sister couldn't play chess.","waarom":"Eerst wie of wat: *my sister*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *chess*."},
+          {"vertaling":"Zij konden hun tanden poetsen.","woorden":["their","teeth","could","brush","brushed","they"],"over":"brushed","antwoord":"They could brush their teeth.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *brush*. Dan de rest: *their teeth*."},
+          {"vertaling":"Jij kon je fiets schoonmaken.","woorden":["clean","could","cleaned","your","bike","you"],"over":"cleaned","antwoord":"You could clean your bike.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *clean*. Dan de rest: *your bike*."},
+          {"vertaling":"Amir kon de buren niet uitnodigen.","woorden":["couldn't","invite","invited","neighbours","Amir","the"],"over":"invited","antwoord":"Amir couldn't invite the neighbours.","waarom":"Eerst wie of wat: *Amir*. Dan *couldn't*. Dan het werkwoord: *invite*. Dan de rest: *the neighbours*."},
+          {"vertaling":"Wij konden onze handen wassen.","woorden":["hands","could","wash","we","our","washed"],"over":"washed","antwoord":"We could wash our hands.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *wash*. Dan de rest: *our hands*."},
+          {"vertaling":"Mijn oom kon geen filmpje maken.","woorden":["make","a","my","uncle","couldn't","made","video"],"over":"made","antwoord":"My uncle couldn't make a video.","waarom":"Eerst wie of wat: *my uncle*. Dan *couldn't*. Dan het werkwoord: *make*. Dan de rest: *a video*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Jij kon je vrienden uitnodigen.","woorden":["invite","friends","you","could","your"],"antwoord":"You could invite your friends.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *invite*. Dan de rest: *your friends*."},
+          {"vertaling":"Emma kon geen sneeuwpop maken.","woorden":["couldn't","build","snowman","a","Emma"],"antwoord":"Emma couldn't build a snowman.","waarom":"Eerst wie of wat: *Emma*. Dan *couldn't*. Dan het werkwoord: *build*. Dan de rest: *a snowman*."},
+          {"vertaling":"Zij konden het raam opendoen.","woorden":["the","they","window","could","open"],"antwoord":"They could open the window.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *open*. Dan de rest: *the window*."},
+          {"vertaling":"De jongens konden geen piano spelen.","woorden":["boys","piano","play","couldn't","the","the"],"antwoord":"The boys couldn't play the piano.","waarom":"Eerst wie of wat: *the boys*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *the piano*."},
+          {"vertaling":"Wij konden een schilderij maken.","woorden":["could","a","picture","paint","we"],"antwoord":"We could paint a picture.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *paint*. Dan de rest: *a picture*."},
+          {"vertaling":"Ik kon koekjes bakken.","woorden":["bake","I","biscuits","could"],"antwoord":"I could bake biscuits.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *bake*. Dan de rest: *biscuits*."},
+          {"vertaling":"Amir kon geen foto's van vogels maken.","woorden":["take","of","couldn't","photos","birds","Amir"],"antwoord":"Amir couldn't take photos of birds.","waarom":"Eerst wie of wat: *Amir*. Dan *couldn't*. Dan het werkwoord: *take*. Dan de rest: *photos of birds*."},
+          {"vertaling":"Hij kon zijn huiswerk maken.","woorden":["do","homework","he","could","his"],"antwoord":"He could do his homework.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *do*. Dan de rest: *his homework*."},
+          {"vertaling":"Zij kon niet op een paard rijden.","woorden":["horse","a","couldn't","she","ride"],"antwoord":"She couldn't ride a horse.","waarom":"Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *ride*. Dan de rest: *a horse*."},
+          {"vertaling":"Mijn tante kon op de piano oefenen.","woorden":["practise","could","my","piano","aunt","the"],"antwoord":"My aunt could practise the piano.","waarom":"Eerst wie of wat: *my aunt*. Dan *could*. Dan het werkwoord: *practise*. Dan de rest: *the piano*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Het meisje kon een berg beklimmen.","woorden":["climb","could","girl","mountain","a","the"],"antwoord":"The girl could climb a mountain.","waarom":"Eerst wie of wat: *the girl*. Dan *could*. Dan het werkwoord: *climb*. Dan de rest: *a mountain*."},
+          {"vertaling":"Zij konden niet schaken.","woorden":["play","couldn't","they","chess"],"antwoord":"They couldn't play chess.","waarom":"Eerst wie of wat: *they*. Dan *couldn't*. Dan het werkwoord: *play*. Dan de rest: *chess*."},
+          {"vertaling":"Mijn vader kon de tafel dekken.","woorden":["set","the","my","dad","table","could"],"antwoord":"My dad could set the table.","waarom":"Eerst wie of wat: *my dad*. Dan *could*. Dan het werkwoord: *set*. Dan de rest: *the table*."},
+          {"vertaling":"De jongen kon de konijnen voeren.","woorden":["rabbits","feed","could","the","the","boy"],"antwoord":"The boy could feed the rabbits.","waarom":"Eerst wie of wat: *the boy*. Dan *could*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits*."},
+          {"vertaling":"De meisjes konden de vraag beantwoorden.","woorden":["answer","girls","the","question","the","could"],"antwoord":"The girls could answer the question.","waarom":"Eerst wie of wat: *the girls*. Dan *could*. Dan het werkwoord: *answer*. Dan de rest: *the question*."},
+          {"vertaling":"Mijn zus kon de buren uitnodigen.","woorden":["neighbours","the","sister","invite","could","my"],"antwoord":"My sister could invite the neighbours.","waarom":"Eerst wie of wat: *my sister*. Dan *could*. Dan het werkwoord: *invite*. Dan de rest: *the neighbours*."},
+          {"vertaling":"Jij kon de vloer vegen.","woorden":["the","you","floor","could","sweep"],"antwoord":"You could sweep the floor.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *sweep*. Dan de rest: *the floor*."},
+          {"vertaling":"Zij konden in een koor zingen.","woorden":["choir","in","they","a","could","sing"],"antwoord":"They could sing in a choir.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *sing*. Dan de rest: *in a choir*."},
+          {"vertaling":"Mijn moeder kon het avondeten niet klaarmaken.","woorden":["couldn't","my","dinner","cook","mum"],"antwoord":"My mum couldn't cook dinner.","waarom":"Eerst wie of wat: *my mum*. Dan *couldn't*. Dan het werkwoord: *cook*. Dan de rest: *dinner*."},
+          {"vertaling":"Wij konden een liedje zingen.","woorden":["song","could","a","sing","we"],"antwoord":"We could sing a song.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *sing*. Dan de rest: *a song*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij kon yoga doen.","woorden":["could","yoga","do","did","she"],"over":"did","antwoord":"She could do yoga.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *do*. Dan de rest: *yoga*."},
+          {"vertaling":"De kinderen konden geen schilderij maken.","woorden":["paint","picture","a","the","children","couldn't","painted"],"over":"painted","antwoord":"The children couldn't paint a picture.","waarom":"Eerst wie of wat: *the children*. Dan *couldn't*. Dan het werkwoord: *paint*. Dan de rest: *a picture*."},
+          {"vertaling":"Ik kon een verhaal vertellen.","woorden":["tell","story","told","I","could","a"],"over":"told","antwoord":"I could tell a story.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *tell*. Dan de rest: *a story*."},
+          {"vertaling":"Hij kon een lijstje maken.","woorden":["made","make","he","could","list","a"],"over":"made","antwoord":"He could make a list.","waarom":"Eerst wie of wat: *he*. Dan *could*. Dan het werkwoord: *make*. Dan de rest: *a list*."},
+          {"vertaling":"Mijn moeder kon de keuken niet verven.","woorden":["paint","couldn't","kitchen","painted","my","mum","the"],"over":"painted","antwoord":"My mum couldn't paint the kitchen.","waarom":"Eerst wie of wat: *my mum*. Dan *couldn't*. Dan het werkwoord: *paint*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Zij konden hun bureau opruimen.","woorden":["tidied","their","desk","tidy","could","they"],"over":"tidied","antwoord":"They could tidy their desk.","waarom":"Eerst wie of wat: *they*. Dan *could*. Dan het werkwoord: *tidy*. Dan de rest: *their desk*."},
+          {"vertaling":"Jij kon de keuken schoonmaken.","woorden":["clean","you","the","could","kitchen","cleaned"],"over":"cleaned","antwoord":"You could clean the kitchen.","waarom":"Eerst wie of wat: *you*. Dan *could*. Dan het werkwoord: *clean*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Wij konden een puzzel maken.","woorden":["a","do","we","did","could","puzzle"],"over":"did","antwoord":"We could do a puzzle.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *do*. Dan de rest: *a puzzle*."},
+          {"vertaling":"Zij kon vissen.","woorden":["went","she","could","go","fishing"],"over":"went","antwoord":"She could go fishing.","waarom":"Eerst wie of wat: *she*. Dan *could*. Dan het werkwoord: *go*. Dan de rest: *fishing*."},
+          {"vertaling":"Ik kon een liedje zingen.","woorden":["song","I","sang","could","a","sing"],"over":"sang","antwoord":"I could sing a song.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *sing*. Dan de rest: *a song*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Tom en Lisa konden geen soep maken.","woorden":["and","couldn't","Lisa","make","Tom","soup"],"antwoord":"Tom and Lisa couldn't make soup.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *couldn't*. Dan het werkwoord: *make*. Dan de rest: *soup*.","ookGoed":["Lisa and Tom couldn't make soup."]},
+          {"vertaling":"Ik kon de hond uitlaten.","woorden":["dog","walk","the","I","could"],"antwoord":"I could walk the dog.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *walk*. Dan de rest: *the dog*."},
+          {"vertaling":"Hij kon niet vissen.","woorden":["fishing","go","couldn't","he"],"antwoord":"He couldn't go fishing.","waarom":"Eerst wie of wat: *he*. Dan *couldn't*. Dan het werkwoord: *go*. Dan de rest: *fishing*."},
+          {"vertaling":"De kinderen konden drummen.","woorden":["drums","children","play","could","the","the"],"antwoord":"The children could play the drums.","waarom":"Eerst wie of wat: *the children*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *the drums*."},
+          {"vertaling":"Zij kon geen boomhut bouwen.","woorden":["a","she","treehouse","build","couldn't"],"antwoord":"She couldn't build a treehouse.","waarom":"Eerst wie of wat: *she*. Dan *couldn't*. Dan het werkwoord: *build*. Dan de rest: *a treehouse*."},
+          {"vertaling":"Mijn broer kon brood bakken.","woorden":["bake","brother","my","could","bread"],"antwoord":"My brother could bake bread.","waarom":"Eerst wie of wat: *my brother*. Dan *could*. Dan het werkwoord: *bake*. Dan de rest: *bread*."},
+          {"vertaling":"Jij kon niet naar je werk fietsen.","woorden":["cycle","to","work","you","couldn't"],"antwoord":"You couldn't cycle to work.","waarom":"Eerst wie of wat: *you*. Dan *couldn't*. Dan het werkwoord: *cycle*. Dan de rest: *to work*."},
+          {"vertaling":"Tom kon volleyballen.","woorden":["play","could","volleyball","Tom"],"antwoord":"Tom could play volleyball.","waarom":"Eerst wie of wat: *Tom*. Dan *could*. Dan het werkwoord: *play*. Dan de rest: *volleyball*."},
+          {"vertaling":"Wij konden het gras maaien.","woorden":["grass","could","the","we","cut"],"antwoord":"We could cut the grass.","waarom":"Eerst wie of wat: *we*. Dan *could*. Dan het werkwoord: *cut*. Dan de rest: *the grass*."},
+          {"vertaling":"Ik kon de telefoon opnemen.","woorden":["the","could","phone","I","answer"],"antwoord":"I could answer the phone.","waarom":"Eerst wie of wat: *I*. Dan *could*. Dan het werkwoord: *answer*. Dan de rest: *the phone*."}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ het goede woord", "fout": {"not":"*not* alleen is niet genoeg. Kijk in de uitleg.","anders":"Typ *could* of *couldn't*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"My arm was broken. I ___ write.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn arm was gebroken. Ik kon niet schrijven.","waarom":"Mijn arm was gebroken. Het lukte dus niet: *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"___ you close the window, please?","antwoord":"could","ookGoed":{"can":90},"vertaling":"Zou je het raam kunnen dichtdoen, alsjeblieft?","waarom":3,"fout":{"couldn't":14}},
+          {"zin":"The shop was open. We ___ buy milk.","antwoord":"could","vertaling":"De winkel was open. Wij konden melk kopen.","waarom":73,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The door was locked. He ___ go in.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De deur was op slot. Hij kon niet naar binnen gaan.","waarom":"De deur was op slot. Het lukte dus niet: *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The water was too cold. We ___ swim.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het water was te koud. Wij konden niet zwemmen.","waarom":"Het water was te koud. Het lukte dus niet: *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"She was very strong. She ___ lift a car.","antwoord":"could","vertaling":"Zij was heel sterk. Zij kon een auto optillen.","waarom":"Zij was heel sterk. Het lukte dus: *could*.","fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"___ I have some water, please?","antwoord":"could","ookGoed":{"can":90},"vertaling":"Zou ik wat water mogen, alsjeblieft?","waarom":"Je vraagt vriendelijk om iets: *could*.","fout":{"couldn't":"Er staat *please*. Je vraagt vriendelijk om iets. Dan gebruik je geen *not*."}},
+          {"zin":"The bus was full. I ___ sit down.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De bus was vol. Ik kon niet gaan zitten.","waarom":"De bus was vol. Het lukte dus niet: *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was a clear night. We ___ see the stars.","antwoord":"could","vertaling":"Het was een heldere nacht. Wij konden de sterren zien.","waarom":"De nacht was helder. Het lukte dus: *could*.","fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The question was very difficult. I ___ answer it.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De vraag was heel moeilijk. Ik kon hem niet beantwoorden.","waarom":"De vraag was heel moeilijk. Het lukte dus niet: *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can","zin":"The window was open. The bird ___ fly out.","antwoord":"could","vertaling":"Het raam was open. De vogel kon naar buiten vliegen.","waarom":"Het raam was open. Het lukte dus. Dan gebruik je *could*.","fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"The snow was very deep. We ___ walk.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De sneeuw was heel diep. Wij konden niet lopen.","waarom":"Er lag veel sneeuw. Het lukte niet. Dan gebruik je *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"He was only one. He ___ talk.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Hij was pas één. Hij kon niet praten.","waarom":"Een kind van één kan nog niet praten. Dan gebruik je *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"The door was open. The dog ___ get in.","antwoord":"could","vertaling":"De deur was open. De hond kon naar binnen.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can","zin":"He was six, and he ___ already ride a bike.","antwoord":"could","vertaling":"Hij was zes, en hij kon al fietsen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"The test was easy. They ___ answer every question.","antwoord":"could","vertaling":"De toets was makkelijk. Zij konden elke vraag beantwoorden.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"The test was difficult. She ___ answer the last question.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Zij kon de laatste vraag niet beantwoorden.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"___ you phone me tonight, please?","antwoord":"could","ookGoed":{"can":90},"vertaling":"Zou je mij vanavond kunnen bellen, alsjeblieft?","waarom":3,"fout":{"couldn't":2}},
+          {"foutWoord":"can't","zin":"It rained all weekend. We ___ have a picnic.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het regende het hele weekend. Wij konden niet picknicken.","waarom":1,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"My brother's leg was broken. He ___ play football.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van mijn broer was gebroken. Hij kon niet voetballen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"My phone was broken. I ___ call you.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn telefoon was kapot. Ik kon je niet bellen.","waarom":"Met een kapotte telefoon lukt bellen niet. Dan gebruik je *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"He was a good swimmer. He ___ swim for hours.","antwoord":"could","vertaling":"Hij was een goede zwemmer. Hij kon uren zwemmen.","waarom":"Bij een goede zwemmer lukt dat. Dan gebruik je *could*.","fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"___ you pass the salt, please?","antwoord":"could","ookGoed":{"can":90},"vertaling":"Kun je het zout doorgeven, alsjeblieft?","waarom":"Je vraagt vriendelijk om hulp. Dan begin je met *could*.","fout":{"couldn't":2}},
+          {"zin":"The road was closed. We ___ drive home.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De weg was dicht. Wij konden niet naar huis rijden.","waarom":"De weg was dicht. Dan lukt naar huis rijden niet. Dan gebruik je *couldn't*.","fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My phone was broken. I ___ listen to music.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn telefoon was kapot. Ik kon niet naar muziek luisteren.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was very dark outside. I ___ see the road.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel donker buiten. Ik kon de weg niet zien.","waarom":6,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. They ___ hear the phone.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Zij konden de telefoon niet horen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The door was open. The dog ___ get out.","antwoord":"could","vertaling":"De deur was open. De hond kon naar buiten.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"He was six, and he ___ already swim.","antwoord":"could","vertaling":"Hij was zes, en hij kon al zwemmen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was easy. I ___ answer every question.","antwoord":"could","vertaling":"De toets was makkelijk. Ik kon elke vraag beantwoorden.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.", "vragen": [
+          {"van":"She can dance.","vertaling":"Zij kon dansen.","antwoord":"She could dance.","waarom":85},
+          {"van":"They can't come.","vertaling":"Zij konden niet komen.","antwoord":"They couldn't come.","waarom":85},
+          {"van":"I can see the sea.","vertaling":"Ik kon de zee zien.","antwoord":"I could see the sea.","waarom":85},
+          {"van":"They can feed the cat.","vertaling":"Zij konden de kat voeren.","antwoord":"They could feed the cat.","waarom":85},
+          {"van":"The children can't travel by train.","vertaling":"De kinderen konden niet met de trein reizen.","antwoord":"The children couldn't travel by train.","waarom":85},
+          {"van":"He can draw a horse.","vertaling":"Hij kon een paard tekenen.","antwoord":"He could draw a horse.","waarom":85},
+          {"van":"She can practise her English.","vertaling":"Zij kon haar Engels oefenen.","antwoord":"She could practise her English.","waarom":85},
+          {"van":"You can open the window.","vertaling":"Jij kon het raam opendoen.","antwoord":"You could open the window.","waarom":85},
+          {"van":"We can borrow a pen.","vertaling":"Wij konden een pen lenen.","antwoord":"We could borrow a pen.","waarom":85},
+          {"van":"My mum can ask a question.","vertaling":"Mijn moeder kon een vraag stellen.","antwoord":"My mum could ask a question.","waarom":85}] },
+        { "soort": "zin-typen", "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"I / cycle / to school","antwoord":"I could cycle to school.","vertaling":"Ik kon naar school fietsen.","waarom":91},
+          {"van":"the girls / take / the bus","antwoord":"The girls couldn't take the bus.","ookGoed":["The girls could not take the bus."],"vertaling":"De meisjes konden de bus niet nemen.","waarom":92},
+          {"van":"you / buy / the tickets","antwoord":"You could buy the tickets.","vertaling":"Jij kon de kaartjes kopen.","waarom":91},
+          {"van":"they / draw / cartoons","antwoord":"They couldn't draw cartoons.","ookGoed":["They could not draw cartoons."],"vertaling":"Zij konden geen strips tekenen.","waarom":92},
+          {"van":"my dad / water / the plants","antwoord":"My dad could water the plants.","vertaling":"Mijn vader kon de planten water geven.","waarom":91},
+          {"van":"she / invite / her friends","antwoord":"She couldn't invite her friends.","ookGoed":["She could not invite her friends."],"vertaling":"Zij kon haar vrienden niet uitnodigen.","waarom":92},
+          {"van":"we / play / the guitar","antwoord":"We could play the guitar.","vertaling":"Wij konden gitaar spelen.","waarom":91},
+          {"van":"he / pay / the bill","antwoord":"He couldn't pay the bill.","ookGoed":["He could not pay the bill."],"vertaling":"Hij kon de rekening niet betalen.","waarom":92},
+          {"van":"I / study / for a test","antwoord":"I could study for a test.","vertaling":"Ik kon voor een toets leren.","waarom":91},
+          {"van":"you / read / an English book","antwoord":"You could read an English book.","vertaling":"Jij kon een Engels boek lezen.","waarom":91}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"The supermarket was closed. We can't buy fruit.","antwoord":"We couldn't buy fruit.","ookGoed":["The supermarket was closed. We couldn't buy fruit.","We could not buy fruit.","The supermarket was closed. We could not buy fruit."],"vertaling":"De supermarkt was dicht. Wij konden geen fruit kopen.","waarom":31},
+          {"van":"The supermarket was open. We can buy eggs.","antwoord":"We could buy eggs.","ookGoed":["The supermarket was open. We could buy eggs."],"vertaling":"De supermarkt was open. Wij konden eieren kopen.","waarom":38},
+          {"van":"His phone was broken. He can't use the map.","antwoord":"He couldn't use the map.","ookGoed":["His phone was broken. He couldn't use the map.","He could not use the map.","His phone was broken. He could not use the map."],"vertaling":"Zijn telefoon was kapot. Hij kon de kaart niet gebruiken.","waarom":39},
+          {"van":"It was very foggy outside. We can't see our car.","antwoord":"We couldn't see our car.","ookGoed":["It was very foggy outside. We couldn't see our car.","We could not see our car.","It was very foggy outside. We could not see our car."],"vertaling":"Het was heel mistig buiten. Wij konden onze auto niet zien.","waarom":40},
+          {"van":"The music was very loud. We can't study.","antwoord":"We couldn't study.","ookGoed":["The music was very loud. We couldn't study.","We could not study.","The music was very loud. We could not study."],"vertaling":"De muziek stond heel hard. Wij konden niet leren.","waarom":42},
+          {"van":"The gate was open. The rabbit can get in.","antwoord":"The rabbit could get in.","ookGoed":["The gate was open. The rabbit could get in."],"vertaling":"Het hek was open. Het konijn kon naar binnen.","waarom":57},
+          {"van":"The test was easy. She can finish on time.","antwoord":"She could finish on time.","ookGoed":["The test was easy. She could finish on time."],"vertaling":"De toets was makkelijk. Zij kon op tijd klaar zijn.","waarom":8},
+          {"van":"The test was difficult. They can't finish on time.","antwoord":"They couldn't finish on time.","ookGoed":["The test was difficult. They couldn't finish on time.","They could not finish on time.","The test was difficult. They could not finish on time."],"vertaling":"De toets was moeilijk. Zij konden niet op tijd klaar zijn.","waarom":65},
+          {"van":"It rained all day. We can't go to the beach.","antwoord":"We couldn't go to the beach.","ookGoed":["It rained all day. We couldn't go to the beach.","We could not go to the beach.","It rained all day. We could not go to the beach."],"vertaling":"Het regende de hele dag. Wij konden niet naar het strand gaan.","waarom":1},
+          {"van":"My brother's leg was broken. He can't dance.","antwoord":"He couldn't dance.","ookGoed":["My brother's leg was broken. He couldn't dance.","He could not dance.","My brother's leg was broken. He could not dance."],"vertaling":"Het been van mijn broer was gebroken. Hij kon niet dansen.","waarom":16}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"The test was difficult. We ___ understand the text.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Wij konden de tekst niet begrijpen.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It rained all weekend. We ___ play outside.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het regende het hele weekend. Wij konden niet buiten spelen.","waarom":1,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Ben's leg was broken. He ___ go to school.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Ben was gebroken. Hij kon niet naar school gaan.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Noor was ill. She ___ play the match.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Noor was ziek. Zij kon de wedstrijd niet spelen.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The supermarket was closed. We ___ buy fruit.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De supermarkt was dicht. Wij konden geen fruit kopen.","waarom":31,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The supermarket was open. We ___ buy eggs.","antwoord":"could","vertaling":"De supermarkt was open. Wij konden eieren kopen.","waarom":38,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"His phone was broken. He ___ use the map.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Zijn telefoon was kapot. Hij kon de kaart niet gebruiken.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was very foggy outside. We ___ see our car.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel mistig buiten. Wij konden onze auto niet zien.","waarom":40,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. We ___ study.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Wij konden niet leren.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The gate was open. The rabbit ___ get in.","antwoord":"could","vertaling":"Het hek was open. Het konijn kon naar binnen.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can't","zin":"Lisa was ill. She ___ do her homework.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Lisa was ziek. Zij kon haar huiswerk niet maken.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"The supermarket was closed. We ___ buy tomatoes.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De supermarkt was dicht. Wij konden geen tomaten kopen.","waarom":31,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"My phone was broken. I ___ use the map.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn telefoon was kapot. Ik kon de kaart niet gebruiken.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"It was very foggy outside. We ___ see the sign.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel mistig buiten. Wij konden het bord niet zien.","waarom":40,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"The music was very loud. She ___ hear the phone.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Zij kon de telefoon niet horen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can","zin":"The gate was open. The rabbit ___ get out.","antwoord":"could","vertaling":"Het hek was open. Het konijn kon naar buiten.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"My cousin was five, and he ___ already read.","antwoord":"could","vertaling":"Mijn neef was vijf, en hij kon al lezen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can","zin":"The test was easy. She ___ read every word.","antwoord":"could","vertaling":"De toets was makkelijk. Zij kon elk woord lezen.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"The test was difficult. We ___ finish on time.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Wij konden niet op tijd klaar zijn.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"It rained all day. We ___ paint the fence.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het regende de hele dag. Wij konden het hek niet verven.","waarom":1,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"Ben was five, and he ___ already read.","antwoord":"could","vertaling":"Ben was vijf, en hij kon al lezen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was easy. She ___ finish on time.","antwoord":"could","vertaling":"De toets was makkelijk. Zij kon op tijd klaar zijn.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was difficult. They ___ finish on time.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Zij konden niet op tijd klaar zijn.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It rained all day. We ___ go to the beach.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het regende de hele dag. Wij konden niet naar het strand gaan.","waarom":1,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My brother's leg was broken. He ___ dance.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van mijn broer was gebroken. Hij kon niet dansen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Emma was ill. She ___ do her homework.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Emma was ziek. Zij kon haar huiswerk niet maken.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The shop was closed. We ___ buy tomatoes.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De winkel was dicht. Wij konden geen tomaten kopen.","waarom":72,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The supermarket was open. We ___ buy fruit.","antwoord":"could","vertaling":"De supermarkt was open. Wij konden fruit kopen.","waarom":38,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My phone was broken. I ___ watch videos.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn telefoon was kapot. Ik kon geen filmpjes kijken.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was very foggy outside. I ___ see the house.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel mistig buiten. Ik kon het huis niet zien.","waarom":40,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"The music was very loud. She ___ sleep.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Zij kon niet slapen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The window was open. The cat ___ get out.","antwoord":"could","vertaling":"Het raam was open. De kat kon naar buiten.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My brother was six, and he ___ already ride a bike.","antwoord":"could","vertaling":"Mijn broer was zes, en hij kon al fietsen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was easy. They ___ read every word.","antwoord":"could","vertaling":"De toets was makkelijk. Zij konden elk woord lezen.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was difficult. I ___ answer the last question.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Ik kon de laatste vraag niet beantwoorden.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Tom's leg was broken. He ___ play football.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Tom was gebroken. Hij kon niet voetballen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Lisa was ill. She ___ go to the party.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Lisa was ziek. Zij kon niet naar het feest gaan.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The supermarket was closed. We ___ buy bread.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De supermarkt was dicht. Wij konden geen brood kopen.","waarom":31,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The shop was open. We ___ buy bread.","antwoord":"could","vertaling":"De winkel was open. Wij konden brood kopen.","waarom":73,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Her phone was broken. She ___ take photos.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Haar telefoon was kapot. Zij kon geen foto's maken.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "zin-typen", "opdracht": "Er mist één woord. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"He play football.","antwoord":"He could play football.","vertaling":"Hij kon voetballen.","waarom":91},
+          {"van":"My sister answer the question.","antwoord":"My sister couldn't answer the question.","ookGoed":["My sister could not answer the question."],"vertaling":"Mijn zus kon de vraag niet beantwoorden.","waarom":92},
+          {"van":"She clean her shoes.","antwoord":"She could clean her shoes.","vertaling":"Zij kon haar schoenen poetsen.","waarom":91},
+          {"van":"My uncle play chess.","antwoord":"My uncle couldn't play chess.","ookGoed":["My uncle could not play chess."],"vertaling":"Mijn oom kon niet schaken.","waarom":92},
+          {"van":"We talk to the teacher.","antwoord":"We could talk to the teacher.","vertaling":"Wij konden met de docent praten.","waarom":91},
+          {"van":"Noor open the window.","antwoord":"Noor couldn't open the window.","ookGoed":["Noor could not open the window."],"vertaling":"Noor kon het raam niet opendoen.","waarom":92},
+          {"van":"They walk in the park.","antwoord":"They could walk in the park.","vertaling":"Zij konden in het park wandelen.","waarom":91,"ookGoed":["In the park they could walk."]},
+          {"van":"Lisa save some money.","antwoord":"Lisa could save some money.","vertaling":"Lisa kon geld sparen.","waarom":91},
+          {"van":"My dad bake bread.","antwoord":"My dad could bake bread.","vertaling":"Mijn vader kon brood bakken.","waarom":91},
+          {"van":"The girls ask a question.","antwoord":"The girls could ask a question.","vertaling":"De meisjes konden een vraag stellen.","waarom":91}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"It was very dark outside. We ___ see the sign.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel donker buiten. Wij konden het bord niet zien.","waarom":6,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. I ___ hear you.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Ik kon jou niet horen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The door was open. The bird ___ get in.","antwoord":"could","vertaling":"De deur was open. De vogel kon naar binnen.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My cousin was five, and he ___ already write his name.","antwoord":"could","vertaling":"Mijn neef was vijf, en hij kon al zijn naam schrijven.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was easy. We ___ answer every question.","antwoord":"could","vertaling":"De toets was makkelijk. Wij konden elke vraag beantwoorden.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The test was difficult. She ___ understand the text.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Zij kon de tekst niet begrijpen.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Sam's leg was broken. He ___ climb a tree.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Sam was gebroken. Hij kon niet in een boom klimmen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Emma was ill. She ___ play the match.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Emma was ziek. Zij kon de wedstrijd niet spelen.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The shop was closed. We ___ buy water.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De winkel was dicht. Wij konden geen water kopen.","waarom":72,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The shop was open. We ___ buy water.","antwoord":"could","vertaling":"De winkel was open. Wij konden water kopen.","waarom":73,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can't","zin":"Ben's leg was broken. He ___ ride a bike.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Ben was gebroken. Hij kon niet fietsen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"Noor was ill. She ___ eat anything.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Noor was ziek. Zij kon niets eten.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"The shop was closed. We ___ buy cheese.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De winkel was dicht. Wij konden geen kaas kopen.","waarom":72,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"The shop was open. We ___ buy tomatoes.","antwoord":"could","vertaling":"De winkel was open. Wij konden tomaten kopen.","waarom":73,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"His phone was broken. He ___ send a message.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Zijn telefoon was kapot. Hij kon geen bericht sturen.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"It was very dark outside. We ___ see our car.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel donker buiten. Wij konden onze auto niet zien.","waarom":6,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"The music was very loud. They ___ sleep.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Zij konden niet slapen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"The window was open. The bird ___ get out.","antwoord":"could","vertaling":"Het raam was open. De vogel kon naar buiten.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can","zin":"Ben was six, and he ___ already write his name.","antwoord":"could","vertaling":"Ben was zes, en hij kon al zijn naam schrijven.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"The test was easy. I ___ finish on time.","antwoord":"could","vertaling":"De toets was makkelijk. Ik kon op tijd klaar zijn.","waarom":8,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"My phone was broken. I ___ phone you.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn telefoon was kapot. Ik kon jou niet bellen.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was very foggy outside. I ___ see our car.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel mistig buiten. Ik kon onze auto niet zien.","waarom":40,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. I ___ hear the phone.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Ik kon de telefoon niet horen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The window was open. The rabbit ___ get in.","antwoord":"could","vertaling":"Het raam was open. Het konijn kon naar binnen.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Ben was six, and he ___ already ride a bike.","antwoord":"could","vertaling":"Ben was zes, en hij kon al fietsen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My brother's leg was broken. He ___ run.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van mijn broer was gebroken. Hij kon niet rennen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Lisa was ill. She ___ come to school.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Lisa was ziek. Zij kon niet naar school komen.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The supermarket was closed. We ___ buy cheese.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De supermarkt was dicht. Wij konden geen kaas kopen.","waarom":31,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The supermarket was open. We ___ buy tomatoes.","antwoord":"could","vertaling":"De supermarkt was open. Wij konden tomaten kopen.","waarom":38,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Her phone was broken. She ___ listen to music.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Haar telefoon was kapot. Zij kon niet naar muziek luisteren.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.", "vragen": [
+          {"van":"They can't cycle to school.","vertaling":"Zij konden niet naar school fietsen.","antwoord":"They couldn't cycle to school.","waarom":85},
+          {"van":"Noor can order a drink.","vertaling":"Noor kon iets te drinken bestellen.","antwoord":"Noor could order a drink.","waarom":85},
+          {"van":"My brother can take the train.","vertaling":"Mijn broer kon de trein nemen.","antwoord":"My brother could take the train.","waarom":85},
+          {"van":"She can't go skiing.","vertaling":"Zij kon niet skiën.","antwoord":"She couldn't go skiing.","waarom":85},
+          {"van":"You can climb a tree.","vertaling":"Jij kon in een boom klimmen.","antwoord":"You could climb a tree.","waarom":85},
+          {"van":"Sam can't play hockey.","vertaling":"Sam kon niet hockeyen.","antwoord":"Sam couldn't play hockey.","waarom":85},
+          {"van":"We can write a letter.","vertaling":"Wij konden een brief schrijven.","antwoord":"We could write a letter.","waarom":85},
+          {"van":"I can't work in a shop.","vertaling":"Ik kon niet in een winkel werken.","antwoord":"I couldn't work in a shop.","waarom":85},
+          {"van":"My friends can bake a cake.","vertaling":"Mijn vrienden konden een taart bakken.","antwoord":"My friends could bake a cake.","waarom":85},
+          {"van":"They can't do yoga.","vertaling":"Zij konden geen yoga doen.","antwoord":"They couldn't do yoga.","waarom":85}] },
+        { "soort": "zin-typen", "opdracht": "Zeg het over vroeger. Gebruik *could* of *couldn't*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"they / fix / the roof","antwoord":"They could fix the roof.","vertaling":"Zij konden het dak repareren.","waarom":91},
+          {"van":"Lisa / paint / a picture","antwoord":"Lisa couldn't paint a picture.","ookGoed":["Lisa could not paint a picture."],"vertaling":"Lisa kon geen schilderij maken.","waarom":92},
+          {"van":"she / invite / the neighbours","antwoord":"She could invite the neighbours.","vertaling":"Zij kon de buren uitnodigen.","waarom":91},
+          {"van":"we / work / on a farm","antwoord":"We could work on a farm.","vertaling":"Wij konden op een boerderij werken.","waarom":91},
+          {"van":"he / paint / the fence","antwoord":"He could paint the fence.","vertaling":"Hij kon het hek verven.","waarom":91},
+          {"van":"Amir / order / a pizza","antwoord":"Amir couldn't order a pizza.","ookGoed":["Amir could not order a pizza."],"vertaling":"Amir kon geen pizza bestellen.","waarom":92},
+          {"van":"I / make / a list","antwoord":"I could make a list.","vertaling":"Ik kon een lijstje maken.","waarom":91},
+          {"van":"you / cycle / to work","antwoord":"You could cycle to work.","vertaling":"Jij kon naar je werk fietsen.","waarom":91},
+          {"van":"they / build / a treehouse","antwoord":"They couldn't build a treehouse.","ookGoed":["They could not build a treehouse."],"vertaling":"Zij konden geen boomhut bouwen.","waarom":92},
+          {"van":"Noor / act / in a play","antwoord":"Noor could act in a play.","vertaling":"Noor kon in een toneelstuk spelen.","waarom":91}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"Emma was ill. She can't do her homework.","antwoord":"She couldn't do her homework.","ookGoed":["Emma was ill. She couldn't do her homework.","She could not do her homework.","Emma was ill. She could not do her homework."],"vertaling":"Emma was ziek. Zij kon haar huiswerk niet maken.","waarom":20},
+          {"van":"The shop was closed. We can't buy tomatoes.","antwoord":"We couldn't buy tomatoes.","ookGoed":["The shop was closed. We couldn't buy tomatoes.","We could not buy tomatoes.","The shop was closed. We could not buy tomatoes."],"vertaling":"De winkel was dicht. Wij konden geen tomaten kopen.","waarom":72},
+          {"van":"The supermarket was open. We can buy fruit.","antwoord":"We could buy fruit.","ookGoed":["The supermarket was open. We could buy fruit."],"vertaling":"De supermarkt was open. Wij konden fruit kopen.","waarom":38},
+          {"van":"My phone was broken. I can't watch videos.","antwoord":"I couldn't watch videos.","ookGoed":["My phone was broken. I couldn't watch videos.","I could not watch videos.","My phone was broken. I could not watch videos."],"vertaling":"Mijn telefoon was kapot. Ik kon geen filmpjes kijken.","waarom":39},
+          {"van":"It was very foggy outside. I can't see the house.","antwoord":"I couldn't see the house.","ookGoed":["It was very foggy outside. I couldn't see the house.","I could not see the house.","It was very foggy outside. I could not see the house."],"vertaling":"Het was heel mistig buiten. Ik kon het huis niet zien.","waarom":40},
+          {"van":"The music was very loud. She can't sleep.","antwoord":"She couldn't sleep.","ookGoed":["The music was very loud. She couldn't sleep.","She could not sleep.","The music was very loud. She could not sleep."],"vertaling":"De muziek stond heel hard. Zij kon niet slapen.","waarom":42},
+          {"van":"The window was open. The cat can get out.","antwoord":"The cat could get out.","ookGoed":["The window was open. The cat could get out."],"vertaling":"Het raam was open. De kat kon naar buiten.","waarom":57},
+          {"van":"The test was easy. They can read every word.","antwoord":"They could read every word.","ookGoed":["The test was easy. They could read every word."],"vertaling":"De toets was makkelijk. Zij konden elk woord lezen.","waarom":8},
+          {"van":"The test was difficult. I can't answer the last question.","antwoord":"I couldn't answer the last question.","ookGoed":["The test was difficult. I couldn't answer the last question.","I could not answer the last question.","The test was difficult. I could not answer the last question."],"vertaling":"De toets was moeilijk. Ik kon de laatste vraag niet beantwoorden.","waarom":65},
+          {"van":"Tom's leg was broken. He can't play football.","antwoord":"He couldn't play football.","ookGoed":["Tom's leg was broken. He couldn't play football.","He could not play football.","Tom's leg was broken. He could not play football."],"vertaling":"Het been van Tom was gebroken. Hij kon niet voetballen.","waarom":16}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"It was very dark outside. We ___ see the road.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel donker buiten. Wij konden de weg niet zien.","waarom":6,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. They ___ study.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Zij konden niet leren.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The gate was open. The dog ___ get out.","antwoord":"could","vertaling":"Het hek was open. De hond kon naar buiten.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My brother was five, and he ___ already write his name.","antwoord":"could","vertaling":"Mijn broer was vijf, en hij kon al zijn naam schrijven.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Ben's leg was broken. He ___ dance.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Ben was gebroken. Hij kon niet dansen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My sister was ill. She ___ eat anything.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn zus was ziek. Zij kon niets eten.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"His phone was broken. He ___ take photos.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Zijn telefoon was kapot. Hij kon geen foto's maken.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was very foggy outside. We ___ see the house.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel mistig buiten. Wij konden het huis niet zien.","waarom":40,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. We ___ sleep.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Wij konden niet slapen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The door was open. The cat ___ get out.","antwoord":"could","vertaling":"De deur was open. De kat kon naar buiten.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can't","zin":"The test was difficult. They ___ answer the last question.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De toets was moeilijk. Zij konden de laatste vraag niet beantwoorden.","waarom":65,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"couldn't","zin":"___ you wait for me, please?","antwoord":"could","ookGoed":{"can":90},"vertaling":"Zou je op mij kunnen wachten, alsjeblieft?","waarom":3,"fout":{"couldn't":2}},
+          {"foutWoord":"can't","zin":"It rained all weekend. We ___ work in the garden.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het regende het hele weekend. Wij konden niet in de tuin werken.","waarom":1,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"Tom's leg was broken. He ___ climb a tree.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Tom was gebroken. Hij kon niet in een boom klimmen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"Emma was ill. She ___ come to school.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Emma was ziek. Zij kon niet naar school komen.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"The supermarket was closed. We ___ buy eggs.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De supermarkt was dicht. Wij konden geen eieren kopen.","waarom":31,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can","zin":"The supermarket was open. We ___ buy milk.","antwoord":"could","vertaling":"De supermarkt was open. Wij konden melk kopen.","waarom":38,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"Her phone was broken. She ___ phone you.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Haar telefoon was kapot. Zij kon jou niet bellen.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"can't","zin":"It was very foggy outside. I ___ see the road.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel mistig buiten. Ik kon de weg niet zien.","waarom":40,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"foutWoord":"could","zin":"The music was very loud. We ___ hear you.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Wij konden jou niet horen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *could* of *couldn't*.", "vragen": [
+          {"zin":"My cousin was six, and he ___ already read.","antwoord":"could","vertaling":"Mijn neef was zes, en hij kon al lezen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Tom's leg was broken. He ___ ride a bike.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Tom was gebroken. Hij kon niet fietsen.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Noor was ill. She ___ do her homework.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Noor was ziek. Zij kon haar huiswerk niet maken.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"My phone was broken. I ___ send a message.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Mijn telefoon was kapot. Ik kon geen bericht sturen.","waarom":39,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"It was very dark outside. I ___ see the sign.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het was heel donker buiten. Ik kon het bord niet zien.","waarom":6,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The music was very loud. She ___ hear you.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"De muziek stond heel hard. Zij kon jou niet horen.","waarom":42,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"The window was open. The bird ___ get in.","antwoord":"could","vertaling":"Het raam was open. De vogel kon naar binnen.","waarom":57,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"He was five, and he ___ already swim.","antwoord":"could","vertaling":"Hij was vijf, en hij kon al zwemmen.","waarom":64,"fout":{"couldn't":2,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Sam's leg was broken. He ___ go to school.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Het been van Sam was gebroken. Hij kon niet naar school gaan.","waarom":16,"fout":{"could":0,"can":86,"can't":87,"cannot":88}},
+          {"zin":"Noor was ill. She ___ go to the party.","antwoord":"couldn't","ookGoed":{"could not":89},"vertaling":"Noor was ziek. Zij kon niet naar het feest gaan.","waarom":20,"fout":{"could":0,"can":86,"can't":87,"cannot":88}}] }
+      ] }
+  ],
+  "teksten": [
+    "*could* betekent: het lukte. Past dat hier?",
+    "Het regende. Het lukte dus niet: *couldn't*.",
+    "*couldn't* betekent: het lukte niet. Past dat hier?",
+    "Je vraagt vriendelijk om hulp: *could*.",
+    "Je vraagt vriendelijk om hulp. *are* past daar niet bij.",
+    "Je vraagt vriendelijk om hulp. *have* past daar niet bij.",
+    "Het was donker. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *run*.",
+    "De toets was makkelijk. Het lukte dus: *could*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *find*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *open*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *do*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *did*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *does*.",
+    "Er staat *please*. Je vraagt vriendelijk om hulp. Dan gebruik je geen *not*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *go*.",
+    "Zijn been was gebroken. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *write*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *wrote*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *writes*.",
+    "Zij was ziek. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *close*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *closed*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *closes*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *sing*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *play*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *paint*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *ride*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *clean*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *cleaned*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *cleans*.",
+    "De supermarkt was dicht. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *climb*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *climbed*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *climbs*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *make*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *made*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *makes*.",
+    "De supermarkt was open. Het lukte dus: *could*.",
+    "De telefoon was kapot. Het lukte dus niet: *couldn't*.",
+    "Het was mistig. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *take*.",
+    "De muziek was hard. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *plant*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *planted*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *plants*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *fix*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *fixed*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *fixes*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *played*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *plays*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *draw*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *drew*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *draws*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *work*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *worked*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *works*.",
+    "Het was open. Het lukte dus: *could*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *feed*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *fed*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *feeds*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *bake*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *cook*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *send*.",
+    "Er staat *already*: al. Het lukte dus: *could*.",
+    "De toets was moeilijk. Het lukte dus niet: *couldn't*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *build*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *answer*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *answered*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *answers*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *sang*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *sings*.",
+    "De winkel was dicht. Het lukte dus niet: *couldn't*.",
+    "De winkel was open. Het lukte dus: *could*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *order*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *ordered*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *orders*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *swim*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *read*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *cooked*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *cooks*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *buy*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *swam*.",
+    "Achter *could* en *couldn't* verandert het werkwoord niet. Dus geen *swims*.",
+    "Achter *could* en *couldn't* komt het hele werkwoord: *sleep*.",
+    "*can* wordt *could*. *can't* wordt *couldn't*. Het werkwoord erachter verandert niet.",
+    "*can* gaat over nu. Hier gaat het over vroeger.",
+    "*can't* gaat over nu. Hier gaat het over vroeger.",
+    "*cannot* gaat over nu. Hier gaat het over vroeger.",
+    "*could not* is de lange vorm van *couldn't*. Dat is ook goed.",
+    "*can* kan hier ook. *could* klinkt vriendelijker.",
+    "In de Nederlandse zin staat geen *niet* of *geen*. Dan gebruik je *could*.",
+    "In de Nederlandse zin staat *niet* of *geen*. Dan gebruik je *couldn't*."
   ]
 }

@@ -2,593 +2,716 @@
   "id": "some-any",
   "niveau": "pre-a1",
   "titel": "Quantifiers: some, any",
-  "minuten": 25,
   "doel": "Na deze les weet je wanneer je *some* en wanneer je *any* gebruikt.",
   "uitleg": [
-    {
-      "kop": "*some*: een paar of wat",
+    { "kop": "*some*: een paar of wat",
       "tekst": [
-        "*some* gebruik je in een gewone zin. Je zegt niet precies hoeveel."
-      ],
+        "*some* gebruik je in een gewone zin. Je zegt niet precies hoeveel."],
       "voorbeelden": [
-        { "en": "I have *some* friends in London.", "nl": "Ik heb een paar vrienden in Londen." },
-        { "en": "There is *some* milk.", "nl": "Er is wat melk." }
-      ]
-    },
-    {
-      "kop": "*any* bij niet",
+        {"en":"I ^have^ *some* friends in London.","nl":"Ik heb een paar vrienden in Londen."},
+        {"en":"There ^is^ *some* milk.","nl":"Er is wat melk."}] },
+    { "kop": "*any* bij niet",
       "tekst": [
         "Staat er *don't*, *doesn't*, *isn't* of *aren't*? Dan gebruik je *any*.",
-        "In het Nederlands zeg je dan: geen."
-      ],
+        "In het Nederlands zeg je dan: geen."],
       "voorbeelden": [
-        { "en": "We don't have *any* bread.", "nl": "Wij hebben geen brood." }
-      ]
-    },
-    {
-      "kop": "*any* in een vraag",
+        {"en":"We ~don't~ ^have^ *any* bread.","nl":"Wij hebben geen brood."}] },
+    { "kop": "*any* in een vraag",
       "tekst": [
-        "In de meeste vragen gebruik je *any*."
-      ],
+        "In de meeste vragen gebruik je *any*."],
       "voorbeelden": [
-        { "en": "Do you have *any* questions?", "nl": "Heb jij vragen?" }
-      ]
-    },
-    {
-      "kop": "Let op: iets aanbieden of vragen",
+        {"en":"~Do~ you ^have^ *any* questions?","nl":"Heb jij vragen?"}] },
+    { "kop": "Let op: iets aanbieden of vragen",
       "tekst": [
-        "Bied je iets aan? Of wil je graag iets hebben? Dan gebruik je *some*."
-      ],
+        "Bied je iets aan? Of wil je graag iets hebben? Dan gebruik je *some*."],
       "voorbeelden": [
-        { "en": "Would you like *some* tea?", "nl": "Wil je wat thee?" },
-        { "en": "Can I have *some* tea, please?", "nl": "Mag ik wat thee, alsjeblieft?" }
-      ]
-    }
+        {"en":"~Would~ you ^like^ *some* tea?","nl":"Wil je wat thee?"},
+        {"en":"~Can~ I ^have^ *some* tea, please?","nl":"Mag ik wat thee, alsjeblieft?"}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Kies *some* of *any*.",
-      "opties": ["some", "any"],
-      "vragen": [
-        {
-          "zin": "I have ___ apples.",
-          "antwoord": "some",
-          "vertaling": "Ik heb een paar appels.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "There aren't ___ cookies.",
-          "antwoord": "any",
-          "vertaling": "Er zijn geen koekjes.",
-          "waarom": "In de zin staat *aren't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "zin": "Do you have ___ brothers?",
-          "antwoord": "any",
-          "vertaling": "Heb jij broers?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "We need ___ sugar.",
-          "antwoord": "some",
-          "vertaling": "Wij hebben wat suiker nodig.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "She doesn't eat ___ meat.",
-          "antwoord": "any",
-          "vertaling": "Zij eet geen vlees.",
-          "waarom": "In de zin staat *doesn't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["We have any milk.", "We have some milk."],
-          "antwoord": "We have some milk.",
-          "vertaling": "Wij hebben wat melk.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "We have any milk.": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["She doesn't have any homework today.", "She doesn't have some homework today.", "She doesn't have no homework today."],
-          "antwoord": "She doesn't have any homework today.",
-          "vertaling": "Zij heeft vandaag geen huiswerk.",
-          "waarom": "In de zin staat *doesn't*. Dan gebruik je *any*.",
-          "fout": {
-            "She doesn't have some homework today.": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*.",
-            "She doesn't have no homework today.": "In de zin staat al *doesn't*. Dan zeg je geen *no* meer."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["Do you have any plans for tonight?", "Do you have some plans for tonight?"],
-          "antwoord": "Do you have any plans for tonight?",
-          "vertaling": "Heb je plannen voor vanavond?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "Do you have some plans for tonight?": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "Are there ___ shops near here?",
-          "antwoord": "any",
-          "vertaling": "Zijn er winkels in de buurt?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "There are ___ nice shops in this street.",
-          "antwoord": "some",
-          "vertaling": "Er zijn een paar leuke winkels in deze straat.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "He has ___ new games.",
-          "antwoord": "some",
-          "vertaling": "Hij heeft een paar nieuwe spellen.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "I don't want ___ soup.",
-          "antwoord": "any",
-          "vertaling": "Ik wil geen soep.",
-          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "zin": "Would you like ___ cake?",
-          "antwoord": "some",
-          "vertaling": "Wil je wat taart?",
-          "waarom": "Je biedt iets aan. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "I have ___ questions for you.",
-          "foutWoord": "any",
-          "antwoord": "some",
-          "vertaling": "Ik heb een paar vragen voor jou.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?"
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "There isn't ___ milk in the fridge.",
-          "foutWoord": "some",
-          "antwoord": "any",
-          "vertaling": "Er staat geen melk in de koelkast.",
-          "waarom": "In de zin staat *isn't*. Dan gebruik je *any*.",
-          "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?"
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "We don't have ___ time.",
-          "foutWoord": "some",
-          "antwoord": "any",
-          "vertaling": "Wij hebben geen tijd.",
-          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
-          "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?"
-        },
-        {
-          "zin": "There is ___ juice in the glass.",
-          "antwoord": "some",
-          "vertaling": "Er zit wat sap in het glas.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "Can I have ___ bread, please?",
-          "antwoord": "some",
-          "vertaling": "Mag ik wat brood, alsjeblieft?",
-          "waarom": "Je wilt graag iets hebben. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
-          }
-        },
-        {
-          "zin": "Is there ___ butter?",
-          "antwoord": "any",
-          "vertaling": "Is er boter?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "They don't have ___ money.",
-          "antwoord": "any",
-          "vertaling": "Zij hebben geen geld.",
-          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een gewone zin.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["have", "are", "don't", "wants", "doesn't", "aren't", "buy", "some", "any"],
-          "tekst": "Begin met wie of wat, of met *there*."
-        },
-        "anders": "Begin met wie of wat, of met *there*. Dan komt het werkwoord. *some* en *any* staan voor het ding."
-      },
-      "vragen": [
-        {
-          "vertaling": "Ik heb wat geld.",
-          "woorden": ["some", "money", "have", "I"],
-          "antwoord": "I have some money.",
-          "waarom": "Eerst *I*. Dan *have*. Dan *some money*."
-        },
-        {
-          "vertaling": "Er liggen een paar eieren in de doos.",
-          "woorden": ["some", "are", "in", "eggs", "box", "the", "there"],
-          "antwoord": "There are some eggs in the box.",
-          "ookGoed": ["In the box there are some eggs."],
-          "waarom": "Eerst *there are*. Dan *some eggs*. Dan *in the box*."
-        },
-        {
-          "vertaling": "Wij hebben geen melk.",
-          "woorden": ["any", "we", "have", "don't", "milk"],
-          "antwoord": "We don't have any milk.",
-          "waarom": "Eerst *we*. Dan *don't have*. Dan *any milk*."
-        },
-        {
-          "vertaling": "Ik wil wat ijs.",
-          "woorden": ["cream", "ice", "I", "want", "some"],
-          "antwoord": "I want some ice cream.",
-          "waarom": "Eerst *I*. Dan *want*. Dan *some ice cream*."
-        },
-        {
-          "vertaling": "Zij wil wat sinaasappelsap.",
-          "woorden": ["some", "she", "wants", "orange", "juice"],
-          "antwoord": "She wants some orange juice.",
-          "waarom": "Eerst *she*. Dan *wants*. Dan *some orange juice*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Hij heeft wat hulp nodig.",
-          "woorden": ["needs", "some", "help", "any", "he"],
-          "over": "any",
-          "antwoord": "He needs some help.",
-          "waarom": "Eerst *he*. Dan *needs*. Dan *some help*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Er zit geen suiker in mijn thee.",
-          "woorden": ["no", "my", "tea", "any", "sugar", "isn't", "in", "there"],
-          "over": "no",
-          "antwoord": "There isn't any sugar in my tea.",
-          "ookGoed": ["In my tea there isn't any sugar."],
-          "waarom": "Eerst *there isn't*. Dan *any sugar*. Dan *in my tea*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Ik koop elke week een paar appels.",
-          "woorden": ["week", "I", "buy", "apples", "every", "some", "a"],
-          "over": "a",
-          "antwoord": "I buy some apples every week.",
-          "ookGoed": ["Every week I buy some apples."],
-          "waarom": "Eerst *I*. Dan *buy*. Dan *some apples*. Dan *every week*."
-        },
-        {
-          "vertaling": "Hij heeft geen zussen.",
-          "woorden": ["have", "he", "sisters", "any", "doesn't"],
-          "antwoord": "He doesn't have any sisters.",
-          "waarom": "Eerst *he*. Dan *doesn't have*. Dan *any sisters*."
-        },
-        {
-          "vertaling": "Wij hebben geen eieren.",
-          "woorden": ["eggs", "have", "we", "don't", "any"],
-          "antwoord": "We don't have any eggs.",
-          "waarom": "Eerst *we*. Dan *don't have*. Dan *any eggs*."
-        },
-        {
-          "vertaling": "Er zitten geen pennen in mijn tas.",
-          "woorden": ["bag", "any", "my", "there", "aren't", "pens", "in"],
-          "antwoord": "There aren't any pens in my bag.",
-          "ookGoed": ["In my bag there aren't any pens."],
-          "waarom": "Eerst *there aren't*. Dan *any pens*. Dan *in my bag*."
-        },
-        {
-          "vertaling": "Zij hebben een paar goede ideeën.",
-          "woorden": ["ideas", "have", "some", "they", "good"],
-          "antwoord": "They have some good ideas.",
-          "waarom": "Eerst *they*. Dan *have*. Dan *some good ideas*."
-        },
-        {
-          "vertaling": "Ik heb geen hulp nodig.",
-          "woorden": ["any", "don't", "help", "need", "I"],
-          "antwoord": "I don't need any help.",
-          "waarom": "Eerst *I*. Dan *don't need*. Dan *any help*."
-        },
-        {
-          "opdracht": "Maak er een zin met niet of geen van.",
-          "van": "I have some pens.",
-          "vertaling": "Ik heb geen pennen.",
-          "woorden": ["any", "don't", "have", "I", "pens"],
-          "antwoord": "I don't have any pens.",
-          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
-        },
-        {
-          "opdracht": "Maak er een zin met niet of geen van.",
-          "van": "There is some cheese.",
-          "vertaling": "Er is geen kaas.",
-          "woorden": ["cheese", "isn't", "there", "any"],
-          "antwoord": "There isn't any cheese.",
-          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
-        },
-        {
-          "opdracht": "Maak er een zin met niet of geen van.",
-          "van": "She wants some tea.",
-          "vertaling": "Zij wil geen thee.",
-          "woorden": ["any", "want", "tea", "she", "doesn't"],
-          "antwoord": "She doesn't want any tea.",
-          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
-        },
-        {
-          "vertaling": "Er staan een paar mensen bij de deur.",
-          "woorden": ["are", "people", "there", "door", "the", "at", "some"],
-          "antwoord": "There are some people at the door.",
-          "ookGoed": ["At the door there are some people."],
-          "waarom": "Eerst *there are*. Dan *some people*. Dan *at the door*."
-        },
-        {
-          "vertaling": "Wij kopen elke ochtend wat brood.",
-          "woorden": ["some", "every", "buy", "bread", "we", "morning"],
-          "antwoord": "We buy some bread every morning.",
-          "ookGoed": ["Every morning we buy some bread."],
-          "waarom": "Eerst *we*. Dan *buy*. Dan *some bread*. Dan *every morning*."
-        },
-        {
-          "vertaling": "Mijn broer eet geen groente.",
-          "woorden": ["brother", "my", "any", "vegetables", "doesn't", "eat"],
-          "antwoord": "My brother doesn't eat any vegetables.",
-          "waarom": "Eerst *my brother*. Dan *doesn't eat*. Dan *any vegetables*."
-        },
-        {
-          "vertaling": "Zij heeft een paar mooie foto's.",
-          "woorden": ["has", "nice", "she", "some", "photos"],
-          "antwoord": "She has some nice photos.",
-          "waarom": "Eerst *she*. Dan *has*. Dan *some nice photos*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ het goede woord",
-      "opdracht": "Typ *some* of *any* op de lege plek.",
-      "fout": {
-        "no": "Hier zoek je *some* of *any*.",
-        "anders": "Typ *some* of *any*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "I can see ___ birds.",
-          "antwoord": "some",
-          "vertaling": "Ik zie een paar vogels.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "We don't have ___ homework.",
-          "antwoord": "any",
-          "vertaling": "Wij hebben geen huiswerk.",
-          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "zin": "Do you know ___ English songs?",
-          "antwoord": "any",
-          "vertaling": "Ken jij Engelse liedjes?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "She has ___ money in her pocket.",
-          "antwoord": "some",
-          "vertaling": "Zij heeft wat geld in haar zak.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "There are ___ letters for you.",
-          "antwoord": "some",
-          "vertaling": "Er zijn een paar brieven voor jou.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "any",
-          "zin": "There are ___ cups on the table.",
-          "antwoord": "some",
-          "vertaling": "Er staan een paar kopjes op de tafel.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "some",
-          "zin": "He doesn't need ___ money.",
-          "antwoord": "any",
-          "vertaling": "Hij heeft geen geld nodig.",
-          "waarom": "In de zin staat *doesn't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "some",
-          "zin": "Is there ___ milk in your coffee?",
-          "antwoord": "any",
-          "vertaling": "Zit er melk in jouw koffie?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "My sister doesn't have ___ pets.",
-          "antwoord": "any",
-          "vertaling": "Mijn zus heeft geen huisdieren.",
-          "waarom": "In de zin staat *doesn't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "zin": "I don't know ___ people here.",
-          "antwoord": "any",
-          "vertaling": "Ik ken hier geen mensen.",
-          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "zin": "Would you like ___ water?",
-          "antwoord": "some",
-          "vertaling": "Wil je wat water?",
-          "waarom": "Je biedt iets aan. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
-          }
-        },
-        {
-          "zin": "He buys ___ flowers for his mother.",
-          "antwoord": "some",
-          "vertaling": "Hij koopt wat bloemen voor zijn moeder.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "Is there ___ cheese in the fridge?",
-          "antwoord": "any",
-          "vertaling": "Is er kaas in de koelkast?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.",
-          "van": "We have some plates.",
-          "vertaling": "Wij hebben geen borden.",
-          "antwoord": "We don't have any plates.",
-          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.",
-          "van": "He eats some fruit.",
-          "vertaling": "Hij eet geen fruit.",
-          "antwoord": "He doesn't eat any fruit.",
-          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.",
-          "van": "There are some trees.",
-          "vertaling": "Er zijn geen bomen.",
-          "antwoord": "There aren't any trees.",
-          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
-        },
-        {
-          "zin": "Are there ___ chairs in that room?",
-          "antwoord": "any",
-          "vertaling": "Staan er stoelen in die kamer?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
-          }
-        },
-        {
-          "zin": "There isn't ___ snow this year.",
-          "antwoord": "any",
-          "vertaling": "Er is dit jaar geen sneeuw.",
-          "waarom": "In de zin staat *isn't*. Dan gebruik je *any*.",
-          "fout": {
-            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
-          }
-        },
-        {
-          "zin": "I need ___ help with my homework.",
-          "antwoord": "some",
-          "vertaling": "Ik heb wat hulp nodig bij mijn huiswerk.",
-          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
-          }
-        },
-        {
-          "zin": "Would you like ___ soup?",
-          "antwoord": "some",
-          "vertaling": "Wil je wat soep?",
-          "waarom": "Je biedt iets aan. Dan gebruik je *some*.",
-          "fout": {
-            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "opties": ["some","any"], "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"I have ___ apples.","antwoord":"some","vertaling":"Ik heb een paar appels.","waarom":0,"fout":{"any":1}},
+          {"zin":"There aren't ___ cookies.","antwoord":"any","vertaling":"Er zijn geen koekjes.","waarom":2,"fout":{"some":3}},
+          {"zin":"Do you have ___ brothers?","antwoord":"any","vertaling":"Heb jij broers?","waarom":4,"fout":{"some":5}},
+          {"zin":"We need ___ sugar.","antwoord":"some","vertaling":"Wij hebben wat suiker nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't eat ___ meat.","antwoord":"any","vertaling":"Zij eet geen vlees.","waarom":6,"fout":{"some":3}},
+          {"zin":"Are there ___ shops near here?","antwoord":"any","vertaling":"Zijn er winkels in de buurt?","waarom":4,"fout":{"some":5}},
+          {"zin":"He has ___ new games.","antwoord":"some","vertaling":"Hij heeft een paar nieuwe spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't want ___ soup.","antwoord":"any","vertaling":"Ik wil geen soep.","waarom":7,"fout":{"some":3}},
+          {"zin":"Would you like ___ cake?","antwoord":"some","vertaling":"Wil je wat taart?","waarom":8,"fout":{"any":9}},
+          {"zin":"There is ___ juice in the glass.","antwoord":"some","vertaling":"Er zit wat sap in het glas.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"We have ___ milk.","opties":["any","some"],"antwoord":"some","vertaling":"Wij hebben wat melk.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't have ___ homework today.","opties":["any","some","no"],"antwoord":"any","vertaling":"Zij heeft vandaag geen huiswerk.","waarom":6,"fout":{"some":3,"no":"In de zin staat al *doesn't*. Dan zeg je geen *no* meer."}},
+          {"zin":"Do you have ___ plans for tonight?","opties":["any","some"],"antwoord":"any","vertaling":"Heb je plannen voor vanavond?","waarom":4,"fout":{"some":5}},
+          {"zin":"I can see ___ horses near the water.","antwoord":"some","vertaling":"Ik zie een paar paarden bij het water.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does your sister have ___ time?","antwoord":"any","vertaling":"Heeft jouw zus tijd?","waarom":4,"fout":{"some":5}},
+          {"zin":"We don't want ___ cheese.","antwoord":"any","vertaling":"Wij willen geen kaas.","waarom":7,"fout":{"some":3}},
+          {"zin":"Do we need ___ paper?","antwoord":"any","vertaling":"Hebben wij papier nodig?","waarom":4,"fout":{"some":5}},
+          {"zin":"Emma buys ___ cookies.","antwoord":"some","vertaling":"Emma koopt een paar koekjes.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does she have ___ friends here?","antwoord":"any","vertaling":"Heeft zij hier vrienden?","waarom":4,"fout":{"some":5}},
+          {"zin":"I don't need ___ tickets.","antwoord":"any","vertaling":"Ik heb geen kaartjes nodig.","waarom":7,"fout":{"some":3}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"I have ___ questions for you.","foutWoord":"any","antwoord":"some","vertaling":"Ik heb een paar vragen voor jou.","waarom":0},
+          {"zin":"There isn't ___ milk in the fridge.","foutWoord":"some","antwoord":"any","vertaling":"Er staat geen melk in de koelkast.","waarom":10},
+          {"zin":"We don't have ___ time.","foutWoord":"some","antwoord":"any","vertaling":"Wij hebben geen tijd.","waarom":7},
+          {"zin":"Tom buys ___ tea.","foutWoord":"any","antwoord":"some","vertaling":"Tom koopt wat thee.","waarom":0},
+          {"zin":"My dog doesn't eat ___ meat.","foutWoord":"some","antwoord":"any","vertaling":"Mijn hond eet geen vlees.","waarom":6},
+          {"zin":"We know ___ nice games.","foutWoord":"any","antwoord":"some","vertaling":"Wij kennen een paar leuke spellen.","waarom":0},
+          {"zin":"She doesn't have ___ sugar.","foutWoord":"some","antwoord":"any","vertaling":"Zij heeft geen suiker.","waarom":6},
+          {"zin":"The boys want ___ new games.","foutWoord":"any","antwoord":"some","vertaling":"De jongens willen een paar nieuwe spellen.","waarom":0},
+          {"zin":"Tom doesn't want ___ milk.","foutWoord":"some","antwoord":"any","vertaling":"Tom wil geen melk.","waarom":6},
+          {"zin":"We have ___ questions.","foutWoord":"any","antwoord":"some","vertaling":"Wij hebben een paar vragen.","waarom":0}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"Can I have ___ bread, please?","antwoord":"some","vertaling":"Mag ik wat brood, alsjeblieft?","waarom":11,"fout":{"any":9}},
+          {"zin":"Is there ___ butter?","antwoord":"any","vertaling":"Is er boter?","waarom":4,"fout":{"some":5}},
+          {"zin":"They don't have ___ money.","antwoord":"any","vertaling":"Zij hebben geen geld.","waarom":7,"fout":{"some":3}},
+          {"zin":"There are ___ nice shops in this street.","antwoord":"some","vertaling":"Er zijn een paar leuke winkels in deze straat.","waarom":0,"fout":{"any":1}},
+          {"zin":"They have ___ time.","antwoord":"some","vertaling":"Zij hebben wat tijd.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do you have ___ pets?","antwoord":"any","vertaling":"Heb jij huisdieren?","waarom":4,"fout":{"some":5}},
+          {"zin":"We don't have ___ sugar.","antwoord":"any","vertaling":"Wij hebben geen suiker.","waarom":7,"fout":{"some":3}},
+          {"zin":"There is ___ milk in the kitchen.","antwoord":"some","vertaling":"Er staat wat melk in de keuken.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does he have ___ friends here?","antwoord":"any","vertaling":"Heeft hij hier vrienden?","waarom":4,"fout":{"some":5}},
+          {"zin":"There isn't ___ juice in the kitchen.","antwoord":"any","vertaling":"Er staat geen sap in de keuken.","waarom":10,"fout":{"some":3}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"Do they need ___ help?","antwoord":"any","vertaling":"Hebben zij hulp nodig?","waarom":4,"fout":{"some":5}},
+          {"zin":"She knows ___ nice games.","antwoord":"some","vertaling":"Zij kent een paar leuke spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does Tom have ___ pets?","antwoord":"any","vertaling":"Heeft Tom huisdieren?","waarom":4,"fout":{"some":5}},
+          {"zin":"I don't know ___ French words.","antwoord":"any","vertaling":"Ik ken geen Franse woorden.","waarom":7,"fout":{"some":3}},
+          {"zin":"The boys want ___ lemonade.","antwoord":"some","vertaling":"De jongens willen wat limonade.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't eat ___ meat.","antwoord":"any","vertaling":"Wij eten geen vlees.","waarom":7,"fout":{"some":3}},
+          {"zin":"I have ___ questions.","antwoord":"some","vertaling":"Ik heb een paar vragen.","waarom":0,"fout":{"any":1}},
+          {"zin":"They don't have ___ sugar.","antwoord":"any","vertaling":"Zij hebben geen suiker.","waarom":7,"fout":{"some":3}},
+          {"zin":"There is ___ bread in the kitchen.","antwoord":"some","vertaling":"Er ligt wat brood in de keuken.","waarom":0,"fout":{"any":1}},
+          {"zin":"There isn't ___ milk on the table.","antwoord":"any","vertaling":"Er staat geen melk op de tafel.","waarom":10,"fout":{"some":3}}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"I need ___ water.","antwoord":"some","vertaling":"Ik heb wat water nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"Is there ___ bread in the kitchen?","antwoord":"any","vertaling":"Is er brood in de keuken?","waarom":4,"fout":{"some":5}},
+          {"zin":"She doesn't want ___ cheese.","antwoord":"any","vertaling":"Zij wil geen kaas.","waarom":6,"fout":{"some":3}},
+          {"zin":"Would you like ___ juice?","antwoord":"some","vertaling":"Wil je wat sap?","waarom":8,"fout":{"any":9}},
+          {"zin":"We can see ___ flowers near the farm.","antwoord":"some","vertaling":"Wij zien een paar bloemen bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do you know ___ funny stories?","antwoord":"any","vertaling":"Ken jij grappige verhalen?","waarom":4,"fout":{"some":5}},
+          {"zin":"They don't need ___ help.","antwoord":"any","vertaling":"Zij hebben geen hulp nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"Can I have ___ apples, please?","antwoord":"some","vertaling":"Mag ik een paar appels, alsjeblieft?","waarom":11,"fout":{"any":9}},
+          {"zin":"My dad buys ___ tomatoes.","antwoord":"some","vertaling":"Mijn vader koopt een paar tomaten.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do you need ___ money?","antwoord":"any","vertaling":"Heb jij geld nodig?","waarom":4,"fout":{"some":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"I don't need ___ help.","foutWoord":"some","antwoord":"any","vertaling":"Ik heb geen hulp nodig.","waarom":7},
+          {"zin":"I need ___ paper.","foutWoord":"any","antwoord":"some","vertaling":"Ik heb wat papier nodig.","waarom":0},
+          {"zin":"I don't know ___ good restaurants.","foutWoord":"some","antwoord":"any","vertaling":"Ik ken geen goede restaurants.","waarom":7},
+          {"zin":"We can see ___ ducks near the farm.","foutWoord":"any","antwoord":"some","vertaling":"Wij zien een paar eenden bij de boerderij.","waarom":0},
+          {"zin":"My cat doesn't eat ___ cheese.","foutWoord":"some","antwoord":"any","vertaling":"Mijn kat eet geen kaas.","waarom":6},
+          {"zin":"Emma buys ___ milk.","foutWoord":"any","antwoord":"some","vertaling":"Emma koopt wat melk.","waarom":0},
+          {"zin":"He doesn't have ___ pens.","foutWoord":"some","antwoord":"any","vertaling":"Hij heeft geen pennen.","waarom":6},
+          {"zin":"They have ___ cheese.","foutWoord":"any","antwoord":"some","vertaling":"Zij hebben wat kaas.","waarom":0},
+          {"zin":"She doesn't want ___ chips.","foutWoord":"some","antwoord":"any","vertaling":"Zij wil geen friet.","waarom":6},
+          {"zin":"We need ___ more time.","foutWoord":"any","antwoord":"some","vertaling":"Wij hebben wat meer tijd nodig.","waarom":0}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"He doesn't know ___ old songs.","antwoord":"any","vertaling":"Hij kent geen oude liedjes.","waarom":6,"fout":{"some":3}},
+          {"zin":"Would you like ___ chips?","antwoord":"some","vertaling":"Wil je wat friet?","waarom":8,"fout":{"any":9}},
+          {"zin":"I know ___ nice games.","antwoord":"some","vertaling":"Ik ken een paar leuke spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do they have ___ homework?","antwoord":"any","vertaling":"Hebben zij huiswerk?","waarom":4,"fout":{"some":5}},
+          {"zin":"I don't eat ___ fish.","antwoord":"any","vertaling":"Ik eet geen vis.","waarom":7,"fout":{"some":3}},
+          {"zin":"Can I have ___ paper, please?","antwoord":"some","vertaling":"Mag ik wat papier, alsjeblieft?","waarom":11,"fout":{"any":9}},
+          {"zin":"My friends want ___ lemonade.","antwoord":"some","vertaling":"Mijn vrienden willen wat limonade.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does she have ___ time?","antwoord":"any","vertaling":"Heeft zij tijd?","waarom":4,"fout":{"some":5}},
+          {"zin":"He doesn't have ___ homework.","antwoord":"any","vertaling":"Hij heeft geen huiswerk.","waarom":6,"fout":{"some":3}},
+          {"zin":"Would you like ___ cookies?","antwoord":"some","vertaling":"Wil je een paar koekjes?","waarom":8,"fout":{"any":9}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"She needs ___ water.","antwoord":"some","vertaling":"Zij heeft wat water nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't want ___ milk.","antwoord":"any","vertaling":"Ik wil geen melk.","waarom":7,"fout":{"some":3}},
+          {"zin":"We can see ___ ducks near the water.","antwoord":"some","vertaling":"Wij zien een paar eenden bij het water.","waarom":0,"fout":{"any":1}},
+          {"zin":"Lisa doesn't need ___ help.","antwoord":"any","vertaling":"Lisa heeft geen hulp nodig.","waarom":6,"fout":{"some":3}},
+          {"zin":"My dad buys ___ bananas.","antwoord":"some","vertaling":"Mijn vader koopt een paar bananen.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't know ___ good restaurants.","antwoord":"any","vertaling":"Zij kent geen goede restaurants.","waarom":6,"fout":{"some":3}},
+          {"zin":"I know ___ funny stories.","antwoord":"some","vertaling":"Ik ken een paar grappige verhalen.","waarom":0,"fout":{"any":1}},
+          {"zin":"My dog doesn't eat ___ cheese.","antwoord":"any","vertaling":"Mijn hond eet geen kaas.","waarom":6,"fout":{"some":3}},
+          {"zin":"The girls want ___ chips.","antwoord":"some","vertaling":"De meisjes willen wat friet.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't have ___ homework.","antwoord":"any","vertaling":"Wij hebben geen huiswerk.","waarom":7,"fout":{"some":3}}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"She has ___ new books.","antwoord":"some","vertaling":"Zij heeft een paar nieuwe boeken.","waarom":0,"fout":{"any":1}},
+          {"zin":"Is there ___ juice left?","antwoord":"any","vertaling":"Is er nog sap over?","waarom":4,"fout":{"some":5}},
+          {"zin":"There aren't ___ cups on the table.","antwoord":"any","vertaling":"Er staan geen kopjes op de tafel.","waarom":2,"fout":{"some":3}},
+          {"zin":"Can I have ___ cheese, please?","antwoord":"some","vertaling":"Mag ik wat kaas, alsjeblieft?","waarom":11,"fout":{"any":9}},
+          {"zin":"There is ___ bread on the table.","antwoord":"some","vertaling":"Er ligt wat brood op de tafel.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do they know ___ English songs?","antwoord":"any","vertaling":"Kennen zij Engelse liedjes?","waarom":4,"fout":{"some":5}},
+          {"zin":"We don't want ___ presents.","antwoord":"any","vertaling":"Wij willen geen cadeaus.","waarom":7,"fout":{"some":3}},
+          {"zin":"Would you like ___ water?","antwoord":"some","vertaling":"Wil je wat water?","waarom":8,"fout":{"any":9}},
+          {"zin":"We need ___ help.","antwoord":"some","vertaling":"Wij hebben wat hulp nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do they need ___ paper?","antwoord":"any","vertaling":"Hebben zij papier nodig?","waarom":4,"fout":{"some":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"They don't need ___ money.","foutWoord":"some","antwoord":"any","vertaling":"Zij hebben geen geld nodig.","waarom":7},
+          {"zin":"I can see ___ birds near the water.","foutWoord":"any","antwoord":"some","vertaling":"Ik zie een paar vogels bij het water.","waarom":0},
+          {"zin":"We don't know ___ people here.","foutWoord":"some","antwoord":"any","vertaling":"Wij kennen geen mensen hier.","waarom":7},
+          {"zin":"My mum buys ___ bananas.","foutWoord":"any","antwoord":"some","vertaling":"Mijn moeder koopt een paar bananen.","waarom":0},
+          {"zin":"We don't eat ___ bread.","foutWoord":"some","antwoord":"any","vertaling":"Wij eten geen brood.","waarom":7},
+          {"zin":"I have ___ time.","foutWoord":"any","antwoord":"some","vertaling":"Ik heb wat tijd.","waarom":0},
+          {"zin":"She doesn't have ___ homework.","foutWoord":"some","antwoord":"any","vertaling":"Zij heeft geen huiswerk.","waarom":6},
+          {"zin":"He needs ___ water.","foutWoord":"any","antwoord":"some","vertaling":"Hij heeft wat water nodig.","waarom":0},
+          {"zin":"I don't want ___ cheese.","foutWoord":"some","antwoord":"any","vertaling":"Ik wil geen kaas.","waarom":7},
+          {"zin":"I can see ___ flowers near the farm.","foutWoord":"any","antwoord":"some","vertaling":"Ik zie een paar bloemen bij de boerderij.","waarom":0}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"They have ___ bread.","antwoord":"some","vertaling":"Zij hebben wat brood.","waarom":0,"fout":{"any":1}},
+          {"zin":"There aren't ___ cups in the kitchen.","antwoord":"any","vertaling":"Er staan geen kopjes in de keuken.","waarom":2,"fout":{"some":3}},
+          {"zin":"There is ___ milk on the table.","antwoord":"some","vertaling":"Er staat wat melk op de tafel.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't want ___ presents.","antwoord":"any","vertaling":"Zij wil geen cadeaus.","waarom":6,"fout":{"some":3}},
+          {"zin":"He needs ___ new shoes.","antwoord":"some","vertaling":"Hij heeft nieuwe schoenen nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"They don't need ___ new clothes.","antwoord":"any","vertaling":"Zij hebben geen nieuwe kleren nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"I can see ___ birds near the farm.","antwoord":"some","vertaling":"Ik zie een paar vogels bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't know ___ old songs.","antwoord":"any","vertaling":"Ik ken geen oude liedjes.","waarom":7,"fout":{"some":3}},
+          {"zin":"My mum buys ___ milk.","antwoord":"some","vertaling":"Mijn moeder koopt wat melk.","waarom":0,"fout":{"any":1}},
+          {"zin":"My cat doesn't eat ___ bread.","antwoord":"any","vertaling":"Mijn kat eet geen brood.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"He doesn't need ___ tickets.","antwoord":"any","vertaling":"Hij heeft geen kaartjes nodig.","waarom":6,"fout":{"some":3}},
+          {"zin":"Can I have ___ milk, please?","antwoord":"some","vertaling":"Mag ik wat melk, alsjeblieft?","waarom":11,"fout":{"any":9}},
+          {"zin":"I can see ___ ducks near the water.","antwoord":"some","vertaling":"Ik zie een paar eenden bij het water.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't know ___ French words.","antwoord":"any","vertaling":"Zij kent geen Franse woorden.","waarom":6,"fout":{"some":3}},
+          {"zin":"Would you like ___ soup?","antwoord":"some","vertaling":"Wil je wat soep?","waarom":8,"fout":{"any":9}},
+          {"zin":"Emma buys ___ bananas.","antwoord":"some","vertaling":"Emma koopt een paar bananen.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does your sister have ___ pets?","antwoord":"any","vertaling":"Heeft jouw zus huisdieren?","waarom":4,"fout":{"some":5}},
+          {"zin":"My dog doesn't eat ___ bread.","antwoord":"any","vertaling":"Mijn hond eet geen brood.","waarom":6,"fout":{"some":3}},
+          {"zin":"Can I have ___ water, please?","antwoord":"some","vertaling":"Mag ik wat water, alsjeblieft?","waarom":11,"fout":{"any":9}},
+          {"zin":"We know ___ funny stories.","antwoord":"some","vertaling":"Wij kennen een paar grappige verhalen.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"We don't have ___ brothers.","foutWoord":"some","antwoord":"any","vertaling":"Wij hebben geen broers.","waarom":7},
+          {"zin":"My brother buys ___ cookies.","foutWoord":"any","antwoord":"some","vertaling":"Mijn broer koopt een paar koekjes.","waarom":0},
+          {"zin":"She doesn't want ___ sugar.","foutWoord":"some","antwoord":"any","vertaling":"Zij wil geen suiker.","waarom":6},
+          {"zin":"She has ___ money.","foutWoord":"any","antwoord":"some","vertaling":"Zij heeft wat geld.","waarom":0},
+          {"zin":"They don't have ___ pets.","foutWoord":"some","antwoord":"any","vertaling":"Zij hebben geen huisdieren.","waarom":7},
+          {"zin":"I need ___ new shoes.","foutWoord":"any","antwoord":"some","vertaling":"Ik heb nieuwe schoenen nodig.","waarom":0},
+          {"zin":"Tom doesn't want ___ presents.","foutWoord":"some","antwoord":"any","vertaling":"Tom wil geen cadeaus.","waarom":6},
+          {"zin":"We can see ___ trees near the water.","foutWoord":"any","antwoord":"some","vertaling":"Wij zien een paar bomen bij het water.","waarom":0},
+          {"zin":"I don't have ___ time.","foutWoord":"some","antwoord":"any","vertaling":"Ik heb geen tijd.","waarom":7},
+          {"zin":"My dad buys ___ tea.","foutWoord":"any","antwoord":"some","vertaling":"Mijn vader koopt wat thee.","waarom":0}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"Is there ___ milk in the kitchen?","antwoord":"any","vertaling":"Is er melk in de keuken?","waarom":4,"fout":{"some":5}},
+          {"zin":"She doesn't have ___ pets.","antwoord":"any","vertaling":"Zij heeft geen huisdieren.","waarom":6,"fout":{"some":3}},
+          {"zin":"Would you like ___ fruit?","antwoord":"some","vertaling":"Wil je wat fruit?","waarom":8,"fout":{"any":9}},
+          {"zin":"The girls want ___ ice cream.","antwoord":"some","vertaling":"De meisjes willen wat ijs.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do you know ___ good games?","antwoord":"any","vertaling":"Ken jij goede spellen?","waarom":4,"fout":{"some":5}},
+          {"zin":"There isn't ___ bread in the kitchen.","antwoord":"any","vertaling":"Er ligt geen brood in de keuken.","waarom":10,"fout":{"some":3}},
+          {"zin":"Would you like ___ tea?","antwoord":"some","vertaling":"Wil je wat thee?","waarom":8,"fout":{"any":9}},
+          {"zin":"We have ___ money.","antwoord":"some","vertaling":"Wij hebben wat geld.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do we need ___ help?","antwoord":"any","vertaling":"Hebben wij hulp nodig?","waarom":4,"fout":{"some":5}},
+          {"zin":"Tom doesn't want ___ sugar.","antwoord":"any","vertaling":"Tom wil geen suiker.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"We know ___ English songs.","antwoord":"some","vertaling":"Wij kennen een paar Engelse liedjes.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't have ___ pens.","antwoord":"any","vertaling":"Ik heb geen pennen.","waarom":7,"fout":{"some":3}},
+          {"zin":"My friends want ___ new games.","antwoord":"some","vertaling":"Mijn vrienden willen een paar nieuwe spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"There isn't ___ bread on the table.","antwoord":"any","vertaling":"Er ligt geen brood op de tafel.","waarom":10,"fout":{"some":3}},
+          {"zin":"We have ___ time.","antwoord":"some","vertaling":"Wij hebben wat tijd.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't want ___ sugar.","antwoord":"any","vertaling":"Wij willen geen suiker.","waarom":7,"fout":{"some":3}},
+          {"zin":"There are ___ eggs in the kitchen.","antwoord":"some","vertaling":"Er liggen een paar eieren in de keuken.","waarom":0,"fout":{"any":1}},
+          {"zin":"They don't need ___ tickets.","antwoord":"any","vertaling":"Zij hebben geen kaartjes nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"We need ___ paper.","antwoord":"some","vertaling":"Wij hebben wat papier nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't know ___ people here.","antwoord":"any","vertaling":"Zij kent geen mensen hier.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"Do they have ___ good books?","antwoord":"any","vertaling":"Hebben zij goede boeken?","waarom":4,"fout":{"some":5}},
+          {"zin":"There are ___ eggs on the table.","antwoord":"some","vertaling":"Er liggen een paar eieren op de tafel.","waarom":0,"fout":{"any":1}},
+          {"zin":"Does Tom have ___ money?","antwoord":"any","vertaling":"Heeft Tom geld?","waarom":4,"fout":{"some":5}},
+          {"zin":"I don't need ___ new clothes.","antwoord":"any","vertaling":"Ik heb geen nieuwe kleren nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"Are there ___ plates left?","antwoord":"any","vertaling":"Zijn er nog borden over?","waarom":4,"fout":{"some":5}},
+          {"zin":"He needs ___ more time.","antwoord":"some","vertaling":"Hij heeft wat meer tijd nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do they know ___ people in London?","antwoord":"any","vertaling":"Kennen zij mensen in Londen?","waarom":4,"fout":{"some":5}},
+          {"zin":"We don't know ___ good restaurants.","antwoord":"any","vertaling":"Wij kennen geen goede restaurants.","waarom":7,"fout":{"some":3}},
+          {"zin":"Do we need ___ water?","antwoord":"any","vertaling":"Hebben wij water nodig?","waarom":4,"fout":{"some":5}},
+          {"zin":"We can see ___ birds near the water.","antwoord":"some","vertaling":"Wij zien een paar vogels bij het water.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"We don't want ___ chips.","foutWoord":"some","antwoord":"any","vertaling":"Wij willen geen friet.","waarom":7},
+          {"zin":"We have ___ apples.","foutWoord":"any","antwoord":"some","vertaling":"Wij hebben een paar appels.","waarom":0},
+          {"zin":"She doesn't have ___ money.","foutWoord":"some","antwoord":"any","vertaling":"Zij heeft geen geld.","waarom":6},
+          {"zin":"She needs ___ help.","foutWoord":"any","antwoord":"some","vertaling":"Zij heeft wat hulp nodig.","waarom":0},
+          {"zin":"She doesn't want ___ soup.","foutWoord":"some","antwoord":"any","vertaling":"Zij wil geen soep.","waarom":6},
+          {"zin":"I can see ___ ducks near the farm.","foutWoord":"any","antwoord":"some","vertaling":"Ik zie een paar eenden bij de boerderij.","waarom":0},
+          {"zin":"He doesn't have ___ sugar.","foutWoord":"some","antwoord":"any","vertaling":"Hij heeft geen suiker.","waarom":6},
+          {"zin":"Tom buys ___ tomatoes.","foutWoord":"any","antwoord":"some","vertaling":"Tom koopt een paar tomaten.","waarom":0},
+          {"zin":"We don't want ___ milk.","foutWoord":"some","antwoord":"any","vertaling":"Wij willen geen melk.","waarom":7},
+          {"zin":"I have ___ bread.","foutWoord":"any","antwoord":"some","vertaling":"Ik heb wat brood.","waarom":0}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"We can see ___ flowers near the water.","antwoord":"some","vertaling":"Wij zien een paar bloemen bij het water.","waarom":0,"fout":{"any":1}},
+          {"zin":"My dog doesn't eat ___ fish.","antwoord":"any","vertaling":"Mijn hond eet geen vis.","waarom":6,"fout":{"some":3}},
+          {"zin":"My brother buys ___ tomatoes.","antwoord":"some","vertaling":"Mijn broer koopt een paar tomaten.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't have ___ pets.","antwoord":"any","vertaling":"Wij hebben geen huisdieren.","waarom":7,"fout":{"some":3}},
+          {"zin":"She knows ___ funny stories.","antwoord":"some","vertaling":"Zij kent een paar grappige verhalen.","waarom":0,"fout":{"any":1}},
+          {"zin":"There aren't ___ plates in the kitchen.","antwoord":"any","vertaling":"Er staan geen borden in de keuken.","waarom":2,"fout":{"some":3}},
+          {"zin":"The boys want ___ ice cream.","antwoord":"some","vertaling":"De jongens willen wat ijs.","waarom":0,"fout":{"any":1}},
+          {"zin":"Tom doesn't want ___ soup.","antwoord":"any","vertaling":"Tom wil geen soep.","waarom":6,"fout":{"some":3}},
+          {"zin":"They have ___ money.","antwoord":"some","vertaling":"Zij hebben wat geld.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't need ___ money.","antwoord":"any","vertaling":"Ik heb geen geld nodig.","waarom":7,"fout":{"some":3}}] },
+        { "soort": "kiezen", "opdracht": "Kies *some* of *any*.", "vragen": [
+          {"zin":"Do you have ___ cheese?","antwoord":"any","vertaling":"Heb jij kaas?","waarom":4,"fout":{"some":5}},
+          {"zin":"We don't eat ___ cheese.","antwoord":"any","vertaling":"Wij eten geen kaas.","waarom":7,"fout":{"some":3}},
+          {"zin":"Does your sister have ___ friends here?","antwoord":"any","vertaling":"Heeft jouw zus hier vrienden?","waarom":4,"fout":{"some":5}},
+          {"zin":"My brother buys ___ tea.","antwoord":"some","vertaling":"Mijn broer koopt wat thee.","waarom":0,"fout":{"any":1}},
+          {"zin":"Are there ___ eggs in the kitchen?","antwoord":"any","vertaling":"Zijn er eieren in de keuken?","waarom":4,"fout":{"some":5}},
+          {"zin":"They don't have ___ pens.","antwoord":"any","vertaling":"Zij hebben geen pennen.","waarom":7,"fout":{"some":3}},
+          {"zin":"Do you know ___ French words?","antwoord":"any","vertaling":"Ken jij Franse woorden?","waarom":4,"fout":{"some":5}},
+          {"zin":"She knows ___ good jokes.","antwoord":"some","vertaling":"Zij kent een paar goede moppen.","waarom":0,"fout":{"any":1}},
+          {"zin":"Do you need ___ chairs?","antwoord":"any","vertaling":"Heb jij stoelen nodig?","waarom":4,"fout":{"some":5}},
+          {"zin":"There aren't ___ plates on the table.","antwoord":"any","vertaling":"Er staan geen borden op de tafel.","waarom":2,"fout":{"some":3}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["have","are","don't","wants","doesn't","aren't","buy","some","any"],"tekst":"Begin met wie of wat, of met *there*."},"anders":"Begin met wie of wat, of met *there*. Dan komt het werkwoord. *some* en *any* staan voor het ding."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik heb wat geld.","woorden":["some","money","have","I"],"antwoord":"I have some money.","waarom":"Eerst *I*. Dan *have*. Dan *some money*."},
+          {"vertaling":"Er liggen een paar eieren in de doos.","woorden":["some","are","in","eggs","box","the","there"],"antwoord":"There are some eggs in the box.","waarom":"Eerst *there are*. Dan *some eggs*. Dan *in the box*.","ookGoed":["In the box there are some eggs."]},
+          {"vertaling":"Wij hebben geen melk.","woorden":["any","we","have","don't","milk"],"antwoord":"We don't have any milk.","waarom":"Eerst *we*. Dan *don't have*. Dan *any milk*."},
+          {"vertaling":"Zij wil wat sinaasappelsap.","woorden":["some","she","wants","orange","juice"],"antwoord":"She wants some orange juice.","waarom":"Eerst *she*. Dan *wants*. Dan *some orange juice*."},
+          {"vertaling":"Hij heeft geen zussen.","woorden":["have","he","sisters","any","doesn't"],"antwoord":"He doesn't have any sisters.","waarom":"Eerst *he*. Dan *doesn't have*. Dan *any sisters*."},
+          {"vertaling":"Er zitten geen pennen in mijn tas.","woorden":["bag","any","my","there","aren't","pens","in"],"antwoord":"There aren't any pens in my bag.","waarom":"Eerst *there aren't*. Dan *any pens*. Dan *in my bag*.","ookGoed":["In my bag there aren't any pens."]},
+          {"vertaling":"Zij hebben een paar goede ideeën.","woorden":["ideas","have","some","they","good"],"antwoord":"They have some good ideas.","waarom":"Eerst *they*. Dan *have*. Dan *some good ideas*."},
+          {"vertaling":"Ik heb geen hulp nodig.","woorden":["any","don't","help","need","I"],"antwoord":"I don't need any help.","waarom":"Eerst *I*. Dan *don't need*. Dan *any help*."},
+          {"vertaling":"Wij kopen elke ochtend wat brood.","woorden":["some","every","buy","bread","we","morning"],"antwoord":"We buy some bread every morning.","waarom":"Eerst *we*. Dan *buy*. Dan *some bread*. Dan *every morning*.","ookGoed":["Every morning we buy some bread."]},
+          {"vertaling":"Mijn broer eet geen groente.","woorden":["brother","my","any","vegetables","doesn't","eat"],"antwoord":"My brother doesn't eat any vegetables.","waarom":"Eerst *my brother*. Dan *doesn't eat*. Dan *any vegetables*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Hij heeft wat hulp nodig.","woorden":["needs","some","help","any","he"],"over":"any","antwoord":"He needs some help.","waarom":"Eerst *he*. Dan *needs*. Dan *some help*."},
+          {"vertaling":"Er zit geen suiker in mijn thee.","woorden":["no","my","tea","any","sugar","isn't","in","there"],"over":"no","antwoord":"There isn't any sugar in my tea.","waarom":"Eerst *there isn't*. Dan *any sugar*. Dan *in my tea*.","ookGoed":["In my tea there isn't any sugar."]},
+          {"vertaling":"Ik koop elke week een paar appels.","woorden":["week","I","buy","apples","every","some","a"],"over":"a","antwoord":"I buy some apples every week.","waarom":"Eerst *I*. Dan *buy*. Dan *some apples*. Dan *every week*.","ookGoed":["Every week I buy some apples."]},
+          {"vertaling":"Er staan een paar kopjes in de keuken.","woorden":["any","kitchen","the","there","cups","in","some","are"],"over":"any","antwoord":"There are some cups in the kitchen.","waarom":"Eerst *there are*. Dan *some cups*. Dan *in the kitchen*.","ookGoed":["In the kitchen there are some cups."]},
+          {"vertaling":"Wij zien een paar eenden bij het water.","woorden":["near","can","any","see","water","some","the","we","ducks"],"over":"any","antwoord":"We can see some ducks near the water.","waarom":"Eerst *we can see*. Dan *some ducks*. Dan *near the water*."},
+          {"vertaling":"Tom koopt wat brood.","woorden":["any","some","Tom","buys","bread"],"over":"any","antwoord":"Tom buys some bread.","waarom":"Eerst *Tom*. Dan *buys*. Dan *some bread*."},
+          {"vertaling":"Wij kennen een paar goede moppen.","woorden":["any","some","jokes","good","know","we"],"over":"any","antwoord":"We know some good jokes.","waarom":"Eerst *we know*. Dan *some good jokes*."},
+          {"vertaling":"Mijn hond eet geen kaas.","woorden":["dog","cheese","some","any","doesn't","my","eat"],"over":"some","antwoord":"My dog doesn't eat any cheese.","waarom":"Eerst *my dog*. Dan *doesn't eat*. Dan *any cheese*."},
+          {"vertaling":"Ik wil geen soep.","woorden":["some","I","any","soup","don't","want"],"over":"some","antwoord":"I don't want any soup.","waarom":"Eerst *I*. Dan *don't want*. Dan *any soup*."},
+          {"vertaling":"Zij hebben geen kaartjes nodig.","woorden":["tickets","some","they","don't","need","any"],"over":"some","antwoord":"They don't need any tickets.","waarom":"Eerst *they*. Dan *don't need*. Dan *any tickets*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik wil wat ijs.","woorden":["cream","ice","I","want","some"],"antwoord":"I want some ice cream.","waarom":"Eerst *I*. Dan *want*. Dan *some ice cream*."},
+          {"vertaling":"Wij hebben geen eieren.","woorden":["eggs","have","we","don't","any"],"antwoord":"We don't have any eggs.","waarom":"Eerst *we*. Dan *don't have*. Dan *any eggs*."},
+          {"vertaling":"Er staan een paar mensen bij de deur.","woorden":["are","people","there","door","the","at","some"],"antwoord":"There are some people at the door.","waarom":"Eerst *there are*. Dan *some people*. Dan *at the door*.","ookGoed":["At the door there are some people."]},
+          {"vertaling":"Zij heeft een paar mooie foto's.","woorden":["has","nice","she","some","photos"],"antwoord":"She has some nice photos.","waarom":"Eerst *she*. Dan *has*. Dan *some nice photos*."},
+          {"vertaling":"Lisa heeft geen kaartjes nodig.","woorden":["any","doesn't","Lisa","tickets","need"],"antwoord":"Lisa doesn't need any tickets.","waarom":"Eerst *Lisa*. Dan *doesn't need*. Dan *any tickets*."},
+          {"vertaling":"Wij eten geen vis.","woorden":["fish","we","don't","any","eat"],"antwoord":"We don't eat any fish.","waarom":"Eerst *we*. Dan *don't eat*. Dan *any fish*."},
+          {"vertaling":"Er staat geen sap in de keuken.","woorden":["the","isn't","in","juice","any","there","kitchen"],"antwoord":"There isn't any juice in the kitchen.","waarom":"Eerst *there isn't*. Dan *any juice*. Dan *in the kitchen*.","ookGoed":["In the kitchen there isn't any juice."]},
+          {"vertaling":"Wij hebben geen geld.","woorden":["money","any","don't","have","we"],"antwoord":"We don't have any money.","waarom":"Eerst *we*. Dan *don't have*. Dan *any money*."},
+          {"vertaling":"Wij kennen een paar leuke spellen.","woorden":["some","we","nice","games","know"],"antwoord":"We know some nice games.","waarom":"Eerst *we know*. Dan *some nice games*."},
+          {"vertaling":"Zij hebben geen hulp nodig.","woorden":["any","need","don't","help","they"],"antwoord":"They don't need any help.","waarom":"Eerst *they*. Dan *don't need*. Dan *any help*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Mijn moeder koopt een paar koekjes.","woorden":["some","cookies","buys","my","mum"],"antwoord":"My mum buys some cookies.","waarom":"Eerst *my mum*. Dan *buys*. Dan *some cookies*."},
+          {"vertaling":"Wij zien een paar bomen bij het water.","woorden":["near","trees","some","the","see","can","water","we"],"antwoord":"We can see some trees near the water.","waarom":"Eerst *we can see*. Dan *some trees*. Dan *near the water*."},
+          {"vertaling":"Zij hebben geen tijd.","woorden":["any","time","have","don't","they"],"antwoord":"They don't have any time.","waarom":"Eerst *they*. Dan *don't have*. Dan *any time*."},
+          {"vertaling":"Wij hebben wat papier nodig.","woorden":["need","some","we","paper"],"antwoord":"We need some paper.","waarom":"Eerst *we need*. Dan *some paper*."},
+          {"vertaling":"Wij hebben geen huiswerk.","woorden":["any","have","we","homework","don't"],"antwoord":"We don't have any homework.","waarom":"Eerst *we*. Dan *don't have*. Dan *any homework*."},
+          {"vertaling":"Er liggen geen lepels op de tafel.","woorden":["any","on","there","aren't","table","the","spoons"],"antwoord":"There aren't any spoons on the table.","waarom":"Eerst *there aren't*. Dan *any spoons*. Dan *on the table*.","ookGoed":["On the table there aren't any spoons."]},
+          {"vertaling":"Wij kennen een paar Engelse liedjes.","woorden":["know","some","English","we","songs"],"antwoord":"We know some English songs.","waarom":"Eerst *we know*. Dan *some English songs*."},
+          {"vertaling":"Er staat geen sap op de tafel.","woorden":["on","there","table","the","juice","any","isn't"],"antwoord":"There isn't any juice on the table.","waarom":"Eerst *there isn't*. Dan *any juice*. Dan *on the table*.","ookGoed":["On the table there isn't any juice."]},
+          {"vertaling":"Wij hebben geen pennen.","woorden":["pens","have","any","don't","we"],"antwoord":"We don't have any pens.","waarom":"Eerst *we*. Dan *don't have*. Dan *any pens*."},
+          {"vertaling":"Zij heeft geen huisdieren.","woorden":["any","pets","she","doesn't","have"],"antwoord":"She doesn't have any pets.","waarom":"Eerst *she*. Dan *doesn't have*. Dan *any pets*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij heeft wat kaas.","woorden":["some","has","any","cheese","she"],"over":"any","antwoord":"She has some cheese.","waarom":"Eerst *she has*. Dan *some cheese*."},
+          {"vertaling":"Mijn vrienden willen wat limonade.","woorden":["some","want","friends","my","any","lemonade"],"over":"any","antwoord":"My friends want some lemonade.","waarom":"Eerst *my friends want*. Dan *some lemonade*."},
+          {"vertaling":"Hij kent geen Franse woorden.","woorden":["know","words","he","French","any","some","doesn't"],"over":"some","antwoord":"He doesn't know any French words.","waarom":"Eerst *he*. Dan *doesn't know*. Dan *any French words*."},
+          {"vertaling":"Mijn hond eet geen vis.","woorden":["fish","any","doesn't","my","dog","some","eat"],"over":"some","antwoord":"My dog doesn't eat any fish.","waarom":"Eerst *my dog*. Dan *doesn't eat*. Dan *any fish*."},
+          {"vertaling":"Zij hebben geen geld nodig.","woorden":["some","any","need","they","don't","money"],"over":"some","antwoord":"They don't need any money.","waarom":"Eerst *they*. Dan *don't need*. Dan *any money*."},
+          {"vertaling":"Wij willen geen friet.","woorden":["don't","want","any","some","chips","we"],"over":"some","antwoord":"We don't want any chips.","waarom":"Eerst *we*. Dan *don't want*. Dan *any chips*."},
+          {"vertaling":"De meisjes willen wat ijs.","woorden":["cream","any","ice","girls","want","the","some"],"over":"any","antwoord":"The girls want some ice cream.","waarom":"Eerst *the girls want*. Dan *some ice cream*."},
+          {"vertaling":"Tom wil geen melk.","woorden":["any","doesn't","want","Tom","milk","some"],"over":"some","antwoord":"Tom doesn't want any milk.","waarom":"Eerst *Tom*. Dan *doesn't want*. Dan *any milk*."},
+          {"vertaling":"Ik heb wat frisse lucht nodig.","woorden":["fresh","air","any","I","need","some"],"over":"any","antwoord":"I need some fresh air.","waarom":"Eerst *I need*. Dan *some fresh air*."},
+          {"vertaling":"Zij hebben wat kaas.","woorden":["cheese","any","they","have","some"],"over":"any","antwoord":"They have some cheese.","waarom":"Eerst *they have*. Dan *some cheese*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Wij hebben een paar vragen.","woorden":["some","we","have","questions"],"antwoord":"We have some questions.","waarom":"Eerst *we have*. Dan *some questions*."},
+          {"vertaling":"Zij kent geen goede restaurants.","woorden":["good","any","know","she","doesn't","restaurants"],"antwoord":"She doesn't know any good restaurants.","waarom":"Eerst *she*. Dan *doesn't know*. Dan *any good restaurants*."},
+          {"vertaling":"De jongens willen wat ijs.","woorden":["want","some","ice","the","cream","boys"],"antwoord":"The boys want some ice cream.","waarom":"Eerst *the boys want*. Dan *some ice cream*."},
+          {"vertaling":"Wij kennen een paar grappige verhalen.","woorden":["stories","some","funny","we","know"],"antwoord":"We know some funny stories.","waarom":"Eerst *we know*. Dan *some funny stories*."},
+          {"vertaling":"Ik heb nieuwe schoenen nodig.","woorden":["new","shoes","need","some","I"],"antwoord":"I need some new shoes.","waarom":"Eerst *I need*. Dan *some new shoes*."},
+          {"vertaling":"Tom wil geen cadeaus.","woorden":["want","presents","doesn't","Tom","any"],"antwoord":"Tom doesn't want any presents.","waarom":"Eerst *Tom*. Dan *doesn't want*. Dan *any presents*."},
+          {"vertaling":"Ik heb geen kaartjes nodig.","woorden":["don't","need","tickets","I","any"],"antwoord":"I don't need any tickets.","waarom":"Eerst *I*. Dan *don't need*. Dan *any tickets*."},
+          {"vertaling":"Tom koopt een paar koekjes.","woorden":["buys","cookies","some","Tom"],"antwoord":"Tom buys some cookies.","waarom":"Eerst *Tom*. Dan *buys*. Dan *some cookies*."},
+          {"vertaling":"Zij wil geen melk.","woorden":["any","want","doesn't","milk","she"],"antwoord":"She doesn't want any milk.","waarom":"Eerst *she*. Dan *doesn't want*. Dan *any milk*."},
+          {"vertaling":"Wij hebben een paar nieuwe boeken.","woorden":["have","we","books","new","some"],"antwoord":"We have some new books.","waarom":"Eerst *we have*. Dan *some new books*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij hebben geen nieuwe kleren nodig.","woorden":["need","they","any","clothes","some","don't","new"],"over":"some","antwoord":"They don't need any new clothes.","waarom":"Eerst *they*. Dan *don't need*. Dan *any new clothes*."},
+          {"vertaling":"Er staat wat melk op de tafel.","woorden":["the","on","there","some","any","table","milk","is"],"over":"any","antwoord":"There is some milk on the table.","waarom":"Eerst *there is*. Dan *some milk*. Dan *on the table*.","ookGoed":["On the table there is some milk."]},
+          {"vertaling":"Tom wil geen suiker.","woorden":["want","Tom","sugar","any","doesn't","some"],"over":"some","antwoord":"Tom doesn't want any sugar.","waarom":"Eerst *Tom*. Dan *doesn't want*. Dan *any sugar*."},
+          {"vertaling":"Mijn hond eet geen vlees.","woorden":["any","meat","some","my","eat","dog","doesn't"],"over":"some","antwoord":"My dog doesn't eat any meat.","waarom":"Eerst *my dog*. Dan *doesn't eat*. Dan *any meat*."},
+          {"vertaling":"Ik ken een paar grappige verhalen.","woorden":["stories","know","I","some","any","funny"],"over":"any","antwoord":"I know some funny stories.","waarom":"Eerst *I know*. Dan *some funny stories*."},
+          {"vertaling":"Zij hebben geen suiker.","woorden":["some","they","any","sugar","have","don't"],"over":"some","antwoord":"They don't have any sugar.","waarom":"Eerst *they*. Dan *don't have*. Dan *any sugar*."},
+          {"vertaling":"Ik heb wat brood.","woorden":["some","any","I","have","bread"],"over":"any","antwoord":"I have some bread.","waarom":"Eerst *I have*. Dan *some bread*."},
+          {"vertaling":"Ik ken geen mensen hier.","woorden":["any","know","some","here","I","don't","people"],"over":"some","antwoord":"I don't know any people here.","waarom":"Eerst *I*. Dan *don't know*. Dan *any people here*."},
+          {"vertaling":"Mijn broer koopt wat thee.","woorden":["buys","tea","brother","my","some","any"],"over":"any","antwoord":"My brother buys some tea.","waarom":"Eerst *my brother*. Dan *buys*. Dan *some tea*."},
+          {"vertaling":"Zij hebben geen huisdieren.","woorden":["any","have","pets","don't","some","they"],"over":"some","antwoord":"They don't have any pets.","waarom":"Eerst *they*. Dan *don't have*. Dan *any pets*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Wij hebben wat frisse lucht nodig.","woorden":["need","some","we","air","fresh"],"antwoord":"We need some fresh air.","waarom":"Eerst *we need*. Dan *some fresh air*."},
+          {"vertaling":"Hij heeft wat papier nodig.","woorden":["needs","he","some","paper"],"antwoord":"He needs some paper.","waarom":"Eerst *he needs*. Dan *some paper*."},
+          {"vertaling":"Er ligt wat fruit in de keuken.","woorden":["the","there","fruit","kitchen","is","in","some"],"antwoord":"There is some fruit in the kitchen.","waarom":"Eerst *there is*. Dan *some fruit*. Dan *in the kitchen*.","ookGoed":["In the kitchen there is some fruit."]},
+          {"vertaling":"Zij wil geen friet.","woorden":["doesn't","want","any","she","chips"],"antwoord":"She doesn't want any chips.","waarom":"Eerst *she*. Dan *doesn't want*. Dan *any chips*."},
+          {"vertaling":"Zij heeft geen pennen.","woorden":["any","she","pens","doesn't","have"],"antwoord":"She doesn't have any pens.","waarom":"Eerst *she*. Dan *doesn't have*. Dan *any pens*."},
+          {"vertaling":"Zij kent een paar grappige verhalen.","woorden":["some","knows","she","funny","stories"],"antwoord":"She knows some funny stories.","waarom":"Eerst *she knows*. Dan *some funny stories*."},
+          {"vertaling":"Emma koopt wat brood.","woorden":["buys","some","bread","Emma"],"antwoord":"Emma buys some bread.","waarom":"Eerst *Emma*. Dan *buys*. Dan *some bread*."},
+          {"vertaling":"Ik eet geen kaas.","woorden":["eat","cheese","I","any","don't"],"antwoord":"I don't eat any cheese.","waarom":"Eerst *I*. Dan *don't eat*. Dan *any cheese*."},
+          {"vertaling":"Er liggen een paar eieren op de tafel.","woorden":["table","the","there","on","eggs","some","are"],"antwoord":"There are some eggs on the table.","waarom":"Eerst *there are*. Dan *some eggs*. Dan *on the table*.","ookGoed":["On the table there are some eggs."]},
+          {"vertaling":"Ik zie een paar vogels bij het water.","woorden":["see","water","I","birds","can","the","some","near"],"antwoord":"I can see some birds near the water.","waarom":"Eerst *I can see*. Dan *some birds*. Dan *near the water*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik heb geen broers.","woorden":["have","don't","I","brothers","any"],"antwoord":"I don't have any brothers.","waarom":"Eerst *I*. Dan *don't have*. Dan *any brothers*."},
+          {"vertaling":"Zij hebben geen broers.","woorden":["brothers","don't","they","have","any"],"antwoord":"They don't have any brothers.","waarom":"Eerst *they*. Dan *don't have*. Dan *any brothers*."},
+          {"vertaling":"Er staan een paar kopjes op de tafel.","woorden":["are","table","some","the","on","cups","there"],"antwoord":"There are some cups on the table.","waarom":"Eerst *there are*. Dan *some cups*. Dan *on the table*.","ookGoed":["On the table there are some cups."]},
+          {"vertaling":"Ik zie een paar bloemen bij het water.","woorden":["the","can","I","near","flowers","see","water","some"],"antwoord":"I can see some flowers near the water.","waarom":"Eerst *I can see*. Dan *some flowers*. Dan *near the water*."},
+          {"vertaling":"Ik heb wat hulp nodig.","woorden":["need","help","some","I"],"antwoord":"I need some help.","waarom":"Eerst *I need*. Dan *some help*."},
+          {"vertaling":"Hij heeft geen geld.","woorden":["doesn't","have","money","he","any"],"antwoord":"He doesn't have any money.","waarom":"Eerst *he*. Dan *doesn't have*. Dan *any money*."},
+          {"vertaling":"Mijn broer koopt wat melk.","woorden":["buys","my","some","milk","brother"],"antwoord":"My brother buys some milk.","waarom":"Eerst *my brother*. Dan *buys*. Dan *some milk*."},
+          {"vertaling":"Wij willen geen cadeaus.","woorden":["want","don't","we","presents","any"],"antwoord":"We don't want any presents.","waarom":"Eerst *we*. Dan *don't want*. Dan *any presents*."},
+          {"vertaling":"Wij hebben nieuwe schoenen nodig.","woorden":["shoes","new","some","we","need"],"antwoord":"We need some new shoes.","waarom":"Eerst *we need*. Dan *some new shoes*."},
+          {"vertaling":"Ik ken geen oude liedjes.","woorden":["know","I","any","songs","don't","old"],"antwoord":"I don't know any old songs.","waarom":"Eerst *I*. Dan *don't know*. Dan *any old songs*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Wij zien een paar bomen bij de boerderij.","woorden":["any","trees","the","can","see","we","some","near","farm"],"over":"any","antwoord":"We can see some trees near the farm.","waarom":"Eerst *we can see*. Dan *some trees*. Dan *near the farm*."},
+          {"vertaling":"Wij kennen geen Franse woorden.","woorden":["don't","know","we","words","French","any","some"],"over":"some","antwoord":"We don't know any French words.","waarom":"Eerst *we*. Dan *don't know*. Dan *any French words*."},
+          {"vertaling":"Ik zie een paar bomen bij het water.","woorden":["water","can","any","I","near","the","some","trees","see"],"over":"any","antwoord":"I can see some trees near the water.","waarom":"Eerst *I can see*. Dan *some trees*. Dan *near the water*."},
+          {"vertaling":"Zij wil geen kaas.","woorden":["doesn't","want","any","some","cheese","she"],"over":"some","antwoord":"She doesn't want any cheese.","waarom":"Eerst *she*. Dan *doesn't want*. Dan *any cheese*."},
+          {"vertaling":"Emma koopt een paar bananen.","woorden":["some","buys","Emma","any","bananas"],"over":"any","antwoord":"Emma buys some bananas.","waarom":"Eerst *Emma*. Dan *buys*. Dan *some bananas*."},
+          {"vertaling":"Ik wil geen kaas.","woorden":["any","don't","want","some","I","cheese"],"over":"some","antwoord":"I don't want any cheese.","waarom":"Eerst *I*. Dan *don't want*. Dan *any cheese*."},
+          {"vertaling":"Emma koopt een paar koekjes.","woorden":["cookies","any","Emma","some","buys"],"over":"any","antwoord":"Emma buys some cookies.","waarom":"Eerst *Emma*. Dan *buys*. Dan *some cookies*."},
+          {"vertaling":"Zij hebben een paar appels.","woorden":["any","apples","they","some","have"],"over":"any","antwoord":"They have some apples.","waarom":"Eerst *they have*. Dan *some apples*."},
+          {"vertaling":"Mijn vader koopt wat brood.","woorden":["any","bread","my","some","buys","dad"],"over":"any","antwoord":"My dad buys some bread.","waarom":"Eerst *my dad*. Dan *buys*. Dan *some bread*."},
+          {"vertaling":"Lisa heeft geen geld nodig.","woorden":["some","money","doesn't","any","Lisa","need"],"over":"some","antwoord":"Lisa doesn't need any money.","waarom":"Eerst *Lisa*. Dan *doesn't need*. Dan *any money*."}] },
+        { "soort": "ordenen", "opdracht": "Maak er een zin met niet of geen van.", "vragen": [
+          {"van":"I have some pens.","vertaling":"Ik heb geen pennen.","woorden":["any","don't","have","I","pens"],"antwoord":"I don't have any pens.","waarom":12},
+          {"van":"There is some cheese.","vertaling":"Er is geen kaas.","woorden":["cheese","isn't","there","any"],"antwoord":"There isn't any cheese.","waarom":12},
+          {"van":"She wants some tea.","vertaling":"Zij wil geen thee.","woorden":["any","want","tea","she","doesn't"],"antwoord":"She doesn't want any tea.","waarom":12},
+          {"van":"I have some coins.","vertaling":"Ik heb geen munten.","woorden":["have","coins","don't","any","I"],"antwoord":"I don't have any coins.","waarom":12},
+          {"van":"There is some water in the kitchen.","vertaling":"Er is geen water in de keuken.","woorden":["water","isn't","the","there","kitchen","any","in"],"antwoord":"There isn't any water in the kitchen.","waarom":12,"ookGoed":["In the kitchen there isn't any water."]},
+          {"van":"I have some tickets.","vertaling":"Ik heb geen kaartjes.","woorden":["tickets","I","don't","have","any"],"antwoord":"I don't have any tickets.","waarom":12},
+          {"van":"There is some soup on the table.","vertaling":"Er is geen soep op de tafel.","woorden":["isn't","the","table","any","soup","on","there"],"antwoord":"There isn't any soup on the table.","waarom":12,"ookGoed":["On the table there isn't any soup."]},
+          {"van":"I have some games.","vertaling":"Ik heb geen spellen.","woorden":["any","have","don't","games","I"],"antwoord":"I don't have any games.","waarom":12},
+          {"van":"There is some sugar in the kitchen.","vertaling":"Er is geen suiker in de keuken.","woorden":["isn't","the","sugar","kitchen","in","any","there"],"antwoord":"There isn't any sugar in the kitchen.","waarom":12,"ookGoed":["In the kitchen there isn't any sugar."]},
+          {"van":"There is some soup in the kitchen.","vertaling":"Er is geen soep in de keuken.","woorden":["in","the","soup","isn't","any","there","kitchen"],"antwoord":"There isn't any soup in the kitchen.","waarom":12,"ookGoed":["In the kitchen there isn't any soup."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Tom koopt wat melk.","woorden":["milk","some","buys","Tom"],"antwoord":"Tom buys some milk.","waarom":"Eerst *Tom*. Dan *buys*. Dan *some milk*."},
+          {"vertaling":"Wij willen geen kaas.","woorden":["cheese","we","any","don't","want"],"antwoord":"We don't want any cheese.","waarom":"Eerst *we*. Dan *don't want*. Dan *any cheese*."},
+          {"vertaling":"Wij kennen geen goede restaurants.","woorden":["good","know","any","restaurants","we","don't"],"antwoord":"We don't know any good restaurants.","waarom":"Eerst *we*. Dan *don't know*. Dan *any good restaurants*."},
+          {"vertaling":"Ik heb geen huisdieren.","woorden":["don't","have","pets","any","I"],"antwoord":"I don't have any pets.","waarom":"Eerst *I*. Dan *don't have*. Dan *any pets*."},
+          {"vertaling":"Er staan een paar borden op de tafel.","woorden":["plates","on","some","the","there","are","table"],"antwoord":"There are some plates on the table.","waarom":"Eerst *there are*. Dan *some plates*. Dan *on the table*.","ookGoed":["On the table there are some plates."]},
+          {"vertaling":"Wij zien een paar bloemen bij het water.","woorden":["flowers","some","can","the","near","we","water","see"],"antwoord":"We can see some flowers near the water.","waarom":"Eerst *we can see*. Dan *some flowers*. Dan *near the water*."},
+          {"vertaling":"De jongens willen wat friet.","woorden":["want","the","chips","boys","some"],"antwoord":"The boys want some chips.","waarom":"Eerst *the boys want*. Dan *some chips*."},
+          {"vertaling":"Zij heeft een paar vragen.","woorden":["some","she","questions","has"],"antwoord":"She has some questions.","waarom":"Eerst *she has*. Dan *some questions*."},
+          {"vertaling":"Ik heb wat tijd.","woorden":["some","I","have","time"],"antwoord":"I have some time.","waarom":"Eerst *I have*. Dan *some time*."},
+          {"vertaling":"Tom koopt een paar bananen.","woorden":["bananas","some","buys","Tom"],"antwoord":"Tom buys some bananas.","waarom":"Eerst *Tom*. Dan *buys*. Dan *some bananas*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"De meisjes willen wat friet.","woorden":["want","some","girls","chips","the"],"antwoord":"The girls want some chips.","waarom":"Eerst *the girls want*. Dan *some chips*."},
+          {"vertaling":"Wij zien een paar vogels bij het water.","woorden":["can","near","we","the","birds","some","see","water"],"antwoord":"We can see some birds near the water.","waarom":"Eerst *we can see*. Dan *some birds*. Dan *near the water*."},
+          {"vertaling":"Ik eet geen vlees.","woorden":["any","don't","I","eat","meat"],"antwoord":"I don't eat any meat.","waarom":"Eerst *I*. Dan *don't eat*. Dan *any meat*."},
+          {"vertaling":"Hij kent geen goede restaurants.","woorden":["restaurants","he","know","good","doesn't","any"],"antwoord":"He doesn't know any good restaurants.","waarom":"Eerst *he*. Dan *doesn't know*. Dan *any good restaurants*."},
+          {"vertaling":"Zij hebben een paar nieuwe boeken.","woorden":["new","books","have","some","they"],"antwoord":"They have some new books.","waarom":"Eerst *they have*. Dan *some new books*."},
+          {"vertaling":"Wij zien een paar bloemen bij de boerderij.","woorden":["near","farm","see","flowers","some","the","we","can"],"antwoord":"We can see some flowers near the farm.","waarom":"Eerst *we can see*. Dan *some flowers*. Dan *near the farm*."},
+          {"vertaling":"Ik heb geen geld.","woorden":["have","I","any","money","don't"],"antwoord":"I don't have any money.","waarom":"Eerst *I*. Dan *don't have*. Dan *any money*."},
+          {"vertaling":"Zij heeft een paar nieuwe boeken.","woorden":["books","she","some","new","has"],"antwoord":"She has some new books.","waarom":"Eerst *she has*. Dan *some new books*."},
+          {"vertaling":"Er ligt geen brood in de keuken.","woorden":["the","there","any","kitchen","bread","isn't","in"],"antwoord":"There isn't any bread in the kitchen.","waarom":"Eerst *there isn't*. Dan *any bread*. Dan *in the kitchen*.","ookGoed":["In the kitchen there isn't any bread."]},
+          {"vertaling":"Hij heeft geen huiswerk.","woorden":["any","he","homework","have","doesn't"],"antwoord":"He doesn't have any homework.","waarom":"Eerst *he*. Dan *doesn't have*. Dan *any homework*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er staan geen kopjes in de keuken.","woorden":["kitchen","any","aren't","cups","in","the","some","there"],"over":"some","antwoord":"There aren't any cups in the kitchen.","waarom":"Eerst *there aren't*. Dan *any cups*. Dan *in the kitchen*.","ookGoed":["In the kitchen there aren't any cups."]},
+          {"vertaling":"Zij heeft wat brood.","woorden":["has","any","some","she","bread"],"over":"any","antwoord":"She has some bread.","waarom":"Eerst *she has*. Dan *some bread*."},
+          {"vertaling":"Ik heb wat kaas.","woorden":["cheese","have","some","any","I"],"over":"any","antwoord":"I have some cheese.","waarom":"Eerst *I have*. Dan *some cheese*."},
+          {"vertaling":"Zij hebben wat geld.","woorden":["any","have","money","they","some"],"over":"any","antwoord":"They have some money.","waarom":"Eerst *they have*. Dan *some money*."},
+          {"vertaling":"Mijn vrienden willen wat friet.","woorden":["friends","some","my","chips","want","any"],"over":"any","antwoord":"My friends want some chips.","waarom":"Eerst *my friends want*. Dan *some chips*."},
+          {"vertaling":"Wij hebben geen broers.","woorden":["have","brothers","don't","we","some","any"],"over":"some","antwoord":"We don't have any brothers.","waarom":"Eerst *we*. Dan *don't have*. Dan *any brothers*."},
+          {"vertaling":"Hij heeft geen huisdieren.","woorden":["have","some","pets","any","he","doesn't"],"over":"some","antwoord":"He doesn't have any pets.","waarom":"Eerst *he*. Dan *doesn't have*. Dan *any pets*."},
+          {"vertaling":"Zij hebben geen huiswerk.","woorden":["any","some","don't","they","homework","have"],"over":"some","antwoord":"They don't have any homework.","waarom":"Eerst *they*. Dan *don't have*. Dan *any homework*."},
+          {"vertaling":"Zij heeft wat papier nodig.","woorden":["some","paper","she","any","needs"],"over":"any","antwoord":"She needs some paper.","waarom":"Eerst *she needs*. Dan *some paper*."},
+          {"vertaling":"Hij kent geen mensen hier.","woorden":["here","some","he","any","know","people","doesn't"],"over":"some","antwoord":"He doesn't know any people here.","waarom":"Eerst *he*. Dan *doesn't know*. Dan *any people here*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Lisa heeft geen hulp nodig.","woorden":["any","doesn't","help","Lisa","need"],"antwoord":"Lisa doesn't need any help.","waarom":"Eerst *Lisa*. Dan *doesn't need*. Dan *any help*."},
+          {"vertaling":"Mijn vader koopt een paar bananen.","woorden":["buys","some","dad","my","bananas"],"antwoord":"My dad buys some bananas.","waarom":"Eerst *my dad*. Dan *buys*. Dan *some bananas*."},
+          {"vertaling":"Tom koopt wat thee.","woorden":["some","buys","Tom","tea"],"antwoord":"Tom buys some tea.","waarom":"Eerst *Tom*. Dan *buys*. Dan *some tea*."},
+          {"vertaling":"Emma koopt een paar tomaten.","woorden":["tomatoes","some","buys","Emma"],"antwoord":"Emma buys some tomatoes.","waarom":"Eerst *Emma*. Dan *buys*. Dan *some tomatoes*."},
+          {"vertaling":"Er staat wat melk in de keuken.","woorden":["some","the","in","kitchen","there","milk","is"],"antwoord":"There is some milk in the kitchen.","waarom":"Eerst *there is*. Dan *some milk*. Dan *in the kitchen*.","ookGoed":["In the kitchen there is some milk."]},
+          {"vertaling":"Wij willen geen melk.","woorden":["don't","want","milk","we","any"],"antwoord":"We don't want any milk.","waarom":"Eerst *we*. Dan *don't want*. Dan *any milk*."},
+          {"vertaling":"Mijn vader koopt een paar koekjes.","woorden":["buys","my","cookies","dad","some"],"antwoord":"My dad buys some cookies.","waarom":"Eerst *my dad*. Dan *buys*. Dan *some cookies*."},
+          {"vertaling":"Tom wil geen kaas.","woorden":["cheese","Tom","want","any","doesn't"],"antwoord":"Tom doesn't want any cheese.","waarom":"Eerst *Tom*. Dan *doesn't want*. Dan *any cheese*."},
+          {"vertaling":"Zij wil geen cadeaus.","woorden":["presents","want","she","doesn't","any"],"antwoord":"She doesn't want any presents.","waarom":"Eerst *she*. Dan *doesn't want*. Dan *any presents*."},
+          {"vertaling":"Hij heeft geen pennen.","woorden":["have","pens","any","he","doesn't"],"antwoord":"He doesn't have any pens.","waarom":"Eerst *he*. Dan *doesn't have*. Dan *any pens*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Ik zie een paar paarden bij de boerderij.","woorden":["near","can","farm","I","see","some","horses","any","the"],"over":"any","antwoord":"I can see some horses near the farm.","waarom":"Eerst *I can see*. Dan *some horses*. Dan *near the farm*."},
+          {"vertaling":"Ik wil geen suiker.","woorden":["any","don't","want","some","sugar","I"],"over":"some","antwoord":"I don't want any sugar.","waarom":"Eerst *I*. Dan *don't want*. Dan *any sugar*."},
+          {"vertaling":"Hij kent geen oude liedjes.","woorden":["old","doesn't","some","he","know","any","songs"],"over":"some","antwoord":"He doesn't know any old songs.","waarom":"Eerst *he*. Dan *doesn't know*. Dan *any old songs*."},
+          {"vertaling":"Ik zie een paar bomen bij de boerderij.","woorden":["see","some","can","I","trees","farm","near","any","the"],"over":"any","antwoord":"I can see some trees near the farm.","waarom":"Eerst *I can see*. Dan *some trees*. Dan *near the farm*."},
+          {"vertaling":"Hij heeft nieuwe schoenen nodig.","woorden":["any","some","shoes","he","needs","new"],"over":"any","antwoord":"He needs some new shoes.","waarom":"Eerst *he needs*. Dan *some new shoes*."},
+          {"vertaling":"Er staat geen melk in de keuken.","woorden":["some","milk","there","in","isn't","the","any","kitchen"],"over":"some","antwoord":"There isn't any milk in the kitchen.","waarom":"Eerst *there isn't*. Dan *any milk*. Dan *in the kitchen*.","ookGoed":["In the kitchen there isn't any milk."]},
+          {"vertaling":"Er ligt wat brood op de tafel.","woorden":["is","on","bread","table","any","some","the","there"],"over":"any","antwoord":"There is some bread on the table.","waarom":"Eerst *there is*. Dan *some bread*. Dan *on the table*.","ookGoed":["On the table there is some bread."]},
+          {"vertaling":"Tom wil geen soep.","woorden":["soup","any","Tom","some","doesn't","want"],"over":"some","antwoord":"Tom doesn't want any soup.","waarom":"Eerst *Tom*. Dan *doesn't want*. Dan *any soup*."},
+          {"vertaling":"Emma koopt wat thee.","woorden":["tea","Emma","any","buys","some"],"over":"any","antwoord":"Emma buys some tea.","waarom":"Eerst *Emma*. Dan *buys*. Dan *some tea*."},
+          {"vertaling":"Ik zie een paar bloemen bij de boerderij.","woorden":["near","some","the","I","any","farm","see","can","flowers"],"over":"any","antwoord":"I can see some flowers near the farm.","waarom":"Eerst *I can see*. Dan *some flowers*. Dan *near the farm*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Zij hebben een paar vragen.","woorden":["questions","some","have","they"],"antwoord":"They have some questions.","waarom":"Eerst *they have*. Dan *some questions*."},
+          {"vertaling":"Ik heb een paar appels.","woorden":["have","apples","I","some"],"antwoord":"I have some apples.","waarom":"Eerst *I have*. Dan *some apples*."},
+          {"vertaling":"Zij heeft wat meer tijd nodig.","woorden":["some","needs","more","time","she"],"antwoord":"She needs some more time.","waarom":"Eerst *she needs*. Dan *some more time*."},
+          {"vertaling":"Er ligt geen brood op de tafel.","woorden":["bread","on","isn't","table","any","the","there"],"antwoord":"There isn't any bread on the table.","waarom":"Eerst *there isn't*. Dan *any bread*. Dan *on the table*.","ookGoed":["On the table there isn't any bread."]},
+          {"vertaling":"Er liggen een paar eieren in de keuken.","woorden":["eggs","there","kitchen","in","are","the","some"],"antwoord":"There are some eggs in the kitchen.","waarom":"Eerst *there are*. Dan *some eggs*. Dan *in the kitchen*.","ookGoed":["In the kitchen there are some eggs."]},
+          {"vertaling":"Zij kent geen Franse woorden.","woorden":["any","words","know","she","doesn't","French"],"antwoord":"She doesn't know any French words.","waarom":"Eerst *she*. Dan *doesn't know*. Dan *any French words*."},
+          {"vertaling":"Zij kent een paar Engelse liedjes.","woorden":["songs","knows","she","English","some"],"antwoord":"She knows some English songs.","waarom":"Eerst *she knows*. Dan *some English songs*."},
+          {"vertaling":"Er liggen geen lepels in de keuken.","woorden":["any","the","in","aren't","kitchen","there","spoons"],"antwoord":"There aren't any spoons in the kitchen.","waarom":"Eerst *there aren't*. Dan *any spoons*. Dan *in the kitchen*.","ookGoed":["In the kitchen there aren't any spoons."]},
+          {"vertaling":"Ik heb wat meer tijd nodig.","woorden":["more","some","I","time","need"],"antwoord":"I need some more time.","waarom":"Eerst *I need*. Dan *some more time*."},
+          {"vertaling":"Mijn broer koopt een paar bananen.","woorden":["some","buys","brother","bananas","my"],"antwoord":"My brother buys some bananas.","waarom":"Eerst *my brother*. Dan *buys*. Dan *some bananas*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik ken geen goede restaurants.","woorden":["don't","know","good","restaurants","any","I"],"antwoord":"I don't know any good restaurants.","waarom":"Eerst *I*. Dan *don't know*. Dan *any good restaurants*."},
+          {"vertaling":"Zij heeft geen broers.","woorden":["have","any","brothers","doesn't","she"],"antwoord":"She doesn't have any brothers.","waarom":"Eerst *she*. Dan *doesn't have*. Dan *any brothers*."},
+          {"vertaling":"Zij heeft geen tijd.","woorden":["time","any","doesn't","have","she"],"antwoord":"She doesn't have any time.","waarom":"Eerst *she*. Dan *doesn't have*. Dan *any time*."},
+          {"vertaling":"Wij hebben geen huisdieren.","woorden":["pets","any","have","don't","we"],"antwoord":"We don't have any pets.","waarom":"Eerst *we*. Dan *don't have*. Dan *any pets*."},
+          {"vertaling":"Ik ken een paar Engelse liedjes.","woorden":["English","know","some","I","songs"],"antwoord":"I know some English songs.","waarom":"Eerst *I know*. Dan *some English songs*."},
+          {"vertaling":"Ik heb een paar vragen.","woorden":["have","questions","I","some"],"antwoord":"I have some questions.","waarom":"Eerst *I have*. Dan *some questions*."},
+          {"vertaling":"Mijn vader koopt een paar tomaten.","woorden":["some","dad","tomatoes","buys","my"],"antwoord":"My dad buys some tomatoes.","waarom":"Eerst *my dad*. Dan *buys*. Dan *some tomatoes*."},
+          {"vertaling":"De meisjes willen wat limonade.","woorden":["some","want","girls","lemonade","the"],"antwoord":"The girls want some lemonade.","waarom":"Eerst *the girls want*. Dan *some lemonade*."},
+          {"vertaling":"Zij kent een paar leuke spellen.","woorden":["knows","nice","games","she","some"],"antwoord":"She knows some nice games.","waarom":"Eerst *she knows*. Dan *some nice games*."},
+          {"vertaling":"Wij hebben wat kaas.","woorden":["have","some","cheese","we"],"antwoord":"We have some cheese.","waarom":"Eerst *we have*. Dan *some cheese*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Zij kent geen mensen hier.","woorden":["doesn't","know","here","some","she","people","any"],"over":"some","antwoord":"She doesn't know any people here.","waarom":"Eerst *she*. Dan *doesn't know*. Dan *any people here*."},
+          {"vertaling":"Ik ken een paar goede moppen.","woorden":["any","some","jokes","good","know","I"],"over":"any","antwoord":"I know some good jokes.","waarom":"Eerst *I know*. Dan *some good jokes*."},
+          {"vertaling":"Ik heb geen geld nodig.","woorden":["some","money","need","I","any","don't"],"over":"some","antwoord":"I don't need any money.","waarom":"Eerst *I*. Dan *don't need*. Dan *any money*."},
+          {"vertaling":"Mijn vader koopt wat thee.","woorden":["dad","any","my","some","buys","tea"],"over":"any","antwoord":"My dad buys some tea.","waarom":"Eerst *my dad*. Dan *buys*. Dan *some tea*."},
+          {"vertaling":"Wij eten geen vlees.","woorden":["don't","meat","some","we","eat","any"],"over":"some","antwoord":"We don't eat any meat.","waarom":"Eerst *we*. Dan *don't eat*. Dan *any meat*."},
+          {"vertaling":"Wij kennen geen mensen hier.","woorden":["people","we","know","here","don't","any","some"],"over":"some","antwoord":"We don't know any people here.","waarom":"Eerst *we*. Dan *don't know*. Dan *any people here*."},
+          {"vertaling":"Ik zie een paar eenden bij het water.","woorden":["see","water","some","the","I","near","any","can","ducks"],"over":"any","antwoord":"I can see some ducks near the water.","waarom":"Eerst *I can see*. Dan *some ducks*. Dan *near the water*."},
+          {"vertaling":"Mijn kat eet geen vlees.","woorden":["eat","any","doesn't","cat","my","some","meat"],"over":"some","antwoord":"My cat doesn't eat any meat.","waarom":"Eerst *my cat*. Dan *doesn't eat*. Dan *any meat*."},
+          {"vertaling":"Wij kennen geen oude liedjes.","woorden":["old","don't","any","songs","we","some","know"],"over":"some","antwoord":"We don't know any old songs.","waarom":"Eerst *we*. Dan *don't know*. Dan *any old songs*."},
+          {"vertaling":"Wij zien een paar paarden bij het water.","woorden":["water","see","any","horses","can","some","the","we","near"],"over":"any","antwoord":"We can see some horses near the water.","waarom":"Eerst *we can see*. Dan *some horses*. Dan *near the water*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij heeft geen tijd.","woorden":["any","have","he","doesn't","time"],"antwoord":"He doesn't have any time.","waarom":"Eerst *he*. Dan *doesn't have*. Dan *any time*."},
+          {"vertaling":"Wij zien een paar paarden bij de boerderij.","woorden":["farm","can","near","we","some","the","horses","see"],"antwoord":"We can see some horses near the farm.","waarom":"Eerst *we can see*. Dan *some horses*. Dan *near the farm*."},
+          {"vertaling":"Hij heeft geen hulp nodig.","woorden":["help","need","doesn't","he","any"],"antwoord":"He doesn't need any help.","waarom":"Eerst *he*. Dan *doesn't need*. Dan *any help*."},
+          {"vertaling":"Ik zie een paar eenden bij de boerderij.","woorden":["can","the","ducks","farm","I","some","near","see"],"antwoord":"I can see some ducks near the farm.","waarom":"Eerst *I can see*. Dan *some ducks*. Dan *near the farm*."},
+          {"vertaling":"Hij heeft geen nieuwe kleren nodig.","woorden":["any","new","need","he","doesn't","clothes"],"antwoord":"He doesn't need any new clothes.","waarom":"Eerst *he*. Dan *doesn't need*. Dan *any new clothes*."},
+          {"vertaling":"Lisa heeft geen nieuwe kleren nodig.","woorden":["doesn't","Lisa","clothes","any","need","new"],"antwoord":"Lisa doesn't need any new clothes.","waarom":"Eerst *Lisa*. Dan *doesn't need*. Dan *any new clothes*."},
+          {"vertaling":"Ik heb wat papier nodig.","woorden":["need","some","I","paper"],"antwoord":"I need some paper.","waarom":"Eerst *I need*. Dan *some paper*."},
+          {"vertaling":"Ik heb wat water nodig.","woorden":["water","need","I","some"],"antwoord":"I need some water.","waarom":"Eerst *I need*. Dan *some water*."},
+          {"vertaling":"Zij heeft een paar appels.","woorden":["has","she","apples","some"],"antwoord":"She has some apples.","waarom":"Eerst *she has*. Dan *some apples*."},
+          {"vertaling":"Emma koopt wat melk.","woorden":["milk","buys","Emma","some"],"antwoord":"Emma buys some milk.","waarom":"Eerst *Emma*. Dan *buys*. Dan *some milk*."}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ het goede woord", "fout": {"no":"Hier zoek je *some* of *any*.","anders":"Typ *some* of *any*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"I can see ___ birds.","antwoord":"some","vertaling":"Ik zie een paar vogels.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't have ___ homework.","antwoord":"any","vertaling":"Wij hebben geen huiswerk.","waarom":7,"fout":{"some":3}},
+          {"zin":"Do you know ___ English songs?","antwoord":"any","vertaling":"Ken jij Engelse liedjes?","waarom":4,"fout":{"some":5}},
+          {"zin":"There are ___ letters for you.","antwoord":"some","vertaling":"Er zijn een paar brieven voor jou.","waarom":0,"fout":{"any":1}},
+          {"zin":"Would you like ___ water?","antwoord":"some","vertaling":"Wil je wat water?","waarom":8,"fout":{"any":9}},
+          {"zin":"My sister doesn't have ___ pets.","antwoord":"any","vertaling":"Mijn zus heeft geen huisdieren.","waarom":6,"fout":{"some":3}},
+          {"zin":"Is there ___ cheese in the fridge?","antwoord":"any","vertaling":"Is er kaas in de koelkast?","waarom":4,"fout":{"some":5}},
+          {"zin":"He buys ___ flowers for his mother.","antwoord":"some","vertaling":"Hij koopt wat bloemen voor zijn moeder.","waarom":0,"fout":{"any":1}},
+          {"zin":"There isn't ___ snow this year.","antwoord":"any","vertaling":"Er is dit jaar geen sneeuw.","waarom":10,"fout":{"some":3}},
+          {"zin":"I need ___ help with my homework.","antwoord":"some","vertaling":"Ik heb wat hulp nodig bij mijn huiswerk.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"some","zin":"He doesn't need ___ money.","antwoord":"any","vertaling":"Hij heeft geen geld nodig.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Is there ___ milk in your coffee?","antwoord":"any","vertaling":"Zit er melk in jouw koffie?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"Does he have ___ pets?","antwoord":"any","vertaling":"Heeft hij huisdieren?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"There isn't ___ milk in the kitchen.","antwoord":"any","vertaling":"Er staat geen melk in de keuken.","waarom":10,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Are there ___ apples in the kitchen?","antwoord":"any","vertaling":"Zijn er appels in de keuken?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"I know ___ English songs.","antwoord":"some","vertaling":"Ik ken een paar Engelse liedjes.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Do they know ___ funny stories?","antwoord":"any","vertaling":"Kennen zij grappige verhalen?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"She doesn't want ___ milk.","antwoord":"any","vertaling":"Zij wil geen melk.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Do we need ___ chairs?","antwoord":"any","vertaling":"Hebben wij stoelen nodig?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"The girls want ___ new games.","antwoord":"some","vertaling":"De meisjes willen een paar nieuwe spellen.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"She has ___ money in her pocket.","antwoord":"some","vertaling":"Zij heeft wat geld in haar zak.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't know ___ people here.","antwoord":"any","vertaling":"Ik ken hier geen mensen.","waarom":7,"fout":{"some":3}},
+          {"zin":"Are there ___ chairs in that room?","antwoord":"any","vertaling":"Staan er stoelen in die kamer?","waarom":4,"fout":{"some":5}},
+          {"zin":"Would you like ___ soup?","antwoord":"some","vertaling":"Wil je wat soep?","waarom":8,"fout":{"any":9}},
+          {"zin":"I can see ___ birds near the farm.","antwoord":"some","vertaling":"Ik zie een paar vogels bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't know ___ old songs.","antwoord":"any","vertaling":"Ik ken geen oude liedjes.","waarom":7,"fout":{"some":3}},
+          {"zin":"My mum buys ___ milk.","antwoord":"some","vertaling":"Mijn moeder koopt wat melk.","waarom":0,"fout":{"any":1}},
+          {"zin":"We know ___ English songs.","antwoord":"some","vertaling":"Wij kennen een paar Engelse liedjes.","waarom":0,"fout":{"any":1}},
+          {"zin":"My cat doesn't eat ___ bread.","antwoord":"any","vertaling":"Mijn kat eet geen brood.","waarom":6,"fout":{"some":3}},
+          {"zin":"I don't have ___ pens.","antwoord":"any","vertaling":"Ik heb geen pennen.","waarom":7,"fout":{"some":3}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"My friends want ___ new games.","antwoord":"some","vertaling":"Mijn vrienden willen een paar nieuwe spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"We have ___ time.","antwoord":"some","vertaling":"Wij hebben wat tijd.","waarom":0,"fout":{"any":1}},
+          {"zin":"There isn't ___ bread on the table.","antwoord":"any","vertaling":"Er ligt geen brood op de tafel.","waarom":10,"fout":{"some":3}},
+          {"zin":"We don't want ___ sugar.","antwoord":"any","vertaling":"Wij willen geen suiker.","waarom":7,"fout":{"some":3}},
+          {"zin":"There are ___ eggs in the kitchen.","antwoord":"some","vertaling":"Er liggen een paar eieren in de keuken.","waarom":0,"fout":{"any":1}},
+          {"zin":"They don't need ___ tickets.","antwoord":"any","vertaling":"Zij hebben geen kaartjes nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"She doesn't know ___ people here.","antwoord":"any","vertaling":"Zij kent geen mensen hier.","waarom":6,"fout":{"some":3}},
+          {"zin":"We need ___ paper.","antwoord":"some","vertaling":"Wij hebben wat papier nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"We can see ___ flowers near the water.","antwoord":"some","vertaling":"Wij zien een paar bloemen bij het water.","waarom":0,"fout":{"any":1}},
+          {"zin":"My dog doesn't eat ___ fish.","antwoord":"any","vertaling":"Mijn hond eet geen vis.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"Tom doesn't want some presents.","antwoord":"Tom doesn't want any presents.","vertaling":"Tom wil geen cadeaus.","waarom":6},
+          {"van":"We can see any trees near the water.","antwoord":"We can see some trees near the water.","vertaling":"Wij zien een paar bomen bij het water.","waarom":0},
+          {"van":"I don't have some time.","antwoord":"I don't have any time.","vertaling":"Ik heb geen tijd.","waarom":7},
+          {"van":"My dad buys any tea.","antwoord":"My dad buys some tea.","vertaling":"Mijn vader koopt wat thee.","waarom":0},
+          {"van":"We don't want some chips.","antwoord":"We don't want any chips.","vertaling":"Wij willen geen friet.","waarom":7},
+          {"van":"We have any apples.","antwoord":"We have some apples.","vertaling":"Wij hebben een paar appels.","waarom":0},
+          {"van":"She doesn't have some money.","antwoord":"She doesn't have any money.","vertaling":"Zij heeft geen geld.","waarom":6},
+          {"van":"She needs any help.","antwoord":"She needs some help.","vertaling":"Zij heeft wat hulp nodig.","waarom":0},
+          {"van":"She doesn't want some soup.","antwoord":"She doesn't want any soup.","vertaling":"Zij wil geen soep.","waarom":6},
+          {"van":"I can see any ducks near the farm.","antwoord":"I can see some ducks near the farm.","vertaling":"Ik zie een paar eenden bij de boerderij.","waarom":0}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"some","zin":"Do they have ___ brothers?","antwoord":"any","vertaling":"Hebben zij broers?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"Lisa doesn't need ___ new clothes.","antwoord":"any","vertaling":"Lisa heeft geen nieuwe kleren nodig.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Does he have ___ time?","antwoord":"any","vertaling":"Heeft hij tijd?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"She has ___ bread.","antwoord":"some","vertaling":"Zij heeft wat brood.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Is there ___ milk left?","antwoord":"any","vertaling":"Is er nog melk over?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"He doesn't know ___ people here.","antwoord":"any","vertaling":"Hij kent geen mensen hier.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Do you know ___ people in London?","antwoord":"any","vertaling":"Ken jij mensen in Londen?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"There are ___ plates on the table.","antwoord":"some","vertaling":"Er staan een paar borden op de tafel.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Do they need ___ water?","antwoord":"any","vertaling":"Hebben zij water nodig?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"My cat doesn't eat ___ fish.","antwoord":"any","vertaling":"Mijn kat eet geen vis.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"We don't have ___ pets.","antwoord":"any","vertaling":"Wij hebben geen huisdieren.","waarom":7,"fout":{"some":3}},
+          {"zin":"My brother buys ___ tomatoes.","antwoord":"some","vertaling":"Mijn broer koopt een paar tomaten.","waarom":0,"fout":{"any":1}},
+          {"zin":"She knows ___ funny stories.","antwoord":"some","vertaling":"Zij kent een paar grappige verhalen.","waarom":0,"fout":{"any":1}},
+          {"zin":"There aren't ___ plates in the kitchen.","antwoord":"any","vertaling":"Er staan geen borden in de keuken.","waarom":2,"fout":{"some":3}},
+          {"zin":"The boys want ___ ice cream.","antwoord":"some","vertaling":"De jongens willen wat ijs.","waarom":0,"fout":{"any":1}},
+          {"zin":"They have ___ money.","antwoord":"some","vertaling":"Zij hebben wat geld.","waarom":0,"fout":{"any":1}},
+          {"zin":"Tom doesn't want ___ soup.","antwoord":"any","vertaling":"Tom wil geen soep.","waarom":6,"fout":{"some":3}},
+          {"zin":"I don't need ___ money.","antwoord":"any","vertaling":"Ik heb geen geld nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"There is ___ fruit on the table.","antwoord":"some","vertaling":"Er ligt wat fruit op de tafel.","waarom":0,"fout":{"any":1}},
+          {"zin":"She needs ___ more time.","antwoord":"some","vertaling":"Zij heeft wat meer tijd nodig.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"He doesn't know ___ French words.","antwoord":"any","vertaling":"Hij kent geen Franse woorden.","waarom":6,"fout":{"some":3}},
+          {"zin":"I don't eat ___ meat.","antwoord":"any","vertaling":"Ik eet geen vlees.","waarom":7,"fout":{"some":3}},
+          {"zin":"We can see ___ trees near the farm.","antwoord":"some","vertaling":"Wij zien een paar bomen bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"zin":"They don't have ___ money.","antwoord":"any","vertaling":"Zij hebben geen geld.","waarom":7,"fout":{"some":3}},
+          {"zin":"There isn't ___ juice on the table.","antwoord":"any","vertaling":"Er staat geen sap op de tafel.","waarom":10,"fout":{"some":3}},
+          {"zin":"Tom buys ___ bread.","antwoord":"some","vertaling":"Tom koopt wat brood.","waarom":0,"fout":{"any":1}},
+          {"zin":"I know ___ good jokes.","antwoord":"some","vertaling":"Ik ken een paar goede moppen.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't want ___ chips.","antwoord":"any","vertaling":"Ik wil geen friet.","waarom":7,"fout":{"some":3}},
+          {"zin":"He doesn't need ___ help.","antwoord":"any","vertaling":"Hij heeft geen hulp nodig.","waarom":6,"fout":{"some":3}},
+          {"zin":"The girls want ___ lemonade.","antwoord":"some","vertaling":"De meisjes willen wat limonade.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"some","zin":"Do you have ___ plans?","antwoord":"any","vertaling":"Heb jij plannen?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"I need ___ fresh air.","antwoord":"some","vertaling":"Ik heb wat frisse lucht nodig.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Does she have ___ pets?","antwoord":"any","vertaling":"Heeft zij huisdieren?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"He doesn't have ___ brothers.","antwoord":"any","vertaling":"Hij heeft geen broers.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Are there ___ plates in the kitchen?","antwoord":"any","vertaling":"Zijn er borden in de keuken?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"We can see ___ horses near the farm.","antwoord":"some","vertaling":"Wij zien een paar paarden bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Do they know ___ French words?","antwoord":"any","vertaling":"Kennen zij Franse woorden?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"There aren't ___ spoons on the table.","antwoord":"any","vertaling":"Er liggen geen lepels op de tafel.","waarom":2,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Do you need ___ paper?","antwoord":"any","vertaling":"Heb jij papier nodig?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"My mum buys ___ bread.","antwoord":"some","vertaling":"Mijn moeder koopt wat brood.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "zin-typen", "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.", "vragen": [
+          {"van":"We have some plates.","vertaling":"Wij hebben geen borden.","antwoord":"We don't have any plates.","waarom":12},
+          {"van":"He eats some fruit.","vertaling":"Hij eet geen fruit.","antwoord":"He doesn't eat any fruit.","waarom":12},
+          {"van":"There are some trees.","vertaling":"Er zijn geen bomen.","antwoord":"There aren't any trees.","waarom":12},
+          {"van":"We have some eggs.","vertaling":"Wij hebben geen eieren.","antwoord":"We don't have any eggs.","waarom":12},
+          {"van":"She buys some tea.","vertaling":"Zij koopt geen thee.","antwoord":"She doesn't buy any tea.","waarom":12},
+          {"van":"We have some chairs.","vertaling":"Wij hebben geen stoelen.","antwoord":"We don't have any chairs.","waarom":12},
+          {"van":"She buys some cheese.","vertaling":"Zij koopt geen kaas.","antwoord":"She doesn't buy any cheese.","waarom":12},
+          {"van":"We have some cups.","vertaling":"Wij hebben geen kopjes.","antwoord":"We don't have any cups.","waarom":12},
+          {"van":"She buys some fish.","vertaling":"Zij koopt geen vis.","antwoord":"She doesn't buy any fish.","waarom":12},
+          {"van":"She buys some milk.","vertaling":"Zij koopt geen melk.","antwoord":"She doesn't buy any milk.","waarom":12}] },
+        { "soort": "zin-typen", "opdracht": "Er mist één woord. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"She doesn't have pets.","antwoord":"She doesn't have any pets.","vertaling":"Zij heeft geen huisdieren.","waarom":6},
+          {"van":"Would you like fruit?","antwoord":"Would you like some fruit?","vertaling":"Wil je wat fruit?","waarom":8},
+          {"van":"The girls want ice cream.","antwoord":"The girls want some ice cream.","vertaling":"De meisjes willen wat ijs.","waarom":0},
+          {"van":"Do you know good games?","antwoord":"Do you know any good games?","vertaling":"Ken jij goede spellen?","waarom":4},
+          {"van":"There isn't bread in the kitchen.","antwoord":"There isn't any bread in the kitchen.","vertaling":"Er ligt geen brood in de keuken.","waarom":10,"ookGoed":["In the kitchen there isn't any bread."]},
+          {"van":"Would you like tea?","antwoord":"Would you like some tea?","vertaling":"Wil je wat thee?","waarom":8},
+          {"van":"We have money.","antwoord":"We have some money.","vertaling":"Wij hebben wat geld.","waarom":0},
+          {"van":"Do we need help?","antwoord":"Do we need any help?","vertaling":"Hebben wij hulp nodig?","waarom":4},
+          {"van":"Tom doesn't want sugar.","antwoord":"Tom doesn't want any sugar.","vertaling":"Tom wil geen suiker.","waarom":6},
+          {"van":"Do they have good books?","antwoord":"Do they have any good books?","vertaling":"Hebben zij goede boeken?","waarom":4}] },
+        { "soort": "zin-typen", "opdracht": "Kijk bij elke vraag wat je moet doen. Typ de hele zin.", "vragen": [
+          {"opdracht":"Maak er een zin met niet of geen van.","van":"We have some books.","vertaling":"Wij hebben geen boeken.","antwoord":"We don't have any books.","waarom":12},
+          {"opdracht":"Maak er een zin met niet of geen van.","van":"She buys some bread.","vertaling":"Zij koopt geen brood.","antwoord":"She doesn't buy any bread.","waarom":12},
+          {"opdracht":"Maak er een zin met niet of geen van.","van":"We have some spoons.","vertaling":"Wij hebben geen lepels.","antwoord":"We don't have any spoons.","waarom":12},
+          {"opdracht":"Maak er een zin met niet of geen van.","van":"She buys some fruit.","vertaling":"Zij koopt geen fruit.","antwoord":"She doesn't buy any fruit.","waarom":12},
+          {"opdracht":"Maak er een zin met niet of geen van.","van":"We have some apples.","vertaling":"Wij hebben geen appels.","antwoord":"We don't have any apples.","waarom":12},
+          {"opdracht":"Eén woord is fout. Typ de hele zin goed.","van":"We don't have some time.","antwoord":"We don't have any time.","vertaling":"Wij hebben geen tijd.","waarom":7},
+          {"opdracht":"Eén woord is fout. Typ de hele zin goed.","van":"She doesn't have some pens.","antwoord":"She doesn't have any pens.","vertaling":"Zij heeft geen pennen.","waarom":6},
+          {"opdracht":"Eén woord is fout. Typ de hele zin goed.","van":"He doesn't have some money.","antwoord":"He doesn't have any money.","vertaling":"Hij heeft geen geld.","waarom":6},
+          {"opdracht":"Eén woord is fout. Typ de hele zin goed.","van":"They don't have some homework.","antwoord":"They don't have any homework.","vertaling":"Zij hebben geen huiswerk.","waarom":7},
+          {"opdracht":"Er mist één woord.","vertalingVooraf":true,"van":"There are eggs on the table.","antwoord":"There are some eggs on the table.","vertaling":"Er liggen een paar eieren op de tafel.","waarom":0,"ookGoed":["On the table there are some eggs."]}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"I have ___ new books.","antwoord":"some","vertaling":"Ik heb een paar nieuwe boeken.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't know ___ French words.","antwoord":"any","vertaling":"Wij kennen geen Franse woorden.","waarom":7,"fout":{"some":3}},
+          {"zin":"There are ___ plates in the kitchen.","antwoord":"some","vertaling":"Er staan een paar borden in de keuken.","waarom":0,"fout":{"any":1}},
+          {"zin":"He needs ___ help.","antwoord":"some","vertaling":"Hij heeft wat hulp nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't eat ___ cheese.","antwoord":"any","vertaling":"Ik eet geen kaas.","waarom":7,"fout":{"some":3}},
+          {"zin":"I don't have ___ brothers.","antwoord":"any","vertaling":"Ik heb geen broers.","waarom":7,"fout":{"some":3}},
+          {"zin":"I can see ___ horses near the farm.","antwoord":"some","vertaling":"Ik zie een paar paarden bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"zin":"My dad buys ___ cookies.","antwoord":"some","vertaling":"Mijn vader koopt een paar koekjes.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't want ___ presents.","antwoord":"any","vertaling":"Ik wil geen cadeaus.","waarom":7,"fout":{"some":3}},
+          {"zin":"He doesn't need ___ new clothes.","antwoord":"any","vertaling":"Hij heeft geen nieuwe kleren nodig.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"She knows ___ English songs.","antwoord":"some","vertaling":"Zij kent een paar Engelse liedjes.","waarom":0,"fout":{"any":1}},
+          {"zin":"He doesn't know ___ good restaurants.","antwoord":"any","vertaling":"Hij kent geen goede restaurants.","waarom":6,"fout":{"some":3}},
+          {"zin":"We don't eat ___ fish.","antwoord":"any","vertaling":"Wij eten geen vis.","waarom":7,"fout":{"some":3}},
+          {"zin":"My friends want ___ chips.","antwoord":"some","vertaling":"Mijn vrienden willen wat friet.","waarom":0,"fout":{"any":1}},
+          {"zin":"She has ___ apples.","antwoord":"some","vertaling":"Zij heeft een paar appels.","waarom":0,"fout":{"any":1}},
+          {"zin":"He doesn't have ___ time.","antwoord":"any","vertaling":"Hij heeft geen tijd.","waarom":6,"fout":{"some":3}},
+          {"zin":"We don't want ___ soup.","antwoord":"any","vertaling":"Wij willen geen soep.","waarom":7,"fout":{"some":3}},
+          {"zin":"There are ___ cups on the table.","antwoord":"some","vertaling":"Er staan een paar kopjes op de tafel.","waarom":0,"fout":{"any":1}},
+          {"zin":"She needs ___ fresh air.","antwoord":"some","vertaling":"Zij heeft wat frisse lucht nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"Lisa doesn't need ___ tickets.","antwoord":"any","vertaling":"Lisa heeft geen kaartjes nodig.","waarom":6,"fout":{"some":3}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"some","zin":"Do you have ___ homework?","antwoord":"any","vertaling":"Heb jij huiswerk?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"Tom doesn't want ___ chips.","antwoord":"any","vertaling":"Tom wil geen friet.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Does your sister have ___ money?","antwoord":"any","vertaling":"Heeft jouw zus geld?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"We know ___ good jokes.","antwoord":"some","vertaling":"Wij kennen een paar goede moppen.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Is there ___ juice in the kitchen?","antwoord":"any","vertaling":"Is er sap in de keuken?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"Do we need ___ money?","antwoord":"any","vertaling":"Hebben wij geld nodig?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"My friends want ___ ice cream.","antwoord":"some","vertaling":"Mijn vrienden willen wat ijs.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Do they have ___ cheese?","antwoord":"any","vertaling":"Hebben zij kaas?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"We don't know ___ old songs.","antwoord":"any","vertaling":"Wij kennen geen oude liedjes.","waarom":7,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Does Tom have ___ friends here?","antwoord":"any","vertaling":"Heeft Tom hier vrienden?","waarom":4,"fout":{"some":5}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"I can see ___ trees near the water.","antwoord":"some","vertaling":"Ik zie een paar bomen bij het water.","waarom":0,"fout":{"any":1}},
+          {"zin":"Tom buys ___ tea.","antwoord":"some","vertaling":"Tom koopt wat thee.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't know ___ old songs.","antwoord":"any","vertaling":"Zij kent geen oude liedjes.","waarom":6,"fout":{"some":3}},
+          {"zin":"My dog doesn't eat ___ meat.","antwoord":"any","vertaling":"Mijn hond eet geen vlees.","waarom":6,"fout":{"some":3}},
+          {"zin":"We know ___ nice games.","antwoord":"some","vertaling":"Wij kennen een paar leuke spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"The boys want ___ new games.","antwoord":"some","vertaling":"De jongens willen een paar nieuwe spellen.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't have ___ sugar.","antwoord":"any","vertaling":"Zij heeft geen suiker.","waarom":6,"fout":{"some":3}},
+          {"zin":"Tom doesn't want ___ milk.","antwoord":"any","vertaling":"Tom wil geen melk.","waarom":6,"fout":{"some":3}},
+          {"zin":"We have ___ questions.","antwoord":"some","vertaling":"Wij hebben een paar vragen.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't need ___ help.","antwoord":"any","vertaling":"Ik heb geen hulp nodig.","waarom":7,"fout":{"some":3}}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"He doesn't have some sugar.","antwoord":"He doesn't have any sugar.","vertaling":"Hij heeft geen suiker.","waarom":6},
+          {"van":"Tom buys any tomatoes.","antwoord":"Tom buys some tomatoes.","vertaling":"Tom koopt een paar tomaten.","waarom":0},
+          {"van":"We don't want some milk.","antwoord":"We don't want any milk.","vertaling":"Wij willen geen melk.","waarom":7},
+          {"van":"I have any bread.","antwoord":"I have some bread.","vertaling":"Ik heb wat brood.","waarom":0},
+          {"van":"They don't have some brothers.","antwoord":"They don't have any brothers.","vertaling":"Zij hebben geen broers.","waarom":7},
+          {"van":"He needs any fresh air.","antwoord":"He needs some fresh air.","vertaling":"Hij heeft wat frisse lucht nodig.","waarom":0},
+          {"van":"Tom doesn't want some cheese.","antwoord":"Tom doesn't want any cheese.","vertaling":"Tom wil geen kaas.","waarom":6},
+          {"van":"We can see any horses near the water.","antwoord":"We can see some horses near the water.","vertaling":"Wij zien een paar paarden bij het water.","waarom":0},
+          {"van":"I don't have some pets.","antwoord":"I don't have any pets.","vertaling":"Ik heb geen huisdieren.","waarom":7},
+          {"van":"I don't want some sugar.","antwoord":"I don't want any sugar.","vertaling":"Ik wil geen suiker.","waarom":7}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"I don't know ___ good restaurants.","antwoord":"any","vertaling":"Ik ken geen goede restaurants.","waarom":7,"fout":{"some":3}},
+          {"zin":"I need ___ paper.","antwoord":"some","vertaling":"Ik heb wat papier nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"We can see ___ ducks near the farm.","antwoord":"some","vertaling":"Wij zien een paar eenden bij de boerderij.","waarom":0,"fout":{"any":1}},
+          {"zin":"My cat doesn't eat ___ cheese.","antwoord":"any","vertaling":"Mijn kat eet geen kaas.","waarom":6,"fout":{"some":3}},
+          {"zin":"He doesn't have ___ pens.","antwoord":"any","vertaling":"Hij heeft geen pennen.","waarom":6,"fout":{"some":3}},
+          {"zin":"Emma buys ___ milk.","antwoord":"some","vertaling":"Emma koopt wat melk.","waarom":0,"fout":{"any":1}},
+          {"zin":"They have ___ cheese.","antwoord":"some","vertaling":"Zij hebben wat kaas.","waarom":0,"fout":{"any":1}},
+          {"zin":"She doesn't want ___ chips.","antwoord":"any","vertaling":"Zij wil geen friet.","waarom":6,"fout":{"some":3}},
+          {"zin":"We need ___ more time.","antwoord":"some","vertaling":"Wij hebben wat meer tijd nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"I can see ___ birds near the water.","antwoord":"some","vertaling":"Ik zie een paar vogels bij het water.","waarom":0,"fout":{"any":1}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"any","zin":"We have ___ cheese.","antwoord":"some","vertaling":"Wij hebben wat kaas.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Are there ___ eggs left?","antwoord":"any","vertaling":"Zijn er nog eieren over?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"I don't eat ___ bread.","antwoord":"any","vertaling":"Ik eet geen brood.","waarom":7,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Do they need ___ chairs?","antwoord":"any","vertaling":"Hebben zij stoelen nodig?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"There are ___ cups in the kitchen.","antwoord":"some","vertaling":"Er staan een paar kopjes in de keuken.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Do they have ___ pets?","antwoord":"any","vertaling":"Hebben zij huisdieren?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"some","zin":"She doesn't have ___ time.","antwoord":"any","vertaling":"Zij heeft geen tijd.","waarom":6,"fout":{"some":3}},
+          {"foutWoord":"some","zin":"Does he have ___ money?","antwoord":"any","vertaling":"Heeft hij geld?","waarom":4,"fout":{"some":5}},
+          {"foutWoord":"any","zin":"We need ___ new shoes.","antwoord":"some","vertaling":"Wij hebben nieuwe schoenen nodig.","waarom":0,"fout":{"any":1}},
+          {"foutWoord":"some","zin":"Do you need ___ water?","antwoord":"any","vertaling":"Heb jij water nodig?","waarom":4,"fout":{"some":5}}] },
+        { "soort": "typen", "opdracht": "Typ *some* of *any* op de lege plek.", "vragen": [
+          {"zin":"They don't need ___ money.","antwoord":"any","vertaling":"Zij hebben geen geld nodig.","waarom":7,"fout":{"some":3}},
+          {"zin":"We don't know ___ people here.","antwoord":"any","vertaling":"Wij kennen geen mensen hier.","waarom":7,"fout":{"some":3}},
+          {"zin":"My mum buys ___ bananas.","antwoord":"some","vertaling":"Mijn moeder koopt een paar bananen.","waarom":0,"fout":{"any":1}},
+          {"zin":"I have ___ time.","antwoord":"some","vertaling":"Ik heb wat tijd.","waarom":0,"fout":{"any":1}},
+          {"zin":"We don't eat ___ bread.","antwoord":"any","vertaling":"Wij eten geen brood.","waarom":7,"fout":{"some":3}},
+          {"zin":"She doesn't have ___ homework.","antwoord":"any","vertaling":"Zij heeft geen huiswerk.","waarom":6,"fout":{"some":3}},
+          {"zin":"He needs ___ water.","antwoord":"some","vertaling":"Hij heeft wat water nodig.","waarom":0,"fout":{"any":1}},
+          {"zin":"I don't want ___ cheese.","antwoord":"any","vertaling":"Ik wil geen kaas.","waarom":7,"fout":{"some":3}},
+          {"zin":"We don't have ___ brothers.","antwoord":"any","vertaling":"Wij hebben geen broers.","waarom":7,"fout":{"some":3}},
+          {"zin":"I can see ___ flowers near the farm.","antwoord":"some","vertaling":"Ik zie een paar bloemen bij de boerderij.","waarom":0,"fout":{"any":1}}] }
+      ] }
+  ],
+  "teksten": [
+    "Dit is een gewone zin. Dan gebruik je *some*.",
+    "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?",
+    "In de zin staat *aren't*. Dan gebruik je *any*.",
+    "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*.",
+    "Dit is een vraag. Dan gebruik je *any*.",
+    "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin.",
+    "In de zin staat *doesn't*. Dan gebruik je *any*.",
+    "In de zin staat *don't*. Dan gebruik je *any*.",
+    "Je biedt iets aan. Dan gebruik je *some*.",
+    "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben.",
+    "In de zin staat *isn't*. Dan gebruik je *any*.",
+    "Je wilt graag iets hebben. Dan gebruik je *some*.",
+    "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
   ]
 }

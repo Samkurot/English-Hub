@@ -8,6 +8,11 @@
   --goed-licht: var(--blauw-licht);
   --fout: #8a4300;
   --fout-licht: #fce7cf;
+  /* De kleuren voor het werkwoord in de uitleg */
+  --hulpww: #5b2a9d;
+  --hulpww-licht: #f1eafb;
+  --ww: #0b5a4a;
+  --ww-licht: #cfeee4;
 }
 
 /* De letters zijn hier iets groter dan op de andere pagina's */
@@ -89,7 +94,7 @@ p { margin-block: 0.5rem; }
 .nederlands { color: var(--zacht); }
 
 /* Het woord waar het om gaat, ziet er overal hetzelfde uit */
-.kaart h2 b, .engels b, .ingevuld {
+.kaart h2 b, .engels b, .ingevuld, .hulpww, .ww {
   padding: 0.08em 0.35em;
   border-radius: 8px;
   background: var(--goed-licht);
@@ -97,15 +102,29 @@ p { margin-block: 0.5rem; }
   box-decoration-break: clone;
 }
 
+/* Kleurcodes voor het werkwoord. Een hulpwerkwoord heeft ook een rand, een werkwoord niet.
+   Zo zie je het verschil ook als je kleuren slecht ziet. */
+:is(.kaart, .legenda) .hulpww { box-shadow: inset 0 0 0 2px var(--hulpww); background: var(--hulpww-licht); color: var(--hulpww); }
+:is(.kaart, .legenda) .ww { background: var(--ww-licht); color: var(--ww); }
+.legenda { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; margin-top: 1rem; }
+
+/* Zo bouw je de zin: gewone zin, ontkenning en vraag */
+.bouwplan { display: grid; gap: 0.6rem; margin-top: 1rem; }
+.bouwplan li { display: grid; grid-template-columns: 2.25rem 1fr; gap: 0.1rem 0.9rem; align-items: center; padding: 0.7rem 0.9rem; border-radius: 12px; background: var(--mist); }
+.bouwplan p { margin: 0; }
+.bouwplan .plan { line-height: 1.9; }
+.bouwplan .engels { grid-column: 2; line-height: 1.7; }
+.teken { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--navy); color: #fff; font-size: 1.4rem; font-weight: 700; line-height: 1; }
+
 .knoppen { margin-top: 1.25rem; }
 .knoppen:empty { margin: 0; }
 .knop { min-height: 3.25rem; padding-inline: 1.5rem; }
 
 .kies { margin-top: 2.5rem; }
 .oefenkeuze { display: grid; gap: 0.75rem; margin-top: 1rem; }
-.oefenkeuze a { display: grid; grid-template-columns: 2.75rem 1fr; align-items: center; gap: 0 0.9rem; height: 100%; padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); font-weight: 700; line-height: 1.35; }
-.oefenkeuze .vakje { grid-row: span 2; }
-.oefenkeuze a > span:last-child { color: var(--zacht); font-size: 1.0625rem; font-weight: 400; }
+.oefenkeuze a { display: grid; grid-template-columns: 2.75rem 1fr; align-items: center; align-content: center; gap: 0 0.9rem; height: 100%; padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); font-weight: 700; line-height: 1.35; }
+.oefenkeuze .vakje { grid-row: span 3; }
+.oefenkeuze a > :nth-child(n + 3) { color: var(--zacht); font-size: 1.0625rem; font-weight: 400; }
 
 .sterren { white-space: nowrap; }
 .sterren > span { margin-right: 0.35em; color: var(--blauw); letter-spacing: 0.05em; }
@@ -118,38 +137,44 @@ p { margin-block: 0.5rem; }
 .oefenkop .waar .niveau { margin-right: 0.35rem; }
 .oefenkop .label { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-block: 0.6rem 0.25rem; font-size: 1.0625rem; font-weight: 700; }
 
-/* Op een telefoon loopt het vak door tot de rand van het scherm. Zo is er meer plek. */
-.vraag { margin: 1rem -1rem 0; padding: 0.9rem 1rem 1.25rem; border-block: 1px solid var(--lijn); background: var(--wit); }
-
-.teller { margin: 0 0 0.35rem; color: var(--zacht); font-size: 1.0625rem; font-weight: 400; letter-spacing: inherit; }
+/* Een slide is een wit vak met tien vragen. Op een telefoon loopt het vak door tot de rand van het scherm. */
+.slide { margin: 1rem -1rem 0; padding: 0.6rem 1rem 1.25rem; border-block: 1px solid var(--lijn); background: var(--wit); }
+.slidekop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; margin-bottom: 0.35rem; color: var(--zacht); font-size: 1.0625rem; }
+.slidekop p { display: flex; align-items: center; gap: 0.5rem; margin: 0; white-space: nowrap; }
+.slidekop label { flex: none; }
+.slidekop select { width: auto; min-height: 2.75rem; padding: 0 2.3rem 0 0.8rem; border-width: 2px; background-position: right 0.55rem center; font-weight: 700; }
 .voortgang { height: 0.5rem; border-radius: 1rem; background: var(--lijn); overflow: hidden; }
 .voortgang span { display: block; height: 100%; border-radius: inherit; background: var(--navy); }
 
-.zin { margin: 1rem 0; font-size: 1.5rem; line-height: 1.75; }
+/* Wat moet je doen? Is dat anders dan op de slide hiervoor? Dan staat er een kaartje voor. */
+.opdracht { margin-top: 1rem; font-size: 1.25rem; line-height: 1.45; letter-spacing: inherit; text-wrap: pretty; }
+.let-op { display: inline-block; margin-right: 0.35rem; padding: 0.05rem 0.7rem; border-radius: 1rem; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; }
+.klein { margin: 0.35rem 0; color: var(--zacht); font-size: 1.0625rem; }
+/* De titel van een verhaal of gesprek, boven de eerste vraag */
+.vragen h3 { grid-column: 1 / -1; margin: 0.35rem 0 0.9rem; font-size: 1.25rem; }
+
+/* De vragen: links het nummer, rechts de vraag */
+.vragen { margin-top: 0.75rem; }
+.vragen > li { display: grid; grid-template-columns: 2rem 1fr; gap: 0 0.75rem; padding-block: 1rem; border-top: 1px solid var(--lijn); }
+.nr { display: grid; place-items: center; width: 2rem; height: 2rem; margin-top: 0.15rem; border: 2px solid var(--lijn); border-radius: 50%; color: var(--zacht); font-size: 1rem; font-weight: 700; letter-spacing: 0; }
+.vragen > .is-goed .nr { border-color: var(--goed); background: var(--goed); color: #fff; }
+.vragen > .is-fout .nr { border-color: var(--fout); color: var(--fout); }
+
+.zin { margin: 0; font-size: 1.3125rem; line-height: 1.7; }
 /* Een gesprek: elke spreker op een nieuwe regel */
 .zin, .opgave, .feedback p { white-space: pre-line; }
-
-/* Wat moet je doen? Is dat anders dan bij de vraag hiervoor? Dan staat er een kaartje voor. */
-.opdracht { margin: 1rem 0 0; font-weight: 700; }
-.let-op { display: inline-block; margin-right: 0.35rem; padding: 0.05rem 0.7rem; border-radius: 1rem; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; }
-.opgave { margin: 0.6rem 0 0.75rem; }
-.opgave + .opgave { margin-top: 0; }
+.opgave { margin: 0 0 0.35rem; font-size: 1.0625rem; line-height: 1.5; }
+.eigen { margin: 0 0 0.35rem; font-size: 1.0625rem; font-weight: 700; }
+.nl { margin-right: 0.45rem; padding: 0.05rem 0.4rem; border-radius: 6px; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; font-weight: 700; }
 /* De zin waar je iets mee moet doen */
-.van { margin: 0.75rem 0 1rem; padding: 0.35rem 1rem; border-left: 0.3rem solid var(--blauw); border-radius: 4px 14px 14px 4px; background: var(--mist); }
-.klein { margin: 0.6rem 0; color: var(--zacht); font-size: 1.0625rem; }
-
-/* Het verhaal groeit: de zinnen die al klaar zijn, blijven staan */
-.verhaal { margin: 1rem 0 0; padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: 14px; background: var(--mist); }
-.verhaal h3 { font-size: 1.1875rem; }
-.verhaal p { margin: 0.4rem 0 0; font-size: 1.1875rem; }
-.verhaal .ingevuld { padding-block: 0; }
+.van { margin-bottom: 0.6rem; padding: 0.15rem 0.9rem; border-left: 0.3rem solid var(--blauw); border-radius: 4px 12px 12px 4px; background: var(--mist); }
 
 .vast { white-space: nowrap; }
 
 .plek {
   display: inline-block;
-  width: 3.4em;
-  height: 1.45em;
+  width: 3.2em;
+  height: 1.4em;
   vertical-align: -0.35em;
   border: 2px dashed var(--rand);
   border-radius: 8px;
@@ -166,35 +191,39 @@ p { margin-block: 0.5rem; }
   text-align: center;
 }
 
-/* js/les.js zet in --letters hoe lang het langste antwoord van de oefening is.
+/* js/les.js zet in --letters hoe lang het langste antwoord van de slide is.
    Past dat niet op een telefoon? Dan worden de letters in het vak iets kleiner. */
 .invoer.lang {
   width: max(8em, var(--letters) * 0.52em + 1.5em);
   max-width: calc(100% - 1.2em);
   padding-inline: 0.2em;
-  font-size: clamp(1.0625rem, (100vw - 4.25rem) / (var(--letters) * 0.52), 1em);
+  font-size: clamp(1rem, (100vw - 7.75rem) / (var(--letters) * 0.52), 1em);
 }
 /* Een vak voor een hele zin */
-.invoer.heel { display: block; width: 100%; margin: 1rem 0 0; padding: 0.35em 0.6em; border-radius: 14px; font-size: 1.5rem; line-height: 1.5; text-align: left; resize: none; }
+.invoer.heel { display: block; width: 100%; margin: 0; padding: 0.35em 0.6em; border-radius: 12px; font-size: 1.3125rem; line-height: 1.5; text-align: left; resize: none; }
 .invoer[aria-invalid] { border-color: var(--fout); background: var(--fout-licht); }
 
-.keuzes { display: grid; grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr)); gap: 0.75rem; max-width: 30rem; }
-.keuzes.breed { grid-template-columns: 1fr; gap: 0.6rem; max-width: none; }
-.keuzes.vier { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.keuzes { display: grid; grid-template-columns: repeat(auto-fit, minmax(4.5rem, 1fr)); gap: 0.6rem; max-width: 26rem; margin-top: 0.6rem; }
+.keuzes.breed { grid-template-columns: 1fr; max-width: none; }
+.keuzes.vier { grid-template-columns: 1fr 1fr; }
+@media (max-width: 22.4rem) {
+  .keuzes:not(.zinnen) { gap: 0.4rem; }
+  .keuzes:not(.zinnen) .woord { padding-inline: 0.2rem; font-size: 1.0625rem; }
+}
 /* De keuzes zijn hele zinnen. Ze staan altijd onder elkaar. */
-.keuzes.zinnen { grid-template-columns: 1fr; gap: 0.6rem; max-width: none; margin-top: 1rem; }
-.keuzes.zinnen .woord { justify-content: flex-start; padding-block: 0.6rem; line-height: 1.4; text-align: left; }
+.keuzes.zinnen { grid-template-columns: 1fr; max-width: none; margin-top: 0; }
+.keuzes.zinnen .woord { justify-content: flex-start; padding-block: 0.45rem; line-height: 1.4; text-align: left; font-weight: 400; }
 
 .woord {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 3.1rem;
-  padding: 0.3rem 0.95rem;
+  min-height: 2.75rem;
+  padding: 0.2rem 0.85rem;
   border: 2px solid var(--rand);
-  border-radius: 12px;
+  border-radius: 10px;
   background: var(--wit);
-  font-size: 1.3125rem;
+  font-size: 1.1875rem;
   font-weight: 700;
 }
 
@@ -205,33 +234,40 @@ p { margin-block: 0.5rem; }
 .woord.is-goed::before { content: "\2713"; content: "\2713" / ""; margin-right: 0.4em; }
 .woord.is-fout::before { content: "\2717"; content: "\2717" / ""; margin-right: 0.4em; }
 
-.woorden { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.woorden { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.bank { margin-top: 0.6rem; }
 .bank .is-weg { border: 2px dashed var(--lijn); background: transparent; color: transparent; cursor: default; }
 
 /* Zoek het foute woord: elk woord is een knop */
-.zoekzin { display: grid; gap: 0.6rem; margin-top: 1rem; }
-.zoekzin .woorden { gap: 0.6rem 0.45rem; }
-.zoekzin .woord { padding-inline: 0.7rem; }
+.zoekzin { display: grid; gap: 0.5rem; }
+.zoekzin .woorden { gap: 0.5rem 0.35rem; }
+.zoekzin .woord { padding-inline: 0.55rem; font-weight: 400; }
 /* Verbeter het foute woord: dit woord staat voor het vak waarin je typt */
 .foutwoord { padding: 0.08em 0.4em; border-radius: 8px; background: var(--fout-licht); color: var(--fout); font-weight: 700; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .foutwoord::before { content: "\2717"; content: "\2717" / ""; margin-right: 0.35em; }
 
-.zinvak { display: grid; margin-top: 1rem; padding: 0.6rem; border: 2px dashed var(--rand); border-radius: 14px; background: var(--mist); }
+.zinvak { display: grid; padding: 0.5rem; border: 2px dashed var(--rand); border-radius: 12px; background: var(--mist); }
 .zinvak > * { grid-area: 1 / 1; align-content: flex-start; }
+.zinvak .klein { margin: 0; line-height: 2.75rem; }
 .ruimte { visibility: hidden; }
 .slot { display: inline-flex; align-items: center; }
 .punt { margin-left: 0.25rem; font-size: 1.5rem; font-weight: 700; }
 
 .onder { scroll-margin-block: 1rem; }
-.feedback:not(:empty) { margin-top: 1.25rem; padding: 0.9rem 1.1rem; border: 2px solid transparent; border-radius: 14px; }
+.feedback:not(:empty) { margin-top: 0.75rem; padding: 0.6rem 0.9rem; border: 2px solid transparent; border-radius: 12px; }
 .feedback.tip { border-color: var(--rand); background: var(--mist); }
 .feedback.is-goed { border-color: var(--goed); background: var(--goed-licht); }
 .feedback.is-fout { border-color: var(--fout); background: var(--fout-licht); }
-.feedback p { margin: 0.25rem 0; }
-.feedback-kop { font-size: 1.3125rem; font-weight: 700; }
+.feedback p { margin: 0.1rem 0; font-size: 1.125rem; line-height: 1.5; }
+.feedback .feedback-kop { font-size: 1.1875rem; font-weight: 700; }
 .feedback-kop span:not(:empty) { margin-right: 0.5em; }
 .is-goed .feedback-kop { color: var(--goed); }
 .is-fout .feedback-kop { color: var(--fout); }
+.onder .knoppen:not(:empty) { margin-top: 0.6rem; }
+
+/* Alle vragen zijn klaar */
+.afgerond:not(:empty) { margin-top: 0.5rem; padding: 0.8rem 1.1rem; border-radius: 12px; background: var(--navy); color: #fff; }
+.afgerond p { margin: 0; }
 
 details { margin-top: 1.5rem; }
 summary { display: inline-block; position: relative; padding: 0.6rem 0 0.6rem 1.2em; color: var(--blauw); font-weight: 700; cursor: pointer; }
@@ -289,10 +325,20 @@ button.woord:not([aria-disabled]):active { background: var(--goed-licht); }
   .oefenkeuze { grid-template-columns: 1fr 1fr; }
 
   .oefenkop h1 { font-size: 2rem; }
-  .vraag { margin-inline: 0; padding: 1.25rem 1.75rem 1.75rem; border: 1px solid var(--lijn); border-radius: var(--hoek); box-shadow: var(--schaduw); }
-  .zin { font-size: 1.85rem; }
-  .invoer.heel { font-size: 1.7rem; }
-  .keuzes.breed { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.75rem; }
+  .slide { margin-inline: 0; padding: 1rem 1.75rem 1.75rem; border: 1px solid var(--lijn); border-radius: var(--hoek); box-shadow: var(--schaduw); }
+  .opdracht { font-size: 1.4rem; }
+  .bouwplan li { grid-template-columns: 2.25rem 1fr 1fr; }
+  .bouwplan .engels { grid-column: auto; }
+  .vragen > li { grid-template-columns: 2.25rem 1fr; gap: 0 1rem; }
+  .zin, .invoer.heel { font-size: 1.4375rem; }
+  .woord { font-size: 1.25rem; }
+  .keuzes:not(.zinnen) { display: flex; flex-wrap: wrap; max-width: none; }
+  .keuzes:not(.zinnen) .woord { min-width: 8.25rem; }
+  /* Korte keuzes staan naast de zin */
+  .naast .keuzevraag { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; }
+  .naast .zin { flex: 1; }
+  .naast .keuzes { flex-wrap: nowrap; margin: 0; }
+  .naast .keuzes .woord { min-width: 0; }
   .lesvoet > div { padding-inline: 1.5rem; }
 }
 
@@ -312,7 +358,8 @@ button.woord:not([aria-disabled]):active { background: var(--goed-licht); }
 /* ---------- Windows met hoog contrast: daar vallen achtergrondkleuren weg ---------- */
 
 @media (forced-colors: active) {
-  .lesvak, .vraag { border: 1px solid; }
+  .lesvak, .slide, .hulpww, .afgerond { border: 1px solid; }
+  :is(.kaart h2, .engels) b:not(.hulpww), .ingevuld, .ww { padding-inline: 0; }   /* zonder gekleurd vlak is de ruimte niet nodig */
   .stappen [aria-current] .nummer { forced-color-adjust: none; background: Highlight; color: HighlightText; }
   .stappen [aria-current] .i { background: HighlightText; }
   .stappen li:not(:last-child)::before, .voortgang span, .bank .is-weg { forced-color-adjust: none; }

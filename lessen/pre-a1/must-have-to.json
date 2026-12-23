@@ -2,661 +2,812 @@
   "id": "must-have-to",
   "niveau": "pre-a1",
   "titel": "Modal verbs: must, mustn't, have to",
-  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand moet, en wat niet mag.",
   "uitleg": [
-    {
-      "kop": "*must*: moeten",
+    { "kop": "*must*: moeten",
       "tekst": [
-        "Achter *must* komt het hele werkwoord.",
-        "Er komt nooit een s achter *must*."
-      ],
+        "Achter ~must~ komt het hele werkwoord.",
+        "Er komt nooit een s achter ~must~."],
+      "bouwplan": [
+        {"teken":"+","plan":"wie + ~must~ + ^hele werkwoord^","en":"We ~must~ ^go^."}],
       "voorbeelden": [
-        { "en": "You *must* stop here.", "nl": "Jij moet hier stoppen." },
-        { "en": "She *must* stop here.", "nl": "Zij moet hier stoppen." }
-      ]
-    },
-    {
-      "kop": "*mustn't*: niet mogen",
+        {"en":"You ~must~ ^stop^ here.","nl":"Jij moet hier stoppen."},
+        {"en":"She ~must~ ^stop^ here.","nl":"Zij moet hier stoppen."}] },
+    { "kop": "*mustn't*: niet mogen",
       "tekst": [
-        "*mustn't* is kort voor *must not*. Het mag niet."
-      ],
+        "~mustn't~ is kort voor *must not*. Het mag niet."],
+      "bouwplan": [
+        {"teken":"-","plan":"wie + ~mustn't~ + ^hele werkwoord^","en":"We ~mustn't~ ^run^."}],
       "voorbeelden": [
-        { "en": "You *mustn't* swim here.", "nl": "Jij mag hier niet zwemmen." }
-      ]
-    },
-    {
-      "kop": "*have to*: ook moeten",
+        {"en":"You ~mustn't~ ^swim^ here.","nl":"Jij mag hier niet zwemmen."}] },
+    { "kop": "*have to*: ook moeten",
       "tekst": [
-        "*I*, *you*, *we* en *they*: *have to*.",
-        "*he*, *she* en *it*: *has to*.",
-        "Dan komt het hele werkwoord."
-      ],
+        "*I*, *you*, *we* en *they*: ~have to~.",
+        "*he*, *she* en *it*: ~has to~.",
+        "Dan komt het hele werkwoord."],
+      "bouwplan": [
+        {"teken":"+","plan":"wie + ~have to~ of ~has to~ + ^hele werkwoord^","en":"She ~has to~ ^work^."}],
       "voorbeelden": [
-        { "en": "I *have to* pay.", "nl": "Ik moet betalen." },
-        { "en": "He *has to* pay.", "nl": "Hij moet betalen." }
-      ]
-    },
-    {
-      "kop": "*don't have to*: niet hoeven",
+        {"en":"I ~have to~ ^pay^.","nl":"Ik moet betalen."},
+        {"en":"He ~has to~ ^pay^.","nl":"Hij moet betalen."}] },
+    { "kop": "*don't have to*: niet hoeven",
       "tekst": [
-        "Let op het verschil. *mustn't*: het mag niet. *don't have to*: het hoeft niet."
-      ],
+        "Let op het verschil. ~mustn't~: het mag niet. ~don't have to~: het hoeft niet."],
+      "bouwplan": [
+        {"teken":"-","plan":"wie + ~don't have to~ of ~doesn't have to~ + ^hele werkwoord^","en":"She ~doesn't have to~ ^work^."}],
       "voorbeelden": [
-        { "en": "You *mustn't* wait here.", "nl": "Jij mag hier niet wachten." },
-        { "en": "You *don't have to* wait.", "nl": "Jij hoeft niet te wachten." }
-      ]
-    }
+        {"en":"You ~mustn't~ ^wait^ here.","nl":"Jij mag hier niet wachten."},
+        {"en":"You ~don't have to~ ^wait^.","nl":"Jij hoeft niet te wachten."}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Wat moet, en wat mag niet?",
-      "vragen": [
-        {
-          "zin": "You ride a scooter. You ___ wear a helmet.",
-          "opties": ["must", "mustn't"],
-          "antwoord": "must",
-          "vertaling": "Jij rijdt op een scooter. Jij moet een helm dragen.",
-          "waarom": "Het moet: een helm is veilig. Dan gebruik je *must*.",
-          "fout": {
-            "mustn't": "*mustn't* betekent: niet mogen. Past dat hier?"
-          }
-        },
-        {
-          "zin": "This is a test. You ___ talk.",
-          "opties": ["must", "mustn't"],
-          "antwoord": "mustn't",
-          "vertaling": "Dit is een toets. Jij mag niet praten.",
-          "waarom": "Praten mag niet bij een toets. Dan gebruik je *mustn't*.",
-          "fout": {
-            "must": "*must* betekent: moeten. Past dat hier?"
-          }
-        },
-        {
-          "zin": "She ___ get up early.",
-          "opties": ["have to", "has to"],
-          "antwoord": "has to",
-          "vertaling": "Zij moet vroeg opstaan.",
-          "waarom": "Bij *she* hoort *has to*, net als bij *he* en *it*.",
-          "fout": {
-            "have to": "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*."
-          }
-        },
-        {
-          "zin": "I ___ do my homework.",
-          "opties": ["have to", "has to"],
-          "antwoord": "have to",
-          "vertaling": "Ik moet mijn huiswerk maken.",
-          "waarom": "Bij *I* hoort *have to*, net als bij *you*, *we* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *I*."
-          }
-        },
-        {
-          "zin": "The light is red. We ___ stop.",
-          "opties": ["must", "mustn't"],
-          "antwoord": "must",
-          "vertaling": "Het licht is rood. Wij moeten stoppen.",
-          "waarom": "Bij rood licht moet je stoppen. Dan gebruik je *must*.",
-          "fout": {
-            "mustn't": "*mustn't* betekent: niet mogen. Past dat hier?"
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["Emma have to learn ten words.", "Emma has to learn ten words."],
-          "antwoord": "Emma has to learn ten words.",
-          "vertaling": "Emma moet tien woorden leren.",
-          "waarom": "*Emma*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "Emma have to learn ten words.": "Bij meer dan één gebruik je *have to*. *Emma*: dat is er één."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["We must go now.", "We must goes now.", "We must to go now."],
-          "antwoord": "We must go now.",
-          "vertaling": "Wij moeten nu gaan.",
-          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *go*.",
-          "fout": {
-            "We must goes now.": "Achter *must* komt er nooit een s achter het werkwoord.",
-            "We must to go now.": "Achter *must* komt geen *to*. Dat gebruik je wel achter *have*."
-          }
-        },
-        {
-          "opdracht": "Welke zin past hierbij?",
-          "van": "The sign says: no dogs.",
-          "opties": ["Dogs mustn't come in.", "Dogs must come in."],
-          "antwoord": "Dogs mustn't come in.",
-          "vertaling": "Op het bord staat: geen honden.\nHonden mogen niet naar binnen.",
-          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *mustn't*.",
-          "fout": {
-            "Dogs must come in.": "*must* betekent: moeten. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The ice is thin. You ___ walk on it.",
-          "opties": ["must", "mustn't"],
-          "antwoord": "mustn't",
-          "vertaling": "Het ijs is dun. Jij mag er niet op lopen.",
-          "waarom": "Dun ijs is gevaarlijk. Het mag niet: *mustn't*.",
-          "fout": {
-            "must": "*must* betekent: moeten. Past dat hier?"
-          }
-        },
-        {
-          "zin": "Grandpa is asleep. You ___ shout.",
-          "opties": ["must", "mustn't"],
-          "antwoord": "mustn't",
-          "vertaling": "Opa slaapt. Je mag niet schreeuwen.",
-          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *mustn't*.",
-          "fout": {
-            "must": "*must* betekent: moeten. Past dat hier?"
-          }
-        },
-        {
-          "zin": "He must ___ to the dentist.",
-          "opties": ["goes", "go", "to go"],
-          "antwoord": "go",
-          "vertaling": "Hij moet naar de tandarts gaan.",
-          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *go*.",
-          "fout": {
-            "goes": "Achter *must* komt er nooit een s achter het werkwoord.",
-            "to go": "Achter *must* komt geen *to*. Dat gebruik je wel achter *have*."
-          }
-        },
-        {
-          "zin": "They ___ wait.",
-          "opties": ["have to", "has to"],
-          "antwoord": "have to",
-          "vertaling": "Zij moeten wachten.",
-          "waarom": "Bij *they* hoort *have to*, net als bij *I*, *you* en *we*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *they*."
-          }
-        },
-        {
-          "zin": "My father ___ work on Sunday.",
-          "opties": ["have to", "has to"],
-          "antwoord": "has to",
-          "vertaling": "Mijn vader moet op zondag werken.",
-          "waarom": "*My father*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *My father*: dat is er één."
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "You must ___ your hands.",
-          "foutWoord": "washes",
-          "antwoord": "wash",
-          "vertaling": "Je moet je handen wassen.",
-          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *wash*.",
-          "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "He ___ to clean the kitchen.",
-          "foutWoord": "have",
-          "antwoord": "has",
-          "vertaling": "Hij moet de keuken schoonmaken.",
-          "waarom": "Bij *he* hoort *has to*, net als bij *she* en *it*.",
-          "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "You mustn't ___ your phone in class.",
-          "foutWoord": "using",
-          "antwoord": "use",
-          "vertaling": "Je mag in de klas je telefoon niet gebruiken.",
-          "waarom": "Achter *mustn't* komt het hele werkwoord: *use*.",
-          "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter."
-        },
-        {
-          "zin": "This is not your bag. You ___ open it.",
-          "opties": ["must", "mustn't"],
-          "antwoord": "mustn't",
-          "vertaling": "Dit is niet jouw tas. Jij mag hem niet openmaken.",
-          "waarom": "De tas is niet van jou. Het mag niet: *mustn't*.",
-          "fout": {
-            "must": "*must* betekent: moeten. Past dat hier?"
-          }
-        },
-        {
-          "zin": "You must ___ careful.",
-          "opties": ["be", "are", "to be"],
-          "antwoord": "be",
-          "vertaling": "Jij moet voorzichtig zijn.",
-          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *be*.",
-          "fout": {
-            "are": "*are* kan niet achter *must* staan. Je hebt het hele werkwoord nodig.",
-            "to be": "Achter *must* komt geen *to*. Dat gebruik je wel achter *have*."
-          }
-        },
-        {
-          "zin": "We ___ buy a ticket.",
-          "opties": ["have to", "has to"],
-          "antwoord": "have to",
-          "vertaling": "Wij moeten een kaartje kopen.",
-          "waarom": "Bij *we* hoort *have to*, net als bij *I*, *you* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *we*."
-          }
-        },
-        {
-          "zin": "The children ___ go to bed.",
-          "opties": ["have to", "has to"],
-          "antwoord": "have to",
-          "vertaling": "De kinderen moeten naar bed.",
-          "waarom": "*The children*: dat zijn er meer. Dan gebruik je *have to*.",
-          "fout": {
-            "has to": "Bij één gebruik je *has to*. *The children*: dat zijn er meer."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een gewone zin.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["must", "mustn't", "have", "has"],
-          "tekst": "Je begint met *must* of *have to*. Begin met wie of wat."
-        },
-        "anders": "Begin met wie of wat. Dan komt *must*, *mustn't* of *have to*. Dan het werkwoord. Dan de rest."
-      },
-      "vragen": [
-        {
-          "vertaling": "Jij moet op tijd zijn.",
-          "woorden": ["must", "be", "time", "on", "you"],
-          "antwoord": "You must be on time.",
-          "waarom": "Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *be*. Dan de rest: *on time*."
-        },
-        {
-          "vertaling": "Wij mogen niet te laat zijn.",
-          "woorden": ["mustn't", "be", "late", "we"],
-          "antwoord": "We mustn't be late.",
-          "waarom": "Eerst wie of wat: *we*. Dan *mustn't*. Dan het werkwoord: *be*. Dan de rest: *late*."
-        },
-        {
-          "vertaling": "Ik moet mijn vader helpen.",
-          "woorden": ["help", "have", "I", "father", "to", "my"],
-          "antwoord": "I have to help my father.",
-          "waarom": "Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *help*. Dan de rest: *my father*."
-        },
-        {
-          "vertaling": "Je moet naar je coach luisteren.",
-          "woorden": ["your", "to", "you", "coach", "listen", "must"],
-          "antwoord": "You must listen to your coach.",
-          "waarom": "Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *listen*. Dan de rest: *to your coach*."
-        },
-        {
-          "vertaling": "Zij moet deze woorden leren.",
-          "woorden": ["these", "has", "she", "words", "learn", "to"],
-          "antwoord": "She has to learn these words.",
-          "waarom": "Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *learn*. Dan de rest: *these words*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Hij moet dit boek lezen.",
-          "woorden": ["read", "has", "he", "book", "to", "this", "have"],
-          "over": "have",
-          "antwoord": "He has to read this book.",
-          "waarom": "Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *read*. Dan de rest: *this book*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Je moet linksaf gaan.",
-          "woorden": ["turns", "turn", "you", "left", "must"],
-          "over": "turns",
-          "antwoord": "You must turn left.",
-          "waarom": "Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *turn*. Dan de rest: *left*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Zij mogen hier niet zwemmen.",
-          "woorden": ["mustn't", "swim", "must", "here", "they"],
-          "over": "must",
-          "antwoord": "They mustn't swim here.",
-          "waarom": "Eerst wie of wat: *they*. Dan *mustn't*. Dan het werkwoord: *swim*. Dan de rest: *here*."
-        },
-        {
-          "vertaling": "Jij mag niet rennen in de gang.",
-          "woorden": ["run", "mustn't", "the", "corridor", "in", "you"],
-          "antwoord": "You mustn't run in the corridor.",
-          "waarom": "Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *run*. Dan de rest: *in the corridor*."
-        },
-        {
-          "vertaling": "Ik moet de kat eten geven.",
-          "woorden": ["the", "have", "to", "feed", "I", "cat"],
-          "antwoord": "I have to feed the cat.",
-          "waarom": "Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *feed*. Dan de rest: *the cat*."
-        },
-        {
-          "vertaling": "Hij moet vandaag zijn huiswerk afmaken.",
-          "woorden": ["finish", "today", "homework", "must", "his", "he"],
-          "antwoord": "He must finish his homework today.",
-          "ookGoed": ["Today he must finish his homework."],
-          "waarom": "Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *finish*. Dan de rest: *his homework*. Dan wanneer: *today*."
-        },
-        {
-          "vertaling": "Zij moeten naar school lopen.",
-          "woorden": ["school", "have", "to", "they", "to", "walk"],
-          "antwoord": "They have to walk to school.",
-          "waarom": "Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *walk*. Dan de rest: *to school*."
-        },
-        {
-          "vertaling": "Iedereen moet buiten wachten.",
-          "woorden": ["must", "outside", "wait", "everybody"],
-          "antwoord": "Everybody must wait outside.",
-          "waarom": "Eerst wie of wat: *everybody*. Dan *must*. Dan het werkwoord: *wait*. Dan de rest: *outside*."
-        },
-        {
-          "opdracht": "Zeg hetzelfde met *have to* of *has to*.",
-          "van": "I must go home.",
-          "vertaling": "Ik moet naar huis.",
-          "woorden": ["go", "have", "home", "to", "I"],
-          "antwoord": "I have to go home.",
-          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
-        },
-        {
-          "opdracht": "Zeg hetzelfde met *have to* of *has to*.",
-          "van": "She must wait here.",
-          "vertaling": "Zij moet hier wachten.",
-          "woorden": ["has", "she", "to", "here", "wait"],
-          "antwoord": "She has to wait here.",
-          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
-        },
-        {
-          "opdracht": "Zeg hetzelfde met *have to* of *has to*.",
-          "van": "My father must buy milk.",
-          "vertaling": "Mijn vader moet melk kopen.",
-          "woorden": ["to", "milk", "father", "has", "my", "buy"],
-          "antwoord": "My father has to buy milk.",
-          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
-        },
-        {
-          "vertaling": "Wij mogen de sleutel niet vergeten.",
-          "woorden": ["forget", "key", "mustn't", "we", "the"],
-          "antwoord": "We mustn't forget the key.",
-          "waarom": "Eerst wie of wat: *we*. Dan *mustn't*. Dan het werkwoord: *forget*. Dan de rest: *the key*."
-        },
-        {
-          "vertaling": "Wij moeten om acht uur weg.",
-          "woorden": ["eight", "we", "have", "to", "at", "leave"],
-          "antwoord": "We have to leave at eight.",
-          "ookGoed": ["At eight we have to leave."],
-          "waarom": "Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *leave*. Dan de rest: *at eight*."
-        },
-        {
-          "vertaling": "Honden mogen geen chocola eten.",
-          "woorden": ["eat", "chocolate", "mustn't", "dogs"],
-          "antwoord": "Dogs mustn't eat chocolate.",
-          "waarom": "Eerst wie of wat: *dogs*. Dan *mustn't*. Dan het werkwoord: *eat*. Dan de rest: *chocolate*."
-        },
-        {
-          "vertaling": "Zij moet de trein nemen.",
-          "woorden": ["train", "she", "has", "to", "the", "take"],
-          "antwoord": "She has to take the train.",
-          "waarom": "Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *take*. Dan de rest: *the train*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ twee woorden",
-      "opdracht": "Typ *have to* of *has to*.",
-      "fout": {
-        "have": "Er mist nog een klein woord. Kijk ook nog eens over wie of wat het gaat.",
-        "has": "Er mist nog een klein woord. Kijk ook nog eens over wie of wat het gaat.",
-        "to": "Er mist nog een woord voor *to*.",
-        "anders": "Typ twee woorden: *have to* of *has to*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "I ___ go now.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Ik moet nu gaan.",
-          "waarom": "Bij *I* hoort *have to*, net als bij *you*, *we* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *I*."
-          }
-        },
-        {
-          "zin": "She ___ wear a uniform.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Zij moet een uniform dragen.",
-          "waarom": "Bij *she* hoort *has to*, net als bij *he* en *it*.",
-          "fout": {
-            "have to": "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*."
-          }
-        },
-        {
-          "zin": "We ___ clean our room.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Wij moeten onze kamer opruimen.",
-          "waarom": "Bij *we* hoort *have to*, net als bij *I*, *you* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *we*."
-          }
-        },
-        {
-          "zin": "My sister ___ go to the dentist.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Mijn zus moet naar de tandarts.",
-          "waarom": "*My sister*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *My sister*: dat is er één."
-          }
-        },
-        {
-          "zin": "Tom ___ feed the rabbits.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Tom moet de konijnen eten geven.",
-          "waarom": "*Tom*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *Tom*: dat is er één."
-          }
-        },
-        {
-          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
-          "foutWoord": "have to",
-          "zin": "She ___ help her brother.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Zij moet haar broer helpen.",
-          "waarom": "Bij *she* hoort *has to*, net als bij *he* en *it*.",
-          "fout": {
-            "have to": "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*."
-          }
-        },
-        {
-          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
-          "foutWoord": "has to",
-          "zin": "We ___ be quick.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Wij moeten snel zijn.",
-          "waarom": "Bij *we* hoort *have to*, net als bij *I*, *you* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *we*."
-          }
-        },
-        {
-          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
-          "foutWoord": "have to",
-          "zin": "My brother ___ make lunch.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Mijn broer moet de lunch maken.",
-          "waarom": "*My brother*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *My brother*: dat is er één."
-          }
-        },
-        {
-          "zin": "You ___ turn left.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Jij moet linksaf gaan.",
-          "waarom": "Bij *you* hoort *have to*, net als bij *I*, *we* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *you*."
-          }
-        },
-        {
-          "zin": "I ___ find my passport.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Ik moet mijn paspoort vinden.",
-          "waarom": "Bij *I* hoort *have to*, net als bij *you*, *we* en *they*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *I*."
-          }
-        },
-        {
-          "zin": "The students ___ be quiet.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "De leerlingen moeten stil zijn.",
-          "waarom": "*The students*: dat zijn er meer. Dan gebruik je *have to*.",
-          "fout": {
-            "has to": "Bij één gebruik je *has to*. *The students*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "My mother ___ work tonight.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Mijn moeder moet vanavond werken.",
-          "waarom": "*My mother*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *My mother*: dat is er één."
-          }
-        },
-        {
-          "zin": "They ___ take the bus.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Zij moeten de bus nemen.",
-          "waarom": "Bij *they* hoort *have to*, net als bij *I*, *you* en *we*.",
-          "fout": {
-            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *they*."
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.",
-          "van": "We must walk.",
-          "vertaling": "Wij moeten lopen.",
-          "antwoord": "We have to walk.",
-          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.",
-          "van": "He must phone his mother.",
-          "vertaling": "Hij moet zijn moeder bellen.",
-          "antwoord": "He has to phone his mother.",
-          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.",
-          "van": "The students must read this.",
-          "vertaling": "De leerlingen moeten dit lezen.",
-          "antwoord": "The students have to read this.",
-          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
-        },
-        {
-          "zin": "My friends ___ go home at nine.",
-          "antwoord": "have to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Mijn vrienden moeten om negen uur naar huis.",
-          "waarom": "*My friends*: dat zijn er meer. Dan gebruik je *have to*.",
-          "fout": {
-            "has to": "Bij één gebruik je *has to*. *My friends*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "He ___ stay in bed.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Hij moet in bed blijven.",
-          "waarom": "Bij *he* hoort *has to*, net als bij *she* en *it*.",
-          "fout": {
-            "have to": "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*."
-          }
-        },
-        {
-          "zin": "The car ___ go to the garage.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "De auto moet naar de garage.",
-          "waarom": "*The car*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *The car*: dat is er één."
-          }
-        },
-        {
-          "zin": "The bus ___ wait for the train.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "De bus moet op de trein wachten.",
-          "waarom": "*The bus*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *The bus*: dat is er één."
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter.",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"You ride a scooter. You ___ wear a helmet.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Jij rijdt op een scooter. Jij moet een helm dragen.","waarom":"Het moet: een helm is veilig. Dan gebruik je *must*.","fout":{"mustn't":0}},
+          {"zin":"This is a test. You ___ talk.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Dit is een toets. Jij mag niet praten.","waarom":"Praten mag niet bij een toets. Dan gebruik je *mustn't*.","fout":{"must":1}},
+          {"zin":"She ___ get up early.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Zij moet vroeg opstaan.","waarom":2,"fout":{"have to":3}},
+          {"zin":"I ___ do my homework.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Ik moet mijn huiswerk maken.","waarom":4,"fout":{"has to":5}},
+          {"zin":"The light is red. We ___ stop.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Het licht is rood. Wij moeten stoppen.","waarom":"Bij rood licht moet je stoppen. Dan gebruik je *must*.","fout":{"mustn't":0}},
+          {"zin":"The ice is thin. You ___ walk on it.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Het ijs is dun. Jij mag er niet op lopen.","waarom":"Dun ijs is gevaarlijk. Het mag niet: *mustn't*.","fout":{"must":1}},
+          {"zin":"He must ___ to the dentist.","opties":["go","goes","to go"],"antwoord":"go","vertaling":"Hij moet naar de tandarts gaan.","waarom":6,"fout":{"goes":7,"to go":8}},
+          {"zin":"They ___ wait.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten wachten.","waarom":9,"fout":{"has to":10}},
+          {"zin":"My father ___ work on Sunday.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn vader moet op zondag werken.","waarom":"*My father*: dat is er één. Dan gebruik je *has to*.","fout":{"have to":"Bij meer dan één gebruik je *have to*. *My father*: dat is er één."}},
+          {"zin":"This is not your bag. You ___ open it.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Dit is niet jouw tas. Jij mag hem niet openmaken.","waarom":"De tas is niet van jou. Het mag niet: *mustn't*.","fout":{"must":1}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"Emma ___ learn ten words.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Emma moet tien woorden leren.","waarom":11,"fout":{"have to":12}},
+          {"zin":"We must ___ now.","opties":["goes","to go","go"],"antwoord":"go","vertaling":"Wij moeten nu gaan.","waarom":6,"fout":{"goes":7,"to go":8}},
+          {"zin":"I ___ wash the car next week.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Ik moet volgende week de auto wassen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"They must ___ English tomorrow.","opties":["studies","study","to study"],"antwoord":"study","vertaling":"Zij moeten morgen Engels leren.","waarom":13,"fout":{"studies":7,"to study":8}},
+          {"zin":"We ___ drive to work.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten naar ons werk rijden.","waarom":14,"fout":{"has to":15}},
+          {"zin":"Tom and Lisa must ___ the cat.","opties":["feeds","feed","to feed"],"antwoord":"feed","vertaling":"Tom en Lisa moeten de kat voeren.","waarom":16,"fout":{"feeds":7,"to feed":8}},
+          {"zin":"He ___ make a birthday card.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Hij moet een verjaardagskaart maken.","waarom":17,"fout":{"have to":18}},
+          {"zin":"He must ___ a plan.","opties":["make","makes","to make"],"antwoord":"make","vertaling":"Hij moet een plan maken.","waarom":19,"fout":{"makes":7,"to make":8}},
+          {"zin":"My sister ___ water the plants tonight.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn zus moet vanavond de planten water geven.","waarom":20,"fout":{"have to":21}},
+          {"zin":"Noor must ___ breakfast tomorrow morning.","opties":["make","makes","to make"],"antwoord":"make","vertaling":"Noor moet morgenochtend het ontbijt klaarmaken.","waarom":19,"fout":{"makes":7,"to make":8}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"You must ___ your hands.","foutWoord":"washes","antwoord":"wash","vertaling":"Je moet je handen wassen.","waarom":22},
+          {"zin":"He ___ to clean the kitchen.","foutWoord":"have","antwoord":"has","vertaling":"Hij moet de keuken schoonmaken.","waarom":17},
+          {"zin":"You mustn't ___ your phone in class.","foutWoord":"using","antwoord":"use","vertaling":"Je mag in de klas je telefoon niet gebruiken.","waarom":"Achter *mustn't* komt het hele werkwoord: *use*."},
+          {"zin":"She must ___ up early tomorrow.","foutWoord":"gets","antwoord":"get","vertaling":"Zij moet morgen vroeg opstaan.","waarom":23},
+          {"zin":"My sister must ___ flowers.","foutWoord":"plants","antwoord":"plant","vertaling":"Mijn zus moet bloemen planten.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *plant*."},
+          {"zin":"He must ___ the soup.","foutWoord":"tries","antwoord":"try","vertaling":"Hij moet de soep proeven.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *try*."},
+          {"zin":"The children must ___ the shopping on Saturday.","foutWoord":"does","antwoord":"do","vertaling":"De kinderen moeten zaterdag boodschappen doen.","waarom":24},
+          {"zin":"They must ___ the train.","foutWoord":"takes","antwoord":"take","vertaling":"Zij moeten de trein nemen.","waarom":25},
+          {"zin":"My uncle must ___ his desk.","foutWoord":"tidies","antwoord":"tidy","vertaling":"Mijn oom moet zijn bureau opruimen.","waarom":26},
+          {"zin":"I must ___ on the lights this afternoon.","foutWoord":"turns","antwoord":"turn","vertaling":"Ik moet vanmiddag het licht aandoen.","waarom":27}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"You must ___ careful.","opties":["are","to be","be"],"antwoord":"be","vertaling":"Jij moet voorzichtig zijn.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *be*.","fout":{"are":"*are* kan niet achter *must* staan. Je hebt het hele werkwoord nodig.","to be":8}},
+          {"zin":"We ___ buy a ticket.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten een kaartje kopen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"Grandpa is asleep. You ___ shout.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Opa slaapt. Je mag niet schreeuwen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *mustn't*.","fout":{"must":1}},
+          {"zin":"The children ___ go to bed.","opties":["have to","has to"],"antwoord":"have to","vertaling":"De kinderen moeten naar bed.","waarom":28,"fout":{"has to":29}},
+          {"zin":"He ___ learn to swim tomorrow.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Hij moet morgen leren zwemmen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"We are in the museum. You ___ play loud music.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Wij zijn in het museum. Je mag geen harde muziek draaien.","waarom":30,"fout":{"must":1}},
+          {"zin":"I must ___ the car next week.","opties":["washes","to wash","wash"],"antwoord":"wash","vertaling":"Ik moet volgende week de auto wassen.","waarom":22,"fout":{"washes":7,"to wash":8}},
+          {"zin":"We ___ sell the car.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten de auto verkopen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"This is a test. You ___ copy the answers.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Dit is een toets. Je mag de antwoorden niet overschrijven.","waarom":31,"fout":{"must":1}},
+          {"zin":"He must ___ to work.","opties":["cycle","cycles","to cycle"],"antwoord":"cycle","vertaling":"Hij moet naar zijn werk fietsen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *cycle*.","fout":{"cycles":7,"to cycle":8}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"They ___ send a postcard.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten een ansichtkaart sturen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"You must ___ some milk.","opties":["buys","buy","to buy"],"antwoord":"buy","vertaling":"Jij moet melk kopen.","waarom":32,"fout":{"buys":7,"to buy":8}},
+          {"zin":"My dad ___ travel by train.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn vader moet met de trein reizen.","waarom":33,"fout":{"have to":34}},
+          {"zin":"Lisa must ___ a pizza.","opties":["orders","to order","order"],"antwoord":"order","vertaling":"Lisa moet een pizza bestellen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *order*.","fout":{"orders":7,"to order":8}},
+          {"zin":"You ___ ask a question this afternoon.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Jij moet vanmiddag een vraag stellen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"She must ___ the present tomorrow morning.","opties":["opens","to open","open"],"antwoord":"open","vertaling":"Zij moet morgenochtend het cadeau openmaken.","waarom":37,"fout":{"opens":7,"to open":8}},
+          {"zin":"Tom ___ make breakfast.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Tom moet het ontbijt klaarmaken.","waarom":38,"fout":{"have to":39}},
+          {"zin":"The girl must ___ a question.","opties":["asks","ask","to ask"],"antwoord":"ask","vertaling":"Het meisje moet een vraag stellen.","waarom":40,"fout":{"asks":7,"to ask":8}},
+          {"zin":"She ___ walk the dog.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Zij moet de hond uitlaten.","waarom":2,"fout":{"have to":3}},
+          {"zin":"My friends ___ try the soup tonight.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Mijn vrienden moeten vanavond de soep proeven.","waarom":41,"fout":{"has to":42}}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"Lisa ___ do the shopping.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Lisa moet boodschappen doen.","waarom":43,"fout":{"have to":44}},
+          {"zin":"We are at the zoo. The children ___ open the gate.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Wij zijn in de dierentuin. De kinderen mogen het hek niet openen.","waarom":45,"fout":{"must":1}},
+          {"zin":"Lisa must ___ the piano.","opties":["practises","practise","to practise"],"antwoord":"practise","vertaling":"Lisa moet op de piano oefenen.","waarom":46,"fout":{"practises":7,"to practise":8}},
+          {"zin":"They ___ send a postcard in July.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten in juli een ansichtkaart sturen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"The baby is asleep. We ___ play the drums.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"De baby slaapt. Wij mogen niet drummen.","waarom":47,"fout":{"must":1}},
+          {"zin":"You must ___ for a test tomorrow.","opties":["studies","study","to study"],"antwoord":"study","vertaling":"Jij moet morgen voor een toets leren.","waarom":13,"fout":{"studies":7,"to study":8}},
+          {"zin":"The children ___ make tea.","opties":["have to","has to"],"antwoord":"have to","vertaling":"De kinderen moeten thee zetten.","waarom":28,"fout":{"has to":29}},
+          {"zin":"She must ___ the bill.","opties":["pay","pays","to pay"],"antwoord":"pay","vertaling":"Zij moet de rekening betalen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *pay*.","fout":{"pays":7,"to pay":8}},
+          {"zin":"I ___ have a shower.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Ik moet douchen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"The light is red. You ___ cross the street.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Het licht is rood. Je mag de straat niet oversteken.","waarom":48,"fout":{"must":1}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"My mum must ___ to bed early.","foutWoord":"goes","antwoord":"go","vertaling":"Mijn moeder moet vroeg naar bed gaan.","waarom":6},
+          {"zin":"You must ___ the roof.","foutWoord":"fixes","antwoord":"fix","vertaling":"Jij moet het dak repareren.","waarom":49},
+          {"zin":"Amir must ___ the present at the weekend.","foutWoord":"opens","antwoord":"open","vertaling":"Amir moet in het weekend het cadeau openmaken.","waarom":37},
+          {"zin":"We must ___ the cat.","foutWoord":"feeds","antwoord":"feed","vertaling":"Wij moeten de kat voeren.","waarom":16},
+          {"zin":"The girl must ___ the car.","foutWoord":"washes","antwoord":"wash","vertaling":"Het meisje moet de auto wassen.","waarom":22},
+          {"zin":"She must ___ English this afternoon.","foutWoord":"studies","antwoord":"study","vertaling":"Zij moet vanmiddag Engels leren.","waarom":13},
+          {"zin":"My aunt must ___ a report.","foutWoord":"writes","antwoord":"write","vertaling":"Mijn tante moet een verslag schrijven.","waarom":50},
+          {"zin":"He must ___ the washing-up.","foutWoord":"does","antwoord":"do","vertaling":"Hij moet afwassen.","waarom":24},
+          {"zin":"Our neighbours must ___ an email tomorrow.","foutWoord":"writes","antwoord":"write","vertaling":"Onze buren moeten morgen een e-mail schrijven.","waarom":50},
+          {"zin":"They must ___ a birthday card.","foutWoord":"makes","antwoord":"make","vertaling":"Zij moeten een verjaardagskaart maken.","waarom":19}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"My aunt must ___ for the bus.","opties":["wait","waits","to wait"],"antwoord":"wait","vertaling":"Mijn tante moet op de bus wachten.","waarom":51,"fout":{"waits":7,"to wait":8}},
+          {"zin":"My brother is ill. He ___ see a doctor.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Mijn broer is ziek. Hij moet naar een dokter gaan.","waarom":52,"fout":{"mustn't":0}},
+          {"zin":"She ___ order a pizza on Friday.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Zij moet vrijdag een pizza bestellen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"We must ___ dinner tonight.","opties":["cooks","to cook","cook"],"antwoord":"cook","vertaling":"Wij moeten vanavond het avondeten klaarmaken.","waarom":53,"fout":{"cooks":7,"to cook":8}},
+          {"zin":"Our neighbours ___ cycle to work.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Onze buren moeten naar hun werk fietsen.","waarom":54,"fout":{"has to":55}},
+          {"zin":"There is a test tomorrow. We ___ go to bed early.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Er is morgen een toets. Wij moeten vroeg naar bed gaan.","waarom":56,"fout":{"mustn't":0}},
+          {"zin":"The boy must ___ the bus.","opties":["take","takes","to take"],"antwoord":"take","vertaling":"De jongen moet de bus nemen.","waarom":25,"fout":{"takes":7,"to take":8}},
+          {"zin":"You ___ make soup.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Jij moet soep maken.","waarom":35,"fout":{"has to":36}},
+          {"zin":"Your shoes are dirty. You ___ clean them now.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Jouw schoenen zijn vies. Je moet ze nu schoonmaken.","waarom":57,"fout":{"mustn't":0}},
+          {"zin":"They must ___ a salad.","opties":["makes","to make","make"],"antwoord":"make","vertaling":"Zij moeten een salade maken.","waarom":19,"fout":{"makes":7,"to make":8}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"My brother must ___ the shopping next week.","opties":["do","does","to do"],"antwoord":"do","vertaling":"Mijn broer moet volgende week boodschappen doen.","waarom":24,"fout":{"does":7,"to do":8}},
+          {"zin":"I ___ tidy my room.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Ik moet mijn kamer opruimen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"I must ___ for the bus.","opties":["waits","wait","to wait"],"antwoord":"wait","vertaling":"Ik moet op de bus wachten.","waarom":51,"fout":{"waits":7,"to wait":8}},
+          {"zin":"We ___ turn on the lights.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten het licht aandoen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"They must ___ the roof.","opties":["fix","fixes","to fix"],"antwoord":"fix","vertaling":"Zij moeten het dak repareren.","waarom":49,"fout":{"fixes":7,"to fix":8}},
+          {"zin":"Emma ___ borrow a pen tonight.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Emma moet vanavond een pen lenen.","waarom":11,"fout":{"have to":12}},
+          {"zin":"Emma must ___ the tickets this afternoon.","opties":["buys","to buy","buy"],"antwoord":"buy","vertaling":"Emma moet vanmiddag de kaartjes kopen.","waarom":32,"fout":{"buys":7,"to buy":8}},
+          {"zin":"He ___ return the books.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Hij moet de boeken terugbrengen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"He must ___ for a friend.","opties":["waits","to wait","wait"],"antwoord":"wait","vertaling":"Hij moet op een vriend wachten.","waarom":51,"fout":{"waits":7,"to wait":8}},
+          {"zin":"Our neighbours ___ go to the market.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Onze buren moeten naar de markt gaan.","waarom":54,"fout":{"has to":55}}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"My dad ___ paint the kitchen next week.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn vader moet volgende week de keuken verven.","waarom":33,"fout":{"have to":34}},
+          {"zin":"You ride a scooter. You ___ stop at a red light.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Jij rijdt op een scooter. Jij moet voor rood licht stoppen.","waarom":58,"fout":{"mustn't":0}},
+          {"zin":"I must ___ to school tomorrow.","opties":["goes","go","to go"],"antwoord":"go","vertaling":"Ik moet morgen naar school gaan.","waarom":6,"fout":{"goes":7,"to go":8}},
+          {"zin":"He ___ try the soup.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Hij moet de soep proeven.","waarom":17,"fout":{"have to":18}},
+          {"zin":"We are in the hospital. You ___ play football.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Wij zijn in het ziekenhuis. Je mag niet voetballen.","waarom":30,"fout":{"must":1}},
+          {"zin":"Tom must ___ his English.","opties":["practise","practises","to practise"],"antwoord":"practise","vertaling":"Tom moet zijn Engels oefenen.","waarom":46,"fout":{"practises":7,"to practise":8}},
+          {"zin":"The boys ___ feed the rabbits.","opties":["have to","has to"],"antwoord":"have to","vertaling":"De jongens moeten de konijnen voeren.","waarom":59,"fout":{"has to":60}},
+          {"zin":"This is a difficult exam. You ___ look at your books.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Dit is een moeilijk examen. Je mag niet in je boeken kijken.","waarom":"Dat mag niet bij een examen. Dan gebruik je *mustn't*.","fout":{"must":1}},
+          {"zin":"He must ___ his hands.","opties":["washes","to wash","wash"],"antwoord":"wash","vertaling":"Hij moet zijn handen wassen.","waarom":22,"fout":{"washes":7,"to wash":8}},
+          {"zin":"We ___ wait for the bus tonight.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten vanavond op de bus wachten.","waarom":14,"fout":{"has to":15}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"Sam must ___ his grandparents.","foutWoord":"visits","antwoord":"visit","vertaling":"Sam moet bij zijn opa en oma langsgaan.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *visit*."},
+          {"zin":"I must ___ my bike on Saturday.","foutWoord":"cleans","antwoord":"clean","vertaling":"Ik moet zaterdag mijn fiets schoonmaken.","waarom":61},
+          {"zin":"My parents must ___ a new phone.","foutWoord":"buys","antwoord":"buy","vertaling":"Mijn ouders moeten een nieuwe telefoon kopen.","waarom":32},
+          {"zin":"You must ___ the window.","foutWoord":"opens","antwoord":"open","vertaling":"Jij moet het raam opendoen.","waarom":37},
+          {"zin":"My dad must ___ a friend tomorrow morning.","foutWoord":"phones","antwoord":"phone","vertaling":"Mijn vader moet morgenochtend een vriend bellen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *phone*."},
+          {"zin":"We must ___ in the kitchen.","foutWoord":"helps","antwoord":"help","vertaling":"Wij moeten in de keuken helpen.","waarom":62},
+          {"zin":"Lisa must ___ the floor.","foutWoord":"sweeps","antwoord":"sweep","vertaling":"Lisa moet de vloer vegen.","waarom":63},
+          {"zin":"She must ___ the piano tomorrow.","foutWoord":"practises","antwoord":"practise","vertaling":"Zij moet morgen op de piano oefenen.","waarom":46},
+          {"zin":"He must ___ a postcard.","foutWoord":"sends","antwoord":"send","vertaling":"Hij moet een ansichtkaart sturen.","waarom":64},
+          {"zin":"The boy must ___ to school.","foutWoord":"goes","antwoord":"go","vertaling":"De jongen moet naar school gaan.","waarom":6}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"Sam must ___ some money.","opties":["saves","save","to save"],"antwoord":"save","vertaling":"Sam moet geld sparen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *save*.","fout":{"saves":7,"to save":8}},
+          {"zin":"They ___ fix the roof next week.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten volgende week het dak repareren.","waarom":9,"fout":{"has to":10}},
+          {"zin":"You must ___ the bus tomorrow.","opties":["takes","take","to take"],"antwoord":"take","vertaling":"Jij moet morgen de bus nemen.","waarom":25,"fout":{"takes":7,"to take":8}},
+          {"zin":"My brother ___ plant flowers.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn broer moet bloemen planten.","waarom":65,"fout":{"have to":66}},
+          {"zin":"My sister must ___ a shower.","opties":["has","to have","have"],"antwoord":"have","vertaling":"Mijn zus moet douchen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *have*.","fout":{"has":7,"to have":8}},
+          {"zin":"You ___ invite your friends.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Jij moet je vrienden uitnodigen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"She must ___ to swim.","opties":["learn","learns","to learn"],"antwoord":"learn","vertaling":"Zij moet leren zwemmen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *learn*.","fout":{"learns":7,"to learn":8}},
+          {"zin":"She ___ do her homework tomorrow.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Zij moet morgen haar huiswerk maken.","waarom":2,"fout":{"have to":3}},
+          {"zin":"The girls must ___ a postcard in July.","opties":["send","sends","to send"],"antwoord":"send","vertaling":"De meisjes moeten in juli een ansichtkaart sturen.","waarom":64,"fout":{"sends":7,"to send":8}},
+          {"zin":"My aunt ___ buy a new phone.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn tante moet een nieuwe telefoon kopen.","waarom":67,"fout":{"have to":68}}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"We are at the zoo. You ___ climb over the fence.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Wij zijn in de dierentuin. Je mag niet over het hek klimmen.","waarom":45,"fout":{"must":1}},
+          {"zin":"You must ___ a plan this afternoon.","opties":["makes","to make","make"],"antwoord":"make","vertaling":"Jij moet vanmiddag een plan maken.","waarom":19,"fout":{"makes":7,"to make":8}},
+          {"zin":"They ___ open the window.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten het raam opendoen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"The baby is asleep. You ___ shout.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"De baby slaapt. Je mag niet schreeuwen.","waarom":47,"fout":{"must":1}},
+          {"zin":"My friends must ___ the door.","opties":["closes","close","to close"],"antwoord":"close","vertaling":"Mijn vrienden moeten de deur dichtdoen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *close*.","fout":{"closes":7,"to close":8}},
+          {"zin":"Emma ___ make breakfast.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Emma moet het ontbijt klaarmaken.","waarom":11,"fout":{"have to":12}},
+          {"zin":"The light is red. You ___ wait.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Het licht is rood. Je moet wachten.","waarom":69,"fout":{"mustn't":0}},
+          {"zin":"She must ___ her bag.","opties":["pack","packs","to pack"],"antwoord":"pack","vertaling":"Zij moet haar tas inpakken.","waarom":70,"fout":{"packs":7,"to pack":8}},
+          {"zin":"I ___ eat an apple tonight.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Ik moet vanavond een appel eten.","waarom":4,"fout":{"has to":5}},
+          {"zin":"The light is red. The children ___ walk.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Het licht is rood. De kinderen mogen niet lopen.","waarom":48,"fout":{"must":1}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"They must ___ their shoes at the weekend.","foutWoord":"cleans","antwoord":"clean","vertaling":"Zij moeten in het weekend hun schoenen poetsen.","waarom":61},
+          {"zin":"I must ___ glasses.","foutWoord":"wears","antwoord":"wear","vertaling":"Ik moet een bril dragen.","waarom":71},
+          {"zin":"Tom must ___ his hands.","foutWoord":"washes","antwoord":"wash","vertaling":"Tom moet zijn handen wassen.","waarom":22},
+          {"zin":"You must ___ a pen tonight.","foutWoord":"borrows","antwoord":"borrow","vertaling":"Jij moet vanavond een pen lenen.","waarom":72},
+          {"zin":"Emma must ___ some milk.","foutWoord":"buys","antwoord":"buy","vertaling":"Emma moet melk kopen.","waarom":32},
+          {"zin":"We must ___ the car.","foutWoord":"sells","antwoord":"sell","vertaling":"Wij moeten de auto verkopen.","waarom":73},
+          {"zin":"She must ___ the fence on Saturday.","foutWoord":"paints","antwoord":"paint","vertaling":"Zij moet zaterdag het hek verven.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *paint*."},
+          {"zin":"My brother must ___ for the bus.","foutWoord":"waits","antwoord":"wait","vertaling":"Mijn broer moet op de bus wachten.","waarom":51},
+          {"zin":"He must ___ the neighbours.","foutWoord":"invites","antwoord":"invite","vertaling":"Hij moet de buren uitnodigen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *invite*."},
+          {"zin":"Noor must ___ for a friend this afternoon.","foutWoord":"waits","antwoord":"wait","vertaling":"Noor moet vanmiddag op een vriend wachten.","waarom":51}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"My sister must ___ a present next week.","opties":["buy","buys","to buy"],"antwoord":"buy","vertaling":"Mijn zus moet volgende week een cadeau kopen.","waarom":32,"fout":{"buys":7,"to buy":8}},
+          {"zin":"My friends ___ wait for a friend.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Mijn vrienden moeten op een vriend wachten.","waarom":41,"fout":{"has to":42}},
+          {"zin":"Emma is ill. She ___ sleep.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Emma is ziek. Zij moet slapen.","waarom":52,"fout":{"mustn't":0}},
+          {"zin":"We must ___ a postcard.","opties":["send","sends","to send"],"antwoord":"send","vertaling":"Wij moeten een ansichtkaart sturen.","waarom":64,"fout":{"sends":7,"to send":8}},
+          {"zin":"She ___ sell her bike.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Zij moet haar fiets verkopen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"There is a test tomorrow. I ___ study tonight.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Er is morgen een toets. Ik moet vanavond leren.","waarom":56,"fout":{"mustn't":0}},
+          {"zin":"My brothers must ___ off the TV.","opties":["turns","turn","to turn"],"antwoord":"turn","vertaling":"Mijn broers moeten de tv uitzetten.","waarom":27,"fout":{"turns":7,"to turn":8}},
+          {"zin":"My brother ___ borrow some money this afternoon.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn broer moet vanmiddag geld lenen.","waarom":65,"fout":{"have to":66}},
+          {"zin":"Your glasses are dirty. You ___ clean them first.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Jouw bril is vies. Je moet hem eerst schoonmaken.","waarom":57,"fout":{"mustn't":0}},
+          {"zin":"They must ___ the books tonight.","opties":["returns","return","to return"],"antwoord":"return","vertaling":"Zij moeten vanavond de boeken terugbrengen.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *return*.","fout":{"returns":7,"to return":8}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"We must ___ to school.","opties":["goes","go","to go"],"antwoord":"go","vertaling":"Wij moeten naar school gaan.","waarom":6,"fout":{"goes":7,"to go":8}},
+          {"zin":"I ___ wait for the bus.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Ik moet op de bus wachten.","waarom":4,"fout":{"has to":5}},
+          {"zin":"My brothers must ___ their English.","opties":["practise","practises","to practise"],"antwoord":"practise","vertaling":"Mijn broers moeten hun Engels oefenen.","waarom":46,"fout":{"practises":7,"to practise":8}},
+          {"zin":"The boys ___ fix the computer on Friday.","opties":["have to","has to"],"antwoord":"have to","vertaling":"De jongens moeten vrijdag de computer repareren.","waarom":59,"fout":{"has to":60}},
+          {"zin":"I must ___ a uniform tomorrow morning.","opties":["wears","wear","to wear"],"antwoord":"wear","vertaling":"Ik moet morgenochtend een uniform dragen.","waarom":71,"fout":{"wears":7,"to wear":8}},
+          {"zin":"We ___ eat an apple.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten een appel eten.","waarom":14,"fout":{"has to":15}},
+          {"zin":"Tom must ___ some money.","opties":["borrows","to borrow","borrow"],"antwoord":"borrow","vertaling":"Tom moet geld lenen.","waarom":72,"fout":{"borrows":7,"to borrow":8}},
+          {"zin":"My mum ___ make a list.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn moeder moet een lijstje maken.","waarom":74,"fout":{"have to":75}},
+          {"zin":"They must ___ the floor.","opties":["sweeps","sweep","to sweep"],"antwoord":"sweep","vertaling":"Zij moeten de vloer vegen.","waarom":63,"fout":{"sweeps":7,"to sweep":8}},
+          {"zin":"He ___ buy a present tomorrow.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Hij moet morgen een cadeau kopen.","waarom":17,"fout":{"have to":18}}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"You ___ study for a test.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Jij moet voor een toets leren.","waarom":35,"fout":{"has to":36}},
+          {"zin":"He rides a scooter. He ___ look at the road.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Hij rijdt op een scooter. Hij moet op de weg letten.","waarom":58,"fout":{"mustn't":0}},
+          {"zin":"My parents must ___ a report.","opties":["writes","write","to write"],"antwoord":"write","vertaling":"Mijn ouders moeten een verslag schrijven.","waarom":50,"fout":{"writes":7,"to write":8}},
+          {"zin":"He ___ fix the roof.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Hij moet het dak repareren.","waarom":17,"fout":{"have to":18}},
+          {"zin":"We are in the library. You ___ shout.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Wij zijn in de bibliotheek. Je mag niet schreeuwen.","waarom":30,"fout":{"must":1}},
+          {"zin":"I must ___ the car.","opties":["sell","sells","to sell"],"antwoord":"sell","vertaling":"Ik moet de auto verkopen.","waarom":73,"fout":{"sells":7,"to sell":8}},
+          {"zin":"My uncle ___ get up at seven tomorrow morning.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn oom moet morgenochtend om zeven uur opstaan.","waarom":76,"fout":{"have to":77}},
+          {"zin":"This is a test. You ___ use your phone.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Dit is een toets. Je mag je telefoon niet gebruiken.","waarom":31,"fout":{"must":1}},
+          {"zin":"Sam must ___ a new phone in July.","opties":["buys","to buy","buy"],"antwoord":"buy","vertaling":"Sam moet in juli een nieuwe telefoon kopen.","waarom":32,"fout":{"buys":7,"to buy":8}},
+          {"zin":"We ___ walk to school.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Wij moeten naar school lopen.","waarom":14,"fout":{"has to":15}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"They must ___ the question.","foutWoord":"answers","antwoord":"answer","vertaling":"Zij moeten de vraag beantwoorden.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *answer*."},
+          {"zin":"Tom and Lisa must ___ dinner.","foutWoord":"cooks","antwoord":"cook","vertaling":"Tom en Lisa moeten het avondeten klaarmaken.","waarom":53},
+          {"zin":"I must ___ my bag tomorrow.","foutWoord":"packs","antwoord":"pack","vertaling":"Ik moet morgen mijn tas inpakken.","waarom":70},
+          {"zin":"You must ___ at home.","foutWoord":"stays","antwoord":"stay","vertaling":"Jij moet thuis blijven.","waarom":"Achter *must* komt het hele werkwoord, zonder *to*: *stay*."},
+          {"zin":"My friends must ___ breakfast.","foutWoord":"makes","antwoord":"make","vertaling":"Mijn vrienden moeten het ontbijt klaarmaken.","waarom":19},
+          {"zin":"We must ___ the computer this afternoon.","foutWoord":"fixes","antwoord":"fix","vertaling":"Wij moeten vanmiddag de computer repareren.","waarom":49},
+          {"zin":"My sister must ___ some money.","foutWoord":"borrows","antwoord":"borrow","vertaling":"Mijn zus moet geld lenen.","waarom":72},
+          {"zin":"He must ___ to the library next week.","foutWoord":"goes","antwoord":"go","vertaling":"Hij moet volgende week naar de bibliotheek gaan.","waarom":6},
+          {"zin":"The children must ___ a letter.","foutWoord":"writes","antwoord":"write","vertaling":"De kinderen moeten een brief schrijven.","waarom":50},
+          {"zin":"They must ___ up at seven.","foutWoord":"gets","antwoord":"get","vertaling":"Zij moeten om zeven uur opstaan.","waarom":23}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"He must ___ a helmet tomorrow.","opties":["wears","to wear","wear"],"antwoord":"wear","vertaling":"Hij moet morgen een helm dragen.","waarom":71,"fout":{"wears":7,"to wear":8}},
+          {"zin":"Tom and Lisa ___ plant a tree.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Tom en Lisa moeten een boom planten.","waarom":78,"fout":{"has to":79}},
+          {"zin":"My aunt must ___ soup.","opties":["makes","make","to make"],"antwoord":"make","vertaling":"Mijn tante moet soep maken.","waarom":19,"fout":{"makes":7,"to make":8}},
+          {"zin":"They ___ clean their bike.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten hun fiets schoonmaken.","waarom":9,"fout":{"has to":10}},
+          {"zin":"You must ___ your mum.","opties":["helps","help","to help"],"antwoord":"help","vertaling":"Jij moet je moeder helpen.","waarom":62,"fout":{"helps":7,"to help":8}},
+          {"zin":"Sam ___ sell his bike at the weekend.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Sam moet in het weekend zijn fiets verkopen.","waarom":80,"fout":{"have to":81}},
+          {"zin":"Amir must ___ to the market at the weekend.","opties":["goes","to go","go"],"antwoord":"go","vertaling":"Amir moet in het weekend naar de markt gaan.","waarom":6,"fout":{"goes":7,"to go":8}},
+          {"zin":"You ___ have a shower.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Jij moet douchen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"She must ___ the bed.","opties":["make","makes","to make"],"antwoord":"make","vertaling":"Zij moet het bed opmaken.","waarom":19,"fout":{"makes":7,"to make":8}},
+          {"zin":"Noor ___ invite the neighbours.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Noor moet de buren uitnodigen.","waarom":82,"fout":{"have to":83}}] },
+        { "soort": "kiezen", "opdracht": "Wat moet, en wat mag niet?", "vragen": [
+          {"zin":"We are at the zoo. The children ___ throw stones.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Wij zijn in de dierentuin. De kinderen mogen niet met stenen gooien.","waarom":45,"fout":{"must":1}},
+          {"zin":"He must ___ some money.","opties":["borrows","to borrow","borrow"],"antwoord":"borrow","vertaling":"Hij moet geld lenen.","waarom":72,"fout":{"borrows":7,"to borrow":8}},
+          {"zin":"Noor ___ do her homework.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Noor moet haar huiswerk maken.","waarom":82,"fout":{"have to":83}},
+          {"zin":"The baby is asleep. You ___ open the door.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"De baby slaapt. Je mag de deur niet openen.","waarom":47,"fout":{"must":1}},
+          {"zin":"Emma must ___ her room.","opties":["tidies","tidy","to tidy"],"antwoord":"tidy","vertaling":"Emma moet haar kamer opruimen.","waarom":26,"fout":{"tidies":7,"to tidy":8}},
+          {"zin":"They ___ return the books tomorrow.","opties":["have to","has to"],"antwoord":"have to","vertaling":"Zij moeten morgen de boeken terugbrengen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"The light is red. The cars ___ wait.","opties":["must","mustn't"],"antwoord":"must","vertaling":"Het licht is rood. De auto's moeten wachten.","waarom":69,"fout":{"mustn't":0}},
+          {"zin":"You must ___ a question tonight.","opties":["asks","to ask","ask"],"antwoord":"ask","vertaling":"Jij moet vanavond een vraag stellen.","waarom":40,"fout":{"asks":7,"to ask":8}},
+          {"zin":"My aunt ___ answer the question.","opties":["have to","has to"],"antwoord":"has to","vertaling":"Mijn tante moet de vraag beantwoorden.","waarom":67,"fout":{"have to":68}},
+          {"zin":"The light is red. We ___ walk.","opties":["must","mustn't"],"antwoord":"mustn't","vertaling":"Het licht is rood. Wij mogen niet lopen.","waarom":48,"fout":{"must":1}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["must","mustn't","have","has"],"tekst":"Je begint met *must* of *have to*. Begin met wie of wat."},"anders":"Begin met wie of wat. Dan komt *must*, *mustn't* of *have to*. Dan het werkwoord. Dan de rest."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Jij moet op tijd zijn.","woorden":["must","be","time","on","you"],"antwoord":"You must be on time.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *be*. Dan de rest: *on time*."},
+          {"vertaling":"Wij mogen niet te laat zijn.","woorden":["mustn't","be","late","we"],"antwoord":"We mustn't be late.","waarom":"Eerst wie of wat: *we*. Dan *mustn't*. Dan het werkwoord: *be*. Dan de rest: *late*."},
+          {"vertaling":"Ik moet mijn vader helpen.","woorden":["help","have","I","father","to","my"],"antwoord":"I have to help my father.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *help*. Dan de rest: *my father*."},
+          {"vertaling":"Zij moet deze woorden leren.","woorden":["these","has","she","words","learn","to"],"antwoord":"She has to learn these words.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *learn*. Dan de rest: *these words*."},
+          {"vertaling":"Jij mag niet rennen in de gang.","woorden":["run","mustn't","the","corridor","in","you"],"antwoord":"You mustn't run in the corridor.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *run*. Dan de rest: *in the corridor*.","ookGoed":["In the corridor you mustn't run."]},
+          {"vertaling":"Hij moet vandaag zijn huiswerk afmaken.","woorden":["finish","today","homework","must","his","he"],"antwoord":"He must finish his homework today.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *finish*. Dan de rest: *his homework*. Dan wanneer: *today*.","ookGoed":["Today he must finish his homework."]},
+          {"vertaling":"Zij moeten naar school lopen.","woorden":["school","have","to","they","to","walk"],"antwoord":"They have to walk to school.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *walk*. Dan de rest: *to school*."},
+          {"vertaling":"Iedereen moet buiten wachten.","woorden":["must","outside","wait","everybody"],"antwoord":"Everybody must wait outside.","waarom":"Eerst wie of wat: *everybody*. Dan *must*. Dan het werkwoord: *wait*. Dan de rest: *outside*."},
+          {"vertaling":"Wij moeten om acht uur weg.","woorden":["eight","we","have","to","at","leave"],"antwoord":"We have to leave at eight.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *leave*. Dan de rest: *at eight*.","ookGoed":["At eight we have to leave."]},
+          {"vertaling":"Honden mogen geen chocola eten.","woorden":["eat","chocolate","mustn't","dogs"],"antwoord":"Dogs mustn't eat chocolate.","waarom":"Eerst wie of wat: *dogs*. Dan *mustn't*. Dan het werkwoord: *eat*. Dan de rest: *chocolate*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Hij moet dit boek lezen.","woorden":["read","has","he","book","to","this","have"],"over":"have","antwoord":"He has to read this book.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *read*. Dan de rest: *this book*."},
+          {"vertaling":"Je moet linksaf gaan.","woorden":["turns","turn","you","left","must"],"over":"turns","antwoord":"You must turn left.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *turn*. Dan de rest: *left*."},
+          {"vertaling":"Zij mogen hier niet zwemmen.","woorden":["mustn't","swim","must","here","they"],"over":"must","antwoord":"They mustn't swim here.","waarom":"Eerst wie of wat: *they*. Dan *mustn't*. Dan het werkwoord: *swim*. Dan de rest: *here*."},
+          {"vertaling":"Hij moet morgen zijn Engels oefenen.","woorden":["to","has","he","his","practise","tomorrow","have","English"],"over":"have","antwoord":"He has to practise his English tomorrow.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *practise*. Dan de rest: *his English*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow he has to practise his English."]},
+          {"vertaling":"Wij moeten vanavond de tv uitzetten.","woorden":["turn","turns","TV","the","must","tonight","we","off"],"over":"turns","antwoord":"We must turn off the TV tonight.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*. Dan wanneer: *tonight*.","ookGoed":["Tonight we must turn off the TV.","We must turn the TV off tonight.","Tonight we must turn the TV off."]},
+          {"vertaling":"Noor moet thee zetten.","woorden":["to","Noor","tea","make","has","have"],"over":"have","antwoord":"Noor has to make tea.","waarom":"Eerst wie of wat: *Noor*. Dan *has to*. Dan het werkwoord: *make*. Dan de rest: *tea*."},
+          {"vertaling":"Mijn moeder moet de kaartjes kopen.","woorden":["buys","my","mum","tickets","must","buy","the"],"over":"buys","antwoord":"My mum must buy the tickets.","waarom":"Eerst wie of wat: *my mum*. Dan *must*. Dan het werkwoord: *buy*. Dan de rest: *the tickets*."},
+          {"vertaling":"Zij moeten hun fiets schoonmaken.","woorden":["has","their","they","have","to","bike","clean"],"over":"has","antwoord":"They have to clean their bike.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *clean*. Dan de rest: *their bike*."},
+          {"vertaling":"Hij moet de boeken terugbrengen.","woorden":["returns","books","the","he","return","must"],"over":"returns","antwoord":"He must return the books.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *return*. Dan de rest: *the books*."},
+          {"vertaling":"De meisjes moeten morgenochtend het ontbijt klaarmaken.","woorden":["have","make","girls","to","has","breakfast","morning","tomorrow","the"],"over":"has","antwoord":"The girls have to make breakfast tomorrow morning.","waarom":"Eerst wie of wat: *the girls*. Dan *have to*. Dan het werkwoord: *make*. Dan de rest: *breakfast*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning the girls have to make breakfast."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Je moet naar je coach luisteren.","woorden":["your","to","you","coach","listen","must"],"antwoord":"You must listen to your coach.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *listen*. Dan de rest: *to your coach*."},
+          {"vertaling":"Ik moet de kat eten geven.","woorden":["the","have","to","feed","I","cat"],"antwoord":"I have to feed the cat.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *feed*. Dan de rest: *the cat*."},
+          {"vertaling":"Wij mogen de sleutel niet vergeten.","woorden":["forget","key","mustn't","we","the"],"antwoord":"We mustn't forget the key.","waarom":"Eerst wie of wat: *we*. Dan *mustn't*. Dan het werkwoord: *forget*. Dan de rest: *the key*."},
+          {"vertaling":"Zij moet de trein nemen.","woorden":["train","she","has","to","the","take"],"antwoord":"She has to take the train.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *take*. Dan de rest: *the train*."},
+          {"vertaling":"Ik moet volgende week geld sparen.","woorden":["money","some","next","have","to","save","week","I"],"antwoord":"I have to save some money next week.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *save*. Dan de rest: *some money*. Dan wanneer: *next week*.","ookGoed":["Next week I have to save some money."]},
+          {"vertaling":"Zij moeten vanavond het raam opendoen.","woorden":["window","tonight","open","they","the","must"],"antwoord":"They must open the window tonight.","waarom":"Eerst wie of wat: *they*. Dan *must*. Dan het werkwoord: *open*. Dan de rest: *the window*. Dan wanneer: *tonight*.","ookGoed":["Tonight they must open the window."]},
+          {"vertaling":"Je mag in de bibliotheek niet rennen.","woorden":["library","the","run","you","in","mustn't"],"antwoord":"You mustn't run in the library.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *run*. Dan de rest: *in the library*.","ookGoed":["In the library you mustn't run."]},
+          {"vertaling":"Tom en Lisa moeten bij hun opa en oma langsgaan.","woorden":["their","Lisa","have","grandparents","Tom","and","visit","to"],"antwoord":"Tom and Lisa have to visit their grandparents.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *have to*. Dan het werkwoord: *visit*. Dan de rest: *their grandparents*.","ookGoed":["Lisa and Tom have to visit their grandparents."]},
+          {"vertaling":"Mijn zus moet bloemen planten.","woorden":["sister","plant","must","my","flowers"],"antwoord":"My sister must plant flowers.","waarom":"Eerst wie of wat: *my sister*. Dan *must*. Dan het werkwoord: *plant*. Dan de rest: *flowers*."},
+          {"vertaling":"Je mag in het museum niet eten.","woorden":["in","museum","you","eat","the","mustn't"],"antwoord":"You mustn't eat in the museum.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *eat*. Dan de rest: *in the museum*.","ookGoed":["In the museum you mustn't eat."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Zij moeten soep maken.","woorden":["make","have","to","they","soup"],"antwoord":"They have to make soup.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *make*. Dan de rest: *soup*."},
+          {"vertaling":"Zij moet de keuken schoonmaken.","woorden":["kitchen","the","she","must","clean"],"antwoord":"She must clean the kitchen.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *clean*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Je mag hier niet praten.","woorden":["mustn't","you","in","here","talk"],"antwoord":"You mustn't talk in here.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *talk*. Dan de rest: *in here*."},
+          {"vertaling":"Mijn broer moet zaterdag een boom planten.","woorden":["a","tree","Saturday","my","on","to","has","plant","brother"],"antwoord":"My brother has to plant a tree on Saturday.","waarom":"Eerst wie of wat: *my brother*. Dan *has to*. Dan het werkwoord: *plant*. Dan de rest: *a tree*. Dan wanneer: *on Saturday*.","ookGoed":["On Saturday my brother has to plant a tree."]},
+          {"vertaling":"Mijn ouders moeten zaterdag een salade maken.","woorden":["must","a","my","parents","salad","Saturday","on","make"],"antwoord":"My parents must make a salad on Saturday.","waarom":"Eerst wie of wat: *my parents*. Dan *must*. Dan het werkwoord: *make*. Dan de rest: *a salad*. Dan wanneer: *on Saturday*.","ookGoed":["On Saturday my parents must make a salad."]},
+          {"vertaling":"Je mag in het museum niet schreeuwen.","woorden":["in","mustn't","museum","the","shout","you"],"antwoord":"You mustn't shout in the museum.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *shout*. Dan de rest: *in the museum*.","ookGoed":["In the museum you mustn't shout."]},
+          {"vertaling":"Zij moet iets te drinken bestellen.","woorden":["drink","order","a","she","to","has"],"antwoord":"She has to order a drink.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *order*. Dan de rest: *a drink*."},
+          {"vertaling":"Jij moet de ramen lappen.","woorden":["clean","you","the","must","windows"],"antwoord":"You must clean the windows.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *clean*. Dan de rest: *the windows*."},
+          {"vertaling":"Je mag hier niet eten.","woorden":["mustn't","eat","in","you","here"],"antwoord":"You mustn't eat in here.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *eat*. Dan de rest: *in here*."},
+          {"vertaling":"Sam moet zijn fiets verkopen.","woorden":["sell","bike","has","to","Sam","his"],"antwoord":"Sam has to sell his bike.","waarom":"Eerst wie of wat: *Sam*. Dan *has to*. Dan het werkwoord: *sell*. Dan de rest: *his bike*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Noor moet vanavond een vriend bellen.","woorden":["tonight","friend","Noor","a","phone","phones","must"],"over":"phones","antwoord":"Noor must phone a friend tonight.","waarom":"Eerst wie of wat: *Noor*. Dan *must*. Dan het werkwoord: *phone*. Dan de rest: *a friend*. Dan wanneer: *tonight*.","ookGoed":["Tonight Noor must phone a friend."]},
+          {"vertaling":"Wij moeten naar de markt gaan.","woorden":["go","we","to","has","have","market","the","to"],"over":"has","antwoord":"We have to go to the market.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *go*. Dan de rest: *to the market*."},
+          {"vertaling":"Zij moeten de rekening betalen.","woorden":["must","bill","pays","pay","the","they"],"over":"pays","antwoord":"They must pay the bill.","waarom":"Eerst wie of wat: *they*. Dan *must*. Dan het werkwoord: *pay*. Dan de rest: *the bill*."},
+          {"vertaling":"Zij moet het hek verven.","woorden":["has","paint","she","the","have","to","fence"],"over":"have","antwoord":"She has to paint the fence.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *paint*. Dan de rest: *the fence*."},
+          {"vertaling":"Amir moet het avondeten klaarmaken.","woorden":["cooks","dinner","must","cook","Amir"],"over":"cooks","antwoord":"Amir must cook dinner.","waarom":"Eerst wie of wat: *Amir*. Dan *must*. Dan het werkwoord: *cook*. Dan de rest: *dinner*."},
+          {"vertaling":"Lisa moet morgenochtend een salade maken.","woorden":["salad","Lisa","make","a","have","has","tomorrow","morning","to"],"over":"have","antwoord":"Lisa has to make a salad tomorrow morning.","waarom":"Eerst wie of wat: *Lisa*. Dan *has to*. Dan het werkwoord: *make*. Dan de rest: *a salad*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning Lisa has to make a salad."]},
+          {"vertaling":"Ik moet in juli nieuwe schoenen kopen.","woorden":["in","buy","July","shoes","must","I","new","buys"],"over":"buys","antwoord":"I must buy new shoes in July.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *buy*. Dan de rest: *new shoes*. Dan wanneer: *in July*.","ookGoed":["In July I must buy new shoes."]},
+          {"vertaling":"Jij moet de konijnen voeren.","woorden":["the","rabbits","has","have","you","feed","to"],"over":"has","antwoord":"You have to feed the rabbits.","waarom":"Eerst wie of wat: *you*. Dan *have to*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits*."},
+          {"vertaling":"Mijn broer moet in de keuken helpen.","woorden":["must","help","brother","my","in","kitchen","helps","the"],"over":"helps","antwoord":"My brother must help in the kitchen.","waarom":"Eerst wie of wat: *my brother*. Dan *must*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen my brother must help."]},
+          {"vertaling":"Tom en Lisa moeten het bed opmaken.","woorden":["the","have","Tom","to","Lisa","has","and","bed","make"],"over":"has","antwoord":"Tom and Lisa have to make the bed.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *have to*. Dan het werkwoord: *make*. Dan de rest: *the bed*.","ookGoed":["Lisa and Tom have to make the bed."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"De jongen moet Engels leren.","woorden":["English","must","the","boy","study"],"antwoord":"The boy must study English.","waarom":"Eerst wie of wat: *the boy*. Dan *must*. Dan het werkwoord: *study*. Dan de rest: *English*."},
+          {"vertaling":"Je mag in de bibliotheek niet praten.","woorden":["library","talk","in","mustn't","the","you"],"antwoord":"You mustn't talk in the library.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *talk*. Dan de rest: *in the library*.","ookGoed":["In the library you mustn't talk."]},
+          {"vertaling":"Wij moeten morgenochtend onze oma bellen.","woorden":["tomorrow","to","phone","have","we","grandma","our","morning"],"antwoord":"We have to phone our grandma tomorrow morning.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *phone*. Dan de rest: *our grandma*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning we have to phone our grandma."]},
+          {"vertaling":"Wij moeten morgenochtend de computer repareren.","woorden":["computer","tomorrow","must","morning","we","fix","the"],"antwoord":"We must fix the computer tomorrow morning.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *fix*. Dan de rest: *the computer*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning we must fix the computer."]},
+          {"vertaling":"Je mag in het museum niet rennen.","woorden":["the","you","run","mustn't","in","museum"],"antwoord":"You mustn't run in the museum.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *run*. Dan de rest: *in the museum*.","ookGoed":["In the museum you mustn't run."]},
+          {"vertaling":"Mijn opa moet een taart bakken.","woorden":["a","cake","grandpa","bake","to","has","my"],"antwoord":"My grandpa has to bake a cake.","waarom":"Eerst wie of wat: *my grandpa*. Dan *has to*. Dan het werkwoord: *bake*. Dan de rest: *a cake*."},
+          {"vertaling":"Mijn broer moet de soep proeven.","woorden":["brother","try","must","the","soup","my"],"antwoord":"My brother must try the soup.","waarom":"Eerst wie of wat: *my brother*. Dan *must*. Dan het werkwoord: *try*. Dan de rest: *the soup*."},
+          {"vertaling":"Je mag in de bibliotheek niet schreeuwen.","woorden":["shout","you","in","library","mustn't","the"],"antwoord":"You mustn't shout in the library.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *shout*. Dan de rest: *in the library*.","ookGoed":["In the library you mustn't shout."]},
+          {"vertaling":"Hij moet zijn bureau opruimen.","woorden":["tidy","he","his","to","desk","has"],"antwoord":"He has to tidy his desk.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *tidy*. Dan de rest: *his desk*."},
+          {"vertaling":"Ik moet naar mijn werk fietsen.","woorden":["to","work","cycle","must","I"],"antwoord":"I must cycle to work.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *cycle*. Dan de rest: *to work*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Jij moet je fiets verkopen.","woorden":["sell","you","sells","your","must","bike"],"over":"sells","antwoord":"You must sell your bike.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *sell*. Dan de rest: *your bike*."},
+          {"vertaling":"Ik moet volgende week de buren helpen.","woorden":["help","have","next","to","week","the","neighbours","I","has"],"over":"has","antwoord":"I have to help the neighbours next week.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *help*. Dan de rest: *the neighbours*. Dan wanneer: *next week*.","ookGoed":["Next week I have to help the neighbours."]},
+          {"vertaling":"Emma moet in het weekend het cadeau openmaken.","woorden":["the","Emma","the","at","open","weekend","opens","must","present"],"over":"opens","antwoord":"Emma must open the present at the weekend.","waarom":"Eerst wie of wat: *Emma*. Dan *must*. Dan het werkwoord: *open*. Dan de rest: *the present*. Dan wanneer: *at the weekend*.","ookGoed":["At the weekend Emma must open the present."]},
+          {"vertaling":"Sam moet naar school gaan.","woorden":["have","has","Sam","to","go","school","to"],"over":"have","antwoord":"Sam has to go to school.","waarom":"Eerst wie of wat: *Sam*. Dan *has to*. Dan het werkwoord: *go*. Dan de rest: *to school*."},
+          {"vertaling":"Zij moet leren zwemmen.","woorden":["swim","to","must","she","learns","learn"],"over":"learns","antwoord":"She must learn to swim.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *learn*. Dan de rest: *to swim*."},
+          {"vertaling":"Hij moet de badkamer schoonmaken.","woorden":["bathroom","he","has","to","have","clean","the"],"over":"have","antwoord":"He has to clean the bathroom.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *clean*. Dan de rest: *the bathroom*."},
+          {"vertaling":"Wij moeten ons huiswerk maken.","woorden":["homework","do","must","our","we","does"],"over":"does","antwoord":"We must do our homework.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *do*. Dan de rest: *our homework*."},
+          {"vertaling":"Mijn zus moet in het weekend bij haar opa en oma langsgaan.","woorden":["the","grandparents","have","her","has","weekend","visit","to","at","my","sister"],"over":"have","antwoord":"My sister has to visit her grandparents at the weekend.","waarom":"Eerst wie of wat: *my sister*. Dan *has to*. Dan het werkwoord: *visit*. Dan de rest: *her grandparents*. Dan wanneer: *at the weekend*.","ookGoed":["At the weekend my sister has to visit her grandparents."]},
+          {"vertaling":"Hij moet morgen naar zijn werk rijden.","woorden":["to","drive","must","work","tomorrow","drives","he"],"over":"drives","antwoord":"He must drive to work tomorrow.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *drive*. Dan de rest: *to work*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow he must drive to work."]},
+          {"vertaling":"Het meisje moet een regenjas dragen.","woorden":["wears","must","wear","raincoat","a","girl","the"],"over":"wears","antwoord":"The girl must wear a raincoat.","waarom":"Eerst wie of wat: *the girl*. Dan *must*. Dan het werkwoord: *wear*. Dan de rest: *a raincoat*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Je mag hier niet rennen.","woorden":["in","you","mustn't","here","run"],"antwoord":"You mustn't run in here.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *run*. Dan de rest: *in here*."},
+          {"vertaling":"Noor moet vanavond haar huiswerk maken.","woorden":["do","to","her","homework","tonight","has","Noor"],"antwoord":"Noor has to do her homework tonight.","waarom":"Eerst wie of wat: *Noor*. Dan *has to*. Dan het werkwoord: *do*. Dan de rest: *her homework*. Dan wanneer: *tonight*.","ookGoed":["Tonight Noor has to do her homework."]},
+          {"vertaling":"Het meisje moet morgen douchen.","woorden":["have","must","shower","tomorrow","girl","the","a"],"antwoord":"The girl must have a shower tomorrow.","waarom":"Eerst wie of wat: *the girl*. Dan *must*. Dan het werkwoord: *have*. Dan de rest: *a shower*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow the girl must have a shower."]},
+          {"vertaling":"Je mag in het museum niet praten.","woorden":["talk","mustn't","the","in","museum","you"],"antwoord":"You mustn't talk in the museum.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *talk*. Dan de rest: *in the museum*.","ookGoed":["In the museum you mustn't talk."]},
+          {"vertaling":"Jij moet een pizza bestellen.","woorden":["pizza","to","you","a","order","have"],"antwoord":"You have to order a pizza.","waarom":"Eerst wie of wat: *you*. Dan *have to*. Dan het werkwoord: *order*. Dan de rest: *a pizza*."},
+          {"vertaling":"Hij moet de buren helpen.","woorden":["must","neighbours","he","the","help"],"antwoord":"He must help the neighbours.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *help*. Dan de rest: *the neighbours*."},
+          {"vertaling":"Je mag in de bibliotheek niet eten.","woorden":["in","library","mustn't","the","eat","you"],"antwoord":"You mustn't eat in the library.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *eat*. Dan de rest: *in the library*.","ookGoed":["In the library you mustn't eat."]},
+          {"vertaling":"De meisjes moeten het licht aandoen.","woorden":["turn","the","have","lights","the","girls","to","on"],"antwoord":"The girls have to turn on the lights.","waarom":"Eerst wie of wat: *the girls*. Dan *have to*. Dan het werkwoord: *turn on*. Dan de rest: *the lights*.","ookGoed":["The girls have to turn the lights on."]},
+          {"vertaling":"Lisa moet de tv uitzetten.","woorden":["turn","TV","off","the","must","Lisa"],"antwoord":"Lisa must turn off the TV.","waarom":"Eerst wie of wat: *Lisa*. Dan *must*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*.","ookGoed":["Lisa must turn the TV off."]},
+          {"vertaling":"Je mag hier niet schreeuwen.","woorden":["shout","you","mustn't","in","here"],"antwoord":"You mustn't shout in here.","waarom":"Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *shout*. Dan de rest: *in here*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik moet vanmiddag een regenjas dragen.","woorden":["raincoat","afternoon","a","I","wear","have","this","to"],"antwoord":"I have to wear a raincoat this afternoon.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *wear*. Dan de rest: *a raincoat*. Dan wanneer: *this afternoon*.","ookGoed":["This afternoon I have to wear a raincoat."]},
+          {"vertaling":"Zij moet vanmiddag een regenjas dragen.","woorden":["raincoat","afternoon","this","she","wear","must","a"],"antwoord":"She must wear a raincoat this afternoon.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *wear*. Dan de rest: *a raincoat*. Dan wanneer: *this afternoon*.","ookGoed":["This afternoon she must wear a raincoat."]},
+          {"vertaling":"Zij moeten de tv uitzetten.","woorden":["to","have","off","TV","turn","the","they"],"antwoord":"They have to turn off the TV.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*.","ookGoed":["They have to turn the TV off."]},
+          {"vertaling":"Onze buren moeten de konijnen voeren.","woorden":["must","the","feed","rabbits","neighbours","our"],"antwoord":"Our neighbours must feed the rabbits.","waarom":"Eerst wie of wat: *our neighbours*. Dan *must*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits*."},
+          {"vertaling":"Lisa moet Engels leren.","woorden":["has","English","study","Lisa","to"],"antwoord":"Lisa has to study English.","waarom":"Eerst wie of wat: *Lisa*. Dan *has to*. Dan het werkwoord: *study*. Dan de rest: *English*."},
+          {"vertaling":"Jij moet een ansichtkaart sturen.","woorden":["send","postcard","a","must","you"],"antwoord":"You must send a postcard.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *send*. Dan de rest: *a postcard*."},
+          {"vertaling":"Zij moet volgende zomer een nieuwe telefoon kopen.","woorden":["has","new","phone","next","summer","a","buy","to","she"],"antwoord":"She has to buy a new phone next summer.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *buy*. Dan de rest: *a new phone*. Dan wanneer: *next summer*.","ookGoed":["Next summer she has to buy a new phone."]},
+          {"vertaling":"Tom moet vanavond geld lenen.","woorden":["some","Tom","tonight","borrow","money","must"],"antwoord":"Tom must borrow some money tonight.","waarom":"Eerst wie of wat: *Tom*. Dan *must*. Dan het werkwoord: *borrow*. Dan de rest: *some money*. Dan wanneer: *tonight*.","ookGoed":["Tonight Tom must borrow some money."]},
+          {"vertaling":"Wij moeten het dak repareren.","woorden":["have","we","the","roof","fix","to"],"antwoord":"We have to fix the roof.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *fix*. Dan de rest: *the roof*."},
+          {"vertaling":"Wij moeten onze schoenen poetsen.","woorden":["shoes","clean","must","we","our"],"antwoord":"We must clean our shoes.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *clean*. Dan de rest: *our shoes*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"De jongens moeten hun kamer opruimen.","woorden":["tidy","boys","their","room","has","have","the","to"],"over":"has","antwoord":"The boys have to tidy their room.","waarom":"Eerst wie of wat: *the boys*. Dan *have to*. Dan het werkwoord: *tidy*. Dan de rest: *their room*."},
+          {"vertaling":"Zij moeten op een vriend wachten.","woorden":["for","wait","a","friend","they","must","waits"],"over":"waits","antwoord":"They must wait for a friend.","waarom":"Eerst wie of wat: *they*. Dan *must*. Dan het werkwoord: *wait*. Dan de rest: *for a friend*."},
+          {"vertaling":"Wij moeten volgende week de boeken terugbrengen.","woorden":["week","books","have","next","has","the","return","we","to"],"over":"has","antwoord":"We have to return the books next week.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *return*. Dan de rest: *the books*. Dan wanneer: *next week*.","ookGoed":["Next week we have to return the books."]},
+          {"vertaling":"Mijn broers moeten vanavond iets te drinken bestellen.","woorden":["tonight","drink","brothers","order","my","must","orders","a"],"over":"orders","antwoord":"My brothers must order a drink tonight.","waarom":"Eerst wie of wat: *my brothers*. Dan *must*. Dan het werkwoord: *order*. Dan de rest: *a drink*. Dan wanneer: *tonight*.","ookGoed":["Tonight my brothers must order a drink."]},
+          {"vertaling":"Mijn moeder moet afwassen.","woorden":["mum","the","have","washing-up","to","has","do","my"],"over":"have","antwoord":"My mum has to do the washing-up.","waarom":"Eerst wie of wat: *my mum*. Dan *has to*. Dan het werkwoord: *do*. Dan de rest: *the washing-up*."},
+          {"vertaling":"Ik moet groente eten.","woorden":["vegetables","eats","I","eat","must"],"over":"eats","antwoord":"I must eat vegetables.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *eat*. Dan de rest: *vegetables*."},
+          {"vertaling":"Zij moet nieuwe woorden leren.","woorden":["words","new","has","to","have","she","learn"],"over":"have","antwoord":"She has to learn new words.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *learn*. Dan de rest: *new words*."},
+          {"vertaling":"Lisa moet het licht aandoen.","woorden":["lights","on","turn","the","Lisa","must","turns"],"over":"turns","antwoord":"Lisa must turn on the lights.","waarom":"Eerst wie of wat: *Lisa*. Dan *must*. Dan het werkwoord: *turn on*. Dan de rest: *the lights*.","ookGoed":["Lisa must turn the lights on."]},
+          {"vertaling":"Het meisje moet vanavond melk kopen.","woorden":["tonight","milk","girl","have","has","buy","to","some","the"],"over":"have","antwoord":"The girl has to buy some milk tonight.","waarom":"Eerst wie of wat: *the girl*. Dan *has to*. Dan het werkwoord: *buy*. Dan de rest: *some milk*. Dan wanneer: *tonight*.","ookGoed":["Tonight the girl has to buy some milk."]},
+          {"vertaling":"Jij moet vanavond met de docent praten.","woorden":["talks","to","teacher","tonight","must","the","talk","you"],"over":"talks","antwoord":"You must talk to the teacher tonight.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *talk*. Dan de rest: *to the teacher*. Dan wanneer: *tonight*.","ookGoed":["Tonight you must talk to the teacher."]}] },
+        { "soort": "ordenen", "opdracht": "Zeg hetzelfde met *have to* of *has to*.", "vragen": [
+          {"van":"I must go home.","vertaling":"Ik moet naar huis.","woorden":["go","have","home","to","I"],"antwoord":"I have to go home.","waarom":84},
+          {"van":"She must wait here.","vertaling":"Zij moet hier wachten.","woorden":["has","she","to","here","wait"],"antwoord":"She has to wait here.","waarom":84},
+          {"van":"My father must buy milk.","vertaling":"Mijn vader moet melk kopen.","woorden":["to","milk","father","has","my","buy"],"antwoord":"My father has to buy milk.","waarom":84},
+          {"van":"He must answer the phone tonight.","vertaling":"Hij moet vanavond de telefoon opnemen.","woorden":["to","has","the","tonight","he","answer","phone"],"antwoord":"He has to answer the phone tonight.","waarom":84,"ookGoed":["Tonight he has to answer the phone."]},
+          {"van":"The children must wash their hands.","vertaling":"De kinderen moeten hun handen wassen.","woorden":["have","wash","their","children","to","hands","the"],"antwoord":"The children have to wash their hands.","waarom":84},
+          {"van":"I must phone a friend.","vertaling":"Ik moet een vriend bellen.","woorden":["phone","have","I","a","friend","to"],"antwoord":"I have to phone a friend.","waarom":84},
+          {"van":"My parents must go to bed early tonight.","vertaling":"Mijn ouders moeten vanavond vroeg naar bed gaan.","woorden":["to","have","to","tonight","early","bed","parents","go","my"],"antwoord":"My parents have to go to bed early tonight.","waarom":84,"ookGoed":["Tonight my parents have to go to bed early."]},
+          {"van":"They must order a drink.","vertaling":"Zij moeten iets te drinken bestellen.","woorden":["to","order","drink","they","a","have"],"antwoord":"They have to order a drink.","waarom":84},
+          {"van":"My mum must buy the tickets.","vertaling":"Mijn moeder moet de kaartjes kopen.","woorden":["to","buy","mum","the","has","my","tickets"],"antwoord":"My mum has to buy the tickets.","waarom":84},
+          {"van":"You must buy a present tomorrow morning.","vertaling":"Jij moet morgenochtend een cadeau kopen.","woorden":["have","tomorrow","a","morning","to","buy","you","present"],"antwoord":"You have to buy a present tomorrow morning.","waarom":84,"ookGoed":["Tomorrow morning you have to buy a present."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij moet de rekening betalen.","woorden":["pay","has","bill","the","he","to"],"antwoord":"He has to pay the bill.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *pay*. Dan de rest: *the bill*."},
+          {"vertaling":"Mijn moeder moet een vraag stellen.","woorden":["mum","my","ask","must","question","a"],"antwoord":"My mum must ask a question.","waarom":"Eerst wie of wat: *my mum*. Dan *must*. Dan het werkwoord: *ask*. Dan de rest: *a question*."},
+          {"vertaling":"De jongens moeten in juli een ansichtkaart sturen.","woorden":["boys","a","send","July","to","have","the","postcard","in"],"antwoord":"The boys have to send a postcard in July.","waarom":"Eerst wie of wat: *the boys*. Dan *have to*. Dan het werkwoord: *send*. Dan de rest: *a postcard*. Dan wanneer: *in July*.","ookGoed":["In July the boys have to send a postcard."]},
+          {"vertaling":"Ik moet morgenochtend naar mijn werk rijden.","woorden":["work","I","must","drive","tomorrow","to","morning"],"antwoord":"I must drive to work tomorrow morning.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *drive*. Dan de rest: *to work*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning I must drive to work."]},
+          {"vertaling":"Jij moet een vriend bellen.","woorden":["friend","you","a","to","phone","have"],"antwoord":"You have to phone a friend.","waarom":"Eerst wie of wat: *you*. Dan *have to*. Dan het werkwoord: *phone*. Dan de rest: *a friend*."},
+          {"vertaling":"Hij moet naar de markt gaan.","woorden":["must","the","market","go","he","to"],"antwoord":"He must go to the market.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *go*. Dan de rest: *to the market*."},
+          {"vertaling":"Het meisje moet nieuwe schoenen kopen.","woorden":["new","shoes","to","has","the","buy","girl"],"antwoord":"The girl has to buy new shoes.","waarom":"Eerst wie of wat: *the girl*. Dan *has to*. Dan het werkwoord: *buy*. Dan de rest: *new shoes*."},
+          {"vertaling":"Zij moeten de keuken verven.","woorden":["paint","kitchen","the","they","must"],"antwoord":"They must paint the kitchen.","waarom":"Eerst wie of wat: *they*. Dan *must*. Dan het werkwoord: *paint*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Ik moet vrijdag de auto wassen.","woorden":["wash","on","car","to","the","Friday","I","have"],"antwoord":"I have to wash the car on Friday.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *wash*. Dan de rest: *the car*. Dan wanneer: *on Friday*.","ookGoed":["On Friday I have to wash the car."]},
+          {"vertaling":"Mijn broers moeten morgenochtend de hond uitlaten.","woorden":["must","the","brothers","dog","walk","my","morning","tomorrow"],"antwoord":"My brothers must walk the dog tomorrow morning.","waarom":"Eerst wie of wat: *my brothers*. Dan *must*. Dan het werkwoord: *walk*. Dan de rest: *the dog*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning my brothers must walk the dog."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Mijn tante moet de soep proeven.","woorden":["soup","to","has","try","my","aunt","the"],"antwoord":"My aunt has to try the soup.","waarom":"Eerst wie of wat: *my aunt*. Dan *has to*. Dan het werkwoord: *try*. Dan de rest: *the soup*."},
+          {"vertaling":"Zij moet het cadeau openmaken.","woorden":["present","she","the","must","open"],"antwoord":"She must open the present.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *open*. Dan de rest: *the present*."},
+          {"vertaling":"Zij moeten een bericht sturen.","woorden":["a","to","send","have","message","they"],"antwoord":"They have to send a message.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *send*. Dan de rest: *a message*."},
+          {"vertaling":"Noor moet naar school gaan.","woorden":["to","school","Noor","go","must"],"antwoord":"Noor must go to school.","waarom":"Eerst wie of wat: *Noor*. Dan *must*. Dan het werkwoord: *go*. Dan de rest: *to school*."},
+          {"vertaling":"Mijn moeder moet vanavond geld lenen.","woorden":["mum","to","borrow","has","money","some","my","tonight"],"antwoord":"My mum has to borrow some money tonight.","waarom":"Eerst wie of wat: *my mum*. Dan *has to*. Dan het werkwoord: *borrow*. Dan de rest: *some money*. Dan wanneer: *tonight*.","ookGoed":["Tonight my mum has to borrow some money."]},
+          {"vertaling":"Jij moet morgen naar school fietsen.","woorden":["cycle","school","must","you","tomorrow","to"],"antwoord":"You must cycle to school tomorrow.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *cycle*. Dan de rest: *to school*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow you must cycle to school."]},
+          {"vertaling":"Zij moet de keuken verven.","woorden":["to","paint","has","the","she","kitchen"],"antwoord":"She has to paint the kitchen.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *paint*. Dan de rest: *the kitchen*."},
+          {"vertaling":"De kinderen moeten de vraag beantwoorden.","woorden":["children","the","must","the","answer","question"],"antwoord":"The children must answer the question.","waarom":"Eerst wie of wat: *the children*. Dan *must*. Dan het werkwoord: *answer*. Dan de rest: *the question*."},
+          {"vertaling":"Mijn vader moet de boeken terugbrengen.","woorden":["to","dad","has","my","books","the","return"],"antwoord":"My dad has to return the books.","waarom":"Eerst wie of wat: *my dad*. Dan *has to*. Dan het werkwoord: *return*. Dan de rest: *the books*."},
+          {"vertaling":"Wij moeten het licht aandoen.","woorden":["must","the","on","lights","we","turn"],"antwoord":"We must turn on the lights.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *turn on*. Dan de rest: *the lights*.","ookGoed":["We must turn the lights on."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Jij moet naar school lopen.","woorden":["have","to","you","walk","has","school","to"],"over":"has","antwoord":"You have to walk to school.","waarom":"Eerst wie of wat: *you*. Dan *have to*. Dan het werkwoord: *walk*. Dan de rest: *to school*."},
+          {"vertaling":"De meisjes moeten een cadeau kopen.","woorden":["buy","buys","the","present","must","girls","a"],"over":"buys","antwoord":"The girls must buy a present.","waarom":"Eerst wie of wat: *the girls*. Dan *must*. Dan het werkwoord: *buy*. Dan de rest: *a present*."},
+          {"vertaling":"Onze buren moeten op de piano oefenen.","woorden":["the","our","piano","neighbours","have","to","practise","has"],"over":"has","antwoord":"Our neighbours have to practise the piano.","waarom":"Eerst wie of wat: *our neighbours*. Dan *have to*. Dan het werkwoord: *practise*. Dan de rest: *the piano*."},
+          {"vertaling":"Zij moet de konijnen voeren.","woorden":["must","feeds","rabbits","the","feed","she"],"over":"feeds","antwoord":"She must feed the rabbits.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits*."},
+          {"vertaling":"Ik moet vrijdag een lijstje maken.","woorden":["a","I","have","to","has","Friday","list","on","make"],"over":"has","antwoord":"I have to make a list on Friday.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *make*. Dan de rest: *a list*. Dan wanneer: *on Friday*.","ookGoed":["On Friday I have to make a list."]},
+          {"vertaling":"Sam moet morgenochtend de tafel dekken.","woorden":["tomorrow","Sam","must","sets","morning","set","table","the"],"over":"sets","antwoord":"Sam must set the table tomorrow morning.","waarom":"Eerst wie of wat: *Sam*. Dan *must*. Dan het werkwoord: *set*. Dan de rest: *the table*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning Sam must set the table."]},
+          {"vertaling":"De kinderen moeten hun fiets repareren.","woorden":["fix","their","have","to","the","has","children","bike"],"over":"has","antwoord":"The children have to fix their bike.","waarom":"Eerst wie of wat: *the children*. Dan *have to*. Dan het werkwoord: *fix*. Dan de rest: *their bike*."},
+          {"vertaling":"Wij moeten onze tas inpakken.","woorden":["bag","our","we","packs","must","pack"],"over":"packs","antwoord":"We must pack our bag.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *pack*. Dan de rest: *our bag*."},
+          {"vertaling":"Hij moet een regenjas dragen.","woorden":["have","has","wear","a","he","to","raincoat"],"over":"have","antwoord":"He has to wear a raincoat.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *wear*. Dan de rest: *a raincoat*."},
+          {"vertaling":"Onze buren moeten hun tanden poetsen.","woorden":["their","neighbours","must","brushes","brush","teeth","our"],"over":"brushes","antwoord":"Our neighbours must brush their teeth.","waarom":"Eerst wie of wat: *our neighbours*. Dan *must*. Dan het werkwoord: *brush*. Dan de rest: *their teeth*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Wij moeten morgen vroeg opstaan.","woorden":["have","early","up","get","tomorrow","to","we"],"antwoord":"We have to get up early tomorrow.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *get up*. Dan de rest: *early*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow we have to get up early."]},
+          {"vertaling":"Mijn vrienden moeten vanmiddag groente eten.","woorden":["afternoon","friends","vegetables","this","must","my","eat"],"antwoord":"My friends must eat vegetables this afternoon.","waarom":"Eerst wie of wat: *my friends*. Dan *must*. Dan het werkwoord: *eat*. Dan de rest: *vegetables*. Dan wanneer: *this afternoon*.","ookGoed":["This afternoon my friends must eat vegetables."]},
+          {"vertaling":"Mijn ouders moeten de vloer vegen.","woorden":["to","my","parents","the","have","sweep","floor"],"antwoord":"My parents have to sweep the floor.","waarom":"Eerst wie of wat: *my parents*. Dan *have to*. Dan het werkwoord: *sweep*. Dan de rest: *the floor*."},
+          {"vertaling":"Ik moet een nieuwe sport uitproberen.","woorden":["a","I","must","new","try","sport"],"antwoord":"I must try a new sport.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *try*. Dan de rest: *a new sport*."},
+          {"vertaling":"Hij moet vroeg naar huis gaan.","woorden":["to","he","home","has","go","early"],"antwoord":"He has to go home early.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *go*. Dan de rest: *home early*."},
+          {"vertaling":"Hij moet met de docent praten.","woorden":["the","he","talk","teacher","to","must"],"antwoord":"He must talk to the teacher.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *talk*. Dan de rest: *to the teacher*."},
+          {"vertaling":"Emma moet vanavond een pen lenen.","woorden":["pen","to","Emma","a","has","tonight","borrow"],"antwoord":"Emma has to borrow a pen tonight.","waarom":"Eerst wie of wat: *Emma*. Dan *has to*. Dan het werkwoord: *borrow*. Dan de rest: *a pen*. Dan wanneer: *tonight*.","ookGoed":["Tonight Emma has to borrow a pen."]},
+          {"vertaling":"Amir moet morgen een uniform dragen.","woorden":["wear","must","Amir","uniform","a","tomorrow"],"antwoord":"Amir must wear a uniform tomorrow.","waarom":"Eerst wie of wat: *Amir*. Dan *must*. Dan het werkwoord: *wear*. Dan de rest: *a uniform*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow Amir must wear a uniform."]},
+          {"vertaling":"Jij moet de ramen lappen.","woorden":["windows","clean","to","you","the","have"],"antwoord":"You have to clean the windows.","waarom":"Eerst wie of wat: *you*. Dan *have to*. Dan het werkwoord: *clean*. Dan de rest: *the windows*."},
+          {"vertaling":"Zij moet de auto verkopen.","woorden":["the","sell","must","she","car"],"antwoord":"She must sell the car.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *sell*. Dan de rest: *the car*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Mijn ouders moeten morgen het avondeten klaarmaken.","woorden":["cook","dinner","my","to","tomorrow","has","parents","have"],"over":"has","antwoord":"My parents have to cook dinner tomorrow.","waarom":"Eerst wie of wat: *my parents*. Dan *have to*. Dan het werkwoord: *cook*. Dan de rest: *dinner*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow my parents have to cook dinner."]},
+          {"vertaling":"Hij moet vanavond water drinken.","woorden":["tonight","drinks","he","must","water","drink"],"over":"drinks","antwoord":"He must drink water tonight.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *drink*. Dan de rest: *water*. Dan wanneer: *tonight*.","ookGoed":["Tonight he must drink water."]},
+          {"vertaling":"Zij moeten de vloer vegen.","woorden":["the","floor","sweep","to","they","has","have"],"over":"has","antwoord":"They have to sweep the floor.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *sweep*. Dan de rest: *the floor*."},
+          {"vertaling":"Zij moeten de buren helpen.","woorden":["neighbours","helps","the","help","they","must"],"over":"helps","antwoord":"They must help the neighbours.","waarom":"Eerst wie of wat: *they*. Dan *must*. Dan het werkwoord: *help*. Dan de rest: *the neighbours*."},
+          {"vertaling":"Mijn zus moet het bed opmaken.","woorden":["the","must","bed","makes","make","sister","my"],"over":"makes","antwoord":"My sister must make the bed.","waarom":"Eerst wie of wat: *my sister*. Dan *must*. Dan het werkwoord: *make*. Dan de rest: *the bed*."},
+          {"vertaling":"Wij moeten vanmiddag ons huiswerk maken.","woorden":["has","our","homework","do","to","have","we","afternoon","this"],"over":"has","antwoord":"We have to do our homework this afternoon.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *do*. Dan de rest: *our homework*. Dan wanneer: *this afternoon*.","ookGoed":["This afternoon we have to do our homework."]},
+          {"vertaling":"Ik moet in het weekend mijn haar wassen.","woorden":["the","at","must","I","my","hair","weekend","wash","washes"],"over":"washes","antwoord":"I must wash my hair at the weekend.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *wash*. Dan de rest: *my hair*. Dan wanneer: *at the weekend*.","ookGoed":["At the weekend I must wash my hair."]},
+          {"vertaling":"Mijn vader moet in de keuken helpen.","woorden":["has","have","dad","in","the","my","to","kitchen","help"],"over":"have","antwoord":"My dad has to help in the kitchen.","waarom":"Eerst wie of wat: *my dad*. Dan *has to*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen my dad has to help."]},
+          {"vertaling":"Mijn opa moet de trein nemen.","woorden":["grandpa","train","the","must","my","takes","take"],"over":"takes","antwoord":"My grandpa must take the train.","waarom":"Eerst wie of wat: *my grandpa*. Dan *must*. Dan het werkwoord: *take*. Dan de rest: *the train*."},
+          {"vertaling":"Zij moet het licht aandoen.","woorden":["the","she","turn","have","has","lights","on","to"],"over":"have","antwoord":"She has to turn on the lights.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *turn on*. Dan de rest: *the lights*.","ookGoed":["She has to turn the lights on."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"De jongen moet zijn fiets schoonmaken.","woorden":["bike","the","has","boy","his","to","clean"],"antwoord":"The boy has to clean his bike.","waarom":"Eerst wie of wat: *the boy*. Dan *has to*. Dan het werkwoord: *clean*. Dan de rest: *his bike*."},
+          {"vertaling":"Sam moet zijn fiets schoonmaken.","woorden":["bike","Sam","his","clean","must"],"antwoord":"Sam must clean his bike.","waarom":"Eerst wie of wat: *Sam*. Dan *must*. Dan het werkwoord: *clean*. Dan de rest: *his bike*."},
+          {"vertaling":"Ik moet zaterdag mijn kamer opruimen.","woorden":["my","tidy","room","Saturday","on","I","have","to"],"antwoord":"I have to tidy my room on Saturday.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *tidy*. Dan de rest: *my room*. Dan wanneer: *on Saturday*.","ookGoed":["On Saturday I have to tidy my room."]},
+          {"vertaling":"Jij moet zaterdag de badkamer schoonmaken.","woorden":["bathroom","must","on","you","clean","the","Saturday"],"antwoord":"You must clean the bathroom on Saturday.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *clean*. Dan de rest: *the bathroom*. Dan wanneer: *on Saturday*.","ookGoed":["On Saturday you must clean the bathroom."]},
+          {"vertaling":"Mijn oom moet zijn moeder helpen.","woorden":["has","to","mum","my","help","uncle","his"],"antwoord":"My uncle has to help his mum.","waarom":"Eerst wie of wat: *my uncle*. Dan *has to*. Dan het werkwoord: *help*. Dan de rest: *his mum*."},
+          {"vertaling":"De jongens moeten de kat voeren.","woorden":["feed","the","the","boys","must","cat"],"antwoord":"The boys must feed the cat.","waarom":"Eerst wie of wat: *the boys*. Dan *must*. Dan het werkwoord: *feed*. Dan de rest: *the cat*."},
+          {"vertaling":"Zij moeten het gras maaien.","woorden":["the","grass","have","they","to","cut"],"antwoord":"They have to cut the grass.","waarom":"Eerst wie of wat: *they*. Dan *have to*. Dan het werkwoord: *cut*. Dan de rest: *the grass*."},
+          {"vertaling":"Wij moeten onze kamer opruimen.","woorden":["room","tidy","must","we","our"],"antwoord":"We must tidy our room.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *tidy*. Dan de rest: *our room*."},
+          {"vertaling":"Mijn broers moeten vanavond in de keuken helpen.","woorden":["help","in","kitchen","tonight","my","have","the","to","brothers"],"antwoord":"My brothers have to help in the kitchen tonight.","waarom":"Eerst wie of wat: *my brothers*. Dan *have to*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*. Dan wanneer: *tonight*.","ookGoed":["Tonight my brothers have to help in the kitchen.","In the kitchen my brothers have to help tonight."]},
+          {"vertaling":"Emma moet morgenochtend de buren uitnodigen.","woorden":["the","Emma","tomorrow","must","invite","morning","neighbours"],"antwoord":"Emma must invite the neighbours tomorrow morning.","waarom":"Eerst wie of wat: *Emma*. Dan *must*. Dan het werkwoord: *invite*. Dan de rest: *the neighbours*. Dan wanneer: *tomorrow morning*.","ookGoed":["Tomorrow morning Emma must invite the neighbours."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Zij moet een appel eten.","woorden":["to","apple","eat","she","has","an"],"antwoord":"She has to eat an apple.","waarom":"Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *eat*. Dan de rest: *an apple*."},
+          {"vertaling":"Ik moet een helm dragen.","woorden":["helmet","must","wear","a","I"],"antwoord":"I must wear a helmet.","waarom":"Eerst wie of wat: *I*. Dan *must*. Dan het werkwoord: *wear*. Dan de rest: *a helmet*."},
+          {"vertaling":"Onze buren moeten om zeven uur opstaan.","woorden":["neighbours","our","seven","to","have","at","up","get"],"antwoord":"Our neighbours have to get up at seven.","waarom":"Eerst wie of wat: *our neighbours*. Dan *have to*. Dan het werkwoord: *get up*. Dan de rest: *at seven*.","ookGoed":["At seven our neighbours have to get up."]},
+          {"vertaling":"Tom en Lisa moeten een verjaardagskaart maken.","woorden":["a","must","make","and","card","Lisa","Tom","birthday"],"antwoord":"Tom and Lisa must make a birthday card.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *must*. Dan het werkwoord: *make*. Dan de rest: *a birthday card*.","ookGoed":["Lisa and Tom must make a birthday card."]},
+          {"vertaling":"Wij moeten volgende week naar de markt gaan.","woorden":["market","we","have","the","to","go","week","next","to"],"antwoord":"We have to go to the market next week.","waarom":"Eerst wie of wat: *we*. Dan *have to*. Dan het werkwoord: *go*. Dan de rest: *to the market*. Dan wanneer: *next week*.","ookGoed":["Next week we have to go to the market."]},
+          {"vertaling":"Hij moet morgen de trein nemen.","woorden":["the","take","tomorrow","train","must","he"],"antwoord":"He must take the train tomorrow.","waarom":"Eerst wie of wat: *he*. Dan *must*. Dan het werkwoord: *take*. Dan de rest: *the train*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow he must take the train."]},
+          {"vertaling":"Mijn zus moet afwassen.","woorden":["washing-up","do","sister","the","my","has","to"],"antwoord":"My sister has to do the washing-up.","waarom":"Eerst wie of wat: *my sister*. Dan *has to*. Dan het werkwoord: *do*. Dan de rest: *the washing-up*."},
+          {"vertaling":"Mijn tante moet vroeg opstaan.","woorden":["early","my","up","aunt","get","must"],"antwoord":"My aunt must get up early.","waarom":"Eerst wie of wat: *my aunt*. Dan *must*. Dan het werkwoord: *get up*. Dan de rest: *early*."},
+          {"vertaling":"Hij moet op een vriend wachten.","woorden":["a","has","wait","to","for","he","friend"],"antwoord":"He has to wait for a friend.","waarom":"Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *wait*. Dan de rest: *for a friend*."},
+          {"vertaling":"Zij moeten hun tas inpakken.","woorden":["pack","must","bag","their","they"],"antwoord":"They must pack their bag.","waarom":"Eerst wie of wat: *they*. Dan *must*. Dan het werkwoord: *pack*. Dan de rest: *their bag*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Jij moet naar school gaan.","woorden":["goes","you","to","school","go","must"],"over":"goes","antwoord":"You must go to school.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *go*. Dan de rest: *to school*."},
+          {"vertaling":"De jongen moet morgen de kaartjes kopen.","woorden":["boy","buy","tomorrow","have","tickets","to","the","the","has"],"over":"have","antwoord":"The boy has to buy the tickets tomorrow.","waarom":"Eerst wie of wat: *the boy*. Dan *has to*. Dan het werkwoord: *buy*. Dan de rest: *the tickets*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow the boy has to buy the tickets."]},
+          {"vertaling":"Mijn vader moet vanavond zijn handen wassen.","woorden":["hands","his","dad","must","washes","tonight","wash","my"],"over":"washes","antwoord":"My dad must wash his hands tonight.","waarom":"Eerst wie of wat: *my dad*. Dan *must*. Dan het werkwoord: *wash*. Dan de rest: *his hands*. Dan wanneer: *tonight*.","ookGoed":["Tonight my dad must wash his hands."]},
+          {"vertaling":"Zij moet nieuwe woorden leren.","woorden":["must","new","she","words","learns","learn"],"over":"learns","antwoord":"She must learn new words.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *learn*. Dan de rest: *new words*."},
+          {"vertaling":"Mijn oom moet een plan maken.","woorden":["to","plan","make","uncle","my","has","a","have"],"over":"have","antwoord":"My uncle has to make a plan.","waarom":"Eerst wie of wat: *my uncle*. Dan *has to*. Dan het werkwoord: *make*. Dan de rest: *a plan*."},
+          {"vertaling":"Tom moet een boom planten.","woorden":["must","a","Tom","plants","plant","tree"],"over":"plants","antwoord":"Tom must plant a tree.","waarom":"Eerst wie of wat: *Tom*. Dan *must*. Dan het werkwoord: *plant*. Dan de rest: *a tree*."},
+          {"vertaling":"Ik moet vanmiddag mijn tanden poetsen.","woorden":["this","has","have","brush","I","afternoon","teeth","my","to"],"over":"has","antwoord":"I have to brush my teeth this afternoon.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *brush*. Dan de rest: *my teeth*. Dan wanneer: *this afternoon*.","ookGoed":["This afternoon I have to brush my teeth."]},
+          {"vertaling":"Wij moeten zaterdag het dak repareren.","woorden":["fix","roof","we","on","the","Saturday","must","fixes"],"over":"fixes","antwoord":"We must fix the roof on Saturday.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *fix*. Dan de rest: *the roof*. Dan wanneer: *on Saturday*.","ookGoed":["On Saturday we must fix the roof."]},
+          {"vertaling":"Mijn tante moet vroeg opstaan.","woorden":["aunt","up","get","early","my","have","to","has"],"over":"have","antwoord":"My aunt has to get up early.","waarom":"Eerst wie of wat: *my aunt*. Dan *has to*. Dan het werkwoord: *get up*. Dan de rest: *early*."},
+          {"vertaling":"Mijn tante moet haar fiets repareren.","woorden":["must","my","aunt","bike","her","fix","fixes"],"over":"fixes","antwoord":"My aunt must fix her bike.","waarom":"Eerst wie of wat: *my aunt*. Dan *must*. Dan het werkwoord: *fix*. Dan de rest: *her bike*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"De kinderen moeten vanmiddag een verjaardagskaart maken.","woorden":["have","children","make","to","card","a","birthday","the","this","afternoon"],"antwoord":"The children have to make a birthday card this afternoon.","waarom":"Eerst wie of wat: *the children*. Dan *have to*. Dan het werkwoord: *make*. Dan de rest: *a birthday card*. Dan wanneer: *this afternoon*.","ookGoed":["This afternoon the children have to make a birthday card."]},
+          {"vertaling":"Zij moet in het weekend het gras maaien.","woorden":["the","cut","at","the","she","grass","weekend","must"],"antwoord":"She must cut the grass at the weekend.","waarom":"Eerst wie of wat: *she*. Dan *must*. Dan het werkwoord: *cut*. Dan de rest: *the grass*. Dan wanneer: *at the weekend*.","ookGoed":["At the weekend she must cut the grass."]},
+          {"vertaling":"Jij moet groente eten.","woorden":["vegetables","to","have","you","eat"],"antwoord":"You have to eat vegetables.","waarom":"Eerst wie of wat: *you*. Dan *have to*. Dan het werkwoord: *eat*. Dan de rest: *vegetables*."},
+          {"vertaling":"Jij moet voor een toets leren.","woorden":["for","must","a","test","study","you"],"antwoord":"You must study for a test.","waarom":"Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *study*. Dan de rest: *for a test*."},
+          {"vertaling":"Tom moet een nieuwe sport uitproberen.","woorden":["try","sport","to","a","new","Tom","has"],"antwoord":"Tom has to try a new sport.","waarom":"Eerst wie of wat: *Tom*. Dan *has to*. Dan het werkwoord: *try*. Dan de rest: *a new sport*."},
+          {"vertaling":"De jongen moet in de keuken helpen.","woorden":["in","kitchen","help","must","the","the","boy"],"antwoord":"The boy must help in the kitchen.","waarom":"Eerst wie of wat: *the boy*. Dan *must*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen the boy must help."]},
+          {"vertaling":"Ik moet morgen de trein nemen.","woorden":["to","tomorrow","take","the","I","have","train"],"antwoord":"I have to take the train tomorrow.","waarom":"Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *take*. Dan de rest: *the train*. Dan wanneer: *tomorrow*.","ookGoed":["Tomorrow I have to take the train."]},
+          {"vertaling":"Wij moeten volgende week onze vrienden uitnodigen.","woorden":["our","must","next","week","invite","friends","we"],"antwoord":"We must invite our friends next week.","waarom":"Eerst wie of wat: *we*. Dan *must*. Dan het werkwoord: *invite*. Dan de rest: *our friends*. Dan wanneer: *next week*.","ookGoed":["Next week we must invite our friends."]},
+          {"vertaling":"Tom en Lisa moeten de buren uitnodigen.","woorden":["Lisa","and","to","Tom","have","invite","neighbours","the"],"antwoord":"Tom and Lisa have to invite the neighbours.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *have to*. Dan het werkwoord: *invite*. Dan de rest: *the neighbours*.","ookGoed":["Lisa and Tom have to invite the neighbours."]},
+          {"vertaling":"Mijn broer moet zijn tanden poetsen.","woorden":["brush","his","teeth","must","brother","my"],"antwoord":"My brother must brush his teeth.","waarom":"Eerst wie of wat: *my brother*. Dan *must*. Dan het werkwoord: *brush*. Dan de rest: *his teeth*."}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ twee woorden", "fout": {"have":"Er mist nog een klein woord. Kijk ook nog eens over wie of wat het gaat.","has":"Er mist nog een klein woord. Kijk ook nog eens over wie of wat het gaat.","to":"Er mist nog een woord voor *to*.","anders":"Typ twee woorden: *have to* of *has to*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"I ___ go now.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet nu gaan.","waarom":4,"fout":{"has to":5}},
+          {"zin":"She ___ wear a uniform.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet een uniform dragen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"Tom ___ feed the rabbits.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Tom moet de konijnen eten geven.","waarom":38,"fout":{"have to":39}},
+          {"zin":"We ___ clean our room.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten onze kamer opruimen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"You ___ turn left.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet linksaf gaan.","waarom":35,"fout":{"has to":36}},
+          {"zin":"The students ___ be quiet.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De leerlingen moeten stil zijn.","waarom":"*The students*: dat zijn er meer. Dan gebruik je *have to*.","fout":{"has to":"Bij één gebruik je *has to*. *The students*: dat zijn er meer."}},
+          {"zin":"My mother ___ work tonight.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn moeder moet vanavond werken.","waarom":"*My mother*: dat is er één. Dan gebruik je *has to*.","fout":{"have to":"Bij meer dan één gebruik je *have to*. *My mother*: dat is er één."}},
+          {"zin":"They ___ take the bus.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten de bus nemen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"He ___ stay in bed.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet in bed blijven.","waarom":17,"fout":{"have to":18}},
+          {"zin":"The car ___ go to the garage.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"De auto moet naar de garage.","waarom":"*The car*: dat is er één. Dan gebruik je *has to*.","fout":{"have to":"Bij meer dan één gebruik je *have to*. *The car*: dat is er één."}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"have to","zin":"She ___ help her brother.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet haar broer helpen.","waarom":2,"fout":{"have to":3}},
+          {"foutWoord":"has to","zin":"We ___ be quick.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten snel zijn.","waarom":14,"fout":{"has to":15}},
+          {"foutWoord":"have to","zin":"My brother ___ make lunch.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn broer moet de lunch maken.","waarom":65,"fout":{"have to":66}},
+          {"foutWoord":"have to","zin":"He ___ sell the car tomorrow.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet morgen de auto verkopen.","waarom":17,"fout":{"have to":18}},
+          {"foutWoord":"have to","zin":"Noor ___ wash her hair.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Noor moet haar haar wassen.","waarom":82,"fout":{"have to":83}},
+          {"foutWoord":"has to","zin":"They ___ make tea.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten thee zetten.","waarom":9,"fout":{"has to":10}},
+          {"foutWoord":"have to","zin":"The boy ___ have a shower tonight.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"De jongen moet vanavond douchen.","waarom":86,"fout":{"have to":87}},
+          {"foutWoord":"have to","zin":"She ___ open the window.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet het raam opendoen.","waarom":2,"fout":{"have to":3}},
+          {"foutWoord":"has to","zin":"We ___ do our homework.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten ons huiswerk maken.","waarom":14,"fout":{"has to":15}},
+          {"foutWoord":"have to","zin":"My brother ___ study for a test tonight.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn broer moet vanavond voor een toets leren.","waarom":65,"fout":{"have to":66}}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"My sister ___ go to the dentist.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn zus moet naar de tandarts.","waarom":20,"fout":{"have to":21}},
+          {"zin":"I ___ find my passport.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet mijn paspoort vinden.","waarom":4,"fout":{"has to":5}},
+          {"zin":"My friends ___ go home at nine.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn vrienden moeten om negen uur naar huis.","waarom":41,"fout":{"has to":42}},
+          {"zin":"The bus ___ wait for the train.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"De bus moet op de trein wachten.","waarom":"*The bus*: dat is er één. Dan gebruik je *has to*.","fout":{"have to":"Bij meer dan één gebruik je *have to*. *The bus*: dat is er één."}},
+          {"zin":"He ___ help the neighbours next week.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet volgende week de buren helpen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"Amir ___ send a message.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Amir moet een bericht sturen.","waarom":88,"fout":{"have to":89}},
+          {"zin":"They ___ make a list.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten een lijstje maken.","waarom":9,"fout":{"has to":10}},
+          {"zin":"We ___ paint the fence on Saturday.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten zaterdag het hek verven.","waarom":14,"fout":{"has to":15}},
+          {"zin":"My uncle ___ clean the bathroom.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn oom moet de badkamer schoonmaken.","waarom":76,"fout":{"have to":77}},
+          {"zin":"You ___ talk to the teacher.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet met de docent praten.","waarom":35,"fout":{"has to":36}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.", "vragen": [
+          {"van":"We must walk.","vertaling":"Wij moeten lopen.","antwoord":"We have to walk.","waarom":84},
+          {"van":"He must phone his mother.","vertaling":"Hij moet zijn moeder bellen.","antwoord":"He has to phone his mother.","waarom":84},
+          {"van":"The students must read this.","vertaling":"De leerlingen moeten dit lezen.","antwoord":"The students have to read this.","waarom":84},
+          {"van":"Sam must do the washing-up.","vertaling":"Sam moet afwassen.","antwoord":"Sam has to do the washing-up.","waarom":84},
+          {"van":"He must study for a test.","vertaling":"Hij moet voor een toets leren.","antwoord":"He has to study for a test.","waarom":84},
+          {"van":"My friends must get up at seven tomorrow morning.","vertaling":"Mijn vrienden moeten morgenochtend om zeven uur opstaan.","antwoord":"My friends have to get up at seven tomorrow morning.","waarom":84,"ookGoed":["Tomorrow morning my friends have to get up at seven.","At seven tomorrow morning my friends have to get up.","My friends have to get up tomorrow morning at seven.","Tomorrow morning at seven my friends have to get up."]},
+          {"van":"You must help in the kitchen.","vertaling":"Jij moet in de keuken helpen.","antwoord":"You have to help in the kitchen.","waarom":84,"ookGoed":["In the kitchen you have to help."]},
+          {"van":"The boys must open the window.","vertaling":"De jongens moeten het raam opendoen.","antwoord":"The boys have to open the window.","waarom":84},
+          {"van":"I must cook dinner tonight.","vertaling":"Ik moet vanavond het avondeten klaarmaken.","antwoord":"I have to cook dinner tonight.","waarom":84,"ookGoed":["Tonight I have to cook dinner."]},
+          {"van":"We must try the soup.","vertaling":"Wij moeten de soep proeven.","antwoord":"We have to try the soup.","waarom":84}] },
+        { "soort": "zin-typen", "opdracht": "Maak een zin met *have to* of *has to*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"she / drink / water","antwoord":"She has to drink water.","ookGoed":["She must drink water."],"vertaling":"Zij moet water drinken.","waarom":2},
+          {"van":"Sam / borrow / a pen","antwoord":"Sam has to borrow a pen.","ookGoed":["Sam must borrow a pen."],"vertaling":"Sam moet een pen lenen.","waarom":80},
+          {"van":"you / walk / to school","antwoord":"You have to walk to school.","ookGoed":["You must walk to school."],"vertaling":"Jij moet naar school lopen.","waarom":35},
+          {"van":"my parents / help / in the kitchen","antwoord":"My parents have to help in the kitchen.","ookGoed":["My parents must help in the kitchen.","In the kitchen my parents have to help.","In the kitchen my parents must help."],"vertaling":"Mijn ouders moeten in de keuken helpen.","waarom":90},
+          {"van":"they / learn / new words","antwoord":"They have to learn new words.","ookGoed":["They must learn new words."],"vertaling":"Zij moeten nieuwe woorden leren.","waarom":9},
+          {"van":"he / fix / the roof","antwoord":"He has to fix the roof.","ookGoed":["He must fix the roof."],"vertaling":"Hij moet het dak repareren.","waarom":17},
+          {"van":"Amir / tidy / his room","antwoord":"Amir has to tidy his room.","ookGoed":["Amir must tidy his room."],"vertaling":"Amir moet zijn kamer opruimen.","waarom":88},
+          {"van":"we / send / a message","antwoord":"We have to send a message.","ookGoed":["We must send a message."],"vertaling":"Wij moeten een bericht sturen.","waarom":14},
+          {"van":"our neighbours / wash / the car","antwoord":"Our neighbours have to wash the car.","ookGoed":["Our neighbours must wash the car."],"vertaling":"Onze buren moeten de auto wassen.","waarom":54},
+          {"van":"I / wear / a helmet","antwoord":"I have to wear a helmet.","ookGoed":["I must wear a helmet."],"vertaling":"Ik moet een helm dragen.","waarom":4}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"Our neighbours ___ wait for the bus this afternoon.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Onze buren moeten vanmiddag op de bus wachten.","waarom":54,"fout":{"has to":55}},
+          {"zin":"She ___ send a postcard.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet een ansichtkaart sturen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"Emma ___ wear a helmet.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Emma moet een helm dragen.","waarom":11,"fout":{"have to":12}},
+          {"zin":"I ___ practise the piano tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet morgen op de piano oefenen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"He ___ help his mum.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet zijn moeder helpen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"The girls ___ return the books.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De meisjes moeten de boeken terugbrengen.","waarom":91,"fout":{"has to":92}},
+          {"zin":"They ___ make the bed this afternoon.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten vanmiddag het bed opmaken.","waarom":9,"fout":{"has to":10}},
+          {"zin":"Sam ___ open the window.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Sam moet het raam opendoen.","waarom":80,"fout":{"have to":81}},
+          {"zin":"We ___ pay the bill.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten de rekening betalen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"You ___ go to school.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet naar school gaan.","waarom":35,"fout":{"has to":36}}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"Noor ___ clean the kitchen next week.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Noor moet volgende week de keuken schoonmaken.","waarom":82,"fout":{"have to":83}},
+          {"zin":"Tom ___ order a pizza.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Tom moet een pizza bestellen.","waarom":38,"fout":{"have to":39}},
+          {"zin":"She ___ buy the tickets tonight.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet vanavond de kaartjes kopen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"The children ___ wash their hands.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De kinderen moeten hun handen wassen.","waarom":28,"fout":{"has to":29}},
+          {"zin":"I ___ wear a uniform.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet een uniform dragen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"Tom and Lisa ___ cook dinner tonight.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Tom en Lisa moeten vanavond het avondeten klaarmaken.","waarom":78,"fout":{"has to":79}},
+          {"zin":"He ___ take the bus.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet de bus nemen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"The girl ___ order a drink.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Het meisje moet iets te drinken bestellen.","waarom":93,"fout":{"have to":94}},
+          {"zin":"They ___ phone their grandma tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten morgen hun oma bellen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"My mum ___ get up at seven.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn moeder moet om zeven uur opstaan.","waarom":74,"fout":{"have to":75}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"has to","zin":"I ___ make a salad.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet een salade maken.","waarom":4,"fout":{"has to":5}},
+          {"foutWoord":"have to","zin":"My mum ___ buy the tickets.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn moeder moet de kaartjes kopen.","waarom":74,"fout":{"have to":75}},
+          {"foutWoord":"has to","zin":"You ___ get up at seven tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet morgen om zeven uur opstaan.","waarom":35,"fout":{"has to":36}},
+          {"foutWoord":"has to","zin":"The boys ___ phone a friend.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De jongens moeten een vriend bellen.","waarom":59,"fout":{"has to":60}},
+          {"foutWoord":"have to","zin":"He ___ eat an apple.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet een appel eten.","waarom":17,"fout":{"have to":18}},
+          {"foutWoord":"have to","zin":"My sister ___ water the plants this afternoon.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn zus moet vanmiddag de planten water geven.","waarom":20,"fout":{"have to":21}},
+          {"foutWoord":"has to","zin":"They ___ go to the market.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten naar de markt gaan.","waarom":9,"fout":{"has to":10}},
+          {"foutWoord":"has to","zin":"My friends ___ ask a question.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn vrienden moeten een vraag stellen.","waarom":41,"fout":{"has to":42}},
+          {"foutWoord":"have to","zin":"She ___ buy some milk tomorrow.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet morgen melk kopen.","waarom":2,"fout":{"have to":3}},
+          {"foutWoord":"have to","zin":"Lisa ___ cook dinner.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Lisa moet het avondeten klaarmaken.","waarom":43,"fout":{"have to":44}}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"We ___ fix the roof.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten het dak repareren.","waarom":14,"fout":{"has to":15}},
+          {"zin":"My parents ___ sell the car at the weekend.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn ouders moeten in het weekend de auto verkopen.","waarom":90,"fout":{"has to":95}},
+          {"zin":"You ___ borrow some money.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet geld lenen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"She ___ turn off the TV.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet de tv uitzetten.","waarom":2,"fout":{"have to":3}},
+          {"zin":"My sister ___ make a salad tomorrow.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn zus moet morgen een salade maken.","waarom":20,"fout":{"have to":21}},
+          {"zin":"I ___ practise my English.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet mijn Engels oefenen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"Lisa ___ phone a friend.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Lisa moet een vriend bellen.","waarom":43,"fout":{"have to":44}},
+          {"zin":"He ___ cut the grass on Saturday.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet zaterdag het gras maaien.","waarom":17,"fout":{"have to":18}},
+          {"zin":"My brothers ___ make a plan.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn broers moeten een plan maken.","waarom":96,"fout":{"has to":97}},
+          {"zin":"They ___ answer the question.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten de vraag beantwoorden.","waarom":9,"fout":{"has to":10}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.", "vragen": [
+          {"van":"The girls must wash the car next week.","vertaling":"De meisjes moeten volgende week de auto wassen.","antwoord":"The girls have to wash the car next week.","waarom":84,"ookGoed":["Next week the girls have to wash the car."]},
+          {"van":"They must help the neighbours.","vertaling":"Zij moeten de buren helpen.","antwoord":"They have to help the neighbours.","waarom":84},
+          {"van":"Our neighbours must ask a question.","vertaling":"Onze buren moeten een vraag stellen.","antwoord":"Our neighbours have to ask a question.","waarom":84},
+          {"van":"She must write a report this afternoon.","vertaling":"Zij moet vanmiddag een verslag schrijven.","antwoord":"She has to write a report this afternoon.","waarom":84,"ookGoed":["This afternoon she has to write a report."]},
+          {"van":"My uncle must feed the cat.","vertaling":"Mijn oom moet de kat voeren.","antwoord":"My uncle has to feed the cat.","waarom":84},
+          {"van":"He must wear a raincoat.","vertaling":"Hij moet een regenjas dragen.","antwoord":"He has to wear a raincoat.","waarom":84},
+          {"van":"The children must order a pizza next week.","vertaling":"De kinderen moeten volgende week een pizza bestellen.","antwoord":"The children have to order a pizza next week.","waarom":84,"ookGoed":["Next week the children have to order a pizza."]},
+          {"van":"You must drive to work.","vertaling":"Jij moet naar je werk rijden.","antwoord":"You have to drive to work.","waarom":84},
+          {"van":"Emma must learn to swim.","vertaling":"Emma moet leren zwemmen.","antwoord":"Emma has to learn to swim.","waarom":84},
+          {"van":"I must wash my hands this afternoon.","vertaling":"Ik moet vanmiddag mijn handen wassen.","antwoord":"I have to wash my hands this afternoon.","waarom":84,"ookGoed":["This afternoon I have to wash my hands."]}] },
+        { "soort": "zin-typen", "opdracht": "Maak een zin met *have to* of *has to*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"my friends / write / an email","antwoord":"My friends have to write an email.","ookGoed":["My friends must write an email."],"vertaling":"Mijn vrienden moeten een e-mail schrijven.","waarom":41},
+          {"van":"she / clean / the bathroom","antwoord":"She has to clean the bathroom.","ookGoed":["She must clean the bathroom."],"vertaling":"Zij moet de badkamer schoonmaken.","waarom":2},
+          {"van":"my mum / pack / her bag","antwoord":"My mum has to pack her bag.","ookGoed":["My mum must pack her bag."],"vertaling":"Mijn moeder moet haar tas inpakken.","waarom":74},
+          {"van":"you / fix / your bike","antwoord":"You have to fix your bike.","ookGoed":["You must fix your bike."],"vertaling":"Jij moet je fiets repareren.","waarom":35},
+          {"van":"my uncle / go / home early","antwoord":"My uncle has to go home early.","ookGoed":["My uncle must go home early."],"vertaling":"Mijn oom moet vroeg naar huis gaan.","waarom":76},
+          {"van":"they / make / a salad","antwoord":"They have to make a salad.","ookGoed":["They must make a salad."],"vertaling":"Zij moeten een salade maken.","waarom":9},
+          {"van":"my dad / write / a report","antwoord":"My dad has to write a report.","ookGoed":["My dad must write a report."],"vertaling":"Mijn vader moet een verslag schrijven.","waarom":33},
+          {"van":"he / get / up at seven","antwoord":"He has to get up at seven.","ookGoed":["He must get up at seven.","At seven he has to get up.","At seven he must get up."],"vertaling":"Hij moet om zeven uur opstaan.","waarom":17},
+          {"van":"my brother / help / the neighbours","antwoord":"My brother has to help the neighbours.","ookGoed":["My brother must help the neighbours."],"vertaling":"Mijn broer moet de buren helpen.","waarom":65},
+          {"van":"we / practise / our English","antwoord":"We have to practise our English.","ookGoed":["We must practise our English."],"vertaling":"Wij moeten ons Engels oefenen.","waarom":14}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"My dad ___ plant flowers in July.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn vader moet in juli bloemen planten.","waarom":33,"fout":{"have to":34}},
+          {"zin":"The boy ___ make a birthday card.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"De jongen moet een verjaardagskaart maken.","waarom":86,"fout":{"have to":87}},
+          {"zin":"We ___ go home early.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten vroeg naar huis gaan.","waarom":14,"fout":{"has to":15}},
+          {"zin":"You ___ feed the rabbits tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet morgen de konijnen voeren.","waarom":35,"fout":{"has to":36}},
+          {"zin":"She ___ paint the kitchen.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet de keuken verven.","waarom":2,"fout":{"have to":3}},
+          {"zin":"My friends ___ go to bed early.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn vrienden moeten vroeg naar bed gaan.","waarom":41,"fout":{"has to":42}},
+          {"zin":"I ___ sweep the floor this afternoon.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet vanmiddag de vloer vegen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"My aunt ___ make tea.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn tante moet thee zetten.","waarom":67,"fout":{"have to":68}},
+          {"zin":"He ___ tidy his room.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet zijn kamer opruimen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"Amir ___ go to the market next week.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Amir moet volgende week naar de markt gaan.","waarom":88,"fout":{"have to":89}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"has to","zin":"We ___ stay at home.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten thuis blijven.","waarom":14,"fout":{"has to":15}},
+          {"foutWoord":"have to","zin":"Emma ___ talk to the teacher tonight.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Emma moet vanavond met de docent praten.","waarom":11,"fout":{"have to":12}},
+          {"foutWoord":"has to","zin":"I ___ write a report.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet een verslag schrijven.","waarom":4,"fout":{"has to":5}},
+          {"foutWoord":"has to","zin":"My brothers ___ order a pizza.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn broers moeten een pizza bestellen.","waarom":96,"fout":{"has to":97}},
+          {"foutWoord":"has to","zin":"You ___ walk to school tomorrow morning.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet morgenochtend naar school lopen.","waarom":35,"fout":{"has to":36}},
+          {"foutWoord":"have to","zin":"The girl ___ make soup.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Het meisje moet soep maken.","waarom":93,"fout":{"have to":94}},
+          {"foutWoord":"have to","zin":"He ___ take the train.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet de trein nemen.","waarom":17,"fout":{"have to":18}},
+          {"foutWoord":"have to","zin":"Amir ___ clean his bike next week.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Amir moet volgende week zijn fiets schoonmaken.","waarom":88,"fout":{"have to":89}},
+          {"foutWoord":"has to","zin":"They ___ write a letter.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten een brief schrijven.","waarom":9,"fout":{"has to":10}},
+          {"foutWoord":"have to","zin":"Sam ___ phone his grandma.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Sam moet zijn oma bellen.","waarom":80,"fout":{"have to":81}}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"They ___ cycle to school.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten naar school fietsen.","waarom":9,"fout":{"has to":10}},
+          {"zin":"My brother ___ eat an apple.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn broer moet een appel eten.","waarom":65,"fout":{"have to":66}},
+          {"zin":"My uncle ___ open the present.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn oom moet het cadeau openmaken.","waarom":76,"fout":{"have to":77}},
+          {"zin":"We ___ stay at home on Saturday.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten zaterdag thuis blijven.","waarom":14,"fout":{"has to":15}},
+          {"zin":"You ___ answer the phone.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet de telefoon opnemen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"Our neighbours ___ take the train tomorrow morning.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Onze buren moeten morgenochtend de trein nemen.","waarom":54,"fout":{"has to":55}},
+          {"zin":"She ___ travel by train.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet met de trein reizen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"Emma ___ do the washing-up.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Emma moet afwassen.","waarom":11,"fout":{"have to":12}},
+          {"zin":"I ___ walk to school tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet morgen naar school lopen.","waarom":4,"fout":{"has to":5}},
+          {"zin":"He ___ drive to work.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet naar zijn werk rijden.","waarom":17,"fout":{"have to":18}}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"The girls ___ water the plants.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De meisjes moeten de planten water geven.","waarom":91,"fout":{"has to":92}},
+          {"zin":"They ___ wait for a friend tonight.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten vanavond op een vriend wachten.","waarom":9,"fout":{"has to":10}},
+          {"zin":"Sam ___ plant a tree.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Sam moet een boom planten.","waarom":80,"fout":{"have to":81}},
+          {"zin":"Noor ___ get up early tomorrow.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Noor moet morgen vroeg opstaan.","waarom":82,"fout":{"have to":83}},
+          {"zin":"We ___ tidy our desk.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten ons bureau opruimen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"You ___ clean the windows.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet de ramen lappen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"Tom ___ clean his bike.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Tom moet zijn fiets schoonmaken.","waarom":38,"fout":{"have to":39}},
+          {"zin":"She ___ go to the library on Saturday.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet zaterdag naar de bibliotheek gaan.","waarom":2,"fout":{"have to":3}},
+          {"zin":"The children ___ try a new sport.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De kinderen moeten een nieuwe sport uitproberen.","waarom":28,"fout":{"has to":29}},
+          {"zin":"I ___ walk the dog.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet de hond uitlaten.","waarom":4,"fout":{"has to":5}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.", "vragen": [
+          {"van":"My brothers must make a birthday card.","vertaling":"Mijn broers moeten een verjaardagskaart maken.","antwoord":"My brothers have to make a birthday card.","waarom":84},
+          {"van":"We must make a plan.","vertaling":"Wij moeten een plan maken.","antwoord":"We have to make a plan.","waarom":84},
+          {"van":"Noor must study English tomorrow morning.","vertaling":"Noor moet morgenochtend Engels leren.","antwoord":"Noor has to study English tomorrow morning.","waarom":84,"ookGoed":["Tomorrow morning Noor has to study English."]},
+          {"van":"They must go to bed early.","vertaling":"Zij moeten vroeg naar bed gaan.","antwoord":"They have to go to bed early.","waarom":84},
+          {"van":"She must wear glasses.","vertaling":"Zij moet een bril dragen.","antwoord":"She has to wear glasses.","waarom":84},
+          {"van":"My parents must make soup next week.","vertaling":"Mijn ouders moeten volgende week soep maken.","antwoord":"My parents have to make soup next week.","waarom":84,"ookGoed":["Next week my parents have to make soup."]},
+          {"van":"He must eat vegetables.","vertaling":"Hij moet groente eten.","antwoord":"He has to eat vegetables.","waarom":84},
+          {"van":"The boy must buy new shoes.","vertaling":"De jongen moet nieuwe schoenen kopen.","antwoord":"The boy has to buy new shoes.","waarom":84},
+          {"van":"You must clean your shoes at the weekend.","vertaling":"Jij moet in het weekend je schoenen poetsen.","antwoord":"You have to clean your shoes at the weekend.","waarom":84,"ookGoed":["At the weekend you have to clean your shoes."]},
+          {"van":"I must paint the kitchen.","vertaling":"Ik moet de keuken verven.","antwoord":"I have to paint the kitchen.","waarom":84}] },
+        { "soort": "zin-typen", "opdracht": "Maak een zin met *have to* of *has to*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"Tom / make / the bed","antwoord":"Tom has to make the bed.","ookGoed":["Tom must make the bed."],"vertaling":"Tom moet het bed opmaken.","waarom":38},
+          {"van":"I / make / a plan","antwoord":"I have to make a plan.","ookGoed":["I must make a plan."],"vertaling":"Ik moet een plan maken.","waarom":4},
+          {"van":"Noor / wear / a uniform","antwoord":"Noor has to wear a uniform.","ookGoed":["Noor must wear a uniform."],"vertaling":"Noor moet een uniform dragen.","waarom":82},
+          {"van":"she / open / the present","antwoord":"She has to open the present.","ookGoed":["She must open the present."],"vertaling":"Zij moet het cadeau openmaken.","waarom":2},
+          {"van":"the boys / make / a birthday card","antwoord":"The boys have to make a birthday card.","ookGoed":["The boys must make a birthday card."],"vertaling":"De jongens moeten een verjaardagskaart maken.","waarom":59},
+          {"van":"you / send / a postcard","antwoord":"You have to send a postcard.","ookGoed":["You must send a postcard."],"vertaling":"Jij moet een ansichtkaart sturen.","waarom":35},
+          {"van":"my sister / return / the books","antwoord":"My sister has to return the books.","ookGoed":["My sister must return the books."],"vertaling":"Mijn zus moet de boeken terugbrengen.","waarom":20},
+          {"van":"they / go / to school","antwoord":"They have to go to school.","ookGoed":["They must go to school."],"vertaling":"Zij moeten naar school gaan.","waarom":9},
+          {"van":"the girl / do / the shopping","antwoord":"The girl has to do the shopping.","ookGoed":["The girl must do the shopping."],"vertaling":"Het meisje moet boodschappen doen.","waarom":93},
+          {"van":"he / phone / his grandma","antwoord":"He has to phone his grandma.","ookGoed":["He must phone his grandma."],"vertaling":"Hij moet zijn oma bellen.","waarom":17}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"Tom and Lisa ___ do their homework tonight.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Tom en Lisa moeten vanavond hun huiswerk maken.","waarom":78,"fout":{"has to":79}},
+          {"zin":"He ___ bake a cake.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet een taart bakken.","waarom":17,"fout":{"have to":18}},
+          {"zin":"The girl ___ wash her hair.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Het meisje moet haar haar wassen.","waarom":93,"fout":{"have to":94}},
+          {"zin":"They ___ try the soup tonight.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten vanavond de soep proeven.","waarom":9,"fout":{"has to":10}},
+          {"zin":"My mum ___ make soup.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn moeder moet soep maken.","waarom":74,"fout":{"have to":75}},
+          {"zin":"She ___ cycle to work tomorrow.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet morgen naar haar werk fietsen.","waarom":2,"fout":{"have to":3}},
+          {"zin":"You ___ wear a raincoat.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet een regenjas dragen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"My sister ___ write a letter.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn zus moet een brief schrijven.","waarom":20,"fout":{"have to":21}},
+          {"zin":"I ___ make breakfast.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet het ontbijt klaarmaken.","waarom":4,"fout":{"has to":5}},
+          {"zin":"Lisa ___ save some money next week.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Lisa moet volgende week geld sparen.","waarom":43,"fout":{"have to":44}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"have to","zin":"She ___ feed the cat this afternoon.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet vanmiddag de kat voeren.","waarom":2,"fout":{"have to":3}},
+          {"foutWoord":"has to","zin":"We ___ pack our bag.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten onze tas inpakken.","waarom":14,"fout":{"has to":15}},
+          {"foutWoord":"have to","zin":"My aunt ___ go to bed early.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn tante moet vroeg naar bed gaan.","waarom":67,"fout":{"have to":68}},
+          {"foutWoord":"has to","zin":"I ___ do the washing-up tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet morgen afwassen.","waarom":4,"fout":{"has to":5}},
+          {"foutWoord":"has to","zin":"My parents ___ eat vegetables.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn ouders moeten groente eten.","waarom":90,"fout":{"has to":95}},
+          {"foutWoord":"has to","zin":"You ___ make the bed.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet het bed opmaken.","waarom":35,"fout":{"has to":36}},
+          {"foutWoord":"have to","zin":"My dad ___ borrow some money this afternoon.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn vader moet vanmiddag geld lenen.","waarom":33,"fout":{"have to":34}},
+          {"foutWoord":"have to","zin":"He ___ wait for the bus.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet op de bus wachten.","waarom":17,"fout":{"have to":18}},
+          {"foutWoord":"has to","zin":"The children ___ open the present.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"De kinderen moeten het cadeau openmaken.","waarom":28,"fout":{"has to":29}},
+          {"foutWoord":"has to","zin":"They ___ buy a present tomorrow morning.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten morgenochtend een cadeau kopen.","waarom":9,"fout":{"has to":10}}] },
+        { "soort": "typen", "opdracht": "Typ *have to* of *has to*.", "vragen": [
+          {"zin":"He ___ brush his teeth.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Hij moet zijn tanden poetsen.","waarom":17,"fout":{"have to":18}},
+          {"zin":"My brothers ___ buy new shoes.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn broers moeten nieuwe schoenen kopen.","waarom":96,"fout":{"has to":97}},
+          {"zin":"They ___ learn new words tonight.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Zij moeten vanavond nieuwe woorden leren.","waarom":9,"fout":{"has to":10}},
+          {"zin":"My dad ___ close the door.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Mijn vader moet de deur dichtdoen.","waarom":33,"fout":{"have to":34}},
+          {"zin":"The boy ___ help in the kitchen tonight.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"De jongen moet vanavond in de keuken helpen.","waarom":86,"fout":{"have to":87}},
+          {"zin":"We ___ buy a new phone.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Wij moeten een nieuwe telefoon kopen.","waarom":14,"fout":{"has to":15}},
+          {"zin":"You ___ borrow a pen.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Jij moet een pen lenen.","waarom":35,"fout":{"has to":36}},
+          {"zin":"She ___ fix her bike.","antwoord":"has to","ookGoed":{"must":85},"vertaling":"Zij moet haar fiets repareren.","waarom":2,"fout":{"have to":3}},
+          {"zin":"My friends ___ sell their bike tomorrow.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Mijn vrienden moeten morgen hun fiets verkopen.","waarom":41,"fout":{"has to":42}},
+          {"zin":"I ___ visit my grandparents.","antwoord":"have to","ookGoed":{"must":85},"vertaling":"Ik moet bij mijn opa en oma langsgaan.","waarom":4,"fout":{"has to":5}}] }
+      ] }
+  ],
+  "teksten": [
+    "*mustn't* betekent: niet mogen. Past dat hier?",
+    "*must* betekent: moeten. Past dat hier?",
+    "Bij *she* hoort *has to*, net als bij *he* en *it*.",
+    "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+    "Bij *I* hoort *have to*, net als bij *you*, *we* en *they*.",
+    "*has to* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *go*.",
+    "Achter *must* komt er nooit een s achter het werkwoord.",
+    "Achter *must* komt geen *to*.",
+    "Bij *they* hoort *have to*, net als bij *I*, *you* en *we*.",
+    "*has to* hoort bij *he*, *she* en *it*. Hier staat *they*.",
+    "*Emma*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *Emma*: dat is er één.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *study*.",
+    "Bij *we* hoort *have to*, net als bij *I*, *you* en *they*.",
+    "*has to* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *feed*.",
+    "Bij *he* hoort *has to*, net als bij *she* en *it*.",
+    "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *make*.",
+    "*My sister*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *My sister*: dat is er één.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *wash*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *get*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *do*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *take*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *tidy*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *turn*.",
+    "*The children*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *The children*: dat zijn er meer.",
+    "Dat mag daar niet. Dan gebruik je *mustn't*.",
+    "Dat mag niet bij een toets. Dan gebruik je *mustn't*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *buy*.",
+    "*My dad*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *My dad*: dat is er één.",
+    "Bij *you* hoort *have to*, net als bij *I*, *we* en *they*.",
+    "*has to* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *open*.",
+    "*Tom*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *Tom*: dat is er één.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *ask*.",
+    "*My friends*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *My friends*: dat zijn er meer.",
+    "*Lisa*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *Lisa*: dat is er één.",
+    "Dat mag niet in de dierentuin. Dan gebruik je *mustn't*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *practise*.",
+    "De baby slaapt. Het mag dus niet: *mustn't*.",
+    "Rood licht: het mag niet. Dan gebruik je *mustn't*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *fix*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *write*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *wait*.",
+    "Dat is nodig als je ziek bent. Dan gebruik je *must*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *cook*.",
+    "*Our neighbours*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *Our neighbours*: dat zijn er meer.",
+    "Dat is nodig voor de toets. Dan gebruik je *must*.",
+    "Ze zijn vies. Wassen moet: *must*.",
+    "Dat is veilig, dus het moet. Dan gebruik je *must*.",
+    "*The boys*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *The boys*: dat zijn er meer.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *clean*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *help*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *sweep*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *send*.",
+    "*My brother*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *My brother*: dat is er één.",
+    "*My aunt*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *My aunt*: dat is er één.",
+    "Rood licht: stoppen moet. Dan gebruik je *must*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *pack*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *wear*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *borrow*.",
+    "Achter *must* komt het hele werkwoord, zonder *to*: *sell*.",
+    "*My mum*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *My mum*: dat is er één.",
+    "*My uncle*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *My uncle*: dat is er één.",
+    "*Tom and Lisa*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *Tom and Lisa*: dat zijn er meer.",
+    "*Sam*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *Sam*: dat is er één.",
+    "*Noor*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *Noor*: dat is er één.",
+    "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één.",
+    "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*.",
+    "*The boy*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *The boy*: dat is er één.",
+    "*Amir*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *Amir*: dat is er één.",
+    "*My parents*: dat zijn er meer. Dan gebruik je *have to*.",
+    "*The girls*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *The girls*: dat zijn er meer.",
+    "*The girl*: dat is er één. Dan gebruik je *has to*.",
+    "Bij meer dan één gebruik je *have to*. *The girl*: dat is er één.",
+    "Bij één gebruik je *has to*. *My parents*: dat zijn er meer.",
+    "*My brothers*: dat zijn er meer. Dan gebruik je *have to*.",
+    "Bij één gebruik je *has to*. *My brothers*: dat zijn er meer."
   ]
 }

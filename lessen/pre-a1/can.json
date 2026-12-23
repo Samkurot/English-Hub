@@ -2,635 +2,784 @@
   "id": "can",
   "niveau": "pre-a1",
   "titel": "Modal verbs: can, can't",
-  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand kan of mag, met *can* en *can't*.",
   "uitleg": [
-    {
-      "kop": "*can*: kunnen",
+    { "kop": "*can*: kunnen",
       "tekst": [
-        "Met *can* zeg je dat iets lukt.",
-        "Na *can* komt nog een werkwoord."
-      ],
+        "Met ~can~ zeg je dat iets lukt.",
+        "Na ~can~ komt nog een werkwoord."],
       "voorbeelden": [
-        { "en": "I *can* swim.", "nl": "Ik kan zwemmen." }
-      ]
-    },
-    {
-      "kop": "*can* verandert nooit",
+        {"en":"I ~can~ ^swim^.","nl":"Ik kan zwemmen."}] },
+    { "kop": "*can* verandert nooit",
       "tekst": [
-        "Bij iedereen is het *can*. Er komt nooit een s achter.",
-        "Het tweede werkwoord verandert ook niet."
-      ],
+        "Bij iedereen is het ~can~. Er komt nooit een s achter.",
+        "Het tweede werkwoord verandert ook niet."],
+      "bouwplan": [
+        {"teken":"+","plan":"wie + ~can~ + ^hele werkwoord^","en":"He ~can~ ^dance^."}],
       "voorbeelden": [
-        { "en": "She *can* swim.", "nl": "Zij kan zwemmen." },
-        { "en": "My brothers *can* cook.", "nl": "Mijn broers kunnen koken." }
-      ]
-    },
-    {
-      "kop": "*can't*: kan niet",
+        {"en":"She ~can~ ^swim^.","nl":"Zij kan zwemmen."},
+        {"en":"My brothers ~can~ ^cook^.","nl":"Mijn broers kunnen koken."}] },
+    { "kop": "*can't*: kan niet",
       "tekst": [
-        "*can't* is kort voor *cannot*."
-      ],
+        "~can't~ is kort voor ~cannot~."],
+      "bouwplan": [
+        {"teken":"-","plan":"wie + ~can't~ + ^hele werkwoord^","en":"He ~can't~ ^dance^."}],
       "voorbeelden": [
-        { "en": "I *can't* find my bag.", "nl": "Ik kan mijn tas niet vinden." }
-      ]
-    },
-    {
-      "kop": "*can* is ook: mogen",
+        {"en":"I ~can't~ ^find^ my bag.","nl":"Ik kan mijn tas niet vinden."}] },
+    { "kop": "*can* is ook: mogen",
       "tekst": [
-        "Met *can* vraag je ook of iets mag. Zet *can* dan vooraan."
-      ],
+        "Met ~can~ vraag je ook of iets mag. Zet ~can~ dan vooraan."],
+      "bouwplan": [
+        {"teken":"?","plan":"~Can~ + wie + ^hele werkwoord^","en":"~Can~ he ^dance^?"}],
       "voorbeelden": [
-        { "en": "*Can* I open the window?", "nl": "Mag ik het raam openen?" },
-        { "en": "You *can't* sit here.", "nl": "Jij mag hier niet zitten." }
-      ]
-    }
+        {"en":"~Can~ I ^open^ the window?","nl":"Mag ik het raam openen?"},
+        {"en":"You ~can't~ ^sit^ here.","nl":"Jij mag hier niet zitten."}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Lees de hele tekst. Welk woord past?",
-      "vragen": [
-        {
-          "zin": "Birds ___ fly.",
-          "opties": ["can", "can't"],
-          "antwoord": "can",
-          "vertaling": "Vogels kunnen vliegen.",
-          "waarom": "Vogels hebben vleugels. Het lukt dus: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "Fish ___ walk.",
-          "opties": ["can", "can't"],
-          "antwoord": "can't",
-          "vertaling": "Vissen kunnen niet lopen.",
-          "waarom": "Vissen hebben geen benen. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "I am ill. I ___ come to the party.",
-          "opties": ["can", "can't"],
-          "antwoord": "can't",
-          "vertaling": "Ik ben ziek. Ik kan niet naar het feest komen.",
-          "waarom": "Ik ben ziek. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "Noor is strong. She ___ carry the box.",
-          "opties": ["can", "can't"],
-          "antwoord": "can",
-          "vertaling": "Noor is sterk. Zij kan de doos dragen.",
-          "waarom": "Noor is sterk. Het lukt dus: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The baby is two months old. He ___ talk.",
-          "opties": ["can", "can't"],
-          "antwoord": "can't",
-          "vertaling": "De baby is twee maanden oud. Hij kan niet praten.",
-          "waarom": "De baby is nog te klein. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["She can swims very fast.", "She can to swim very fast.", "She can swim very fast."],
-          "antwoord": "She can swim very fast.",
-          "vertaling": "Zij kan heel snel zwemmen.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *swim*.",
-          "fout": {
-            "She can swims very fast.": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *swims*.",
-            "She can to swim very fast.": "Na *can* komt nooit *to*."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["You can close the window?", "Can you close the window?", "Do you can close the window?"],
-          "antwoord": "Can you close the window?",
-          "vertaling": "Kun jij het raam dichtdoen?",
-          "waarom": "In een vraag staat *can* vooraan.",
-          "fout": {
-            "You can close the window?": "Zo begint een gewone zin. Dit moet een vraag zijn.",
-            "Do you can close the window?": "Bij *can* heb je geen *do* nodig."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["I can't find my phone.", "I don't can find my phone.", "I not can find my phone."],
-          "antwoord": "I can't find my phone.",
-          "vertaling": "Ik kan mijn telefoon niet vinden.",
-          "waarom": "Bij *can* plak je *not* eraan vast: *can't*.",
-          "fout": {
-            "I don't can find my phone.": "Bij *can* heb je geen *don't* nodig.",
-            "I not can find my phone.": "*not* komt achter *can*, niet ervoor."
-          }
-        },
-        {
-          "zin": "Tim can ___ the guitar.",
-          "opties": ["plays", "play", "playing"],
-          "antwoord": "play",
-          "vertaling": "Tim kan gitaar spelen.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *play*.",
-          "fout": {
-            "plays": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *plays*.",
-            "playing": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *playing*."
-          }
-        },
-        {
-          "zin": "Max is five. He ___ drive a car.",
-          "opties": ["can", "can't"],
-          "antwoord": "can't",
-          "vertaling": "Max is vijf. Hij kan geen auto rijden.",
-          "waarom": "Als je vijf bent, lukt autorijden niet. Dan gebruik je *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "It is dark. I ___ see you.",
-          "opties": ["can", "can't"],
-          "antwoord": "can't",
-          "vertaling": "Het is donker. Ik kan jou niet zien.",
-          "waarom": "Het is donker. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "My mother can ___ Spanish.",
-          "opties": ["speak", "speaks", "speaking"],
-          "antwoord": "speak",
-          "vertaling": "Mijn moeder kan Spaans spreken.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *speak*.",
-          "fout": {
-            "speaks": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *speaks*.",
-            "speaking": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *speaking*."
-          }
-        },
-        {
-          "zin": "Can I ___ a cookie, please?",
-          "opties": ["has", "having", "have"],
-          "antwoord": "have",
-          "vertaling": "Mag ik een koekje, alsjeblieft?",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *have*.",
-          "fout": {
-            "has": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *has*.",
-            "having": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *having*."
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "My sister can ___ the drums.",
-          "foutWoord": "plays",
-          "antwoord": "play",
-          "vertaling": "Mijn zus kan drummen.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *play*.",
-          "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "He ___ ride a bike.",
-          "foutWoord": "cans",
-          "antwoord": "can",
-          "vertaling": "Hij kan fietsen.",
-          "waarom": "*can* verandert nooit. Er komt geen *s* achter.",
-          "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "They can't ___ tonight.",
-          "foutWoord": "coming",
-          "antwoord": "come",
-          "vertaling": "Zij kunnen vanavond niet komen.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *come*.",
-          "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan."
-        },
-        {
-          "zin": "The door is open. You ___ come in.",
-          "opties": ["can", "can't"],
-          "antwoord": "can",
-          "vertaling": "De deur is open. Jij kunt binnenkomen.",
-          "waarom": "De deur is open. Het mag dus: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "It is raining. We ___ play tennis.",
-          "opties": ["can", "can't"],
-          "antwoord": "can't",
-          "vertaling": "Het regent. Wij kunnen niet tennissen.",
-          "waarom": "Het regent. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "He can ___ very fast.",
-          "opties": ["run", "runs", "running"],
-          "antwoord": "run",
-          "vertaling": "Hij kan heel hard rennen.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *run*.",
-          "fout": {
-            "runs": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *runs*.",
-            "running": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *running*."
-          }
-        },
-        {
-          "zin": "My father can ___ very well.",
-          "opties": ["cooks", "cook", "cooking"],
-          "antwoord": "cook",
-          "vertaling": "Mijn vader kan heel goed koken.",
-          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *cook*.",
-          "fout": {
-            "cooks": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cooks*.",
-            "cooking": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cooking*."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een gewone zin.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["can", "can't"],
-          "tekst": "Je begint met *can* of *can't*. Zo begint een vraag. Begin met wie of wat."
-        },
-        "anders": "Begin met wie of wat. Dan komt *can* of *can't*. Dan het werkwoord. Dan de rest."
-      },
-      "vragen": [
-        {
-          "vertaling": "Ik kan paardrijden.",
-          "woorden": ["can", "ride", "horse", "a", "I"],
-          "antwoord": "I can ride a horse.",
-          "waarom": "Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *ride*. Dan de rest: *a horse*."
-        },
-        {
-          "vertaling": "Zij kan vandaag niet komen.",
-          "woorden": ["can't", "come", "today", "she"],
-          "antwoord": "She can't come today.",
-          "ookGoed": ["Today she can't come."],
-          "waarom": "Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *come*. Dan de rest: *today*."
-        },
-        {
-          "vertaling": "Wij kunnen naar school lopen.",
-          "woorden": ["can", "school", "to", "walk", "we"],
-          "antwoord": "We can walk to school.",
-          "waarom": "Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *walk*. Dan de rest: *to school*."
-        },
-        {
-          "vertaling": "Hij kan heel goed koken.",
-          "woorden": ["well", "very", "can", "he", "cook"],
-          "antwoord": "He can cook very well.",
-          "waarom": "Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *cook*. Dan de rest: *very well*."
-        },
-        {
-          "vertaling": "Hij kan drie talen spreken.",
-          "woorden": ["three", "can", "he", "languages", "speak"],
-          "antwoord": "He can speak three languages.",
-          "waarom": "Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *speak*. Dan de rest: *three languages*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Hij kan heel goed zwemmen.",
-          "woorden": ["swims", "well", "he", "swim", "very", "can"],
-          "over": "swims",
-          "antwoord": "He can swim very well.",
-          "waarom": "Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *swim*. Dan de rest: *very well*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Ik kan het raam niet opendoen.",
-          "woorden": ["open", "window", "I", "the", "not", "can't"],
-          "over": "not",
-          "antwoord": "I can't open the window.",
-          "waarom": "Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *open*. Dan de rest: *the window*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Zij kunnen vanavond blijven.",
-          "woorden": ["to", "can", "stay", "tonight", "they"],
-          "over": "to",
-          "antwoord": "They can stay tonight.",
-          "ookGoed": ["Tonight they can stay."],
-          "waarom": "Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *stay*. Dan de rest: *tonight*."
-        },
-        {
-          "vertaling": "Jij mag niet eten in de klas.",
-          "woorden": ["eat", "class", "can't", "in", "you"],
-          "antwoord": "You can't eat in class.",
-          "waarom": "Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *eat*. Dan de rest: *in class*."
-        },
-        {
-          "vertaling": "Je kunt hier zitten.",
-          "woorden": ["sit", "you", "here", "can"],
-          "antwoord": "You can sit here.",
-          "waarom": "Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *sit*. Dan de rest: *here*."
-        },
-        {
-          "vertaling": "Mijn zus kan dit boek lezen.",
-          "woorden": ["this", "sister", "can", "book", "read", "my"],
-          "antwoord": "My sister can read this book.",
-          "waarom": "Eerst wie of wat: *my sister*. Dan *can*. Dan het werkwoord: *read*. Dan de rest: *this book*."
-        },
-        {
-          "vertaling": "Ik kan mijn schoenen niet vinden.",
-          "woorden": ["can't", "find", "my", "shoes", "I"],
-          "antwoord": "I can't find my shoes.",
-          "waarom": "Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *find*. Dan de rest: *my shoes*."
-        },
-        {
-          "vertaling": "Zij kunnen piano spelen.",
-          "woorden": ["the", "they", "play", "can", "piano"],
-          "antwoord": "They can play the piano.",
-          "waarom": "Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *the piano*."
-        },
-        {
-          "opdracht": "Zeg dat het niet kan of niet mag.",
-          "van": "I can drive a car.",
-          "vertaling": "Ik kan geen auto rijden.",
-          "woorden": ["a", "drive", "I", "car", "can't"],
-          "antwoord": "I can't drive a car.",
-          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "opdracht": "Zeg dat het niet kan of niet mag.",
-          "van": "She can speak German.",
-          "vertaling": "Zij kan geen Duits spreken.",
-          "woorden": ["speak", "can't", "she", "German"],
-          "antwoord": "She can't speak German.",
-          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "opdracht": "Zeg dat het niet kan of niet mag.",
-          "van": "We can play outside.",
-          "vertaling": "Wij kunnen niet buiten spelen.",
-          "woorden": ["outside", "we", "can't", "play"],
-          "antwoord": "We can't play outside.",
-          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "vertaling": "Wij kunnen de zee niet zien.",
-          "woorden": ["the", "sea", "can't", "we", "see"],
-          "antwoord": "We can't see the sea.",
-          "waarom": "Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *see*. Dan de rest: *the sea*."
-        },
-        {
-          "vertaling": "Honden kunnen niet in bomen klimmen.",
-          "woorden": ["climb", "trees", "can't", "dogs"],
-          "antwoord": "Dogs can't climb trees.",
-          "waarom": "Eerst wie of wat: *dogs*. Dan *can't*. Dan het werkwoord: *climb*. Dan de rest: *trees*."
-        },
-        {
-          "vertaling": "Wij kunnen vanavond buiten eten.",
-          "woorden": ["can", "outside", "we", "tonight", "eat"],
-          "antwoord": "We can eat outside tonight.",
-          "ookGoed": ["Tonight we can eat outside."],
-          "waarom": "Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *eat*. Dan de rest: *outside*. Dan wanneer: *tonight*."
-        },
-        {
-          "vertaling": "Katten kunnen heel hoog springen.",
-          "woorden": ["can", "very", "high", "jump", "cats"],
-          "antwoord": "Cats can jump very high.",
-          "waarom": "Eerst wie of wat: *cats*. Dan *can*. Dan het werkwoord: *jump*. Dan de rest: *very high*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ het goede woord",
-      "opdracht": "Lees de hele tekst. Typ *can* of *can't*.",
-      "fout": {
-        "cans": "Er komt nooit een s achter *can*.",
-        "anders": "Typ *can* of *can't*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "My leg is broken. I ___ walk.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "Mijn been is gebroken. Ik kan niet lopen.",
-          "waarom": "Mijn been is gebroken. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "___ you help me with my homework?",
-          "antwoord": "can",
-          "vertaling": "Kun jij mij helpen met mijn huiswerk?",
-          "waarom": "Je vraagt of het lukt: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "Penguins are birds, but they ___ fly.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "Pinguïns zijn vogels, maar zij kunnen niet vliegen.",
-          "waarom": "Er staat *but*: maar. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "It is very dark. I ___ read the sign.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "Het is heel donker. Ik kan het bord niet lezen.",
-          "waarom": "Het lukt niet, want het is donker. Dan gebruik je *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "She is a singer. She ___ sing very well.",
-          "antwoord": "can",
-          "vertaling": "Zij is zangeres. Zij kan heel goed zingen.",
-          "waarom": "Zij is zangeres. Het lukt dus: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "can't",
-          "zin": "Noor is a cook. She ___ make great food.",
-          "antwoord": "can",
-          "vertaling": "Noor is kok. Zij kan heerlijk eten maken.",
-          "waarom": "Zij is kok, dus het lukt. Dan gebruik je *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "can",
-          "zin": "The game is too expensive. I ___ buy it.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "Het spel is te duur. Ik kan het niet kopen.",
-          "waarom": "Het lukt niet, want het is te duur. Dan gebruik je *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "cans",
-          "zin": "Ben is strong. He ___ lift the table.",
-          "antwoord": "can",
-          "vertaling": "Ben is sterk. Hij kan de tafel optillen.",
-          "waarom": "*can* verandert nooit. Er komt geen *s* achter.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "___ I go to the toilet, please?",
-          "antwoord": "can",
-          "vertaling": "Mag ik naar het toilet, alsjeblieft?",
-          "waarom": "Je vraagt of het mag: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "Lisa is in a band. She ___ play the guitar.",
-          "antwoord": "can",
-          "vertaling": "Lisa zit in een band. Zij kan gitaar spelen.",
-          "waarom": "Zij zit in een band, dus het lukt. Dan gebruik je *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The shop is closed. We ___ buy bread.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "De winkel is dicht. Wij kunnen geen brood kopen.",
-          "waarom": "De winkel is dicht. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The music is too loud. I ___ hear you.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "De muziek is te hard. Ik kan jou niet horen.",
-          "waarom": "De muziek is te hard. Het lukt dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "My dog is smart. He ___ open the door.",
-          "antwoord": "can",
-          "vertaling": "Mijn hond is slim. Hij kan de deur opendoen.",
-          "waarom": "De hond is slim. Het lukt dus: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.",
-          "van": "He can cook.",
-          "vertaling": "Hij kan niet koken.",
-          "antwoord": "He can't cook.",
-          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.",
-          "van": "You can swim here.",
-          "vertaling": "Je mag hier niet zwemmen.",
-          "antwoord": "You can't swim here.",
-          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.",
-          "van": "I can read this.",
-          "vertaling": "Ik kan dit niet lezen.",
-          "antwoord": "I can't read this.",
-          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
-        },
-        {
-          "zin": "___ I open the window, please?",
-          "antwoord": "can",
-          "vertaling": "Mag ik het raam opendoen, alstublieft?",
-          "waarom": "Je vraagt of iets mag. Dan gebruik je *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "Cats are smart. They ___ see in the dark.",
-          "antwoord": "can",
-          "vertaling": "Katten zijn slim. Zij kunnen in het donker zien.",
-          "waarom": "Katten hebben heel goede ogen. Het lukt dus: *can*.",
-          "fout": {
-            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The sign says no parking. You ___ park here.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "Op het bord staat: niet parkeren. Jij mag hier niet parkeren.",
-          "waarom": "Het bord zegt nee. Het mag dus niet: *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        },
-        {
-          "zin": "The water is too cold. We ___ swim today.",
-          "antwoord": "can't",
-          "ookGoed": {
-            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
-          },
-          "vertaling": "Het water is te koud. Wij kunnen vandaag niet zwemmen.",
-          "waarom": "Het gaat niet, want het water is te koud. Dan gebruik je *can't*.",
-          "fout": {
-            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan.",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"Birds ___ fly.","opties":["can","can't"],"antwoord":"can","vertaling":"Vogels kunnen vliegen.","waarom":"Vogels hebben vleugels. Het lukt dus: *can*.","fout":{"can't":0}},
+          {"zin":"Fish ___ walk.","opties":["can","can't"],"antwoord":"can't","vertaling":"Vissen kunnen niet lopen.","waarom":"Vissen hebben geen benen. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"I am ill. I ___ come to the party.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ik ben ziek. Ik kan niet naar het feest komen.","waarom":"Ik ben ziek. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"Noor is strong. She ___ carry the box.","opties":["can","can't"],"antwoord":"can","vertaling":"Noor is sterk. Zij kan de doos dragen.","waarom":"Noor is sterk. Het lukt dus: *can*.","fout":{"can't":0}},
+          {"zin":"The baby is two months old. He ___ talk.","opties":["can","can't"],"antwoord":"can't","vertaling":"De baby is twee maanden oud. Hij kan niet praten.","waarom":"De baby is nog te klein. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"Tim can ___ the guitar.","opties":["plays","play","playing"],"antwoord":"play","vertaling":"Tim kan gitaar spelen.","waarom":2,"fout":{"plays":3,"playing":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *playing*."}},
+          {"zin":"It is dark. I ___ see you.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het is donker. Ik kan jou niet zien.","waarom":"Het is donker. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"My mother can ___ Spanish.","opties":["speaks","speaking","speak"],"antwoord":"speak","vertaling":"Mijn moeder kan Spaans spreken.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *speak*.","fout":{"speaks":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *speaks*.","speaking":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *speaking*."}},
+          {"zin":"Can I ___ a cookie, please?","opties":["has","have","having"],"antwoord":"have","vertaling":"Mag ik een koekje, alsjeblieft?","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *have*.","fout":{"has":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *has*.","having":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *having*."}},
+          {"zin":"The door is open. You ___ come in.","opties":["can","can't"],"antwoord":"can","vertaling":"De deur is open. Jij kunt binnenkomen.","waarom":"De deur is open. Het mag dus: *can*.","fout":{"can't":0}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"She can ___ very fast.","opties":["swims","to swim","swim"],"antwoord":"swim","vertaling":"Zij kan heel snel zwemmen.","waarom":4,"fout":{"swims":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *swims*.","to swim":5}},
+          {"zin":"___ close the window?","opties":["you can","do you can","can you"],"antwoord":"can you","vertaling":"Kun jij het raam dichtdoen?","waarom":"In een vraag staat *can* vooraan.","fout":{"you can":"Zo begint een gewone zin. Dit moet een vraag zijn.","do you can":"Bij *can* heb je geen *do* nodig."}},
+          {"zin":"I ___ find my phone.","opties":["don't can","not can","can't"],"antwoord":"can't","vertaling":"Ik kan mijn telefoon niet vinden.","waarom":"Bij *can* plak je *not* eraan vast: *can't*.","fout":{"don't can":"Bij *can* heb je geen *don't* nodig.","not can":"*not* komt achter *can*, niet ervoor."}},
+          {"zin":"They can ___ to work.","opties":["cycles","to cycle","cycle"],"antwoord":"cycle","vertaling":"Zij kunnen naar hun werk fietsen.","waarom":6,"fout":{"cycles":7,"to cycle":5}},
+          {"zin":"It is snowing. We ___ eat outside.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het sneeuwt. Wij kunnen niet buiten eten.","waarom":8,"fout":{"can":1}},
+          {"zin":"We can ___ to our friends.","opties":["talks","to talk","talk"],"antwoord":"talk","vertaling":"Wij kunnen met onze vrienden praten.","waarom":9,"fout":{"talks":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *talks*.","to talk":5}},
+          {"zin":"The sun is shining. You ___ swim in the lake.","opties":["can","can't"],"antwoord":"can","vertaling":"De zon schijnt. Jij kunt in het meer zwemmen.","waarom":10,"fout":{"can't":0}},
+          {"zin":"She can ___ flowers.","opties":["plants","to plant","plant"],"antwoord":"plant","vertaling":"Zij kan bloemen planten.","waarom":11,"fout":{"plants":12,"to plant":5}},
+          {"zin":"I don't have my book. I ___ learn the words.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ik heb mijn boek niet. Ik kan de woorden niet leren.","waarom":13,"fout":{"can":1}},
+          {"zin":"You can ___ on a farm.","opties":["works","work","to work"],"antwoord":"work","vertaling":"Jij kunt op een boerderij werken.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *work*.","fout":{"works":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *works*.","to work":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"My sister can ___ the drums.","foutWoord":"plays","antwoord":"play","vertaling":"Mijn zus kan drummen.","waarom":2},
+          {"zin":"He ___ ride a bike.","foutWoord":"cans","antwoord":"can","vertaling":"Hij kan fietsen.","waarom":14},
+          {"zin":"They can't ___ tonight.","foutWoord":"coming","antwoord":"come","vertaling":"Zij kunnen vanavond niet komen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *come*."},
+          {"zin":"They can ___ a horse.","foutWoord":"draws","antwoord":"draw","vertaling":"Zij kunnen een paard tekenen.","waarom":15},
+          {"zin":"The boys can't ___ an English book.","foutWoord":"reads","antwoord":"read","vertaling":"De jongens kunnen geen Engels boek lezen.","waarom":16},
+          {"zin":"She can ___ a drink.","foutWoord":"orders","antwoord":"order","vertaling":"Zij kan iets te drinken bestellen.","waarom":17},
+          {"zin":"My mum can't ___ skiing.","foutWoord":"goes","antwoord":"go","vertaling":"Mijn moeder kan niet skiën.","waarom":18},
+          {"zin":"You can ___ the piano.","foutWoord":"plays","antwoord":"play","vertaling":"Jij kunt piano spelen.","waarom":2},
+          {"zin":"We can ___ a poem.","foutWoord":"writes","antwoord":"write","vertaling":"Wij kunnen een gedicht schrijven.","waarom":19},
+          {"zin":"Tom can't ___ a horse.","foutWoord":"rides","antwoord":"ride","vertaling":"Tom kan niet op een paard rijden.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *ride*."}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"It is raining. We ___ play tennis.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het regent. Wij kunnen niet tennissen.","waarom":"Het regent. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"He can ___ very fast.","opties":["runs","running","run"],"antwoord":"run","vertaling":"Hij kan heel hard rennen.","waarom":20,"fout":{"runs":21,"running":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *running*."}},
+          {"zin":"Max is five. He ___ drive a car.","opties":["can","can't"],"antwoord":"can't","vertaling":"Max is vijf. Hij kan geen auto rijden.","waarom":"Als je vijf bent, lukt autorijden niet. Dan gebruik je *can't*.","fout":{"can":1}},
+          {"zin":"My father can ___ very well.","opties":["cooks","cook","cooking"],"antwoord":"cook","vertaling":"Mijn vader kan heel goed koken.","waarom":22,"fout":{"cooks":23,"cooking":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cooking*."}},
+          {"zin":"Sam has a broken leg. He ___ run.","opties":["can","can't"],"antwoord":"can't","vertaling":"Sam heeft een gebroken been. Hij kan niet rennen.","waarom":24,"fout":{"can":1}},
+          {"zin":"She can ___ a song.","opties":["sings","to sing","sing"],"antwoord":"sing","vertaling":"Zij kan een liedje zingen.","waarom":25,"fout":{"sings":26,"to sing":5}},
+          {"zin":"Lisa has a broken arm. She ___ swim.","opties":["can","can't"],"antwoord":"can't","vertaling":"Lisa heeft een gebroken arm. Zij kan niet zwemmen.","waarom":27,"fout":{"can":1}},
+          {"zin":"They can ___ yoga.","opties":["do","does","to do"],"antwoord":"do","vertaling":"Zij kunnen yoga doen.","waarom":28,"fout":{"does":29,"to do":5}},
+          {"zin":"The shop is closed. We ___ buy eggs.","opties":["can","can't"],"antwoord":"can't","vertaling":"De winkel is dicht. Wij kunnen geen eieren kopen.","waarom":30,"fout":{"can":1}},
+          {"zin":"Noor can ___ the tickets.","opties":["buys","buy","to buy"],"antwoord":"buy","vertaling":"Noor kan de kaartjes kopen.","waarom":31,"fout":{"buys":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *buys*.","to buy":5}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"Ben has a broken leg. He ___ play football.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ben heeft een gebroken been. Hij kan niet voetballen.","waarom":24,"fout":{"can":1}},
+          {"zin":"I can ___ a video.","opties":["make","makes","to make"],"antwoord":"make","vertaling":"Ik kan een filmpje maken.","waarom":32,"fout":{"makes":33,"to make":5}},
+          {"zin":"Lisa has a broken arm. She ___ play the guitar.","opties":["can","can't"],"antwoord":"can't","vertaling":"Lisa heeft een gebroken arm. Zij kan geen gitaar spelen.","waarom":27,"fout":{"can":1}},
+          {"zin":"Sam can't ___ volleyball.","opties":["play","plays","to play"],"antwoord":"play","vertaling":"Sam kan niet volleyballen.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"The shop is closed. We ___ buy cheese.","opties":["can","can't"],"antwoord":"can't","vertaling":"De winkel is dicht. Wij kunnen geen kaas kopen.","waarom":30,"fout":{"can":1}},
+          {"zin":"He can ___ for a test.","opties":["studies","to study","study"],"antwoord":"study","vertaling":"Hij kan voor een toets leren.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *study*.","fout":{"studies":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *studies*.","to study":5}},
+          {"zin":"The supermarket is open. We ___ buy fruit.","opties":["can","can't"],"antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen fruit kopen.","waarom":34,"fout":{"can't":0}},
+          {"zin":"My aunt can ___ off the TV.","opties":["turn","turns","to turn"],"antwoord":"turn","vertaling":"Mijn tante kan de tv uitzetten.","waarom":35,"fout":{"turns":36,"to turn":5}},
+          {"zin":"My phone is broken. I ___ watch videos.","opties":["can","can't"],"antwoord":"can't","vertaling":"Mijn telefoon is kapot. Ik kan geen filmpjes kijken.","waarom":37,"fout":{"can":1}},
+          {"zin":"We can't ___ skating.","opties":["goes","to go","go"],"antwoord":"go","vertaling":"Wij kunnen niet schaatsen.","waarom":18,"fout":{"goes":38,"to go":5}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The supermarket is open. We ___ buy milk.","opties":["can","can't"],"antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen melk kopen.","waarom":34,"fout":{"can't":0}},
+          {"zin":"You can't ___ apples.","opties":["pick","picks","to pick"],"antwoord":"pick","vertaling":"Jij kunt geen appels plukken.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *pick*.","fout":{"picks":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *picks*.","to pick":5}},
+          {"zin":"Her phone is broken. She ___ watch videos.","opties":["can","can't"],"antwoord":"can't","vertaling":"Haar telefoon is kapot. Zij kan geen filmpjes kijken.","waarom":37,"fout":{"can":1}},
+          {"zin":"My friends can ___ flowers.","opties":["plants","to plant","plant"],"antwoord":"plant","vertaling":"Mijn vrienden kunnen bloemen planten.","waarom":11,"fout":{"plants":12,"to plant":5}},
+          {"zin":"The baby is one year old. She ___ make tea.","opties":["can","can't"],"antwoord":"can't","vertaling":"De baby is één jaar. Zij kan geen thee zetten.","waarom":39,"fout":{"can":1}},
+          {"zin":"I can't ___ in a play.","opties":["acts","act","to act"],"antwoord":"act","vertaling":"Ik kan niet in een toneelstuk spelen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *act*.","fout":{"acts":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *acts*.","to act":5}},
+          {"zin":"Emma is a driver. She ___ drive a big bus.","opties":["can","can't"],"antwoord":"can","vertaling":"Emma is chauffeur. Zij kan een grote bus besturen.","waarom":40,"fout":{"can't":0}},
+          {"zin":"My mum can ___ biscuits.","opties":["bakes","to bake","bake"],"antwoord":"bake","vertaling":"Mijn moeder kan koekjes bakken.","waarom":41,"fout":{"bakes":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *bakes*.","to bake":5}},
+          {"zin":"My brother can cook well, but he ___ drive.","opties":["can","can't"],"antwoord":"can't","vertaling":"Mijn broer kan goed koken, maar hij kan niet autorijden.","waarom":42,"fout":{"can":1}},
+          {"zin":"Emma can ___ the drums.","opties":["plays","play","to play"],"antwoord":"play","vertaling":"Emma kan drummen.","waarom":2,"fout":{"plays":3,"to play":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"I can ___ flowers.","foutWoord":"plants","antwoord":"plant","vertaling":"Ik kan bloemen planten.","waarom":11},
+          {"zin":"He can ___ photos of birds.","foutWoord":"takes","antwoord":"take","vertaling":"Hij kan foto's van vogels maken.","waarom":43},
+          {"zin":"They can ___ the washing-up.","foutWoord":"does","antwoord":"do","vertaling":"Zij kunnen afwassen.","waarom":28},
+          {"zin":"Lisa can't ___ the train.","foutWoord":"takes","antwoord":"take","vertaling":"Lisa kan de trein niet nemen.","waarom":43},
+          {"zin":"She can ___ her mum.","foutWoord":"helps","antwoord":"help","vertaling":"Zij kan haar moeder helpen.","waarom":44},
+          {"zin":"Sam can't ___ a cake.","foutWoord":"bakes","antwoord":"bake","vertaling":"Sam kan geen taart bakken.","waarom":41},
+          {"zin":"You can ___ the roof.","foutWoord":"fixes","antwoord":"fix","vertaling":"Jij kunt het dak repareren.","waarom":45},
+          {"zin":"I can ___ the bed.","foutWoord":"makes","antwoord":"make","vertaling":"Ik kan het bed opmaken.","waarom":32},
+          {"zin":"He can't ___ in the sea.","foutWoord":"swims","antwoord":"swim","vertaling":"Hij kan niet in de zee zwemmen.","waarom":4},
+          {"zin":"Tom and Lisa can ___ their shoes.","foutWoord":"cleans","antwoord":"clean","vertaling":"Tom en Lisa kunnen hun schoenen poetsen.","waarom":46}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"Lisa can't cook, but she ___ draw very well.","opties":["can","can't"],"antwoord":"can","vertaling":"Lisa kan niet koken, maar zij kan heel goed tekenen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"My brother can ___ his shoes.","opties":["cleans","clean","to clean"],"antwoord":"clean","vertaling":"Mijn broer kan zijn schoenen poetsen.","waarom":46,"fout":{"cleans":48,"to clean":5}},
+          {"zin":"___ you read this text, please?","opties":["can","can't"],"antwoord":"can","vertaling":"Kun jij deze tekst lezen, alsjeblieft?","waarom":49,"fout":{"can't":50}},
+          {"zin":"Our neighbours can ___ dinner.","opties":["cooks","to cook","cook"],"antwoord":"cook","vertaling":"Onze buren kunnen het avondeten klaarmaken.","waarom":22,"fout":{"cooks":23,"to cook":5}},
+          {"zin":"It is snowing. We ___ sit in the garden.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het sneeuwt. Wij kunnen niet in de tuin zitten.","waarom":8,"fout":{"can":1}},
+          {"zin":"Amir can ___ his bike.","opties":["cleans","clean","to clean"],"antwoord":"clean","vertaling":"Amir kan zijn fiets schoonmaken.","waarom":46,"fout":{"cleans":48,"to clean":5}},
+          {"zin":"The sun is shining. You ___ sit in the garden.","opties":["can","can't"],"antwoord":"can","vertaling":"De zon schijnt. Jij kunt in de tuin zitten.","waarom":10,"fout":{"can't":0}},
+          {"zin":"My parents can ___ the washing-up.","opties":["does","to do","do"],"antwoord":"do","vertaling":"Mijn ouders kunnen afwassen.","waarom":28,"fout":{"does":29,"to do":5}},
+          {"zin":"I don't have my book. I ___ do my homework.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ik heb mijn boek niet. Ik kan mijn huiswerk niet maken.","waarom":13,"fout":{"can":1}},
+          {"zin":"I can't ___ a picture.","opties":["paints","paint","to paint"],"antwoord":"paint","vertaling":"Ik kan geen schilderij maken.","waarom":51,"fout":{"paints":52,"to paint":5}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"The baby is very small. She ___ count to ten.","opties":["can","can't"],"antwoord":"can't","vertaling":"De baby is heel klein. Zij kan niet tot tien tellen.","waarom":39,"fout":{"can":1}},
+          {"zin":"Noor can ___ a new game.","opties":["plays","to play","play"],"antwoord":"play","vertaling":"Noor kan een nieuw spel spelen.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"Emma is a runner. She ___ run very fast.","opties":["can","can't"],"antwoord":"can","vertaling":"Emma is hardloopster. Zij kan heel snel rennen.","waarom":40,"fout":{"can't":0}},
+          {"zin":"She can't ___ a pizza.","opties":["orders","order","to order"],"antwoord":"order","vertaling":"Zij kan geen pizza bestellen.","waarom":17,"fout":{"orders":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *orders*.","to order":5}},
+          {"zin":"My cousin can cook well, but he ___ skate.","opties":["can","can't"],"antwoord":"can't","vertaling":"Mijn neef kan goed koken, maar hij kan niet schaatsen.","waarom":42,"fout":{"can":1}},
+          {"zin":"Our neighbours can ___ the drums.","opties":["plays","play","to play"],"antwoord":"play","vertaling":"Onze buren kunnen drummen.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"She can't run, but she ___ drive very well.","opties":["can","can't"],"antwoord":"can","vertaling":"Zij kan niet hardlopen, maar zij kan heel goed autorijden.","waarom":47,"fout":{"can't":0}},
+          {"zin":"The boys can ___ dinner.","opties":["cook","cooks","to cook"],"antwoord":"cook","vertaling":"De jongens kunnen het avondeten klaarmaken.","waarom":22,"fout":{"cooks":23,"to cook":5}},
+          {"zin":"It is raining. We ___ play tennis outside.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het regent. Wij kunnen niet buiten tennissen.","waarom":8,"fout":{"can":1}},
+          {"zin":"My brother can ___ the question.","opties":["answer","answers","to answer"],"antwoord":"answer","vertaling":"Mijn broer kan de vraag beantwoorden.","waarom":53,"fout":{"answers":54,"to answer":5}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"Tom has a broken leg. He ___ play football.","opties":["can","can't"],"antwoord":"can't","vertaling":"Tom heeft een gebroken been. Hij kan niet voetballen.","waarom":24,"fout":{"can":1}},
+          {"zin":"My brothers can ___ some money.","opties":["save","saves","to save"],"antwoord":"save","vertaling":"Mijn broers kunnen geld sparen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *save*.","fout":{"saves":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *saves*.","to save":5}},
+          {"zin":"My aunt can ___ in a tent.","opties":["sleep","sleeps","to sleep"],"antwoord":"sleep","vertaling":"Mijn tante kan in een tent slapen.","waarom":55,"fout":{"sleeps":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *sleeps*.","to sleep":5}},
+          {"zin":"Noor has a broken arm. She ___ play the guitar.","opties":["can","can't"],"antwoord":"can't","vertaling":"Noor heeft een gebroken arm. Zij kan geen gitaar spelen.","waarom":27,"fout":{"can":1}},
+          {"zin":"The supermarket is closed. We ___ buy water.","opties":["can","can't"],"antwoord":"can't","vertaling":"De supermarkt is dicht. Wij kunnen geen water kopen.","waarom":56,"fout":{"can":1}},
+          {"zin":"She can't ___ chess.","opties":["plays","to play","play"],"antwoord":"play","vertaling":"Zij kan niet schaken.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"The shop is open. We ___ buy fruit.","opties":["can","can't"],"antwoord":"can","vertaling":"De winkel is open. Wij kunnen fruit kopen.","waarom":57,"fout":{"can't":0}},
+          {"zin":"My dad can ___ hockey.","opties":["plays","play","to play"],"antwoord":"play","vertaling":"Mijn vader kan hockeyen.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"My phone is broken. I ___ listen to music.","opties":["can","can't"],"antwoord":"can't","vertaling":"Mijn telefoon is kapot. Ik kan niet naar muziek luisteren.","waarom":37,"fout":{"can":1}},
+          {"zin":"The boy can ___ the neighbours.","opties":["helps","help","to help"],"antwoord":"help","vertaling":"De jongen kan de buren helpen.","waarom":44,"fout":{"helps":58,"to help":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"My sister can ___ her homework.","foutWoord":"does","antwoord":"do","vertaling":"Mijn zus kan haar huiswerk maken.","waarom":28},
+          {"zin":"She can't ___ the computer.","foutWoord":"fixes","antwoord":"fix","vertaling":"Zij kan de computer niet repareren.","waarom":45},
+          {"zin":"My parents can ___ the tickets.","foutWoord":"buys","antwoord":"buy","vertaling":"Mijn ouders kunnen de kaartjes kopen.","waarom":31},
+          {"zin":"You can't ___ basketball.","foutWoord":"plays","antwoord":"play","vertaling":"Jij kunt niet basketballen.","waarom":2},
+          {"zin":"We can't ___ up early.","foutWoord":"gets","antwoord":"get","vertaling":"Wij kunnen niet vroeg opstaan.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *get*."},
+          {"zin":"My aunt can ___ a fish.","foutWoord":"catches","antwoord":"catch","vertaling":"Mijn tante kan een vis vangen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *catch*."},
+          {"zin":"My uncle can ___ the kitchen.","foutWoord":"paints","antwoord":"paint","vertaling":"Mijn oom kan de keuken verven.","waarom":51},
+          {"zin":"The boy can ___ a story.","foutWoord":"writes","antwoord":"write","vertaling":"De jongen kan een verhaal schrijven.","waarom":19},
+          {"zin":"They can't ___ a video.","foutWoord":"makes","antwoord":"make","vertaling":"Zij kunnen geen filmpje maken.","waarom":32},
+          {"zin":"Amir can ___ the question.","foutWoord":"answers","antwoord":"answer","vertaling":"Amir kan de vraag beantwoorden.","waarom":53}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"The sun is shining. The children ___ sit in the garden.","opties":["can","can't"],"antwoord":"can","vertaling":"De zon schijnt. De kinderen kunnen in de tuin zitten.","waarom":10,"fout":{"can't":0}},
+          {"zin":"He can't ___ the door.","opties":["closes","close","to close"],"antwoord":"close","vertaling":"Hij kan de deur niet dichtdoen.","waarom":59,"fout":{"closes":60,"to close":5}},
+          {"zin":"I don't have my glasses. I ___ see the words.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ik heb mijn bril niet. Ik kan de woorden niet zien.","waarom":61,"fout":{"can":1}},
+          {"zin":"Amir can ___ a treehouse.","opties":["build","builds","to build"],"antwoord":"build","vertaling":"Amir kan een boomhut bouwen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *build*.","fout":{"builds":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *builds*.","to build":5}},
+          {"zin":"Sam has a broken leg. He ___ go swimming.","opties":["can","can't"],"antwoord":"can't","vertaling":"Sam heeft een gebroken been. Hij kan niet gaan zwemmen.","waarom":24,"fout":{"can":1}},
+          {"zin":"My grandpa can ___ in the park.","opties":["runs","to run","run"],"antwoord":"run","vertaling":"Mijn opa kan in het park rennen.","waarom":20,"fout":{"runs":21,"to run":5}},
+          {"zin":"Emma has a broken arm. She ___ write.","opties":["can","can't"],"antwoord":"can't","vertaling":"Emma heeft een gebroken arm. Zij kan niet schrijven.","waarom":27,"fout":{"can":1}},
+          {"zin":"The children can ___ a list.","opties":["makes","make","to make"],"antwoord":"make","vertaling":"De kinderen kunnen een lijstje maken.","waarom":32,"fout":{"makes":33,"to make":5}},
+          {"zin":"The supermarket is closed. We ___ buy eggs.","opties":["can","can't"],"antwoord":"can't","vertaling":"De supermarkt is dicht. Wij kunnen geen eieren kopen.","waarom":56,"fout":{"can":1}},
+          {"zin":"My mum can ___ a tree.","opties":["plants","to plant","plant"],"antwoord":"plant","vertaling":"Mijn moeder kan een boom planten.","waarom":11,"fout":{"plants":12,"to plant":5}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The baby is very small. She ___ cook dinner.","opties":["can","can't"],"antwoord":"can't","vertaling":"De baby is heel klein. Zij kan geen eten koken.","waarom":39,"fout":{"can":1}},
+          {"zin":"My sister can ___ her hair.","opties":["washes","wash","to wash"],"antwoord":"wash","vertaling":"Mijn zus kan haar haar wassen.","waarom":62,"fout":{"washes":63,"to wash":5}},
+          {"zin":"Emma is a pilot. She ___ fly a plane.","opties":["can","can't"],"antwoord":"can","vertaling":"Emma is piloot. Zij kan een vliegtuig besturen.","waarom":40,"fout":{"can't":0}},
+          {"zin":"I can ___ my mum.","opties":["help","helps","to help"],"antwoord":"help","vertaling":"Ik kan mijn moeder helpen.","waarom":44,"fout":{"helps":58,"to help":5}},
+          {"zin":"My cousin can run well, but he ___ draw.","opties":["can","can't"],"antwoord":"can't","vertaling":"Mijn neef kan goed hardlopen, maar hij kan niet tekenen.","waarom":42,"fout":{"can":1}},
+          {"zin":"He can't ___ to work.","opties":["cycles","to cycle","cycle"],"antwoord":"cycle","vertaling":"Hij kan niet naar zijn werk fietsen.","waarom":6,"fout":{"cycles":7,"to cycle":5}},
+          {"zin":"My aunt can't run, but she ___ swim very well.","opties":["can","can't"],"antwoord":"can","vertaling":"Mijn tante kan niet hardlopen, maar zij kan heel goed zwemmen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"She can ___ the fence.","opties":["paints","to paint","paint"],"antwoord":"paint","vertaling":"Zij kan het hek verven.","waarom":51,"fout":{"paints":52,"to paint":5}},
+          {"zin":"They can ___ a pen.","opties":["borrows","to borrow","borrow"],"antwoord":"borrow","vertaling":"Zij kunnen een pen lenen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *borrow*.","fout":{"borrows":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *borrows*.","to borrow":5}},
+          {"zin":"___ you find my keys, please?","opties":["can","can't"],"antwoord":"can","vertaling":"Kun jij mijn sleutels vinden, alsjeblieft?","waarom":49,"fout":{"can't":50}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"She can't ___ football.","foutWoord":"plays","antwoord":"play","vertaling":"Zij kan niet voetballen.","waarom":2},
+          {"zin":"My brothers can ___ their bike.","foutWoord":"sells","antwoord":"sell","vertaling":"Mijn broers kunnen hun fiets verkopen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *sell*."},
+          {"zin":"You can't ___ tennis.","foutWoord":"plays","antwoord":"play","vertaling":"Jij kunt niet tennissen.","waarom":2},
+          {"zin":"Our neighbours can ___ in the lake.","foutWoord":"swims","antwoord":"swim","vertaling":"Onze buren kunnen in het meer zwemmen.","waarom":4},
+          {"zin":"My friends can ___ the piano.","foutWoord":"practises","antwoord":"practise","vertaling":"Mijn vrienden kunnen op de piano oefenen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *practise*."},
+          {"zin":"My brother can ___ a friend.","foutWoord":"phones","antwoord":"phone","vertaling":"Mijn broer kan een vriend bellen.","waarom":64},
+          {"zin":"The girl can ___ by train.","foutWoord":"travels","antwoord":"travel","vertaling":"Het meisje kan met de trein reizen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *travel*."},
+          {"zin":"The boys can ___ their grandma.","foutWoord":"phones","antwoord":"phone","vertaling":"De jongens kunnen hun oma bellen.","waarom":64},
+          {"zin":"She can't ___ pancakes.","foutWoord":"makes","antwoord":"make","vertaling":"Zij kan geen pannenkoeken bakken.","waarom":32},
+          {"zin":"My mum can ___ the bill.","foutWoord":"pays","antwoord":"pay","vertaling":"Mijn moeder kan de rekening betalen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *pay*."}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"It is raining. We ___ eat outside.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het regent. Wij kunnen niet buiten eten.","waarom":8,"fout":{"can":1}},
+          {"zin":"Sam can ___ his hands.","opties":["wash","washes","to wash"],"antwoord":"wash","vertaling":"Sam kan zijn handen wassen.","waarom":62,"fout":{"washes":63,"to wash":5}},
+          {"zin":"The sun is shining. We ___ eat outside.","opties":["can","can't"],"antwoord":"can","vertaling":"De zon schijnt. Wij kunnen buiten eten.","waarom":10,"fout":{"can't":0}},
+          {"zin":"You can't ___ a horse.","opties":["draw","draws","to draw"],"antwoord":"draw","vertaling":"Jij kunt geen paard tekenen.","waarom":15,"fout":{"draws":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *draws*.","to draw":5}},
+          {"zin":"I don't have my glasses. I ___ answer the question.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ik heb mijn bril niet. Ik kan de vraag niet beantwoorden.","waarom":61,"fout":{"can":1}},
+          {"zin":"The boys can ___ to school.","opties":["walk","walks","to walk"],"antwoord":"walk","vertaling":"De jongens kunnen naar school lopen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *walk*.","fout":{"walks":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *walks*.","to walk":5}},
+          {"zin":"Ben has a broken leg. He ___ go swimming.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ben heeft een gebroken been. Hij kan niet gaan zwemmen.","waarom":24,"fout":{"can":1}},
+          {"zin":"I can't ___ a video.","opties":["makes","make","to make"],"antwoord":"make","vertaling":"Ik kan geen filmpje maken.","waarom":32,"fout":{"makes":33,"to make":5}},
+          {"zin":"My sister has a broken arm. She ___ write.","opties":["can","can't"],"antwoord":"can't","vertaling":"Mijn zus heeft een gebroken arm. Zij kan niet schrijven.","waarom":27,"fout":{"can":1}},
+          {"zin":"The children can ___ the question.","opties":["answers","answer","to answer"],"antwoord":"answer","vertaling":"De kinderen kunnen de vraag beantwoorden.","waarom":53,"fout":{"answers":54,"to answer":5}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"The shop is open. We ___ buy milk.","opties":["can","can't"],"antwoord":"can","vertaling":"De winkel is open. Wij kunnen melk kopen.","waarom":57,"fout":{"can't":0}},
+          {"zin":"My uncle can ___ the kitchen.","opties":["clean","cleans","to clean"],"antwoord":"clean","vertaling":"Mijn oom kan de keuken schoonmaken.","waarom":46,"fout":{"cleans":48,"to clean":5}},
+          {"zin":"His phone is broken. He ___ take photos.","opties":["can","can't"],"antwoord":"can't","vertaling":"Zijn telefoon is kapot. Hij kan geen foto's maken.","waarom":37,"fout":{"can":1}},
+          {"zin":"I can't ___ fishing.","opties":["goes","to go","go"],"antwoord":"go","vertaling":"Ik kan niet vissen.","waarom":18,"fout":{"goes":38,"to go":5}},
+          {"zin":"The baby is very small. She ___ make tea.","opties":["can","can't"],"antwoord":"can't","vertaling":"De baby is heel klein. Zij kan geen thee zetten.","waarom":39,"fout":{"can":1}},
+          {"zin":"My parents can ___ soup.","opties":["makes","to make","make"],"antwoord":"make","vertaling":"Mijn ouders kunnen soep maken.","waarom":32,"fout":{"makes":33,"to make":5}},
+          {"zin":"Emma is a painter. She ___ paint beautiful pictures.","opties":["can","can't"],"antwoord":"can","vertaling":"Emma is schilder. Zij kan mooie schilderijen maken.","waarom":40,"fout":{"can't":0}},
+          {"zin":"He can't ___ at the party.","opties":["dances","to dance","dance"],"antwoord":"dance","vertaling":"Hij kan niet op het feest dansen.","waarom":65,"fout":{"dances":66,"to dance":5}},
+          {"zin":"He can ski well, but he ___ drive.","opties":["can","can't"],"antwoord":"can't","vertaling":"Hij kan goed skiën, maar hij kan niet autorijden.","waarom":42,"fout":{"can":1}},
+          {"zin":"The girls can ___ skiing.","opties":["go","goes","to go"],"antwoord":"go","vertaling":"De meisjes kunnen skiën.","waarom":18,"fout":{"goes":38,"to go":5}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"The shop is closed. We ___ buy fruit.","opties":["can","can't"],"antwoord":"can't","vertaling":"De winkel is dicht. Wij kunnen geen fruit kopen.","waarom":30,"fout":{"can":1}},
+          {"zin":"The girl can ___ a message.","opties":["send","sends","to send"],"antwoord":"send","vertaling":"Het meisje kan een bericht sturen.","waarom":67,"fout":{"sends":68,"to send":5}},
+          {"zin":"The supermarket is open. We ___ buy tomatoes.","opties":["can","can't"],"antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen tomaten kopen.","waarom":34,"fout":{"can't":0}},
+          {"zin":"The girls can ___ in the kitchen.","opties":["dance","dances","to dance"],"antwoord":"dance","vertaling":"De meisjes kunnen in de keuken dansen.","waarom":65,"fout":{"dances":66,"to dance":5}},
+          {"zin":"His phone is broken. He ___ send a message.","opties":["can","can't"],"antwoord":"can't","vertaling":"Zijn telefoon is kapot. Hij kan geen bericht sturen.","waarom":37,"fout":{"can":1}},
+          {"zin":"They can't ___ the door.","opties":["closes","close","to close"],"antwoord":"close","vertaling":"Zij kunnen de deur niet dichtdoen.","waarom":59,"fout":{"closes":60,"to close":5}},
+          {"zin":"The baby is one year old. She ___ read.","opties":["can","can't"],"antwoord":"can't","vertaling":"De baby is één jaar. Zij kan niet lezen.","waarom":39,"fout":{"can":1}},
+          {"zin":"My grandma can ___ a letter.","opties":["writes","write","to write"],"antwoord":"write","vertaling":"Mijn oma kan een brief schrijven.","waarom":19,"fout":{"writes":69,"to write":5}},
+          {"zin":"Emma is a dancer. She ___ dance very well.","opties":["can","can't"],"antwoord":"can","vertaling":"Emma is danseres. Zij kan heel goed dansen.","waarom":40,"fout":{"can't":0}},
+          {"zin":"We can't ___ in a choir.","opties":["sing","sings","to sing"],"antwoord":"sing","vertaling":"Wij kunnen niet in een koor zingen.","waarom":25,"fout":{"sings":26,"to sing":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"You can't ___ chess.","foutWoord":"plays","antwoord":"play","vertaling":"Jij kunt niet schaken.","waarom":2},
+          {"zin":"Noor can ___ new words.","foutWoord":"learns","antwoord":"learn","vertaling":"Noor kan nieuwe woorden leren.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *learn*."},
+          {"zin":"Tom can ___ a pizza.","foutWoord":"orders","antwoord":"order","vertaling":"Tom kan een pizza bestellen.","waarom":17},
+          {"zin":"I can't ___ skating.","foutWoord":"goes","antwoord":"go","vertaling":"Ik kan niet schaatsen.","waarom":18},
+          {"zin":"The children can ___ the bus.","foutWoord":"takes","antwoord":"take","vertaling":"De kinderen kunnen de bus nemen.","waarom":43},
+          {"zin":"He can't ___ for ten people.","foutWoord":"cooks","antwoord":"cook","vertaling":"Hij kan niet voor tien mensen koken.","waarom":22},
+          {"zin":"The girls can ___ photos.","foutWoord":"takes","antwoord":"take","vertaling":"De meisjes kunnen foto's maken.","waarom":43},
+          {"zin":"They can't ___ to school.","foutWoord":"cycles","antwoord":"cycle","vertaling":"Zij kunnen niet naar school fietsen.","waarom":6},
+          {"zin":"Lisa can ___ to the teacher.","foutWoord":"talks","antwoord":"talk","vertaling":"Lisa kan met de docent praten.","waarom":9},
+          {"zin":"Sam can ___ in a tent.","foutWoord":"sleeps","antwoord":"sleep","vertaling":"Sam kan in een tent slapen.","waarom":55}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"My aunt can't ski, but she ___ draw very well.","opties":["can","can't"],"antwoord":"can","vertaling":"Mijn tante kan niet skiën, maar zij kan heel goed tekenen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"The girl can ___ the phone.","opties":["answer","answers","to answer"],"antwoord":"answer","vertaling":"Het meisje kan de telefoon opnemen.","waarom":53,"fout":{"answers":54,"to answer":5}},
+          {"zin":"It is very windy. We ___ paint the fence.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het waait hard. Wij kunnen het hek niet verven.","waarom":8,"fout":{"can":1}},
+          {"zin":"We can't ___ tennis.","opties":["plays","to play","play"],"antwoord":"play","vertaling":"Wij kunnen niet tennissen.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"The sun is shining. We ___ play tennis outside.","opties":["can","can't"],"antwoord":"can","vertaling":"De zon schijnt. Wij kunnen buiten tennissen.","waarom":10,"fout":{"can't":0}},
+          {"zin":"Tom and Lisa can ___ a question.","opties":["ask","asks","to ask"],"antwoord":"ask","vertaling":"Tom en Lisa kunnen een vraag stellen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *ask*.","fout":{"asks":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *asks*.","to ask":5}},
+          {"zin":"I don't have my glasses. I ___ read this text.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ik heb mijn bril niet. Ik kan deze tekst niet lezen.","waarom":61,"fout":{"can":1}},
+          {"zin":"She can't ___ an English book.","opties":["read","reads","to read"],"antwoord":"read","vertaling":"Zij kan geen Engels boek lezen.","waarom":16,"fout":{"reads":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *reads*.","to read":5}},
+          {"zin":"Ben has a broken leg. He ___ run.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ben heeft een gebroken been. Hij kan niet rennen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Tom can ___ a postcard.","opties":["send","sends","to send"],"antwoord":"send","vertaling":"Tom kan een ansichtkaart sturen.","waarom":67,"fout":{"sends":68,"to send":5}}] },
+        { "soort": "kiezen", "opdracht": "Lees de hele tekst. Welk woord past?", "vragen": [
+          {"zin":"Ben can ski well, but he ___ swim.","opties":["can","can't"],"antwoord":"can't","vertaling":"Ben kan goed skiën, maar hij kan niet zwemmen.","waarom":42,"fout":{"can":1}},
+          {"zin":"Noor can ___ a poem.","opties":["writes","write","to write"],"antwoord":"write","vertaling":"Noor kan een gedicht schrijven.","waarom":19,"fout":{"writes":69,"to write":5}},
+          {"zin":"My sister can't ski, but she ___ drive very well.","opties":["can","can't"],"antwoord":"can","vertaling":"Mijn zus kan niet skiën, maar zij kan heel goed autorijden.","waarom":47,"fout":{"can't":0}},
+          {"zin":"You can't ___ football.","opties":["play","plays","to play"],"antwoord":"play","vertaling":"Jij kunt niet voetballen.","waarom":2,"fout":{"plays":3,"to play":5}},
+          {"zin":"___ you help me, please?","opties":["can","can't"],"antwoord":"can","vertaling":"Kun jij mij helpen, alsjeblieft?","waarom":49,"fout":{"can't":50}},
+          {"zin":"My friends can ___ a plan.","opties":["make","makes","to make"],"antwoord":"make","vertaling":"Mijn vrienden kunnen een plan maken.","waarom":32,"fout":{"makes":33,"to make":5}},
+          {"zin":"It is very windy. We ___ play tennis outside.","opties":["can","can't"],"antwoord":"can't","vertaling":"Het waait hard. Wij kunnen niet buiten tennissen.","waarom":8,"fout":{"can":1}},
+          {"zin":"My mum can ___ her friends.","opties":["invites","invite","to invite"],"antwoord":"invite","vertaling":"Mijn moeder kan haar vrienden uitnodigen.","waarom":"Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *invite*.","fout":{"invites":"Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *invites*.","to invite":5}},
+          {"zin":"The sun is shining. The children ___ have a picnic.","opties":["can","can't"],"antwoord":"can","vertaling":"De zon schijnt. De kinderen kunnen picknicken.","waarom":10,"fout":{"can't":0}},
+          {"zin":"Emma can ___ on the lights.","opties":["turns","to turn","turn"],"antwoord":"turn","vertaling":"Emma kan het licht aandoen.","waarom":35,"fout":{"turns":36,"to turn":5}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["can","can't"],"tekst":"Je begint met *can* of *can't*. Zo begint een vraag. Begin met wie of wat."},"anders":"Begin met wie of wat. Dan komt *can* of *can't*. Dan het werkwoord. Dan de rest."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik kan paardrijden.","woorden":["can","ride","horse","a","I"],"antwoord":"I can ride a horse.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *ride*. Dan de rest: *a horse*."},
+          {"vertaling":"Zij kan vandaag niet komen.","woorden":["can't","come","today","she"],"antwoord":"She can't come today.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *come*. Dan de rest: *today*.","ookGoed":["Today she can't come."]},
+          {"vertaling":"Wij kunnen naar school lopen.","woorden":["can","school","to","walk","we"],"antwoord":"We can walk to school.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *walk*. Dan de rest: *to school*."},
+          {"vertaling":"Hij kan drie talen spreken.","woorden":["three","can","he","languages","speak"],"antwoord":"He can speak three languages.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *speak*. Dan de rest: *three languages*."},
+          {"vertaling":"Jij mag niet eten in de klas.","woorden":["eat","class","can't","in","you"],"antwoord":"You can't eat in class.","waarom":"Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *eat*. Dan de rest: *in class*."},
+          {"vertaling":"Mijn zus kan dit boek lezen.","woorden":["this","sister","can","book","read","my"],"antwoord":"My sister can read this book.","waarom":"Eerst wie of wat: *my sister*. Dan *can*. Dan het werkwoord: *read*. Dan de rest: *this book*."},
+          {"vertaling":"Ik kan mijn schoenen niet vinden.","woorden":["can't","find","my","shoes","I"],"antwoord":"I can't find my shoes.","waarom":"Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *find*. Dan de rest: *my shoes*."},
+          {"vertaling":"Zij kunnen piano spelen.","woorden":["the","they","play","can","piano"],"antwoord":"They can play the piano.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *the piano*."},
+          {"vertaling":"Honden kunnen niet in bomen klimmen.","woorden":["climb","trees","can't","dogs"],"antwoord":"Dogs can't climb trees.","waarom":"Eerst wie of wat: *dogs*. Dan *can't*. Dan het werkwoord: *climb*. Dan de rest: *trees*."},
+          {"vertaling":"Wij kunnen vanavond buiten eten.","woorden":["can","outside","we","tonight","eat"],"antwoord":"We can eat outside tonight.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *eat*. Dan de rest: *outside*. Dan wanneer: *tonight*.","ookGoed":["Tonight we can eat outside."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Hij kan heel goed zwemmen.","woorden":["swims","well","he","swim","very","can"],"over":"swims","antwoord":"He can swim very well.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *swim*. Dan de rest: *very well*."},
+          {"vertaling":"Ik kan het raam niet opendoen.","woorden":["open","window","I","the","not","can't"],"over":"not","antwoord":"I can't open the window.","waarom":"Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *open*. Dan de rest: *the window*."},
+          {"vertaling":"Zij kunnen vanavond blijven.","woorden":["to","can","stay","tonight","they"],"over":"to","antwoord":"They can stay tonight.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *stay*. Dan de rest: *tonight*.","ookGoed":["Tonight they can stay."]},
+          {"vertaling":"Jij kunt naar je werk fietsen.","woorden":["cycle","work","can","you","cycles","to"],"over":"cycles","antwoord":"You can cycle to work.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *cycle*. Dan de rest: *to work*."},
+          {"vertaling":"Mijn moeder kan het avondeten niet klaarmaken.","woorden":["mum","can't","dinner","cooks","my","cook"],"over":"cooks","antwoord":"My mum can't cook dinner.","waarom":"Eerst wie of wat: *my mum*. Dan *can't*. Dan het werkwoord: *cook*. Dan de rest: *dinner*."},
+          {"vertaling":"Zij kan koekjes bakken.","woorden":["biscuits","bake","can","she","bakes"],"over":"bakes","antwoord":"She can bake biscuits.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *bake*. Dan de rest: *biscuits*."},
+          {"vertaling":"Ik kan vissen.","woorden":["goes","fishing","can","go","I"],"over":"goes","antwoord":"I can go fishing.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *go*. Dan de rest: *fishing*."},
+          {"vertaling":"De jongen kan niet naar school lopen.","woorden":["to","walk","the","can't","boy","school","walks"],"over":"walks","antwoord":"The boy can't walk to school.","waarom":"Eerst wie of wat: *the boy*. Dan *can't*. Dan het werkwoord: *walk*. Dan de rest: *to school*."},
+          {"vertaling":"Wij kunnen een e-mail schrijven.","woorden":["write","writes","email","can","an","we"],"over":"writes","antwoord":"We can write an email.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *write*. Dan de rest: *an email*."},
+          {"vertaling":"Mijn vader kan niet in een tent slapen.","woorden":["tent","my","sleeps","can't","in","dad","a","sleep"],"over":"sleeps","antwoord":"My dad can't sleep in a tent.","waarom":"Eerst wie of wat: *my dad*. Dan *can't*. Dan het werkwoord: *sleep*. Dan de rest: *in a tent*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij kan heel goed koken.","woorden":["well","very","can","he","cook"],"antwoord":"He can cook very well.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *cook*. Dan de rest: *very well*."},
+          {"vertaling":"Je kunt hier zitten.","woorden":["sit","you","here","can"],"antwoord":"You can sit here.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *sit*. Dan de rest: *here*."},
+          {"vertaling":"Wij kunnen de zee niet zien.","woorden":["the","sea","can't","we","see"],"antwoord":"We can't see the sea.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *see*. Dan de rest: *the sea*."},
+          {"vertaling":"Katten kunnen heel hoog springen.","woorden":["can","very","high","jump","cats"],"antwoord":"Cats can jump very high.","waarom":"Eerst wie of wat: *cats*. Dan *can*. Dan het werkwoord: *jump*. Dan de rest: *very high*."},
+          {"vertaling":"Wij kunnen in een winkel werken.","woorden":["can","we","shop","a","work","in"],"antwoord":"We can work in a shop.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *work*. Dan de rest: *in a shop*."},
+          {"vertaling":"De kinderen kunnen niet hockeyen.","woorden":["hockey","can't","the","play","children"],"antwoord":"The children can't play hockey.","waarom":"Eerst wie of wat: *the children*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *hockey*."},
+          {"vertaling":"Hij kan het gras maaien.","woorden":["grass","he","can","the","cut"],"antwoord":"He can cut the grass.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *cut*. Dan de rest: *the grass*."},
+          {"vertaling":"Zij kunnen nieuwe woorden leren.","woorden":["words","new","they","learn","can"],"antwoord":"They can learn new words.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *learn*. Dan de rest: *new words*."},
+          {"vertaling":"Onze buren kunnen geen koekjes bakken.","woorden":["can't","neighbours","biscuits","bake","our"],"antwoord":"Our neighbours can't bake biscuits.","waarom":"Eerst wie of wat: *our neighbours*. Dan *can't*. Dan het werkwoord: *bake*. Dan de rest: *biscuits*."},
+          {"vertaling":"Ik kan de trein nemen.","woorden":["can","the","train","take","I"],"antwoord":"I can take the train.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *take*. Dan de rest: *the train*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Tom kan geen puzzel maken.","woorden":["do","a","can't","Tom","puzzle"],"antwoord":"Tom can't do a puzzle.","waarom":"Eerst wie of wat: *Tom*. Dan *can't*. Dan het werkwoord: *do*. Dan de rest: *a puzzle*."},
+          {"vertaling":"Zij kan met de trein reizen.","woorden":["train","by","travel","she","can"],"antwoord":"She can travel by train.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *travel*. Dan de rest: *by train*."},
+          {"vertaling":"Noor kan geen gitaar spelen.","woorden":["play","Noor","the","guitar","can't"],"antwoord":"Noor can't play the guitar.","waarom":"Eerst wie of wat: *Noor*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *the guitar*."},
+          {"vertaling":"Jij kunt een nieuw spel spelen.","woorden":["a","game","play","new","can","you"],"antwoord":"You can play a new game.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *a new game*."},
+          {"vertaling":"Mijn broers kunnen niet schaken.","woorden":["brothers","play","can't","my","chess"],"antwoord":"My brothers can't play chess.","waarom":"Eerst wie of wat: *my brothers*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *chess*."},
+          {"vertaling":"Wij kunnen een boek lezen.","woorden":["read","book","can","a","we"],"antwoord":"We can read a book.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *read*. Dan de rest: *a book*."},
+          {"vertaling":"Hij kan een vriend bellen.","woorden":["a","he","can","friend","phone"],"antwoord":"He can phone a friend.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *phone*. Dan de rest: *a friend*."},
+          {"vertaling":"Zij kunnen de ramen lappen.","woorden":["can","the","they","clean","windows"],"antwoord":"They can clean the windows.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *clean*. Dan de rest: *the windows*."},
+          {"vertaling":"Het meisje kan niet volleyballen.","woorden":["play","girl","can't","the","volleyball"],"antwoord":"The girl can't play volleyball.","waarom":"Eerst wie of wat: *the girl*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *volleyball*."},
+          {"vertaling":"Ik kan een liedje zingen.","woorden":["can","song","I","a","sing"],"antwoord":"I can sing a song.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *sing*. Dan de rest: *a song*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Hij kan de telefoon opnemen.","woorden":["phone","he","can","the","answer","answers"],"over":"answers","antwoord":"He can answer the phone.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *answer*. Dan de rest: *the phone*."},
+          {"vertaling":"Mijn tante kan de tv niet uitzetten.","woorden":["aunt","off","can't","turn","my","TV","turns","the"],"over":"turns","antwoord":"My aunt can't turn off the TV.","waarom":"Eerst wie of wat: *my aunt*. Dan *can't*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*.","ookGoed":["My aunt can't turn the TV off."]},
+          {"vertaling":"Zij kunnen het dak repareren.","woorden":["fixes","roof","they","can","the","fix"],"over":"fixes","antwoord":"They can fix the roof.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *fix*. Dan de rest: *the roof*."},
+          {"vertaling":"Jij kunt de konijnen voeren.","woorden":["rabbits","feeds","you","can","feed","the"],"over":"feeds","antwoord":"You can feed the rabbits.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits*."},
+          {"vertaling":"Amir kan geen foto's maken.","woorden":["takes","take","photos","Amir","can't"],"over":"takes","antwoord":"Amir can't take photos.","waarom":"Eerst wie of wat: *Amir*. Dan *can't*. Dan het werkwoord: *take*. Dan de rest: *photos*."},
+          {"vertaling":"Zij kan haar oma bellen.","woorden":["grandma","can","she","phone","phones","her"],"over":"phones","antwoord":"She can phone her grandma.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *phone*. Dan de rest: *her grandma*."},
+          {"vertaling":"Ik kan geen yoga doen.","woorden":["yoga","does","can't","do","I"],"over":"does","antwoord":"I can't do yoga.","waarom":"Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *do*. Dan de rest: *yoga*."},
+          {"vertaling":"Sam kan het ontbijt klaarmaken.","woorden":["breakfast","Sam","make","makes","can"],"over":"makes","antwoord":"Sam can make breakfast.","waarom":"Eerst wie of wat: *Sam*. Dan *can*. Dan het werkwoord: *make*. Dan de rest: *breakfast*."},
+          {"vertaling":"Wij kunnen niet in de tuin werken.","woorden":["garden","the","work","in","can't","we","works"],"over":"works","antwoord":"We can't work in the garden.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *work*. Dan de rest: *in the garden*."},
+          {"vertaling":"Mijn vrienden kunnen de buren uitnodigen.","woorden":["friends","the","my","invite","neighbours","invites","can"],"over":"invites","antwoord":"My friends can invite the neighbours.","waarom":"Eerst wie of wat: *my friends*. Dan *can*. Dan het werkwoord: *invite*. Dan de rest: *the neighbours*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Zij kan de auto wassen.","woorden":["car","can","she","wash","the"],"antwoord":"She can wash the car.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *wash*. Dan de rest: *the car*."},
+          {"vertaling":"Jij kunt soep maken.","woorden":["can","soup","make","you"],"antwoord":"You can make soup.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *make*. Dan de rest: *soup*."},
+          {"vertaling":"Wij kunnen skiën.","woorden":["can","skiing","we","go"],"antwoord":"We can go skiing.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *go*. Dan de rest: *skiing*."},
+          {"vertaling":"Hij kan de konijnen voeren.","woorden":["feed","can","rabbits","the","he"],"antwoord":"He can feed the rabbits.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits*."},
+          {"vertaling":"Zij kunnen op het feest dansen.","woorden":["can","party","they","dance","the","at"],"antwoord":"They can dance at the party.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *dance*. Dan de rest: *at the party*.","ookGoed":["At the party they can dance."]},
+          {"vertaling":"Ik kan in een boom klimmen.","woorden":["climb","I","can","a","tree"],"antwoord":"I can climb a tree.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *climb*. Dan de rest: *a tree*."},
+          {"vertaling":"Mijn oom kan zijn fiets niet repareren.","woorden":["uncle","can't","his","fix","bike","my"],"antwoord":"My uncle can't fix his bike.","waarom":"Eerst wie of wat: *my uncle*. Dan *can't*. Dan het werkwoord: *fix*. Dan de rest: *his bike*."},
+          {"vertaling":"Zij kan een Engels boek lezen.","woorden":["read","can","she","book","English","an"],"antwoord":"She can read an English book.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *read*. Dan de rest: *an English book*."},
+          {"vertaling":"Jij kunt de buren uitnodigen.","woorden":["the","can","neighbours","you","invite"],"antwoord":"You can invite the neighbours.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *invite*. Dan de rest: *the neighbours*."},
+          {"vertaling":"Wij kunnen geen yoga doen.","woorden":["do","yoga","we","can't"],"antwoord":"We can't do yoga.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *do*. Dan de rest: *yoga*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Mijn zus kan het licht aandoen.","woorden":["can","my","turns","lights","turn","on","the","sister"],"over":"turns","antwoord":"My sister can turn on the lights.","waarom":"Eerst wie of wat: *my sister*. Dan *can*. Dan het werkwoord: *turn on*. Dan de rest: *the lights*.","ookGoed":["My sister can turn the lights on."]},
+          {"vertaling":"Tom kan in de keuken dansen.","woorden":["in","kitchen","can","Tom","dance","dances","the"],"over":"dances","antwoord":"Tom can dance in the kitchen.","waarom":"Eerst wie of wat: *Tom*. Dan *can*. Dan het werkwoord: *dance*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen Tom can dance."]},
+          {"vertaling":"Jij kunt je vrienden niet uitnodigen.","woorden":["invites","invite","your","friends","you","can't"],"over":"invites","antwoord":"You can't invite your friends.","waarom":"Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *invite*. Dan de rest: *your friends*."},
+          {"vertaling":"Noor kan met de docent praten.","woorden":["the","Noor","to","talk","talks","can","teacher"],"over":"talks","antwoord":"Noor can talk to the teacher.","waarom":"Eerst wie of wat: *Noor*. Dan *can*. Dan het werkwoord: *talk*. Dan de rest: *to the teacher*."},
+          {"vertaling":"Zij kan niet op het feest dansen.","woorden":["dances","she","party","at","dance","the","can't"],"over":"dances","antwoord":"She can't dance at the party.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *dance*. Dan de rest: *at the party*.","ookGoed":["At the party she can't dance."]},
+          {"vertaling":"Mijn ouders kunnen thuis blijven.","woorden":["stay","my","can","parents","at","home","stays"],"over":"stays","antwoord":"My parents can stay at home.","waarom":"Eerst wie of wat: *my parents*. Dan *can*. Dan het werkwoord: *stay*. Dan de rest: *at home*."},
+          {"vertaling":"Mijn broer kan de planten water geven.","woorden":["can","water","my","plants","the","brother","waters"],"over":"waters","antwoord":"My brother can water the plants.","waarom":"Eerst wie of wat: *my brother*. Dan *can*. Dan het werkwoord: *water*. Dan de rest: *the plants*."},
+          {"vertaling":"Wij kunnen niet drummen.","woorden":["the","drums","we","can't","plays","play"],"over":"plays","antwoord":"We can't play the drums.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *the drums*."},
+          {"vertaling":"Zij kunnen vroeg opstaan.","woorden":["gets","they","can","up","get","early"],"over":"gets","antwoord":"They can get up early.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *get up*. Dan de rest: *early*."},
+          {"vertaling":"Onze buren kunnen geen pannenkoeken bakken.","woorden":["pancakes","neighbours","our","can't","make","makes"],"over":"makes","antwoord":"Our neighbours can't make pancakes.","waarom":"Eerst wie of wat: *our neighbours*. Dan *can't*. Dan het werkwoord: *make*. Dan de rest: *pancakes*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Mijn opa kan een verhaal schrijven.","woorden":["a","my","write","can","grandpa","story"],"antwoord":"My grandpa can write a story.","waarom":"Eerst wie of wat: *my grandpa*. Dan *can*. Dan het werkwoord: *write*. Dan de rest: *a story*."},
+          {"vertaling":"Hij kan de computer niet repareren.","woorden":["computer","fix","he","can't","the"],"antwoord":"He can't fix the computer.","waarom":"Eerst wie of wat: *he*. Dan *can't*. Dan het werkwoord: *fix*. Dan de rest: *the computer*."},
+          {"vertaling":"De jongen kan een pizza bestellen.","woorden":["a","order","can","the","boy","pizza"],"antwoord":"The boy can order a pizza.","waarom":"Eerst wie of wat: *the boy*. Dan *can*. Dan het werkwoord: *order*. Dan de rest: *a pizza*."},
+          {"vertaling":"Zij kunnen geen gedicht schrijven.","woorden":["poem","they","write","a","can't"],"antwoord":"They can't write a poem.","waarom":"Eerst wie of wat: *they*. Dan *can't*. Dan het werkwoord: *write*. Dan de rest: *a poem*."},
+          {"vertaling":"Lisa kan het licht aandoen.","woorden":["can","turn","Lisa","the","lights","on"],"antwoord":"Lisa can turn on the lights.","waarom":"Eerst wie of wat: *Lisa*. Dan *can*. Dan het werkwoord: *turn on*. Dan de rest: *the lights*.","ookGoed":["Lisa can turn the lights on."]},
+          {"vertaling":"Amir kan op de piano oefenen.","woorden":["can","Amir","the","practise","piano"],"antwoord":"Amir can practise the piano.","waarom":"Eerst wie of wat: *Amir*. Dan *can*. Dan het werkwoord: *practise*. Dan de rest: *the piano*."},
+          {"vertaling":"Zij kan geen foto's van vogels maken.","woorden":["birds","take","can't","photos","of","she"],"antwoord":"She can't take photos of birds.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *take*. Dan de rest: *photos of birds*."},
+          {"vertaling":"Mijn vader kan de bus nemen.","woorden":["bus","my","can","dad","the","take"],"antwoord":"My dad can take the bus.","waarom":"Eerst wie of wat: *my dad*. Dan *can*. Dan het werkwoord: *take*. Dan de rest: *the bus*."},
+          {"vertaling":"Mijn zus kan een brief schrijven.","woorden":["write","can","a","sister","letter","my"],"antwoord":"My sister can write a letter.","waarom":"Eerst wie of wat: *my sister*. Dan *can*. Dan het werkwoord: *write*. Dan de rest: *a letter*."},
+          {"vertaling":"De kinderen kunnen in de tuin werken.","woorden":["can","the","the","work","children","garden","in"],"antwoord":"The children can work in the garden.","waarom":"Eerst wie of wat: *the children*. Dan *can*. Dan het werkwoord: *work*. Dan de rest: *in the garden*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij kan de kaartjes niet kopen.","woorden":["buy","can't","tickets","he","the"],"antwoord":"He can't buy the tickets.","waarom":"Eerst wie of wat: *he*. Dan *can't*. Dan het werkwoord: *buy*. Dan de rest: *the tickets*."},
+          {"vertaling":"Mijn vrienden kunnen in het meer zwemmen.","woorden":["friends","swim","in","my","the","can","lake"],"antwoord":"My friends can swim in the lake.","waarom":"Eerst wie of wat: *my friends*. Dan *can*. Dan het werkwoord: *swim*. Dan de rest: *in the lake*.","ookGoed":["In the lake my friends can swim."]},
+          {"vertaling":"Onze buren kunnen de vraag beantwoorden.","woorden":["answer","neighbours","our","the","question","can"],"antwoord":"Our neighbours can answer the question.","waarom":"Eerst wie of wat: *our neighbours*. Dan *can*. Dan het werkwoord: *answer*. Dan de rest: *the question*."},
+          {"vertaling":"Ik kan niet kaarten.","woorden":["play","cards","can't","I"],"antwoord":"I can't play cards.","waarom":"Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *cards*."},
+          {"vertaling":"Tom kan thee zetten.","woorden":["tea","make","Tom","can"],"antwoord":"Tom can make tea.","waarom":"Eerst wie of wat: *Tom*. Dan *can*. Dan het werkwoord: *make*. Dan de rest: *tea*."},
+          {"vertaling":"Noor kan brood bakken.","woorden":["bread","can","Noor","bake"],"antwoord":"Noor can bake bread.","waarom":"Eerst wie of wat: *Noor*. Dan *can*. Dan het werkwoord: *bake*. Dan de rest: *bread*."},
+          {"vertaling":"Jij kunt het dak niet repareren.","woorden":["can't","you","fix","roof","the"],"antwoord":"You can't fix the roof.","waarom":"Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *fix*. Dan de rest: *the roof*."},
+          {"vertaling":"Mijn broers kunnen de tv uitzetten.","woorden":["off","can","TV","my","turn","the","brothers"],"antwoord":"My brothers can turn off the TV.","waarom":"Eerst wie of wat: *my brothers*. Dan *can*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*.","ookGoed":["My brothers can turn the TV off."]},
+          {"vertaling":"Wij kunnen onze fiets niet verkopen.","woorden":["sell","our","we","bike","can't"],"antwoord":"We can't sell our bike.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *sell*. Dan de rest: *our bike*."},
+          {"vertaling":"Hij kan de buren helpen.","woorden":["the","he","can","neighbours","help"],"antwoord":"He can help the neighbours.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *help*. Dan de rest: *the neighbours*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Jij kunt in het park rennen.","woorden":["park","runs","run","you","can","the","in"],"over":"runs","antwoord":"You can run in the park.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *run*. Dan de rest: *in the park*.","ookGoed":["In the park you can run."]},
+          {"vertaling":"Zij kan een sneeuwpop maken.","woorden":["build","she","builds","a","can","snowman"],"over":"builds","antwoord":"She can build a snowman.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *build*. Dan de rest: *a snowman*."},
+          {"vertaling":"De kinderen kunnen niet in een koor zingen.","woorden":["choir","can't","children","sings","sing","a","in","the"],"over":"sings","antwoord":"The children can't sing in a choir.","waarom":"Eerst wie of wat: *the children*. Dan *can't*. Dan het werkwoord: *sing*. Dan de rest: *in a choir*."},
+          {"vertaling":"Ik kan mijn haar wassen.","woorden":["hair","wash","washes","I","my","can"],"over":"washes","antwoord":"I can wash my hair.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *wash*. Dan de rest: *my hair*."},
+          {"vertaling":"Wij kunnen een bericht sturen.","woorden":["message","can","sends","we","send","a"],"over":"sends","antwoord":"We can send a message.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *send*. Dan de rest: *a message*."},
+          {"vertaling":"Hij kan geen puzzel maken.","woorden":["a","does","puzzle","do","can't","he"],"over":"does","antwoord":"He can't do a puzzle.","waarom":"Eerst wie of wat: *he*. Dan *can't*. Dan het werkwoord: *do*. Dan de rest: *a puzzle*."},
+          {"vertaling":"De jongens kunnen volleyballen.","woorden":["play","can","the","boys","volleyball","plays"],"over":"plays","antwoord":"The boys can play volleyball.","waarom":"Eerst wie of wat: *the boys*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *volleyball*."},
+          {"vertaling":"Emma kan de kaartjes kopen.","woorden":["can","tickets","Emma","the","buys","buy"],"over":"buys","antwoord":"Emma can buy the tickets.","waarom":"Eerst wie of wat: *Emma*. Dan *can*. Dan het werkwoord: *buy*. Dan de rest: *the tickets*."},
+          {"vertaling":"Mijn moeder kan de vloer vegen.","woorden":["the","my","mum","can","floor","sweeps","sweep"],"over":"sweeps","antwoord":"My mum can sweep the floor.","waarom":"Eerst wie of wat: *my mum*. Dan *can*. Dan het werkwoord: *sweep*. Dan de rest: *the floor*."},
+          {"vertaling":"Zij kan geen filmpje maken.","woorden":["a","can't","video","makes","make","she"],"over":"makes","antwoord":"She can't make a video.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *make*. Dan de rest: *a video*."}] },
+        { "soort": "ordenen", "opdracht": "Zeg dat het niet kan of niet mag.", "vragen": [
+          {"van":"I can drive a car.","vertaling":"Ik kan geen auto rijden.","woorden":["a","drive","I","car","can't"],"antwoord":"I can't drive a car.","waarom":70},
+          {"van":"She can speak German.","vertaling":"Zij kan geen Duits spreken.","woorden":["speak","can't","she","German"],"antwoord":"She can't speak German.","waarom":70},
+          {"van":"We can play outside.","vertaling":"Wij kunnen niet buiten spelen.","woorden":["outside","we","can't","play"],"antwoord":"We can't play outside.","waarom":70},
+          {"van":"They can swim in the lake.","vertaling":"Zij kunnen niet in het meer zwemmen.","woorden":["can't","they","in","the","swim","lake"],"antwoord":"They can't swim in the lake.","waarom":70,"ookGoed":["In the lake they can't swim."]},
+          {"van":"My uncle can catch a fish.","vertaling":"Mijn oom kan geen vis vangen.","woorden":["can't","fish","uncle","my","catch","a"],"antwoord":"My uncle can't catch a fish.","waarom":70},
+          {"van":"Tom and Lisa can play volleyball.","vertaling":"Tom en Lisa kunnen niet volleyballen.","woorden":["play","Tom","and","Lisa","volleyball","can't"],"antwoord":"Tom and Lisa can't play volleyball.","waarom":70,"ookGoed":["Lisa and Tom can't play volleyball."]},
+          {"van":"He can cycle to work.","vertaling":"Hij kan niet naar zijn werk fietsen.","woorden":["cycle","can't","work","to","he"],"antwoord":"He can't cycle to work.","waarom":70},
+          {"van":"They can get up early.","vertaling":"Zij kunnen niet vroeg opstaan.","woorden":["can't","up","they","get","early"],"antwoord":"They can't get up early.","waarom":70},
+          {"van":"My parents can play the drums.","vertaling":"Mijn ouders kunnen niet drummen.","woorden":["can't","drums","my","play","parents","the"],"antwoord":"My parents can't play the drums.","waarom":70},
+          {"van":"She can fix the roof.","vertaling":"Zij kan het dak niet repareren.","woorden":["can't","roof","fix","she","the"],"antwoord":"She can't fix the roof.","waarom":70}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Mijn broer kan geen berg beklimmen.","woorden":["can't","brother","a","my","mountain","climb"],"antwoord":"My brother can't climb a mountain.","waarom":"Eerst wie of wat: *my brother*. Dan *can't*. Dan het werkwoord: *climb*. Dan de rest: *a mountain*."},
+          {"vertaling":"Zij kunnen hun vrienden uitnodigen.","woorden":["can","friends","invite","they","their"],"antwoord":"They can invite their friends.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *invite*. Dan de rest: *their friends*."},
+          {"vertaling":"Ik kan iets te drinken bestellen.","woorden":["drink","order","a","I","can"],"antwoord":"I can order a drink.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *order*. Dan de rest: *a drink*."},
+          {"vertaling":"Zij kan niet in een koor zingen.","woorden":["choir","can't","in","sing","a","she"],"antwoord":"She can't sing in a choir.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *sing*. Dan de rest: *in a choir*."},
+          {"vertaling":"Tom en Lisa kunnen geld sparen.","woorden":["and","can","save","money","Tom","Lisa","some"],"antwoord":"Tom and Lisa can save some money.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *can*. Dan het werkwoord: *save*. Dan de rest: *some money*.","ookGoed":["Lisa and Tom can save some money."]},
+          {"vertaling":"Jij kunt niet schaatsen.","woorden":["go","skating","can't","you"],"antwoord":"You can't go skating.","waarom":"Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *go*. Dan de rest: *skating*."},
+          {"vertaling":"De meisjes kunnen de deur dichtdoen.","woorden":["close","can","door","the","girls","the"],"antwoord":"The girls can close the door.","waarom":"Eerst wie of wat: *the girls*. Dan *can*. Dan het werkwoord: *close*. Dan de rest: *the door*."},
+          {"vertaling":"Wij kunnen niet op een boerderij werken.","woorden":["can't","we","farm","a","work","on"],"antwoord":"We can't work on a farm.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *work*. Dan de rest: *on a farm*."},
+          {"vertaling":"Mijn moeder kan in de zee zwemmen.","woorden":["in","my","swim","the","mum","sea","can"],"antwoord":"My mum can swim in the sea.","waarom":"Eerst wie of wat: *my mum*. Dan *can*. Dan het werkwoord: *swim*. Dan de rest: *in the sea*.","ookGoed":["In the sea my mum can swim."]},
+          {"vertaling":"De jongens kunnen vroeg opstaan.","woorden":["can","up","boys","get","early","the"],"antwoord":"The boys can get up early.","waarom":"Eerst wie of wat: *the boys*. Dan *can*. Dan het werkwoord: *get up*. Dan de rest: *early*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Ik kan het hek verven.","woorden":["fence","the","paint","can","I"],"antwoord":"I can paint the fence.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *paint*. Dan de rest: *the fence*."},
+          {"vertaling":"Zij kan op een paard rijden.","woorden":["can","she","a","ride","horse"],"antwoord":"She can ride a horse.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *ride*. Dan de rest: *a horse*."},
+          {"vertaling":"Sam kan niet in een toneelstuk spelen.","woorden":["act","play","can't","Sam","in","a"],"antwoord":"Sam can't act in a play.","waarom":"Eerst wie of wat: *Sam*. Dan *can't*. Dan het werkwoord: *act*. Dan de rest: *in a play*."},
+          {"vertaling":"Jij kunt naar school lopen.","woorden":["school","can","walk","you","to"],"antwoord":"You can walk to school.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *walk*. Dan de rest: *to school*."},
+          {"vertaling":"Hij kan zijn moeder helpen.","woorden":["his","help","he","can","mum"],"antwoord":"He can help his mum.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *help*. Dan de rest: *his mum*."},
+          {"vertaling":"Zij kunnen het avondeten klaarmaken.","woorden":["dinner","they","can","cook"],"antwoord":"They can cook dinner.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *cook*. Dan de rest: *dinner*."},
+          {"vertaling":"Lisa kan geen piano spelen.","woorden":["play","Lisa","can't","piano","the"],"antwoord":"Lisa can't play the piano.","waarom":"Eerst wie of wat: *Lisa*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *the piano*."},
+          {"vertaling":"Ik kan een boomhut bouwen.","woorden":["build","I","a","treehouse","can"],"antwoord":"I can build a treehouse.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *build*. Dan de rest: *a treehouse*."},
+          {"vertaling":"Zij kan de keuken niet verven.","woorden":["can't","kitchen","the","paint","she"],"antwoord":"She can't paint the kitchen.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *paint*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Mijn vader kan een e-mail schrijven.","woorden":["can","an","email","my","write","dad"],"antwoord":"My dad can write an email.","waarom":"Eerst wie of wat: *my dad*. Dan *can*. Dan het werkwoord: *write*. Dan de rest: *an email*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"De meisjes kunnen een verhaal vertellen.","woorden":["can","the","a","tell","girls","tells","story"],"over":"tells","antwoord":"The girls can tell a story.","waarom":"Eerst wie of wat: *the girls*. Dan *can*. Dan het werkwoord: *tell*. Dan de rest: *a story*."},
+          {"vertaling":"De jongen kan schaatsen.","woorden":["goes","go","skating","can","the","boy"],"over":"goes","antwoord":"The boy can go skating.","waarom":"Eerst wie of wat: *the boy*. Dan *can*. Dan het werkwoord: *go*. Dan de rest: *skating*."},
+          {"vertaling":"Wij kunnen niet basketballen.","woorden":["plays","basketball","play","can't","we"],"over":"plays","antwoord":"We can't play basketball.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *basketball*."},
+          {"vertaling":"Mijn vader kan brood bakken.","woorden":["dad","can","bread","my","bakes","bake"],"over":"bakes","antwoord":"My dad can bake bread.","waarom":"Eerst wie of wat: *my dad*. Dan *can*. Dan het werkwoord: *bake*. Dan de rest: *bread*."},
+          {"vertaling":"Mijn tante kan een verhaal schrijven.","woorden":["write","my","aunt","can","writes","a","story"],"over":"writes","antwoord":"My aunt can write a story.","waarom":"Eerst wie of wat: *my aunt*. Dan *can*. Dan het werkwoord: *write*. Dan de rest: *a story*."},
+          {"vertaling":"Tom en Lisa kunnen een boomhut bouwen.","woorden":["Lisa","can","treehouse","build","and","Tom","a","builds"],"over":"builds","antwoord":"Tom and Lisa can build a treehouse.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *can*. Dan het werkwoord: *build*. Dan de rest: *a treehouse*.","ookGoed":["Lisa and Tom can build a treehouse."]},
+          {"vertaling":"Jij kunt de deur niet dichtdoen.","woorden":["closes","close","can't","door","the","you"],"over":"closes","antwoord":"You can't close the door.","waarom":"Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *close*. Dan de rest: *the door*."},
+          {"vertaling":"Amir kan de vraag beantwoorden.","woorden":["can","Amir","the","question","answer","answers"],"over":"answers","antwoord":"Amir can answer the question.","waarom":"Eerst wie of wat: *Amir*. Dan *can*. Dan het werkwoord: *answer*. Dan de rest: *the question*."},
+          {"vertaling":"Ik kan afwassen.","woorden":["the","can","washing-up","do","I","does"],"over":"does","antwoord":"I can do the washing-up.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *do*. Dan de rest: *the washing-up*."},
+          {"vertaling":"Sam kan zijn fiets niet repareren.","woorden":["can't","Sam","fixes","his","bike","fix"],"over":"fixes","antwoord":"Sam can't fix his bike.","waarom":"Eerst wie of wat: *Sam*. Dan *can't*. Dan het werkwoord: *fix*. Dan de rest: *his bike*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Mijn zus kan haar kamer opruimen.","woorden":["sister","tidy","her","can","room","my"],"antwoord":"My sister can tidy her room.","waarom":"Eerst wie of wat: *my sister*. Dan *can*. Dan het werkwoord: *tidy*. Dan de rest: *her room*."},
+          {"vertaling":"Wij kunnen geen taart bakken.","woorden":["bake","can't","we","a","cake"],"antwoord":"We can't bake a cake.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *bake*. Dan de rest: *a cake*."},
+          {"vertaling":"De kinderen kunnen in het park rennen.","woorden":["children","the","the","park","in","run","can"],"antwoord":"The children can run in the park.","waarom":"Eerst wie of wat: *the children*. Dan *can*. Dan het werkwoord: *run*. Dan de rest: *in the park*.","ookGoed":["In the park the children can run."]},
+          {"vertaling":"Hij kan niet drummen.","woorden":["play","can't","the","he","drums"],"antwoord":"He can't play the drums.","waarom":"Eerst wie of wat: *he*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *the drums*."},
+          {"vertaling":"Mijn vrienden kunnen de badkamer schoonmaken.","woorden":["bathroom","friends","clean","the","can","my"],"antwoord":"My friends can clean the bathroom.","waarom":"Eerst wie of wat: *my friends*. Dan *can*. Dan het werkwoord: *clean*. Dan de rest: *the bathroom*."},
+          {"vertaling":"Zij kunnen niet naar school fietsen.","woorden":["school","to","cycle","can't","they"],"antwoord":"They can't cycle to school.","waarom":"Eerst wie of wat: *they*. Dan *can't*. Dan het werkwoord: *cycle*. Dan de rest: *to school*."},
+          {"vertaling":"Onze buren kunnen de planten water geven.","woorden":["plants","can","neighbours","our","water","the"],"antwoord":"Our neighbours can water the plants.","waarom":"Eerst wie of wat: *our neighbours*. Dan *can*. Dan het werkwoord: *water*. Dan de rest: *the plants*."},
+          {"vertaling":"Zij kan naar haar werk fietsen.","woorden":["work","can","she","cycle","to"],"antwoord":"She can cycle to work.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *cycle*. Dan de rest: *to work*."},
+          {"vertaling":"Jij kunt je bureau opruimen.","woorden":["desk","can","you","your","tidy"],"antwoord":"You can tidy your desk.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *tidy*. Dan de rest: *your desk*."},
+          {"vertaling":"Mijn broers kunnen geen sneeuwpop maken.","woorden":["snowman","a","brothers","build","can't","my"],"antwoord":"My brothers can't build a snowman.","waarom":"Eerst wie of wat: *my brothers*. Dan *can't*. Dan het werkwoord: *build*. Dan de rest: *a snowman*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Wij kunnen op een boerderij werken.","woorden":["work","on","we","a","works","farm","can"],"over":"works","antwoord":"We can work on a farm.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *work*. Dan de rest: *on a farm*."},
+          {"vertaling":"Mijn vrienden kunnen geen vis vangen.","woorden":["friends","catches","my","fish","a","catch","can't"],"over":"catches","antwoord":"My friends can't catch a fish.","waarom":"Eerst wie of wat: *my friends*. Dan *can't*. Dan het werkwoord: *catch*. Dan de rest: *a fish*."},
+          {"vertaling":"Hij kan voetballen.","woorden":["can","he","plays","play","football"],"over":"plays","antwoord":"He can play football.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *football*."},
+          {"vertaling":"Mijn zus kan niet hockeyen.","woorden":["hockey","play","sister","can't","my","plays"],"over":"plays","antwoord":"My sister can't play hockey.","waarom":"Eerst wie of wat: *my sister*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *hockey*."},
+          {"vertaling":"Zij kunnen een schilderij maken.","woorden":["can","they","picture","paints","paint","a"],"over":"paints","antwoord":"They can paint a picture.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *paint*. Dan de rest: *a picture*."},
+          {"vertaling":"Jij kunt de kat voeren.","woorden":["feed","cat","feeds","you","can","the"],"over":"feeds","antwoord":"You can feed the cat.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *feed*. Dan de rest: *the cat*."},
+          {"vertaling":"Mijn ouders kunnen het gras maaien.","woorden":["the","my","parents","cut","grass","cuts","can"],"over":"cuts","antwoord":"My parents can cut the grass.","waarom":"Eerst wie of wat: *my parents*. Dan *can*. Dan het werkwoord: *cut*. Dan de rest: *the grass*."},
+          {"vertaling":"Ik kan de rekening niet betalen.","woorden":["can't","bill","I","pay","the","pays"],"over":"pays","antwoord":"I can't pay the bill.","waarom":"Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *pay*. Dan de rest: *the bill*."},
+          {"vertaling":"Mijn broer kan een brief schrijven.","woorden":["a","brother","letter","write","my","writes","can"],"over":"writes","antwoord":"My brother can write a letter.","waarom":"Eerst wie of wat: *my brother*. Dan *can*. Dan het werkwoord: *write*. Dan de rest: *a letter*."},
+          {"vertaling":"Wij kunnen niet met de trein reizen.","woorden":["can't","train","travels","by","we","travel"],"over":"travels","antwoord":"We can't travel by train.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *travel*. Dan de rest: *by train*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Wij kunnen een verjaardagskaart maken.","woorden":["can","we","birthday","a","card","make"],"antwoord":"We can make a birthday card.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *make*. Dan de rest: *a birthday card*."},
+          {"vertaling":"Mijn ouders kunnen geen appels plukken.","woorden":["parents","can't","apples","my","pick"],"antwoord":"My parents can't pick apples.","waarom":"Eerst wie of wat: *my parents*. Dan *can't*. Dan het werkwoord: *pick*. Dan de rest: *apples*."},
+          {"vertaling":"Hij kan zijn tanden poetsen.","woorden":["can","he","teeth","his","brush"],"antwoord":"He can brush his teeth.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *brush*. Dan de rest: *his teeth*."},
+          {"vertaling":"Zij kunnen in de keuken dansen.","woorden":["the","can","in","dance","they","kitchen"],"antwoord":"They can dance in the kitchen.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *dance*. Dan de rest: *in the kitchen*.","ookGoed":["In the kitchen they can dance."]},
+          {"vertaling":"Ik kan Engels spreken.","woorden":["can","speak","English","I"],"antwoord":"I can speak English.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *speak*. Dan de rest: *English*."},
+          {"vertaling":"Mijn tante kan niet vissen.","woorden":["aunt","can't","my","go","fishing"],"antwoord":"My aunt can't go fishing.","waarom":"Eerst wie of wat: *my aunt*. Dan *can't*. Dan het werkwoord: *go*. Dan de rest: *fishing*."},
+          {"vertaling":"Zij kan voor tien mensen koken.","woorden":["people","for","can","she","ten","cook"],"antwoord":"She can cook for ten people.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *cook*. Dan de rest: *for ten people*."},
+          {"vertaling":"Tom en Lisa kunnen geen foto's maken.","woorden":["Lisa","and","take","Tom","can't","photos"],"antwoord":"Tom and Lisa can't take photos.","waarom":"Eerst wie of wat: *Tom and Lisa*. Dan *can't*. Dan het werkwoord: *take*. Dan de rest: *photos*.","ookGoed":["Lisa and Tom can't take photos."]},
+          {"vertaling":"Jij kunt je schoenen poetsen.","woorden":["can","your","you","clean","shoes"],"antwoord":"You can clean your shoes.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *clean*. Dan de rest: *your shoes*."},
+          {"vertaling":"De meisjes kunnen geen pannenkoeken bakken.","woorden":["girls","pancakes","can't","the","make"],"antwoord":"The girls can't make pancakes.","waarom":"Eerst wie of wat: *the girls*. Dan *can't*. Dan het werkwoord: *make*. Dan de rest: *pancakes*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Wij kunnen een vis vangen.","woorden":["fish","can","a","catch","we"],"antwoord":"We can catch a fish.","waarom":"Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *catch*. Dan de rest: *a fish*."},
+          {"vertaling":"Hij kan de rekening betalen.","woorden":["pay","can","bill","he","the"],"antwoord":"He can pay the bill.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *pay*. Dan de rest: *the bill*."},
+          {"vertaling":"De jongens kunnen niet in een tent slapen.","woorden":["a","sleep","can't","tent","boys","in","the"],"antwoord":"The boys can't sleep in a tent.","waarom":"Eerst wie of wat: *the boys*. Dan *can't*. Dan het werkwoord: *sleep*. Dan de rest: *in a tent*."},
+          {"vertaling":"Zij kunnen hun Engels oefenen.","woorden":["their","English","they","practise","can"],"antwoord":"They can practise their English.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *practise*. Dan de rest: *their English*."},
+          {"vertaling":"Emma kan niet basketballen.","woorden":["can't","play","basketball","Emma"],"antwoord":"Emma can't play basketball.","waarom":"Eerst wie of wat: *Emma*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *basketball*."},
+          {"vertaling":"Ik kan voetballen.","woorden":["can","play","I","football"],"antwoord":"I can play football.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *football*."},
+          {"vertaling":"Mijn oom kan geen schilderij maken.","woorden":["can't","paint","my","uncle","a","picture"],"antwoord":"My uncle can't paint a picture.","waarom":"Eerst wie of wat: *my uncle*. Dan *can't*. Dan het werkwoord: *paint*. Dan de rest: *a picture*."},
+          {"vertaling":"Zij kan een paard tekenen.","woorden":["can","draw","horse","a","she"],"antwoord":"She can draw a horse.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *draw*. Dan de rest: *a horse*."},
+          {"vertaling":"Sam kan geen strips tekenen.","woorden":["can't","draw","cartoons","Sam"],"antwoord":"Sam can't draw cartoons.","waarom":"Eerst wie of wat: *Sam*. Dan *can't*. Dan het werkwoord: *draw*. Dan de rest: *cartoons*."},
+          {"vertaling":"Jij kunt tennissen.","woorden":["tennis","play","you","can"],"antwoord":"You can play tennis.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *tennis*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Het meisje kan geen mop vertellen.","woorden":["joke","tells","the","tell","can't","girl","a"],"over":"tells","antwoord":"The girl can't tell a joke.","waarom":"Eerst wie of wat: *the girl*. Dan *can't*. Dan het werkwoord: *tell*. Dan de rest: *a joke*."},
+          {"vertaling":"Zij kunnen een boom planten.","woorden":["plants","can","tree","a","they","plant"],"over":"plants","antwoord":"They can plant a tree.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *plant*. Dan de rest: *a tree*."},
+          {"vertaling":"Jij kunt geen strips tekenen.","woorden":["cartoons","you","draw","can't","draws"],"over":"draws","antwoord":"You can't draw cartoons.","waarom":"Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *draw*. Dan de rest: *cartoons*."},
+          {"vertaling":"Lisa kan een Engels boek lezen.","woorden":["an","read","book","reads","English","can","Lisa"],"over":"reads","antwoord":"Lisa can read an English book.","waarom":"Eerst wie of wat: *Lisa*. Dan *can*. Dan het werkwoord: *read*. Dan de rest: *an English book*."},
+          {"vertaling":"Zij kan de bus niet nemen.","woorden":["the","can't","she","takes","bus","take"],"over":"takes","antwoord":"She can't take the bus.","waarom":"Eerst wie of wat: *she*. Dan *can't*. Dan het werkwoord: *take*. Dan de rest: *the bus*."},
+          {"vertaling":"De kinderen kunnen gitaar spelen.","woorden":["guitar","play","the","the","can","plays","children"],"over":"plays","antwoord":"The children can play the guitar.","waarom":"Eerst wie of wat: *the children*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *the guitar*."},
+          {"vertaling":"Ik kan mijn fiets niet verkopen.","woorden":["can't","sells","I","bike","sell","my"],"over":"sells","antwoord":"I can't sell my bike.","waarom":"Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *sell*. Dan de rest: *my bike*."},
+          {"vertaling":"Mijn broers kunnen in een toneelstuk spelen.","woorden":["can","play","a","brothers","act","in","my","acts"],"over":"acts","antwoord":"My brothers can act in a play.","waarom":"Eerst wie of wat: *my brothers*. Dan *can*. Dan het werkwoord: *act*. Dan de rest: *in a play*."},
+          {"vertaling":"Wij kunnen geen pizza bestellen.","woorden":["can't","orders","we","a","order","pizza"],"over":"orders","antwoord":"We can't order a pizza.","waarom":"Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *order*. Dan de rest: *a pizza*."},
+          {"vertaling":"Mijn oom kan een verjaardagskaart maken.","woorden":["makes","my","a","can","make","birthday","uncle","card"],"over":"makes","antwoord":"My uncle can make a birthday card.","waarom":"Eerst wie of wat: *my uncle*. Dan *can*. Dan het werkwoord: *make*. Dan de rest: *a birthday card*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een gewone zin.", "vragen": [
+          {"vertaling":"Hij kan zijn haar wassen.","woorden":["his","hair","can","wash","he"],"antwoord":"He can wash his hair.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *wash*. Dan de rest: *his hair*."},
+          {"vertaling":"De jongen kan het raam niet opendoen.","woorden":["boy","open","the","window","can't","the"],"antwoord":"The boy can't open the window.","waarom":"Eerst wie of wat: *the boy*. Dan *can't*. Dan het werkwoord: *open*. Dan de rest: *the window*."},
+          {"vertaling":"Zij kunnen de keuken schoonmaken.","woorden":["kitchen","clean","they","the","can"],"antwoord":"They can clean the kitchen.","waarom":"Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *clean*. Dan de rest: *the kitchen*."},
+          {"vertaling":"Lisa kan geen filmpje maken.","woorden":["a","Lisa","video","can't","make"],"antwoord":"Lisa can't make a video.","waarom":"Eerst wie of wat: *Lisa*. Dan *can't*. Dan het werkwoord: *make*. Dan de rest: *a video*."},
+          {"vertaling":"Ik kan met mijn vrienden praten.","woorden":["to","friends","my","can","I","talk"],"antwoord":"I can talk to my friends.","waarom":"Eerst wie of wat: *I*. Dan *can*. Dan het werkwoord: *talk*. Dan de rest: *to my friends*."},
+          {"vertaling":"Zij kan een pen lenen.","woorden":["pen","can","she","borrow","a"],"antwoord":"She can borrow a pen.","waarom":"Eerst wie of wat: *she*. Dan *can*. Dan het werkwoord: *borrow*. Dan de rest: *a pen*."},
+          {"vertaling":"Jij kunt thuis blijven.","woorden":["home","can","at","you","stay"],"antwoord":"You can stay at home.","waarom":"Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *stay*. Dan de rest: *at home*."},
+          {"vertaling":"Mijn zus kan geen mop vertellen.","woorden":["sister","tell","a","my","joke","can't"],"antwoord":"My sister can't tell a joke.","waarom":"Eerst wie of wat: *my sister*. Dan *can't*. Dan het werkwoord: *tell*. Dan de rest: *a joke*."},
+          {"vertaling":"Hij kan in een winkel werken.","woorden":["in","shop","can","work","he","a"],"antwoord":"He can work in a shop.","waarom":"Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *work*. Dan de rest: *in a shop*."},
+          {"vertaling":"Mijn vrienden kunnen niet hockeyen.","woorden":["can't","friends","hockey","my","play"],"antwoord":"My friends can't play hockey.","waarom":"Eerst wie of wat: *my friends*. Dan *can't*. Dan het werkwoord: *play*. Dan de rest: *hockey*."}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ het goede woord", "fout": {"cans":"Er komt nooit een s achter *can*.","anders":"Typ *can* of *can't*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"My leg is broken. I ___ walk.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn been is gebroken. Ik kan niet lopen.","waarom":"Mijn been is gebroken. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"___ you help me with my homework?","antwoord":"can","vertaling":"Kun jij mij helpen met mijn huiswerk?","waarom":49,"fout":{"can't":0}},
+          {"zin":"Penguins are birds, but they ___ fly.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Pinguïns zijn vogels, maar zij kunnen niet vliegen.","waarom":42,"fout":{"can":1}},
+          {"zin":"She is a singer. She ___ sing very well.","antwoord":"can","vertaling":"Zij is zangeres. Zij kan heel goed zingen.","waarom":"Zij is zangeres. Het lukt dus: *can*.","fout":{"can't":0}},
+          {"zin":"___ I go to the toilet, please?","antwoord":"can","vertaling":"Mag ik naar het toilet, alsjeblieft?","waarom":"Je vraagt of het mag: *can*.","fout":{"can't":0}},
+          {"zin":"The shop is closed. We ___ buy bread.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De winkel is dicht. Wij kunnen geen brood kopen.","waarom":30,"fout":{"can":1}},
+          {"zin":"The music is too loud. I ___ hear you.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De muziek is te hard. Ik kan jou niet horen.","waarom":"De muziek is te hard. Het lukt dus niet: *can't*.","fout":{"can":1}},
+          {"zin":"My dog is smart. He ___ open the door.","antwoord":"can","vertaling":"Mijn hond is slim. Hij kan de deur opendoen.","waarom":"De hond is slim. Het lukt dus: *can*.","fout":{"can't":0}},
+          {"zin":"Cats are smart. They ___ see in the dark.","antwoord":"can","vertaling":"Katten zijn slim. Zij kunnen in het donker zien.","waarom":"Katten hebben heel goede ogen. Het lukt dus: *can*.","fout":{"can't":0}},
+          {"zin":"The sign says no parking. You ___ park here.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Op het bord staat: niet parkeren. Jij mag hier niet parkeren.","waarom":"Het bord zegt nee. Het mag dus niet: *can't*.","fout":{"can":1}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can't","zin":"Noor is a cook. She ___ make great food.","antwoord":"can","vertaling":"Noor is kok. Zij kan heerlijk eten maken.","waarom":"Zij is kok, dus het lukt. Dan gebruik je *can*.","fout":{"can't":0}},
+          {"foutWoord":"can","zin":"The game is too expensive. I ___ buy it.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het spel is te duur. Ik kan het niet kopen.","waarom":"Het lukt niet, want het is te duur. Dan gebruik je *can't*.","fout":{"can":1}},
+          {"foutWoord":"cans","zin":"Ben is strong. He ___ lift the table.","antwoord":"can","vertaling":"Ben is sterk. Hij kan de tafel optillen.","waarom":14,"fout":{"can't":0}},
+          {"foutWoord":"can't","zin":"Emma is a farmer. She ___ work with animals.","antwoord":"can","vertaling":"Emma is boer. Zij kan met dieren werken.","waarom":40,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"My brother can sing well, but he ___ drive.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer kan goed zingen, maar hij kan niet autorijden.","waarom":42,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"My sister can't cook, but she ___ draw very well.","antwoord":"can","vertaling":"Mijn zus kan niet koken, maar zij kan heel goed tekenen.","waarom":47,"fout":{"can't":0}},
+          {"foutWoord":"can't","zin":"___ you make some tea, please?","antwoord":"can","vertaling":"Kun jij thee zetten, alsjeblieft?","waarom":49,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"It is very windy. We ___ have a picnic.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het waait hard. Wij kunnen niet picknicken.","waarom":8,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"The sun is shining. We ___ swim in the lake.","antwoord":"can","vertaling":"De zon schijnt. Wij kunnen in het meer zwemmen.","waarom":10,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"I don't have my book. I ___ read this text.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ik heb mijn boek niet. Ik kan deze tekst niet lezen.","waarom":13,"fout":{"can":1}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"It is very dark. I ___ read the sign.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het is heel donker. Ik kan het bord niet lezen.","waarom":"Het lukt niet, want het is donker. Dan gebruik je *can't*.","fout":{"can":1}},
+          {"zin":"Lisa is in a band. She ___ play the guitar.","antwoord":"can","vertaling":"Lisa zit in een band. Zij kan gitaar spelen.","waarom":"Zij zit in een band, dus het lukt. Dan gebruik je *can*.","fout":{"can't":0}},
+          {"zin":"___ I open the window, please?","antwoord":"can","vertaling":"Mag ik het raam opendoen, alstublieft?","waarom":"Je vraagt of iets mag. Dan gebruik je *can*.","fout":{"can't":0}},
+          {"zin":"The water is too cold. We ___ swim today.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het water is te koud. Wij kunnen vandaag niet zwemmen.","waarom":"Het gaat niet, want het water is te koud. Dan gebruik je *can't*.","fout":{"can":1}},
+          {"zin":"The shop is open. We ___ buy milk.","antwoord":"can","vertaling":"De winkel is open. Wij kunnen melk kopen.","waarom":57,"fout":{"can't":0}},
+          {"zin":"His phone is broken. He ___ take photos.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Zijn telefoon is kapot. Hij kan geen foto's maken.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is very small. She ___ make tea.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is heel klein. Zij kan geen thee zetten.","waarom":39,"fout":{"can":1}},
+          {"zin":"Emma is a painter. She ___ paint beautiful pictures.","antwoord":"can","vertaling":"Emma is schilder. Zij kan mooie schilderijen maken.","waarom":40,"fout":{"can't":0}},
+          {"zin":"He can ski well, but he ___ drive.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Hij kan goed skiën, maar hij kan niet autorijden.","waarom":42,"fout":{"can":1}},
+          {"zin":"My aunt can't ski, but she ___ draw very well.","antwoord":"can","vertaling":"Mijn tante kan niet skiën, maar zij kan heel goed tekenen.","waarom":47,"fout":{"can't":0}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"___ you open the window, please?","antwoord":"can","vertaling":"Kun jij het raam openen, alsjeblieft?","waarom":49,"fout":{"can't":50}},
+          {"zin":"It is very windy. We ___ paint the fence.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het waait hard. Wij kunnen het hek niet verven.","waarom":8,"fout":{"can":1}},
+          {"zin":"The sun is shining. We ___ play tennis outside.","antwoord":"can","vertaling":"De zon schijnt. Wij kunnen buiten tennissen.","waarom":10,"fout":{"can't":0}},
+          {"zin":"I don't have my glasses. I ___ read this text.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ik heb mijn bril niet. Ik kan deze tekst niet lezen.","waarom":61,"fout":{"can":1}},
+          {"zin":"Ben has a broken leg. He ___ run.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben heeft een gebroken been. Hij kan niet rennen.","waarom":24,"fout":{"can":1}},
+          {"zin":"My sister has a broken arm. She ___ cook.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn zus heeft een gebroken arm. Zij kan niet koken.","waarom":27,"fout":{"can":1}},
+          {"zin":"The shop is closed. We ___ buy milk.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De winkel is dicht. Wij kunnen geen melk kopen.","waarom":30,"fout":{"can":1}},
+          {"zin":"The supermarket is open. We ___ buy bread.","antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen brood kopen.","waarom":34,"fout":{"can't":0}},
+          {"zin":"Her phone is broken. She ___ phone you.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Haar telefoon is kapot. Zij kan jou niet bellen.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is one year old. She ___ write.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is één jaar. Zij kan niet schrijven.","waarom":39,"fout":{"can":1}}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"Ben has a broken leg. He can run.","antwoord":"He can't run.","ookGoed":["Ben has a broken leg. He can't run.","He cannot run.","Ben has a broken leg. He cannot run."],"vertaling":"Ben heeft een gebroken been. Hij kan niet rennen.","waarom":24},
+          {"van":"My sister has a broken arm. She can cook.","antwoord":"She can't cook.","ookGoed":["My sister has a broken arm. She can't cook.","She cannot cook.","My sister has a broken arm. She cannot cook."],"vertaling":"Mijn zus heeft een gebroken arm. Zij kan niet koken.","waarom":27},
+          {"van":"The shop is closed. We can buy milk.","antwoord":"We can't buy milk.","ookGoed":["The shop is closed. We can't buy milk.","We cannot buy milk.","The shop is closed. We cannot buy milk."],"vertaling":"De winkel is dicht. Wij kunnen geen melk kopen.","waarom":30},
+          {"van":"The supermarket is open. We can't buy bread.","antwoord":"We can buy bread.","ookGoed":["The supermarket is open. We can buy bread."],"vertaling":"De supermarkt is open. Wij kunnen brood kopen.","waarom":34},
+          {"van":"Her phone is broken. She can phone you.","antwoord":"She can't phone you.","ookGoed":["Her phone is broken. She can't phone you.","She cannot phone you.","Her phone is broken. She cannot phone you."],"vertaling":"Haar telefoon is kapot. Zij kan jou niet bellen.","waarom":37},
+          {"van":"The baby is one year old. She can write.","antwoord":"She can't write.","ookGoed":["The baby is one year old. She can't write.","She cannot write.","The baby is one year old. She cannot write."],"vertaling":"De baby is één jaar. Zij kan niet schrijven.","waarom":39},
+          {"van":"Emma is a cook. She can't make great soup.","antwoord":"She can make great soup.","ookGoed":["Emma is a cook. She can make great soup."],"vertaling":"Emma is kok. Zij kan heerlijke soep maken.","waarom":40},
+          {"van":"It is snowing. We can have a picnic.","antwoord":"We can't have a picnic.","ookGoed":["It is snowing. We can't have a picnic.","We cannot have a picnic.","It is snowing. We cannot have a picnic."],"vertaling":"Het sneeuwt. Wij kunnen niet picknicken.","waarom":8},
+          {"van":"The sun is shining. You can't have a picnic.","antwoord":"You can have a picnic.","ookGoed":["The sun is shining. You can have a picnic."],"vertaling":"De zon schijnt. Jij kunt picknicken.","waarom":10},
+          {"van":"I don't have my book. I can answer the question.","antwoord":"I can't answer the question.","ookGoed":["I don't have my book. I can't answer the question.","I cannot answer the question.","I don't have my book. I cannot answer the question."],"vertaling":"Ik heb mijn boek niet. Ik kan de vraag niet beantwoorden.","waarom":13}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"Emma is a cook. She ___ make great soup.","antwoord":"can","vertaling":"Emma is kok. Zij kan heerlijke soep maken.","waarom":40,"fout":{"can't":0}},
+          {"zin":"Ben can sing well, but he ___ swim.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben kan goed zingen, maar hij kan niet zwemmen.","waarom":42,"fout":{"can":1}},
+          {"zin":"My sister can't cook, but she ___ drive very well.","antwoord":"can","vertaling":"Mijn zus kan niet koken, maar zij kan heel goed autorijden.","waarom":47,"fout":{"can't":0}},
+          {"zin":"___ you carry this box, please?","antwoord":"can","vertaling":"Kun jij deze doos dragen, alsjeblieft?","waarom":49,"fout":{"can't":50}},
+          {"zin":"It is snowing. We ___ have a picnic.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het sneeuwt. Wij kunnen niet picknicken.","waarom":8,"fout":{"can":1}},
+          {"zin":"The sun is shining. You ___ have a picnic.","antwoord":"can","vertaling":"De zon schijnt. Jij kunt picknicken.","waarom":10,"fout":{"can't":0}},
+          {"zin":"I don't have my book. I ___ answer the question.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ik heb mijn boek niet. Ik kan de vraag niet beantwoorden.","waarom":13,"fout":{"can":1}},
+          {"zin":"My brother has a broken leg. He ___ climb a tree.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer heeft een gebroken been. Hij kan niet in een boom klimmen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Lisa has a broken arm. She ___ write.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Lisa heeft een gebroken arm. Zij kan niet schrijven.","waarom":27,"fout":{"can":1}},
+          {"zin":"The supermarket is closed. We ___ buy tomatoes.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De supermarkt is dicht. Wij kunnen geen tomaten kopen.","waarom":56,"fout":{"can":1}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can","zin":"My brother has a broken leg. He ___ ride a bike.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer heeft een gebroken been. Hij kan niet fietsen.","waarom":24,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"Emma has a broken arm. She ___ swim.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Emma heeft een gebroken arm. Zij kan niet zwemmen.","waarom":27,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"The supermarket is closed. We ___ buy milk.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De supermarkt is dicht. Wij kunnen geen melk kopen.","waarom":56,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"The supermarket is open. We ___ buy eggs.","antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen eieren kopen.","waarom":34,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"His phone is broken. He ___ phone you.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Zijn telefoon is kapot. Hij kan jou niet bellen.","waarom":37,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"The baby is one year old. She ___ ride a bike.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is één jaar. Zij kan niet fietsen.","waarom":39,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"Emma is a singer. She ___ sing very well.","antwoord":"can","vertaling":"Emma is zangeres. Zij kan heel goed zingen.","waarom":40,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"He can run well, but he ___ swim.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Hij kan goed hardlopen, maar hij kan niet zwemmen.","waarom":42,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"Lisa can't sing, but she ___ skate very well.","antwoord":"can","vertaling":"Lisa kan niet zingen, maar zij kan heel goed schaatsen.","waarom":47,"fout":{"can't":0}},
+          {"foutWoord":"can't","zin":"___ you wait for me, please?","antwoord":"can","vertaling":"Kun jij op mij wachten, alsjeblieft?","waarom":49,"fout":{"can't":0}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"The supermarket is open. We ___ buy cheese.","antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen kaas kopen.","waarom":34,"fout":{"can't":0}},
+          {"zin":"My phone is broken. I ___ use the map.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn telefoon is kapot. Ik kan de kaart niet gebruiken.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is very small. She ___ ride a bike.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is heel klein. Zij kan niet fietsen.","waarom":39,"fout":{"can":1}},
+          {"zin":"My brother can run well, but he ___ draw.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer kan goed hardlopen, maar hij kan niet tekenen.","waarom":42,"fout":{"can":1}},
+          {"zin":"Lisa can't sing, but she ___ swim very well.","antwoord":"can","vertaling":"Lisa kan niet zingen, maar zij kan heel goed zwemmen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"It is very windy. We ___ eat outside.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het waait hard. Wij kunnen niet buiten eten.","waarom":8,"fout":{"can":1}},
+          {"zin":"Tom has a broken leg. He ___ ride a bike.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Tom heeft een gebroken been. Hij kan niet fietsen.","waarom":24,"fout":{"can":1}},
+          {"zin":"The sun is shining. The children ___ swim in the lake.","antwoord":"can","vertaling":"De zon schijnt. De kinderen kunnen in het meer zwemmen.","waarom":10,"fout":{"can't":0}},
+          {"zin":"Noor has a broken arm. She ___ swim.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Noor heeft een gebroken arm. Zij kan niet zwemmen.","waarom":27,"fout":{"can":1}},
+          {"zin":"The shop is closed. We ___ buy water.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De winkel is dicht. Wij kunnen geen water kopen.","waarom":30,"fout":{"can":1}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.", "vragen": [
+          {"van":"He can cook.","vertaling":"Hij kan niet koken.","antwoord":"He can't cook.","waarom":70},
+          {"van":"You can swim here.","vertaling":"Je mag hier niet zwemmen.","antwoord":"You can't swim here.","waarom":70},
+          {"van":"I can read this.","vertaling":"Ik kan dit niet lezen.","antwoord":"I can't read this.","waarom":70},
+          {"van":"Noor can play cards.","vertaling":"Noor kan niet kaarten.","antwoord":"Noor can't play cards.","waarom":70},
+          {"van":"My sister can write a poem.","vertaling":"Mijn zus kan geen gedicht schrijven.","antwoord":"My sister can't write a poem.","waarom":70},
+          {"van":"I can take photos of birds.","vertaling":"Ik kan geen foto's van vogels maken.","antwoord":"I can't take photos of birds.","waarom":70},
+          {"van":"They can act in a play.","vertaling":"Zij kunnen niet in een toneelstuk spelen.","antwoord":"They can't act in a play.","waarom":70},
+          {"van":"I can play tennis.","vertaling":"Ik kan niet tennissen.","antwoord":"I can't play tennis.","waarom":70},
+          {"van":"We can swim in the sea.","vertaling":"Wij kunnen niet in de zee zwemmen.","antwoord":"We can't swim in the sea.","waarom":70,"ookGoed":["In the sea we can't swim."]},
+          {"van":"She can paint the kitchen.","vertaling":"Zij kan de keuken niet verven.","antwoord":"She can't paint the kitchen.","waarom":70}] },
+        { "soort": "zin-typen", "opdracht": "Maak een zin met *can* of *can't*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"she / study / for a test","antwoord":"She can study for a test.","vertaling":"Zij kan voor een toets leren.","waarom":72},
+          {"van":"we / make / a salad","antwoord":"We can make a salad.","vertaling":"Wij kunnen een salade maken.","waarom":72},
+          {"van":"Sam / take / photos of birds","antwoord":"Sam can't take photos of birds.","ookGoed":["Sam cannot take photos of birds."],"vertaling":"Sam kan geen foto's van vogels maken.","waarom":73},
+          {"van":"you / open / the window","antwoord":"You can open the window.","vertaling":"Jij kunt het raam opendoen.","waarom":72},
+          {"van":"he / run / in the park","antwoord":"He can run in the park.","vertaling":"Hij kan in het park rennen.","waarom":72,"ookGoed":["In the park he can run."]},
+          {"van":"my sister / do / the washing-up","antwoord":"My sister can do the washing-up.","vertaling":"Mijn zus kan afwassen.","waarom":72},
+          {"van":"I / sleep / in a tent","antwoord":"I can't sleep in a tent.","ookGoed":["I cannot sleep in a tent."],"vertaling":"Ik kan niet in een tent slapen.","waarom":73},
+          {"van":"Emma / walk / the dog","antwoord":"Emma can walk the dog.","vertaling":"Emma kan de hond uitlaten.","waarom":72},
+          {"van":"she / pay / the bill","antwoord":"She can't pay the bill.","ookGoed":["She cannot pay the bill."],"vertaling":"Zij kan de rekening niet betalen.","waarom":73},
+          {"van":"we / work / in a shop","antwoord":"We can work in a shop.","vertaling":"Wij kunnen in een winkel werken.","waarom":72}] },
+        { "soort": "zin-typen", "opdracht": "Er mist één woord. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"He plant a tree.","antwoord":"He can plant a tree.","vertaling":"Hij kan een boom planten.","waarom":72},
+          {"van":"They cycle to work.","antwoord":"They can't cycle to work.","ookGoed":["They cannot cycle to work."],"vertaling":"Zij kunnen niet naar hun werk fietsen.","waarom":73},
+          {"van":"My sister sing in a choir.","antwoord":"My sister can sing in a choir.","vertaling":"Mijn zus kan in een koor zingen.","waarom":72},
+          {"van":"Lisa phone a friend.","antwoord":"Lisa can phone a friend.","vertaling":"Lisa kan een vriend bellen.","waarom":72},
+          {"van":"Amir catch a fish.","antwoord":"Amir can catch a fish.","vertaling":"Amir kan een vis vangen.","waarom":72},
+          {"van":"My uncle answer the phone.","antwoord":"My uncle can answer the phone.","vertaling":"Mijn oom kan de telefoon opnemen.","waarom":72},
+          {"van":"I do yoga.","antwoord":"I can't do yoga.","ookGoed":["I cannot do yoga."],"vertaling":"Ik kan geen yoga doen.","waarom":73},
+          {"van":"The children turn off the TV.","antwoord":"The children can turn off the TV.","vertaling":"De kinderen kunnen de tv uitzetten.","waarom":72,"ookGoed":["The children can turn the TV off."]},
+          {"van":"He draw a horse.","antwoord":"He can't draw a horse.","ookGoed":["He cannot draw a horse."],"vertaling":"Hij kan geen paard tekenen.","waarom":73},
+          {"van":"My parents learn new words.","antwoord":"My parents can learn new words.","vertaling":"Mijn ouders kunnen nieuwe woorden leren.","waarom":72}] },
+        { "soort": "zin-typen", "opdracht": "Kijk bij elke vraag wat je moet doen. Typ de hele zin.", "vragen": [
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"You can play hockey.","vertaling":"Jij kunt niet hockeyen.","antwoord":"You can't play hockey.","waarom":70},
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"They can walk to school.","vertaling":"Zij kunnen niet naar school lopen.","antwoord":"They can't walk to school.","waarom":70},
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"He can play the guitar.","vertaling":"Hij kan geen gitaar spelen.","antwoord":"He can't play the guitar.","waarom":70},
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"She can play the drums.","vertaling":"Zij kan niet drummen.","antwoord":"She can't play the drums.","waarom":70},
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"You can make a video.","vertaling":"Jij kunt geen filmpje maken.","antwoord":"You can't make a video.","waarom":70},
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"Noor can ride a horse.","vertaling":"Noor kan niet op een paard rijden.","antwoord":"Noor can't ride a horse.","waarom":70},
+          {"opdracht":"Zeg dat het niet kan of niet mag.","van":"I can cycle to work.","vertaling":"Ik kan niet naar mijn werk fietsen.","antwoord":"I can't cycle to work.","waarom":70},
+          {"opdracht":"Maak een zin met *can* of *can't*.","vertalingVooraf":true,"van":"Tom / swim / in the lake","antwoord":"Tom can't swim in the lake.","ookGoed":["Tom cannot swim in the lake.","In the lake Tom can't swim."],"vertaling":"Tom kan niet in het meer zwemmen.","waarom":73},
+          {"opdracht":"Eén woord is fout. Typ de hele zin goed.","van":"The shop is open. We can't buy eggs.","antwoord":"We can buy eggs.","ookGoed":["The shop is open. We can buy eggs."],"vertaling":"De winkel is open. Wij kunnen eieren kopen.","waarom":57},
+          {"opdracht":"Er mist één woord.","vertalingVooraf":true,"van":"They paint the fence.","antwoord":"They can't paint the fence.","ookGoed":["They cannot paint the fence."],"vertaling":"Zij kunnen het hek niet verven.","waarom":73}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"The shop is open. We ___ buy eggs.","antwoord":"can","vertaling":"De winkel is open. Wij kunnen eieren kopen.","waarom":57,"fout":{"can't":0}},
+          {"zin":"Her phone is broken. She ___ send a message.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Haar telefoon is kapot. Zij kan geen bericht sturen.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is one year old. She ___ cook dinner.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is één jaar. Zij kan geen eten koken.","waarom":39,"fout":{"can":1}},
+          {"zin":"My brother can cook well, but he ___ skate.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer kan goed koken, maar hij kan niet schaatsen.","waarom":42,"fout":{"can":1}},
+          {"zin":"She can't run, but she ___ skate very well.","antwoord":"can","vertaling":"Zij kan niet hardlopen, maar zij kan heel goed schaatsen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"The sun is shining. We ___ sit in the garden.","antwoord":"can","vertaling":"De zon schijnt. Wij kunnen in de tuin zitten.","waarom":10,"fout":{"can't":0}},
+          {"zin":"It is raining. We ___ paint the fence.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het regent. Wij kunnen het hek niet verven.","waarom":8,"fout":{"can":1}},
+          {"zin":"Tom has a broken leg. He ___ dance.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Tom heeft een gebroken been. Hij kan niet dansen.","waarom":24,"fout":{"can":1}},
+          {"zin":"My sister has a broken arm. She ___ play the guitar.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn zus heeft een gebroken arm. Zij kan geen gitaar spelen.","waarom":27,"fout":{"can":1}},
+          {"zin":"The supermarket is closed. We ___ buy fruit.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De supermarkt is dicht. Wij kunnen geen fruit kopen.","waarom":56,"fout":{"can":1}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can","zin":"It is raining. We ___ sit in the garden.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het regent. Wij kunnen niet in de tuin zitten.","waarom":8,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"The sun is shining. The children ___ eat outside.","antwoord":"can","vertaling":"De zon schijnt. De kinderen kunnen buiten eten.","waarom":10,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"I don't have my glasses. I ___ do my homework.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ik heb mijn bril niet. Ik kan mijn huiswerk niet maken.","waarom":61,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"Sam has a broken leg. He ___ dance.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Sam heeft een gebroken been. Hij kan niet dansen.","waarom":24,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"Noor has a broken arm. She ___ carry her bag.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Noor heeft een gebroken arm. Zij kan haar tas niet dragen.","waarom":27,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"The supermarket is closed. We ___ buy bread.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De supermarkt is dicht. Wij kunnen geen brood kopen.","waarom":56,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"The shop is open. We ___ buy water.","antwoord":"can","vertaling":"De winkel is open. Wij kunnen water kopen.","waarom":57,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"Her phone is broken. She ___ listen to music.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Haar telefoon is kapot. Zij kan niet naar muziek luisteren.","waarom":37,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"The baby is one year old. She ___ speak English.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is één jaar. Zij kan geen Engels spreken.","waarom":39,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"Emma is a swimmer. She ___ swim very fast.","antwoord":"can","vertaling":"Emma is zwemster. Zij kan heel snel zwemmen.","waarom":40,"fout":{"can't":0}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"The shop is open. We ___ buy tomatoes.","antwoord":"can","vertaling":"De winkel is open. Wij kunnen tomaten kopen.","waarom":57,"fout":{"can't":0}},
+          {"zin":"His phone is broken. He ___ watch videos.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Zijn telefoon is kapot. Hij kan geen filmpjes kijken.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is one year old. She ___ count to ten.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is één jaar. Zij kan niet tot tien tellen.","waarom":39,"fout":{"can":1}},
+          {"zin":"My cousin can sing well, but he ___ drive.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn neef kan goed zingen, maar hij kan niet autorijden.","waarom":42,"fout":{"can":1}},
+          {"zin":"My aunt can't sing, but she ___ swim very well.","antwoord":"can","vertaling":"Mijn tante kan niet zingen, maar zij kan heel goed zwemmen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"It is very windy. We ___ sit in the garden.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het waait hard. Wij kunnen niet in de tuin zitten.","waarom":8,"fout":{"can":1}},
+          {"zin":"My brother has a broken leg. He ___ play football.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer heeft een gebroken been. Hij kan niet voetballen.","waarom":24,"fout":{"can":1}},
+          {"zin":"The sun is shining. You ___ eat outside.","antwoord":"can","vertaling":"De zon schijnt. Jij kunt buiten eten.","waarom":10,"fout":{"can't":0}},
+          {"zin":"Emma has a broken arm. She ___ carry her bag.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Emma heeft een gebroken arm. Zij kan haar tas niet dragen.","waarom":27,"fout":{"can":1}},
+          {"zin":"The supermarket is open. We ___ buy water.","antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen water kopen.","waarom":34,"fout":{"can't":0}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"His phone is broken. He ___ listen to music.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Zijn telefoon is kapot. Hij kan niet naar muziek luisteren.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is very small. She ___ read.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is heel klein. Zij kan niet lezen.","waarom":39,"fout":{"can":1}},
+          {"zin":"He can run well, but he ___ skate.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Hij kan goed hardlopen, maar hij kan niet schaatsen.","waarom":42,"fout":{"can":1}},
+          {"zin":"She can't ski, but she ___ skate very well.","antwoord":"can","vertaling":"Zij kan niet skiën, maar zij kan heel goed schaatsen.","waarom":47,"fout":{"can't":0}},
+          {"zin":"The sun is shining. The children ___ play tennis outside.","antwoord":"can","vertaling":"De zon schijnt. De kinderen kunnen buiten tennissen.","waarom":10,"fout":{"can't":0}},
+          {"zin":"It is raining. We ___ have a picnic.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het regent. Wij kunnen niet picknicken.","waarom":8,"fout":{"can":1}},
+          {"zin":"Sam has a broken leg. He ___ climb a tree.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Sam heeft een gebroken been. Hij kan niet in een boom klimmen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Lisa has a broken arm. She ___ cook.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Lisa heeft een gebroken arm. Zij kan niet koken.","waarom":27,"fout":{"can":1}},
+          {"zin":"My phone is broken. I ___ phone you.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn telefoon is kapot. Ik kan jou niet bellen.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is one year old. She ___ drive a car.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is één jaar. Zij kan geen auto rijden.","waarom":39,"fout":{"can":1}}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"My brother has a broken leg. He can climb a tree.","antwoord":"He can't climb a tree.","ookGoed":["My brother has a broken leg. He can't climb a tree.","He cannot climb a tree.","My brother has a broken leg. He cannot climb a tree."],"vertaling":"Mijn broer heeft een gebroken been. Hij kan niet in een boom klimmen.","waarom":24},
+          {"van":"The supermarket is closed. We can buy tomatoes.","antwoord":"We can't buy tomatoes.","ookGoed":["The supermarket is closed. We can't buy tomatoes.","We cannot buy tomatoes.","The supermarket is closed. We cannot buy tomatoes."],"vertaling":"De supermarkt is dicht. Wij kunnen geen tomaten kopen.","waarom":56},
+          {"van":"The supermarket is open. We can't buy cheese.","antwoord":"We can buy cheese.","ookGoed":["The supermarket is open. We can buy cheese."],"vertaling":"De supermarkt is open. Wij kunnen kaas kopen.","waarom":34},
+          {"van":"My phone is broken. I can use the map.","antwoord":"I can't use the map.","ookGoed":["My phone is broken. I can't use the map.","I cannot use the map.","My phone is broken. I cannot use the map."],"vertaling":"Mijn telefoon is kapot. Ik kan de kaart niet gebruiken.","waarom":37},
+          {"van":"The baby is very small. She can ride a bike.","antwoord":"She can't ride a bike.","ookGoed":["The baby is very small. She can't ride a bike.","She cannot ride a bike.","The baby is very small. She cannot ride a bike."],"vertaling":"De baby is heel klein. Zij kan niet fietsen.","waarom":39},
+          {"van":"It is very windy. We can eat outside.","antwoord":"We can't eat outside.","ookGoed":["It is very windy. We can't eat outside.","We cannot eat outside.","It is very windy. We cannot eat outside."],"vertaling":"Het waait hard. Wij kunnen niet buiten eten.","waarom":8},
+          {"van":"The sun is shining. The children can't swim in the lake.","antwoord":"The children can swim in the lake.","ookGoed":["The sun is shining. The children can swim in the lake.","In the lake the children can swim."],"vertaling":"De zon schijnt. De kinderen kunnen in het meer zwemmen.","waarom":10},
+          {"van":"Tom has a broken leg. He can ride a bike.","antwoord":"He can't ride a bike.","ookGoed":["Tom has a broken leg. He can't ride a bike.","He cannot ride a bike.","Tom has a broken leg. He cannot ride a bike."],"vertaling":"Tom heeft een gebroken been. Hij kan niet fietsen.","waarom":24},
+          {"van":"Noor has a broken arm. She can swim.","antwoord":"She can't swim.","ookGoed":["Noor has a broken arm. She can't swim.","She cannot swim.","Noor has a broken arm. She cannot swim."],"vertaling":"Noor heeft een gebroken arm. Zij kan niet zwemmen.","waarom":27},
+          {"van":"The shop is closed. We can buy water.","antwoord":"We can't buy water.","ookGoed":["The shop is closed. We can't buy water.","We cannot buy water.","The shop is closed. We cannot buy water."],"vertaling":"De winkel is dicht. Wij kunnen geen water kopen.","waarom":30}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"Ben can cook well, but he ___ draw.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben kan goed koken, maar hij kan niet tekenen.","waarom":42,"fout":{"can":1}},
+          {"zin":"Lisa can't cook, but she ___ drive very well.","antwoord":"can","vertaling":"Lisa kan niet koken, maar zij kan heel goed autorijden.","waarom":47,"fout":{"can't":0}},
+          {"zin":"It is snowing. We ___ play tennis outside.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het sneeuwt. Wij kunnen niet buiten tennissen.","waarom":8,"fout":{"can":1}},
+          {"zin":"Ben has a broken leg. He ___ ride a bike.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben heeft een gebroken been. Hij kan niet fietsen.","waarom":24,"fout":{"can":1}},
+          {"zin":"The sun is shining. We ___ have a picnic.","antwoord":"can","vertaling":"De zon schijnt. Wij kunnen picknicken.","waarom":10,"fout":{"can't":0}},
+          {"zin":"Noor has a broken arm. She ___ write.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Noor heeft een gebroken arm. Zij kan niet schrijven.","waarom":27,"fout":{"can":1}},
+          {"zin":"Her phone is broken. She ___ take photos.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Haar telefoon is kapot. Zij kan geen foto's maken.","waarom":37,"fout":{"can":1}},
+          {"zin":"The baby is very small. She ___ speak English.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De baby is heel klein. Zij kan geen Engels spreken.","waarom":39,"fout":{"can":1}},
+          {"zin":"My cousin can ski well, but he ___ swim.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn neef kan goed skiën, maar hij kan niet zwemmen.","waarom":42,"fout":{"can":1}},
+          {"zin":"My sister can't run, but she ___ draw very well.","antwoord":"can","vertaling":"Mijn zus kan niet hardlopen, maar zij kan heel goed tekenen.","waarom":47,"fout":{"can't":0}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"can","zin":"Ben can ski well, but he ___ draw.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben kan goed skiën, maar hij kan niet tekenen.","waarom":42,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"My aunt can't ski, but she ___ swim very well.","antwoord":"can","vertaling":"Mijn tante kan niet skiën, maar zij kan heel goed zwemmen.","waarom":47,"fout":{"can't":0}},
+          {"foutWoord":"can't","zin":"___ you spell your name, please?","antwoord":"can","vertaling":"Kun jij jouw naam spellen, alsjeblieft?","waarom":49,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"It is snowing. We ___ eat outside.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Het sneeuwt. Wij kunnen niet buiten eten.","waarom":8,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"The sun is shining. You ___ swim in the lake.","antwoord":"can","vertaling":"De zon schijnt. Jij kunt in het meer zwemmen.","waarom":10,"fout":{"can't":0}},
+          {"foutWoord":"can","zin":"I don't have my book. I ___ learn the words.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ik heb mijn boek niet. Ik kan de woorden niet leren.","waarom":13,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"Ben has a broken leg. He ___ play football.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben heeft een gebroken been. Hij kan niet voetballen.","waarom":24,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"Lisa has a broken arm. She ___ play the guitar.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Lisa heeft een gebroken arm. Zij kan geen gitaar spelen.","waarom":27,"fout":{"can":1}},
+          {"foutWoord":"can","zin":"The shop is closed. We ___ buy cheese.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"De winkel is dicht. Wij kunnen geen kaas kopen.","waarom":30,"fout":{"can":1}},
+          {"foutWoord":"can't","zin":"The supermarket is open. We ___ buy fruit.","antwoord":"can","vertaling":"De supermarkt is open. Wij kunnen fruit kopen.","waarom":34,"fout":{"can't":0}}] },
+        { "soort": "typen", "opdracht": "Lees de hele tekst. Typ *can* of *can't*.", "vragen": [
+          {"zin":"My brother has a broken leg. He ___ go swimming.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer heeft een gebroken been. Hij kan niet gaan zwemmen.","waarom":24,"fout":{"can":1}},
+          {"zin":"My sister has a broken arm. She ___ swim.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn zus heeft een gebroken arm. Zij kan niet zwemmen.","waarom":27,"fout":{"can":1}},
+          {"zin":"Tom has a broken leg. He ___ run.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Tom heeft een gebroken been. Hij kan niet rennen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Lisa has a broken arm. She ___ carry her bag.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Lisa heeft een gebroken arm. Zij kan haar tas niet dragen.","waarom":27,"fout":{"can":1}},
+          {"zin":"Ben has a broken leg. He ___ dance.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Ben heeft een gebroken been. Hij kan niet dansen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Noor has a broken arm. She ___ cook.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Noor heeft een gebroken arm. Zij kan niet koken.","waarom":27,"fout":{"can":1}},
+          {"zin":"Sam has a broken leg. He ___ play football.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Sam heeft een gebroken been. Hij kan niet voetballen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Emma has a broken arm. She ___ play the guitar.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Emma heeft een gebroken arm. Zij kan geen gitaar spelen.","waarom":27,"fout":{"can":1}},
+          {"zin":"My brother has a broken leg. He ___ run.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Mijn broer heeft een gebroken been. Hij kan niet rennen.","waarom":24,"fout":{"can":1}},
+          {"zin":"Sam has a broken leg. He ___ ride a bike.","antwoord":"can't","ookGoed":{"cannot":71},"vertaling":"Sam heeft een gebroken been. Hij kan niet fietsen.","waarom":24,"fout":{"can":1}}] }
+      ] }
+  ],
+  "teksten": [
+    "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?",
+    "*can* betekent: het lukt, of het mag. Past dat hier?",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *play*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *plays*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *swim*.",
+    "Na *can* komt nooit *to*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *cycle*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cycles*.",
+    "Dat gaat niet met dit weer. Het lukt dus niet: *can't*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *talk*.",
+    "De zon schijnt. Het lukt dus: *can*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *plant*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *plants*.",
+    "Ik heb mijn boek niet. Het lukt dus niet: *can't*.",
+    "*can* verandert nooit. Er komt geen *s* achter.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *draw*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *read*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *order*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *go*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *write*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *run*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *runs*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *cook*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cooks*.",
+    "Zijn been is gebroken. Het lukt dus niet: *can't*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *sing*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *sings*.",
+    "Haar arm is gebroken. Het lukt dus niet: *can't*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *do*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *does*.",
+    "De winkel is dicht. Het lukt dus niet: *can't*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *buy*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *make*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *makes*.",
+    "De supermarkt is open. Het lukt dus: *can*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *turn*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *turns*.",
+    "De telefoon is kapot. Het lukt dus niet: *can't*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *goes*.",
+    "Een baby is daar te klein voor. Het lukt dus niet: *can't*.",
+    "Het is haar werk of sport. Het lukt dus: *can*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *bake*.",
+    "Er staat *but*: maar. Het lukt dus niet: *can't*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *take*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *help*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *fix*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *clean*.",
+    "Er staat *but*: maar. Het lukt dus wel: *can*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cleans*.",
+    "Je vraagt of het lukt: *can*.",
+    "Er staat *please*. Je vraagt om hulp. Dan gebruik je geen *not*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *paint*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *paints*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *answer*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *answers*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *sleep*.",
+    "De supermarkt is dicht. Het lukt dus niet: *can't*.",
+    "De winkel is open. Het lukt dus: *can*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *helps*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *close*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *closes*.",
+    "Ik heb mijn bril niet. Het lukt dus niet: *can't*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *wash*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *washes*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *phone*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *dance*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *dances*.",
+    "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *send*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *sends*.",
+    "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *writes*.",
+    "*can* wordt *can't*. Het werkwoord erachter verandert niet.",
+    "*cannot* is de lange vorm van *can't*. Dat is ook goed.",
+    "In de Nederlandse zin staat geen *niet* of *geen*. Dan gebruik je *can*.",
+    "In de Nederlandse zin staat *niet* of *geen*. Dan gebruik je *can't*."
   ]
 }

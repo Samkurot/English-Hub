@@ -2,22 +2,16 @@
   "id": "my-your",
   "niveau": "pre-a1",
   "titel": "Possessive adjectives",
-  "minuten": 25,
   "doel": "Na deze les kun je zeggen van wie iets is.",
   "uitleg": [
-    {
-      "kop": "Van wie is het?",
+    { "kop": "Van wie is het?",
       "tekst": [
         "Met deze woorden zeg je van wie iets is.",
-        "Ze staan voor het ding of de persoon."
-      ],
+        "Ze staan voor het ding of de persoon."],
       "voorbeelden": [
-        { "en": "This is *my* bag.", "nl": "Dit is mijn tas." },
-        { "en": "Is this *your* bag?", "nl": "Is dit jouw tas?" }
-      ]
-    },
-    {
-      "kop": "De woorden",
+        {"en":"This ^is^ *my* bag.","nl":"Dit is mijn tas."},
+        {"en":"^Is^ this *your* bag?","nl":"Is dit jouw tas?"}] },
+    { "kop": "De woorden",
       "tekst": [
         "Bij *I* hoort *my*: mijn.",
         "Bij *you* hoort *your*: jouw of jullie.",
@@ -25,699 +19,791 @@
         "Bij *she* hoort *her*: haar.",
         "Bij *it* hoort *its*: zijn of haar, bij een dier of ding.",
         "Bij *we* hoort *our*: ons of onze.",
-        "Bij *they* hoort *their*: hun."
-      ],
+        "Bij *they* hoort *their*: hun."],
       "voorbeelden": [
-        { "en": "This is *our* house.", "nl": "Dit is ons huis." },
-        { "en": "That is *their* garden.", "nl": "Dat is hun tuin." }
-      ]
-    },
-    {
-      "kop": "Kijk naar de persoon",
+        {"en":"This ^is^ *our* house.","nl":"Dit is ons huis."},
+        {"en":"That ^is^ *their* garden.","nl":"Dat is hun tuin."}] },
+    { "kop": "Kijk naar de persoon",
       "tekst": [
         "Van een jongen of man: *his*. Van een meisje of vrouw: *her*.",
-        "Het ding maakt niet uit."
-      ],
+        "Het ding maakt niet uit."],
       "voorbeelden": [
-        { "en": "Tom has a sister. *His* sister is ten.", "nl": "Tom heeft een zus. Zijn zus is tien." },
-        { "en": "Emma has a brother. *Her* brother is six.", "nl": "Emma heeft een broer. Haar broer is zes." }
-      ]
-    },
-    {
-      "kop": "Eén of meer?",
+        {"en":"Tom ^has^ a sister. *His* sister ^is^ ten.","nl":"Tom heeft een zus. Zijn zus is tien."},
+        {"en":"Emma ^has^ a brother. *Her* brother ^is^ six.","nl":"Emma heeft een broer. Haar broer is zes."}] },
+    { "kop": "Eén of meer?",
       "tekst": [
-        "Het woord blijft hetzelfde als er meer dingen zijn."
-      ],
+        "Het woord blijft hetzelfde als er meer dingen zijn."],
       "voorbeelden": [
-        { "en": "*my* book, *my* books", "nl": "mijn boek, mijn boeken" }
-      ]
-    }
+        {"en":"*my* book, *my* books","nl":"mijn boek, mijn boeken"}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?",
-      "vragen": [
-        {
-          "zin": "*I* have a dog. ___ dog is brown.",
-          "opties": ["my", "your", "his"],
-          "antwoord": "my",
-          "vertaling": "Ik heb een hond. Mijn hond is bruin.",
-          "waarom": "Bij *I* hoort *my*.",
-          "fout": {
-            "your": "*your* hoort bij *you*. Hier gaat het om *I*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *I*."
-          }
-        },
-        {
-          "zin": "*Lisa* has a brother. ___ brother is ten.",
-          "opties": ["his", "her", "their"],
-          "antwoord": "her",
-          "vertaling": "Lisa heeft een broer. Haar broer is tien.",
-          "waarom": "*Lisa*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
-          "fout": {
-            "his": "*his* hoort bij *he*. Hier gaat het om *Lisa*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *Lisa*."
-          }
-        },
-        {
-          "zin": "*Tim* is cold. ___ coat is at home.",
-          "opties": ["her", "its", "his"],
-          "antwoord": "his",
-          "vertaling": "Tim heeft het koud. Zijn jas is thuis.",
-          "waarom": "*Tim*: dat is een jongen of man. Bij *he* hoort *his*.",
-          "fout": {
-            "her": "*her* hoort bij *she*. Hier gaat het om *Tim*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *Tim*."
-          }
-        },
-        {
-          "zin": "*We* live here. ___ house is small.",
-          "opties": ["my", "their", "our"],
-          "antwoord": "our",
-          "vertaling": "Wij wonen hier. Ons huis is klein.",
-          "waarom": "Bij *we* hoort *our*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *we*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *we*."
-          }
-        },
-        {
-          "zin": "*You* look tired. ___ eyes are red.",
-          "opties": ["your", "my", "her"],
-          "antwoord": "your",
-          "vertaling": "Jij ziet er moe uit. Jouw ogen zijn rood.",
-          "waarom": "Bij *you* hoort *your*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *you*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *you*."
-          }
-        },
-        {
-          "opdracht": "Welke zin past hierbij?",
-          "van": "She is our new teacher.",
-          "opties": ["His name is Mrs Smith.", "Her name is Mrs Smith.", "My name is Mrs Smith."],
-          "antwoord": "Her name is Mrs Smith.",
-          "vertaling": "Zij is onze nieuwe docent.\nHaar naam is mevrouw Smith.",
-          "waarom": "Bij *she* hoort *her*.",
-          "fout": {
-            "His name is Mrs Smith.": "*his* hoort bij *he*. Hier gaat het om *she*.",
-            "My name is Mrs Smith.": "*my* hoort bij *I*. Hier gaat het om *she*."
-          }
-        },
-        {
-          "opdracht": "Welke zin past hierbij?",
-          "van": "We have a new kitchen.",
-          "opties": ["Our kitchen is white.", "My kitchen is white.", "Their kitchen is white."],
-          "antwoord": "Our kitchen is white.",
-          "vertaling": "Wij hebben een nieuwe keuken.\nOnze keuken is wit.",
-          "waarom": "Bij *we* hoort *our*.",
-          "fout": {
-            "My kitchen is white.": "*my* hoort bij *I*. Hier gaat het om *we*.",
-            "Their kitchen is white.": "*their* hoort bij *they*. Hier gaat het om *we*."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["He name is Ali.", "He's name is Ali.", "His name is Ali."],
-          "antwoord": "His name is Ali.",
-          "vertaling": "Zijn naam is Ali.",
-          "waarom": "Bij *he* hoort *his*. Dat woord zegt van wie iets is.",
-          "fout": {
-            "He name is Ali.": "*he* betekent: hij. Hier zoek je: zijn.",
-            "He's name is Ali.": "*he's* is kort voor *he is*. Hier zoek je: zijn."
-          }
-        },
-        {
-          "zin": "*They* are rich. ___ car is very expensive.",
-          "opties": ["his", "our", "their"],
-          "antwoord": "their",
-          "vertaling": "Zij zijn rijk. Hun auto is heel duur.",
-          "waarom": "Bij *they* hoort *their*.",
-          "fout": {
-            "his": "*his* hoort bij *he*. Hier gaat het om *they*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *they*."
-          }
-        },
-        {
-          "zin": "*Ben and Kim* have a shop. ___ shop is small.",
-          "opties": ["their", "his", "our"],
-          "antwoord": "their",
-          "vertaling": "Ben en Kim hebben een winkel. Hun winkel is klein.",
-          "waarom": "*Ben and Kim*: dat zijn er meer. Bij *they* hoort *their*.",
-          "fout": {
-            "his": "*his* hoort bij *he*. Hier gaat het om *Ben and Kim*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *Ben and Kim*."
-          }
-        },
-        {
-          "zin": "*My mother* is a cook. ___ food is great.",
-          "opties": ["her", "his", "their"],
-          "antwoord": "her",
-          "vertaling": "Mijn moeder is kok. Haar eten is heerlijk.",
-          "waarom": "*My mother*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
-          "fout": {
-            "his": "*his* hoort bij *he*. Hier gaat het om *my mother*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *my mother*."
-          }
-        },
-        {
-          "zin": "*The cat* is sad. ___ bowl is empty.",
-          "opties": ["my", "its", "their"],
-          "antwoord": "its",
-          "vertaling": "De kat is verdrietig. Zijn bakje is leeg.",
-          "waarom": "*The cat*: dat is een dier of ding. Bij *it* hoort *its*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *the cat*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *the cat*."
-          }
-        },
-        {
-          "zin": "*Sam and Noor* are here. ___ coats are wet.",
-          "opties": ["her", "their", "our"],
-          "antwoord": "their",
-          "vertaling": "Sam en Noor zijn hier. Hun jassen zijn nat.",
-          "waarom": "*Sam and Noor*: dat zijn er meer. Bij *they* hoort *their*.",
-          "fout": {
-            "her": "*her* hoort bij *she*. Hier gaat het om *Sam and Noor*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *Sam and Noor*."
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "Emma is at home. ___ bike is outside.",
-          "foutWoord": "his",
-          "antwoord": "her",
-          "vertaling": "Emma is thuis. Haar fiets staat buiten.",
-          "waarom": "*Emma*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
-          "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "They live in Utrecht. ___ house is old.",
-          "foutWoord": "her",
-          "antwoord": "their",
-          "vertaling": "Zij wonen in Utrecht. Hun huis is oud.",
-          "waarom": "Bij *they* hoort *their*.",
-          "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "I have two rabbits. ___ rabbits are white.",
-          "foutWoord": "your",
-          "antwoord": "my",
-          "vertaling": "Ik heb twee konijnen. Mijn konijnen zijn wit.",
-          "waarom": "Bij *I* hoort *my*.",
-          "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past."
-        },
-        {
-          "zin": "*Mr Brown* is a teacher. ___ classroom is upstairs.",
-          "opties": ["her", "his", "its"],
-          "antwoord": "his",
-          "vertaling": "Meneer Brown is docent. Zijn lokaal is boven.",
-          "waarom": "*Mr Brown*: dat is een jongen of man. Bij *he* hoort *his*.",
-          "fout": {
-            "her": "*her* hoort bij *she*. Hier gaat het om *Mr Brown*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *Mr Brown*."
-          }
-        },
-        {
-          "zin": "*We* are in class 1. ___ teacher is Mrs Jones.",
-          "opties": ["our", "your", "their"],
-          "antwoord": "our",
-          "vertaling": "Wij zitten in klas 1. Onze docent is mevrouw Jones.",
-          "waarom": "Bij *we* hoort *our*.",
-          "fout": {
-            "your": "*your* hoort bij *you*. Hier gaat het om *we*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *we*."
-          }
-        },
-        {
-          "zin": "*I* am ready. ___ bag is full.",
-          "opties": ["her", "my", "our"],
-          "antwoord": "my",
-          "vertaling": "Ik ben klaar. Mijn tas is vol.",
-          "waarom": "Bij *I* hoort *my*.",
-          "fout": {
-            "her": "*her* hoort bij *she*. Hier gaat het om *I*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *I*."
-          }
-        },
-        {
-          "zin": "*You* are late. ___ friends are inside.",
-          "opties": ["my", "their", "your"],
-          "antwoord": "your",
-          "vertaling": "Jij bent te laat. Jouw vrienden zijn binnen.",
-          "waarom": "Bij *you* hoort *your*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *you*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *you*."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een gewone zin.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["is", "like", "are", "love"],
-          "tekst": "Je begint met het werkwoord. Begin met wie of wat."
-        },
-        "anders": "Begin met wie of wat. Dan komt het werkwoord. Woorden zoals *my* en *his* staan voor het ding of de persoon."
-      },
-      "vragen": [
-        {
-          "vertaling": "Mijn broer is vijftien.",
-          "woorden": ["brother", "fifteen", "my", "is"],
-          "antwoord": "My brother is fifteen.",
-          "waarom": "Eerst wie of wat: *my brother*. Dan *is*. Dan de rest: *fifteen*."
-        },
-        {
-          "vertaling": "Haar naam is Anna.",
-          "woorden": ["is", "Anna", "her", "name"],
-          "antwoord": "Her name is Anna.",
-          "ookGoed": ["Anna is her name."],
-          "waarom": "Eerst wie of wat: *her name*. Dan *is*. Dan de rest: *Anna*."
-        },
-        {
-          "vertaling": "Dit is onze nieuwe auto.",
-          "woorden": ["is", "new", "our", "this", "car"],
-          "antwoord": "This is our new car.",
-          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our new car*."
-        },
-        {
-          "vertaling": "Onze tuin staat vol bloemen.",
-          "woorden": ["flowers", "of", "full", "our", "is", "garden"],
-          "antwoord": "Our garden is full of flowers.",
-          "waarom": "Eerst wie of wat: *our garden*. Dan *is*. Dan de rest: *full of flowers*."
-        },
-        {
-          "vertaling": "Hun huis is heel groot.",
-          "woorden": ["very", "their", "big", "house", "is"],
-          "antwoord": "Their house is very big.",
-          "waarom": "Eerst wie of wat: *their house*. Dan *is*. Dan de rest: *very big*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Haar moeder is verpleegkundige.",
-          "woorden": ["is", "mother", "nurse", "she", "her", "a"],
-          "over": "she",
-          "antwoord": "Her mother is a nurse.",
-          "waarom": "Eerst wie of wat: *her mother*. Dan *is*. Dan de rest: *a nurse*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Wij spelen met onze vrienden.",
-          "woorden": ["our", "us", "we", "with", "play", "friends"],
-          "over": "us",
-          "antwoord": "We play with our friends.",
-          "waarom": "Eerst wie of wat: *we*. Dan *play*. Dan de rest: *with our friends*."
-        },
-        {
-          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
-          "vertaling": "Zijn schoenen zijn vies.",
-          "woorden": ["he", "are", "his", "shoes", "dirty"],
-          "over": "he",
-          "antwoord": "His shoes are dirty.",
-          "waarom": "Eerst wie of wat: *his shoes*. Dan *are*. Dan de rest: *dirty*."
-        },
-        {
-          "vertaling": "Ik vind jouw jas leuk.",
-          "woorden": ["your", "I", "like", "jacket"],
-          "antwoord": "I like your jacket.",
-          "waarom": "Eerst wie of wat: *I*. Dan *like*. Dan de rest: *your jacket*."
-        },
-        {
-          "vertaling": "Zijn telefoon ligt op de bank.",
-          "woorden": ["the", "his", "phone", "is", "sofa", "on"],
-          "antwoord": "His phone is on the sofa.",
-          "waarom": "Eerst wie of wat: *his phone*. Dan *is*. Dan de rest: *on the sofa*."
-        },
-        {
-          "vertaling": "Zijn ouders zijn op vakantie.",
-          "woorden": ["holiday", "are", "parents", "on", "his"],
-          "antwoord": "His parents are on holiday.",
-          "waarom": "Eerst wie of wat: *his parents*. Dan *are*. Dan de rest: *on holiday*."
-        },
-        {
-          "vertaling": "Wij houden van onze hond.",
-          "woorden": ["our", "dog", "love", "we"],
-          "antwoord": "We love our dog.",
-          "waarom": "Eerst wie of wat: *we*. Dan *love*. Dan de rest: *our dog*."
-        },
-        {
-          "vertaling": "Jouw sleutels liggen op het bureau.",
-          "woorden": ["the", "desk", "are", "on", "your", "keys"],
-          "antwoord": "Your keys are on the desk.",
-          "waarom": "Eerst wie of wat: *your keys*. Dan *are*. Dan de rest: *on the desk*."
-        },
-        {
-          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.",
-          "van": "She has a cat. The cat is black.",
-          "vertaling": "Haar kat is zwart.",
-          "woorden": ["cat", "black", "her", "is"],
-          "antwoord": "Her cat is black.",
-          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
-        },
-        {
-          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.",
-          "van": "I have a room. The room is small.",
-          "vertaling": "Mijn kamer is klein.",
-          "woorden": ["is", "small", "my", "room"],
-          "antwoord": "My room is small.",
-          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
-        },
-        {
-          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.",
-          "van": "They have a teacher. The teacher is nice.",
-          "vertaling": "Hun docent is aardig.",
-          "woorden": ["teacher", "is", "nice", "their"],
-          "antwoord": "Their teacher is nice.",
-          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
-        },
-        {
-          "vertaling": "Hun hond is heel oud.",
-          "woorden": ["old", "very", "their", "is", "dog"],
-          "antwoord": "Their dog is very old.",
-          "waarom": "Eerst wie of wat: *their dog*. Dan *is*. Dan de rest: *very old*."
-        },
-        {
-          "vertaling": "Zij is in haar kamer.",
-          "woorden": ["in", "she", "room", "is", "her"],
-          "antwoord": "She is in her room.",
-          "waarom": "Eerst wie of wat: *she*. Dan *is*. Dan de rest: *in her room*."
-        },
-        {
-          "vertaling": "Zij zijn bij hun vrienden.",
-          "woorden": ["with", "friends", "are", "they", "their"],
-          "antwoord": "They are with their friends.",
-          "waarom": "Eerst wie of wat: *they*. Dan *are*. Dan de rest: *with their friends*."
-        },
-        {
-          "vertaling": "Ik ben dol op mijn nieuwe kamer.",
-          "woorden": ["new", "room", "I", "my", "love"],
-          "antwoord": "I love my new room.",
-          "waarom": "Eerst wie of wat: *I*. Dan *love*. Dan de rest: *my new room*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ het goede woord",
-      "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.",
-      "fout": {
-        "i": "*I* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "you": "*you* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "he": "*he* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "she": "*she* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "it": "*it* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "we": "*we* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "they": "*they* zegt wie het is. Je zoekt een woord dat zegt van wie het is.",
-        "there": "*there* betekent: daar. Je zoekt een woord dat zegt van wie het is.",
-        "they're": "*they're* betekent: zij zijn. Je zoekt een woord dat zegt van wie het is.",
-        "you're": "*you're* betekent: jij bent. Je zoekt een woord dat zegt van wie het is.",
-        "anders": "Kies uit *my*, *your*, *his*, *her*, *its*, *our* en *their*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "*Emma* has a new phone. ___ phone is red.",
-          "antwoord": "her",
-          "vertaling": "Emma heeft een nieuwe telefoon. Haar telefoon is rood.",
-          "waarom": "*Emma*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *Emma*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *Emma*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *Emma*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *Emma*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *Emma*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *Emma*."
-          }
-        },
-        {
-          "zin": "*I* am Yara. This is ___ room.",
-          "antwoord": "my",
-          "vertaling": "Ik ben Yara. Dit is mijn kamer.",
-          "waarom": "Bij *I* hoort *my*.",
-          "fout": {
-            "your": "*your* hoort bij *you*. Hier gaat het om *I*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *I*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *I*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *I*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *I*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *I*."
-          }
-        },
-        {
-          "zin": "*My brother* is fourteen. ___ name is Max.",
-          "antwoord": "his",
-          "vertaling": "Mijn broer is veertien. Zijn naam is Max.",
-          "waarom": "*My brother*: dat is een jongen of man. Bij *he* hoort *his*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *my brother*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *my brother*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *my brother*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *my brother*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *my brother*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *my brother*."
-          }
-        },
-        {
-          "zin": "*Daan* is at school. ___ bag is in the car.",
-          "antwoord": "his",
-          "vertaling": "Daan is op school. Zijn tas ligt in de auto.",
-          "waarom": "*Daan*: dat is een jongen of man. Bij *he* hoort *his*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *Daan*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *Daan*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *Daan*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *Daan*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *Daan*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *Daan*."
-          }
-        },
-        {
-          "zin": "*They* have two sons. ___ sons are tall.",
-          "antwoord": "their",
-          "vertaling": "Zij hebben twee zonen. Hun zonen zijn lang.",
-          "waarom": "Bij *they* hoort *their*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *they*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *they*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *they*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *they*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *they*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *they*."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "his",
-          "zin": "Nina is at the door. ___ father is in the car.",
-          "antwoord": "her",
-          "vertaling": "Nina staat bij de deur. Haar vader zit in de auto.",
-          "waarom": "*Nina*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *Nina*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *Nina*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *Nina*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *Nina*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *Nina*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *Nina*."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "me",
-          "zin": "I am cold. ___ coat is wet.",
-          "antwoord": "my",
-          "vertaling": "Ik heb het koud. Mijn jas is nat.",
-          "waarom": "Bij *I* hoort *my*.",
-          "fout": {
-            "your": "*your* hoort bij *you*. Hier gaat het om *I*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *I*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *I*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *I*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *I*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *I*.",
-            "me": "Dat is het foute woord. Wat moet het zijn?"
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "there",
-          "zin": "They are on holiday. ___ house is empty.",
-          "antwoord": "their",
-          "vertaling": "Zij zijn op vakantie. Hun huis is leeg.",
-          "waarom": "Bij *they* hoort *their*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *they*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *they*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *they*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *they*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *they*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *they*."
-          }
-        },
-        {
-          "zin": "*You* are in class 2. Who is ___ teacher?",
-          "antwoord": "your",
-          "vertaling": "Jij zit in klas 2. Wie is jouw docent?",
-          "waarom": "Bij *you* hoort *your*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *you*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *you*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *you*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *you*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *you*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *you*."
-          }
-        },
-        {
-          "zin": "*We* have a balcony. ___ balcony is very small.",
-          "antwoord": "our",
-          "vertaling": "Wij hebben een balkon. Ons balkon is heel klein.",
-          "waarom": "Bij *we* hoort *our*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *we*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *we*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *we*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *we*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *we*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *we*."
-          }
-        },
-        {
-          "zin": "*We* play tennis. ___ team is good.",
-          "antwoord": "our",
-          "vertaling": "Wij tennissen. Ons team is goed.",
-          "waarom": "Bij *we* hoort *our*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *we*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *we*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *we*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *we*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *we*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *we*."
-          }
-        },
-        {
-          "zin": "*My aunt* lives in London. ___ flat is nice.",
-          "antwoord": "her",
-          "vertaling": "Mijn tante woont in Londen. Haar flat is mooi.",
-          "waarom": "*My aunt*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *my aunt*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *my aunt*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *my aunt*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *my aunt*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *my aunt*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *my aunt*."
-          }
-        },
-        {
-          "zin": "*Omar* is not ready. ___ shoes are upstairs.",
-          "antwoord": "his",
-          "vertaling": "Omar is niet klaar. Zijn schoenen zijn boven.",
-          "waarom": "*Omar*: dat is een jongen of man. Bij *he* hoort *his*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *Omar*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *Omar*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *Omar*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *Omar*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *Omar*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *Omar*."
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.",
-          "van": "He has a bike. The bike is new.",
-          "vertaling": "Zijn fiets is nieuw.",
-          "antwoord": "His bike is new.",
-          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.",
-          "van": "We have a school. The school is big.",
-          "vertaling": "Onze school is groot.",
-          "antwoord": "Our school is big.",
-          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.",
-          "van": "You have two dogs. The dogs are sweet.",
-          "vertaling": "Jouw honden zijn lief.",
-          "antwoord": "Your dogs are sweet.",
-          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
-        },
-        {
-          "zin": "*You* are in my seat. ___ seat is over there.",
-          "antwoord": "your",
-          "vertaling": "Jij zit op mijn plek. Jouw plek is daar.",
-          "waarom": "Bij *you* hoort *your*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *you*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *you*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *you*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *you*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *you*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *you*."
-          }
-        },
-        {
-          "zin": "*The boys* are happy. ___ team is number one.",
-          "antwoord": "their",
-          "vertaling": "De jongens zijn blij. Hun team is nummer één.",
-          "waarom": "*The boys*: dat zijn er meer. Bij *they* hoort *their*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *the boys*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *the boys*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *the boys*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *the boys*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *the boys*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *the boys*."
-          }
-        },
-        {
-          "zin": "*I* can't open the door. ___ hands are full.",
-          "antwoord": "my",
-          "vertaling": "Ik kan de deur niet opendoen. Mijn handen zijn vol.",
-          "waarom": "Bij *I* hoort *my*.",
-          "fout": {
-            "your": "*your* hoort bij *you*. Hier gaat het om *I*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *I*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *I*.",
-            "its": "*its* hoort bij *it*. Hier gaat het om *I*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *I*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *I*."
-          }
-        },
-        {
-          "zin": "*The bird* is small. ___ wings are blue.",
-          "antwoord": "its",
-          "vertaling": "De vogel is klein. Zijn vleugels zijn blauw.",
-          "waarom": "*The bird*: dat is een dier of ding. Bij *it* hoort *its*.",
-          "fout": {
-            "my": "*my* hoort bij *I*. Hier gaat het om *the bird*.",
-            "your": "*your* hoort bij *you*. Hier gaat het om *the bird*.",
-            "his": "*his* hoort bij *he*. Hier gaat het om *the bird*.",
-            "her": "*her* hoort bij *she*. Hier gaat het om *the bird*.",
-            "our": "*our* hoort bij *we*. Hier gaat het om *the bird*.",
-            "their": "*their* hoort bij *they*. Hier gaat het om *the bird*."
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past.",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*I* have a dog. ___ dog is brown.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een hond. Mijn hond is bruin.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*Lisa* has a brother. ___ brother is ten.","opties":["his","her","their"],"antwoord":"her","vertaling":"Lisa heeft een broer. Haar broer is tien.","waarom":"*Lisa*: dat is een meisje of vrouw. Bij *she* hoort *her*.","fout":{"his":"*his* hoort bij *he*. Hier gaat het om *Lisa*.","their":"*their* hoort bij *they*. Hier gaat het om *Lisa*."}},
+          {"zin":"*Tim* is cold. ___ coat is at home.","opties":["his","her","its"],"antwoord":"his","vertaling":"Tim heeft het koud. Zijn jas is thuis.","waarom":"*Tim*: dat is een jongen of man. Bij *he* hoort *his*.","fout":{"her":"*her* hoort bij *she*. Hier gaat het om *Tim*.","its":"*its* hoort bij *it*. Hier gaat het om *Tim*."}},
+          {"zin":"*We* live here. ___ house is small.","opties":["my","their","our"],"antwoord":"our","vertaling":"Wij wonen hier. Ons huis is klein.","waarom":3,"fout":{"my":4,"their":5}},
+          {"zin":"*You* look tired. ___ eyes are red.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij ziet er moe uit. Jouw ogen zijn rood.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*They* are rich. ___ car is very expensive.","opties":["their","his","our"],"antwoord":"their","vertaling":"Zij zijn rijk. Hun auto is heel duur.","waarom":9,"fout":{"his":10,"our":11}},
+          {"zin":"*My mother* is a cook. ___ food is great.","opties":["his","her","their"],"antwoord":"her","vertaling":"Mijn moeder is kok. Haar eten is heerlijk.","waarom":"*My mother*: dat is een meisje of vrouw. Bij *she* hoort *her*.","fout":{"his":"*his* hoort bij *he*. Hier gaat het om *my mother*.","their":"*their* hoort bij *they*. Hier gaat het om *my mother*."}},
+          {"zin":"*The cat* is sad. ___ bowl is empty.","opties":["my","their","its"],"antwoord":"its","vertaling":"De kat is verdrietig. Zijn bakje is leeg.","waarom":12,"fout":{"my":13,"their":14}},
+          {"zin":"*Sam and Noor* are here. ___ coats are wet.","opties":["her","our","their"],"antwoord":"their","vertaling":"Sam en Noor zijn hier. Hun jassen zijn nat.","waarom":"Bij *Sam and Noor* hoort *their*.","fout":{"her":"*her* hoort bij *she*. Hier gaat het om *Sam and Noor*.","our":"*our* hoort bij *we*. Hier gaat het om *Sam and Noor*."}},
+          {"zin":"*Mr Brown* is a teacher. ___ classroom is upstairs.","opties":["his","her","its"],"antwoord":"his","vertaling":"Meneer Brown is docent. Zijn lokaal is boven.","waarom":"*Mr Brown*: dat is een jongen of man. Bij *he* hoort *his*.","fout":{"her":"*her* hoort bij *she*. Hier gaat het om *Mr Brown*.","its":"*its* hoort bij *it*. Hier gaat het om *Mr Brown*."}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin past hierbij?", "vragen": [
+          {"zin":"She is our new teacher.\n___ name is Mrs Smith.","opties":["his","her","my"],"antwoord":"her","vertaling":"Zij is onze nieuwe docent.\nHaar naam is mevrouw Smith.","waarom":15,"fout":{"his":16,"my":17}},
+          {"zin":"We have a new kitchen.\n___ kitchen is white.","opties":["our","my","their"],"antwoord":"our","vertaling":"Wij hebben een nieuwe keuken.\nOnze keuken is wit.","waarom":3,"fout":{"my":4,"their":5}},
+          {"zin":"*I* have a red bag.\n___ bag is very cheap.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een rode tas.\nMijn tas is heel goedkoop.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a good friend.\n___ friend is from Spain.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een goede vriend.\nJouw vriend is uit Spanje.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a boat.\n___ boat is very fast.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een boot.\nZijn boot is heel snel.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*Emma* has a dog.\n___ dog is very old.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een hond.\nHaar hond is heel oud.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My brother* has a new bike.\n___ bike is blue.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een nieuwe fiets.\nZijn fiets is blauw.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*My sister* has a big garden.\n___ garden is very nice.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een grote tuin.\nHaar tuin is heel mooi.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*We* have a car.\n___ car is black.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een auto.\nOnze auto is zwart.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a cat.\n___ cat is white.","opties":["our","their","his"],"antwoord":"their","vertaling":"Zij hebben een kat.\nHun kat is wit.","waarom":9,"fout":{"our":11,"his":10}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"Emma is at home. ___ bike is outside.","foutWoord":"his","antwoord":"her","vertaling":"Emma is thuis. Haar fiets staat buiten.","waarom":21},
+          {"zin":"They live in Utrecht. ___ house is old.","foutWoord":"her","antwoord":"their","vertaling":"Zij wonen in Utrecht. Hun huis is oud.","waarom":9},
+          {"zin":"I have two rabbits. ___ rabbits are white.","foutWoord":"your","antwoord":"my","vertaling":"Ik heb twee konijnen. Mijn konijnen zijn wit.","waarom":0},
+          {"zin":"The cat is very quiet. ___ food is outside.","foutWoord":"his","antwoord":"its","vertaling":"De kat is heel stil. Zijn eten is buiten.","waarom":12},
+          {"zin":"I am Lisa. This is ___ house.","foutWoord":"her","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn huis.","waarom":0},
+          {"zin":"We live in this street. This is ___ house.","foutWoord":"your","antwoord":"our","vertaling":"Wij wonen in deze straat. Dit is ons huis.","waarom":3},
+          {"zin":"They are cooks. That is ___ car.","foutWoord":"his","antwoord":"their","vertaling":"Zij zijn koks. Dat is hun auto.","waarom":9},
+          {"zin":"This is my neighbour. She is fourteen. ___ name is Eva.","foutWoord":"his","antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is veertien. Haar naam is Eva.","waarom":15},
+          {"zin":"The dog is very young. ___ bed is new.","foutWoord":"their","antwoord":"its","vertaling":"De hond is heel jong. Zijn bed is nieuw.","waarom":31},
+          {"zin":"I am Adam. This is ___ sister.","foutWoord":"your","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn zus.","waarom":0}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*We* are in class 1. ___ teacher is Mrs Jones.","opties":["your","our","their"],"antwoord":"our","vertaling":"Wij zitten in klas 1. Onze docent is mevrouw Jones.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*I* am ready. ___ bag is full.","opties":["her","my","our"],"antwoord":"my","vertaling":"Ik ben klaar. Mijn tas is vol.","waarom":0,"fout":{"her":32,"our":33}},
+          {"zin":"*Ben and Kim* have a shop. ___ shop is small.","opties":["his","their","our"],"antwoord":"their","vertaling":"Ben en Kim hebben een winkel. Hun winkel is klein.","waarom":"Bij *Ben and Kim* hoort *their*.","fout":{"his":"*his* hoort bij *he*. Hier gaat het om *Ben and Kim*.","our":"*our* hoort bij *we*. Hier gaat het om *Ben and Kim*."}},
+          {"zin":"*You* are late. ___ friends are inside.","opties":["my","their","your"],"antwoord":"your","vertaling":"Jij bent te laat. Jouw vrienden zijn binnen.","waarom":6,"fout":{"my":7,"their":34}},
+          {"zin":"*I* have a dog. ___ dog is very old.","opties":["my","your","his"],"antwoord":"my","vertaling":"Ik heb een hond. Mijn hond is heel oud.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a new bike. ___ bike is blue.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een nieuwe fiets. Jouw fiets is blauw.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Emma* has a car. ___ car is black.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een auto. Haar auto is zwart.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*Tom* has a big garden. ___ garden is very nice.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een grote tuin. Zijn tuin is heel mooi.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*My brother* has a cat. ___ cat is white.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een kat. Zijn kat is wit.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*My sister* has a sister. ___ sister is ten.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een zus. Haar zus is tien.","waarom":27,"fout":{"his":28,"its":29}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin past hierbij?", "vragen": [
+          {"zin":"*My parents* have a sister.\n___ sister is ten.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een zus.\nHun zus is tien.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a good friend.\n___ friend is from Spain.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een goede vriend.\nMijn vriend is uit Spanje.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a boat.\n___ boat is very fast.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een boot.\nJouw boot is heel snel.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a dog.\n___ dog is very old.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een hond.\nZijn hond is heel oud.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*Emma* has a new bike.\n___ bike is blue.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een nieuwe fiets.\nHaar fiets is blauw.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My brother* has a big garden.\n___ garden is very nice.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een grote tuin.\nZijn tuin is heel mooi.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*My sister* has a car.\n___ car is black.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een auto.\nHaar auto is zwart.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*We* have a cat.\n___ cat is white.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een kat.\nOnze kat is wit.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a sister.\n___ sister is ten.","opties":["their","our","his"],"antwoord":"their","vertaling":"Zij hebben een zus.\nHun zus is tien.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a new phone.\n___ phone is very big.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een nieuwe telefoon.\nHun telefoon is heel groot.","waarom":35,"fout":{"our":36,"your":37}}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*We* have a new phone. ___ phone is very big.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een nieuwe telefoon. Onze telefoon is heel groot.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a brother. ___ brother is very tall.","opties":["their","our","his"],"antwoord":"their","vertaling":"Zij hebben een broer. Hun broer is heel lang.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a small room. ___ room is green.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een kleine kamer. Hun kamer is groen.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a new bike. ___ bike is blue.","opties":["your","his","my"],"antwoord":"my","vertaling":"Ik heb een nieuwe fiets. Mijn fiets is blauw.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a big garden. ___ garden is very nice.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een grote tuin. Jouw tuin is heel mooi.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a car. ___ car is black.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een auto. Zijn auto is zwart.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*Emma* has a cat. ___ cat is white.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een kat. Haar kat is wit.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a new phone. ___ phone is very big.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een nieuwe telefoon. Haar telefoon is heel groot.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*My brother* has a sister. ___ sister is ten.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een zus. Zijn zus is tien.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*We* have a brother. ___ brother is very tall.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een broer. Onze broer is heel lang.","waarom":3,"fout":{"your":30,"their":5}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"We live in Leiden. This is ___ car.","foutWoord":"their","antwoord":"our","vertaling":"Wij wonen in Leiden. Dit is onze auto.","waarom":3},
+          {"zin":"They are my cousins. That is ___ boat.","foutWoord":"our","antwoord":"their","vertaling":"Zij zijn mijn neven. Dat is hun boot.","waarom":9},
+          {"zin":"This is my cousin. He is fourteen. ___ name is Max.","foutWoord":"my","antwoord":"his","vertaling":"Dit is mijn neef. Hij is veertien. Zijn naam is Max.","waarom":38},
+          {"zin":"The bird is very small. ___ nest is outside.","foutWoord":"his","antwoord":"its","vertaling":"De vogel is heel klein. Zijn nest is buiten.","waarom":39},
+          {"zin":"I am Yara. This is ___ school.","foutWoord":"her","antwoord":"my","vertaling":"Ik ben Yara. Dit is mijn school.","waarom":0},
+          {"zin":"We live in London. This is ___ garden.","foutWoord":"your","antwoord":"our","vertaling":"Wij wonen in Londen. Dit is onze tuin.","waarom":3},
+          {"zin":"They are brothers. That is ___ shop.","foutWoord":"his","antwoord":"their","vertaling":"Zij zijn broers. Dat is hun winkel.","waarom":9},
+          {"zin":"This is my neighbour. She is new here. ___ name is Eva.","foutWoord":"his","antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is hier nieuw. Haar naam is Eva.","waarom":15},
+          {"zin":"The cat is very young. ___ food is here.","foutWoord":"their","antwoord":"its","vertaling":"De kat is heel jong. Zijn eten is hier.","waarom":12},
+          {"zin":"I am Lisa. This is ___ room.","foutWoord":"your","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn kamer.","waarom":0}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*They* have a small room. ___ room is green.","opties":["our","their","his"],"antwoord":"their","vertaling":"Zij hebben een kleine kamer. Hun kamer is groen.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a red bag. ___ bag is very cheap.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een rode tas. Hun tas is heel goedkoop.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a big garden. ___ garden is very nice.","opties":["your","his","my"],"antwoord":"my","vertaling":"Ik heb een grote tuin. Mijn tuin is heel mooi.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a car. ___ car is black.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een auto. Jouw auto is zwart.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a cat. ___ cat is white.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een kat. Zijn kat is wit.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*My brother* has a new phone. ___ phone is very big.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een nieuwe telefoon. Zijn telefoon is heel groot.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*Emma* has a sister. ___ sister is ten.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een zus. Haar zus is tien.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a brother. ___ brother is very tall.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een broer. Haar broer is heel lang.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*We* have a small room. ___ room is green.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een kleine kamer. Onze kamer is groen.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a red bag. ___ bag is very cheap.","opties":["our","his","their"],"antwoord":"their","vertaling":"Zij hebben een rode tas. Hun tas is heel goedkoop.","waarom":9,"fout":{"our":11,"his":10}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin past hierbij?", "vragen": [
+          {"zin":"*I* have a boat.\n___ boat is very fast.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een boot.\nMijn boot is heel snel.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a dog.\n___ dog is very old.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een hond.\nJouw hond is heel oud.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a new bike.\n___ bike is blue.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een nieuwe fiets.\nZijn fiets is blauw.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*Emma* has a big garden.\n___ garden is very nice.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een grote tuin.\nHaar tuin is heel mooi.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My brother* has a car.\n___ car is black.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een auto.\nZijn auto is zwart.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*My sister* has a cat.\n___ cat is white.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een kat.\nHaar kat is wit.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*We* have a sister.\n___ sister is ten.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een zus.\nOnze zus is tien.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a new phone.\n___ phone is very big.","opties":["our","his","their"],"antwoord":"their","vertaling":"Zij hebben een nieuwe telefoon.\nHun telefoon is heel groot.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a brother.\n___ brother is very tall.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een broer.\nHun broer is heel lang.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"This is my cousin. He is new here.\n___ name is Max.","opties":["his","her","my"],"antwoord":"his","vertaling":"Dit is mijn neef. Hij is hier nieuw.\nZijn naam is Max.","waarom":38,"fout":{"her":40,"my":41}}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*My parents* have a good friend. ___ friend is from Spain.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een goede vriend. Hun vriend is uit Spanje.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a car. ___ car is black.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een auto. Mijn auto is zwart.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a cat. ___ cat is white.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een kat. Jouw kat is wit.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a sister. ___ sister is ten.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een zus. Zijn zus is tien.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*Emma* has a new phone. ___ phone is very big.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een nieuwe telefoon. Haar telefoon is heel groot.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a small room. ___ room is green.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een kleine kamer. Haar kamer is groen.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*My brother* has a brother. ___ brother is very tall.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een broer. Zijn broer is heel lang.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*We* have a red bag. ___ bag is very cheap.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een rode tas. Onze tas is heel goedkoop.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a good friend. ___ friend is from Spain.","opties":["our","his","their"],"antwoord":"their","vertaling":"Zij hebben een goede vriend. Hun vriend is uit Spanje.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a boat. ___ boat is very fast.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een boot. Hun boot is heel snel.","waarom":35,"fout":{"our":36,"your":37}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"We live in London. This is ___ house.","foutWoord":"their","antwoord":"our","vertaling":"Wij wonen in Londen. Dit is ons huis.","waarom":3},
+          {"zin":"They are cooks. That is ___ boat.","foutWoord":"our","antwoord":"their","vertaling":"Zij zijn koks. Dat is hun boot.","waarom":9},
+          {"zin":"This is my friend. He is very nice. ___ name is Max.","foutWoord":"my","antwoord":"his","vertaling":"Dit is mijn vriend. Hij is heel aardig. Zijn naam is Max.","waarom":38},
+          {"zin":"The dog is very quiet. ___ bed is new.","foutWoord":"his","antwoord":"its","vertaling":"De hond is heel stil. Zijn bed is nieuw.","waarom":31},
+          {"zin":"I am Adam. This is ___ school.","foutWoord":"her","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn school.","waarom":0},
+          {"zin":"We live in this street. This is ___ car.","foutWoord":"your","antwoord":"our","vertaling":"Wij wonen in deze straat. Dit is onze auto.","waarom":3},
+          {"zin":"They are brothers. That is ___ car.","foutWoord":"his","antwoord":"their","vertaling":"Zij zijn broers. Dat is hun auto.","waarom":9},
+          {"zin":"This is my cousin. She is fourteen. ___ name is Eva.","foutWoord":"his","antwoord":"her","vertaling":"Dit is mijn nicht. Zij is veertien. Haar naam is Eva.","waarom":15},
+          {"zin":"The cat is very small. ___ food is here.","foutWoord":"their","antwoord":"its","vertaling":"De kat is heel klein. Zijn eten is hier.","waarom":12},
+          {"zin":"I am Lisa. This is ___ sister.","foutWoord":"your","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn zus.","waarom":0}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin past hierbij?", "vragen": [
+          {"zin":"*The cat* is very quiet.\n___ food is here.","opties":["its","his","their"],"antwoord":"its","vertaling":"De kat is heel stil.\nZijn eten is hier.","waarom":12,"fout":{"his":42,"their":14}},
+          {"zin":"*I* am Yara.\nThis is ___ sister.","opties":["my","your","her"],"antwoord":"my","vertaling":"Ik ben Yara.\nDit is mijn zus.","waarom":0,"fout":{"your":1,"her":32}},
+          {"zin":"*We* live in this street.\nThis is ___ garden.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij wonen in deze straat.\nDit is onze tuin.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* are my cousins.\nThat is ___ car.","opties":["our","their","his"],"antwoord":"their","vertaling":"Zij zijn mijn neven.\nDat is hun auto.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"This is my neighbour. She is very nice.\n___ name is Eva.","opties":["his","her","my"],"antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is heel aardig.\nHaar naam is Eva.","waarom":15,"fout":{"his":16,"my":17}},
+          {"zin":"*The dog* is very small.\n___ bed is outside.","opties":["his","their","its"],"antwoord":"its","vertaling":"De hond is heel klein.\nZijn bed is buiten.","waarom":31,"fout":{"his":42,"their":43}},
+          {"zin":"*I* am Adam.\nThis is ___ room.","opties":["my","your","her"],"antwoord":"my","vertaling":"Ik ben Adam.\nDit is mijn kamer.","waarom":0,"fout":{"your":1,"her":32}},
+          {"zin":"*We* live in Leiden.\nThis is ___ house.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij wonen in Leiden.\nDit is ons huis.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* are brothers.\nThat is ___ boat.","opties":["our","their","his"],"antwoord":"their","vertaling":"Zij zijn broers.\nDat is hun boot.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"This is my friend. He is fourteen.\n___ name is Max.","opties":["his","her","my"],"antwoord":"his","vertaling":"Dit is mijn vriend. Hij is veertien.\nZijn naam is Max.","waarom":38,"fout":{"her":40,"my":41}}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*I* have a cat. ___ cat is white.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een kat. Mijn kat is wit.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a sister. ___ sister is ten.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een zus. Jouw zus is tien.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a new phone. ___ phone is very big.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een nieuwe telefoon. Zijn telefoon is heel groot.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*My brother* has a small room. ___ room is green.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een kleine kamer. Zijn kamer is groen.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*Emma* has a brother. ___ brother is very tall.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een broer. Haar broer is heel lang.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a red bag. ___ bag is very cheap.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een rode tas. Haar tas is heel goedkoop.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*We* have a good friend. ___ friend is from Spain.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een goede vriend. Onze vriend is uit Spanje.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a boat. ___ boat is very fast.","opties":["our","their","his"],"antwoord":"their","vertaling":"Zij hebben een boot. Hun boot is heel snel.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a dog. ___ dog is very old.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een hond. Hun hond is heel oud.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a sister. ___ sister is ten.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een zus. Mijn zus is tien.","waarom":0,"fout":{"your":1,"his":2}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"This is my neighbour. He is very nice. ___ name is Max.","foutWoord":"my","antwoord":"his","vertaling":"Dit is mijn buurman. Hij is heel aardig. Zijn naam is Max.","waarom":38},
+          {"zin":"The bird is very quiet. ___ nest is new.","foutWoord":"his","antwoord":"its","vertaling":"De vogel is heel stil. Zijn nest is nieuw.","waarom":39},
+          {"zin":"I am Yara. This is ___ room.","foutWoord":"her","antwoord":"my","vertaling":"Ik ben Yara. Dit is mijn kamer.","waarom":0},
+          {"zin":"This is my friend. She is new here. ___ name is Eva.","foutWoord":"his","antwoord":"her","vertaling":"Dit is mijn vriendin. Zij is hier nieuw. Haar naam is Eva.","waarom":15},
+          {"zin":"The dog is very young. ___ bed is outside.","foutWoord":"their","antwoord":"its","vertaling":"De hond is heel jong. Zijn bed is buiten.","waarom":31},
+          {"zin":"I am Adam. This is ___ house.","foutWoord":"your","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn huis.","waarom":0},
+          {"zin":"This is my neighbour. He is fourteen. ___ name is Max.","foutWoord":"my","antwoord":"his","vertaling":"Dit is mijn buurman. Hij is veertien. Zijn naam is Max.","waarom":38},
+          {"zin":"The dog is very small. ___ bed is new.","foutWoord":"his","antwoord":"its","vertaling":"De hond is heel klein. Zijn bed is nieuw.","waarom":31},
+          {"zin":"This is my cousin. She is new here. ___ name is Eva.","foutWoord":"my","antwoord":"her","vertaling":"Dit is mijn nicht. Zij is hier nieuw. Haar naam is Eva.","waarom":15},
+          {"zin":"The bird is very quiet. ___ nest is here.","foutWoord":"his","antwoord":"its","vertaling":"De vogel is heel stil. Zijn nest is hier.","waarom":39}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*You* have a new phone. ___ phone is very big.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een nieuwe telefoon. Jouw telefoon is heel groot.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a brother. ___ brother is very tall.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een broer. Zijn broer is heel lang.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*Emma* has a small room. ___ room is green.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een kleine kamer. Haar kamer is groen.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a good friend. ___ friend is from Spain.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een goede vriend. Haar vriend is uit Spanje.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*My brother* has a red bag. ___ bag is very cheap.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een rode tas. Zijn tas is heel goedkoop.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*We* have a boat. ___ boat is very fast.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een boot. Onze boot is heel snel.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a dog. ___ dog is very old.","opties":["our","his","their"],"antwoord":"their","vertaling":"Zij hebben een hond. Hun hond is heel oud.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a new bike. ___ bike is blue.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een nieuwe fiets. Hun fiets is blauw.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a new phone. ___ phone is very big.","opties":["your","my","his"],"antwoord":"my","vertaling":"Ik heb een nieuwe telefoon. Mijn telefoon is heel groot.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a brother. ___ brother is very tall.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een broer. Jouw broer is heel lang.","waarom":6,"fout":{"my":7,"her":8}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin past hierbij?", "vragen": [
+          {"zin":"*The bird* is very young.\n___ nest is new.","opties":["his","its","their"],"antwoord":"its","vertaling":"De vogel is heel jong.\nZijn nest is nieuw.","waarom":39,"fout":{"his":42,"their":44}},
+          {"zin":"*I* am Lisa.\nThis is ___ school.","opties":["my","your","her"],"antwoord":"my","vertaling":"Ik ben Lisa.\nDit is mijn school.","waarom":0,"fout":{"your":1,"her":32}},
+          {"zin":"*We* live in London.\nThis is ___ car.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij wonen in Londen.\nDit is onze auto.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* are cooks.\nThat is ___ shop.","opties":["their","our","his"],"antwoord":"their","vertaling":"Zij zijn koks.\nDat is hun winkel.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"This is my cousin. She is very nice.\n___ name is Eva.","opties":["his","her","my"],"antwoord":"her","vertaling":"Dit is mijn nicht. Zij is heel aardig.\nHaar naam is Eva.","waarom":15,"fout":{"his":16,"my":17}},
+          {"zin":"*The bird* is very small.\n___ nest is here.","opties":["his","its","their"],"antwoord":"its","vertaling":"De vogel is heel klein.\nZijn nest is hier.","waarom":39,"fout":{"his":42,"their":44}},
+          {"zin":"*I* am Yara.\nThis is ___ house.","opties":["my","your","her"],"antwoord":"my","vertaling":"Ik ben Yara.\nDit is mijn huis.","waarom":0,"fout":{"your":1,"her":32}},
+          {"zin":"*We* live in Leiden.\nThis is ___ garden.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij wonen in Leiden.\nDit is onze tuin.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* are my cousins.\nThat is ___ shop.","opties":["their","our","his"],"antwoord":"their","vertaling":"Zij zijn mijn neven.\nDat is hun winkel.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"This is my friend. He is new here.\n___ name is Max.","opties":["his","her","my"],"antwoord":"his","vertaling":"Dit is mijn vriend. Hij is hier nieuw.\nZijn naam is Max.","waarom":38,"fout":{"her":40,"my":41}}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*Tom* has a small room. ___ room is green.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een kleine kamer. Zijn kamer is groen.","waarom":18,"fout":{"her":19,"their":20}},
+          {"zin":"*My brother* has a good friend. ___ friend is from Spain.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een goede vriend. Zijn vriend is uit Spanje.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*Emma* has a red bag. ___ bag is very cheap.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een rode tas. Haar tas is heel goedkoop.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a boat. ___ boat is very fast.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een boot. Haar boot is heel snel.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*We* have a dog. ___ dog is very old.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een hond. Onze hond is heel oud.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a new bike. ___ bike is blue.","opties":["our","his","their"],"antwoord":"their","vertaling":"Zij hebben een nieuwe fiets. Hun fiets is blauw.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a big garden. ___ garden is very nice.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een grote tuin. Hun tuin is heel mooi.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a brother. ___ brother is very tall.","opties":["your","his","my"],"antwoord":"my","vertaling":"Ik heb een broer. Mijn broer is heel lang.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a small room. ___ room is green.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een kleine kamer. Jouw kamer is groen.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Tom* has a red bag. ___ bag is very cheap.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een rode tas. Zijn tas is heel goedkoop.","waarom":18,"fout":{"her":19,"their":20}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"This is my friend. She is very nice. ___ name is Eva.","foutWoord":"my","antwoord":"her","vertaling":"Dit is mijn vriendin. Zij is heel aardig. Haar naam is Eva.","waarom":15},
+          {"zin":"The cat is very young. ___ food is outside.","foutWoord":"his","antwoord":"its","vertaling":"De kat is heel jong. Zijn eten is buiten.","waarom":12},
+          {"zin":"This is my neighbour. He is new here. ___ name is Max.","foutWoord":"my","antwoord":"his","vertaling":"Dit is mijn buurman. Hij is hier nieuw. Zijn naam is Max.","waarom":38},
+          {"zin":"The dog is very small. ___ bed is here.","foutWoord":"his","antwoord":"its","vertaling":"De hond is heel klein. Zijn bed is hier.","waarom":31},
+          {"zin":"This is my friend. She is fourteen. ___ name is Eva.","foutWoord":"my","antwoord":"her","vertaling":"Dit is mijn vriendin. Zij is veertien. Haar naam is Eva.","waarom":15},
+          {"zin":"The bird is very quiet. ___ nest is outside.","foutWoord":"his","antwoord":"its","vertaling":"De vogel is heel stil. Zijn nest is buiten.","waarom":39},
+          {"zin":"This is my cousin. He is very nice. ___ name is Max.","foutWoord":"my","antwoord":"his","vertaling":"Dit is mijn neef. Hij is heel aardig. Zijn naam is Max.","waarom":38},
+          {"zin":"The cat is very young. ___ food is new.","foutWoord":"his","antwoord":"its","vertaling":"De kat is heel jong. Zijn eten is nieuw.","waarom":12},
+          {"zin":"The cat is very small. ___ food is new.","foutWoord":"their","antwoord":"its","vertaling":"De kat is heel klein. Zijn eten is nieuw.","waarom":12},
+          {"zin":"The dog is very young. ___ bed is here.","foutWoord":"his","antwoord":"its","vertaling":"De hond is heel jong. Zijn bed is hier.","waarom":31}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin past hierbij?", "vragen": [
+          {"zin":"*The cat* is very quiet.\n___ food is outside.","opties":["its","his","their"],"antwoord":"its","vertaling":"De kat is heel stil.\nZijn eten is buiten.","waarom":12,"fout":{"his":42,"their":14}},
+          {"zin":"*I* am Lisa.\nThis is ___ house.","opties":["my","your","her"],"antwoord":"my","vertaling":"Ik ben Lisa.\nDit is mijn huis.","waarom":0,"fout":{"your":1,"her":32}},
+          {"zin":"*We* live in this street.\nThis is ___ house.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij wonen in deze straat.\nDit is ons huis.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* are cooks.\nThat is ___ car.","opties":["our","his","their"],"antwoord":"their","vertaling":"Zij zijn koks.\nDat is hun auto.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"This is my neighbour. She is fourteen.\n___ name is Eva.","opties":["his","her","my"],"antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is veertien.\nHaar naam is Eva.","waarom":15,"fout":{"his":16,"my":17}},
+          {"zin":"*The dog* is very young.\n___ bed is new.","opties":["his","their","its"],"antwoord":"its","vertaling":"De hond is heel jong.\nZijn bed is nieuw.","waarom":31,"fout":{"his":42,"their":43}},
+          {"zin":"*I* am Adam.\nThis is ___ sister.","opties":["my","your","her"],"antwoord":"my","vertaling":"Ik ben Adam.\nDit is mijn zus.","waarom":0,"fout":{"your":1,"her":32}},
+          {"zin":"*We* live in Leiden.\nThis is ___ car.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij wonen in Leiden.\nDit is onze auto.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* are my cousins.\nThat is ___ boat.","opties":["our","their","his"],"antwoord":"their","vertaling":"Zij zijn mijn neven.\nDat is hun boot.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"This is my cousin. He is fourteen.\n___ name is Max.","opties":["his","her","my"],"antwoord":"his","vertaling":"Dit is mijn neef. Hij is veertien.\nZijn naam is Max.","waarom":38,"fout":{"her":40,"my":41}}] },
+        { "soort": "kiezen", "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?", "vragen": [
+          {"zin":"*Emma* has a good friend. ___ friend is from Spain.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een goede vriend. Haar vriend is uit Spanje.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*My sister* has a dog. ___ dog is very old.","opties":["his","her","its"],"antwoord":"her","vertaling":"Mijn zus heeft een hond. Haar hond is heel oud.","waarom":27,"fout":{"his":28,"its":29}},
+          {"zin":"*My brother* has a boat. ___ boat is very fast.","opties":["his","her","its"],"antwoord":"his","vertaling":"Mijn broer heeft een boot. Zijn boot is heel snel.","waarom":24,"fout":{"her":25,"its":26}},
+          {"zin":"*We* have a new bike. ___ bike is blue.","opties":["our","your","their"],"antwoord":"our","vertaling":"Wij hebben een nieuwe fiets. Onze fiets is blauw.","waarom":3,"fout":{"your":30,"their":5}},
+          {"zin":"*They* have a big garden. ___ garden is very nice.","opties":["their","our","his"],"antwoord":"their","vertaling":"Zij hebben een grote tuin. Hun tuin is heel mooi.","waarom":9,"fout":{"our":11,"his":10}},
+          {"zin":"*My parents* have a car. ___ car is black.","opties":["our","your","their"],"antwoord":"their","vertaling":"Mijn ouders hebben een auto. Hun auto is zwart.","waarom":35,"fout":{"our":36,"your":37}},
+          {"zin":"*I* have a small room. ___ room is green.","opties":["my","your","his"],"antwoord":"my","vertaling":"Ik heb een kleine kamer. Mijn kamer is groen.","waarom":0,"fout":{"your":1,"his":2}},
+          {"zin":"*You* have a red bag. ___ bag is very cheap.","opties":["my","your","her"],"antwoord":"your","vertaling":"Jij hebt een rode tas. Jouw tas is heel goedkoop.","waarom":6,"fout":{"my":7,"her":8}},
+          {"zin":"*Emma* has a boat. ___ boat is very fast.","opties":["his","her","their"],"antwoord":"her","vertaling":"Emma heeft een boot. Haar boot is heel snel.","waarom":21,"fout":{"his":22,"their":23}},
+          {"zin":"*Tom* has a good friend. ___ friend is from Spain.","opties":["his","her","their"],"antwoord":"his","vertaling":"Tom heeft een goede vriend. Zijn vriend is uit Spanje.","waarom":18,"fout":{"her":19,"their":20}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["is","like","are","love"],"tekst":"Je begint met het werkwoord. Begin met wie of wat."},"anders":"Begin met wie of wat. Dan komt het werkwoord. Woorden zoals *my* en *his* staan voor het ding of de persoon."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Mijn broer is vijftien.","woorden":["brother","fifteen","my","is"],"antwoord":"My brother is fifteen.","waarom":"Eerst wie of wat: *my brother*. Dan *is*. Dan de rest: *fifteen*."},
+          {"vertaling":"Haar naam is Anna.","woorden":["is","Anna","her","name"],"antwoord":"Her name is Anna.","waarom":"Eerst wie of wat: *her name*. Dan *is*. Dan de rest: *Anna*.","ookGoed":["Anna is her name."]},
+          {"vertaling":"Dit is onze nieuwe auto.","woorden":["is","new","our","this","car"],"antwoord":"This is our new car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our new car*."},
+          {"vertaling":"Hun huis is heel groot.","woorden":["very","their","big","house","is"],"antwoord":"Their house is very big.","waarom":"Eerst wie of wat: *their house*. Dan *is*. Dan de rest: *very big*."},
+          {"vertaling":"Ik vind jouw jas leuk.","woorden":["your","I","like","jacket"],"antwoord":"I like your jacket.","waarom":"Eerst wie of wat: *I*. Dan *like*. Dan de rest: *your jacket*."},
+          {"vertaling":"Zijn ouders zijn op vakantie.","woorden":["holiday","are","parents","on","his"],"antwoord":"His parents are on holiday.","waarom":"Eerst wie of wat: *his parents*. Dan *are*. Dan de rest: *on holiday*."},
+          {"vertaling":"Wij houden van onze hond.","woorden":["our","dog","love","we"],"antwoord":"We love our dog.","waarom":"Eerst wie of wat: *we*. Dan *love*. Dan de rest: *our dog*."},
+          {"vertaling":"Jouw sleutels liggen op het bureau.","woorden":["the","desk","are","on","your","keys"],"antwoord":"Your keys are on the desk.","waarom":"Eerst wie of wat: *your keys*. Dan *are*. Dan de rest: *on the desk*."},
+          {"vertaling":"Zij is in haar kamer.","woorden":["in","she","room","is","her"],"antwoord":"She is in her room.","waarom":"Eerst wie of wat: *she*. Dan *is*. Dan de rest: *in her room*."},
+          {"vertaling":"Zij zijn bij hun vrienden.","woorden":["with","friends","are","they","their"],"antwoord":"They are with their friends.","waarom":"Eerst wie of wat: *they*. Dan *are*. Dan de rest: *with their friends*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Haar moeder is verpleegkundige.","woorden":["is","mother","nurse","she","her","a"],"over":"she","antwoord":"Her mother is a nurse.","waarom":"Eerst wie of wat: *her mother*. Dan *is*. Dan de rest: *a nurse*."},
+          {"vertaling":"Wij spelen met onze vrienden.","woorden":["our","us","we","with","play","friends"],"over":"us","antwoord":"We play with our friends.","waarom":"Eerst wie of wat: *we*. Dan *play*. Dan de rest: *with our friends*."},
+          {"vertaling":"Zijn schoenen zijn vies.","woorden":["he","are","his","shoes","dirty"],"over":"he","antwoord":"His shoes are dirty.","waarom":"Eerst wie of wat: *his shoes*. Dan *are*. Dan de rest: *dirty*."},
+          {"vertaling":"Waar is jouw telefoon?","woorden":["is","your","you","where","phone"],"over":"you","antwoord":"Where is your phone?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *your phone*."},
+          {"vertaling":"Waar is haar jas?","woorden":["is","her","she","where","coat"],"over":"she","antwoord":"Where is her coat?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *her coat*."},
+          {"vertaling":"Waar is mijn sleutel?","woorden":["key","is","my","where","I"],"over":"I","antwoord":"Where is my key?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *my key*."},
+          {"vertaling":"Waar is zijn tas?","woorden":["is","bag","his","where","he"],"over":"he","antwoord":"Where is his bag?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *his bag*."},
+          {"vertaling":"Waar is onze sleutel?","woorden":["key","is","where","we","our"],"over":"we","antwoord":"Where is our key?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *our key*."},
+          {"vertaling":"Ik ken haar adres.","woorden":["she","I","address","know","her"],"over":"she","antwoord":"I know her address.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *her address*."},
+          {"vertaling":"Waar is hun jas?","woorden":["is","coat","where","they","their"],"over":"they","antwoord":"Where is their coat?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *their coat*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Onze tuin staat vol bloemen.","woorden":["flowers","of","full","our","is","garden"],"antwoord":"Our garden is full of flowers.","waarom":"Eerst wie of wat: *our garden*. Dan *is*. Dan de rest: *full of flowers*."},
+          {"vertaling":"Zijn telefoon ligt op de bank.","woorden":["the","his","phone","is","sofa","on"],"antwoord":"His phone is on the sofa.","waarom":"Eerst wie of wat: *his phone*. Dan *is*. Dan de rest: *on the sofa*."},
+          {"vertaling":"Hun hond is heel oud.","woorden":["old","very","their","is","dog"],"antwoord":"Their dog is very old.","waarom":"Eerst wie of wat: *their dog*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Ik ben dol op mijn nieuwe kamer.","woorden":["new","room","I","my","love"],"antwoord":"I love my new room.","waarom":"Eerst wie of wat: *I*. Dan *love*. Dan de rest: *my new room*."},
+          {"vertaling":"Jouw broer is hier.","woorden":["brother","your","is","here"],"antwoord":"Your brother is here.","waarom":"Eerst wie of wat: *your brother*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is onze blauwe jas.","woorden":["is","blue","this","our","jacket"],"antwoord":"This is our blue jacket.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our blue jacket*."},
+          {"vertaling":"Zijn schoenen zijn hier.","woorden":["here","shoes","are","his"],"antwoord":"His shoes are here.","waarom":"Eerst wie of wat: *his shoes*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Haar naam is Robin.","woorden":["is","name","Robin","her"],"antwoord":"Her name is Robin.","waarom":"Eerst wie of wat: *her name*. Dan *is*. Dan de rest: *Robin*."},
+          {"vertaling":"Hun hond is heel leuk.","woorden":["is","nice","very","their","dog"],"antwoord":"Their dog is very nice.","waarom":"Eerst wie of wat: *their dog*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is jouw nieuwe fiets.","woorden":["is","new","your","this","bike"],"antwoord":"This is your new bike.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *your new bike*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Onze vrienden zijn heel leuk.","woorden":["friends","very","are","nice","our"],"antwoord":"Our friends are very nice.","waarom":"Eerst wie of wat: *our friends*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Mijn naam is Kim.","woorden":["Kim","name","is","my"],"antwoord":"My name is Kim.","waarom":"Eerst wie of wat: *my name*. Dan *is*. Dan de rest: *Kim*."},
+          {"vertaling":"Onze docent is heel oud.","woorden":["old","teacher","our","very","is"],"antwoord":"Our teacher is very old.","waarom":"Eerst wie of wat: *our teacher*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Dit is hun eerste auto.","woorden":["first","car","is","their","this"],"antwoord":"This is their first car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *their first car*."},
+          {"vertaling":"Haar ouders zijn in de auto.","woorden":["car","her","the","parents","in","are"],"antwoord":"Her parents are in the car.","waarom":"Eerst wie of wat: *her parents*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Zijn naam is Sam.","woorden":["is","Sam","name","his"],"antwoord":"His name is Sam.","waarom":"Eerst wie of wat: *his name*. Dan *is*. Dan de rest: *Sam*."},
+          {"vertaling":"Mijn kamer is niet hier.","woorden":["is","my","room","here","not"],"antwoord":"My room is not here.","waarom":"Eerst wie of wat: *my room*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is haar beste vriend.","woorden":["her","friend","this","is","best"],"antwoord":"This is her best friend.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *her best friend*."},
+          {"vertaling":"Jouw boeken zijn hier.","woorden":["books","your","here","are"],"antwoord":"Your books are here.","waarom":"Eerst wie of wat: *your books*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Jouw naam is Anna.","woorden":["Anna","your","is","name"],"antwoord":"Your name is Anna.","waarom":"Eerst wie of wat: *your name*. Dan *is*. Dan de rest: *Anna*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Ik ken zijn docent.","woorden":["he","know","teacher","I","his"],"over":"he","antwoord":"I know his teacher.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *his teacher*."},
+          {"vertaling":"Waar is zijn telefoon?","woorden":["he","his","where","is","phone"],"over":"he","antwoord":"Where is his phone?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *his phone*."},
+          {"vertaling":"Ik ken hun zus.","woorden":["their","I","sister","they","know"],"over":"they","antwoord":"I know their sister.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *their sister*."},
+          {"vertaling":"Waar is hun tas?","woorden":["is","where","bag","they","their"],"over":"they","antwoord":"Where is their bag?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *their bag*."},
+          {"vertaling":"Ik ken jouw broer.","woorden":["you","I","brother","your","know"],"over":"you","antwoord":"I know your brother.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *your brother*."},
+          {"vertaling":"Waar is onze telefoon?","woorden":["we","is","our","phone","where"],"over":"we","antwoord":"Where is our phone?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *our phone*."},
+          {"vertaling":"Wij vinden jouw tuin leuk.","woorden":["garden","we","like","you","your"],"over":"you","antwoord":"We like your garden.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *your garden*."},
+          {"vertaling":"Ik ken haar ouders.","woorden":["her","I","parents","know","she"],"over":"she","antwoord":"I know her parents.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *her parents*."},
+          {"vertaling":"Waar is jouw sleutel?","woorden":["key","is","your","where","you"],"over":"you","antwoord":"Where is your key?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *your key*."},
+          {"vertaling":"Wij vinden haar liedje leuk.","woorden":["like","we","her","song","she"],"over":"she","antwoord":"We like her song.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *her song*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Haar auto is heel oud.","woorden":["is","old","very","her","car"],"antwoord":"Her car is very old.","waarom":"Eerst wie of wat: *her car*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Dit is mijn Engelse boek.","woorden":["English","is","my","book","this"],"antwoord":"This is my English book.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my English book*."},
+          {"vertaling":"Hun vrienden zijn in de auto.","woorden":["friends","in","are","their","the","car"],"antwoord":"Their friends are in the car.","waarom":"Eerst wie of wat: *their friends*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Haar naam is Sam.","woorden":["name","is","her","Sam"],"antwoord":"Her name is Sam.","waarom":"Eerst wie of wat: *her name*. Dan *is*. Dan de rest: *Sam*."},
+          {"vertaling":"Zijn zus is hier.","woorden":["here","his","sister","is"],"antwoord":"His sister is here.","waarom":"Eerst wie of wat: *his sister*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is zijn eerste auto.","woorden":["his","is","car","this","first"],"antwoord":"This is his first car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *his first car*."},
+          {"vertaling":"Mijn schoenen zijn heel leuk.","woorden":["very","nice","shoes","are","my"],"antwoord":"My shoes are very nice.","waarom":"Eerst wie of wat: *my shoes*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Zijn naam is Robin.","woorden":["Robin","is","his","name"],"antwoord":"His name is Robin.","waarom":"Eerst wie of wat: *his name*. Dan *is*. Dan de rest: *Robin*."},
+          {"vertaling":"Onze broer is heel leuk.","woorden":["nice","is","brother","our","very"],"antwoord":"Our brother is very nice.","waarom":"Eerst wie of wat: *our brother*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is onze nieuwe fiets.","woorden":["our","this","is","new","bike"],"antwoord":"This is our new bike.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our new bike*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Ik ken jouw docent.","woorden":["you","know","teacher","I","your"],"over":"you","antwoord":"I know your teacher.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *your teacher*."},
+          {"vertaling":"Waar is mijn jas?","woorden":["my","I","coat","is","where"],"over":"I","antwoord":"Where is my coat?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *my coat*."},
+          {"vertaling":"Wij vinden zijn nieuwe auto leuk.","woorden":["new","car","he","we","like","his"],"over":"he","antwoord":"We like his new car.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *his new car*."},
+          {"vertaling":"Ik ken zijn zus.","woorden":["sister","I","know","he","his"],"over":"he","antwoord":"I know his sister.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *his sister*."},
+          {"vertaling":"Waar is haar tas?","woorden":["bag","is","her","where","she"],"over":"she","antwoord":"Where is her bag?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *her bag*."},
+          {"vertaling":"Wij vinden hun huis leuk.","woorden":["house","we","their","they","like"],"over":"they","antwoord":"We like their house.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *their house*."},
+          {"vertaling":"Ik ken hun ouders.","woorden":["know","parents","their","I","they"],"over":"they","antwoord":"I know their parents.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *their parents*."},
+          {"vertaling":"Waar is haar sleutel?","woorden":["key","her","where","she","is"],"over":"she","antwoord":"Where is her key?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *her key*."},
+          {"vertaling":"Wij vinden hun liedje leuk.","woorden":["they","we","like","their","song"],"over":"they","antwoord":"We like their song.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *their song*."},
+          {"vertaling":"Ik ken jouw adres.","woorden":["you","know","address","your","I"],"over":"you","antwoord":"I know your address.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *your address*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Zijn boeken zijn heel leuk.","woorden":["are","books","nice","his","very"],"antwoord":"His books are very nice.","waarom":"Eerst wie of wat: *his books*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Mijn naam is Anna.","woorden":["is","my","Anna","name"],"antwoord":"My name is Anna.","waarom":"Eerst wie of wat: *my name*. Dan *is*. Dan de rest: *Anna*."},
+          {"vertaling":"Hun docent is niet hier.","woorden":["here","their","is","teacher","not"],"antwoord":"Their teacher is not here.","waarom":"Eerst wie of wat: *their teacher*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is hun blauwe jas.","woorden":["jacket","their","blue","this","is"],"antwoord":"This is their blue jacket.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *their blue jacket*."},
+          {"vertaling":"Mijn ouders zijn hier.","woorden":["parents","my","are","here"],"antwoord":"My parents are here.","waarom":"Eerst wie of wat: *my parents*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Jouw naam is Kim.","woorden":["name","your","Kim","is"],"antwoord":"Your name is Kim.","waarom":"Eerst wie of wat: *your name*. Dan *is*. Dan de rest: *Kim*."},
+          {"vertaling":"Jouw zus is hier.","woorden":["is","sister","your","here"],"antwoord":"Your sister is here.","waarom":"Eerst wie of wat: *your sister*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is mijn beste vriend.","woorden":["my","best","is","this","friend"],"antwoord":"This is my best friend.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my best friend*."},
+          {"vertaling":"Jouw vrienden zijn in de auto.","woorden":["are","in","your","the","friends","car"],"antwoord":"Your friends are in the car.","waarom":"Eerst wie of wat: *your friends*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Mijn naam is Robin.","woorden":["name","my","is","Robin"],"antwoord":"My name is Robin.","waarom":"Eerst wie of wat: *my name*. Dan *is*. Dan de rest: *Robin*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Mijn kamer is heel leuk.","woorden":["nice","very","room","my","is"],"antwoord":"My room is very nice.","waarom":"Eerst wie of wat: *my room*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is jouw Engelse boek.","woorden":["book","your","is","English","this"],"antwoord":"This is your English book.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *your English book*."},
+          {"vertaling":"Onze boeken zijn heel leuk.","woorden":["books","very","our","are","nice"],"antwoord":"Our books are very nice.","waarom":"Eerst wie of wat: *our books*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Jouw naam is Sam.","woorden":["is","Sam","your","name"],"antwoord":"Your name is Sam.","waarom":"Eerst wie of wat: *your name*. Dan *is*. Dan de rest: *Sam*."},
+          {"vertaling":"Haar hond is heel oud.","woorden":["old","very","dog","her","is"],"antwoord":"Her dog is very old.","waarom":"Eerst wie of wat: *her dog*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Dit is zijn nieuwe fiets.","woorden":["new","his","this","bike","is"],"antwoord":"This is his new bike.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *his new bike*."},
+          {"vertaling":"Haar ouders zijn hier.","woorden":["parents","her","are","here"],"antwoord":"Her parents are here.","waarom":"Eerst wie of wat: *her parents*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Zijn auto is niet hier.","woorden":["not","is","car","here","his"],"antwoord":"His car is not here.","waarom":"Eerst wie of wat: *his car*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is haar Engelse boek.","woorden":["English","book","is","this","her"],"antwoord":"This is her English book.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *her English book*."},
+          {"vertaling":"Hun schoenen zijn in de auto.","woorden":["car","the","are","in","their","shoes"],"antwoord":"Their shoes are in the car.","waarom":"Eerst wie of wat: *their shoes*. Dan *are*. Dan de rest: *in the car*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Waar is onze jas?","woorden":["we","where","coat","our","is"],"over":"we","antwoord":"Where is our coat?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *our coat*."},
+          {"vertaling":"Wij vinden haar tuin leuk.","woorden":["like","we","she","garden","her"],"over":"she","antwoord":"We like her garden.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *her garden*."},
+          {"vertaling":"Ik ken haar broer.","woorden":["her","brother","she","I","know"],"over":"she","antwoord":"I know her brother.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *her brother*."},
+          {"vertaling":"Waar is mijn tas?","woorden":["is","where","my","bag","I"],"over":"I","antwoord":"Where is my bag?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *my bag*."},
+          {"vertaling":"Wij vinden jouw nieuwe auto leuk.","woorden":["car","your","like","we","you","new"],"over":"you","antwoord":"We like your new car.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *your new car*."},
+          {"vertaling":"Ik ken hun docent.","woorden":["know","I","they","their","teacher"],"over":"they","antwoord":"I know their teacher.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *their teacher*."},
+          {"vertaling":"Waar is hun telefoon?","woorden":["is","phone","they","their","where"],"over":"they","antwoord":"Where is their phone?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *their phone*."},
+          {"vertaling":"Wij vinden zijn liedje leuk.","woorden":["he","like","his","we","song"],"over":"he","antwoord":"We like his song.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *his song*."},
+          {"vertaling":"Ik ken zijn adres.","woorden":["address","his","know","I","he"],"over":"he","antwoord":"I know his address.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *his address*."},
+          {"vertaling":"Waar is zijn sleutel?","woorden":["his","key","he","is","where"],"over":"he","antwoord":"Where is his key?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *his key*."}] },
+        { "soort": "ordenen", "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.", "vragen": [
+          {"van":"She has a cat. The cat is black.","vertaling":"Haar kat is zwart.","woorden":["cat","black","her","is"],"antwoord":"Her cat is black.","waarom":45},
+          {"van":"I have a room. The room is small.","vertaling":"Mijn kamer is klein.","woorden":["is","small","my","room"],"antwoord":"My room is small.","waarom":45},
+          {"van":"They have a teacher. The teacher is nice.","vertaling":"Hun docent is aardig.","woorden":["teacher","is","nice","their"],"antwoord":"Their teacher is nice.","waarom":45},
+          {"van":"I have a phone. The phone is very big.","vertaling":"Mijn telefoon is heel groot.","woorden":["is","big","my","phone","very"],"antwoord":"My phone is very big.","waarom":45},
+          {"van":"They have a room. The room is blue.","vertaling":"Hun kamer is blauw.","woorden":["blue","their","room","is"],"antwoord":"Their room is blue.","waarom":45},
+          {"van":"She has a boat. The boat is new.","vertaling":"Haar boot is nieuw.","woorden":["boat","is","her","new"],"antwoord":"Her boat is new.","waarom":45},
+          {"van":"He has a bag. The bag is very big.","vertaling":"Zijn tas is heel groot.","woorden":["big","his","is","bag","very"],"antwoord":"His bag is very big.","waarom":45},
+          {"van":"She has a phone. The phone is new.","vertaling":"Haar telefoon is nieuw.","woorden":["phone","her","new","is"],"antwoord":"Her phone is new.","waarom":45},
+          {"van":"They have a boat. The boat is blue.","vertaling":"Hun boot is blauw.","woorden":["is","blue","boat","their"],"antwoord":"Their boat is blue.","waarom":45},
+          {"van":"I have a bag. The bag is blue.","vertaling":"Mijn tas is blauw.","woorden":["blue","is","my","bag"],"antwoord":"My bag is blue.","waarom":45}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Zijn naam is Kim.","woorden":["name","Kim","is","his"],"antwoord":"His name is Kim.","waarom":"Eerst wie of wat: *his name*. Dan *is*. Dan de rest: *Kim*."},
+          {"vertaling":"Hun auto is hier.","woorden":["car","their","is","here"],"antwoord":"Their car is here.","waarom":"Eerst wie of wat: *their car*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is mijn blauwe jas.","woorden":["my","is","blue","jacket","this"],"antwoord":"This is my blue jacket.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my blue jacket*."},
+          {"vertaling":"Jouw schoenen zijn heel leuk.","woorden":["nice","your","very","shoes","are"],"antwoord":"Your shoes are very nice.","waarom":"Eerst wie of wat: *your shoes*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Mijn naam is Sam.","woorden":["name","my","is","Sam"],"antwoord":"My name is Sam.","waarom":"Eerst wie of wat: *my name*. Dan *is*. Dan de rest: *Sam*."},
+          {"vertaling":"Onze zus is heel leuk.","woorden":["nice","very","is","sister","our"],"antwoord":"Our sister is very nice.","waarom":"Eerst wie of wat: *our sister*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is jouw eerste auto.","woorden":["first","car","this","is","your"],"antwoord":"This is your first car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *your first car*."},
+          {"vertaling":"Onze vrienden zijn in de auto.","woorden":["friends","car","are","in","our","the"],"antwoord":"Our friends are in the car.","waarom":"Eerst wie of wat: *our friends*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Zijn naam is Anna.","woorden":["is","Anna","his","name"],"antwoord":"His name is Anna.","waarom":"Eerst wie of wat: *his name*. Dan *is*. Dan de rest: *Anna*."},
+          {"vertaling":"Jouw docent is heel oud.","woorden":["teacher","is","old","very","your"],"antwoord":"Your teacher is very old.","waarom":"Eerst wie of wat: *your teacher*. Dan *is*. Dan de rest: *very old*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Dit is onze beste vriend.","woorden":["friend","is","this","our","best"],"antwoord":"This is our best friend.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our best friend*."},
+          {"vertaling":"Zijn ouders zijn hier.","woorden":["here","parents","his","are"],"antwoord":"His parents are here.","waarom":"Eerst wie of wat: *his parents*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Haar naam is Kim.","woorden":["Kim","is","name","her"],"antwoord":"Her name is Kim.","waarom":"Eerst wie of wat: *her name*. Dan *is*. Dan de rest: *Kim*."},
+          {"vertaling":"Zijn hond is niet hier.","woorden":["dog","is","his","not","here"],"antwoord":"His dog is not here.","waarom":"Eerst wie of wat: *his dog*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is hun Engelse boek.","woorden":["book","this","their","is","English"],"antwoord":"This is their English book.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *their English book*."},
+          {"vertaling":"Mijn boeken zijn heel leuk.","woorden":["books","are","my","very","nice"],"antwoord":"My books are very nice.","waarom":"Eerst wie of wat: *my books*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Jouw naam is Robin.","woorden":["Robin","is","your","name"],"antwoord":"Your name is Robin.","waarom":"Eerst wie of wat: *your name*. Dan *is*. Dan de rest: *Robin*."},
+          {"vertaling":"Haar kamer is heel oud.","woorden":["room","her","is","old","very"],"antwoord":"Her room is very old.","waarom":"Eerst wie of wat: *her room*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Dit is haar nieuwe fiets.","woorden":["bike","is","new","her","this"],"antwoord":"This is her new bike.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *her new bike*."},
+          {"vertaling":"Haar boeken zijn in de auto.","woorden":["books","the","her","are","in","car"],"antwoord":"Her books are in the car.","waarom":"Eerst wie of wat: *her books*. Dan *are*. Dan de rest: *in the car*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Wij vinden jouw huis leuk.","woorden":["you","your","we","like","house"],"over":"you","antwoord":"We like your house.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *your house*."},
+          {"vertaling":"Ik ken jouw ouders.","woorden":["know","your","parents","you","I"],"over":"you","antwoord":"I know your parents.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *your parents*."},
+          {"vertaling":"Waar is jouw jas?","woorden":["coat","where","is","you","your"],"over":"you","antwoord":"Where is your coat?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *your coat*."},
+          {"vertaling":"Wij vinden hun tuin leuk.","woorden":["their","they","we","like","garden"],"over":"they","antwoord":"We like their garden.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *their garden*."},
+          {"vertaling":"Ik ken zijn broer.","woorden":["he","I","his","know","brother"],"over":"he","antwoord":"I know his brother.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *his brother*."},
+          {"vertaling":"Waar is haar telefoon?","woorden":["her","she","where","is","phone"],"over":"she","antwoord":"Where is her phone?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *her phone*."},
+          {"vertaling":"Wij vinden haar nieuwe auto leuk.","woorden":["like","new","she","car","we","her"],"over":"she","antwoord":"We like her new car.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *her new car*."},
+          {"vertaling":"Ik ken haar zus.","woorden":["she","sister","know","I","her"],"over":"she","antwoord":"I know her sister.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *her sister*."},
+          {"vertaling":"Waar is onze tas?","woorden":["our","bag","where","we","is"],"over":"we","antwoord":"Where is our bag?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *our bag*."},
+          {"vertaling":"Wij vinden zijn huis leuk.","woorden":["house","his","we","he","like"],"over":"he","antwoord":"We like his house.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *his house*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Mijn broer is heel leuk.","woorden":["nice","brother","very","is","my"],"antwoord":"My brother is very nice.","waarom":"Eerst wie of wat: *my brother*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is zijn blauwe jas.","woorden":["is","his","this","blue","jacket"],"antwoord":"This is his blue jacket.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *his blue jacket*."},
+          {"vertaling":"Hun schoenen zijn hier.","woorden":["here","are","shoes","their"],"antwoord":"Their shoes are here.","waarom":"Eerst wie of wat: *their shoes*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Hun kamer is hier.","woorden":["here","their","is","room"],"antwoord":"Their room is here.","waarom":"Eerst wie of wat: *their room*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is onze eerste auto.","woorden":["is","our","this","first","car"],"antwoord":"This is our first car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our first car*."},
+          {"vertaling":"Jouw vrienden zijn hier.","woorden":["here","are","friends","your"],"antwoord":"Your friends are here.","waarom":"Eerst wie of wat: *your friends*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Onze broer is niet hier.","woorden":["brother","is","here","our","not"],"antwoord":"Our brother is not here.","waarom":"Eerst wie of wat: *our brother*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is hun beste vriend.","woorden":["their","is","best","friend","this"],"antwoord":"This is their best friend.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *their best friend*."},
+          {"vertaling":"Mijn ouders zijn heel leuk.","woorden":["nice","my","parents","very","are"],"antwoord":"My parents are very nice.","waarom":"Eerst wie of wat: *my parents*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Haar docent is heel leuk.","woorden":["teacher","very","nice","her","is"],"antwoord":"Her teacher is very nice.","waarom":"Eerst wie of wat: *her teacher*. Dan *is*. Dan de rest: *very nice*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Ik ken hun adres.","woorden":["know","their","address","they","I"],"over":"they","antwoord":"I know their address.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *their address*."},
+          {"vertaling":"Waar is hun sleutel?","woorden":["key","they","their","where","is"],"over":"they","antwoord":"Where is their key?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *their key*."},
+          {"vertaling":"Wij vinden haar huis leuk.","woorden":["she","house","her","like","we"],"over":"she","antwoord":"We like her house.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *her house*."},
+          {"vertaling":"Ik ken zijn ouders.","woorden":["parents","know","his","I","he"],"over":"he","antwoord":"I know his parents.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *his parents*."},
+          {"vertaling":"Waar is zijn jas?","woorden":["coat","is","he","his","where"],"over":"he","antwoord":"Where is his coat?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *his coat*."},
+          {"vertaling":"Wij vinden hun nieuwe auto leuk.","woorden":["like","we","car","their","they","new"],"over":"they","antwoord":"We like their new car.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *their new car*."},
+          {"vertaling":"Ik ken haar docent.","woorden":["her","teacher","I","she","know"],"over":"she","antwoord":"I know her teacher.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *her teacher*."},
+          {"vertaling":"Waar is jouw tas?","woorden":["you","where","is","bag","your"],"over":"you","antwoord":"Where is your bag?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *your bag*."},
+          {"vertaling":"Wij vinden jouw liedje leuk.","woorden":["your","you","we","like","song"],"over":"you","antwoord":"We like your song.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *your song*."},
+          {"vertaling":"Ik ken jouw zus.","woorden":["your","sister","you","know","I"],"over":"you","antwoord":"I know your sister.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *your sister*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Dit is zijn Engelse boek.","woorden":["English","book","this","is","his"],"antwoord":"This is his English book.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *his English book*."},
+          {"vertaling":"Zijn schoenen zijn in de auto.","woorden":["the","shoes","car","in","his","are"],"antwoord":"His shoes are in the car.","waarom":"Eerst wie of wat: *his shoes*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Mijn auto is hier.","woorden":["is","here","car","my"],"antwoord":"My car is here.","waarom":"Eerst wie of wat: *my car*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is jouw blauwe jas.","woorden":["jacket","blue","your","is","this"],"antwoord":"This is your blue jacket.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *your blue jacket*."},
+          {"vertaling":"Onze boeken zijn in de auto.","woorden":["car","in","books","our","the","are"],"antwoord":"Our books are in the car.","waarom":"Eerst wie of wat: *our books*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Jouw hond is heel oud.","woorden":["old","very","dog","is","your"],"antwoord":"Your dog is very old.","waarom":"Eerst wie of wat: *your dog*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Dit is mijn nieuwe fiets.","woorden":["my","is","new","this","bike"],"antwoord":"This is my new bike.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my new bike*."},
+          {"vertaling":"Hun vrienden zijn heel leuk.","woorden":["very","nice","are","their","friends"],"antwoord":"Their friends are very nice.","waarom":"Eerst wie of wat: *their friends*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Zijn zus is niet hier.","woorden":["is","sister","here","his","not"],"antwoord":"His sister is not here.","waarom":"Eerst wie of wat: *his sister*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is haar eerste auto.","woorden":["is","her","car","first","this"],"antwoord":"This is her first car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *her first car*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Haar ouders zijn heel leuk.","woorden":["parents","very","are","nice","her"],"antwoord":"Her parents are very nice.","waarom":"Eerst wie of wat: *her parents*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Hun kamer is heel oud.","woorden":["very","old","their","room","is"],"antwoord":"Their room is very old.","waarom":"Eerst wie of wat: *their room*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Dit is zijn beste vriend.","woorden":["his","this","is","best","friend"],"antwoord":"This is his best friend.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *his best friend*."},
+          {"vertaling":"Jouw ouders zijn hier.","woorden":["here","your","are","parents"],"antwoord":"Your parents are here.","waarom":"Eerst wie of wat: *your parents*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Jouw broer is heel leuk.","woorden":["brother","your","nice","is","very"],"antwoord":"Your brother is very nice.","waarom":"Eerst wie of wat: *your brother*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is onze Engelse boek.","woorden":["English","is","book","our","this"],"antwoord":"This is our English book.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our English book*."},
+          {"vertaling":"Onze schoenen zijn in de auto.","woorden":["shoes","the","are","our","car","in"],"antwoord":"Our shoes are in the car.","waarom":"Eerst wie of wat: *our shoes*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Zijn hond is hier.","woorden":["is","his","here","dog"],"antwoord":"His dog is here.","waarom":"Eerst wie of wat: *his dog*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Dit is hun nieuwe fiets.","woorden":["is","their","this","new","bike"],"antwoord":"This is their new bike.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *their new bike*."},
+          {"vertaling":"Hun vrienden zijn hier.","woorden":["here","friends","their","are"],"antwoord":"Their friends are here.","waarom":"Eerst wie of wat: *their friends*. Dan *are*. Dan de rest: *here*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Waar is mijn telefoon?","woorden":["I","is","phone","my","where"],"over":"I","antwoord":"Where is my phone?","waarom":"Eerst het vraagwoord: *where*. Dan *is*. Dan de rest: *my phone*."},
+          {"vertaling":"Wij vinden zijn tuin leuk.","woorden":["garden","we","his","he","like"],"over":"he","antwoord":"We like his garden.","waarom":"Eerst wie of wat: *we*. Dan *like*. Dan de rest: *his garden*."},
+          {"vertaling":"Ik ken hun broer.","woorden":["they","brother","I","know","their"],"over":"they","antwoord":"I know their brother.","waarom":"Eerst wie of wat: *I*. Dan *know*. Dan de rest: *their brother*."},
+          {"vertaling":"Onze kamer is niet hier.","woorden":["we","not","is","room","here","our"],"over":"we","antwoord":"Our room is not here.","waarom":"Eerst wie of wat: *our room*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Zijn docent is heel oud.","woorden":["very","teacher","old","is","he","his"],"over":"he","antwoord":"His teacher is very old.","waarom":"Eerst wie of wat: *his teacher*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Jouw hond is hier.","woorden":["here","your","you","is","dog"],"over":"you","antwoord":"Your dog is here.","waarom":"Eerst wie of wat: *your dog*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Hun auto is heel oud.","woorden":["they","very","old","is","their","car"],"over":"they","antwoord":"Their car is very old.","waarom":"Eerst wie of wat: *their car*. Dan *is*. Dan de rest: *very old*."},
+          {"vertaling":"Zijn zus is heel leuk.","woorden":["very","his","he","nice","is","sister"],"over":"he","antwoord":"His sister is very nice.","waarom":"Eerst wie of wat: *his sister*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Haar broer is niet hier.","woorden":["here","brother","not","is","she","her"],"over":"she","antwoord":"Her brother is not here.","waarom":"Eerst wie of wat: *her brother*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Hun auto is heel leuk.","woorden":["nice","very","car","their","is","they"],"over":"they","antwoord":"Their car is very nice.","waarom":"Eerst wie of wat: *their car*. Dan *is*. Dan de rest: *very nice*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een goede zin of een goede vraag.", "vragen": [
+          {"vertaling":"Haar docent is niet hier.","woorden":["is","here","teacher","her","not"],"antwoord":"Her teacher is not here.","waarom":"Eerst wie of wat: *her teacher*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Dit is haar blauwe jas.","woorden":["her","blue","this","is","jacket"],"antwoord":"This is her blue jacket.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *her blue jacket*."},
+          {"vertaling":"Zijn boeken zijn in de auto.","woorden":["the","in","are","his","car","books"],"antwoord":"His books are in the car.","waarom":"Eerst wie of wat: *his books*. Dan *are*. Dan de rest: *in the car*."},
+          {"vertaling":"Onze auto is heel leuk.","woorden":["nice","very","is","car","our"],"antwoord":"Our car is very nice.","waarom":"Eerst wie of wat: *our car*. Dan *is*. Dan de rest: *very nice*."},
+          {"vertaling":"Dit is mijn eerste auto.","woorden":["is","car","this","my","first"],"antwoord":"This is my first car.","waarom":"Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my first car*."},
+          {"vertaling":"Mijn vrienden zijn heel leuk.","woorden":["nice","friends","are","very","my"],"antwoord":"My friends are very nice.","waarom":"Eerst wie of wat: *my friends*. Dan *are*. Dan de rest: *very nice*."},
+          {"vertaling":"Mijn zus is niet hier.","woorden":["sister","is","my","here","not"],"antwoord":"My sister is not here.","waarom":"Eerst wie of wat: *my sister*. Dan *is*. Dan de rest: *not here*."},
+          {"vertaling":"Haar schoenen zijn hier.","woorden":["are","shoes","here","her"],"antwoord":"Her shoes are here.","waarom":"Eerst wie of wat: *her shoes*. Dan *are*. Dan de rest: *here*."},
+          {"vertaling":"Onze hond is hier.","woorden":["here","is","dog","our"],"antwoord":"Our dog is here.","waarom":"Eerst wie of wat: *our dog*. Dan *is*. Dan de rest: *here*."},
+          {"vertaling":"Jouw kamer is heel oud.","woorden":["is","old","room","very","your"],"antwoord":"Your room is very old.","waarom":"Eerst wie of wat: *your room*. Dan *is*. Dan de rest: *very old*."}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ het goede woord", "fout": {"i":"*I* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","you":"*you* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","he":"*he* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","she":"*she* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","it":"*it* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","we":"*we* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","they":"*they* zegt wie het is. Je zoekt een woord dat zegt van wie het is.","there":"*there* betekent: daar. Je zoekt een woord dat zegt van wie het is.","they're":"*they're* betekent: zij zijn. Je zoekt een woord dat zegt van wie het is.","you're":"*you're* betekent: jij bent. Je zoekt een woord dat zegt van wie het is.","anders":"Kies uit *my*, *your*, *his*, *her*, *its*, *our* en *their*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*Emma* has a new phone. ___ phone is red.","antwoord":"her","vertaling":"Emma heeft een nieuwe telefoon. Haar telefoon is rood.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"zin":"*I* am Yara. This is ___ room.","antwoord":"my","vertaling":"Ik ben Yara. Dit is mijn kamer.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*My brother* is fourteen. ___ name is Max.","antwoord":"his","vertaling":"Mijn broer is veertien. Zijn naam is Max.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"zin":"*They* have two sons. ___ sons are tall.","antwoord":"their","vertaling":"Zij hebben twee zonen. Hun zonen zijn lang.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"*You* are in class 2. Who is ___ teacher?","antwoord":"your","vertaling":"Jij zit in klas 2. Wie is jouw docent?","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"zin":"*We* play tennis. ___ team is good.","antwoord":"our","vertaling":"Wij tennissen. Ons team is goed.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*My aunt* lives in London. ___ flat is nice.","antwoord":"her","vertaling":"Mijn tante woont in Londen. Haar flat is mooi.","waarom":"*My aunt*: dat is een meisje of vrouw. Bij *she* hoort *her*.","fout":{"my":"*my* hoort bij *I*. Hier gaat het om *my aunt*.","your":"*your* hoort bij *you*. Hier gaat het om *my aunt*.","his":"*his* hoort bij *he*. Hier gaat het om *my aunt*.","its":"*its* hoort bij *it*. Hier gaat het om *my aunt*.","our":"*our* hoort bij *we*. Hier gaat het om *my aunt*.","their":"*their* hoort bij *they*. Hier gaat het om *my aunt*."}},
+          {"zin":"*Omar* is not ready. ___ shoes are upstairs.","antwoord":"his","vertaling":"Omar is niet klaar. Zijn schoenen zijn boven.","waarom":"*Omar*: dat is een jongen of man. Bij *he* hoort *his*.","fout":{"my":"*my* hoort bij *I*. Hier gaat het om *Omar*.","your":"*your* hoort bij *you*. Hier gaat het om *Omar*.","her":"*her* hoort bij *she*. Hier gaat het om *Omar*.","its":"*its* hoort bij *it*. Hier gaat het om *Omar*.","our":"*our* hoort bij *we*. Hier gaat het om *Omar*.","their":"*their* hoort bij *they*. Hier gaat het om *Omar*."}},
+          {"zin":"*The boys* are happy. ___ team is number one.","antwoord":"their","vertaling":"De jongens zijn blij. Hun team is nummer één.","waarom":"Bij *the boys* hoort *their*.","fout":{"my":"*my* hoort bij *I*. Hier gaat het om *the boys*.","your":"*your* hoort bij *you*. Hier gaat het om *the boys*.","his":"*his* hoort bij *he*. Hier gaat het om *the boys*.","her":"*her* hoort bij *she*. Hier gaat het om *the boys*.","its":"*its* hoort bij *it*. Hier gaat het om *the boys*.","our":"*our* hoort bij *we*. Hier gaat het om *the boys*."}},
+          {"zin":"*I* can't open the door. ___ hands are full.","antwoord":"my","vertaling":"Ik kan de deur niet opendoen. Mijn handen zijn vol.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"his","zin":"Nina is at the door. ___ father is in the car.","antwoord":"her","vertaling":"Nina staat bij de deur. Haar vader zit in de auto.","waarom":"*Nina*: dat is een meisje of vrouw. Bij *she* hoort *her*.","fout":{"my":"*my* hoort bij *I*. Hier gaat het om *Nina*.","your":"*your* hoort bij *you*. Hier gaat het om *Nina*.","his":"*his* hoort bij *he*. Hier gaat het om *Nina*.","its":"*its* hoort bij *it*. Hier gaat het om *Nina*.","our":"*our* hoort bij *we*. Hier gaat het om *Nina*.","their":"*their* hoort bij *they*. Hier gaat het om *Nina*."}},
+          {"foutWoord":"me","zin":"I am cold. ___ coat is wet.","antwoord":"my","vertaling":"Ik heb het koud. Mijn jas is nat.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51,"me":"Dat is het foute woord. Wat moet het zijn?"}},
+          {"foutWoord":"there","zin":"They are on holiday. ___ house is empty.","antwoord":"their","vertaling":"Zij zijn op vakantie. Hun huis is leeg.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"foutWoord":"your","zin":"*I* have a new phone. ___ phone is very big.","antwoord":"my","vertaling":"Ik heb een nieuwe telefoon. Mijn telefoon is heel groot.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"foutWoord":"her","zin":"*You* have a brother. ___ brother is very tall.","antwoord":"your","vertaling":"Jij hebt een broer. Jouw broer is heel lang.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"foutWoord":"her","zin":"*Tom* has a small room. ___ room is green.","antwoord":"his","vertaling":"Tom heeft een kleine kamer. Zijn kamer is groen.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"foutWoord":"their","zin":"*Emma* has a red bag. ___ bag is very cheap.","antwoord":"her","vertaling":"Emma heeft een rode tas. Haar tas is heel goedkoop.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"foutWoord":"her","zin":"*My brother* has a good friend. ___ friend is from Spain.","antwoord":"his","vertaling":"Mijn broer heeft een goede vriend. Zijn vriend is uit Spanje.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"foutWoord":"its","zin":"*My sister* has a boat. ___ boat is very fast.","antwoord":"her","vertaling":"Mijn zus heeft een boot. Haar boot is heel snel.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}},
+          {"foutWoord":"your","zin":"*We* have a dog. ___ dog is very old.","antwoord":"our","vertaling":"Wij hebben een hond. Onze hond is heel oud.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*Daan* is at school. ___ bag is in the car.","antwoord":"his","vertaling":"Daan is op school. Zijn tas ligt in de auto.","waarom":"*Daan*: dat is een jongen of man. Bij *he* hoort *his*.","fout":{"my":"*my* hoort bij *I*. Hier gaat het om *Daan*.","your":"*your* hoort bij *you*. Hier gaat het om *Daan*.","her":"*her* hoort bij *she*. Hier gaat het om *Daan*.","its":"*its* hoort bij *it*. Hier gaat het om *Daan*.","our":"*our* hoort bij *we*. Hier gaat het om *Daan*.","their":"*their* hoort bij *they*. Hier gaat het om *Daan*."}},
+          {"zin":"*We* have a balcony. ___ balcony is very small.","antwoord":"our","vertaling":"Wij hebben een balkon. Ons balkon is heel klein.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*You* are in my seat. ___ seat is over there.","antwoord":"your","vertaling":"Jij zit op mijn plek. Jouw plek is daar.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"zin":"*The bird* is small. ___ wings are blue.","antwoord":"its","vertaling":"De vogel is klein. Zijn vleugels zijn blauw.","waarom":39,"fout":{"my":74,"your":75,"his":"*his* hoort bij *he*. Hier gaat het om *the bird*.","her":76,"our":77,"their":44}},
+          {"zin":"*I* have a boat. ___ boat is very fast.","antwoord":"my","vertaling":"Ik heb een boot. Mijn boot is heel snel.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*You* have a dog. ___ dog is very old.","antwoord":"your","vertaling":"Jij hebt een hond. Jouw hond is heel oud.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"zin":"*Tom* has a new bike. ___ bike is blue.","antwoord":"his","vertaling":"Tom heeft een nieuwe fiets. Zijn fiets is blauw.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"zin":"*Emma* has a big garden. ___ garden is very nice.","antwoord":"her","vertaling":"Emma heeft een grote tuin. Haar tuin is heel mooi.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"zin":"*My brother* has a car. ___ car is black.","antwoord":"his","vertaling":"Mijn broer heeft een auto. Zijn auto is zwart.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"zin":"*My sister* has a cat. ___ cat is white.","antwoord":"her","vertaling":"Mijn zus heeft een kat. Haar kat is wit.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*We* have a sister. ___ sister is ten.","antwoord":"our","vertaling":"Wij hebben een zus. Onze zus is tien.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* have a new phone. ___ phone is very big.","antwoord":"their","vertaling":"Zij hebben een nieuwe telefoon. Hun telefoon is heel groot.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"*My parents* have a brother. ___ brother is very tall.","antwoord":"their","vertaling":"Mijn ouders hebben een broer. Hun broer is heel lang.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}},
+          {"zin":"This is my cousin. He is new here. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn neef. Hij is hier nieuw. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The cat* is very quiet. ___ food is here.","antwoord":"its","vertaling":"De kat is heel stil. Zijn eten is hier.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}},
+          {"zin":"*I* am Yara. This is ___ sister.","antwoord":"my","vertaling":"Ik ben Yara. Dit is mijn zus.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in this street. This is ___ garden.","antwoord":"our","vertaling":"Wij wonen in deze straat. Dit is onze tuin.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are my cousins. That is ___ car.","antwoord":"their","vertaling":"Zij zijn mijn neven. Dat is hun auto.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my neighbour. She is very nice. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is heel aardig. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The dog* is very small. ___ bed is outside.","antwoord":"its","vertaling":"De hond is heel klein. Zijn bed is buiten.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}}] },
+        { "soort": "zin-typen", "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.", "vragen": [
+          {"van":"He has a bike. The bike is new.","vertaling":"Zijn fiets is nieuw.","antwoord":"His bike is new.","waarom":45},
+          {"van":"We have a school. The school is big.","vertaling":"Onze school is groot.","antwoord":"Our school is big.","waarom":45},
+          {"van":"You have two dogs. The dogs are sweet.","vertaling":"Jouw honden zijn lief.","antwoord":"Your dogs are sweet.","waarom":45},
+          {"van":"We have a car. The car is white.","vertaling":"Onze auto is wit.","antwoord":"Our car is white.","waarom":45},
+          {"van":"I have a bike. The bike is very small.","vertaling":"Mijn fiets is heel klein.","antwoord":"My bike is very small.","waarom":45},
+          {"van":"They have a dog. The dog is old.","vertaling":"Hun hond is oud.","antwoord":"Their dog is old.","waarom":45},
+          {"van":"She has a cat. The cat is very small.","vertaling":"Haar kat is heel klein.","antwoord":"Her cat is very small.","waarom":45},
+          {"van":"He has a dog. The dog is white.","vertaling":"Zijn hond is wit.","antwoord":"His dog is white.","waarom":45},
+          {"van":"You have a car. The car is old.","vertaling":"Jouw auto is oud.","antwoord":"Your car is old.","waarom":45},
+          {"van":"I have a bike. The bike is old.","vertaling":"Mijn fiets is oud.","antwoord":"My bike is old.","waarom":45}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vertalingVooraf": true, "vragen": [
+          {"van":"This is my cousin. He is new here. Her name is Max.","antwoord":"His name is Max.","ookGoed":["He is new here. His name is Max.","This is my cousin. He is new here. His name is Max."],"vertaling":"Dit is mijn neef. Hij is hier nieuw. Zijn naam is Max.","waarom":38},
+          {"van":"The cat is very quiet. Their food is here.","antwoord":"Its food is here.","ookGoed":["The cat is very quiet. Its food is here."],"vertaling":"De kat is heel stil. Zijn eten is hier.","waarom":12},
+          {"van":"I am Yara. This is your sister.","antwoord":"This is my sister.","ookGoed":["I am Yara. This is my sister."],"vertaling":"Ik ben Yara. Dit is mijn zus.","waarom":0},
+          {"van":"We live in this street. This is their garden.","antwoord":"This is our garden.","ookGoed":["We live in this street. This is our garden."],"vertaling":"Wij wonen in deze straat. Dit is onze tuin.","waarom":3},
+          {"van":"They are my cousins. That is our car.","antwoord":"That is their car.","ookGoed":["They are my cousins. That is their car."],"vertaling":"Zij zijn mijn neven. Dat is hun auto.","waarom":9},
+          {"van":"This is my neighbour. She is very nice. My name is Eva.","antwoord":"Her name is Eva.","ookGoed":["She is very nice. Her name is Eva.","This is my neighbour. She is very nice. Her name is Eva."],"vertaling":"Dit is mijn buurvrouw. Zij is heel aardig. Haar naam is Eva.","waarom":15},
+          {"van":"The dog is very small. His bed is outside.","antwoord":"Its bed is outside.","ookGoed":["The dog is very small. Its bed is outside."],"vertaling":"De hond is heel klein. Zijn bed is buiten.","waarom":31},
+          {"van":"I am Adam. This is her room.","antwoord":"This is my room.","ookGoed":["I am Adam. This is my room."],"vertaling":"Ik ben Adam. Dit is mijn kamer.","waarom":0},
+          {"van":"We live in Leiden. This is your house.","antwoord":"This is our house.","ookGoed":["We live in Leiden. This is our house."],"vertaling":"Wij wonen in Leiden. Dit is ons huis.","waarom":3},
+          {"van":"They are brothers. That is his boat.","antwoord":"That is their boat.","ookGoed":["They are brothers. That is their boat."],"vertaling":"Zij zijn broers. Dat is hun boot.","waarom":9}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"his","zin":"*They* have a new bike. ___ bike is blue.","antwoord":"their","vertaling":"Zij hebben een nieuwe fiets. Hun fiets is blauw.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"foutWoord":"our","zin":"*My parents* have a big garden. ___ garden is very nice.","antwoord":"their","vertaling":"Mijn ouders hebben een grote tuin. Hun tuin is heel mooi.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}},
+          {"foutWoord":"his","zin":"*I* have a brother. ___ brother is very tall.","antwoord":"my","vertaling":"Ik heb een broer. Mijn broer is heel lang.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"foutWoord":"my","zin":"*You* have a small room. ___ room is green.","antwoord":"your","vertaling":"Jij hebt een kleine kamer. Jouw kamer is groen.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"foutWoord":"their","zin":"*Tom* has a red bag. ___ bag is very cheap.","antwoord":"his","vertaling":"Tom heeft een rode tas. Zijn tas is heel goedkoop.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"foutWoord":"his","zin":"*Emma* has a good friend. ___ friend is from Spain.","antwoord":"her","vertaling":"Emma heeft een goede vriend. Haar vriend is uit Spanje.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"foutWoord":"its","zin":"*My brother* has a boat. ___ boat is very fast.","antwoord":"his","vertaling":"Mijn broer heeft een boot. Zijn boot is heel snel.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"foutWoord":"his","zin":"*My sister* has a dog. ___ dog is very old.","antwoord":"her","vertaling":"Mijn zus heeft een hond. Haar hond is heel oud.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}},
+          {"foutWoord":"their","zin":"*We* have a new bike. ___ bike is blue.","antwoord":"our","vertaling":"Wij hebben een nieuwe fiets. Onze fiets is blauw.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"foutWoord":"our","zin":"*They* have a big garden. ___ garden is very nice.","antwoord":"their","vertaling":"Zij hebben een grote tuin. Hun tuin is heel mooi.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*I* am Adam. This is ___ room.","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn kamer.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in Leiden. This is ___ house.","antwoord":"our","vertaling":"Wij wonen in Leiden. Dit is ons huis.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are brothers. That is ___ boat.","antwoord":"their","vertaling":"Zij zijn broers. Dat is hun boot.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my friend. He is fourteen. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn vriend. Hij is veertien. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The bird* is very young. ___ nest is new.","antwoord":"its","vertaling":"De vogel is heel jong. Zijn nest is nieuw.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"*I* am Lisa. This is ___ school.","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn school.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in London. This is ___ car.","antwoord":"our","vertaling":"Wij wonen in Londen. Dit is onze auto.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are cooks. That is ___ shop.","antwoord":"their","vertaling":"Zij zijn koks. Dat is hun winkel.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my cousin. She is very nice. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn nicht. Zij is heel aardig. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The bird* is very small. ___ nest is here.","antwoord":"its","vertaling":"De vogel is heel klein. Zijn nest is hier.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*I* am Yara. This is ___ house.","antwoord":"my","vertaling":"Ik ben Yara. Dit is mijn huis.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in Leiden. This is ___ garden.","antwoord":"our","vertaling":"Wij wonen in Leiden. Dit is onze tuin.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are my cousins. That is ___ shop.","antwoord":"their","vertaling":"Zij zijn mijn neven. Dat is hun winkel.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my friend. He is new here. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn vriend. Hij is hier nieuw. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The cat* is very quiet. ___ food is outside.","antwoord":"its","vertaling":"De kat is heel stil. Zijn eten is buiten.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}},
+          {"zin":"*I* am Lisa. This is ___ house.","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn huis.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in this street. This is ___ house.","antwoord":"our","vertaling":"Wij wonen in deze straat. Dit is ons huis.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are cooks. That is ___ car.","antwoord":"their","vertaling":"Zij zijn koks. Dat is hun auto.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my neighbour. She is fourteen. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is veertien. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The dog* is very young. ___ bed is new.","antwoord":"its","vertaling":"De hond is heel jong. Zijn bed is nieuw.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*I* am Adam. This is ___ sister.","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn zus.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in Leiden. This is ___ car.","antwoord":"our","vertaling":"Wij wonen in Leiden. Dit is onze auto.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are my cousins. That is ___ boat.","antwoord":"their","vertaling":"Zij zijn mijn neven. Dat is hun boot.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my cousin. He is fourteen. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn neef. Hij is veertien. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The bird* is very small. ___ nest is outside.","antwoord":"its","vertaling":"De vogel is heel klein. Zijn nest is buiten.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"*I* am Yara. This is ___ school.","antwoord":"my","vertaling":"Ik ben Yara. Dit is mijn school.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in London. This is ___ garden.","antwoord":"our","vertaling":"Wij wonen in Londen. Dit is onze tuin.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are brothers. That is ___ shop.","antwoord":"their","vertaling":"Zij zijn broers. Dat is hun winkel.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my neighbour. She is new here. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn buurvrouw. Zij is hier nieuw. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The cat* is very young. ___ food is here.","antwoord":"its","vertaling":"De kat is heel jong. Zijn eten is hier.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"your","zin":"*My parents* have a car. ___ car is black.","antwoord":"their","vertaling":"Mijn ouders hebben een auto. Hun auto is zwart.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}},
+          {"foutWoord":"your","zin":"*I* have a small room. ___ room is green.","antwoord":"my","vertaling":"Ik heb een kleine kamer. Mijn kamer is groen.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"foutWoord":"her","zin":"*You* have a red bag. ___ bag is very cheap.","antwoord":"your","vertaling":"Jij hebt een rode tas. Jouw tas is heel goedkoop.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"foutWoord":"her","zin":"*Tom* has a good friend. ___ friend is from Spain.","antwoord":"his","vertaling":"Tom heeft een goede vriend. Zijn vriend is uit Spanje.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"foutWoord":"their","zin":"*Emma* has a boat. ___ boat is very fast.","antwoord":"her","vertaling":"Emma heeft een boot. Haar boot is heel snel.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"foutWoord":"her","zin":"*My brother* has a dog. ___ dog is very old.","antwoord":"his","vertaling":"Mijn broer heeft een hond. Zijn hond is heel oud.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"foutWoord":"its","zin":"*My sister* has a new bike. ___ bike is blue.","antwoord":"her","vertaling":"Mijn zus heeft een nieuwe fiets. Haar fiets is blauw.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}},
+          {"foutWoord":"your","zin":"*We* have a big garden. ___ garden is very nice.","antwoord":"our","vertaling":"Wij hebben een grote tuin. Onze tuin is heel mooi.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"foutWoord":"his","zin":"*They* have a car. ___ car is black.","antwoord":"their","vertaling":"Zij hebben een auto. Hun auto is zwart.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"foutWoord":"our","zin":"*My parents* have a cat. ___ cat is white.","antwoord":"their","vertaling":"Mijn ouders hebben een kat. Hun kat is wit.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*I* am Lisa. This is ___ room.","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn kamer.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in London. This is ___ house.","antwoord":"our","vertaling":"Wij wonen in Londen. Dit is ons huis.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are cooks. That is ___ boat.","antwoord":"their","vertaling":"Zij zijn koks. Dat is hun boot.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my friend. He is very nice. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn vriend. Hij is heel aardig. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The dog* is very quiet. ___ bed is new.","antwoord":"its","vertaling":"De hond is heel stil. Zijn bed is nieuw.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}},
+          {"zin":"*I* am Adam. This is ___ school.","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn school.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*We* live in this street. This is ___ car.","antwoord":"our","vertaling":"Wij wonen in deze straat. Dit is onze auto.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* are brothers. That is ___ car.","antwoord":"their","vertaling":"Zij zijn broers. Dat is hun auto.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"This is my cousin. She is fourteen. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn nicht. Zij is veertien. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The cat* is very small. ___ food is here.","antwoord":"its","vertaling":"De kat is heel klein. Zijn eten is hier.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*I* am Lisa. This is ___ sister.","antwoord":"my","vertaling":"Ik ben Lisa. Dit is mijn zus.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"This is my neighbour. He is very nice. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn buurman. Hij is heel aardig. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The bird* is very quiet. ___ nest is new.","antwoord":"its","vertaling":"De vogel is heel stil. Zijn nest is nieuw.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"This is my friend. She is new here. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn vriendin. Zij is hier nieuw. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The dog* is very young. ___ bed is outside.","antwoord":"its","vertaling":"De hond is heel jong. Zijn bed is buiten.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}},
+          {"zin":"*I* am Adam. This is ___ house.","antwoord":"my","vertaling":"Ik ben Adam. Dit is mijn huis.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"This is my neighbour. He is fourteen. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn buurman. Hij is veertien. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The dog* is very small. ___ bed is new.","antwoord":"its","vertaling":"De hond is heel klein. Zijn bed is nieuw.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}},
+          {"zin":"This is my cousin. She is new here. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn nicht. Zij is hier nieuw. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"This is my friend. She is very nice. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn vriendin. Zij is heel aardig. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"his","zin":"*I* have a red bag. ___ bag is very cheap.","antwoord":"my","vertaling":"Ik heb een rode tas. Mijn tas is heel goedkoop.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"foutWoord":"my","zin":"*You* have a good friend. ___ friend is from Spain.","antwoord":"your","vertaling":"Jij hebt een goede vriend. Jouw vriend is uit Spanje.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"foutWoord":"their","zin":"*Tom* has a boat. ___ boat is very fast.","antwoord":"his","vertaling":"Tom heeft een boot. Zijn boot is heel snel.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"foutWoord":"his","zin":"*Emma* has a dog. ___ dog is very old.","antwoord":"her","vertaling":"Emma heeft een hond. Haar hond is heel oud.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"foutWoord":"its","zin":"*My brother* has a new bike. ___ bike is blue.","antwoord":"his","vertaling":"Mijn broer heeft een nieuwe fiets. Zijn fiets is blauw.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"foutWoord":"his","zin":"*My sister* has a big garden. ___ garden is very nice.","antwoord":"her","vertaling":"Mijn zus heeft een grote tuin. Haar tuin is heel mooi.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}},
+          {"foutWoord":"their","zin":"*We* have a car. ___ car is black.","antwoord":"our","vertaling":"Wij hebben een auto. Onze auto is zwart.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"foutWoord":"our","zin":"*They* have a cat. ___ cat is white.","antwoord":"their","vertaling":"Zij hebben een kat. Hun kat is wit.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"foutWoord":"your","zin":"*My parents* have a sister. ___ sister is ten.","antwoord":"their","vertaling":"Mijn ouders hebben een zus. Hun zus is tien.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}},
+          {"foutWoord":"your","zin":"*I* have a good friend. ___ friend is from Spain.","antwoord":"my","vertaling":"Ik heb een goede vriend. Mijn vriend is uit Spanje.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}}] },
+        { "soort": "zin-typen", "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.", "vragen": [
+          {"van":"We have a cat. The cat is white.","vertaling":"Onze kat is wit.","antwoord":"Our cat is white.","waarom":45},
+          {"van":"He has a car. The car is very small.","vertaling":"Zijn auto is heel klein.","antwoord":"His car is very small.","waarom":45},
+          {"van":"She has a bike. The bike is old.","vertaling":"Haar fiets is oud.","antwoord":"Her bike is old.","waarom":45},
+          {"van":"You have a dog. The dog is very small.","vertaling":"Jouw hond is heel klein.","antwoord":"Your dog is very small.","waarom":45},
+          {"van":"They have a cat. The cat is white.","vertaling":"Hun kat is wit.","antwoord":"Their cat is white.","waarom":45},
+          {"van":"We have a car. The car is old.","vertaling":"Onze auto is oud.","antwoord":"Our car is old.","waarom":45},
+          {"van":"I have a dog. The dog is very small.","vertaling":"Mijn hond is heel klein.","antwoord":"My dog is very small.","waarom":45},
+          {"van":"You have a bike. The bike is white.","vertaling":"Jouw fiets is wit.","antwoord":"Your bike is white.","waarom":45},
+          {"van":"They have a cat. The cat is old.","vertaling":"Hun kat is oud.","antwoord":"Their cat is old.","waarom":45},
+          {"van":"She has a car. The car is white.","vertaling":"Haar auto is wit.","antwoord":"Her car is white.","waarom":45}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vertalingVooraf": true, "vragen": [
+          {"van":"The bird is very young. Their nest is new.","antwoord":"Its nest is new.","ookGoed":["The bird is very young. Its nest is new."],"vertaling":"De vogel is heel jong. Zijn nest is nieuw.","waarom":39},
+          {"van":"I am Lisa. This is your school.","antwoord":"This is my school.","ookGoed":["I am Lisa. This is my school."],"vertaling":"Ik ben Lisa. Dit is mijn school.","waarom":0},
+          {"van":"We live in London. This is their car.","antwoord":"This is our car.","ookGoed":["We live in London. This is our car."],"vertaling":"Wij wonen in Londen. Dit is onze auto.","waarom":3},
+          {"van":"They are cooks. That is our shop.","antwoord":"That is their shop.","ookGoed":["They are cooks. That is their shop."],"vertaling":"Zij zijn koks. Dat is hun winkel.","waarom":9},
+          {"van":"The bird is very small. His nest is here.","antwoord":"Its nest is here.","ookGoed":["The bird is very small. Its nest is here."],"vertaling":"De vogel is heel klein. Zijn nest is hier.","waarom":39},
+          {"van":"I am Yara. This is her house.","antwoord":"This is my house.","ookGoed":["I am Yara. This is my house."],"vertaling":"Ik ben Yara. Dit is mijn huis.","waarom":0},
+          {"van":"The cat is very quiet. Their food is outside.","antwoord":"Its food is outside.","ookGoed":["The cat is very quiet. Its food is outside."],"vertaling":"De kat is heel stil. Zijn eten is buiten.","waarom":12},
+          {"van":"The dog is very young. His bed is new.","antwoord":"Its bed is new.","ookGoed":["The dog is very young. Its bed is new."],"vertaling":"De hond is heel jong. Zijn bed is nieuw.","waarom":31},
+          {"van":"The bird is very small. Their nest is outside.","antwoord":"Its nest is outside.","ookGoed":["The bird is very small. Its nest is outside."],"vertaling":"De vogel is heel klein. Zijn nest is buiten.","waarom":39},
+          {"van":"The dog is very small. Their bed is here.","antwoord":"Its bed is here.","ookGoed":["The dog is very small. Its bed is here."],"vertaling":"De hond is heel klein. Zijn bed is hier.","waarom":31}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*The bird* is very quiet. ___ nest is here.","antwoord":"its","vertaling":"De vogel is heel stil. Zijn nest is hier.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"*The cat* is very young. ___ food is outside.","antwoord":"its","vertaling":"De kat is heel jong. Zijn eten is buiten.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}},
+          {"zin":"This is my neighbour. He is new here. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn buurman. Hij is hier nieuw. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The dog* is very small. ___ bed is here.","antwoord":"its","vertaling":"De hond is heel klein. Zijn bed is hier.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}},
+          {"zin":"This is my friend. She is fourteen. ___ name is Eva.","antwoord":"her","vertaling":"Dit is mijn vriendin. Zij is veertien. Haar naam is Eva.","waarom":15,"fout":{"my":17,"your":89,"his":16,"its":90,"our":91,"their":92}},
+          {"zin":"*The bird* is very quiet. ___ nest is outside.","antwoord":"its","vertaling":"De vogel is heel stil. Zijn nest is buiten.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"This is my cousin. He is very nice. ___ name is Max.","antwoord":"his","vertaling":"Dit is mijn neef. Hij is heel aardig. Zijn naam is Max.","waarom":38,"fout":{"my":41,"your":82,"her":40,"its":83,"our":84,"their":85}},
+          {"zin":"*The cat* is very young. ___ food is new.","antwoord":"its","vertaling":"De kat is heel jong. Zijn eten is nieuw.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}},
+          {"zin":"*The cat* is very small. ___ food is new.","antwoord":"its","vertaling":"De kat is heel klein. Zijn eten is nieuw.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}},
+          {"zin":"*The dog* is very young. ___ bed is here.","antwoord":"its","vertaling":"De hond is heel jong. Zijn bed is hier.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*The dog* is very quiet. ___ bed is outside.","antwoord":"its","vertaling":"De hond is heel stil. Zijn bed is buiten.","waarom":31,"fout":{"my":93,"your":94,"his":42,"her":95,"our":96,"their":43}},
+          {"zin":"*The bird* is very young. ___ nest is here.","antwoord":"its","vertaling":"De vogel is heel jong. Zijn nest is hier.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"*The bird* is very small. ___ nest is new.","antwoord":"its","vertaling":"De vogel is heel klein. Zijn nest is nieuw.","waarom":39,"fout":{"my":74,"your":75,"his":42,"her":76,"our":77,"their":44}},
+          {"zin":"*The cat* is very small. ___ food is outside.","antwoord":"its","vertaling":"De kat is heel klein. Zijn eten is buiten.","waarom":12,"fout":{"my":13,"your":86,"his":42,"her":87,"our":88,"their":14}},
+          {"zin":"*I* have a dog. ___ dog is very old.","antwoord":"my","vertaling":"Ik heb een hond. Mijn hond is heel oud.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*You* have a new bike. ___ bike is blue.","antwoord":"your","vertaling":"Jij hebt een nieuwe fiets. Jouw fiets is blauw.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"zin":"*Tom* has a big garden. ___ garden is very nice.","antwoord":"his","vertaling":"Tom heeft een grote tuin. Zijn tuin is heel mooi.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"zin":"*Emma* has a car. ___ car is black.","antwoord":"her","vertaling":"Emma heeft een auto. Haar auto is zwart.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"zin":"*My brother* has a cat. ___ cat is white.","antwoord":"his","vertaling":"Mijn broer heeft een kat. Zijn kat is wit.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"zin":"*My sister* has a sister. ___ sister is ten.","antwoord":"her","vertaling":"Mijn zus heeft een zus. Haar zus is tien.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"her","zin":"*You* have a boat. ___ boat is very fast.","antwoord":"your","vertaling":"Jij hebt een boot. Jouw boot is heel snel.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"foutWoord":"her","zin":"*Tom* has a dog. ___ dog is very old.","antwoord":"his","vertaling":"Tom heeft een hond. Zijn hond is heel oud.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"foutWoord":"their","zin":"*Emma* has a new bike. ___ bike is blue.","antwoord":"her","vertaling":"Emma heeft een nieuwe fiets. Haar fiets is blauw.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"foutWoord":"her","zin":"*My brother* has a big garden. ___ garden is very nice.","antwoord":"his","vertaling":"Mijn broer heeft een grote tuin. Zijn tuin is heel mooi.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"foutWoord":"its","zin":"*My sister* has a car. ___ car is black.","antwoord":"her","vertaling":"Mijn zus heeft een auto. Haar auto is zwart.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}},
+          {"foutWoord":"your","zin":"*We* have a cat. ___ cat is white.","antwoord":"our","vertaling":"Wij hebben een kat. Onze kat is wit.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"foutWoord":"his","zin":"*They* have a sister. ___ sister is ten.","antwoord":"their","vertaling":"Zij hebben een zus. Hun zus is tien.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"foutWoord":"our","zin":"*My parents* have a new phone. ___ phone is very big.","antwoord":"their","vertaling":"Mijn ouders hebben een nieuwe telefoon. Hun telefoon is heel groot.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}},
+          {"foutWoord":"our","zin":"*They* have a small room. ___ room is green.","antwoord":"their","vertaling":"Zij hebben een kleine kamer. Hun kamer is groen.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"foutWoord":"your","zin":"*My parents* have a red bag. ___ bag is very cheap.","antwoord":"their","vertaling":"Mijn ouders hebben een rode tas. Hun tas is heel goedkoop.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}}] },
+        { "soort": "typen", "opdracht": "Kijk naar het vette woord. Van wie is het? Typ het goede woord, zoals *my* of *his*.", "vragen": [
+          {"zin":"*We* have a new phone. ___ phone is very big.","antwoord":"our","vertaling":"Wij hebben een nieuwe telefoon. Onze telefoon is heel groot.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}},
+          {"zin":"*They* have a brother. ___ brother is very tall.","antwoord":"their","vertaling":"Zij hebben een broer. Hun broer is heel lang.","waarom":9,"fout":{"my":56,"your":57,"his":10,"her":58,"its":59,"our":11}},
+          {"zin":"*My parents* have a small room. ___ room is green.","antwoord":"their","vertaling":"Mijn ouders hebben een kleine kamer. Hun kamer is groen.","waarom":35,"fout":{"my":78,"your":37,"his":79,"her":80,"its":81,"our":36}},
+          {"zin":"*I* have a new bike. ___ bike is blue.","antwoord":"my","vertaling":"Ik heb een nieuwe fiets. Mijn fiets is blauw.","waarom":0,"fout":{"your":1,"his":2,"her":32,"its":50,"our":33,"their":51}},
+          {"zin":"*You* have a big garden. ___ garden is very nice.","antwoord":"your","vertaling":"Jij hebt een grote tuin. Jouw tuin is heel mooi.","waarom":6,"fout":{"my":7,"his":60,"her":8,"its":61,"our":62,"their":34}},
+          {"zin":"*Tom* has a car. ___ car is black.","antwoord":"his","vertaling":"Tom heeft een auto. Zijn auto is zwart.","waarom":18,"fout":{"my":66,"your":67,"her":19,"its":68,"our":69,"their":20}},
+          {"zin":"*Emma* has a cat. ___ cat is white.","antwoord":"her","vertaling":"Emma heeft een kat. Haar kat is wit.","waarom":21,"fout":{"my":46,"your":47,"his":22,"its":48,"our":49,"their":23}},
+          {"zin":"*My brother* has a sister. ___ sister is ten.","antwoord":"his","vertaling":"Mijn broer heeft een zus. Zijn zus is tien.","waarom":24,"fout":{"my":52,"your":53,"her":25,"its":26,"our":54,"their":55}},
+          {"zin":"*My sister* has a new phone. ___ phone is very big.","antwoord":"her","vertaling":"Mijn zus heeft een nieuwe telefoon. Haar telefoon is heel groot.","waarom":27,"fout":{"my":70,"your":71,"his":28,"its":29,"our":72,"their":73}},
+          {"zin":"*We* have a brother. ___ brother is very tall.","antwoord":"our","vertaling":"Wij hebben een broer. Onze broer is heel lang.","waarom":3,"fout":{"my":4,"your":30,"his":63,"her":64,"its":65,"their":5}}] }
+      ] }
+  ],
+  "teksten": [
+    "Bij *I* hoort *my*.",
+    "*your* hoort bij *you*. Hier gaat het om *I*.",
+    "*his* hoort bij *he*. Hier gaat het om *I*.",
+    "Bij *we* hoort *our*.",
+    "*my* hoort bij *I*. Hier gaat het om *we*.",
+    "*their* hoort bij *they*. Hier gaat het om *we*.",
+    "Bij *you* hoort *your*.",
+    "*my* hoort bij *I*. Hier gaat het om *you*.",
+    "*her* hoort bij *she*. Hier gaat het om *you*.",
+    "Bij *they* hoort *their*.",
+    "*his* hoort bij *he*. Hier gaat het om *they*.",
+    "*our* hoort bij *we*. Hier gaat het om *they*.",
+    "*The cat*: dat is een dier of ding. Bij *it* hoort *its*.",
+    "*my* hoort bij *I*. Hier gaat het om *the cat*.",
+    "*their* hoort bij *they*. Hier gaat het om *the cat*.",
+    "Bij *she* hoort *her*.",
+    "*his* hoort bij *he*. Hier gaat het om *she*.",
+    "*my* hoort bij *I*. Hier gaat het om *she*.",
+    "*Tom*: dat is een jongen of man. Bij *he* hoort *his*.",
+    "*her* hoort bij *she*. Hier gaat het om *Tom*.",
+    "*their* hoort bij *they*. Hier gaat het om *Tom*.",
+    "*Emma*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
+    "*his* hoort bij *he*. Hier gaat het om *Emma*.",
+    "*their* hoort bij *they*. Hier gaat het om *Emma*.",
+    "*My brother*: dat is een jongen of man. Bij *he* hoort *his*.",
+    "*her* hoort bij *she*. Hier gaat het om *my brother*.",
+    "*its* hoort bij *it*. Hier gaat het om *my brother*.",
+    "*My sister*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
+    "*his* hoort bij *he*. Hier gaat het om *my sister*.",
+    "*its* hoort bij *it*. Hier gaat het om *my sister*.",
+    "*your* hoort bij *you*. Hier gaat het om *we*.",
+    "*The dog*: dat is een dier of ding. Bij *it* hoort *its*.",
+    "*her* hoort bij *she*. Hier gaat het om *I*.",
+    "*our* hoort bij *we*. Hier gaat het om *I*.",
+    "*their* hoort bij *they*. Hier gaat het om *you*.",
+    "Bij *my parents* hoort *their*.",
+    "*our* hoort bij *we*. Hier gaat het om *my parents*.",
+    "*your* hoort bij *you*. Hier gaat het om *my parents*.",
+    "Bij *he* hoort *his*.",
+    "*The bird*: dat is een dier of ding. Bij *it* hoort *its*.",
+    "*her* hoort bij *she*. Hier gaat het om *he*.",
+    "*my* hoort bij *I*. Hier gaat het om *he*.",
+    "*his* gebruik je bij een man of jongen. Hier gaat het om een dier.",
+    "*their* hoort bij *they*. Hier gaat het om *the dog*.",
+    "*their* hoort bij *they*. Hier gaat het om *the bird*.",
+    "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*.",
+    "*my* hoort bij *I*. Hier gaat het om *Emma*.",
+    "*your* hoort bij *you*. Hier gaat het om *Emma*.",
+    "*its* hoort bij *it*. Hier gaat het om *Emma*.",
+    "*our* hoort bij *we*. Hier gaat het om *Emma*.",
+    "*its* hoort bij *it*. Hier gaat het om *I*.",
+    "*their* hoort bij *they*. Hier gaat het om *I*.",
+    "*my* hoort bij *I*. Hier gaat het om *my brother*.",
+    "*your* hoort bij *you*. Hier gaat het om *my brother*.",
+    "*our* hoort bij *we*. Hier gaat het om *my brother*.",
+    "*their* hoort bij *they*. Hier gaat het om *my brother*.",
+    "*my* hoort bij *I*. Hier gaat het om *they*.",
+    "*your* hoort bij *you*. Hier gaat het om *they*.",
+    "*her* hoort bij *she*. Hier gaat het om *they*.",
+    "*its* hoort bij *it*. Hier gaat het om *they*.",
+    "*his* hoort bij *he*. Hier gaat het om *you*.",
+    "*its* hoort bij *it*. Hier gaat het om *you*.",
+    "*our* hoort bij *we*. Hier gaat het om *you*.",
+    "*his* hoort bij *he*. Hier gaat het om *we*.",
+    "*her* hoort bij *she*. Hier gaat het om *we*.",
+    "*its* hoort bij *it*. Hier gaat het om *we*.",
+    "*my* hoort bij *I*. Hier gaat het om *Tom*.",
+    "*your* hoort bij *you*. Hier gaat het om *Tom*.",
+    "*its* hoort bij *it*. Hier gaat het om *Tom*.",
+    "*our* hoort bij *we*. Hier gaat het om *Tom*.",
+    "*my* hoort bij *I*. Hier gaat het om *my sister*.",
+    "*your* hoort bij *you*. Hier gaat het om *my sister*.",
+    "*our* hoort bij *we*. Hier gaat het om *my sister*.",
+    "*their* hoort bij *they*. Hier gaat het om *my sister*.",
+    "*my* hoort bij *I*. Hier gaat het om *the bird*.",
+    "*your* hoort bij *you*. Hier gaat het om *the bird*.",
+    "*her* hoort bij *she*. Hier gaat het om *the bird*.",
+    "*our* hoort bij *we*. Hier gaat het om *the bird*.",
+    "*my* hoort bij *I*. Hier gaat het om *my parents*.",
+    "*his* hoort bij *he*. Hier gaat het om *my parents*.",
+    "*her* hoort bij *she*. Hier gaat het om *my parents*.",
+    "*its* hoort bij *it*. Hier gaat het om *my parents*.",
+    "*your* hoort bij *you*. Hier gaat het om *he*.",
+    "*its* hoort bij *it*. Hier gaat het om *he*.",
+    "*our* hoort bij *we*. Hier gaat het om *he*.",
+    "*their* hoort bij *they*. Hier gaat het om *he*.",
+    "*your* hoort bij *you*. Hier gaat het om *the cat*.",
+    "*her* hoort bij *she*. Hier gaat het om *the cat*.",
+    "*our* hoort bij *we*. Hier gaat het om *the cat*.",
+    "*your* hoort bij *you*. Hier gaat het om *she*.",
+    "*its* hoort bij *it*. Hier gaat het om *she*.",
+    "*our* hoort bij *we*. Hier gaat het om *she*.",
+    "*their* hoort bij *they*. Hier gaat het om *she*.",
+    "*my* hoort bij *I*. Hier gaat het om *the dog*.",
+    "*your* hoort bij *you*. Hier gaat het om *the dog*.",
+    "*her* hoort bij *she*. Hier gaat het om *the dog*.",
+    "*our* hoort bij *we*. Hier gaat het om *the dog*."
   ]
 }

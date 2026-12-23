@@ -2,637 +2,776 @@
   "id": "past-did",
   "niveau": "pre-a1",
   "titel": "Past simple: negative and questions",
-  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat er niet gebeurde. Je kunt er ook een vraag over maken.",
   "uitleg": [
-    {
-      "kop": "Niet: *didn't*",
+    { "kop": "Niet: *didn't*",
       "tekst": [
-        "Gebeurde iets niet? Zet dan *didn't* voor het werkwoord.",
-        "Het is bij iedereen hetzelfde."
-      ],
+        "Gebeurde iets niet? Zet dan ~didn't~ voor het werkwoord.",
+        "Het is bij iedereen hetzelfde."],
       "voorbeelden": [
-        { "en": "I *didn't see* him.", "nl": "Ik zag hem niet." },
-        { "en": "She *didn't see* him.", "nl": "Zij zag hem niet." }
-      ]
-    },
-    {
-      "kop": "Dan het hele werkwoord",
+        {"en":"I ~didn't~ ^see^ him.","nl":"Ik zag hem niet."},
+        {"en":"She ~didn't~ ^see^ him.","nl":"Zij zag hem niet."}] },
+    { "kop": "Dan het hele werkwoord",
       "tekst": [
-        "Na *did* en *didn't* komt het hele werkwoord. Dus geen *ed*, en ook geen *went*."
-      ],
+        "Na ~did~ en ~didn't~ komt het hele werkwoord. Dus geen *ed*, en ook geen ^went^."],
+      "bouwplan": [
+        {"teken":"-","plan":"wie + ~didn't~ + ^hele werkwoord^","en":"They ~didn't~ ^wait^."}],
       "voorbeelden": [
-        { "en": "We *went* home.", "nl": "Wij gingen naar huis." },
-        { "en": "We *didn't go* home.", "nl": "Wij gingen niet naar huis." }
-      ]
-    },
-    {
-      "kop": "Een vraag: *did*",
+        {"en":"We ^went^ home.","nl":"Wij gingen naar huis."},
+        {"en":"We ~didn't~ ^go^ home.","nl":"Wij gingen niet naar huis."}] },
+    { "kop": "Een vraag: *did*",
       "tekst": [
-        "Zet *did* vooraan. Dan wie. Dan het hele werkwoord.",
-        "Is er een vraagwoord? Dat staat voor *did*."
-      ],
+        "Zet ~did~ vooraan. Dan wie. Dan het hele werkwoord.",
+        "Is er een vraagwoord? Dat staat voor ~did~."],
+      "bouwplan": [
+        {"teken":"?","plan":"~Did~ + wie + ^hele werkwoord^","en":"~Did~ they ^wait^?"}],
       "voorbeelden": [
-        { "en": "*Did* you *see* him?", "nl": "Zag jij hem?" },
-        { "en": "What *did* you *say*?", "nl": "Wat zei jij?" }
-      ]
-    },
-    {
-      "kop": "Kort antwoord geven",
+        {"en":"~Did~ you ^see^ him?","nl":"Zag jij hem?"},
+        {"en":"What ~did~ you ^say^?","nl":"Wat zei jij?"}] },
+    { "kop": "Kort antwoord geven",
       "tekst": [
-        "Gebruik *did* of *didn't*."
-      ],
+        "Gebruik ~did~ of ~didn't~."],
       "voorbeelden": [
-        { "en": "Did Tom call? Yes, he *did*.", "nl": "Belde Tom? Ja." },
-        { "en": "Did Tom call? No, he *didn't*.", "nl": "Belde Tom? Nee." }
-      ]
-    },
-    {
-      "kop": "Let op bij *was* en *were*",
+        {"en":"~Did~ Tom ^call^? Yes, he ~did~.","nl":"Belde Tom? Ja."},
+        {"en":"~Did~ Tom ^call^? No, he ~didn't~.","nl":"Belde Tom? Nee."}] },
+    { "kop": "Let op bij *was* en *were*",
       "tekst": [
-        "Daar gebruik je geen *did*."
-      ],
+        "Daar gebruik je geen ~did~."],
       "voorbeelden": [
-        { "en": "*Were* you ill?", "nl": "Was jij ziek?" }
-      ]
-    }
+        {"en":"^Were^ you ill?","nl":"Was jij ziek?"}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.",
-      "vragen": [
-        {
-          "zin": "I ___ sleep last night.",
-          "opties": ["didn't", "don't"],
-          "antwoord": "didn't",
-          "vertaling": "Ik sliep vannacht niet.",
-          "waarom": "*Last night* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
-          "fout": {
-            "don't": "*don't* gebruik je voor nu of voor elke dag. Kijk naar *last night*."
-          }
-        },
-        {
-          "zin": "She didn't ___ her lunch.",
-          "opties": ["ate", "eat"],
-          "antwoord": "eat",
-          "vertaling": "Zij at haar lunch niet op.",
-          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *eat*.",
-          "fout": {
-            "ate": "*didn't* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        },
-        {
-          "zin": "___ you see the match yesterday?",
-          "opties": ["did", "do"],
-          "antwoord": "did",
-          "vertaling": "Zag jij gisteren de wedstrijd?",
-          "waarom": "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *did*.",
-          "fout": {
-            "do": "*do* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*."
-          }
-        },
-        {
-          "zin": "They didn't ___ to school.",
-          "opties": ["come", "came"],
-          "antwoord": "come",
-          "vertaling": "Zij kwamen niet naar school.",
-          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *come*.",
-          "fout": {
-            "came": "*didn't* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        },
-        {
-          "zin": "Did he ___ the game?",
-          "opties": ["won", "win"],
-          "antwoord": "win",
-          "vertaling": "Won hij het spel?",
-          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *win*.",
-          "fout": {
-            "won": "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["Does he go to school yesterday?", "Did he go to school yesterday?"],
-          "antwoord": "Did he go to school yesterday?",
-          "vertaling": "Ging hij gisteren naar school?",
-          "waarom": "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *did*.",
-          "fout": {
-            "Does he go to school yesterday?": "*does* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["I didn't see the car.", "I didn't saw the car."],
-          "antwoord": "I didn't see the car.",
-          "vertaling": "Ik zag de auto niet.",
-          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *see*.",
-          "fout": {
-            "I didn't saw the car.": "*didn't* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["We didn't play last Saturday.", "We don't play last Saturday."],
-          "antwoord": "We didn't play last Saturday.",
-          "vertaling": "Wij speelden vorige zaterdag niet.",
-          "waarom": "*Last Saturday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
-          "fout": {
-            "We don't play last Saturday.": "*don't* gebruik je voor nu of voor elke dag. Kijk naar *last Saturday*."
-          }
-        },
-        {
-          "zin": "We ___ go out yesterday.",
-          "opties": ["don't", "didn't"],
-          "antwoord": "didn't",
-          "vertaling": "Wij gingen gisteren niet uit.",
-          "waarom": "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
-          "fout": {
-            "don't": "*don't* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*."
-          }
-        },
-        {
-          "zin": "They ___ have a car in 1950.",
-          "opties": ["don't", "didn't"],
-          "antwoord": "didn't",
-          "vertaling": "Zij hadden in 1950 geen auto.",
-          "waarom": "*In 1950* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
-          "fout": {
-            "don't": "*don't* gebruik je voor nu of voor elke dag. Kijk naar *in 1950*."
-          }
-        },
-        {
-          "zin": "___ your mother phone last night?",
-          "opties": ["does", "did"],
-          "antwoord": "did",
-          "vertaling": "Belde jouw moeder gisteravond?",
-          "waarom": "*Last night* laat zien: het is al gebeurd. Dan gebruik je *did*.",
-          "fout": {
-            "does": "*does* gebruik je voor nu of voor elke dag. Kijk naar *last night*."
-          }
-        },
-        {
-          "zin": "Did you ___ the film?",
-          "opties": ["like", "liked"],
-          "antwoord": "like",
-          "vertaling": "Vond jij de film leuk?",
-          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *like*.",
-          "fout": {
-            "liked": "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        },
-        {
-          "zin": "My brother didn't ___ me.",
-          "opties": ["help", "helped"],
-          "antwoord": "help",
-          "vertaling": "Mijn broer hielp mij niet.",
-          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *help*.",
-          "fout": {
-            "helped": "*didn't* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "She didn't ___ to the party.",
-          "foutWoord": "went",
-          "antwoord": "go",
-          "vertaling": "Zij ging niet naar het feest.",
-          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *go*.",
-          "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "___ you phone me last night?",
-          "foutWoord": "do",
-          "antwoord": "did",
-          "vertaling": "Heb jij mij gisteravond gebeld?",
-          "waarom": "*Last night* laat zien: het is al gebeurd. Dan gebruik je *did*.",
-          "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet."
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "Did they ___ the key?",
-          "foutWoord": "found",
-          "antwoord": "find",
-          "vertaling": "Hebben zij de sleutel gevonden?",
-          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *find*.",
-          "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet."
-        },
-        {
-          "zin": "Did it rain? No, it ___.",
-          "opties": ["didn't", "doesn't"],
-          "antwoord": "didn't",
-          "vertaling": "Regende het? Nee.",
-          "waarom": "De vraag begint met *did*, en het antwoord is nee. Dan gebruik je *didn't*.",
-          "fout": {
-            "doesn't": "*doesn't* gaat over nu. Kijk hoe de vraag begint."
-          }
-        },
-        {
-          "zin": "___ they buy a new house last year?",
-          "opties": ["do", "did"],
-          "antwoord": "did",
-          "vertaling": "Kochten zij vorig jaar een nieuw huis?",
-          "waarom": "*Last year* laat zien: het is al gebeurd. Dan gebruik je *did*.",
-          "fout": {
-            "do": "*do* gebruik je voor nu of voor elke dag. Kijk naar *last year*."
-          }
-        },
-        {
-          "zin": "Did you have fun? Yes, I ___.",
-          "opties": ["do", "did"],
-          "antwoord": "did",
-          "vertaling": "Had jij het leuk? Ja.",
-          "waarom": "De vraag begint met *did*, en het antwoord is ja. Dan gebruik je *did*.",
-          "fout": {
-            "do": "*do* gaat over nu. Kijk hoe de vraag begint."
-          }
-        },
-        {
-          "zin": "Did she ___ the dress?",
-          "opties": ["buy", "bought"],
-          "antwoord": "buy",
-          "vertaling": "Heeft zij de jurk gekocht?",
-          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *buy*.",
-          "fout": {
-            "bought": "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een vraag over vroeger. Begin met *did*.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["you", "she", "they", "your", "he", "the", "lisa", "it"],
-          "tekst": "Zo begint een gewone zin. Een vraag begint met *did*."
-        },
-        "anders": "Begin met *did*. Dan komt wie of wat. Dan het werkwoord. Dan de rest."
-      },
-      "vragen": [
-        {
-          "vertaling": "Keek jij gisteren tv?",
-          "woorden": ["you", "TV", "yesterday", "watch", "did"],
-          "antwoord": "Did you watch TV yesterday?",
-          "waarom": "Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *watch*. Dan de rest: *TV yesterday*."
-        },
-        {
-          "vertaling": "Ging zij naar het feest?",
-          "woorden": ["party", "the", "go", "to", "did", "she"],
-          "antwoord": "Did she go to the party?",
-          "waarom": "Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *go*. Dan de rest: *to the party*."
-        },
-        {
-          "vertaling": "Speelden zij buiten?",
-          "woorden": ["play", "they", "outside", "did"],
-          "antwoord": "Did they play outside?",
-          "waarom": "Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *play*. Dan de rest: *outside*."
-        },
-        {
-          "vertaling": "Heb jij de regenboog gezien?",
-          "woorden": ["the", "see", "you", "rainbow", "did"],
-          "antwoord": "Did you see the rainbow?",
-          "waarom": "Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *see*. Dan de rest: *the rainbow*."
-        },
-        {
-          "vertaling": "Won jouw team?",
-          "woorden": ["team", "did", "win", "your"],
-          "antwoord": "Did your team win?",
-          "waarom": "Eerst *did*. Dan wie of wat: *your team*. Dan het werkwoord: *win*."
-        },
-        {
-          "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.",
-          "vertaling": "Heeft zij de taart opgegeten?",
-          "woorden": ["eat", "does", "did", "cake", "she", "the"],
-          "over": "does",
-          "antwoord": "Did she eat the cake?",
-          "waarom": "Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *eat*. Dan de rest: *the cake*."
-        },
-        {
-          "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.",
-          "vertaling": "Heb jij goed geslapen?",
-          "woorden": ["slept", "sleep", "well", "did", "you"],
-          "over": "slept",
-          "antwoord": "Did you sleep well?",
-          "waarom": "Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *sleep*. Dan de rest: *well*."
-        },
-        {
-          "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.",
-          "vertaling": "Regende het gisteravond?",
-          "woorden": ["it", "did", "night", "do", "rain", "last"],
-          "over": "do",
-          "antwoord": "Did it rain last night?",
-          "waarom": "Eerst *did*. Dan wie of wat: *it*. Dan het werkwoord: *rain*. Dan de rest: *last night*."
-        },
-        {
-          "vertaling": "Gaf hij jou een cadeau?",
-          "woorden": ["a", "you", "give", "did", "present", "he"],
-          "antwoord": "Did he give you a present?",
-          "waarom": "Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *give*. Dan de rest: *you a present*."
-        },
-        {
-          "vertaling": "Kwamen zij met de trein?",
-          "woorden": ["train", "come", "did", "by", "they"],
-          "antwoord": "Did they come by train?",
-          "waarom": "Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *come*. Dan de rest: *by train*."
-        },
-        {
-          "vertaling": "Stopte de bus hier?",
-          "woorden": ["stop", "bus", "here", "did", "the"],
-          "antwoord": "Did the bus stop here?",
-          "waarom": "Eerst *did*. Dan wie of wat: *the bus*. Dan het werkwoord: *stop*. Dan de rest: *here*."
-        },
-        {
-          "vertaling": "Maakte jij je huiswerk?",
-          "woorden": ["homework", "did", "do", "you", "your"],
-          "antwoord": "Did you do your homework?",
-          "waarom": "Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *do*. Dan de rest: *your homework*."
-        },
-        {
-          "vertaling": "Maakte Lisa deze taart?",
-          "woorden": ["cake", "make", "Lisa", "this", "did"],
-          "antwoord": "Did Lisa make this cake?",
-          "waarom": "Eerst *did*. Dan wie of wat: *Lisa*. Dan het werkwoord: *make*. Dan de rest: *this cake*."
-        },
-        {
-          "opdracht": "Maak er een vraag van. Begin met *did*.",
-          "van": "You saw my dog.",
-          "vertaling": "Heb jij mijn hond gezien?",
-          "woorden": ["my", "dog", "you", "did", "see"],
-          "antwoord": "Did you see my dog?",
-          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
-        },
-        {
-          "opdracht": "Maak er een vraag van. Begin met *did*.",
-          "van": "He liked the food.",
-          "vertaling": "Vond hij het eten lekker?",
-          "woorden": ["like", "food", "did", "he", "the"],
-          "antwoord": "Did he like the food?",
-          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
-        },
-        {
-          "opdracht": "Maak er een vraag van. Begin met *did*.",
-          "van": "They went home.",
-          "vertaling": "Zijn zij naar huis gegaan?",
-          "woorden": ["go", "home", "did", "they"],
-          "antwoord": "Did they go home?",
-          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
-        },
-        {
-          "vertaling": "Gaf de docent huiswerk op?",
-          "woorden": ["homework", "teacher", "give", "did", "the"],
-          "antwoord": "Did the teacher give homework?",
-          "waarom": "Eerst *did*. Dan wie of wat: *the teacher*. Dan het werkwoord: *give*. Dan de rest: *homework*."
-        },
-        {
-          "vertaling": "Sneeuwde het vorige winter?",
-          "woorden": ["winter", "snow", "did", "last", "it"],
-          "antwoord": "Did it snow last winter?",
-          "waarom": "Eerst *did*. Dan wie of wat: *it*. Dan het werkwoord: *snow*. Dan de rest: *last winter*."
-        },
-        {
-          "vertaling": "Leerden jouw ouders elkaar op school kennen?",
-          "woorden": ["your", "meet", "did", "school", "at", "parents"],
-          "antwoord": "Did your parents meet at school?",
-          "waarom": "Eerst *did*. Dan wie of wat: *your parents*. Dan het werkwoord: *meet*. Dan de rest: *at school*."
-        },
-        {
-          "vertaling": "Heeft jouw zus haar ring gevonden?",
-          "woorden": ["your", "find", "ring", "her", "did", "sister"],
-          "antwoord": "Did your sister find her ring?",
-          "waarom": "Eerst *did*. Dan wie of wat: *your sister*. Dan het werkwoord: *find*. Dan de rest: *her ring*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ het goede woord",
-      "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.",
-      "vertalingVooraf": true,
-      "fout": {
-        "do": "*do* gaat over nu. Hier gaat het over vroeger.",
-        "does": "*does* gaat over nu. Hier gaat het over vroeger.",
-        "don't": "*don't* gaat over nu. Hier gaat het over vroeger.",
-        "doesn't": "*doesn't* gaat over nu. Hier gaat het over vroeger.",
-        "not": "*not* alleen is niet genoeg. Kijk in de uitleg.",
-        "anders": "Typ *did* of *didn't*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "___ you have breakfast this morning?",
-          "antwoord": "did",
-          "vertaling": "Heb jij vanochtend ontbeten?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "He was ill. He ___ go to school.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "Hij was ziek. Hij ging niet naar school.",
-          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "___ Tim find his phone?",
-          "antwoord": "did",
-          "vertaling": "Vond Tim zijn telefoon?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "Why ___ you laugh?",
-          "antwoord": "did",
-          "vertaling": "Waarom lachte jij?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "The shop was closed. We ___ buy bread.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "De winkel was dicht. Wij kochten geen brood.",
-          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "do",
-          "zin": "___ you hear the news yesterday?",
-          "antwoord": "did",
-          "vertaling": "Heb jij gisteren het nieuws gehoord?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "don't",
-          "zin": "We ___ win the match last week.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "Wij wonnen vorige week de wedstrijd niet.",
-          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "does",
-          "zin": "When ___ he leave?",
-          "antwoord": "did",
-          "vertaling": "Wanneer vertrok hij?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "What ___ you do yesterday?",
-          "antwoord": "did",
-          "vertaling": "Wat deed jij gisteren?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "She was tired. She ___ come.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "Zij was moe. Zij kwam niet.",
-          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "I ___ hear the phone.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "Ik hoorde de telefoon niet.",
-          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "Did you see Noor? Yes, I ___.",
-          "antwoord": "did",
-          "vertaling": "Zag jij Noor? Ja.",
-          "waarom": "Het antwoord is ja. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "Where ___ they go last summer?",
-          "antwoord": "did",
-          "vertaling": "Waar gingen zij vorige zomer heen?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Maak er een vraag van. Begin met *did*. Typ de hele zin.",
-          "van": "She made this.",
-          "vertaling": "Heeft zij dit gemaakt?",
-          "antwoord": "Did she make this?",
-          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg dat het niet zo was. Gebruik *didn't*. Typ de hele zin.",
-          "van": "I had breakfast.",
-          "vertaling": "Ik heb niet ontbeten.",
-          "antwoord": "I didn't have breakfast.",
-          "waarom": "Er gebeurde iets niet. Dan gebruik je *didn't*. Het werkwoord verandert niet."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg dat het niet zo was. Gebruik *didn't*. Typ de hele zin.",
-          "van": "We watched TV.",
-          "vertaling": "Wij keken geen tv.",
-          "antwoord": "We didn't watch TV.",
-          "waarom": "Er gebeurde iets niet. Dan gebruik je *didn't*. Het werkwoord verandert niet."
-        },
-        {
-          "zin": "___ you close the door?",
-          "antwoord": "did",
-          "vertaling": "Heb jij de deur dichtgedaan?",
-          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "Did he pay? No, he ___.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "Betaalde hij? Nee.",
-          "waarom": "Het antwoord is nee. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "The film was boring. I ___ like it.",
-          "antwoord": "didn't",
-          "ookGoed": {
-            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
-          },
-          "vertaling": "De film was saai. Ik vond hem niet leuk.",
-          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
-          "fout": {
-            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
-          }
-        },
-        {
-          "zin": "Did Adam help you? Yes, he ___.",
-          "antwoord": "did",
-          "vertaling": "Heeft Adam jou geholpen? Ja.",
-          "waarom": "Het antwoord is ja. Dan gebruik je *did*.",
-          "fout": {
-            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet.",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"I ___ sleep last night.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Ik sliep vannacht niet.","waarom":0,"fout":{"don't":1}},
+          {"zin":"She didn't ___ her lunch.","opties":["ate","eat"],"antwoord":"eat","vertaling":"Zij at haar lunch niet op.","waarom":2,"fout":{"ate":3}},
+          {"vertalingVooraf":true,"zin":"___ you see the match yesterday?","opties":["did","do"],"antwoord":"did","vertaling":"Zag jij gisteren de wedstrijd?","waarom":4,"fout":{"do":5}},
+          {"zin":"They didn't ___ to school.","opties":["come","came"],"antwoord":"come","vertaling":"Zij kwamen niet naar school.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *come*.","fout":{"came":3}},
+          {"zin":"Did he ___ the game?","opties":["win","won"],"antwoord":"win","vertaling":"Won hij het spel?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *win*.","fout":{"won":6}},
+          {"vertalingVooraf":true,"zin":"We ___ go out yesterday.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Wij gingen gisteren niet uit.","waarom":7,"fout":{"don't":8}},
+          {"vertalingVooraf":true,"zin":"___ your mother phone last night?","opties":["did","does"],"antwoord":"did","vertaling":"Belde jouw moeder gisteravond?","waarom":9,"fout":{"does":10}},
+          {"zin":"Did you ___ the film?","opties":["liked","like"],"antwoord":"like","vertaling":"Vond jij de film leuk?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *like*.","fout":{"liked":6}},
+          {"zin":"My brother didn't ___ me.","opties":["help","helped"],"antwoord":"help","vertaling":"Mijn broer hielp mij niet.","waarom":11,"fout":{"helped":3}},
+          {"vertalingVooraf":true,"zin":"Did it rain? No, it ___.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Regende het? Nee.","waarom":"De vraag begint met *did*, en het antwoord is nee. Dan gebruik je *didn't*.","fout":{"doesn't":"*doesn't* gaat over nu. Kijk hoe de vraag begint."}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"vertalingVooraf":true,"zin":"___ he go to school yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Ging hij gisteren naar school?","waarom":4,"fout":{"does":12}},
+          {"zin":"I didn't ___ the car.","opties":["see","saw"],"antwoord":"see","vertaling":"Ik zag de auto niet.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *see*.","fout":{"saw":3}},
+          {"vertalingVooraf":true,"zin":"We ___ play last Saturday.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Wij speelden vorige zaterdag niet.","waarom":13,"fout":{"don't":"*don't* gebruik je voor nu of voor elke dag. Kijk naar *last Saturday*."}},
+          {"vertalingVooraf":true,"zin":"I ___ play tennis last week.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Ik tenniste vorige week niet.","waarom":14,"fout":{"don't":15}},
+          {"vertalingVooraf":true,"zin":"___ Lisa turn off the TV last night?","opties":["did","does"],"antwoord":"did","vertaling":"Zette Lisa gisteravond de tv uit?","waarom":9,"fout":{"does":10}},
+          {"zin":"He didn't ___ to his friends this morning.","opties":["talk","talked"],"antwoord":"talk","vertaling":"Hij praatte vanochtend niet met zijn vrienden.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *talk*.","fout":{"talked":3}},
+          {"vertalingVooraf":true,"zin":"___ my mum forget her lunch two days ago?","opties":["did","does"],"antwoord":"did","vertaling":"Vergat mijn moeder twee dagen geleden haar lunch?","waarom":16,"fout":{"does":17}},
+          {"vertalingVooraf":true,"zin":"She ___ bake a cake last week.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Zij bakte vorige week geen taart.","waarom":14,"fout":{"doesn't":"*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *last week*."}},
+          {"zin":"Did Emma ___ the train yesterday?","opties":["took","take"],"antwoord":"take","vertaling":"Nam Emma gisteren de trein?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *take*.","fout":{"took":6}},
+          {"vertalingVooraf":true,"zin":"They ___ help the neighbours on Friday.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Zij hielpen vrijdag de buren niet.","waarom":18,"fout":{"don't":19}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"She didn't ___ to the party.","foutWoord":"went","antwoord":"go","vertaling":"Zij ging niet naar het feest.","waarom":20},
+          {"zin":"___ you phone me last night?","foutWoord":"do","antwoord":"did","vertaling":"Heb jij mij gisteravond gebeld?","waarom":9},
+          {"zin":"Did they ___ the key?","foutWoord":"found","antwoord":"find","vertaling":"Hebben zij de sleutel gevonden?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *find*."},
+          {"zin":"___ my uncle swim in the sea in the holidays?","foutWoord":"does","antwoord":"did","vertaling":"Zwom mijn oom in de vakantie in de zee?","waarom":"*In the holidays* laat zien: het is al gebeurd. Dan gebruik je *did*."},
+          {"zin":"I didn't ___ to the library last weekend.","foutWoord":"went","antwoord":"go","vertaling":"Ik ging afgelopen weekend niet naar de bibliotheek.","waarom":20},
+          {"zin":"___ you wear a helmet last night?","foutWoord":"do","antwoord":"did","vertaling":"Droeg jij gisteravond een helm?","waarom":9},
+          {"zin":"Tom didn't ___ cartoons yesterday.","foutWoord":"drew","antwoord":"draw","vertaling":"Tom tekende gisteren geen strips.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *draw*."},
+          {"zin":"___ they turn on the lights yesterday?","foutWoord":"do","antwoord":"did","vertaling":"Deden zij gisteren het licht aan?","waarom":4},
+          {"zin":"My mum didn't ___ up at seven this morning.","foutWoord":"got","antwoord":"get","vertaling":"Mijn moeder stond vanochtend niet om zeven uur op.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *get*."},
+          {"zin":"The girl ___ play the guitar last night.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Het meisje speelde gisteravond geen gitaar.","waarom":0}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"___ they buy a new house last year?","opties":["do","did"],"antwoord":"did","vertaling":"Kochten zij vorig jaar een nieuw huis?","waarom":"*Last year* laat zien: het is al gebeurd. Dan gebruik je *did*.","fout":{"do":"*do* gebruik je voor nu of voor elke dag. Kijk naar *last year*."}},
+          {"vertalingVooraf":true,"zin":"Did you have fun? Yes, I ___.","opties":["did","do"],"antwoord":"did","vertaling":"Had jij het leuk? Ja.","waarom":"De vraag begint met *did*, en het antwoord is ja. Dan gebruik je *did*.","fout":{"do":"*do* gaat over nu. Kijk hoe de vraag begint."}},
+          {"vertalingVooraf":true,"zin":"They ___ have a car in 1950.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Zij hadden in 1950 geen auto.","waarom":"*In 1950* laat zien: het is al gebeurd. Dan gebruik je *didn't*.","fout":{"don't":"*don't* gebruik je voor nu of voor elke dag. Kijk naar *in 1950*."}},
+          {"zin":"Did she ___ the dress?","opties":["bought","buy"],"antwoord":"buy","vertaling":"Heeft zij de jurk gekocht?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *buy*.","fout":{"bought":6}},
+          {"vertalingVooraf":true,"zin":"You ___ fly to Spain last summer.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Jij vloog vorige zomer niet naar Spanje.","waarom":21,"fout":{"don't":22}},
+          {"zin":"They didn't ___ home early two days ago.","opties":["go","went"],"antwoord":"go","vertaling":"Zij gingen twee dagen geleden niet vroeg naar huis.","waarom":20,"fout":{"went":3}},
+          {"vertalingVooraf":true,"zin":"___ Sam wait for a friend last night?","opties":["does","did"],"antwoord":"did","vertaling":"Wachtte Sam gisteravond op een vriend?","waarom":9,"fout":{"does":10}},
+          {"vertalingVooraf":true,"zin":"___ the girl wait for the bus yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Wachtte het meisje gisteren op de bus?","waarom":4,"fout":{"does":12}},
+          {"vertalingVooraf":true,"zin":"She ___ plant flowers last summer.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Zij plantte vorige zomer geen bloemen.","waarom":21,"fout":{"doesn't":23}},
+          {"zin":"Did our neighbours ___ their bike last week?","opties":["clean","cleaned"],"antwoord":"clean","vertaling":"Maakten onze buren vorige week hun fiets schoon?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *clean*.","fout":{"cleaned":6}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"vertalingVooraf":true,"zin":"___ the girls read the newspaper two days ago?","opties":["did","do"],"antwoord":"did","vertaling":"Lazen de meisjes twee dagen geleden de krant?","waarom":16,"fout":{"do":"*do* gebruik je voor nu of voor elke dag. Kijk naar *two days ago*."}},
+          {"zin":"We didn't ___ in the kitchen yesterday.","opties":["help","helped"],"antwoord":"help","vertaling":"Wij hielpen gisteren niet in de keuken.","waarom":11,"fout":{"helped":3}},
+          {"vertalingVooraf":true,"zin":"___ my brother go to the market last week?","opties":["does","did"],"antwoord":"did","vertaling":"Ging mijn broer vorige week naar de markt?","waarom":24,"fout":{"does":25}},
+          {"vertalingVooraf":true,"zin":"You ___ work on a farm last summer.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Jij werkte vorige zomer niet op een boerderij.","waarom":21,"fout":{"don't":22}},
+          {"zin":"Noor didn't ___ in the park this morning.","opties":["walked","walk"],"antwoord":"walk","vertaling":"Noor wandelde vanochtend niet in het park.","waarom":26,"fout":{"walked":3}},
+          {"vertalingVooraf":true,"zin":"___ he tidy his room last Saturday?","opties":["did","does"],"antwoord":"did","vertaling":"Ruimde hij afgelopen zaterdag zijn kamer op?","waarom":27,"fout":{"does":28}},
+          {"vertalingVooraf":true,"zin":"My aunt ___ send a message yesterday.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Mijn tante stuurde gisteren geen bericht.","waarom":7,"fout":{"doesn't":29}},
+          {"vertalingVooraf":true,"zin":"___ she do her homework yesterday?","opties":["did","does"],"antwoord":"did","vertaling":"Maakte zij gisteren haar huiswerk?","waarom":4,"fout":{"does":12}},
+          {"vertalingVooraf":true,"zin":"My parents ___ visit their grandparents on Friday.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Mijn ouders gingen vrijdag niet bij hun opa en oma langs.","waarom":18,"fout":{"don't":19}},
+          {"vertalingVooraf":true,"zin":"___ they study English this morning?","opties":["did","do"],"antwoord":"did","vertaling":"Leerden zij vanochtend Engels?","waarom":30,"fout":{"do":31}}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"He ___ travel by train in the holidays.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Hij reisde in de vakantie niet met de trein.","waarom":"*In the holidays* laat zien: het is al gebeurd. Dan gebruik je *didn't*.","fout":{"doesn't":"*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *in the holidays*."}},
+          {"vertalingVooraf":true,"zin":"___ my uncle close the door this morning?","opties":["does","did"],"antwoord":"did","vertaling":"Deed mijn oom vanochtend de deur dicht?","waarom":30,"fout":{"does":32}},
+          {"zin":"We didn't ___ camping last year.","opties":["go","went"],"antwoord":"go","vertaling":"Wij gingen vorig jaar niet kamperen.","waarom":20,"fout":{"went":3}},
+          {"vertalingVooraf":true,"zin":"___ my dad walk in the park last week?","opties":["did","does"],"antwoord":"did","vertaling":"Wandelde mijn vader vorige week in het park?","waarom":24,"fout":{"does":25}},
+          {"vertalingVooraf":true,"zin":"I ___ talk to my friends yesterday.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Ik praatte gisteren niet met mijn vrienden.","waarom":7,"fout":{"don't":8}},
+          {"zin":"Did the children ___ in the garden two days ago?","opties":["sit","sat"],"antwoord":"sit","vertaling":"Zaten de kinderen twee dagen geleden in de tuin?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *sit*.","fout":{"sat":6}},
+          {"vertalingVooraf":true,"zin":"You ___ visit a museum last summer.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Jij bezocht vorige zomer geen museum.","waarom":21,"fout":{"don't":22}},
+          {"vertalingVooraf":true,"zin":"___ my sister clean the bathroom last Saturday?","opties":["did","does"],"antwoord":"did","vertaling":"Maakte mijn zus afgelopen zaterdag de badkamer schoon?","waarom":27,"fout":{"does":28}},
+          {"zin":"They didn't ___ a snowman last winter.","opties":["built","build"],"antwoord":"build","vertaling":"Zij maakten vorige winter geen sneeuwpop.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *build*.","fout":{"built":3}},
+          {"vertalingVooraf":true,"zin":"___ she study for a test yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Leerde zij gisteren voor een toets?","waarom":4,"fout":{"does":12}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"Did he ___ soup last week?","foutWoord":"made","antwoord":"make","vertaling":"Maakte hij vorige week soep?","waarom":33},
+          {"zin":"The boys ___ do the shopping last week.","foutWoord":"don't","antwoord":"didn't","vertaling":"De jongens deden vorige week geen boodschappen.","waarom":14},
+          {"zin":"Did she ___ the neighbours on Friday?","foutWoord":"helped","antwoord":"help","vertaling":"Hielp zij vrijdag de buren?","waarom":34},
+          {"zin":"The boy ___ learn new words this morning.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"De jongen leerde vanochtend geen nieuwe woorden.","waarom":35},
+          {"zin":"Tom and Lisa didn't ___ in the park yesterday.","foutWoord":"walked","antwoord":"walk","vertaling":"Tom en Lisa wandelden gisteren niet in het park.","waarom":26},
+          {"zin":"___ you read a book yesterday?","foutWoord":"do","antwoord":"did","vertaling":"Las jij gisteren een boek?","waarom":4},
+          {"zin":"My sister didn't ___ sushi on Friday.","foutWoord":"ate","antwoord":"eat","vertaling":"Mijn zus at vrijdag geen sushi.","waarom":2},
+          {"zin":"___ they forget their lunch yesterday?","foutWoord":"do","antwoord":"did","vertaling":"Vergaten zij gisteren hun lunch?","waarom":4},
+          {"zin":"The children didn't ___ vegetables last night.","foutWoord":"ate","antwoord":"eat","vertaling":"De kinderen aten gisteravond geen groente.","waarom":2},
+          {"zin":"Did he ___ a mountain in the holidays?","foutWoord":"climbed","antwoord":"climb","vertaling":"Beklom hij in de vakantie een berg?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *climb*."}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"He ___ help his mum two days ago.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Hij hielp twee dagen geleden zijn moeder niet.","waarom":36,"fout":{"doesn't":"*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *two days ago*."}},
+          {"zin":"Did we ___ lunch yesterday?","opties":["have","had"],"antwoord":"have","vertaling":"Lunchten wij gisteren?","waarom":37,"fout":{"had":6}},
+          {"vertalingVooraf":true,"zin":"My mum ___ set the table yesterday.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Mijn moeder dekte gisteren de tafel niet.","waarom":7,"fout":{"doesn't":29}},
+          {"zin":"Did you ___ the plants two days ago?","opties":["watered","water"],"antwoord":"water","vertaling":"Gaf jij twee dagen geleden de planten water?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *water*.","fout":{"watered":6}},
+          {"vertalingVooraf":true,"zin":"The boys ___ go skiing last year.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"De jongens gingen vorig jaar niet skiën.","waarom":"*Last year* laat zien: het is al gebeurd. Dan gebruik je *didn't*.","fout":{"don't":"*don't* gebruik je voor nu of voor elke dag. Kijk naar *last year*."}},
+          {"vertalingVooraf":true,"zin":"___ they bake a cake last Saturday?","opties":["do","did"],"antwoord":"did","vertaling":"Bakten zij afgelopen zaterdag een taart?","waarom":27,"fout":{"do":38}},
+          {"zin":"Did she ___ the guitar yesterday?","opties":["played","play"],"antwoord":"play","vertaling":"Speelde zij gisteren gitaar?","waarom":39,"fout":{"played":6}},
+          {"vertalingVooraf":true,"zin":"My parents ___ have a shower last night.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Mijn ouders douchten gisteravond niet.","waarom":0,"fout":{"don't":1}},
+          {"vertalingVooraf":true,"zin":"Amir ___ go to bed late last night.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Amir ging gisteravond niet laat naar bed.","waarom":0,"fout":{"doesn't":40}},
+          {"vertalingVooraf":true,"zin":"___ he study English this morning?","opties":["does","did"],"antwoord":"did","vertaling":"Leerde hij vanochtend Engels?","waarom":30,"fout":{"does":32}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"My brothers didn't ___ in a hotel last year.","opties":["stay","stayed"],"antwoord":"stay","vertaling":"Mijn broers zaten vorig jaar niet in een hotel.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *stay*.","fout":{"stayed":3}},
+          {"vertalingVooraf":true,"zin":"The girl ___ play the guitar yesterday.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Het meisje speelde gisteren geen gitaar.","waarom":7,"fout":{"doesn't":29}},
+          {"vertalingVooraf":true,"zin":"___ you go to school this morning?","opties":["did","do"],"antwoord":"did","vertaling":"Ging jij vanochtend naar school?","waarom":30,"fout":{"do":31}},
+          {"zin":"The children didn't ___ the car last weekend.","opties":["washed","wash"],"antwoord":"wash","vertaling":"De kinderen wasten afgelopen weekend de auto niet.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *wash*.","fout":{"washed":3}},
+          {"vertalingVooraf":true,"zin":"The boys ___ phone a friend yesterday.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"De jongens belden gisteren geen vriend.","waarom":7,"fout":{"don't":8}},
+          {"vertalingVooraf":true,"zin":"___ he go to the zoo last summer?","opties":["did","does"],"antwoord":"did","vertaling":"Ging hij vorige zomer naar de dierentuin?","waarom":41,"fout":{"does":42}},
+          {"zin":"Did she ___ lunch yesterday?","opties":["had","have"],"antwoord":"have","vertaling":"Lunchte zij gisteren?","waarom":37,"fout":{"had":6}},
+          {"vertalingVooraf":true,"zin":"Tom and Lisa ___ run in the park last night.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Tom en Lisa renden gisteravond niet in het park.","waarom":0,"fout":{"don't":1}},
+          {"vertalingVooraf":true,"zin":"___ they cook dinner last night?","opties":["do","did"],"antwoord":"did","vertaling":"Maakten zij gisteravond het avondeten klaar?","waarom":9,"fout":{"do":43}},
+          {"zin":"Tom didn't ___ to France last summer.","opties":["travelled","travel"],"antwoord":"travel","vertaling":"Tom reisde vorige zomer niet naar Frankrijk.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *travel*.","fout":{"travelled":3}}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"zin":"Lisa didn't ___ to the market last Saturday.","opties":["went","go"],"antwoord":"go","vertaling":"Lisa ging afgelopen zaterdag niet naar de markt.","waarom":20,"fout":{"went":3}},
+          {"vertalingVooraf":true,"zin":"___ the boy wear a helmet yesterday?","opties":["did","does"],"antwoord":"did","vertaling":"Droeg de jongen gisteren een helm?","waarom":4,"fout":{"does":12}},
+          {"vertalingVooraf":true,"zin":"I ___ wash my hair yesterday.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Ik waste gisteren mijn haar niet.","waarom":7,"fout":{"don't":8}},
+          {"zin":"Did Noor ___ at home on Friday?","opties":["stayed","stay"],"antwoord":"stay","vertaling":"Bleef Noor vrijdag thuis?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *stay*.","fout":{"stayed":6}},
+          {"vertalingVooraf":true,"zin":"You ___ ride a horse last weekend.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Jij reed afgelopen weekend niet op een paard.","waarom":44,"fout":{"don't":"*don't* gebruik je voor nu of voor elke dag. Kijk naar *last weekend*."}},
+          {"vertalingVooraf":true,"zin":"___ they take photos last Saturday?","opties":["did","do"],"antwoord":"did","vertaling":"Maakten zij afgelopen zaterdag foto's?","waarom":27,"fout":{"do":38}},
+          {"zin":"Tom and Lisa didn't ___ hockey last week.","opties":["played","play"],"antwoord":"play","vertaling":"Tom en Lisa hockeyden vorige week niet.","waarom":45,"fout":{"played":3}},
+          {"vertalingVooraf":true,"zin":"___ she swim in the sea last summer?","opties":["does","did"],"antwoord":"did","vertaling":"Zwom zij vorige zomer in de zee?","waarom":41,"fout":{"does":42}},
+          {"vertalingVooraf":true,"zin":"The girls ___ forget their lunch two days ago.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"De meisjes vergaten twee dagen geleden hun lunch niet.","waarom":36,"fout":{"don't":46}},
+          {"zin":"Did he ___ a song this morning?","opties":["sing","sang"],"antwoord":"sing","vertaling":"Zong hij vanochtend een liedje?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *sing*.","fout":{"sang":6}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"Noor ___ listen to the radio this morning.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Noor luisterde vanochtend niet naar de radio.","waarom":35},
+          {"zin":"Did she ___ cards last Saturday?","foutWoord":"played","antwoord":"play","vertaling":"Kaartte zij afgelopen zaterdag?","waarom":39},
+          {"zin":"My friends ___ order a pizza last week.","foutWoord":"don't","antwoord":"didn't","vertaling":"Mijn vrienden bestelden vorige week geen pizza.","waarom":14},
+          {"zin":"You didn't ___ to school this morning.","foutWoord":"cycled","antwoord":"cycle","vertaling":"Jij fietste vanochtend niet naar school.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *cycle*."},
+          {"zin":"___ they work on a farm two years ago?","foutWoord":"do","antwoord":"did","vertaling":"Werkten zij twee jaar geleden op een boerderij?","waarom":47},
+          {"zin":"The girls didn't ___ a picnic in the holidays.","foutWoord":"had","antwoord":"have","vertaling":"De meisjes picknickten in de vakantie niet.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *have*."},
+          {"zin":"My aunt ___ go to the cinema last week.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Mijn tante ging vorige week niet naar de bioscoop.","waarom":14},
+          {"zin":"Did he ___ pancakes on Friday?","foutWoord":"made","antwoord":"make","vertaling":"Bakte hij vrijdag pannenkoeken?","waarom":33},
+          {"zin":"She ___ ride a horse last weekend.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Zij reed afgelopen weekend niet op een paard.","waarom":44},
+          {"zin":"Did Lisa ___ a film last Saturday?","foutWoord":"watched","antwoord":"watch","vertaling":"Keek Lisa afgelopen zaterdag een film?","waarom":48}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"vertalingVooraf":true,"zin":"My friends ___ wait for the bus this morning.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Mijn vrienden wachtten vanochtend niet op de bus.","waarom":35,"fout":{"don't":49}},
+          {"vertalingVooraf":true,"zin":"___ you phone your grandma last Saturday?","opties":["do","did"],"antwoord":"did","vertaling":"Belde jij afgelopen zaterdag je oma?","waarom":27,"fout":{"do":38}},
+          {"zin":"Our neighbours didn't ___ in the lake last summer.","opties":["swam","swim"],"antwoord":"swim","vertaling":"Onze buren zwommen vorige zomer niet in het meer.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *swim*.","fout":{"swam":3}},
+          {"vertalingVooraf":true,"zin":"The boy ___ get up early this morning.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"De jongen stond vanochtend niet vroeg op.","waarom":35,"fout":{"doesn't":50}},
+          {"vertalingVooraf":true,"zin":"___ he go home early two days ago?","opties":["does","did"],"antwoord":"did","vertaling":"Ging hij twee dagen geleden vroeg naar huis?","waarom":16,"fout":{"does":17}},
+          {"zin":"My sister didn't ___ the bus last night.","opties":["take","took"],"antwoord":"take","vertaling":"Mijn zus nam gisteravond de bus niet.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *take*.","fout":{"took":3}},
+          {"vertalingVooraf":true,"zin":"___ she work at the market last week?","opties":["does","did"],"antwoord":"did","vertaling":"Werkte zij vorige week op de markt?","waarom":24,"fout":{"does":25}},
+          {"vertalingVooraf":true,"zin":"My grandma ___ tell a story yesterday.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Mijn oma vertelde gisteren geen verhaal.","waarom":7,"fout":{"doesn't":29}},
+          {"zin":"Did they ___ their mum two days ago?","opties":["help","helped"],"antwoord":"help","vertaling":"Hielpen zij twee dagen geleden hun moeder?","waarom":34,"fout":{"helped":6}},
+          {"vertalingVooraf":true,"zin":"My grandpa ___ listen to the radio this morning.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Mijn opa luisterde vanochtend niet naar de radio.","waarom":35,"fout":{"doesn't":50}}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"My brother ___ eat pizza last Saturday.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Mijn broer at afgelopen zaterdag geen pizza.","waarom":13,"fout":{"doesn't":"*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *last Saturday*."}},
+          {"vertalingVooraf":true,"zin":"Tom ___ have a party last summer.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Tom gaf vorige zomer geen feest.","waarom":21,"fout":{"doesn't":23}},
+          {"zin":"You didn't ___ in a shop last weekend.","opties":["work","worked"],"antwoord":"work","vertaling":"Jij werkte afgelopen weekend niet in een winkel.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *work*.","fout":{"worked":3}},
+          {"vertalingVooraf":true,"zin":"___ Sam drink orange juice yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Dronk Sam gisteren sinaasappelsap?","waarom":4,"fout":{"does":12}},
+          {"vertalingVooraf":true,"zin":"They ___ bake bread last week.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Zij bakten vorige week geen brood.","waarom":14,"fout":{"don't":15}},
+          {"zin":"Did the girl ___ the piano yesterday?","opties":["play","played"],"antwoord":"play","vertaling":"Speelde het meisje gisteren piano?","waarom":39,"fout":{"played":6}},
+          {"vertalingVooraf":true,"zin":"She ___ have breakfast this morning.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Zij ontbeet vanochtend niet.","waarom":35,"fout":{"doesn't":50}},
+          {"vertalingVooraf":true,"zin":"___ he go skating two years ago?","opties":["did","does"],"antwoord":"did","vertaling":"Ging hij twee jaar geleden schaatsen?","waarom":47,"fout":{"does":"*does* gebruik je voor nu of voor elke dag. Kijk naar *two years ago*."}},
+          {"zin":"My uncle didn't ___ soup last Saturday.","opties":["make","made"],"antwoord":"make","vertaling":"Mijn oom maakte afgelopen zaterdag geen soep.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *make*.","fout":{"made":3}},
+          {"vertalingVooraf":true,"zin":"My dad ___ buy new shoes last summer.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Mijn vader kocht vorige zomer geen nieuwe schoenen.","waarom":21,"fout":{"doesn't":23}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"I ___ feed the cat last night.","foutWoord":"don't","antwoord":"didn't","vertaling":"Ik voerde gisteravond de kat niet.","waarom":0},
+          {"zin":"___ my dad read the newspaper yesterday?","foutWoord":"does","antwoord":"did","vertaling":"Las mijn vader gisteren de krant?","waarom":4},
+          {"zin":"You ___ clean your bike on Friday.","foutWoord":"don't","antwoord":"didn't","vertaling":"Jij maakte vrijdag je fiets niet schoon.","waarom":18},
+          {"zin":"Did Emma ___ shopping last weekend?","foutWoord":"went","antwoord":"go","vertaling":"Ging Emma afgelopen weekend winkelen?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *go*."},
+          {"zin":"They ___ ask a question yesterday.","foutWoord":"don't","antwoord":"didn't","vertaling":"Zij stelden gisteren geen vraag.","waarom":7},
+          {"zin":"Did Amir ___ tea last night?","foutWoord":"made","antwoord":"make","vertaling":"Zette Amir gisteravond thee?","waarom":33},
+          {"zin":"We ___ study for a test yesterday.","foutWoord":"don't","antwoord":"didn't","vertaling":"Wij leerden gisteren niet voor een toets.","waarom":7},
+          {"zin":"Did my brother ___ in the lake in the holidays?","foutWoord":"swam","antwoord":"swim","vertaling":"Zwom mijn broer in de vakantie in het meer?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *swim*."},
+          {"zin":"He ___ tidy his room last weekend.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Hij ruimde afgelopen weekend zijn kamer niet op.","waarom":44},
+          {"zin":"Did she ___ for a friend yesterday?","foutWoord":"waited","antwoord":"wait","vertaling":"Wachtte zij gisteren op een vriend?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *wait*."}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"The children ___ write an email this morning.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"De kinderen schreven vanochtend geen e-mail.","waarom":35,"fout":{"don't":49}},
+          {"zin":"Did you ___ your room last Saturday?","opties":["tidied","tidy"],"antwoord":"tidy","vertaling":"Ruimde jij afgelopen zaterdag je kamer op?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *tidy*.","fout":{"tidied":6}},
+          {"vertalingVooraf":true,"zin":"My sister ___ sweep the floor last night.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Mijn zus veegde gisteravond de vloer niet.","waarom":0,"fout":{"doesn't":40}},
+          {"vertalingVooraf":true,"zin":"___ they drive to work yesterday?","opties":["did","do"],"antwoord":"did","vertaling":"Reden zij gisteren naar hun werk?","waarom":4,"fout":{"do":5}},
+          {"zin":"Did she ___ glasses this morning?","opties":["wore","wear"],"antwoord":"wear","vertaling":"Droeg zij vanochtend een bril?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *wear*.","fout":{"wore":6}},
+          {"vertalingVooraf":true,"zin":"My friends ___ run in the park last night.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Mijn vrienden renden gisteravond niet in het park.","waarom":0,"fout":{"don't":1}},
+          {"zin":"My grandma didn't ___ cards last week.","opties":["play","played"],"antwoord":"play","vertaling":"Mijn oma kaartte vorige week niet.","waarom":45,"fout":{"played":3}},
+          {"vertalingVooraf":true,"zin":"___ he talk to the teacher yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Praatte hij gisteren met de docent?","waarom":4,"fout":{"does":12}},
+          {"vertalingVooraf":true,"zin":"I ___ walk to school two days ago.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Ik liep twee dagen geleden niet naar school.","waarom":36,"fout":{"don't":46}},
+          {"vertalingVooraf":true,"zin":"___ the boys tell a story last night?","opties":["do","did"],"antwoord":"did","vertaling":"Vertelden de jongens gisteravond een verhaal?","waarom":9,"fout":{"do":43}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"vertalingVooraf":true,"zin":"___ we take photos last Saturday?","opties":["do","did"],"antwoord":"did","vertaling":"Maakten wij afgelopen zaterdag foto's?","waarom":27,"fout":{"do":38}},
+          {"zin":"My dad didn't ___ to music yesterday.","opties":["listen","listened"],"antwoord":"listen","vertaling":"Mijn vader luisterde gisteren niet naar muziek.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *listen*.","fout":{"listened":3}},
+          {"vertalingVooraf":true,"zin":"___ you make soup last week?","opties":["did","do"],"antwoord":"did","vertaling":"Maakte jij vorige week soep?","waarom":24,"fout":{"do":51}},
+          {"vertalingVooraf":true,"zin":"Sam ___ take photos of birds on Friday.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Sam maakte vrijdag geen foto's van vogels.","waarom":18,"fout":{"doesn't":"*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *on Friday*."}},
+          {"zin":"Lisa didn't ___ in the kitchen yesterday.","opties":["dance","danced"],"antwoord":"dance","vertaling":"Lisa danste gisteren niet in de keuken.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *dance*.","fout":{"danced":3}},
+          {"vertalingVooraf":true,"zin":"___ he bake bread last week?","opties":["does","did"],"antwoord":"did","vertaling":"Bakte hij vorige week brood?","waarom":24,"fout":{"does":25}},
+          {"vertalingVooraf":true,"zin":"She ___ wear a uniform yesterday.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Zij droeg gisteren geen uniform.","waarom":7,"fout":{"doesn't":29}},
+          {"zin":"Did Emma ___ in a tent in the holidays?","opties":["slept","sleep"],"antwoord":"sleep","vertaling":"Sliep Emma in de vakantie in een tent?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *sleep*.","fout":{"slept":6}},
+          {"vertalingVooraf":true,"zin":"They ___ walk the dog this morning.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Zij lieten vanochtend de hond niet uit.","waarom":35,"fout":{"don't":49}},
+          {"vertalingVooraf":true,"zin":"___ the girls sit by the window yesterday?","opties":["do","did"],"antwoord":"did","vertaling":"Zaten de meisjes gisteren bij het raam?","waarom":4,"fout":{"do":5}}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"zin":"You didn't ___ the cat last night.","opties":["fed","feed"],"antwoord":"feed","vertaling":"Jij voerde gisteravond de kat niet.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *feed*.","fout":{"fed":3}},
+          {"vertalingVooraf":true,"zin":"___ my brothers play tennis last week?","opties":["did","do"],"antwoord":"did","vertaling":"Tennisten mijn broers vorige week?","waarom":24,"fout":{"do":51}},
+          {"vertalingVooraf":true,"zin":"They ___ play volleyball on Friday.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Zij volleybalden vrijdag niet.","waarom":18,"fout":{"don't":19}},
+          {"zin":"She didn't ___ to the library last Saturday.","opties":["went","go"],"antwoord":"go","vertaling":"Zij ging afgelopen zaterdag niet naar de bibliotheek.","waarom":20,"fout":{"went":3}},
+          {"vertalingVooraf":true,"zin":"___ Amir play football last week?","opties":["does","did"],"antwoord":"did","vertaling":"Voetbalde Amir vorige week?","waarom":24,"fout":{"does":25}},
+          {"vertalingVooraf":true,"zin":"He ___ pick apples last summer.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Hij plukte vorige zomer geen appels.","waarom":21,"fout":{"doesn't":23}},
+          {"zin":"Did Lisa ___ a picnic in the holidays?","opties":["have","had"],"antwoord":"have","vertaling":"Picknickte Lisa in de vakantie?","waarom":37,"fout":{"had":6}},
+          {"vertalingVooraf":true,"zin":"We ___ do yoga this morning.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Wij deden vanochtend geen yoga.","waarom":35,"fout":{"don't":49}},
+          {"vertalingVooraf":true,"zin":"___ the boy cook dinner yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Maakte de jongen gisteren het avondeten klaar?","waarom":4,"fout":{"does":12}},
+          {"zin":"I didn't ___ a cup of tea last night.","opties":["drank","drink"],"antwoord":"drink","vertaling":"Ik dronk gisteravond geen kopje thee.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *drink*.","fout":{"drank":3}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vertalingVooraf": true, "vragen": [
+          {"zin":"My uncle ___ take photos yesterday.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Mijn oom maakte gisteren geen foto's.","waarom":7},
+          {"zin":"My brothers didn't ___ bread on Friday.","foutWoord":"baked","antwoord":"bake","vertaling":"Mijn broers bakten vrijdag geen brood.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *bake*."},
+          {"zin":"___ you go to school two days ago?","foutWoord":"do","antwoord":"did","vertaling":"Ging jij twee dagen geleden naar school?","waarom":16},
+          {"zin":"Did they ___ at the market last week?","foutWoord":"worked","antwoord":"work","vertaling":"Werkten zij vorige week op de markt?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *work*."},
+          {"zin":"We ___ do our homework yesterday.","foutWoord":"don't","antwoord":"didn't","vertaling":"Wij maakten gisteren ons huiswerk niet.","waarom":7},
+          {"zin":"Did the girl ___ water last night?","foutWoord":"drank","antwoord":"drink","vertaling":"Dronk het meisje gisteravond water?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *drink*."},
+          {"zin":"He ___ do the washing-up this morning.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Hij waste vanochtend niet af.","waarom":35},
+          {"zin":"Did the boys ___ to Spain last year?","foutWoord":"flew","antwoord":"fly","vertaling":"Vlogen de jongens vorig jaar naar Spanje?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *fly*."},
+          {"zin":"She ___ stay at home last week.","foutWoord":"doesn't","antwoord":"didn't","vertaling":"Zij bleef vorige week niet thuis.","waarom":14},
+          {"zin":"Did the boy ___ a shower yesterday?","foutWoord":"had","antwoord":"have","vertaling":"Douchte de jongen gisteren?","waarom":37}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"We didn't ___ our shoes last week.","opties":["cleaned","clean"],"antwoord":"clean","vertaling":"Wij poetsten vorige week onze schoenen niet.","waarom":52,"fout":{"cleaned":3}},
+          {"vertalingVooraf":true,"zin":"___ my brother have a shower yesterday?","opties":["does","did"],"antwoord":"did","vertaling":"Douchte mijn broer gisteren?","waarom":4,"fout":{"does":12}},
+          {"vertalingVooraf":true,"zin":"You ___ make tea last night.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Jij zette gisteravond geen thee.","waarom":0,"fout":{"don't":1}},
+          {"vertalingVooraf":true,"zin":"Noor ___ read a book last night.","opties":["doesn't","didn't"],"antwoord":"didn't","vertaling":"Noor las gisteravond geen boek.","waarom":0,"fout":{"doesn't":40}},
+          {"vertalingVooraf":true,"zin":"___ he close the door last night?","opties":["did","does"],"antwoord":"did","vertaling":"Deed hij gisteravond de deur dicht?","waarom":9,"fout":{"does":10}},
+          {"vertalingVooraf":true,"zin":"My aunt ___ feed the cat yesterday.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Mijn tante voerde gisteren de kat niet.","waarom":7,"fout":{"doesn't":29}},
+          {"zin":"Did she ___ cartoons two days ago?","opties":["watch","watched"],"antwoord":"watch","vertaling":"Keek zij twee dagen geleden tekenfilms?","waarom":48,"fout":{"watched":6}},
+          {"vertalingVooraf":true,"zin":"My parents ___ visit a museum last summer.","opties":["didn't","don't"],"antwoord":"didn't","vertaling":"Mijn ouders bezochten vorige zomer geen museum.","waarom":21,"fout":{"don't":22}},
+          {"vertalingVooraf":true,"zin":"___ they wait for a friend yesterday?","opties":["did","do"],"antwoord":"did","vertaling":"Wachtten zij gisteren op een vriend?","waarom":4,"fout":{"do":5}},
+          {"zin":"My brothers didn't ___ for a test last night.","opties":["study","studied"],"antwoord":"study","vertaling":"Mijn broers leerden gisteravond niet voor een toets.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *study*.","fout":{"studied":3}}] },
+        { "soort": "kiezen", "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.", "vragen": [
+          {"vertalingVooraf":true,"zin":"You ___ send a message two days ago.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"Jij stuurde twee dagen geleden geen bericht.","waarom":36,"fout":{"don't":46}},
+          {"vertalingVooraf":true,"zin":"___ they go to the cinema last weekend?","opties":["do","did"],"antwoord":"did","vertaling":"Gingen zij afgelopen weekend naar de bioscoop?","waarom":"*Last weekend* laat zien: het is al gebeurd. Dan gebruik je *did*.","fout":{"do":"*do* gebruik je voor nu of voor elke dag. Kijk naar *last weekend*."}},
+          {"zin":"Tom and Lisa didn't ___ off the TV last night.","opties":["turn","turned"],"antwoord":"turn","vertaling":"Tom en Lisa zetten gisteravond de tv niet uit.","waarom":"Er staat *didn't* in de zin. Dan komt het hele werkwoord: *turn*.","fout":{"turned":3}},
+          {"vertalingVooraf":true,"zin":"___ she do her homework last night?","opties":["did","does"],"antwoord":"did","vertaling":"Maakte zij gisteravond haar huiswerk?","waarom":9,"fout":{"does":10}},
+          {"vertalingVooraf":true,"zin":"The girls ___ visit London last summer.","opties":["don't","didn't"],"antwoord":"didn't","vertaling":"De meisjes bezochten vorige zomer Londen niet.","waarom":21,"fout":{"don't":22}},
+          {"zin":"Did he ___ sushi on Friday?","opties":["eat","ate"],"antwoord":"eat","vertaling":"At hij vrijdag sushi?","waarom":"Er staat *did* in de zin. Dan komt het hele werkwoord: *eat*.","fout":{"ate":6}},
+          {"vertalingVooraf":true,"zin":"My brother ___ send a postcard last summer.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Mijn broer stuurde vorige zomer geen ansichtkaart.","waarom":21,"fout":{"doesn't":23}},
+          {"vertalingVooraf":true,"zin":"Tom ___ sleep in a tent last summer.","opties":["didn't","doesn't"],"antwoord":"didn't","vertaling":"Tom sliep vorige zomer niet in een tent.","waarom":21,"fout":{"doesn't":23}},
+          {"zin":"Emma didn't ___ her shoes on Friday.","opties":["clean","cleaned"],"antwoord":"clean","vertaling":"Emma poetste vrijdag haar schoenen niet.","waarom":52,"fout":{"cleaned":3}},
+          {"vertalingVooraf":true,"zin":"___ you make breakfast yesterday?","opties":["did","do"],"antwoord":"did","vertaling":"Maakte jij gisteren het ontbijt klaar?","waarom":4,"fout":{"do":5}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["you","she","they","your","he","the","lisa","it"],"tekst":"Zo begint een gewone zin. Een vraag begint met *did*."},"anders":"Begin met *did*. Dan komt wie of wat. Dan het werkwoord. Dan de rest."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Keek jij gisteren tv?","woorden":["you","TV","yesterday","watch","did"],"antwoord":"Did you watch TV yesterday?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *watch*. Dan de rest: *TV yesterday*."},
+          {"vertaling":"Ging zij naar het feest?","woorden":["party","the","go","to","did","she"],"antwoord":"Did she go to the party?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *go*. Dan de rest: *to the party*."},
+          {"vertaling":"Speelden zij buiten?","woorden":["play","they","outside","did"],"antwoord":"Did they play outside?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *play*. Dan de rest: *outside*."},
+          {"vertaling":"Won jouw team?","woorden":["team","did","win","your"],"antwoord":"Did your team win?","waarom":"Eerst *did*. Dan wie of wat: *your team*. Dan het werkwoord: *win*."},
+          {"vertaling":"Gaf hij jou een cadeau?","woorden":["a","you","give","did","present","he"],"antwoord":"Did he give you a present?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *give*. Dan de rest: *you a present*."},
+          {"vertaling":"Stopte de bus hier?","woorden":["stop","bus","here","did","the"],"antwoord":"Did the bus stop here?","waarom":"Eerst *did*. Dan wie of wat: *the bus*. Dan het werkwoord: *stop*. Dan de rest: *here*."},
+          {"vertaling":"Maakte jij je huiswerk?","woorden":["homework","did","do","you","your"],"antwoord":"Did you do your homework?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *do*. Dan de rest: *your homework*."},
+          {"vertaling":"Maakte Lisa deze taart?","woorden":["cake","make","Lisa","this","did"],"antwoord":"Did Lisa make this cake?","waarom":"Eerst *did*. Dan wie of wat: *Lisa*. Dan het werkwoord: *make*. Dan de rest: *this cake*."},
+          {"vertaling":"Sneeuwde het vorige winter?","woorden":["winter","snow","did","last","it"],"antwoord":"Did it snow last winter?","waarom":"Eerst *did*. Dan wie of wat: *it*. Dan het werkwoord: *snow*. Dan de rest: *last winter*."},
+          {"vertaling":"Leerden jouw ouders elkaar op school kennen?","woorden":["your","meet","did","school","at","parents"],"antwoord":"Did your parents meet at school?","waarom":"Eerst *did*. Dan wie of wat: *your parents*. Dan het werkwoord: *meet*. Dan de rest: *at school*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Heeft zij de taart opgegeten?","woorden":["eat","does","did","cake","she","the"],"over":"does","antwoord":"Did she eat the cake?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *eat*. Dan de rest: *the cake*."},
+          {"vertaling":"Heb jij goed geslapen?","woorden":["slept","sleep","well","did","you"],"over":"slept","antwoord":"Did you sleep well?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *sleep*. Dan de rest: *well*."},
+          {"vertaling":"Regende het gisteravond?","woorden":["it","did","night","do","rain","last"],"over":"do","antwoord":"Did it rain last night?","waarom":"Eerst *did*. Dan wie of wat: *it*. Dan het werkwoord: *rain*. Dan de rest: *last night*."},
+          {"vertaling":"Picknickte mijn zus in de vakantie?","woorden":["a","holidays","picnic","did","have","the","my","sister","in","had"],"over":"had","antwoord":"Did my sister have a picnic in the holidays?","waarom":"Eerst *did*. Dan wie of wat: *my sister*. Dan het werkwoord: *have*. Dan de rest: *a picnic in the holidays*."},
+          {"vertaling":"Aten wij sushi?","woorden":["eat","did","sushi","do","we"],"over":"do","antwoord":"Did we eat sushi?","waarom":"Eerst *did*. Dan wie of wat: *we*. Dan het werkwoord: *eat*. Dan de rest: *sushi*."},
+          {"vertaling":"Werkte Lisa afgelopen zaterdag in de tuin?","woorden":["in","garden","Saturday","work","worked","the","did","last","Lisa"],"over":"worked","antwoord":"Did Lisa work in the garden last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *Lisa*. Dan het werkwoord: *work*. Dan de rest: *in the garden last Saturday*."},
+          {"vertaling":"Zwom hij vorige zomer in de zee?","woorden":["he","in","did","swim","does","sea","last","summer","the"],"over":"does","antwoord":"Did he swim in the sea last summer?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *swim*. Dan de rest: *in the sea last summer*."},
+          {"vertaling":"Droeg de jongen een uniform?","woorden":["uniform","did","wore","the","boy","wear","a"],"over":"wore","antwoord":"Did the boy wear a uniform?","waarom":"Eerst *did*. Dan wie of wat: *the boy*. Dan het werkwoord: *wear*. Dan de rest: *a uniform*."},
+          {"vertaling":"At zij vrijdag pizza?","woorden":["does","pizza","did","eat","she","on","Friday"],"over":"does","antwoord":"Did she eat pizza on Friday?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *eat*. Dan de rest: *pizza on Friday*."},
+          {"vertaling":"Oefenden Tom en Lisa vanochtend hun Engels?","woorden":["Lisa","Tom","their","English","practised","this","morning","practise","and","did"],"over":"practised","antwoord":"Did Tom and Lisa practise their English this morning?","waarom":"Eerst *did*. Dan wie of wat: *Tom and Lisa*. Dan het werkwoord: *practise*. Dan de rest: *their English this morning*.","ookGoed":["Did Lisa and Tom practise their English this morning?"]}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Heb jij de regenboog gezien?","woorden":["the","see","you","rainbow","did"],"antwoord":"Did you see the rainbow?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *see*. Dan de rest: *the rainbow*."},
+          {"vertaling":"Kwamen zij met de trein?","woorden":["train","come","did","by","they"],"antwoord":"Did they come by train?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *come*. Dan de rest: *by train*."},
+          {"vertaling":"Gaf de docent huiswerk op?","woorden":["homework","teacher","give","did","the"],"antwoord":"Did the teacher give homework?","waarom":"Eerst *did*. Dan wie of wat: *the teacher*. Dan het werkwoord: *give*. Dan de rest: *homework*."},
+          {"vertaling":"Heeft jouw zus haar ring gevonden?","woorden":["your","find","ring","her","did","sister"],"antwoord":"Did your sister find her ring?","waarom":"Eerst *did*. Dan wie of wat: *your sister*. Dan het werkwoord: *find*. Dan de rest: *her ring*."},
+          {"vertaling":"Las jij gisteren een boek?","woorden":["book","yesterday","you","read","did","a"],"antwoord":"Did you read a book yesterday?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *read*. Dan de rest: *a book yesterday*."},
+          {"vertaling":"Luisterde mijn moeder twee dagen geleden naar de radio?","woorden":["my","radio","listen","ago","two","mum","to","the","days","did"],"antwoord":"Did my mum listen to the radio two days ago?","waarom":"Eerst *did*. Dan wie of wat: *my mum*. Dan het werkwoord: *listen*. Dan de rest: *to the radio two days ago*."},
+          {"vertaling":"Praatten zij met de docent?","woorden":["to","they","did","the","talk","teacher"],"antwoord":"Did they talk to the teacher?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *talk*. Dan de rest: *to the teacher*."},
+          {"vertaling":"Leerden mijn vrienden gisteren nieuwe woorden?","woorden":["learn","my","did","friends","yesterday","new","words"],"antwoord":"Did my friends learn new words yesterday?","waarom":"Eerst *did*. Dan wie of wat: *my friends*. Dan het werkwoord: *learn*. Dan de rest: *new words yesterday*."},
+          {"vertaling":"Reisden de jongens in de vakantie naar Frankrijk?","woorden":["the","in","to","travel","boys","the","holidays","France","did"],"antwoord":"Did the boys travel to France in the holidays?","waarom":"Eerst *did*. Dan wie of wat: *the boys*. Dan het werkwoord: *travel*. Dan de rest: *to France in the holidays*."},
+          {"vertaling":"Werkte hij afgelopen weekend in een winkel?","woorden":["last","a","he","did","work","weekend","shop","in"],"antwoord":"Did he work in a shop last weekend?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *work*. Dan de rest: *in a shop last weekend*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Hielp mijn oom in de keuken?","woorden":["the","my","uncle","in","help","kitchen","did"],"antwoord":"Did my uncle help in the kitchen?","waarom":"Eerst *did*. Dan wie of wat: *my uncle*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*."},
+          {"vertaling":"Veegde zij gisteravond de vloer?","woorden":["sweep","night","last","did","she","the","floor"],"antwoord":"Did she sweep the floor last night?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *sweep*. Dan de rest: *the floor last night*."},
+          {"vertaling":"Keken mijn broers gisteren tv?","woorden":["watch","TV","yesterday","did","my","brothers"],"antwoord":"Did my brothers watch TV yesterday?","waarom":"Eerst *did*. Dan wie of wat: *my brothers*. Dan het werkwoord: *watch*. Dan de rest: *TV yesterday*."},
+          {"vertaling":"Schreef jij een verhaal?","woorden":["story","write","did","you","a"],"antwoord":"Did you write a story?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *write*. Dan de rest: *a story*."},
+          {"vertaling":"Fietsten zij twee dagen geleden naar hun werk?","woorden":["work","cycle","to","ago","they","two","days","did"],"antwoord":"Did they cycle to work two days ago?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *cycle*. Dan de rest: *to work two days ago*."},
+          {"vertaling":"Zat Amir vorig jaar in een hotel?","woorden":["last","in","hotel","a","Amir","did","stay","year"],"antwoord":"Did Amir stay in a hotel last year?","waarom":"Eerst *did*. Dan wie of wat: *Amir*. Dan het werkwoord: *stay*. Dan de rest: *in a hotel last year*."},
+          {"vertaling":"Maakte mijn tante vorige week soep?","woorden":["my","week","aunt","soup","did","last","make"],"antwoord":"Did my aunt make soup last week?","waarom":"Eerst *did*. Dan wie of wat: *my aunt*. Dan het werkwoord: *make*. Dan de rest: *soup last week*."},
+          {"vertaling":"Bezocht mijn zus een museum?","woorden":["visit","sister","museum","my","a","did"],"antwoord":"Did my sister visit a museum?","waarom":"Eerst *did*. Dan wie of wat: *my sister*. Dan het werkwoord: *visit*. Dan de rest: *a museum*."},
+          {"vertaling":"Stelde hij gisteren een vraag?","woorden":["he","did","a","yesterday","question","ask"],"antwoord":"Did he ask a question yesterday?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *ask*. Dan de rest: *a question yesterday*."},
+          {"vertaling":"Oefende de jongen gisteren zijn Engels?","woorden":["the","did","practise","yesterday","his","boy","English"],"antwoord":"Did the boy practise his English yesterday?","waarom":"Eerst *did*. Dan wie of wat: *the boy*. Dan het werkwoord: *practise*. Dan de rest: *his English yesterday*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Luisterde jij naar de radio?","woorden":["the","do","did","listen","radio","you","to"],"over":"do","antwoord":"Did you listen to the radio?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *listen*. Dan de rest: *to the radio*."},
+          {"vertaling":"Voerden de meisjes gisteren de konijnen?","woorden":["the","yesterday","feed","did","fed","rabbits","girls","the"],"over":"fed","antwoord":"Did the girls feed the rabbits yesterday?","waarom":"Eerst *did*. Dan wie of wat: *the girls*. Dan het werkwoord: *feed*. Dan de rest: *the rabbits yesterday*."},
+          {"vertaling":"Reed mijn vader op een paard?","woorden":["ride","did","my","horse","dad","does","a"],"over":"does","antwoord":"Did my dad ride a horse?","waarom":"Eerst *did*. Dan wie of wat: *my dad*. Dan het werkwoord: *ride*. Dan de rest: *a horse*."},
+          {"vertaling":"Ging Noor vorige winter schaatsen?","woorden":["Noor","went","skating","winter","last","go","did"],"over":"went","antwoord":"Did Noor go skating last winter?","waarom":"Eerst *did*. Dan wie of wat: *Noor*. Dan het werkwoord: *go*. Dan de rest: *skating last winter*."},
+          {"vertaling":"Zat het meisje gisteren in de tuin?","woorden":["the","yesterday","in","did","sat","garden","girl","the","sit"],"over":"sat","antwoord":"Did the girl sit in the garden yesterday?","waarom":"Eerst *did*. Dan wie of wat: *the girl*. Dan het werkwoord: *sit*. Dan de rest: *in the garden yesterday*."},
+          {"vertaling":"Belde zij twee dagen geleden een vriend?","woorden":["she","days","friend","two","ago","does","did","a","phone"],"over":"does","antwoord":"Did she phone a friend two days ago?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *phone*. Dan de rest: *a friend two days ago*."},
+          {"vertaling":"Maakten de jongens het avondeten klaar?","woorden":["cook","dinner","the","cooked","boys","did"],"over":"cooked","antwoord":"Did the boys cook dinner?","waarom":"Eerst *did*. Dan wie of wat: *the boys*. Dan het werkwoord: *cook*. Dan de rest: *dinner*."},
+          {"vertaling":"Zaten mijn vrienden gisteravond bij het raam?","woorden":["night","last","did","my","friends","window","by","the","sat","sit"],"over":"sat","antwoord":"Did my friends sit by the window last night?","waarom":"Eerst *did*. Dan wie of wat: *my friends*. Dan het werkwoord: *sit*. Dan de rest: *by the window last night*."},
+          {"vertaling":"Waste Tom gisteravond af?","woorden":["the","night","Tom","last","washing-up","did","do","does"],"over":"does","antwoord":"Did Tom do the washing-up last night?","waarom":"Eerst *did*. Dan wie of wat: *Tom*. Dan het werkwoord: *do*. Dan de rest: *the washing-up last night*."},
+          {"vertaling":"Reed hij naar zijn werk?","woorden":["to","drive","did","he","drove","work"],"over":"drove","antwoord":"Did he drive to work?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *drive*. Dan de rest: *to work*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Poetste zij haar schoenen?","woorden":["she","her","clean","did","shoes"],"antwoord":"Did she clean her shoes?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *clean*. Dan de rest: *her shoes*."},
+          {"vertaling":"Deden onze buren gisteravond de deur dicht?","woorden":["night","door","neighbours","our","last","close","the","did"],"antwoord":"Did our neighbours close the door last night?","waarom":"Eerst *did*. Dan wie of wat: *our neighbours*. Dan het werkwoord: *close*. Dan de rest: *the door last night*."},
+          {"vertaling":"Volleybalde jij afgelopen weekend?","woorden":["volleyball","you","last","did","play","weekend"],"antwoord":"Did you play volleyball last weekend?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *play*. Dan de rest: *volleyball last weekend*."},
+          {"vertaling":"Bakte mijn opa een taart?","woorden":["grandpa","cake","did","my","bake","a"],"antwoord":"Did my grandpa bake a cake?","waarom":"Eerst *did*. Dan wie of wat: *my grandpa*. Dan het werkwoord: *bake*. Dan de rest: *a cake*."},
+          {"vertaling":"Vlogen zij vorige zomer naar Spanje?","woorden":["they","to","did","fly","Spain","last","summer"],"antwoord":"Did they fly to Spain last summer?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *fly*. Dan de rest: *to Spain last summer*."},
+          {"vertaling":"Aten de meisjes vorige week pizza?","woorden":["last","week","girls","eat","pizza","the","did"],"antwoord":"Did the girls eat pizza last week?","waarom":"Eerst *did*. Dan wie of wat: *the girls*. Dan het werkwoord: *eat*. Dan de rest: *pizza last week*."},
+          {"vertaling":"Maakte het meisje afgelopen weekend de badkamer schoon?","woorden":["last","the","the","did","girl","bathroom","weekend","clean"],"antwoord":"Did the girl clean the bathroom last weekend?","waarom":"Eerst *did*. Dan wie of wat: *the girl*. Dan het werkwoord: *clean*. Dan de rest: *the bathroom last weekend*."},
+          {"vertaling":"Poetste Tom zijn tanden?","woorden":["Tom","teeth","his","brush","did"],"antwoord":"Did Tom brush his teeth?","waarom":"Eerst *did*. Dan wie of wat: *Tom*. Dan het werkwoord: *brush*. Dan de rest: *his teeth*."},
+          {"vertaling":"Ging hij vorige week winkelen?","woorden":["go","he","last","shopping","week","did"],"antwoord":"Did he go shopping last week?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *go*. Dan de rest: *shopping last week*."},
+          {"vertaling":"Speelden mijn ouders twee dagen geleden gitaar?","woorden":["ago","parents","play","the","two","guitar","did","my","days"],"antwoord":"Did my parents play the guitar two days ago?","waarom":"Eerst *did*. Dan wie of wat: *my parents*. Dan het werkwoord: *play*. Dan de rest: *the guitar two days ago*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Maakte zij het ontbijt klaar?","woorden":["she","make","did","breakfast"],"antwoord":"Did she make breakfast?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *make*. Dan de rest: *breakfast*."},
+          {"vertaling":"Danste mijn broer gisteren in de keuken?","woorden":["brother","did","dance","in","kitchen","my","yesterday","the"],"antwoord":"Did my brother dance in the kitchen yesterday?","waarom":"Eerst *did*. Dan wie of wat: *my brother*. Dan het werkwoord: *dance*. Dan de rest: *in the kitchen yesterday*."},
+          {"vertaling":"Bezocht jij vorige zomer Londen?","woorden":["summer","visit","you","did","last","London"],"antwoord":"Did you visit London last summer?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *visit*. Dan de rest: *London last summer*."},
+          {"vertaling":"Rende mijn oma in het park?","woorden":["park","in","grandma","my","run","did","the"],"antwoord":"Did my grandma run in the park?","waarom":"Eerst *did*. Dan wie of wat: *my grandma*. Dan het werkwoord: *run*. Dan de rest: *in the park*."},
+          {"vertaling":"Gaf Sam vanochtend de planten water?","woorden":["the","this","plants","morning","Sam","did","water"],"antwoord":"Did Sam water the plants this morning?","waarom":"Eerst *did*. Dan wie of wat: *Sam*. Dan het werkwoord: *water*. Dan de rest: *the plants this morning*."},
+          {"vertaling":"Liepen de kinderen vanochtend naar school?","woorden":["school","this","walk","children","morning","to","did","the"],"antwoord":"Did the children walk to school this morning?","waarom":"Eerst *did*. Dan wie of wat: *the children*. Dan het werkwoord: *walk*. Dan de rest: *to school this morning*."},
+          {"vertaling":"Tekenden wij gisteren strips?","woorden":["we","yesterday","cartoons","did","draw"],"antwoord":"Did we draw cartoons yesterday?","waarom":"Eerst *did*. Dan wie of wat: *we*. Dan het werkwoord: *draw*. Dan de rest: *cartoons yesterday*."},
+          {"vertaling":"Zat Emma bij het raam?","woorden":["Emma","the","by","sit","window","did"],"antwoord":"Did Emma sit by the window?","waarom":"Eerst *did*. Dan wie of wat: *Emma*. Dan het werkwoord: *sit*. Dan de rest: *by the window*."},
+          {"vertaling":"Kocht hij vorige zomer nieuwe schoenen?","woorden":["he","buy","new","did","shoes","summer","last"],"antwoord":"Did he buy new shoes last summer?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *buy*. Dan de rest: *new shoes last summer*."},
+          {"vertaling":"Bleef Noor afgelopen zaterdag thuis?","woorden":["stay","home","at","Saturday","Noor","did","last"],"antwoord":"Did Noor stay at home last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *Noor*. Dan het werkwoord: *stay*. Dan de rest: *at home last Saturday*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Deden de kinderen gisteren de deur dicht?","woorden":["the","closed","children","did","door","close","the","yesterday"],"over":"closed","antwoord":"Did the children close the door yesterday?","waarom":"Eerst *did*. Dan wie of wat: *the children*. Dan het werkwoord: *close*. Dan de rest: *the door yesterday*."},
+          {"vertaling":"Praatte zij met de docent?","woorden":["the","teacher","to","did","talk","does","she"],"over":"does","antwoord":"Did she talk to the teacher?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *talk*. Dan de rest: *to the teacher*."},
+          {"vertaling":"Pakten onze buren vanochtend hun tas in?","woorden":["neighbours","pack","did","this","their","bag","morning","our","packed"],"over":"packed","antwoord":"Did our neighbours pack their bag this morning?","waarom":"Eerst *did*. Dan wie of wat: *our neighbours*. Dan het werkwoord: *pack*. Dan de rest: *their bag this morning*."},
+          {"vertaling":"Ging jij vorige winter skiën?","woorden":["last","skiing","you","go","winter","do","did"],"over":"do","antwoord":"Did you go skiing last winter?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *go*. Dan de rest: *skiing last winter*."},
+          {"vertaling":"Rende Sam gisteren in het park?","woorden":["ran","run","yesterday","the","park","in","did","Sam"],"over":"ran","antwoord":"Did Sam run in the park yesterday?","waarom":"Eerst *did*. Dan wie of wat: *Sam*. Dan het werkwoord: *run*. Dan de rest: *in the park yesterday*."},
+          {"vertaling":"Hielp mijn oom zijn moeder?","woorden":["mum","does","did","uncle","help","my","his"],"over":"does","antwoord":"Did my uncle help his mum?","waarom":"Eerst *did*. Dan wie of wat: *my uncle*. Dan het werkwoord: *help*. Dan de rest: *his mum*."},
+          {"vertaling":"Bakte hij afgelopen zaterdag brood?","woorden":["Saturday","bake","last","baked","he","did","bread"],"over":"baked","antwoord":"Did he bake bread last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *bake*. Dan de rest: *bread last Saturday*."},
+          {"vertaling":"Poetsten mijn ouders vorige week hun schoenen?","woorden":["shoes","last","my","clean","did","their","do","parents","week"],"over":"do","antwoord":"Did my parents clean their shoes last week?","waarom":"Eerst *did*. Dan wie of wat: *my parents*. Dan het werkwoord: *clean*. Dan de rest: *their shoes last week*."},
+          {"vertaling":"Speelden zij gitaar?","woorden":["played","did","they","the","play","guitar"],"over":"played","antwoord":"Did they play the guitar?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *play*. Dan de rest: *the guitar*."},
+          {"vertaling":"Keek mijn broer vrijdag een film?","woorden":["film","did","a","does","my","on","Friday","watch","brother"],"over":"does","antwoord":"Did my brother watch a film on Friday?","waarom":"Eerst *did*. Dan wie of wat: *my brother*. Dan het werkwoord: *watch*. Dan de rest: *a film on Friday*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Kaartte zij?","woorden":["cards","she","play","did"],"antwoord":"Did she play cards?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *play*. Dan de rest: *cards*."},
+          {"vertaling":"Gingen Tom en Lisa vorige zomer kamperen?","woorden":["and","camping","Lisa","did","go","Tom","last","summer"],"antwoord":"Did Tom and Lisa go camping last summer?","waarom":"Eerst *did*. Dan wie of wat: *Tom and Lisa*. Dan het werkwoord: *go*. Dan de rest: *camping last summer*.","ookGoed":["Did Lisa and Tom go camping last summer?"]},
+          {"vertaling":"Zwom jij in de vakantie in het meer?","woorden":["the","the","you","in","lake","in","did","holidays","swim"],"antwoord":"Did you swim in the lake in the holidays?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *swim*. Dan de rest: *in the lake in the holidays*."},
+          {"vertaling":"Ging mijn moeder skiën?","woorden":["my","skiing","go","did","mum"],"antwoord":"Did my mum go skiing?","waarom":"Eerst *did*. Dan wie of wat: *my mum*. Dan het werkwoord: *go*. Dan de rest: *skiing*."},
+          {"vertaling":"Bakten zij afgelopen zaterdag pannenkoeken?","woorden":["they","Saturday","last","make","did","pancakes"],"antwoord":"Did they make pancakes last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *make*. Dan de rest: *pancakes last Saturday*."},
+          {"vertaling":"Voetbalde mijn vader vorige week?","woorden":["my","last","week","dad","play","football","did"],"antwoord":"Did my dad play football last week?","waarom":"Eerst *did*. Dan wie of wat: *my dad*. Dan het werkwoord: *play*. Dan de rest: *football last week*."},
+          {"vertaling":"Hockeyden mijn vrienden vrijdag?","woorden":["hockey","play","Friday","friends","my","did","on"],"antwoord":"Did my friends play hockey on Friday?","waarom":"Eerst *did*. Dan wie of wat: *my friends*. Dan het werkwoord: *play*. Dan de rest: *hockey on Friday*."},
+          {"vertaling":"Oefenden de jongens op de piano?","woorden":["practise","boys","the","piano","did","the"],"antwoord":"Did the boys practise the piano?","waarom":"Eerst *did*. Dan wie of wat: *the boys*. Dan het werkwoord: *practise*. Dan de rest: *the piano*."},
+          {"vertaling":"Nam hij gisteren de bus?","woorden":["he","bus","the","take","yesterday","did"],"antwoord":"Did he take the bus yesterday?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *take*. Dan de rest: *the bus yesterday*."},
+          {"vertaling":"Werkte mijn oom vorige zomer op een boerderij?","woorden":["last","summer","work","farm","uncle","did","my","a","on"],"antwoord":"Did my uncle work on a farm last summer?","waarom":"Eerst *did*. Dan wie of wat: *my uncle*. Dan het werkwoord: *work*. Dan de rest: *on a farm last summer*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Nam zij de trein?","woorden":["take","the","she","train","did"],"antwoord":"Did she take the train?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *take*. Dan de rest: *the train*."},
+          {"vertaling":"Fietsten mijn broers twee dagen geleden naar school?","woorden":["two","to","school","days","brothers","ago","cycle","my","did"],"antwoord":"Did my brothers cycle to school two days ago?","waarom":"Eerst *did*. Dan wie of wat: *my brothers*. Dan het werkwoord: *cycle*. Dan de rest: *to school two days ago*."},
+          {"vertaling":"Praatte jij gisteravond met je vrienden?","woorden":["night","your","to","talk","friends","you","did","last"],"antwoord":"Did you talk to your friends last night?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *talk*. Dan de rest: *to your friends last night*."},
+          {"vertaling":"Douchte Lisa?","woorden":["have","a","Lisa","did","shower"],"antwoord":"Did Lisa have a shower?","waarom":"Eerst *did*. Dan wie of wat: *Lisa*. Dan het werkwoord: *have*. Dan de rest: *a shower*."},
+          {"vertaling":"Wasten zij vorige week de auto?","woorden":["they","did","last","wash","the","week","car"],"antwoord":"Did they wash the car last week?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *wash*. Dan de rest: *the car last week*."},
+          {"vertaling":"Waste Amir gisteravond zijn handen?","woorden":["Amir","his","hands","did","wash","last","night"],"antwoord":"Did Amir wash his hands last night?","waarom":"Eerst *did*. Dan wie of wat: *Amir*. Dan het werkwoord: *wash*. Dan de rest: *his hands last night*."},
+          {"vertaling":"Maakte mijn tante afgelopen zaterdag de keuken schoon?","woorden":["the","kitchen","aunt","my","Saturday","did","last","clean"],"antwoord":"Did my aunt clean the kitchen last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *my aunt*. Dan het werkwoord: *clean*. Dan de rest: *the kitchen last Saturday*."},
+          {"vertaling":"Deed mijn zus boodschappen?","woorden":["sister","the","shopping","do","did","my"],"antwoord":"Did my sister do the shopping?","waarom":"Eerst *did*. Dan wie of wat: *my sister*. Dan het werkwoord: *do*. Dan de rest: *the shopping*."},
+          {"vertaling":"Stond hij vanochtend vroeg op?","woorden":["get","did","he","morning","up","early","this"],"antwoord":"Did he get up early this morning?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *get up*. Dan de rest: *early this morning*."},
+          {"vertaling":"Dronk de jongen vanochtend een kopje thee?","woorden":["this","the","cup","drink","did","morning","of","a","boy","tea"],"antwoord":"Did the boy drink a cup of tea this morning?","waarom":"Eerst *did*. Dan wie of wat: *the boy*. Dan het werkwoord: *drink*. Dan de rest: *a cup of tea this morning*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Ging zij vorige zomer naar het strand?","woorden":["go","to","summer","beach","went","the","did","last","she"],"over":"went","antwoord":"Did she go to the beach last summer?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *go*. Dan de rest: *to the beach last summer*."},
+          {"vertaling":"Plukte jij appels?","woorden":["do","pick","did","apples","you"],"over":"do","antwoord":"Did you pick apples?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *pick*. Dan de rest: *apples*."},
+          {"vertaling":"Douchte Emma gisteravond?","woorden":["night","shower","did","a","Emma","have","had","last"],"over":"had","antwoord":"Did Emma have a shower last night?","waarom":"Eerst *did*. Dan wie of wat: *Emma*. Dan het werkwoord: *have*. Dan de rest: *a shower last night*."},
+          {"vertaling":"Oefende mijn zus op de piano?","woorden":["sister","the","practise","does","did","piano","my"],"over":"does","antwoord":"Did my sister practise the piano?","waarom":"Eerst *did*. Dan wie of wat: *my sister*. Dan het werkwoord: *practise*. Dan de rest: *the piano*."},
+          {"vertaling":"At hij een appel?","woorden":["he","did","does","an","eat","apple"],"over":"does","antwoord":"Did he eat an apple?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *eat*. Dan de rest: *an apple*."},
+          {"vertaling":"Nam mijn tante gisteren de trein?","woorden":["took","the","yesterday","did","aunt","train","my","take"],"over":"took","antwoord":"Did my aunt take the train yesterday?","waarom":"Eerst *did*. Dan wie of wat: *my aunt*. Dan het werkwoord: *take*. Dan de rest: *the train yesterday*."},
+          {"vertaling":"Bakten zij vrijdag koekjes?","woorden":["biscuits","do","Friday","on","bake","did","they"],"over":"do","antwoord":"Did they bake biscuits on Friday?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *bake*. Dan de rest: *biscuits on Friday*."},
+          {"vertaling":"Stuurde de jongen een ansichtkaart?","woorden":["sent","the","postcard","send","a","did","boy"],"over":"sent","antwoord":"Did the boy send a postcard?","waarom":"Eerst *did*. Dan wie of wat: *the boy*. Dan het werkwoord: *send*. Dan de rest: *a postcard*."},
+          {"vertaling":"Waste zij gisteravond haar haar?","woorden":["night","she","hair","wash","does","last","her","did"],"over":"does","antwoord":"Did she wash her hair last night?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *wash*. Dan de rest: *her hair last night*."},
+          {"vertaling":"Droeg jij gisteren een bril?","woorden":["wore","glasses","yesterday","wear","did","you"],"over":"wore","antwoord":"Did you wear glasses yesterday?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *wear*. Dan de rest: *glasses yesterday*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Deed zij het raam open?","woorden":["she","open","window","did","the"],"antwoord":"Did she open the window?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *open*. Dan de rest: *the window*."},
+          {"vertaling":"Lunchten onze buren gisteren?","woorden":["neighbours","yesterday","have","lunch","did","our"],"antwoord":"Did our neighbours have lunch yesterday?","waarom":"Eerst *did*. Dan wie of wat: *our neighbours*. Dan het werkwoord: *have*. Dan de rest: *lunch yesterday*."},
+          {"vertaling":"Kocht jij vorige zomer een nieuwe telefoon?","woorden":["buy","you","last","summer","phone","did","a","new"],"antwoord":"Did you buy a new phone last summer?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *buy*. Dan de rest: *a new phone last summer*."},
+          {"vertaling":"Dronken zij sinaasappelsap?","woorden":["orange","juice","they","drink","did"],"antwoord":"Did they drink orange juice?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *drink*. Dan de rest: *orange juice*."},
+          {"vertaling":"Deden de meisjes vanochtend het licht aan?","woorden":["on","morning","this","girls","lights","the","did","turn","the"],"antwoord":"Did the girls turn on the lights this morning?","waarom":"Eerst *did*. Dan wie of wat: *the girls*. Dan het werkwoord: *turn on*. Dan de rest: *the lights this morning*.","ookGoed":["Did the girls turn the lights on this morning?"]},
+          {"vertaling":"Ontbeet het meisje?","woorden":["the","breakfast","girl","did","have"],"antwoord":"Did the girl have breakfast?","waarom":"Eerst *did*. Dan wie of wat: *the girl*. Dan het werkwoord: *have*. Dan de rest: *breakfast*."},
+          {"vertaling":"Maakte Tom vrijdag een schilderij?","woorden":["Tom","a","paint","picture","Friday","on","did"],"antwoord":"Did Tom paint a picture on Friday?","waarom":"Eerst *did*. Dan wie of wat: *Tom*. Dan het werkwoord: *paint*. Dan de rest: *a picture on Friday*."},
+          {"vertaling":"Droeg hij een helm?","woorden":["wear","helmet","he","a","did"],"antwoord":"Did he wear a helmet?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *wear*. Dan de rest: *a helmet*."},
+          {"vertaling":"Plukten mijn ouders in de vakantie appels?","woorden":["apples","pick","the","my","holidays","did","in","parents"],"antwoord":"Did my parents pick apples in the holidays?","waarom":"Eerst *did*. Dan wie of wat: *my parents*. Dan het werkwoord: *pick*. Dan de rest: *apples in the holidays*."},
+          {"vertaling":"Schreef zij gisteren een e-mail?","woorden":["an","email","did","yesterday","write","she"],"antwoord":"Did she write an email yesterday?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *write*. Dan de rest: *an email yesterday*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Lapten de meisjes de ramen?","woorden":["clean","windows","do","the","girls","the","did"],"over":"do","antwoord":"Did the girls clean the windows?","waarom":"Eerst *did*. Dan wie of wat: *the girls*. Dan het werkwoord: *clean*. Dan de rest: *the windows*."},
+          {"vertaling":"Beklommen mijn broers twee jaar geleden een berg?","woorden":["mountain","climb","a","my","climbed","ago","brothers","years","did","two"],"over":"climbed","antwoord":"Did my brothers climb a mountain two years ago?","waarom":"Eerst *did*. Dan wie of wat: *my brothers*. Dan het werkwoord: *climb*. Dan de rest: *a mountain two years ago*."},
+          {"vertaling":"Bakten wij pannenkoeken?","woorden":["pancakes","we","did","make","do"],"over":"do","antwoord":"Did we make pancakes?","waarom":"Eerst *did*. Dan wie of wat: *we*. Dan het werkwoord: *make*. Dan de rest: *pancakes*."},
+          {"vertaling":"Voetbalde mijn vader gisteren?","woorden":["play","did","football","yesterday","my","played","dad"],"over":"played","antwoord":"Did my dad play football yesterday?","waarom":"Eerst *did*. Dan wie of wat: *my dad*. Dan het werkwoord: *play*. Dan de rest: *football yesterday*."},
+          {"vertaling":"Maakte hij vorige week de badkamer schoon?","woorden":["he","last","clean","bathroom","did","the","does","week"],"over":"does","antwoord":"Did he clean the bathroom last week?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *clean*. Dan de rest: *the bathroom last week*."},
+          {"vertaling":"Stond Noor vroeg op?","woorden":["up","Noor","did","early","get","got"],"over":"got","antwoord":"Did Noor get up early?","waarom":"Eerst *did*. Dan wie of wat: *Noor*. Dan het werkwoord: *get up*. Dan de rest: *early*."},
+          {"vertaling":"Leerden zij vanochtend nieuwe woorden?","woorden":["this","morning","they","new","learn","did","words","do"],"over":"do","antwoord":"Did they learn new words this morning?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *learn*. Dan de rest: *new words this morning*."},
+          {"vertaling":"Luisterde het meisje gisteravond naar een podcast?","woorden":["to","podcast","the","night","listen","girl","did","a","last","listened"],"over":"listened","antwoord":"Did the girl listen to a podcast last night?","waarom":"Eerst *did*. Dan wie of wat: *the girl*. Dan het werkwoord: *listen*. Dan de rest: *to a podcast last night*."},
+          {"vertaling":"Schreef zij een verhaal?","woorden":["a","she","did","story","does","write"],"over":"does","antwoord":"Did she write a story?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *write*. Dan de rest: *a story*."},
+          {"vertaling":"Volleybalden de jongens vorige week?","woorden":["boys","week","the","play","did","played","last","volleyball"],"over":"played","antwoord":"Did the boys play volleyball last week?","waarom":"Eerst *did*. Dan wie of wat: *the boys*. Dan het werkwoord: *play*. Dan de rest: *volleyball last week*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Schaakte mijn broer?","woorden":["play","did","brother","my","chess"],"antwoord":"Did my brother play chess?","waarom":"Eerst *did*. Dan wie of wat: *my brother*. Dan het werkwoord: *play*. Dan de rest: *chess*."},
+          {"vertaling":"Maakte jij gisteravond het avondeten klaar?","woorden":["dinner","did","you","night","cook","last"],"antwoord":"Did you cook dinner last night?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *cook*. Dan de rest: *dinner last night*."},
+          {"vertaling":"Bestelde Sam een pizza?","woorden":["pizza","did","Sam","order","a"],"antwoord":"Did Sam order a pizza?","waarom":"Eerst *did*. Dan wie of wat: *Sam*. Dan het werkwoord: *order*. Dan de rest: *a pizza*."},
+          {"vertaling":"Aten de kinderen gisteren groente?","woorden":["eat","yesterday","children","did","the","vegetables"],"antwoord":"Did the children eat vegetables yesterday?","waarom":"Eerst *did*. Dan wie of wat: *the children*. Dan het werkwoord: *eat*. Dan de rest: *vegetables yesterday*."},
+          {"vertaling":"Bakte Emma afgelopen weekend brood?","woorden":["bake","Emma","weekend","last","did","bread"],"antwoord":"Did Emma bake bread last weekend?","waarom":"Eerst *did*. Dan wie of wat: *Emma*. Dan het werkwoord: *bake*. Dan de rest: *bread last weekend*."},
+          {"vertaling":"Waste hij gisteravond zijn haar?","woorden":["hair","night","he","last","his","wash","did"],"antwoord":"Did he wash his hair last night?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *wash*. Dan de rest: *his hair last night*."},
+          {"vertaling":"Reed zij naar haar werk?","woorden":["to","did","drive","she","work"],"antwoord":"Did she drive to work?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *drive*. Dan de rest: *to work*."},
+          {"vertaling":"Maakten Tom en Lisa vorige winter een sneeuwpop?","woorden":["a","Lisa","snowman","winter","build","and","last","Tom","did"],"antwoord":"Did Tom and Lisa build a snowman last winter?","waarom":"Eerst *did*. Dan wie of wat: *Tom and Lisa*. Dan het werkwoord: *build*. Dan de rest: *a snowman last winter*.","ookGoed":["Did Lisa and Tom build a snowman last winter?"]},
+          {"vertaling":"Zong jij vrijdag in een koor?","woorden":["a","did","you","on","sing","Friday","choir","in"],"antwoord":"Did you sing in a choir on Friday?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *sing*. Dan de rest: *in a choir on Friday*."},
+          {"vertaling":"Belde mijn moeder een vriend?","woorden":["phone","a","mum","my","did","friend"],"antwoord":"Did my mum phone a friend?","waarom":"Eerst *did*. Dan wie of wat: *my mum*. Dan het werkwoord: *phone*. Dan de rest: *a friend*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Lapten zij afgelopen zaterdag de ramen?","woorden":["clean","windows","last","they","Saturday","the","did"],"antwoord":"Did they clean the windows last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *clean*. Dan de rest: *the windows last Saturday*."},
+          {"vertaling":"Maakte mijn vader gisteravond het bed op?","woorden":["the","last","did","night","my","dad","make","bed"],"antwoord":"Did my dad make the bed last night?","waarom":"Eerst *did*. Dan wie of wat: *my dad*. Dan het werkwoord: *make*. Dan de rest: *the bed last night*."},
+          {"vertaling":"Pakten mijn vrienden twee dagen geleden hun tas in?","woorden":["bag","their","days","friends","ago","my","pack","two","did"],"antwoord":"Did my friends pack their bag two days ago?","waarom":"Eerst *did*. Dan wie of wat: *my friends*. Dan het werkwoord: *pack*. Dan de rest: *their bag two days ago*."},
+          {"vertaling":"Werkten wij afgelopen weekend op de markt?","woorden":["we","last","did","work","the","market","at","weekend"],"antwoord":"Did we work at the market last weekend?","waarom":"Eerst *did*. Dan wie of wat: *we*. Dan het werkwoord: *work*. Dan de rest: *at the market last weekend*."},
+          {"vertaling":"Maaide hij het gras?","woorden":["cut","the","he","grass","did"],"antwoord":"Did he cut the grass?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *cut*. Dan de rest: *the grass*."},
+          {"vertaling":"Dekte mijn oom gisteravond de tafel?","woorden":["set","uncle","last","did","my","the","night","table"],"antwoord":"Did my uncle set the table last night?","waarom":"Eerst *did*. Dan wie of wat: *my uncle*. Dan het werkwoord: *set*. Dan de rest: *the table last night*."},
+          {"vertaling":"Sliep zij vorige zomer in een tent?","woorden":["sleep","last","she","summer","a","did","in","tent"],"antwoord":"Did she sleep in a tent last summer?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *sleep*. Dan de rest: *in a tent last summer*."},
+          {"vertaling":"Gingen mijn broers naar de markt?","woorden":["to","the","brothers","did","market","go","my"],"antwoord":"Did my brothers go to the market?","waarom":"Eerst *did*. Dan wie of wat: *my brothers*. Dan het werkwoord: *go*. Dan de rest: *to the market*."},
+          {"vertaling":"Deed jij afgelopen weekend aan judo?","woorden":["you","weekend","judo","did","last","do"],"antwoord":"Did you do judo last weekend?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *do*. Dan de rest: *judo last weekend*."},
+          {"vertaling":"Keek Lisa gisteravond tekenfilms?","woorden":["night","did","last","Lisa","cartoons","watch"],"antwoord":"Did Lisa watch cartoons last night?","waarom":"Eerst *did*. Dan wie of wat: *Lisa*. Dan het werkwoord: *watch*. Dan de rest: *cartoons last night*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Gaf jij twee dagen geleden de planten water?","woorden":["two","water","the","you","days","plants","ago","did","do"],"over":"do","antwoord":"Did you water the plants two days ago?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *water*. Dan de rest: *the plants two days ago*."},
+          {"vertaling":"Zetten mijn vrienden de tv uit?","woorden":["the","friends","off","TV","turned","did","turn","my"],"over":"turned","antwoord":"Did my friends turn off the TV?","waarom":"Eerst *did*. Dan wie of wat: *my friends*. Dan het werkwoord: *turn off*. Dan de rest: *the TV*.","ookGoed":["Did my friends turn the TV off?"]},
+          {"vertaling":"Ging Tom vorige week naar de bibliotheek?","woorden":["library","Tom","did","the","week","to","go","last","does"],"over":"does","antwoord":"Did Tom go to the library last week?","waarom":"Eerst *did*. Dan wie of wat: *Tom*. Dan het werkwoord: *go*. Dan de rest: *to the library last week*."},
+          {"vertaling":"Aten wij groente?","woorden":["eat","vegetables","we","did","ate"],"over":"ate","antwoord":"Did we eat vegetables?","waarom":"Eerst *did*. Dan wie of wat: *we*. Dan het werkwoord: *eat*. Dan de rest: *vegetables*."},
+          {"vertaling":"Vergat Amir twee dagen geleden zijn lunch?","woorden":["ago","forget","did","days","Amir","his","does","two","lunch"],"over":"does","antwoord":"Did Amir forget his lunch two days ago?","waarom":"Eerst *did*. Dan wie of wat: *Amir*. Dan het werkwoord: *forget*. Dan de rest: *his lunch two days ago*."},
+          {"vertaling":"Ontbeet hij gisteren?","woorden":["have","breakfast","yesterday","did","he","had"],"over":"had","antwoord":"Did he have breakfast yesterday?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *have*. Dan de rest: *breakfast yesterday*."},
+          {"vertaling":"Hielpen zij in de keuken?","woorden":["the","in","do","did","kitchen","help","they"],"over":"do","antwoord":"Did they help in the kitchen?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *help*. Dan de rest: *in the kitchen*."},
+          {"vertaling":"Dansten de kinderen gisteravond in de keuken?","woorden":["children","night","dance","last","did","in","danced","the","the","kitchen"],"over":"danced","antwoord":"Did the children dance in the kitchen last night?","waarom":"Eerst *did*. Dan wie of wat: *the children*. Dan het werkwoord: *dance*. Dan de rest: *in the kitchen last night*."},
+          {"vertaling":"Droeg zij gisteren een helm?","woorden":["helmet","yesterday","a","did","she","does","wear"],"over":"does","antwoord":"Did she wear a helmet yesterday?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *wear*. Dan de rest: *a helmet yesterday*."},
+          {"vertaling":"Maakten onze buren de keuken schoon?","woorden":["kitchen","neighbours","cleaned","the","clean","our","did"],"over":"cleaned","antwoord":"Did our neighbours clean the kitchen?","waarom":"Eerst *did*. Dan wie of wat: *our neighbours*. Dan het werkwoord: *clean*. Dan de rest: *the kitchen*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Wandelden zij in het park?","woorden":["walk","they","the","in","did","park"],"antwoord":"Did they walk in the park?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *walk*. Dan de rest: *in the park*."},
+          {"vertaling":"Leerde Amir gisteren Engels?","woorden":["Amir","study","yesterday","did","English"],"antwoord":"Did Amir study English yesterday?","waarom":"Eerst *did*. Dan wie of wat: *Amir*. Dan het werkwoord: *study*. Dan de rest: *English yesterday*."},
+          {"vertaling":"Ging mijn tante naar het strand?","woorden":["to","my","beach","go","did","aunt","the"],"antwoord":"Did my aunt go to the beach?","waarom":"Eerst *did*. Dan wie of wat: *my aunt*. Dan het werkwoord: *go*. Dan de rest: *to the beach*."},
+          {"vertaling":"Ging mijn zus vorige zomer vissen?","woorden":["fishing","did","sister","last","my","go","summer"],"antwoord":"Did my sister go fishing last summer?","waarom":"Eerst *did*. Dan wie of wat: *my sister*. Dan het werkwoord: *go*. Dan de rest: *fishing last summer*."},
+          {"vertaling":"Bakte hij koekjes?","woorden":["biscuits","did","he","bake"],"antwoord":"Did he bake biscuits?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *bake*. Dan de rest: *biscuits*."},
+          {"vertaling":"Zong de jongen gisteravond een liedje?","woorden":["sing","night","last","the","boy","a","did","song"],"antwoord":"Did the boy sing a song last night?","waarom":"Eerst *did*. Dan wie of wat: *the boy*. Dan het werkwoord: *sing*. Dan de rest: *a song last night*."},
+          {"vertaling":"Zette zij vanochtend thee?","woorden":["tea","make","this","did","she","morning"],"antwoord":"Did she make tea this morning?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *make*. Dan de rest: *tea this morning*."},
+          {"vertaling":"Stuurden onze buren een ansichtkaart?","woorden":["postcard","send","did","our","neighbours","a"],"antwoord":"Did our neighbours send a postcard?","waarom":"Eerst *did*. Dan wie of wat: *our neighbours*. Dan het werkwoord: *send*. Dan de rest: *a postcard*."},
+          {"vertaling":"Schreef jij vorige week een brief?","woorden":["write","a","you","letter","did","week","last"],"antwoord":"Did you write a letter last week?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *write*. Dan de rest: *a letter last week*."},
+          {"vertaling":"Maakten zij vorige week hun fiets schoon?","woorden":["bike","their","week","they","last","did","clean"],"antwoord":"Did they clean their bike last week?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *clean*. Dan de rest: *their bike last week*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Zwommen de meisjes in de zee?","woorden":["girls","the","sea","in","the","swim","did"],"antwoord":"Did the girls swim in the sea?","waarom":"Eerst *did*. Dan wie of wat: *the girls*. Dan het werkwoord: *swim*. Dan de rest: *in the sea*."},
+          {"vertaling":"Picknickte het meisje in de vakantie?","woorden":["in","the","picnic","girl","have","did","a","holidays","the"],"antwoord":"Did the girl have a picnic in the holidays?","waarom":"Eerst *did*. Dan wie of wat: *the girl*. Dan het werkwoord: *have*. Dan de rest: *a picnic in the holidays*."},
+          {"vertaling":"Beklom Tom vorige zomer een berg?","woorden":["summer","mountain","a","last","did","Tom","climb"],"antwoord":"Did Tom climb a mountain last summer?","waarom":"Eerst *did*. Dan wie of wat: *Tom*. Dan het werkwoord: *climb*. Dan de rest: *a mountain last summer*."},
+          {"vertaling":"At hij vrijdag sushi?","woorden":["he","sushi","did","on","Friday","eat"],"antwoord":"Did he eat sushi on Friday?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *eat*. Dan de rest: *sushi on Friday*."},
+          {"vertaling":"Aten mijn ouders een appel?","woorden":["apple","an","parents","eat","did","my"],"antwoord":"Did my parents eat an apple?","waarom":"Eerst *did*. Dan wie of wat: *my parents*. Dan het werkwoord: *eat*. Dan de rest: *an apple*."},
+          {"vertaling":"Luisterde zij gisteravond naar muziek?","woorden":["she","last","to","night","listen","did","music"],"antwoord":"Did she listen to music last night?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *listen*. Dan de rest: *to music last night*."},
+          {"vertaling":"Reisde mijn broer vorige zomer met de trein?","woorden":["summer","did","travel","last","by","train","brother","my"],"antwoord":"Did my brother travel by train last summer?","waarom":"Eerst *did*. Dan wie of wat: *my brother*. Dan het werkwoord: *travel*. Dan de rest: *by train last summer*."},
+          {"vertaling":"Luisterde jij naar een podcast?","woorden":["podcast","a","you","to","did","listen"],"antwoord":"Did you listen to a podcast?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *listen*. Dan de rest: *to a podcast*."},
+          {"vertaling":"Droeg Sam twee dagen geleden een uniform?","woorden":["uniform","wear","a","Sam","ago","did","days","two"],"antwoord":"Did Sam wear a uniform two days ago?","waarom":"Eerst *did*. Dan wie of wat: *Sam*. Dan het werkwoord: *wear*. Dan de rest: *a uniform two days ago*."},
+          {"vertaling":"Gingen de kinderen vroeg naar huis?","woorden":["the","go","early","did","children","home"],"antwoord":"Did the children go home early?","waarom":"Eerst *did*. Dan wie of wat: *the children*. Dan het werkwoord: *go*. Dan de rest: *home early*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Poetste jij vanochtend je tanden?","woorden":["this","do","did","your","you","teeth","brush","morning"],"over":"do","antwoord":"Did you brush your teeth this morning?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *brush*. Dan de rest: *your teeth this morning*."},
+          {"vertaling":"Werkte mijn moeder afgelopen zaterdag in een winkel?","woorden":["a","last","worked","my","in","mum","shop","did","work","Saturday"],"over":"worked","antwoord":"Did my mum work in a shop last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *my mum*. Dan het werkwoord: *work*. Dan de rest: *in a shop last Saturday*."},
+          {"vertaling":"Belde Sam vorige week zijn oma?","woorden":["grandma","phone","Sam","last","does","his","week","did"],"over":"does","antwoord":"Did Sam phone his grandma last week?","waarom":"Eerst *did*. Dan wie of wat: *Sam*. Dan het werkwoord: *phone*. Dan de rest: *his grandma last week*."},
+          {"vertaling":"Maaiden wij vrijdag het gras?","woorden":["Friday","on","did","do","grass","cut","we","the"],"over":"do","antwoord":"Did we cut the grass on Friday?","waarom":"Eerst *did*. Dan wie of wat: *we*. Dan het werkwoord: *cut*. Dan de rest: *the grass on Friday*."},
+          {"vertaling":"Zong hij in een koor?","woorden":["does","in","a","choir","he","did","sing"],"over":"does","antwoord":"Did he sing in a choir?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *sing*. Dan de rest: *in a choir*."},
+          {"vertaling":"Schreven mijn ouders afgelopen zaterdag een brief?","woorden":["wrote","Saturday","did","letter","write","last","my","a","parents"],"over":"wrote","antwoord":"Did my parents write a letter last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *my parents*. Dan het werkwoord: *write*. Dan de rest: *a letter last Saturday*."},
+          {"vertaling":"Deden zij gisteravond het raam open?","woorden":["night","open","do","last","the","window","they","did"],"over":"do","antwoord":"Did they open the window last night?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *open*. Dan de rest: *the window last night*."},
+          {"vertaling":"Praatte mijn broer met zijn vrienden?","woorden":["brother","did","my","to","talk","friends","talked","his"],"over":"talked","antwoord":"Did my brother talk to his friends?","waarom":"Eerst *did*. Dan wie of wat: *my brother*. Dan het werkwoord: *talk*. Dan de rest: *to his friends*."},
+          {"vertaling":"Liet zij twee dagen geleden de hond uit?","woorden":["ago","the","does","walk","did","she","two","dog","days"],"over":"does","antwoord":"Did she walk the dog two days ago?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *walk*. Dan de rest: *the dog two days ago*."},
+          {"vertaling":"Hielp jij afgelopen weekend de buren?","woorden":["weekend","you","help","did","helped","neighbours","last","the"],"over":"helped","antwoord":"Did you help the neighbours last weekend?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *help*. Dan de rest: *the neighbours last weekend*."}] },
+        { "soort": "ordenen", "opdracht": "Maak een vraag over vroeger. Begin met *did*.", "vragen": [
+          {"vertaling":"Sprak Emma gisteren Engels?","woorden":["speak","Emma","yesterday","did","English"],"antwoord":"Did Emma speak English yesterday?","waarom":"Eerst *did*. Dan wie of wat: *Emma*. Dan het werkwoord: *speak*. Dan de rest: *English yesterday*."},
+          {"vertaling":"Ging hij vroeg naar bed?","woorden":["to","he","bed","early","go","did"],"antwoord":"Did he go to bed early?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *go*. Dan de rest: *to bed early*."},
+          {"vertaling":"Droeg zij vanochtend een bril?","woorden":["this","glasses","she","did","morning","wear"],"antwoord":"Did she wear glasses this morning?","waarom":"Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *wear*. Dan de rest: *glasses this morning*."},
+          {"vertaling":"Deden Tom en Lisa afgelopen zaterdag yoga?","woorden":["yoga","did","Tom","do","Lisa","last","Saturday","and"],"antwoord":"Did Tom and Lisa do yoga last Saturday?","waarom":"Eerst *did*. Dan wie of wat: *Tom and Lisa*. Dan het werkwoord: *do*. Dan de rest: *yoga last Saturday*.","ookGoed":["Did Lisa and Tom do yoga last Saturday?"]},
+          {"vertaling":"Gaf jij een feest?","woorden":["a","have","party","did","you"],"antwoord":"Did you have a party?","waarom":"Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *have*. Dan de rest: *a party*."},
+          {"vertaling":"Gingen zij vorig jaar schaatsen?","woorden":["year","they","did","last","go","skating"],"antwoord":"Did they go skating last year?","waarom":"Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *go*. Dan de rest: *skating last year*."},
+          {"vertaling":"Wasten mijn vrienden af?","woorden":["washing-up","friends","my","do","the","did"],"antwoord":"Did my friends do the washing-up?","waarom":"Eerst *did*. Dan wie of wat: *my friends*. Dan het werkwoord: *do*. Dan de rest: *the washing-up*."},
+          {"vertaling":"Lazen de jongens gisteravond de krant?","woorden":["the","read","did","the","newspaper","night","boys","last"],"antwoord":"Did the boys read the newspaper last night?","waarom":"Eerst *did*. Dan wie of wat: *the boys*. Dan het werkwoord: *read*. Dan de rest: *the newspaper last night*."},
+          {"vertaling":"Drumde hij?","woorden":["play","did","he","the","drums"],"antwoord":"Did he play the drums?","waarom":"Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *play*. Dan de rest: *the drums*."},
+          {"vertaling":"Ruimde mijn oom vrijdag zijn kamer op?","woorden":["tidy","room","uncle","did","his","my","Friday","on"],"antwoord":"Did my uncle tidy his room on Friday?","waarom":"Eerst *did*. Dan wie of wat: *my uncle*. Dan het werkwoord: *tidy*. Dan de rest: *his room on Friday*."}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ het goede woord", "vertalingVooraf": true, "fout": {"do":"*do* gaat over nu. Hier gaat het over vroeger.","does":"*does* gaat over nu. Hier gaat het over vroeger.","don't":"*don't* gaat over nu. Hier gaat het over vroeger.","doesn't":"*doesn't* gaat over nu. Hier gaat het over vroeger.","not":"*not* alleen is niet genoeg. Kijk in de uitleg.","anders":"Typ *did* of *didn't*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ you have breakfast this morning?","antwoord":"did","vertaling":"Heb jij vanochtend ontbeten?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"He was ill. He ___ go to school.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij was ziek. Hij ging niet naar school.","waarom":55,"fout":{"did":56}},
+          {"zin":"The shop was closed. We ___ buy bread.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"De winkel was dicht. Wij kochten geen brood.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ Tim find his phone?","antwoord":"did","vertaling":"Vond Tim zijn telefoon?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"What ___ you do yesterday?","antwoord":"did","vertaling":"Wat deed jij gisteren?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"I ___ hear the phone.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik hoorde de telefoon niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"Did you see Noor? Yes, I ___.","antwoord":"did","vertaling":"Zag jij Noor? Ja.","waarom":58,"fout":{"didn't":54}},
+          {"zin":"Where ___ they go last summer?","antwoord":"did","vertaling":"Waar gingen zij vorige zomer heen?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"Did he pay? No, he ___.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Betaalde hij? Nee.","waarom":"Het antwoord is nee. Dan gebruik je *didn't*.","fout":{"did":56}},
+          {"zin":"The film was boring. I ___ like it.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"De film was saai. Ik vond hem niet leuk.","waarom":55,"fout":{"did":56}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"do","zin":"___ you hear the news yesterday?","antwoord":"did","vertaling":"Heb jij gisteren het nieuws gehoord?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"We ___ win the match last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij wonnen vorige week de wedstrijd niet.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"When ___ he leave?","antwoord":"did","vertaling":"Wanneer vertrok hij?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"You ___ build a snowman last winter.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij maakte vorige winter geen sneeuwpop.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ Lisa visit London in the holidays?","antwoord":"did","vertaling":"Bezocht Lisa in de vakantie Londen?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"doesn't","zin":"He ___ learn new words.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij leerde geen nieuwe woorden.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"do","zin":"___ my brothers pick apples in the holidays?","antwoord":"did","vertaling":"Plukten mijn broers in de vakantie appels?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"They ___ sing a song last night.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij zongen gisteravond geen liedje.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ my mum speak English?","antwoord":"did","vertaling":"Sprak mijn moeder Engels?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"doesn't","zin":"She ___ travel to France in the holidays.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij reisde in de vakantie niet naar Frankrijk.","waarom":55,"fout":{"did":56}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"Why ___ you laugh?","antwoord":"did","vertaling":"Waarom lachte jij?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"She was tired. She ___ come.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij was moe. Zij kwam niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ you close the door?","antwoord":"did","vertaling":"Heb jij de deur dichtgedaan?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"Did Adam help you? Yes, he ___.","antwoord":"did","vertaling":"Heeft Adam jou geholpen? Ja.","waarom":58,"fout":{"didn't":54}},
+          {"zin":"They ___ take photos yesterday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij maakten gisteren geen foto's.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my aunt read a book two days ago?","antwoord":"did","vertaling":"Las mijn tante twee dagen geleden een boek?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ the boys play tennis last Saturday?","antwoord":"did","vertaling":"Tennisten de jongens afgelopen zaterdag?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"I ___ forget my lunch.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik vergat mijn lunch niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"She ___ bake bread last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij bakte vorige week geen brood.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my parents get up at seven?","antwoord":"did","vertaling":"Stonden mijn ouders om zeven uur op?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ my sister listen to music this morning?","antwoord":"did","vertaling":"Luisterde mijn zus vanochtend naar muziek?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"You ___ clean your shoes on Friday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij poetste vrijdag je schoenen niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"We ___ play the guitar.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij speelden geen gitaar.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ Emma have a shower last night?","antwoord":"did","vertaling":"Douchte Emma gisteravond?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"He ___ eat an apple yesterday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij at gisteren geen appel.","waarom":55,"fout":{"did":56}},
+          {"zin":"They ___ cook dinner two days ago.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij maakten twee dagen geleden het avondeten niet klaar.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my friends practise their English?","antwoord":"did","vertaling":"Oefenden mijn vrienden hun Engels?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ Tom and Lisa eat sushi last Saturday?","antwoord":"did","vertaling":"Aten Tom en Lisa afgelopen zaterdag sushi?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"I ___ tell a story.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik vertelde geen verhaal.","waarom":55,"fout":{"did":56}},
+          {"zin":"She ___ climb a mountain in the holidays.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij beklom in de vakantie geen berg.","waarom":55,"fout":{"did":56}}] },
+        { "soort": "zin-typen", "opdracht": "Kijk bij elke vraag wat je moet doen. Typ de hele zin.", "vragen": [
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"She made this.","vertaling":"Heeft zij dit gemaakt?","antwoord":"Did she make this?","waarom":59},
+          {"opdracht":"Zeg dat het niet zo was. Gebruik *didn't*.","van":"I had breakfast.","vertaling":"Ik heb niet ontbeten.","antwoord":"I didn't have breakfast.","waarom":60},
+          {"opdracht":"Zeg dat het niet zo was. Gebruik *didn't*.","van":"We watched TV.","vertaling":"Wij keken geen tv.","antwoord":"We didn't watch TV.","waarom":60},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"You ate an apple yesterday.","vertaling":"At jij gisteren een appel?","antwoord":"Did you eat an apple yesterday?","waarom":59},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"Tom went to the beach in the holidays.","vertaling":"Ging Tom in de vakantie naar het strand?","antwoord":"Did Tom go to the beach in the holidays?","waarom":59},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"They went camping.","vertaling":"Gingen zij kamperen?","antwoord":"Did they go camping?","waarom":59},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"My brother fed the rabbits last night.","vertaling":"Voerde mijn broer gisteravond de konijnen?","antwoord":"Did my brother feed the rabbits last night?","waarom":59},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"He wrote an email yesterday.","vertaling":"Schreef hij gisteren een e-mail?","antwoord":"Did he write an email yesterday?","waarom":59},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"Our neighbours swam in the sea.","vertaling":"Zwommen onze buren in de zee?","antwoord":"Did our neighbours swim in the sea?","waarom":59},
+          {"opdracht":"Maak er een vraag van. Begin met *did*.","van":"She cycled to work this morning.","vertaling":"Fietste zij vanochtend naar haar werk?","antwoord":"Did she cycle to work this morning?","waarom":59}] },
+        { "soort": "zin-typen", "opdracht": "Het gaat over vroeger. Maak een zin met *didn't* of een vraag met *did*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"they / not / make / the bed / yesterday","antwoord":"They didn't make the bed yesterday.","ookGoed":["They did not make the bed yesterday.","Yesterday they didn't make the bed."],"vertaling":"Zij maakten gisteren het bed niet op.","waarom":55},
+          {"van":"our neighbours / write / a story / on Friday / ?","antwoord":"Did our neighbours write a story on Friday?","vertaling":"Schreven onze buren vrijdag een verhaal?","waarom":53},
+          {"van":"Amir / clean / his shoes / last Saturday / ?","antwoord":"Did Amir clean his shoes last Saturday?","vertaling":"Poetste Amir afgelopen zaterdag zijn schoenen?","waarom":53},
+          {"van":"she / not / take / the train / yesterday","antwoord":"She didn't take the train yesterday.","ookGoed":["She did not take the train yesterday.","Yesterday she didn't take the train."],"vertaling":"Zij nam gisteren de trein niet.","waarom":55},
+          {"van":"he / speak / English / ?","antwoord":"Did he speak English?","vertaling":"Sprak hij Engels?","waarom":53},
+          {"van":"my friends / not / stay / in a hotel / in the holidays","antwoord":"My friends didn't stay in a hotel in the holidays.","ookGoed":["My friends did not stay in a hotel in the holidays.","In the holidays my friends didn't stay in a hotel."],"vertaling":"Mijn vrienden zaten in de vakantie niet in een hotel.","waarom":55},
+          {"van":"Sam / not / eat / an apple","antwoord":"Sam didn't eat an apple.","ookGoed":["Sam did not eat an apple."],"vertaling":"Sam at geen appel.","waarom":55},
+          {"van":"you / watch / a film / last week / ?","antwoord":"Did you watch a film last week?","vertaling":"Keek jij vorige week een film?","waarom":53},
+          {"van":"they / not / help / the neighbours / last week","antwoord":"They didn't help the neighbours last week.","ookGoed":["They did not help the neighbours last week.","Last week they didn't help the neighbours."],"vertaling":"Zij hielpen vorige week de buren niet.","waarom":55},
+          {"van":"my brother / go / skating / ?","antwoord":"Did my brother go skating?","vertaling":"Ging mijn broer schaatsen?","waarom":53}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vertalingVooraf": true, "vragen": [
+          {"van":"They don't speak English yesterday.","antwoord":"They didn't speak English yesterday.","ookGoed":["They did not speak English yesterday.","Yesterday they didn't speak English."],"vertaling":"Zij spraken gisteren geen Engels.","waarom":55},
+          {"van":"Do the boys play basketball on Friday?","antwoord":"Did the boys play basketball on Friday?","vertaling":"Basketbalden de jongens vrijdag?","waarom":53},
+          {"van":"Does the boy write a letter last Saturday?","antwoord":"Did the boy write a letter last Saturday?","vertaling":"Schreef de jongen afgelopen zaterdag een brief?","waarom":53},
+          {"van":"I don't write a story last week.","antwoord":"I didn't write a story last week.","ookGoed":["I did not write a story last week.","Last week I didn't write a story."],"vertaling":"Ik schreef vorige week geen verhaal.","waarom":55},
+          {"van":"Does my uncle swim in the lake?","antwoord":"Did my uncle swim in the lake?","vertaling":"Zwom mijn oom in het meer?","waarom":53},
+          {"van":"We don't help our mum two days ago.","antwoord":"We didn't help our mum two days ago.","ookGoed":["We did not help our mum two days ago."],"vertaling":"Wij hielpen twee dagen geleden onze moeder niet.","waarom":55},
+          {"van":"Does Noor practise her English this morning?","antwoord":"Did Noor practise her English this morning?","vertaling":"Oefende Noor vanochtend haar Engels?","waarom":53},
+          {"van":"She doesn't close the door.","antwoord":"She didn't close the door.","ookGoed":["She did not close the door."],"vertaling":"Zij deed de deur niet dicht.","waarom":55},
+          {"van":"Does the girl phone her grandma last week?","antwoord":"Did the girl phone her grandma last week?","vertaling":"Belde het meisje vorige week haar oma?","waarom":53},
+          {"van":"He doesn't listen to music yesterday.","antwoord":"He didn't listen to music yesterday.","ookGoed":["He did not listen to music yesterday.","Yesterday he didn't listen to music."],"vertaling":"Hij luisterde gisteren niet naar muziek.","waarom":55}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ the children watch TV yesterday?","antwoord":"did","vertaling":"Keken de kinderen gisteren tv?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ our neighbours make tea?","antwoord":"did","vertaling":"Zetten onze buren thee?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"You ___ phone a friend last night.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij belde gisteravond geen vriend.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my brother have breakfast yesterday?","antwoord":"did","vertaling":"Ontbeet mijn broer gisteren?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ Sam do judo on Friday?","antwoord":"did","vertaling":"Deed Sam vrijdag aan judo?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"We ___ watch a film.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij keken geen film.","waarom":55,"fout":{"did":56}},
+          {"zin":"He ___ help the neighbours last weekend.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij hielp afgelopen weekend de buren niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my dad walk the dog?","antwoord":"did","vertaling":"Liet mijn vader de hond uit?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ my mum cut the grass last week?","antwoord":"did","vertaling":"Maaide mijn moeder vorige week het gras?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"They ___ write a story last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij schreven vorige week geen verhaal.","waarom":55,"fout":{"did":56}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"do","zin":"___ my parents go skiing two years ago?","antwoord":"did","vertaling":"Gingen mijn ouders twee jaar geleden skiën?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"We ___ do the washing-up.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij wasten niet af.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ my aunt help in the kitchen last night?","antwoord":"did","vertaling":"Hielp mijn tante gisteravond in de keuken?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"I ___ play chess last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik schaakte vorige week niet.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ Noor wait for a friend?","antwoord":"did","vertaling":"Wachtte Noor op een vriend?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"do","zin":"___ the children talk to the teacher last night?","antwoord":"did","vertaling":"Praatten de kinderen gisteravond met de docent?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"doesn't","zin":"He ___ play volleyball.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij volleybalde niet.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ Emma eat vegetables yesterday?","antwoord":"did","vertaling":"At Emma gisteren groente?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"They ___ watch a film on Friday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij keken vrijdag geen film.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"do","zin":"___ the girls eat pizza?","antwoord":"did","vertaling":"Aten de meisjes pizza?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"I ___ wear glasses.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik droeg geen bril.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ the boy phone his grandma last weekend?","antwoord":"did","vertaling":"Belde de jongen afgelopen weekend zijn oma?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"She ___ practise the piano last night.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij oefende gisteravond niet op de piano.","waarom":55,"fout":{"did":56}},
+          {"zin":"Tom ___ go to the zoo last summer.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Tom ging vorige zomer niet naar de dierentuin.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ you watch cartoons?","antwoord":"did","vertaling":"Keek jij tekenfilms?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ we do the shopping on Friday?","antwoord":"did","vertaling":"Deden wij vrijdag boodschappen?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"The girl ___ play cards.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Het meisje kaartte niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"They ___ drink orange juice last night.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij dronken gisteravond geen sinaasappelsap.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ he send a message last night?","antwoord":"did","vertaling":"Stuurde hij gisteravond een bericht?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ Noor travel by train?","antwoord":"did","vertaling":"Reisde Noor met de trein?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"I ___ ask a question last night.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik stelde gisteravond geen vraag.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my uncle sit in the garden this morning?","antwoord":"did","vertaling":"Zat mijn oom vanochtend in de tuin?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ my brothers have a party last summer?","antwoord":"did","vertaling":"Gaven mijn broers vorige zomer een feest?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"She ___ work in the garden.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij werkte niet in de tuin.","waarom":55,"fout":{"did":56}},
+          {"zin":"You ___ pack your bag yesterday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij pakte gisteren je tas niet in.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ Amir watch the news?","antwoord":"did","vertaling":"Keek Amir naar het nieuws?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ Lisa read the newspaper yesterday?","antwoord":"did","vertaling":"Las Lisa gisteren de krant?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"They ___ cycle to school.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij fietsten niet naar school.","waarom":55,"fout":{"did":56}},
+          {"zin":"I ___ travel to France in the holidays.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik reisde in de vakantie niet naar Frankrijk.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my aunt go to the library last week?","antwoord":"did","vertaling":"Ging mijn tante vorige week naar de bibliotheek?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"doesn't","zin":"She ___ take photos last night.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij maakte gisteravond geen foto's.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ my brother go to the library last week?","antwoord":"did","vertaling":"Ging mijn broer vorige week naar de bibliotheek?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"We ___ stay in a hotel.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij zaten niet in een hotel.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ my dad run in the park on Friday?","antwoord":"did","vertaling":"Rende mijn vader vrijdag in het park?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"I ___ eat sushi last weekend.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik at afgelopen weekend geen sushi.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ my grandma walk to school?","antwoord":"did","vertaling":"Liep mijn oma naar school?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"You ___ ride a horse last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij reed vorige week niet op een paard.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"do","zin":"___ the boys study for a test yesterday?","antwoord":"did","vertaling":"Leerden de jongens gisteren voor een toets?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"doesn't","zin":"He ___ do yoga.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij deed geen yoga.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ the girl phone a friend this morning?","antwoord":"did","vertaling":"Belde het meisje vanochtend een vriend?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ the boys make breakfast?","antwoord":"did","vertaling":"Maakten de jongens het ontbijt klaar?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"She ___ swim in the sea in the holidays.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij zwom in de vakantie niet in de zee.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my parents go to bed late yesterday?","antwoord":"did","vertaling":"Gingen mijn ouders gisteren laat naar bed?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ my sister speak English two days ago?","antwoord":"did","vertaling":"Sprak mijn zus twee dagen geleden Engels?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"You ___ write an email.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij schreef geen e-mail.","waarom":55,"fout":{"did":56}},
+          {"zin":"Emma ___ wear a uniform this morning.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Emma droeg vanochtend geen uniform.","waarom":55,"fout":{"did":56}},
+          {"zin":"My friends ___ water the plants yesterday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Mijn vrienden gaven gisteren de planten geen water.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ they sweep the floor yesterday?","antwoord":"did","vertaling":"Veegden zij gisteren de vloer?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"Tom and Lisa ___ run in the park.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Tom en Lisa renden niet in het park.","waarom":55,"fout":{"did":56}},
+          {"zin":"The children ___ make soup last Saturday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"De kinderen maakten afgelopen zaterdag geen soep.","waarom":55,"fout":{"did":56}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ she play volleyball?","antwoord":"did","vertaling":"Volleybalde zij?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ you fly to Spain in the holidays?","antwoord":"did","vertaling":"Vloog jij in de vakantie naar Spanje?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"Our neighbours ___ take photos of birds last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Onze buren maakten vorige week geen foto's van vogels.","waarom":55,"fout":{"did":56}},
+          {"zin":"My brother ___ clean the windows.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Mijn broer lapte de ramen niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"He ___ cycle to work this morning.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij fietste vanochtend niet naar zijn werk.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my dad help in the kitchen?","antwoord":"did","vertaling":"Hielp mijn vader in de keuken?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"They ___ go to the market on Friday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij gingen vrijdag niet naar de markt.","waarom":55,"fout":{"did":56}},
+          {"zin":"I ___ sit by the window.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik zat niet bij het raam.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my mum drive to work two days ago?","antwoord":"did","vertaling":"Reed mijn moeder twee dagen geleden naar haar werk?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ the boy go skating last year?","antwoord":"did","vertaling":"Ging de jongen vorig jaar schaatsen?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "zin-typen", "opdracht": "Maak er een vraag van. Begin met *did*. Typ de hele zin.", "vragen": [
+          {"van":"Amir swam in the lake.","vertaling":"Zwom Amir in het meer?","antwoord":"Did Amir swim in the lake?","waarom":59},
+          {"van":"We watched cartoons yesterday.","vertaling":"Keken wij gisteren tekenfilms?","antwoord":"Did we watch cartoons yesterday?","waarom":59},
+          {"van":"My friends flew to Spain last summer.","vertaling":"Vlogen mijn vrienden vorige zomer naar Spanje?","antwoord":"Did my friends fly to Spain last summer?","waarom":59},
+          {"van":"You sent a postcard.","vertaling":"Stuurde jij een ansichtkaart?","antwoord":"Did you send a postcard?","waarom":59},
+          {"van":"Sam drew cartoons this morning.","vertaling":"Tekende Sam vanochtend strips?","antwoord":"Did Sam draw cartoons this morning?","waarom":59},
+          {"van":"They took the bus last night.","vertaling":"Namen zij gisteravond de bus?","antwoord":"Did they take the bus last night?","waarom":59},
+          {"van":"My aunt played tennis.","vertaling":"Tenniste mijn tante?","antwoord":"Did my aunt play tennis?","waarom":59},
+          {"van":"He waited for the bus yesterday.","vertaling":"Wachtte hij gisteren op de bus?","antwoord":"Did he wait for the bus yesterday?","waarom":59},
+          {"van":"Lisa sang a song last night.","vertaling":"Zong Lisa gisteravond een liedje?","antwoord":"Did Lisa sing a song last night?","waarom":59},
+          {"van":"She bought a new phone.","vertaling":"Kocht zij een nieuwe telefoon?","antwoord":"Did she buy a new phone?","waarom":59}] },
+        { "soort": "zin-typen", "opdracht": "Het gaat over vroeger. Maak een zin met *didn't* of een vraag met *did*. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"we / not / pack / our bag / this morning","antwoord":"We didn't pack our bag this morning.","ookGoed":["We did not pack our bag this morning.","This morning we didn't pack our bag."],"vertaling":"Wij pakten vanochtend onze tas niet in.","waarom":55},
+          {"van":"my mum / work / on a farm / last year / ?","antwoord":"Did my mum work on a farm last year?","vertaling":"Werkte mijn moeder vorig jaar op een boerderij?","waarom":53},
+          {"van":"she / not / visit / her grandparents","antwoord":"She didn't visit her grandparents.","ookGoed":["She did not visit her grandparents."],"vertaling":"Zij ging niet bij haar opa en oma langs.","waarom":55},
+          {"van":"the children / do / the washing-up / yesterday / ?","antwoord":"Did the children do the washing-up yesterday?","vertaling":"Wasten de kinderen gisteren af?","waarom":53},
+          {"van":"he / not / have / a picnic / in the holidays","antwoord":"He didn't have a picnic in the holidays.","ookGoed":["He did not have a picnic in the holidays.","In the holidays he didn't have a picnic."],"vertaling":"Hij picknickte in de vakantie niet.","waarom":55},
+          {"van":"the boys / read / a book / ?","antwoord":"Did the boys read a book?","vertaling":"Lazen de jongens een boek?","waarom":53},
+          {"van":"my aunt / wash / her hands / last night / ?","antwoord":"Did my aunt wash her hands last night?","vertaling":"Waste mijn tante gisteravond haar handen?","waarom":53},
+          {"van":"you / not / go / fishing","antwoord":"You didn't go fishing.","ookGoed":["You did not go fishing."],"vertaling":"Jij ging niet vissen.","waarom":55},
+          {"van":"Emma / forget / her lunch / two days ago / ?","antwoord":"Did Emma forget her lunch two days ago?","vertaling":"Vergat Emma twee dagen geleden haar lunch?","waarom":53},
+          {"van":"they / not / take / the bus / this morning","antwoord":"They didn't take the bus this morning.","ookGoed":["They did not take the bus this morning.","This morning they didn't take the bus."],"vertaling":"Zij namen vanochtend de bus niet.","waarom":55}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vertalingVooraf": true, "vragen": [
+          {"van":"Does Lisa sit in the garden?","antwoord":"Did Lisa sit in the garden?","vertaling":"Zat Lisa in de tuin?","waarom":53},
+          {"van":"My aunt doesn't ride a horse last weekend.","antwoord":"My aunt didn't ride a horse last weekend.","ookGoed":["My aunt did not ride a horse last weekend.","Last weekend my aunt didn't ride a horse."],"vertaling":"Mijn tante reed afgelopen weekend niet op een paard.","waarom":55},
+          {"van":"Do you clean the kitchen last Saturday?","antwoord":"Did you clean the kitchen last Saturday?","vertaling":"Maakte jij afgelopen zaterdag de keuken schoon?","waarom":53},
+          {"van":"Amir doesn't sing in a choir.","antwoord":"Amir didn't sing in a choir.","ookGoed":["Amir did not sing in a choir."],"vertaling":"Amir zong niet in een koor.","waarom":55},
+          {"van":"My brother doesn't wear a uniform two days ago.","antwoord":"My brother didn't wear a uniform two days ago.","ookGoed":["My brother did not wear a uniform two days ago."],"vertaling":"Mijn broer droeg twee dagen geleden geen uniform.","waarom":55},
+          {"van":"My mum doesn't go to the market last Saturday.","antwoord":"My mum didn't go to the market last Saturday.","ookGoed":["My mum did not go to the market last Saturday.","Last Saturday my mum didn't go to the market."],"vertaling":"Mijn moeder ging afgelopen zaterdag niet naar de markt.","waarom":55},
+          {"van":"Does she read a book yesterday?","antwoord":"Did she read a book yesterday?","vertaling":"Las zij gisteren een boek?","waarom":53},
+          {"van":"My friends don't phone a friend.","antwoord":"My friends didn't phone a friend.","ookGoed":["My friends did not phone a friend."],"vertaling":"Mijn vrienden belden geen vriend.","waarom":55},
+          {"van":"Does he play the drums two days ago?","antwoord":"Did he play the drums two days ago?","vertaling":"Drumde hij twee dagen geleden?","waarom":53},
+          {"van":"My sister doesn't watch TV two days ago.","antwoord":"My sister didn't watch TV two days ago.","ookGoed":["My sister did not watch TV two days ago."],"vertaling":"Mijn zus keek twee dagen geleden geen tv.","waarom":55}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ you make the bed?","antwoord":"did","vertaling":"Maakte jij het bed op?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"The girl ___ go to bed early.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Het meisje ging niet vroeg naar bed.","waarom":55,"fout":{"did":56}},
+          {"zin":"They ___ clean the kitchen on Friday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij maakten vrijdag de keuken niet schoon.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ he sleep in a tent last summer?","antwoord":"did","vertaling":"Sliep hij vorige zomer in een tent?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ Noor have lunch?","antwoord":"did","vertaling":"Lunchte Noor?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"I ___ stay in a hotel last year.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik zat vorig jaar niet in een hotel.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my uncle get up early this morning?","antwoord":"did","vertaling":"Stond mijn oom vanochtend vroeg op?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ my brothers feed the cat last night?","antwoord":"did","vertaling":"Voerden mijn broers gisteravond de kat?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"She ___ set the table.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij dekte de tafel niet.","waarom":55,"fout":{"did":56}},
+          {"zin":"You ___ wait for the bus this morning.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij wachtte vanochtend niet op de bus.","waarom":55,"fout":{"did":56}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vertalingVooraf": true, "vragen": [
+          {"foutWoord":"don't","zin":"They ___ do the shopping last Saturday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij deden afgelopen zaterdag geen boodschappen.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"do","zin":"___ our neighbours work at the market?","antwoord":"did","vertaling":"Werkten onze buren op de markt?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"doesn't","zin":"She ___ visit a museum last summer.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij bezocht vorige zomer geen museum.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ the boy paint a picture on Friday?","antwoord":"did","vertaling":"Maakte de jongen vrijdag een schilderij?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"We ___ phone our grandma.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij belden onze oma niet.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ my uncle make breakfast this morning?","antwoord":"did","vertaling":"Maakte mijn oom vanochtend het ontbijt klaar?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"I ___ drive to work this morning.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik reed vanochtend niet naar mijn werk.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ Amir listen to music?","antwoord":"did","vertaling":"Luisterde Amir naar muziek?","waarom":53,"fout":{"didn't":54}},
+          {"foutWoord":"don't","zin":"You ___ play the guitar two days ago.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Jij speelde twee dagen geleden geen gitaar.","waarom":55,"fout":{"did":56}},
+          {"foutWoord":"does","zin":"___ Tom wash his hands this morning?","antwoord":"did","vertaling":"Waste Tom vanochtend zijn handen?","waarom":53,"fout":{"didn't":54}}] },
+        { "soort": "typen", "opdracht": "Kijk naar de Nederlandse zin. Typ *did* of *didn't*.", "vragen": [
+          {"zin":"___ Amir drink a cup of tea?","antwoord":"did","vertaling":"Dronk Amir een kopje thee?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ the girls walk in the park last week?","antwoord":"did","vertaling":"Wandelden de meisjes vorige week in het park?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"We ___ order a pizza last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Wij bestelden vorige week geen pizza.","waarom":55,"fout":{"did":56}},
+          {"zin":"He ___ buy a new phone.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Hij kocht geen nieuwe telefoon.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ Lisa learn new words this morning?","antwoord":"did","vertaling":"Leerde Lisa vanochtend nieuwe woorden?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"They ___ go to school yesterday.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij gingen gisteren niet naar school.","waarom":55,"fout":{"did":56}},
+          {"zin":"I ___ stay at home last week.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Ik bleef vorige week niet thuis.","waarom":55,"fout":{"did":56}},
+          {"zin":"___ my aunt close the door?","antwoord":"did","vertaling":"Deed mijn tante de deur dicht?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"___ the boys talk to their friends two days ago?","antwoord":"did","vertaling":"Praatten de jongens twee dagen geleden met hun vrienden?","waarom":53,"fout":{"didn't":54}},
+          {"zin":"She ___ visit London.","antwoord":"didn't","ookGoed":{"did not":57},"vertaling":"Zij bezocht Londen niet.","waarom":55,"fout":{"did":56}}] }
+      ] }
+  ],
+  "teksten": [
+    "*Last night* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *last night*.",
+    "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *eat*.",
+    "*didn't* laat al zien dat het vroeger is. Het werkwoord verandert dan niet.",
+    "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*do* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*.",
+    "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet.",
+    "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*.",
+    "*Last night* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *last night*.",
+    "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *help*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*.",
+    "*Last Saturday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*Last week* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *last week*.",
+    "*Two days ago* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *two days ago*.",
+    "*On Friday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *on Friday*.",
+    "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *go*.",
+    "*Last summer* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *last summer*.",
+    "*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *last summer*.",
+    "*Last week* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *last week*.",
+    "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *walk*.",
+    "*Last Saturday* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *last Saturday*.",
+    "*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*.",
+    "*This morning* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*do* gebruik je voor nu of voor elke dag. Kijk naar *this morning*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *this morning*.",
+    "Er staat *did* in de zin. Dan komt het hele werkwoord: *make*.",
+    "Er staat *did* in de zin. Dan komt het hele werkwoord: *help*.",
+    "*This morning* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "*Two days ago* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "Er staat *did* in de zin. Dan komt het hele werkwoord: *have*.",
+    "*do* gebruik je voor nu of voor elke dag. Kijk naar *last Saturday*.",
+    "Er staat *did* in de zin. Dan komt het hele werkwoord: *play*.",
+    "*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *last night*.",
+    "*Last summer* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "*does* gebruik je voor nu of voor elke dag. Kijk naar *last summer*.",
+    "*do* gebruik je voor nu of voor elke dag. Kijk naar *last night*.",
+    "*Last weekend* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+    "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *play*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *two days ago*.",
+    "*Two years ago* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+    "Er staat *did* in de zin. Dan komt het hele werkwoord: *watch*.",
+    "*don't* gebruik je voor nu of voor elke dag. Kijk naar *this morning*.",
+    "*doesn't* gebruik je voor nu of voor elke dag. Kijk naar *this morning*.",
+    "*do* gebruik je voor nu of voor elke dag. Kijk naar *last week*.",
+    "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *clean*.",
+    "Het is een vraag over vroeger. Dan gebruik je *did*.",
+    "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer.",
+    "Het gebeurde niet. Dan gebruik je *didn't*.",
+    "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer.",
+    "*did not* is de lange vorm van *didn't*. Dat is ook goed.",
+    "Het antwoord is ja. Dan gebruik je *did*.",
+    "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet.",
+    "Er gebeurde iets niet. Dan gebruik je *didn't*. Het werkwoord verandert niet."
   ]
 }

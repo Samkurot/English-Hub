@@ -2,633 +2,893 @@
   "id": "there-is",
   "niveau": "pre-a1",
   "titel": "There is, there are",
-  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat er ergens is.",
   "uitleg": [
-    {
-      "kop": "Er is en er zijn",
+    { "kop": "Er is en er zijn",
       "tekst": [
-        "*there is* betekent: er is. Er is één ding.",
-        "*there are* betekent: er zijn. Er zijn meer dingen."
-      ],
+        "*there* ^is^ betekent: er is. Er is één ding.",
+        "*there* ^are^ betekent: er zijn. Er zijn meer dingen."],
+      "bouwplan": [
+        {"teken":"+","plan":"*There* + ^is^ of ^are^ + wat","en":"*There* ^are^ three eggs."}],
       "voorbeelden": [
-        { "en": "*There is* a cat on the roof.", "nl": "Er zit een kat op het dak." },
-        { "en": "*There are* two cats on the roof.", "nl": "Er zitten twee katten op het dak." }
-      ]
-    },
-    {
-      "kop": "Er ligt, er staat, er zit",
+        {"en":"*There* ^is^ a cat on the roof.","nl":"Er zit een kat op het dak."},
+        {"en":"*There* ^are^ two cats on the roof.","nl":"Er zitten twee katten op het dak."}] },
+    { "kop": "Er ligt, er staat, er zit",
       "tekst": [
         "In het Nederlands zeg je vaak: er ligt, er staat of er zit.",
-        "In het Engels gebruik je gewoon *there is* of *there are*."
-      ],
+        "In het Engels gebruik je gewoon *there* ^is^ of *there* ^are^."],
       "voorbeelden": [
-        { "en": "*There is* a book on the bed.", "nl": "Er ligt een boek op het bed." }
-      ]
-    },
-    {
-      "kop": "Er is geen, er zijn geen",
+        {"en":"*There* ^is^ a book on the bed.","nl":"Er ligt een boek op het bed."}] },
+    { "kop": "Er is geen, er zijn geen",
       "tekst": [
-        "Gebruik *there isn't* of *there aren't*."
-      ],
+        "Gebruik *there* ^isn't^ of *there* ^aren't^."],
+      "bouwplan": [
+        {"teken":"-","plan":"*There* + ^isn't^ of ^aren't^ + wat","en":"*There* ^isn't^ a bus."}],
       "voorbeelden": [
-        { "en": "*There isn't* a lift.", "nl": "Er is geen lift." },
-        { "en": "*There aren't* any chairs.", "nl": "Er zijn geen stoelen." }
-      ]
-    },
-    {
-      "kop": "Een vraag",
+        {"en":"*There* ^isn't^ a lift.","nl":"Er is geen lift."},
+        {"en":"*There* ^aren't^ any chairs.","nl":"Er zijn geen stoelen."}] },
+    { "kop": "Een vraag",
       "tekst": [
-        "Zet *is* of *are* vooraan."
-      ],
+        "Zet ^is^ of ^are^ vooraan."],
+      "bouwplan": [
+        {"teken":"?","plan":"^Is^ of ^Are^ + *there* + wat","en":"^Is^ *there* a bus?"}],
       "voorbeelden": [
-        { "en": "*Is there* a shop near here?", "nl": "Is er een winkel in de buurt?" },
-        { "en": "*Are there* any questions?", "nl": "Zijn er vragen?" }
-      ]
-    }
+        {"en":"^Is^ *there* a shop near here?","nl":"Is er een winkel in de buurt?"},
+        {"en":"^Are^ *there* any questions?","nl":"Zijn er vragen?"}] }
   ],
   "oefeningen": [
-    {
-      "type": "kiezen",
-      "moeilijk": 1,
-      "titel": "Kies het goede antwoord",
-      "opdracht": "Hoeveel zijn het er? Kies het goede woord.",
-      "vragen": [
-        {
-          "zin": "There ___ a book on the table.",
-          "opties": ["is", "are"],
-          "antwoord": "is",
-          "vertaling": "Er ligt een boek op tafel.",
-          "waarom": "*A book*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A book*: dat is er één."
-          }
-        },
-        {
-          "zin": "There ___ three boys in the team.",
-          "opties": ["is", "are"],
-          "antwoord": "are",
-          "vertaling": "Er zitten drie jongens in het team.",
-          "waarom": "*Three boys*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Three boys*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "There ___ many people here.",
-          "opties": ["is", "are"],
-          "antwoord": "are",
-          "vertaling": "Er zijn hier veel mensen.",
-          "waarom": "*Many people*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Many people*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "There ___ a hotel near the beach.",
-          "opties": ["is", "are"],
-          "antwoord": "is",
-          "vertaling": "Er is een hotel dicht bij het strand.",
-          "waarom": "*A hotel*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A hotel*: dat is er één."
-          }
-        },
-        {
-          "zin": "There ___ a light in this room.",
-          "opties": ["isn't", "aren't"],
-          "antwoord": "isn't",
-          "vertaling": "Er is geen licht in deze kamer.",
-          "waarom": "*A light*: dat is er één. Dan gebruik je *isn't*.",
-          "fout": {
-            "aren't": "Bij meer dan één gebruik je *aren't*. *A light*: dat is er één."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["There is two cats on the sofa.", "There are two cats on the sofa."],
-          "antwoord": "There are two cats on the sofa.",
-          "vertaling": "Er liggen twee katten op de bank.",
-          "waarom": "*Two cats*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "There is two cats on the sofa.": "Bij één gebruik je *is*. *Two cats*: dat zijn er meer."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["There is a mistake in this sentence.", "There are a mistake in this sentence.", "It is a mistake in this sentence."],
-          "antwoord": "There is a mistake in this sentence.",
-          "vertaling": "Er staat een fout in deze zin.",
-          "waarom": "*a mistake*: dat is er één. Dan gebruik je *there is*.",
-          "fout": {
-            "There are a mistake in this sentence.": "*there are* gebruik je bij meer dan één.",
-            "It is a mistake in this sentence.": "*it is* betekent: het is. Hier zoek je: er is."
-          }
-        },
-        {
-          "opdracht": "Welke zin is goed?",
-          "opties": ["Are there any toilets here?", "Is there any toilets here?"],
-          "antwoord": "Are there any toilets here?",
-          "vertaling": "Zijn hier toiletten?",
-          "waarom": "*Any toilets*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "Is there any toilets here?": "Bij één gebruik je *is*. *Any toilets*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "There ___ any seats.",
-          "opties": ["isn't", "aren't"],
-          "antwoord": "aren't",
-          "vertaling": "Er zijn geen plaatsen.",
-          "waarom": "*Any seats*: dat zijn er meer. Dan gebruik je *aren't*.",
-          "fout": {
-            "isn't": "Bij één gebruik je *isn't*. *Any seats*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "There ___ seven days in a week.",
-          "opties": ["is", "are"],
-          "antwoord": "are",
-          "vertaling": "Er zijn zeven dagen in een week.",
-          "waarom": "*Seven days*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Seven days*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "___ there a toilet upstairs?",
-          "opties": ["is", "are"],
-          "antwoord": "is",
-          "vertaling": "Is er boven een toilet?",
-          "waarom": "*A toilet*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A toilet*: dat is er één."
-          }
-        },
-        {
-          "zin": "___ there two doors?",
-          "opties": ["is", "are"],
-          "antwoord": "are",
-          "vertaling": "Zijn er twee deuren?",
-          "waarom": "*Two doors*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Two doors*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "There ___ twelve months in a year.",
-          "opties": ["is", "are"],
-          "antwoord": "are",
-          "vertaling": "Er zitten twaalf maanden in een jaar.",
-          "waarom": "*Twelve months*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Twelve months*: dat zijn er meer."
-          }
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "There ___ four chairs in the kitchen.",
-          "foutWoord": "is",
-          "antwoord": "are",
-          "vertaling": "Er staan vier stoelen in de keuken.",
-          "waarom": "*Four chairs*: dat zijn er meer. Dan gebruik je *are*.",
-          "tip": "Hoeveel zijn het er? Past *is* of *are* daarbij?"
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "There ___ a cat under the car.",
-          "foutWoord": "are",
-          "antwoord": "is",
-          "vertaling": "Er zit een kat onder de auto.",
-          "waarom": "*A cat*: dat is er één. Dan gebruik je *is*.",
-          "tip": "Hoeveel zijn het er? Past *is* of *are* daarbij?"
-        },
-        {
-          "soort": "fout-zoeken",
-          "opdracht": "Eén woord is fout. Klik op dat woord.",
-          "zin": "___ there a bank near here?",
-          "foutWoord": "are",
-          "antwoord": "is",
-          "vertaling": "Is er een bank hier in de buurt?",
-          "waarom": "*A bank*: dat is er één. Dan gebruik je *is*.",
-          "tip": "Hoeveel zijn het er? Past *is* of *are* daarbij?"
-        },
-        {
-          "zin": "There ___ milk in the fridge.",
-          "opties": ["is", "are"],
-          "antwoord": "is",
-          "vertaling": "Er staat melk in de koelkast.",
-          "waarom": "*Milk*: dat kun je niet tellen. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *Milk*: dat kun je niet tellen."
-          }
-        },
-        {
-          "zin": "There ___ a computer in my room.",
-          "opties": ["isn't", "aren't"],
-          "antwoord": "isn't",
-          "vertaling": "Er staat geen computer in mijn kamer.",
-          "waarom": "*A computer*: dat is er één. Dan gebruik je *isn't*.",
-          "fout": {
-            "aren't": "Bij meer dan één gebruik je *aren't*. *A computer*: dat is er één."
-          }
-        },
-        {
-          "zin": "___ there any apples?",
-          "opties": ["is", "are"],
-          "antwoord": "are",
-          "vertaling": "Zijn er appels?",
-          "waarom": "*Any apples*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Any apples*: dat zijn er meer."
-          }
-        },
-        {
-          "zin": "There ___ a park in this village.",
-          "opties": ["isn't", "aren't"],
-          "antwoord": "isn't",
-          "vertaling": "Er is geen park in dit dorp.",
-          "waarom": "*A park*: dat is er één. Dan gebruik je *isn't*.",
-          "fout": {
-            "aren't": "Bij meer dan één gebruik je *aren't*. *A park*: dat is er één."
-          }
-        }
-      ]
-    },
-    {
-      "type": "ordenen",
-      "moeilijk": 2,
-      "titel": "Zet de woorden op volgorde",
-      "opdracht": "Maak een zin. Begin met *there*.",
-      "fout": {
-        "begintMet": {
-          "woorden": ["is", "are", "isn't", "aren't"],
-          "tekst": "Zo begint een vraag. Begin met *there*."
-        },
-        "anders": "Begin met *there*. Dan komt *is* of *are*. Dan wat er is. Dan de rest."
-      },
-      "vragen": [
-        {
-          "vertaling": "Er zit een spin in het bad.",
-          "woorden": ["in", "is", "bath", "a", "there", "the", "spider"],
-          "antwoord": "There is a spider in the bath.",
-          "ookGoed": ["In the bath there is a spider."],
-          "waarom": "Eerst *there is*. Dan wat er is: *a spider*. Dan de rest: *in the bath*."
-        },
-        {
-          "vertaling": "Er zijn twee ramen in mijn kamer.",
-          "woorden": ["two", "my", "are", "in", "windows", "there", "room"],
-          "antwoord": "There are two windows in my room.",
-          "ookGoed": ["In my room there are two windows."],
-          "waarom": "Eerst *there are*. Dan wat er is: *two windows*. Dan de rest: *in my room*."
-        },
-        {
-          "vertaling": "Er is een bank bij het station.",
-          "woorden": ["the", "there", "near", "bank", "a", "station", "is"],
-          "antwoord": "There is a bank near the station.",
-          "ookGoed": ["Near the station there is a bank."],
-          "waarom": "Eerst *there is*. Dan wat er is: *a bank*. Dan de rest: *near the station*."
-        },
-        {
-          "vertaling": "Er is een bushalte in deze straat.",
-          "woorden": ["in", "stop", "this", "a", "bus", "street", "there", "is"],
-          "antwoord": "There is a bus stop in this street.",
-          "ookGoed": ["In this street there is a bus stop."],
-          "waarom": "Eerst *there is*. Dan wat er is: *a bus stop*. Dan de rest: *in this street*."
-        },
-        {
-          "vertaling": "Er liggen geen eieren in de koelkast.",
-          "woorden": ["in", "there", "no", "fridge", "are", "the", "eggs"],
-          "antwoord": "There are no eggs in the fridge.",
-          "ookGoed": ["In the fridge there are no eggs."],
-          "waarom": "Eerst *there are*. Dan wat er is: *no eggs*. Dan de rest: *in the fridge*."
-        },
-        {
-          "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.",
-          "vertaling": "Er zitten tien spelers in het team.",
-          "woorden": ["the", "team", "players", "there", "ten", "is", "are", "in"],
-          "over": "is",
-          "antwoord": "There are ten players in the team.",
-          "ookGoed": ["In the team there are ten players."],
-          "waarom": "Eerst *there are*. Dan wat er is: *ten players*. Dan de rest: *in the team*."
-        },
-        {
-          "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.",
-          "vertaling": "Er is een douche in mijn kamer.",
-          "woorden": ["my", "a", "room", "in", "is", "shower", "are", "there"],
-          "over": "are",
-          "antwoord": "There is a shower in my room.",
-          "ookGoed": ["In my room there is a shower."],
-          "waarom": "Eerst *there is*. Dan wat er is: *a shower*. Dan de rest: *in my room*."
-        },
-        {
-          "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.",
-          "vertaling": "Er is hier geen lift.",
-          "woorden": ["isn't", "a", "here", "lift", "no", "there"],
-          "over": "no",
-          "antwoord": "There isn't a lift here.",
-          "ookGoed": ["Here there isn't a lift."],
-          "waarom": "Eerst *there isn't*. Dan wat er is: *a lift*. Dan de rest: *here*."
-        },
-        {
-          "vertaling": "Er rijdt op zondag geen bus.",
-          "woorden": ["on", "isn't", "a", "there", "bus", "Sunday"],
-          "antwoord": "There isn't a bus on Sunday.",
-          "ookGoed": ["On Sunday there isn't a bus."],
-          "waarom": "Eerst *there isn't*. Dan wat er is: *a bus*. Dan de rest: *on Sunday*."
-        },
-        {
-          "vertaling": "Er zijn twee honden in de tuin.",
-          "woorden": ["dogs", "the", "in", "two", "are", "garden", "there"],
-          "antwoord": "There are two dogs in the garden.",
-          "ookGoed": ["In the garden there are two dogs."],
-          "waarom": "Eerst *there are*. Dan wat er is: *two dogs*. Dan de rest: *in the garden*."
-        },
-        {
-          "vertaling": "Er zitten dertig leerlingen in mijn klas.",
-          "woorden": ["class", "are", "thirty", "in", "there", "my", "students"],
-          "antwoord": "There are thirty students in my class.",
-          "ookGoed": ["In my class there are thirty students."],
-          "waarom": "Eerst *there are*. Dan wat er is: *thirty students*. Dan de rest: *in my class*."
-        },
-        {
-          "vertaling": "Er is een bericht voor jou.",
-          "woorden": ["you", "for", "a", "message", "is", "there"],
-          "antwoord": "There is a message for you.",
-          "waarom": "Eerst *there is*. Dan wat er is: *a message*. Dan de rest: *for you*."
-        },
-        {
-          "vertaling": "Er staan veel bomen in het park.",
-          "woorden": ["in", "a", "the", "trees", "of", "are", "there", "park", "lot"],
-          "antwoord": "There are a lot of trees in the park.",
-          "ookGoed": ["In the park there are a lot of trees."],
-          "waarom": "Eerst *there are*. Dan wat er is: *a lot of trees*. Dan de rest: *in the park*."
-        },
-        {
-          "opdracht": "Zeg het anders. Begin met *there*.",
-          "van": "A cat is in the garden.",
-          "vertaling": "Er is een kat in de tuin.",
-          "woorden": ["in", "garden", "the", "a", "cat", "is", "there"],
-          "antwoord": "There is a cat in the garden.",
-          "waarom": "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*."
-        },
-        {
-          "opdracht": "Zeg het anders. Begin met *there*.",
-          "van": "Two boys are at the door.",
-          "vertaling": "Er staan twee jongens bij de deur.",
-          "woorden": ["the", "at", "boys", "door", "are", "there", "two"],
-          "antwoord": "There are two boys at the door.",
-          "waarom": "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*."
-        },
-        {
-          "opdracht": "Zeg het anders. Begin met *there*.",
-          "van": "A letter is on the table.",
-          "vertaling": "Er ligt een brief op de tafel.",
-          "woorden": ["letter", "is", "a", "the", "table", "there", "on"],
-          "antwoord": "There is a letter on the table.",
-          "waarom": "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*."
-        },
-        {
-          "vertaling": "Er is een brief voor jouw moeder.",
-          "woorden": ["for", "a", "is", "there", "letter", "mother", "your"],
-          "antwoord": "There is a letter for your mother.",
-          "waarom": "Eerst *there is*. Dan wat er is: *a letter*. Dan de rest: *for your mother*."
-        },
-        {
-          "vertaling": "Er is vanavond een feest.",
-          "woorden": ["party", "a", "is", "tonight", "there"],
-          "antwoord": "There is a party tonight.",
-          "ookGoed": ["Tonight there is a party."],
-          "waarom": "Eerst *there is*. Dan wat er is: *a party*. Dan de rest: *tonight*."
-        },
-        {
-          "vertaling": "Er rijden vandaag geen treinen.",
-          "woorden": ["any", "trains", "aren't", "there", "today"],
-          "antwoord": "There aren't any trains today.",
-          "ookGoed": ["Today there aren't any trains."],
-          "waarom": "Eerst *there aren't*. Dan wat er is: *any trains*. Dan de rest: *today*."
-        },
-        {
-          "vertaling": "Er staan geen stoelen in deze kamer.",
-          "woorden": ["any", "chairs", "this", "there", "room", "aren't", "in"],
-          "antwoord": "There aren't any chairs in this room.",
-          "ookGoed": ["In this room there aren't any chairs."],
-          "waarom": "Eerst *there aren't*. Dan wat er is: *any chairs*. Dan de rest: *in this room*."
-        }
-      ]
-    },
-    {
-      "type": "typen",
-      "moeilijk": 3,
-      "titel": "Typ het goede woord",
-      "opdracht": "Typ *is* of *are* op de lege plek.",
-      "fout": {
-        "anders": "Typ *is* of *are*. Kijk goed naar de letters."
-      },
-      "vragen": [
-        {
-          "zin": "There ___ a park near my house.",
-          "antwoord": "is",
-          "vertaling": "Er is een park dicht bij mijn huis.",
-          "waarom": "*A park*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A park*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a park*."
-          }
-        },
-        {
-          "zin": "There ___ two beds in the room.",
-          "antwoord": "are",
-          "vertaling": "Er staan twee bedden in de kamer.",
-          "waarom": "*Two beds*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Two beds*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *two beds*."
-          }
-        },
-        {
-          "zin": "There ___ five players in a basketball team.",
-          "antwoord": "are",
-          "vertaling": "Er zitten vijf spelers in een basketbalteam.",
-          "waarom": "*Five players*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Five players*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *five players*."
-          }
-        },
-        {
-          "zin": "There ___ three rooms upstairs.",
-          "antwoord": "are",
-          "vertaling": "Er zijn boven drie kamers.",
-          "waarom": "*Three rooms*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Three rooms*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *three rooms*."
-          }
-        },
-        {
-          "zin": "There ___ a hole in my sock.",
-          "antwoord": "is",
-          "vertaling": "Er zit een gat in mijn sok.",
-          "waarom": "*A hole*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A hole*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a hole*."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "is",
-          "zin": "There ___ five apples in the bag.",
-          "antwoord": "are",
-          "vertaling": "Er zitten vijf appels in de tas.",
-          "waarom": "*Five apples*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Five apples*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *five apples*."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "are",
-          "zin": "There ___ a good film on TV tonight.",
-          "antwoord": "is",
-          "vertaling": "Er is vanavond een goede film op tv.",
-          "waarom": "*A good film*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A good film*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a good film*."
-          }
-        },
-        {
-          "opdracht": "Eén woord is fout. Typ het goede woord.",
-          "foutWoord": "are",
-          "zin": "___ there a doctor here?",
-          "antwoord": "is",
-          "vertaling": "Is er hier een dokter?",
-          "waarom": "*A doctor*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A doctor*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a doctor*."
-          }
-        },
-        {
-          "zin": "___ there a bus to the beach?",
-          "antwoord": "is",
-          "vertaling": "Is er een bus naar het strand?",
-          "waarom": "*A bus*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A bus*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a bus*."
-          }
-        },
-        {
-          "zin": "There ___ a blue bag under your chair.",
-          "antwoord": "is",
-          "vertaling": "Er staat een blauwe tas onder jouw stoel.",
-          "waarom": "*A blue bag*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A blue bag*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a blue bag*."
-          }
-        },
-        {
-          "zin": "There ___ no lessons today.",
-          "antwoord": "are",
-          "vertaling": "Er zijn vandaag geen lessen.",
-          "waarom": "*No lessons*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *No lessons*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *no lessons*."
-          }
-        },
-        {
-          "zin": "___ there many shops in your town?",
-          "antwoord": "are",
-          "vertaling": "Zijn er veel winkels in jouw stad?",
-          "waarom": "*Many shops*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Many shops*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *many shops*."
-          }
-        },
-        {
-          "zin": "There ___ a new girl in our class.",
-          "antwoord": "is",
-          "vertaling": "Er zit een nieuw meisje in onze klas.",
-          "waarom": "*A new girl*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *A new girl*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a new girl*."
-          }
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg het anders. Begin met *there*. Typ de hele zin.",
-          "van": "Three books are in my bag.",
-          "vertaling": "Er zitten drie boeken in mijn tas.",
-          "antwoord": "There are three books in my bag.",
-          "waarom": "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg het anders. Begin met *there*. Typ de hele zin.",
-          "van": "A shop is near the school.",
-          "vertaling": "Er is een winkel dicht bij de school.",
-          "antwoord": "There is a shop near the school.",
-          "waarom": "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*."
-        },
-        {
-          "soort": "zin-typen",
-          "opdracht": "Zeg het anders. Begin met *there*. Typ de hele zin.",
-          "van": "Five people are in the lift.",
-          "vertaling": "Er zijn vijf mensen in de lift.",
-          "antwoord": "There are five people in the lift.",
-          "waarom": "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*."
-        },
-        {
-          "zin": "___ there any buses on Sunday?",
-          "antwoord": "are",
-          "vertaling": "Rijden er bussen op zondag?",
-          "waarom": "*Any buses*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *Any buses*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *any buses*."
-          }
-        },
-        {
-          "zin": "There ___ a lot of cars on the road.",
-          "antwoord": "are",
-          "vertaling": "Er zijn veel auto's op de weg.",
-          "waarom": "*A lot of cars*: dat zijn er meer. Dan gebruik je *are*.",
-          "fout": {
-            "is": "Bij één gebruik je *is*. *A lot of cars*: dat zijn er meer.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *a lot of cars*."
-          }
-        },
-        {
-          "zin": "There ___ an email from the school.",
-          "antwoord": "is",
-          "vertaling": "Er is een e-mail van de school.",
-          "waarom": "*An email*: dat is er één. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *An email*: dat is er één.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *an email*."
-          }
-        },
-        {
-          "zin": "There ___ water on the floor.",
-          "antwoord": "is",
-          "vertaling": "Er ligt water op de vloer.",
-          "waarom": "*Water*: dat kun je niet tellen. Dan gebruik je *is*.",
-          "fout": {
-            "are": "Bij meer dan één gebruik je *are*. *Water*: dat kun je niet tellen.",
-            "am": "*am* hoort alleen bij *I*. Hier staat *water*."
-          }
-        }
-      ]
-    }
+    { "type": "kiezen", "moeilijk": 1, "titel": "Kies het goede antwoord", "tip": "Hoeveel zijn het er? Past *is* of *are* daarbij?",
+      "slides": [
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ a book on the table.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een boek op tafel.","waarom":0,"fout":{"are":1}},
+          {"zin":"There ___ three boys in the team.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten drie jongens in het team.","waarom":"*Three boys*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Three boys*: dat zijn er meer."}},
+          {"zin":"There ___ many people here.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn hier veel mensen.","waarom":2,"fout":{"is":3}},
+          {"zin":"There ___ a hotel near the beach.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een hotel dicht bij het strand.","waarom":4,"fout":{"are":5}},
+          {"zin":"There ___ a light in this room.","opties":["isn't","aren't"],"antwoord":"isn't","vertaling":"Er is geen licht in deze kamer.","waarom":"*A light*: dat is er één. Dan gebruik je *isn't*.","fout":{"aren't":"Bij meer dan één gebruik je *aren't*. *A light*: dat is er één."}},
+          {"zin":"There ___ any seats.","opties":["isn't","aren't"],"antwoord":"aren't","vertaling":"Er zijn geen plaatsen.","waarom":"*Any seats*: dat zijn er meer. Dan gebruik je *aren't*.","fout":{"isn't":"Bij één gebruik je *isn't*. *Any seats*: dat zijn er meer."}},
+          {"zin":"___ there a toilet upstairs?","opties":["is","are"],"antwoord":"is","vertaling":"Is er boven een toilet?","waarom":6,"fout":{"are":7}},
+          {"zin":"There ___ milk in the fridge.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat melk in de koelkast.","waarom":"*Milk*: dat kun je niet tellen. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *Milk*: dat kun je niet tellen."}},
+          {"zin":"___ there two doors?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er twee deuren?","waarom":"*Two doors*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Two doors*: dat zijn er meer."}},
+          {"zin":"There ___ twelve months in a year.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twaalf maanden in een jaar.","waarom":"*Twelve months*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Twelve months*: dat zijn er meer."}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"There ___ two cats on the sofa.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen twee katten op de bank.","waarom":8,"fout":{"is":9}},
+          {"zin":"___ a mistake in this sentence.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er staat een fout in deze zin.","waarom":"*a mistake*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"___ there any toilets here?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn hier toiletten?","waarom":12,"fout":{"is":13}},
+          {"zin":"There ___ a bed in the room.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een bed in de kamer.","waarom":14,"fout":{"are":15}},
+          {"zin":"There ___ a key on the chair.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een sleutel op de stoel.","waarom":16,"fout":{"are":17}},
+          {"zin":"There ___ two phones on the chair.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen twee telefoons op de stoel.","waarom":18,"fout":{"is":19}},
+          {"zin":"There ___ a man behind the house.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een man achter het huis.","waarom":20,"fout":{"are":21}},
+          {"zin":"There ___ two men behind the house.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan twee mannen achter het huis.","waarom":22,"fout":{"is":23}},
+          {"zin":"There ___ a cat in my room.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een kat in mijn kamer.","waarom":24,"fout":{"are":25}},
+          {"zin":"There ___ two cats under the car.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twee katten onder de auto.","waarom":8,"fout":{"is":9}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"There ___ four chairs in the kitchen.","foutWoord":"is","antwoord":"are","vertaling":"Er staan vier stoelen in de keuken.","waarom":"*Four chairs*: dat zijn er meer. Dan gebruik je *are*."},
+          {"zin":"There ___ a cat behind the door.","foutWoord":"are","antwoord":"is","vertaling":"Er zit een kat achter de deur.","waarom":24},
+          {"zin":"There ___ a bank near here.","foutWoord":"are","antwoord":"is","vertaling":"Er is een bank hier dichtbij.","waarom":26},
+          {"zin":"There ___ three museums near the beach.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn drie musea dicht bij het strand.","waarom":27},
+          {"zin":"There ___ two teachers in the garden.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn twee docenten in de tuin.","waarom":28},
+          {"zin":"There ___ an apple on the table.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een appel op de tafel.","waarom":29},
+          {"zin":"There ___ two books on the floor.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen twee boeken op de vloer.","waarom":30},
+          {"zin":"There ___ a man at the bus stop.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een man bij de bushalte.","waarom":20},
+          {"zin":"There ___ five girls behind the house.","foutWoord":"is","antwoord":"are","vertaling":"Er staan vijf meisjes achter het huis.","waarom":31},
+          {"zin":"There ___ a spider in my room.","foutWoord":"are","antwoord":"is","vertaling":"Er zit een spin in mijn kamer.","waarom":32}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ a computer in my room.","opties":["isn't","aren't"],"antwoord":"isn't","vertaling":"Er staat geen computer in mijn kamer.","waarom":"*A computer*: dat is er één. Dan gebruik je *isn't*.","fout":{"aren't":"Bij meer dan één gebruik je *aren't*. *A computer*: dat is er één."}},
+          {"zin":"___ there any apples?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er appels?","waarom":"*Any apples*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Any apples*: dat zijn er meer."}},
+          {"zin":"There ___ seven days in a week.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn zeven dagen in een week.","waarom":"*Seven days*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Seven days*: dat zijn er meer."}},
+          {"zin":"There ___ a park in this village.","opties":["isn't","aren't"],"antwoord":"isn't","vertaling":"Er is geen park in dit dorp.","waarom":"*A park*: dat is er één. Dan gebruik je *isn't*.","fout":{"aren't":"Bij meer dan één gebruik je *aren't*. *A park*: dat is er één."}},
+          {"zin":"There ___ an apple on the chair.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een appel op de stoel.","waarom":29,"fout":{"are":33}},
+          {"zin":"___ there a pool in this street?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een zwembad in deze straat?","waarom":34,"fout":{"are":35}},
+          {"zin":"There ___ five keys on the floor.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen vijf sleutels op de vloer.","waarom":36,"fout":{"is":37}},
+          {"zin":"___ there any toilets in this street?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er toiletten in deze straat?","waarom":12,"fout":{"is":13}},
+          {"zin":"There ___ a man near the station.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een man dicht bij het station.","waarom":20,"fout":{"are":21}},
+          {"zin":"___ there a bank near here?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een bank hier dichtbij?","waarom":26,"fout":{"are":38}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"There ___ a park in our street.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een park in onze straat.","waarom":39,"fout":{"are":40}},
+          {"zin":"There ___ three museums in this town.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn drie musea in deze stad.","waarom":27,"fout":{"is":41}},
+          {"zin":"___ five boys in the garden.","opties":["there is","there are","it is"],"antwoord":"there are","vertaling":"Er zijn vijf jongens in de tuin.","waarom":"*five boys*: dat zijn er meer. Dan gebruik je *there are*.","fout":{"there is":42,"it is":43}},
+          {"zin":"There ___ many people in the garden.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn veel mensen in de tuin.","waarom":2,"fout":{"is":3}},
+          {"zin":"___ a bird in my room.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er zit een vogel in mijn kamer.","waarom":"*a bird*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ a small table in the hall.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een kleine tafel in de hal.","waarom":44,"fout":{"are":45}},
+          {"zin":"___ a letter on the floor.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er ligt een brief op de vloer.","waarom":"*a letter*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ a phone on the table.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een telefoon op de tafel.","waarom":46,"fout":{"are":47}},
+          {"zin":"___ a small shop near the beach.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er is een kleine winkel dicht bij het strand.","waarom":"*a small shop*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ four pens on the floor.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen vier pennen op de vloer.","waarom":48,"fout":{"is":49}}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ five girls at the bus stop.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan vijf meisjes bij de bushalte.","waarom":31,"fout":{"is":50}},
+          {"zin":"___ there any taxis at the station?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er taxi's op het station?","waarom":51,"fout":{"is":52}},
+          {"zin":"There ___ a bird under the car.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een vogel onder de auto.","waarom":53,"fout":{"are":54}},
+          {"zin":"___ there a toilet in the hotel?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een toilet in het hotel?","waarom":6,"fout":{"are":7}},
+          {"zin":"There ___ three birds under the car.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten drie vogels onder de auto.","waarom":55,"fout":{"is":56}},
+          {"zin":"___ there many people in the hotel?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er veel mensen in het hotel?","waarom":2,"fout":{"is":3}},
+          {"zin":"There ___ a small shop in our street.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een kleine winkel in onze straat.","waarom":57,"fout":{"are":58}},
+          {"zin":"___ there a lift at the station?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een lift op het station?","waarom":59,"fout":{"are":60}},
+          {"zin":"There ___ two parks near here.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn twee parken hier dichtbij.","waarom":61,"fout":{"is":62}},
+          {"zin":"___ there any shops near here?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er winkels hier dichtbij?","waarom":63,"fout":{"is":64}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"There ___ a park near the beach.","foutWoord":"are","antwoord":"is","vertaling":"Er is een park dicht bij het strand.","waarom":39},
+          {"zin":"There ___ two banks in our street.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn twee banken in onze straat.","waarom":65},
+          {"zin":"There ___ many people on the bus.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn veel mensen in de bus.","waarom":2},
+          {"zin":"There ___ a key in the box.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een sleutel in de doos.","waarom":16},
+          {"zin":"There ___ four pens in the box.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen vier pennen in de doos.","waarom":48},
+          {"zin":"There ___ a girl behind the house.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een meisje achter het huis.","waarom":66},
+          {"zin":"There ___ three buses in front of the school.","foutWoord":"is","antwoord":"are","vertaling":"Er staan drie bussen voor de school.","waarom":67},
+          {"zin":"There ___ a rabbit under the car.","foutWoord":"are","antwoord":"is","vertaling":"Er zit een konijn onder de auto.","waarom":68},
+          {"zin":"There ___ a museum near here.","foutWoord":"are","antwoord":"is","vertaling":"Er is een museum hier dichtbij.","waarom":69},
+          {"zin":"There ___ many hotels near here.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn veel hotels hier dichtbij.","waarom":70}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ five boys on the bus.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn vijf jongens in de bus.","waarom":71,"fout":{"is":72}},
+          {"zin":"___ there a supermarket in this street?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een supermarkt in deze straat?","waarom":73,"fout":{"are":74}},
+          {"zin":"There ___ a bed in the hall.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een bed in de hal.","waarom":14,"fout":{"are":15}},
+          {"zin":"___ there any free tables at the station?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er vrije tafels op het station?","waarom":75,"fout":{"is":76}},
+          {"zin":"There ___ a letter on the table.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een brief op de tafel.","waarom":77,"fout":{"are":78}},
+          {"zin":"___ there any taxis in this street?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er taxi's in deze straat?","waarom":51,"fout":{"is":52}},
+          {"zin":"There ___ six apples under the bed.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen zes appels onder het bed.","waarom":79,"fout":{"is":80}},
+          {"zin":"___ there a toilet at the station?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een toilet op het station?","waarom":6,"fout":{"are":7}},
+          {"zin":"There ___ a car in front of the school.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een auto voor de school.","waarom":81,"fout":{"are":82}},
+          {"zin":"___ there any toilets near here?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er toiletten hier dichtbij?","waarom":12,"fout":{"is":13}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"___ a tree at the bus stop.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er staat een boom bij de bushalte.","waarom":"*a tree*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ a car near the station.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een auto dicht bij het station.","waarom":81,"fout":{"are":82}},
+          {"zin":"___ many people at the party.","opties":["there is","there are","it is"],"antwoord":"there are","vertaling":"Er zijn veel mensen op het feest.","waarom":"*many people*: dat zijn er meer. Dan gebruik je *there are*.","fout":{"there is":42,"it is":43}},
+          {"zin":"There ___ five girls in front of the school.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan vijf meisjes voor de school.","waarom":31,"fout":{"is":50}},
+          {"zin":"___ a spider under the car.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er zit een spin onder de auto.","waarom":83,"fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ a rabbit in the garden.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een konijn in de tuin.","waarom":68,"fout":{"are":84}},
+          {"zin":"There ___ two spiders behind the door.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twee spinnen achter de deur.","waarom":85,"fout":{"is":86}},
+          {"zin":"There ___ a bank near the beach.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een bank dicht bij het strand.","waarom":26,"fout":{"are":38}},
+          {"zin":"There ___ many shops near the beach.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn veel winkels dicht bij het strand.","waarom":87,"fout":{"is":88}},
+          {"zin":"___ ten children in the room.","opties":["there is","there are","it is"],"antwoord":"there are","vertaling":"Er zijn tien kinderen in de kamer.","waarom":"*ten children*: dat zijn er meer. Dan gebruik je *there are*.","fout":{"there is":42,"it is":43}}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ three trees in front of the school.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan drie bomen voor de school.","waarom":89,"fout":{"is":90}},
+          {"zin":"___ there a bus stop near here?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een bushalte hier dichtbij?","waarom":91,"fout":{"are":92}},
+          {"zin":"There ___ a rabbit in my room.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een konijn in mijn kamer.","waarom":68,"fout":{"are":84}},
+          {"zin":"___ there any free tables in the hotel?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er vrije tafels in het hotel?","waarom":75,"fout":{"is":76}},
+          {"zin":"There ___ four dogs in the garden.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten vier honden in de tuin.","waarom":"*Four dogs*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Four dogs*: dat zijn er meer."}},
+          {"zin":"___ there a lift in the hotel?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een lift in het hotel?","waarom":59,"fout":{"are":60}},
+          {"zin":"There ___ a cafe near here.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een café hier dichtbij.","waarom":93,"fout":{"are":94}},
+          {"zin":"___ there any shops in this street?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er winkels in deze straat?","waarom":63,"fout":{"is":64}},
+          {"zin":"There ___ many shops in our street.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn veel winkels in onze straat.","waarom":87,"fout":{"is":88}},
+          {"zin":"___ there a pool near here?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een zwembad hier dichtbij?","waarom":34,"fout":{"are":35}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"There ___ a letter on the chair.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een brief op de stoel.","waarom":77},
+          {"zin":"There ___ two phones under the bed.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen twee telefoons onder het bed.","waarom":18},
+          {"zin":"There ___ a bus in front of the school.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een bus voor de school.","waarom":95},
+          {"zin":"There ___ ten bikes at the bus stop.","foutWoord":"is","antwoord":"are","vertaling":"Er staan tien fietsen bij de bushalte.","waarom":96},
+          {"zin":"There ___ a bird behind the door.","foutWoord":"are","antwoord":"is","vertaling":"Er zit een vogel achter de deur.","waarom":53},
+          {"zin":"There ___ a cafe near the beach.","foutWoord":"are","antwoord":"is","vertaling":"Er is een café dicht bij het strand.","waarom":93},
+          {"zin":"There ___ four cafes near the beach.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn vier cafés dicht bij het strand.","waarom":97},
+          {"zin":"There ___ an apple under the bed.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een appel onder het bed.","waarom":29},
+          {"zin":"There ___ six apples on the table.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen zes appels op de tafel.","waarom":79},
+          {"zin":"There ___ a tree near the station.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een boom dicht bij het station.","waarom":98}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"___ a spider behind the door.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er zit een spin achter de deur.","waarom":83,"fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ a TV near the window.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een tv bij het raam.","waarom":99,"fout":{"are":100}},
+          {"zin":"___ a phone under the bed.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er ligt een telefoon onder het bed.","waarom":"*a phone*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ an apple on the floor.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een appel op de vloer.","waarom":29,"fout":{"are":33}},
+          {"zin":"___ a hotel in our street.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er is een hotel in onze straat.","waarom":"*a hotel*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ six apples in the box.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen zes appels in de doos.","waarom":79,"fout":{"is":80}},
+          {"zin":"___ two cars near the station.","opties":["there is","there are","it is"],"antwoord":"there are","vertaling":"Er staan twee auto's dicht bij het station.","waarom":"*two cars*: dat zijn er meer. Dan gebruik je *there are*.","fout":{"there is":42,"it is":43}},
+          {"zin":"There ___ a girl at the bus stop.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een meisje bij de bushalte.","waarom":66,"fout":{"are":101}},
+          {"zin":"___ a red pen on the chair.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er ligt een rode pen op de stoel.","waarom":"*a red pen*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ three buses at the bus stop.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan drie bussen bij de bushalte.","waarom":67,"fout":{"is":102}}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ ten children in the garden.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn tien kinderen in de tuin.","waarom":103,"fout":{"is":104}},
+          {"zin":"___ there many people at the station?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er veel mensen op het station?","waarom":2,"fout":{"is":3}},
+          {"zin":"There ___ a small table near the window.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een kleine tafel bij het raam.","waarom":44,"fout":{"are":45}},
+          {"zin":"___ there a bank in this street?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een bank in deze straat?","waarom":26,"fout":{"are":38}},
+          {"zin":"There ___ a phone in the box.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een telefoon in de doos.","waarom":46,"fout":{"are":47}},
+          {"zin":"___ there a supermarket near here?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een supermarkt hier dichtbij?","waarom":73,"fout":{"are":74}},
+          {"zin":"There ___ four pens on the table.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen vier pennen op de tafel.","waarom":48,"fout":{"is":49}},
+          {"zin":"___ there many people near here?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er veel mensen hier dichtbij?","waarom":2,"fout":{"is":3}},
+          {"zin":"There ___ a bike behind the house.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een fiets achter het huis.","waarom":105,"fout":{"are":106}},
+          {"zin":"___ there any toilets at the station?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er toiletten op het station?","waarom":12,"fout":{"is":13}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"There ___ three trees near the station.","foutWoord":"is","antwoord":"are","vertaling":"Er staan drie bomen dicht bij het station.","waarom":89},
+          {"zin":"There ___ a cat in the garden.","foutWoord":"are","antwoord":"is","vertaling":"Er zit een kat in de tuin.","waarom":24},
+          {"zin":"There ___ a hotel in this town.","foutWoord":"are","antwoord":"is","vertaling":"Er is een hotel in deze stad.","waarom":4},
+          {"zin":"There ___ two banks in this town.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn twee banken in deze stad.","waarom":65},
+          {"zin":"There ___ a red pen on the floor.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een rode pen op de vloer.","waarom":107},
+          {"zin":"There ___ five keys on the chair.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen vijf sleutels op de stoel.","waarom":36},
+          {"zin":"There ___ a bike at the bus stop.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een fiets bij de bushalte.","waarom":105},
+          {"zin":"There ___ ten bikes behind the house.","foutWoord":"is","antwoord":"are","vertaling":"Er staan tien fietsen achter het huis.","waarom":96},
+          {"zin":"There ___ a small dog in my room.","foutWoord":"are","antwoord":"is","vertaling":"Er zit een kleine hond in mijn kamer.","waarom":108},
+          {"zin":"There ___ a bank in our street.","foutWoord":"are","antwoord":"is","vertaling":"Er is een bank in onze straat.","waarom":26}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ two men near the station.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan twee mannen dicht bij het station.","waarom":22,"fout":{"is":23}},
+          {"zin":"___ there a toilet in this street?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een toilet in deze straat?","waarom":6,"fout":{"are":7}},
+          {"zin":"There ___ a small dog behind the door.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een kleine hond achter de deur.","waarom":108,"fout":{"are":109}},
+          {"zin":"___ there a bus stop in this street?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een bushalte in deze straat?","waarom":91,"fout":{"are":92}},
+          {"zin":"There ___ two cats behind the door.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twee katten achter de deur.","waarom":8,"fout":{"is":9}},
+          {"zin":"___ there any shops in the hotel?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er winkels in het hotel?","waarom":63,"fout":{"is":64}},
+          {"zin":"There ___ a bank in this town.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een bank in deze stad.","waarom":26,"fout":{"are":38}},
+          {"zin":"___ there a toilet near here?","opties":["is","are"],"antwoord":"is","vertaling":"Is er een toilet hier dichtbij?","waarom":6,"fout":{"are":7}},
+          {"zin":"There ___ four cafes in this town.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn vier cafés in deze stad.","waarom":97,"fout":{"is":110}},
+          {"zin":"___ there any shops at the station?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er winkels op het station?","waarom":63,"fout":{"is":64}}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"There ___ two cats in my room.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twee katten in mijn kamer.","waarom":8,"fout":{"is":9}},
+          {"zin":"There ___ a museum in this town.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een museum in deze stad.","waarom":69,"fout":{"are":111}},
+          {"zin":"There ___ four cafes in our street.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn vier cafés in onze straat.","waarom":97,"fout":{"is":110}},
+          {"zin":"There ___ two teachers on the bus.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn twee docenten in de bus.","waarom":28,"fout":{"is":112}},
+          {"zin":"There ___ a big mirror in the room.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een grote spiegel in de kamer.","waarom":113,"fout":{"are":114}},
+          {"zin":"There ___ five keys under the bed.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen vijf sleutels onder het bed.","waarom":36,"fout":{"is":37}},
+          {"zin":"___ a park in this town.","opties":["there is","there are","it is"],"antwoord":"there is","vertaling":"Er is een park in deze stad.","waarom":"*a park*: dat is er één. Dan gebruik je *there is*.","fout":{"there are":10,"it is":11}},
+          {"zin":"There ___ a tree in front of the school.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een boom voor de school.","waarom":98,"fout":{"are":115}},
+          {"zin":"There ___ three trees at the bus stop.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan drie bomen bij de bushalte.","waarom":89,"fout":{"is":90}},
+          {"zin":"There ___ a bird in the garden.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een vogel in de tuin.","waarom":53,"fout":{"are":54}}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ many people in the room.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn veel mensen in de kamer.","waarom":2,"fout":{"is":3}},
+          {"zin":"___ there any toilets in the hotel?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er toiletten in het hotel?","waarom":12,"fout":{"is":13}},
+          {"zin":"There ___ a TV in the room.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een tv in de kamer.","waarom":99,"fout":{"are":100}},
+          {"zin":"There ___ a red pen under the bed.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een rode pen onder het bed.","waarom":107,"fout":{"are":116}},
+          {"zin":"___ there any taxis near here?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er taxi's hier dichtbij?","waarom":51,"fout":{"is":52}},
+          {"zin":"___ there many people in this street?","opties":["is","are"],"antwoord":"are","vertaling":"Zijn er veel mensen in deze straat?","waarom":2,"fout":{"is":3}},
+          {"zin":"There ___ two books on the chair.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen twee boeken op de stoel.","waarom":30,"fout":{"is":117}},
+          {"zin":"There ___ a bus at the bus stop.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een bus bij de bushalte.","waarom":95,"fout":{"are":118}},
+          {"zin":"There ___ two cars behind the house.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan twee auto's achter het huis.","waarom":119,"fout":{"is":120}},
+          {"zin":"There ___ two spiders in my room.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twee spinnen in mijn kamer.","waarom":85,"fout":{"is":86}}] },
+        { "soort": "fout-zoeken", "opdracht": "Eén woord is fout. Klik op dat woord.", "vragen": [
+          {"zin":"There ___ four cafes near here.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn vier cafés hier dichtbij.","waarom":97},
+          {"zin":"There ___ a book on the chair.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een boek op de stoel.","waarom":0},
+          {"zin":"There ___ three letters on the floor.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen drie brieven op de vloer.","waarom":121},
+          {"zin":"There ___ a girl near the station.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een meisje dicht bij het station.","waarom":66},
+          {"zin":"There ___ two men at the bus stop.","foutWoord":"is","antwoord":"are","vertaling":"Er staan twee mannen bij de bushalte.","waarom":22},
+          {"zin":"There ___ a small shop near here.","foutWoord":"are","antwoord":"is","vertaling":"Er is een kleine winkel hier dichtbij.","waarom":57},
+          {"zin":"There ___ many shops in this town.","foutWoord":"is","antwoord":"are","vertaling":"Er zijn veel winkels in deze stad.","waarom":87},
+          {"zin":"There ___ a letter in the box.","foutWoord":"are","antwoord":"is","vertaling":"Er ligt een brief in de doos.","waarom":77},
+          {"zin":"There ___ four pens under the bed.","foutWoord":"is","antwoord":"are","vertaling":"Er liggen vier pennen onder het bed.","waarom":48},
+          {"zin":"There ___ a man in front of the school.","foutWoord":"are","antwoord":"is","vertaling":"Er staat een man voor de school.","waarom":20}] },
+        { "soort": "zin-kiezen", "opdracht": "Welke zin is goed?", "vragen": [
+          {"zin":"There ___ three birds in the garden.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten drie vogels in de tuin.","waarom":55,"fout":{"is":56}},
+          {"zin":"There ___ many shops near here.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn veel winkels hier dichtbij.","waarom":87,"fout":{"is":88}},
+          {"zin":"There ___ five boys in the room.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn vijf jongens in de kamer.","waarom":71,"fout":{"is":72}},
+          {"zin":"There ___ a book in the box.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een boek in de doos.","waarom":0,"fout":{"are":1}},
+          {"zin":"There ___ three letters on the table.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen drie brieven op de tafel.","waarom":121,"fout":{"is":122}},
+          {"zin":"There ___ a bike near the station.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een fiets dicht bij het station.","waarom":105,"fout":{"are":106}},
+          {"zin":"There ___ a small dog under the car.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een kleine hond onder de auto.","waarom":108,"fout":{"are":109}},
+          {"zin":"There ___ two spiders in the garden.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten twee spinnen in de tuin.","waarom":85,"fout":{"is":86}},
+          {"zin":"There ___ a small shop in this town.","opties":["is","are"],"antwoord":"is","vertaling":"Er is een kleine winkel in deze stad.","waarom":57,"fout":{"are":58}},
+          {"zin":"There ___ two parks in this town.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn twee parken in deze stad.","waarom":61,"fout":{"is":62}}] },
+        { "soort": "kiezen", "opdracht": "Hoeveel zijn het er? Kies het goede woord.", "vragen": [
+          {"zin":"There ___ a spider in the garden.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een spin in de tuin.","waarom":32,"fout":{"are":123}},
+          {"zin":"There ___ two banks near the beach.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn twee banken dicht bij het strand.","waarom":65,"fout":{"is":124}},
+          {"zin":"There ___ two teachers at the party.","opties":["is","are"],"antwoord":"are","vertaling":"Er zijn twee docenten op het feest.","waarom":28,"fout":{"is":112}},
+          {"zin":"There ___ a big mirror near the window.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een grote spiegel bij het raam.","waarom":113,"fout":{"are":114}},
+          {"zin":"There ___ a book on the floor.","opties":["is","are"],"antwoord":"is","vertaling":"Er ligt een boek op de vloer.","waarom":0,"fout":{"are":1}},
+          {"zin":"There ___ three letters in the box.","opties":["is","are"],"antwoord":"are","vertaling":"Er liggen drie brieven in de doos.","waarom":121,"fout":{"is":122}},
+          {"zin":"There ___ three buses near the station.","opties":["is","are"],"antwoord":"are","vertaling":"Er staan drie bussen dicht bij het station.","waarom":67,"fout":{"is":102}},
+          {"zin":"There ___ a girl in front of the school.","opties":["is","are"],"antwoord":"is","vertaling":"Er staat een meisje voor de school.","waarom":66,"fout":{"are":101}},
+          {"zin":"There ___ a cat under the car.","opties":["is","are"],"antwoord":"is","vertaling":"Er zit een kat onder de auto.","waarom":24,"fout":{"are":25}},
+          {"zin":"There ___ ten rabbits in the garden.","opties":["is","are"],"antwoord":"are","vertaling":"Er zitten tien konijnen in de tuin.","waarom":"*Ten rabbits*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Ten rabbits*: dat zijn er meer."}}] }
+      ] },
+    { "type": "ordenen", "moeilijk": 2, "titel": "Zet de woorden op volgorde", "fout": {"begintMet":{"woorden":["is","are","isn't","aren't"],"tekst":"Zo begint een vraag. Begin met *there*."},"anders":"Begin met *there*. Dan komt *is* of *are*. Dan wat er is. Dan de rest."},
+      "slides": [
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zit een spin in het bad.","woorden":["in","is","bath","a","there","the","spider"],"antwoord":"There is a spider in the bath.","waarom":"Eerst *there is*. Dan wat er is: *a spider*. Dan de rest: *in the bath*.","ookGoed":["In the bath there is a spider."]},
+          {"vertaling":"Er zijn twee ramen in mijn kamer.","woorden":["two","my","are","in","windows","there","room"],"antwoord":"There are two windows in my room.","waarom":"Eerst *there are*. Dan wat er is: *two windows*. Dan de rest: *in my room*.","ookGoed":["In my room there are two windows."]},
+          {"vertaling":"Er is een bank bij het station.","woorden":["the","there","near","bank","a","station","is"],"antwoord":"There is a bank near the station.","waarom":"Eerst *there is*. Dan wat er is: *a bank*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a bank."]},
+          {"vertaling":"Er liggen geen eieren in de koelkast.","woorden":["in","there","no","fridge","are","the","eggs"],"antwoord":"There are no eggs in the fridge.","waarom":"Eerst *there are*. Dan wat er is: *no eggs*. Dan de rest: *in the fridge*.","ookGoed":["In the fridge there are no eggs."]},
+          {"vertaling":"Er rijdt op zondag geen bus.","woorden":["on","isn't","a","there","bus","Sunday"],"antwoord":"There isn't a bus on Sunday.","waarom":"Eerst *there isn't*. Dan wat er is: *a bus*. Dan de rest: *on Sunday*.","ookGoed":["On Sunday there isn't a bus."]},
+          {"vertaling":"Er zitten dertig leerlingen in mijn klas.","woorden":["class","are","thirty","in","there","my","students"],"antwoord":"There are thirty students in my class.","waarom":"Eerst *there are*. Dan wat er is: *thirty students*. Dan de rest: *in my class*.","ookGoed":["In my class there are thirty students."]},
+          {"vertaling":"Er is een bericht voor jou.","woorden":["you","for","a","message","is","there"],"antwoord":"There is a message for you.","waarom":"Eerst *there is*. Dan wat er is: *a message*. Dan de rest: *for you*."},
+          {"vertaling":"Er staan veel bomen in het park.","woorden":["in","a","the","trees","of","are","there","park","lot"],"antwoord":"There are a lot of trees in the park.","waarom":"Eerst *there are*. Dan wat er is: *a lot of trees*. Dan de rest: *in the park*.","ookGoed":["In the park there are a lot of trees."]},
+          {"vertaling":"Er is vanavond een feest.","woorden":["party","a","is","tonight","there"],"antwoord":"There is a party tonight.","waarom":"Eerst *there is*. Dan wat er is: *a party*. Dan de rest: *tonight*.","ookGoed":["Tonight there is a party."]},
+          {"vertaling":"Er rijden vandaag geen treinen.","woorden":["any","trains","aren't","there","today"],"antwoord":"There aren't any trains today.","waarom":"Eerst *there aren't*. Dan wat er is: *any trains*. Dan de rest: *today*.","ookGoed":["Today there aren't any trains."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er zitten tien spelers in het team.","woorden":["the","team","players","there","ten","is","are","in"],"over":"is","antwoord":"There are ten players in the team.","waarom":"Eerst *there are*. Dan wat er is: *ten players*. Dan de rest: *in the team*.","ookGoed":["In the team there are ten players."]},
+          {"vertaling":"Er is een douche in mijn kamer.","woorden":["my","a","room","in","is","shower","are","there"],"over":"are","antwoord":"There is a shower in my room.","waarom":"Eerst *there is*. Dan wat er is: *a shower*. Dan de rest: *in my room*.","ookGoed":["In my room there is a shower."]},
+          {"vertaling":"Er is hier geen lift.","woorden":["isn't","a","here","lift","no","there"],"over":"no","antwoord":"There isn't a lift here.","waarom":"Eerst *there isn't*. Dan wat er is: *a lift*. Dan de rest: *here*.","ookGoed":["Here there isn't a lift."]},
+          {"vertaling":"Er zit een konijn onder de auto.","woorden":["rabbit","car","under","are","is","a","there","the"],"over":"are","antwoord":"There is a rabbit under the car.","waarom":"Eerst *there is*. Dan wat er is: *a rabbit*. Dan de rest: *under the car*.","ookGoed":["Under the car there is a rabbit."]},
+          {"vertaling":"Er is een museum hier dichtbij.","woorden":["a","museum","here","is","there","near","are"],"over":"are","antwoord":"There is a museum near here.","waarom":"Eerst *there is*. Dan wat er is: *a museum*. Dan de rest: *near here*.","ookGoed":["Near here there is a museum."]},
+          {"vertaling":"Er zijn veel hotels hier dichtbij.","woorden":["hotels","here","many","there","near","are","is"],"over":"is","antwoord":"There are many hotels near here.","waarom":"Eerst *there are*. Dan wat er is: *many hotels*. Dan de rest: *near here*.","ookGoed":["Near here there are many hotels."]},
+          {"vertaling":"Er ligt een brief op de stoel.","woorden":["letter","is","the","a","there","chair","on","are"],"over":"are","antwoord":"There is a letter on the chair.","waarom":"Eerst *there is*. Dan wat er is: *a letter*. Dan de rest: *on the chair*.","ookGoed":["On the chair there is a letter."]},
+          {"vertaling":"Er liggen twee telefoons onder het bed.","woorden":["are","under","is","phones","bed","there","two","the"],"over":"is","antwoord":"There are two phones under the bed.","waarom":"Eerst *there are*. Dan wat er is: *two phones*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there are two phones."]},
+          {"vertaling":"Er staat een bus voor de school.","woorden":["front","is","there","school","a","are","bus","in","the","of"],"over":"are","antwoord":"There is a bus in front of the school.","waarom":"Eerst *there is*. Dan wat er is: *a bus*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there is a bus."]},
+          {"vertaling":"Er staan tien fietsen bij de bushalte.","woorden":["the","bikes","bus","ten","there","is","stop","are","at"],"over":"is","antwoord":"There are ten bikes at the bus stop.","waarom":"Eerst *there are*. Dan wat er is: *ten bikes*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there are ten bikes."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er is een bushalte in deze straat.","woorden":["in","stop","this","a","bus","street","there","is"],"antwoord":"There is a bus stop in this street.","waarom":"Eerst *there is*. Dan wat er is: *a bus stop*. Dan de rest: *in this street*.","ookGoed":["In this street there is a bus stop."]},
+          {"vertaling":"Er zijn twee honden in de tuin.","woorden":["dogs","the","in","two","are","garden","there"],"antwoord":"There are two dogs in the garden.","waarom":"Eerst *there are*. Dan wat er is: *two dogs*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are two dogs."]},
+          {"vertaling":"Er is een brief voor jouw moeder.","woorden":["for","a","is","there","letter","mother","your"],"antwoord":"There is a letter for your mother.","waarom":"Eerst *there is*. Dan wat er is: *a letter*. Dan de rest: *for your mother*."},
+          {"vertaling":"Er staan geen stoelen in deze kamer.","woorden":["any","chairs","this","there","room","aren't","in"],"antwoord":"There aren't any chairs in this room.","waarom":"Eerst *there aren't*. Dan wat er is: *any chairs*. Dan de rest: *in this room*.","ookGoed":["In this room there aren't any chairs."]},
+          {"vertaling":"Er staat een tv in de hal.","woorden":["hall","the","there","is","in","a","TV"],"antwoord":"There is a TV in the hall.","waarom":"Eerst *there is*. Dan wat er is: *a TV*. Dan de rest: *in the hall*.","ookGoed":["In the hall there is a TV."]},
+          {"vertaling":"Er ligt een sleutel op de tafel.","woorden":["on","table","is","there","the","a","key"],"antwoord":"There is a key on the table.","waarom":"Eerst *there is*. Dan wat er is: *a key*. Dan de rest: *on the table*.","ookGoed":["On the table there is a key."]},
+          {"vertaling":"Er liggen twee telefoons op de vloer.","woorden":["two","floor","there","the","are","phones","on"],"antwoord":"There are two phones on the floor.","waarom":"Eerst *there are*. Dan wat er is: *two phones*. Dan de rest: *on the floor*.","ookGoed":["On the floor there are two phones."]},
+          {"vertaling":"Er staat een boom achter het huis.","woorden":["a","tree","there","the","is","behind","house"],"antwoord":"There is a tree behind the house.","waarom":"Eerst *there is*. Dan wat er is: *a tree*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there is a tree."]},
+          {"vertaling":"Er staan tien fietsen voor de school.","woorden":["in","front","are","there","of","bikes","ten","the","school"],"antwoord":"There are ten bikes in front of the school.","waarom":"Eerst *there are*. Dan wat er is: *ten bikes*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there are ten bikes."]},
+          {"vertaling":"Er zit een vogel in mijn kamer.","woorden":["bird","room","my","there","a","in","is"],"antwoord":"There is a bird in my room.","waarom":"Eerst *there is*. Dan wat er is: *a bird*. Dan de rest: *in my room*.","ookGoed":["In my room there is a bird."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten twee spinnen onder de auto.","woorden":["are","under","spiders","the","car","two","there"],"antwoord":"There are two spiders under the car.","waarom":"Eerst *there are*. Dan wat er is: *two spiders*. Dan de rest: *under the car*.","ookGoed":["Under the car there are two spiders."]},
+          {"vertaling":"Er is een park hier dichtbij.","woorden":["is","park","there","here","a","near"],"antwoord":"There is a park near here.","waarom":"Eerst *there is*. Dan wat er is: *a park*. Dan de rest: *near here*.","ookGoed":["Near here there is a park."]},
+          {"vertaling":"Er zijn veel hotels in deze stad.","woorden":["town","many","there","are","this","hotels","in"],"antwoord":"There are many hotels in this town.","waarom":"Eerst *there are*. Dan wat er is: *many hotels*. Dan de rest: *in this town*.","ookGoed":["In this town there are many hotels."]},
+          {"vertaling":"Er zijn tien kinderen in de bus.","woorden":["ten","are","on","there","bus","children","the"],"antwoord":"There are ten children on the bus.","waarom":"Eerst *there are*. Dan wat er is: *ten children*. Dan de rest: *on the bus*.","ookGoed":["On the bus there are ten children."]},
+          {"vertaling":"Er staat een kleine tafel in de kamer.","woorden":["room","is","the","there","in","a","small","table"],"antwoord":"There is a small table in the room.","waarom":"Eerst *there is*. Dan wat er is: *a small table*. Dan de rest: *in the room*.","ookGoed":["In the room there is a small table."]},
+          {"vertaling":"Er ligt een brief op de vloer.","woorden":["letter","on","there","is","a","floor","the"],"antwoord":"There is a letter on the floor.","waarom":"Eerst *there is*. Dan wat er is: *a letter*. Dan de rest: *on the floor*.","ookGoed":["On the floor there is a letter."]},
+          {"vertaling":"Er liggen vijf sleutels in de doos.","woorden":["are","box","the","five","in","there","keys"],"antwoord":"There are five keys in the box.","waarom":"Eerst *there are*. Dan wat er is: *five keys*. Dan de rest: *in the box*.","ookGoed":["In the box there are five keys."]},
+          {"vertaling":"Er staat een bus dicht bij het station.","woorden":["is","bus","there","near","station","a","the"],"antwoord":"There is a bus near the station.","waarom":"Eerst *there is*. Dan wat er is: *a bus*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a bus."]},
+          {"vertaling":"Er staan drie bomen achter het huis.","woorden":["trees","there","three","the","house","behind","are"],"antwoord":"There are three trees behind the house.","waarom":"Eerst *there are*. Dan wat er is: *three trees*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there are three trees."]},
+          {"vertaling":"Er zit een kleine hond in de tuin.","woorden":["is","small","dog","the","in","garden","there","a"],"antwoord":"There is a small dog in the garden.","waarom":"Eerst *there is*. Dan wat er is: *a small dog*. Dan de rest: *in the garden*.","ookGoed":["In the garden there is a small dog."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er zit een vogel achter de deur.","woorden":["behind","the","there","is","a","bird","are","door"],"over":"are","antwoord":"There is a bird behind the door.","waarom":"Eerst *there is*. Dan wat er is: *a bird*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there is a bird."]},
+          {"vertaling":"Er is een café dicht bij het strand.","woorden":["beach","there","are","is","the","cafe","near","a"],"over":"are","antwoord":"There is a cafe near the beach.","waarom":"Eerst *there is*. Dan wat er is: *a cafe*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there is a cafe."]},
+          {"vertaling":"Er zijn vier cafés dicht bij het strand.","woorden":["cafes","the","are","there","four","beach","near","is"],"over":"is","antwoord":"There are four cafes near the beach.","waarom":"Eerst *there are*. Dan wat er is: *four cafes*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there are four cafes."]},
+          {"vertaling":"Er ligt een appel onder het bed.","woorden":["is","apple","the","bed","are","under","an","there"],"over":"are","antwoord":"There is an apple under the bed.","waarom":"Eerst *there is*. Dan wat er is: *an apple*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there is an apple."]},
+          {"vertaling":"Er liggen zes appels op de tafel.","woorden":["six","on","apples","table","the","is","are","there"],"over":"is","antwoord":"There are six apples on the table.","waarom":"Eerst *there are*. Dan wat er is: *six apples*. Dan de rest: *on the table*.","ookGoed":["On the table there are six apples."]},
+          {"vertaling":"Er staat een boom dicht bij het station.","woorden":["near","are","is","a","station","the","there","tree"],"over":"are","antwoord":"There is a tree near the station.","waarom":"Eerst *there is*. Dan wat er is: *a tree*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a tree."]},
+          {"vertaling":"Er staan drie bomen dicht bij het station.","woorden":["near","trees","the","are","is","three","station","there"],"over":"is","antwoord":"There are three trees near the station.","waarom":"Eerst *there are*. Dan wat er is: *three trees*. Dan de rest: *near the station*.","ookGoed":["Near the station there are three trees."]},
+          {"vertaling":"Er zit een kat in de tuin.","woorden":["cat","in","are","the","garden","there","is","a"],"over":"are","antwoord":"There is a cat in the garden.","waarom":"Eerst *there is*. Dan wat er is: *a cat*. Dan de rest: *in the garden*.","ookGoed":["In the garden there is a cat."]},
+          {"vertaling":"Er is een hotel in deze stad.","woorden":["in","there","a","town","are","hotel","is","this"],"over":"are","antwoord":"There is a hotel in this town.","waarom":"Eerst *there is*. Dan wat er is: *a hotel*. Dan de rest: *in this town*.","ookGoed":["In this town there is a hotel."]},
+          {"vertaling":"Er zijn twee banken in deze stad.","woorden":["are","banks","this","town","is","in","two","there"],"over":"is","antwoord":"There are two banks in this town.","waarom":"Eerst *there are*. Dan wat er is: *two banks*. Dan de rest: *in this town*.","ookGoed":["In this town there are two banks."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten drie vogels in mijn kamer.","woorden":["birds","there","my","room","three","in","are"],"antwoord":"There are three birds in my room.","waarom":"Eerst *there are*. Dan wat er is: *three birds*. Dan de rest: *in my room*.","ookGoed":["In my room there are three birds."]},
+          {"vertaling":"Er is een kleine winkel dicht bij het strand.","woorden":["near","shop","there","beach","is","small","a","the"],"antwoord":"There is a small shop near the beach.","waarom":"Eerst *there is*. Dan wat er is: *a small shop*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there is a small shop."]},
+          {"vertaling":"Er zijn twee parken dicht bij het strand.","woorden":["the","two","parks","near","are","beach","there"],"antwoord":"There are two parks near the beach.","waarom":"Eerst *there are*. Dan wat er is: *two parks*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there are two parks."]},
+          {"vertaling":"Er zijn twee docenten in de kamer.","woorden":["the","there","two","are","room","teachers","in"],"antwoord":"There are two teachers in the room.","waarom":"Eerst *there are*. Dan wat er is: *two teachers*. Dan de rest: *in the room*.","ookGoed":["In the room there are two teachers."]},
+          {"vertaling":"Er staat een bed bij het raam.","woorden":["near","window","the","is","there","a","bed"],"antwoord":"There is a bed near the window.","waarom":"Eerst *there is*. Dan wat er is: *a bed*. Dan de rest: *near the window*.","ookGoed":["Near the window there is a bed."]},
+          {"vertaling":"Er ligt een rode pen in de doos.","woorden":["box","red","the","a","pen","in","there","is"],"antwoord":"There is a red pen in the box.","waarom":"Eerst *there is*. Dan wat er is: *a red pen*. Dan de rest: *in the box*.","ookGoed":["In the box there is a red pen."]},
+          {"vertaling":"Er liggen drie brieven onder het bed.","woorden":["the","there","bed","are","letters","under","three"],"antwoord":"There are three letters under the bed.","waarom":"Eerst *there are*. Dan wat er is: *three letters*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there are three letters."]},
+          {"vertaling":"Er staat een boom bij de bushalte.","woorden":["bus","there","the","stop","tree","is","at","a"],"antwoord":"There is a tree at the bus stop.","waarom":"Eerst *there is*. Dan wat er is: *a tree*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there is a tree."]},
+          {"vertaling":"Er staan twee auto's bij de bushalte.","woorden":["cars","there","stop","bus","are","two","at","the"],"antwoord":"There are two cars at the bus stop.","waarom":"Eerst *there are*. Dan wat er is: *two cars*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there are two cars."]},
+          {"vertaling":"Er zit een konijn achter de deur.","woorden":["a","rabbit","the","is","behind","there","door"],"antwoord":"There is a rabbit behind the door.","waarom":"Eerst *there is*. Dan wat er is: *a rabbit*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there is a rabbit."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er ligt een rode pen op de vloer.","woorden":["red","pen","the","are","there","floor","on","a","is"],"over":"are","antwoord":"There is a red pen on the floor.","waarom":"Eerst *there is*. Dan wat er is: *a red pen*. Dan de rest: *on the floor*.","ookGoed":["On the floor there is a red pen."]},
+          {"vertaling":"Er liggen vijf sleutels op de stoel.","woorden":["keys","on","five","is","are","chair","the","there"],"over":"is","antwoord":"There are five keys on the chair.","waarom":"Eerst *there are*. Dan wat er is: *five keys*. Dan de rest: *on the chair*.","ookGoed":["On the chair there are five keys."]},
+          {"vertaling":"Er staat een fiets bij de bushalte.","woorden":["a","are","bike","is","the","at","bus","there","stop"],"over":"are","antwoord":"There is a bike at the bus stop.","waarom":"Eerst *there is*. Dan wat er is: *a bike*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there is a bike."]},
+          {"vertaling":"Er staan tien fietsen achter het huis.","woorden":["behind","are","is","there","ten","house","bikes","the"],"over":"is","antwoord":"There are ten bikes behind the house.","waarom":"Eerst *there are*. Dan wat er is: *ten bikes*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there are ten bikes."]},
+          {"vertaling":"Er zit een kleine hond in mijn kamer.","woorden":["are","a","in","is","room","my","there","dog","small"],"over":"are","antwoord":"There is a small dog in my room.","waarom":"Eerst *there is*. Dan wat er is: *a small dog*. Dan de rest: *in my room*.","ookGoed":["In my room there is a small dog."]},
+          {"vertaling":"Er is een bank in onze straat.","woorden":["is","there","a","are","street","our","in","bank"],"over":"are","antwoord":"There is a bank in our street.","waarom":"Eerst *there is*. Dan wat er is: *a bank*. Dan de rest: *in our street*.","ookGoed":["In our street there is a bank."]},
+          {"vertaling":"Er zijn vier cafés hier dichtbij.","woorden":["are","cafes","near","there","four","is","here"],"over":"is","antwoord":"There are four cafes near here.","waarom":"Eerst *there are*. Dan wat er is: *four cafes*. Dan de rest: *near here*.","ookGoed":["Near here there are four cafes."]},
+          {"vertaling":"Er ligt een boek op de stoel.","woorden":["on","chair","are","book","there","is","a","the"],"over":"are","antwoord":"There is a book on the chair.","waarom":"Eerst *there is*. Dan wat er is: *a book*. Dan de rest: *on the chair*.","ookGoed":["On the chair there is a book."]},
+          {"vertaling":"Er liggen drie brieven op de vloer.","woorden":["the","on","are","is","letters","three","floor","there"],"over":"is","antwoord":"There are three letters on the floor.","waarom":"Eerst *there are*. Dan wat er is: *three letters*. Dan de rest: *on the floor*.","ookGoed":["On the floor there are three letters."]},
+          {"vertaling":"Er staat een meisje dicht bij het station.","woorden":["girl","is","a","near","there","the","are","station"],"over":"are","antwoord":"There is a girl near the station.","waarom":"Eerst *there is*. Dan wat er is: *a girl*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a girl."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten twee katten in de tuin.","woorden":["the","are","cats","garden","two","there","in"],"antwoord":"There are two cats in the garden.","waarom":"Eerst *there are*. Dan wat er is: *two cats*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are two cats."]},
+          {"vertaling":"Er is een café in deze stad.","woorden":["this","town","a","cafe","is","there","in"],"antwoord":"There is a cafe in this town.","waarom":"Eerst *there is*. Dan wat er is: *a cafe*. Dan de rest: *in this town*.","ookGoed":["In this town there is a cafe."]},
+          {"vertaling":"Er zijn veel hotels in onze straat.","woorden":["are","hotels","there","street","our","in","many"],"antwoord":"There are many hotels in our street.","waarom":"Eerst *there are*. Dan wat er is: *many hotels*. Dan de rest: *in our street*.","ookGoed":["In our street there are many hotels."]},
+          {"vertaling":"Er zijn veel mensen op het feest.","woorden":["party","the","at","are","people","there","many"],"antwoord":"There are many people at the party.","waarom":"Eerst *there are*. Dan wat er is: *many people*. Dan de rest: *at the party*.","ookGoed":["At the party there are many people."]},
+          {"vertaling":"Er staat een grote spiegel in de hal.","woorden":["big","in","mirror","the","a","hall","is","there"],"antwoord":"There is a big mirror in the hall.","waarom":"Eerst *there is*. Dan wat er is: *a big mirror*. Dan de rest: *in the hall*.","ookGoed":["In the hall there is a big mirror."]},
+          {"vertaling":"Er ligt een boek onder het bed.","woorden":["the","book","there","a","is","bed","under"],"antwoord":"There is a book under the bed.","waarom":"Eerst *there is*. Dan wat er is: *a book*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there is a book."]},
+          {"vertaling":"Er liggen twee boeken op de tafel.","woorden":["table","are","two","the","books","on","there"],"antwoord":"There are two books on the table.","waarom":"Eerst *there are*. Dan wat er is: *two books*. Dan de rest: *on the table*.","ookGoed":["On the table there are two books."]},
+          {"vertaling":"Er staat een fiets voor de school.","woorden":["is","bike","in","a","front","the","there","school","of"],"antwoord":"There is a bike in front of the school.","waarom":"Eerst *there is*. Dan wat er is: *a bike*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there is a bike."]},
+          {"vertaling":"Er staan tien fietsen dicht bij het station.","woorden":["bikes","the","there","near","station","are","ten"],"antwoord":"There are ten bikes near the station.","waarom":"Eerst *there are*. Dan wat er is: *ten bikes*. Dan de rest: *near the station*.","ookGoed":["Near the station there are ten bikes."]},
+          {"vertaling":"Er zit een spin onder de auto.","woorden":["a","there","car","under","spider","is","the"],"antwoord":"There is a spider under the car.","waarom":"Eerst *there is*. Dan wat er is: *a spider*. Dan de rest: *under the car*.","ookGoed":["Under the car there is a spider."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten drie vogels achter de deur.","woorden":["door","birds","are","the","behind","there","three"],"antwoord":"There are three birds behind the door.","waarom":"Eerst *there are*. Dan wat er is: *three birds*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there are three birds."]},
+          {"vertaling":"Er is een hotel hier dichtbij.","woorden":["is","here","near","there","hotel","a"],"antwoord":"There is a hotel near here.","waarom":"Eerst *there is*. Dan wat er is: *a hotel*. Dan de rest: *near here*.","ookGoed":["Near here there is a hotel."]},
+          {"vertaling":"Er zijn twee banken hier dichtbij.","woorden":["here","near","two","banks","are","there"],"antwoord":"There are two banks near here.","waarom":"Eerst *there are*. Dan wat er is: *two banks*. Dan de rest: *near here*.","ookGoed":["Near here there are two banks."]},
+          {"vertaling":"Er zijn vijf jongens op het feest.","woorden":["boys","at","five","there","the","are","party"],"antwoord":"There are five boys at the party.","waarom":"Eerst *there are*. Dan wat er is: *five boys*. Dan de rest: *at the party*.","ookGoed":["At the party there are five boys."]},
+          {"vertaling":"Er staat een bed in de kamer.","woorden":["the","there","is","bed","a","room","in"],"antwoord":"There is a bed in the room.","waarom":"Eerst *there is*. Dan wat er is: *a bed*. Dan de rest: *in the room*.","ookGoed":["In the room there is a bed."]},
+          {"vertaling":"Er ligt een sleutel op de stoel.","woorden":["on","chair","is","there","key","the","a"],"antwoord":"There is a key on the chair.","waarom":"Eerst *there is*. Dan wat er is: *a key*. Dan de rest: *on the chair*.","ookGoed":["On the chair there is a key."]},
+          {"vertaling":"Er liggen twee telefoons op de stoel.","woorden":["two","the","there","on","phones","are","chair"],"antwoord":"There are two phones on the chair.","waarom":"Eerst *there are*. Dan wat er is: *two phones*. Dan de rest: *on the chair*.","ookGoed":["On the chair there are two phones."]},
+          {"vertaling":"Er staat een man achter het huis.","woorden":["house","a","man","is","behind","there","the"],"antwoord":"There is a man behind the house.","waarom":"Eerst *there is*. Dan wat er is: *a man*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there is a man."]},
+          {"vertaling":"Er staan twee mannen achter het huis.","woorden":["two","the","are","men","there","house","behind"],"antwoord":"There are two men behind the house.","waarom":"Eerst *there are*. Dan wat er is: *two men*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there are two men."]},
+          {"vertaling":"Er zit een kat in mijn kamer.","woorden":["my","there","a","in","cat","is","room"],"antwoord":"There is a cat in my room.","waarom":"Eerst *there is*. Dan wat er is: *a cat*. Dan de rest: *in my room*.","ookGoed":["In my room there is a cat."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er staan twee mannen bij de bushalte.","woorden":["are","at","men","the","is","bus","two","there","stop"],"over":"is","antwoord":"There are two men at the bus stop.","waarom":"Eerst *there are*. Dan wat er is: *two men*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there are two men."]},
+          {"vertaling":"Er is een kleine winkel hier dichtbij.","woorden":["a","here","there","small","are","shop","is","near"],"over":"are","antwoord":"There is a small shop near here.","waarom":"Eerst *there is*. Dan wat er is: *a small shop*. Dan de rest: *near here*.","ookGoed":["Near here there is a small shop."]},
+          {"vertaling":"Er zijn veel winkels in deze stad.","woorden":["many","there","in","are","is","this","town","shops"],"over":"is","antwoord":"There are many shops in this town.","waarom":"Eerst *there are*. Dan wat er is: *many shops*. Dan de rest: *in this town*.","ookGoed":["In this town there are many shops."]},
+          {"vertaling":"Er ligt een brief in de doos.","woorden":["the","letter","in","a","are","box","is","there"],"over":"are","antwoord":"There is a letter in the box.","waarom":"Eerst *there is*. Dan wat er is: *a letter*. Dan de rest: *in the box*.","ookGoed":["In the box there is a letter."]},
+          {"vertaling":"Er liggen vier pennen onder het bed.","woorden":["pens","under","is","there","four","the","are","bed"],"over":"is","antwoord":"There are four pens under the bed.","waarom":"Eerst *there are*. Dan wat er is: *four pens*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there are four pens."]},
+          {"vertaling":"Er staat een man voor de school.","woorden":["a","school","in","is","of","front","man","the","are","there"],"over":"are","antwoord":"There is a man in front of the school.","waarom":"Eerst *there is*. Dan wat er is: *a man*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there is a man."]},
+          {"vertaling":"Er staan vijf meisjes dicht bij het station.","woorden":["near","station","the","girls","five","are","there","is"],"over":"is","antwoord":"There are five girls near the station.","waarom":"Eerst *there are*. Dan wat er is: *five girls*. Dan de rest: *near the station*.","ookGoed":["Near the station there are five girls."]},
+          {"vertaling":"Er is een park in deze stad.","woorden":["in","this","there","park","a","are","is","town"],"over":"are","antwoord":"There is a park in this town.","waarom":"Eerst *there is*. Dan wat er is: *a park*. Dan de rest: *in this town*.","ookGoed":["In this town there is a park."]},
+          {"vertaling":"Er zijn veel hotels dicht bij het strand.","woorden":["is","the","hotels","many","near","beach","there","are"],"over":"is","antwoord":"There are many hotels near the beach.","waarom":"Eerst *there are*. Dan wat er is: *many hotels*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there are many hotels."]},
+          {"vertaling":"Er ligt een telefoon op de vloer.","woorden":["floor","the","is","are","phone","a","there","on"],"over":"are","antwoord":"There is a phone on the floor.","waarom":"Eerst *there is*. Dan wat er is: *a phone*. Dan de rest: *on the floor*.","ookGoed":["On the floor there is a phone."]}] },
+        { "soort": "ordenen", "opdracht": "Zeg het anders. Begin met *there*.", "vragen": [
+          {"van":"Two boys are at the door.","vertaling":"Er staan twee jongens bij de deur.","woorden":["the","at","boys","door","are","there","two"],"antwoord":"There are two boys at the door.","waarom":125},
+          {"van":"A bag is on the bed.","vertaling":"Er ligt een tas op het bed.","woorden":["the","bed","on","a","bag","is","there"],"antwoord":"There is a bag on the bed.","waarom":125},
+          {"van":"Four shoes are on the bed.","vertaling":"Er liggen vier schoenen op het bed.","woorden":["bed","are","there","shoes","on","four","the"],"antwoord":"There are four shoes on the bed.","waarom":125},
+          {"van":"A coat is behind the sofa.","vertaling":"Er ligt een jas achter de bank.","woorden":["the","is","sofa","there","coat","behind","a"],"antwoord":"There is a coat behind the sofa.","waarom":125},
+          {"van":"Three coats are in the bathroom.","vertaling":"Er liggen drie jassen in de badkamer.","woorden":["in","there","are","the","three","coats","bathroom"],"antwoord":"There are three coats in the bathroom.","waarom":125},
+          {"van":"A shoe is in the bathroom.","vertaling":"Er ligt een schoen in de badkamer.","woorden":["is","the","there","bathroom","in","a","shoe"],"antwoord":"There is a shoe in the bathroom.","waarom":125},
+          {"van":"Two bags are behind the sofa.","vertaling":"Er liggen twee tassen achter de bank.","woorden":["behind","are","two","there","the","bags","sofa"],"antwoord":"There are two bags behind the sofa.","waarom":125},
+          {"van":"A shoe is on the bed.","vertaling":"Er ligt een schoen op het bed.","woorden":["on","shoe","bed","the","a","there","is"],"antwoord":"There is a shoe on the bed.","waarom":125},
+          {"van":"Three coats are on the bed.","vertaling":"Er liggen drie jassen op het bed.","woorden":["three","coats","bed","on","are","there","the"],"antwoord":"There are three coats on the bed.","waarom":125},
+          {"van":"A coat is in the bathroom.","vertaling":"Er ligt een jas in de badkamer.","woorden":["in","coat","the","bathroom","is","a","there"],"antwoord":"There is a coat in the bathroom.","waarom":125}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten twee katten onder de auto.","woorden":["are","the","under","car","cats","there","two"],"antwoord":"There are two cats under the car.","waarom":"Eerst *there are*. Dan wat er is: *two cats*. Dan de rest: *under the car*.","ookGoed":["Under the car there are two cats."]},
+          {"vertaling":"Er is een park in onze straat.","woorden":["park","our","a","is","in","street","there"],"antwoord":"There is a park in our street.","waarom":"Eerst *there is*. Dan wat er is: *a park*. Dan de rest: *in our street*.","ookGoed":["In our street there is a park."]},
+          {"vertaling":"Er zijn drie musea in deze stad.","woorden":["three","in","museums","there","this","are","town"],"antwoord":"There are three museums in this town.","waarom":"Eerst *there are*. Dan wat er is: *three museums*. Dan de rest: *in this town*.","ookGoed":["In this town there are three museums."]},
+          {"vertaling":"Er zijn veel mensen in de tuin.","woorden":["many","garden","there","in","the","people","are"],"antwoord":"There are many people in the garden.","waarom":"Eerst *there are*. Dan wat er is: *many people*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are many people."]},
+          {"vertaling":"Er staat een kleine tafel in de hal.","woorden":["hall","table","is","in","a","small","there","the"],"antwoord":"There is a small table in the hall.","waarom":"Eerst *there is*. Dan wat er is: *a small table*. Dan de rest: *in the hall*.","ookGoed":["In the hall there is a small table."]},
+          {"vertaling":"Er ligt een telefoon op de tafel.","woorden":["phone","a","table","is","on","the","there"],"antwoord":"There is a phone on the table.","waarom":"Eerst *there is*. Dan wat er is: *a phone*. Dan de rest: *on the table*.","ookGoed":["On the table there is a phone."]},
+          {"vertaling":"Er liggen vier pennen op de vloer.","woorden":["are","floor","there","four","the","pens","on"],"antwoord":"There are four pens on the floor.","waarom":"Eerst *there are*. Dan wat er is: *four pens*. Dan de rest: *on the floor*.","ookGoed":["On the floor there are four pens."]},
+          {"vertaling":"Er staat een auto dicht bij het station.","woorden":["car","near","station","there","a","the","is"],"antwoord":"There is a car near the station.","waarom":"Eerst *there is*. Dan wat er is: *a car*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a car."]},
+          {"vertaling":"Er staan vijf meisjes voor de school.","woorden":["five","girls","school","of","the","there","are","front","in"],"antwoord":"There are five girls in front of the school.","waarom":"Eerst *there are*. Dan wat er is: *five girls*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there are five girls."]},
+          {"vertaling":"Er zit een konijn in de tuin.","woorden":["in","rabbit","a","is","garden","the","there"],"antwoord":"There is a rabbit in the garden.","waarom":"Eerst *there is*. Dan wat er is: *a rabbit*. Dan de rest: *in the garden*.","ookGoed":["In the garden there is a rabbit."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten twee spinnen achter de deur.","woorden":["two","door","are","the","there","spiders","behind"],"antwoord":"There are two spiders behind the door.","waarom":"Eerst *there are*. Dan wat er is: *two spiders*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there are two spiders."]},
+          {"vertaling":"Er is een bank dicht bij het strand.","woorden":["the","a","beach","there","near","bank","is"],"antwoord":"There is a bank near the beach.","waarom":"Eerst *there is*. Dan wat er is: *a bank*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there is a bank."]},
+          {"vertaling":"Er zijn veel winkels dicht bij het strand.","woorden":["many","the","there","near","shops","beach","are"],"antwoord":"There are many shops near the beach.","waarom":"Eerst *there are*. Dan wat er is: *many shops*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there are many shops."]},
+          {"vertaling":"Er zijn tien kinderen in de kamer.","woorden":["the","are","children","in","ten","room","there"],"antwoord":"There are ten children in the room.","waarom":"Eerst *there are*. Dan wat er is: *ten children*. Dan de rest: *in the room*.","ookGoed":["In the room there are ten children."]},
+          {"vertaling":"Er staat een tv bij het raam.","woorden":["window","TV","is","the","near","there","a"],"antwoord":"There is a TV near the window.","waarom":"Eerst *there is*. Dan wat er is: *a TV*. Dan de rest: *near the window*.","ookGoed":["Near the window there is a TV."]},
+          {"vertaling":"Er ligt een appel op de vloer.","woorden":["floor","on","apple","an","the","there","is"],"antwoord":"There is an apple on the floor.","waarom":"Eerst *there is*. Dan wat er is: *an apple*. Dan de rest: *on the floor*.","ookGoed":["On the floor there is an apple."]},
+          {"vertaling":"Er liggen zes appels in de doos.","woorden":["box","in","six","the","apples","there","are"],"antwoord":"There are six apples in the box.","waarom":"Eerst *there are*. Dan wat er is: *six apples*. Dan de rest: *in the box*.","ookGoed":["In the box there are six apples."]},
+          {"vertaling":"Er staat een meisje bij de bushalte.","woorden":["the","a","girl","is","at","stop","there","bus"],"antwoord":"There is a girl at the bus stop.","waarom":"Eerst *there is*. Dan wat er is: *a girl*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there is a girl."]},
+          {"vertaling":"Er staan drie bussen bij de bushalte.","woorden":["buses","at","are","stop","bus","the","three","there"],"antwoord":"There are three buses at the bus stop.","waarom":"Eerst *there are*. Dan wat er is: *three buses*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there are three buses."]},
+          {"vertaling":"Er zit een spin achter de deur.","woorden":["the","behind","a","spider","is","door","there"],"antwoord":"There is a spider behind the door.","waarom":"Eerst *there is*. Dan wat er is: *a spider*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there is a spider."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er liggen twee telefoons in de doos.","woorden":["two","in","phones","there","box","the","is","are"],"over":"is","antwoord":"There are two phones in the box.","waarom":"Eerst *there are*. Dan wat er is: *two phones*. Dan de rest: *in the box*.","ookGoed":["In the box there are two phones."]},
+          {"vertaling":"Er ligt een sleutel onder het bed.","woorden":["is","the","are","a","under","bed","key","there"],"over":"are","antwoord":"There is a key under the bed.","waarom":"Eerst *there is*. Dan wat er is: *a key*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there is a key."]},
+          {"vertaling":"Er liggen twee boeken in de doos.","woorden":["is","the","books","box","in","there","are","two"],"over":"is","antwoord":"There are two books in the box.","waarom":"Eerst *there are*. Dan wat er is: *two books*. Dan de rest: *in the box*.","ookGoed":["In the box there are two books."]},
+          {"vertaling":"Er ligt een appel op de stoel.","woorden":["is","an","on","the","there","chair","are","apple"],"over":"are","antwoord":"There is an apple on the chair.","waarom":"Eerst *there is*. Dan wat er is: *an apple*. Dan de rest: *on the chair*.","ookGoed":["On the chair there is an apple."]},
+          {"vertaling":"Er liggen vijf sleutels op de vloer.","woorden":["on","five","floor","are","keys","there","is","the"],"over":"is","antwoord":"There are five keys on the floor.","waarom":"Eerst *there are*. Dan wat er is: *five keys*. Dan de rest: *on the floor*.","ookGoed":["On the floor there are five keys."]},
+          {"vertaling":"Er staat een man dicht bij het station.","woorden":["near","a","man","the","is","are","station","there"],"over":"are","antwoord":"There is a man near the station.","waarom":"Eerst *there is*. Dan wat er is: *a man*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a man."]},
+          {"vertaling":"Er staan vijf meisjes bij de bushalte.","woorden":["is","the","five","bus","girls","stop","there","are","at"],"over":"is","antwoord":"There are five girls at the bus stop.","waarom":"Eerst *there are*. Dan wat er is: *five girls*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there are five girls."]},
+          {"vertaling":"Er zit een vogel onder de auto.","woorden":["is","under","bird","the","there","are","car","a"],"over":"are","antwoord":"There is a bird under the car.","waarom":"Eerst *there is*. Dan wat er is: *a bird*. Dan de rest: *under the car*.","ookGoed":["Under the car there is a bird."]},
+          {"vertaling":"Er zitten drie vogels onder de auto.","woorden":["are","birds","there","under","the","car","is","three"],"over":"is","antwoord":"There are three birds under the car.","waarom":"Eerst *there are*. Dan wat er is: *three birds*. Dan de rest: *under the car*.","ookGoed":["Under the car there are three birds."]},
+          {"vertaling":"Er is een kleine winkel in onze straat.","woorden":["is","small","a","there","our","shop","street","in","are"],"over":"are","antwoord":"There is a small shop in our street.","waarom":"Eerst *there is*. Dan wat er is: *a small shop*. Dan de rest: *in our street*.","ookGoed":["In our street there is a small shop."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten twee katten in mijn kamer.","woorden":["are","my","room","two","cats","in","there"],"antwoord":"There are two cats in my room.","waarom":"Eerst *there are*. Dan wat er is: *two cats*. Dan de rest: *in my room*.","ookGoed":["In my room there are two cats."]},
+          {"vertaling":"Er is een museum in deze stad.","woorden":["a","in","museum","this","is","there","town"],"antwoord":"There is a museum in this town.","waarom":"Eerst *there is*. Dan wat er is: *a museum*. Dan de rest: *in this town*.","ookGoed":["In this town there is a museum."]},
+          {"vertaling":"Er zijn vier cafés in onze straat.","woorden":["are","in","four","our","street","there","cafes"],"antwoord":"There are four cafes in our street.","waarom":"Eerst *there are*. Dan wat er is: *four cafes*. Dan de rest: *in our street*.","ookGoed":["In our street there are four cafes."]},
+          {"vertaling":"Er zijn twee docenten in de bus.","woorden":["bus","there","the","two","are","on","teachers"],"antwoord":"There are two teachers on the bus.","waarom":"Eerst *there are*. Dan wat er is: *two teachers*. Dan de rest: *on the bus*.","ookGoed":["On the bus there are two teachers."]},
+          {"vertaling":"Er staat een grote spiegel in de kamer.","woorden":["big","there","is","room","a","in","mirror","the"],"antwoord":"There is a big mirror in the room.","waarom":"Eerst *there is*. Dan wat er is: *a big mirror*. Dan de rest: *in the room*.","ookGoed":["In the room there is a big mirror."]},
+          {"vertaling":"Er ligt een telefoon onder het bed.","woorden":["the","is","a","bed","there","under","phone"],"antwoord":"There is a phone under the bed.","waarom":"Eerst *there is*. Dan wat er is: *a phone*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there is a phone."]},
+          {"vertaling":"Er liggen vijf sleutels onder het bed.","woorden":["keys","the","five","there","under","bed","are"],"antwoord":"There are five keys under the bed.","waarom":"Eerst *there are*. Dan wat er is: *five keys*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there are five keys."]},
+          {"vertaling":"Er staat een boom voor de school.","woorden":["a","the","there","school","of","is","in","front","tree"],"antwoord":"There is a tree in front of the school.","waarom":"Eerst *there is*. Dan wat er is: *a tree*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there is a tree."]},
+          {"vertaling":"Er staan drie bomen bij de bushalte.","woorden":["trees","there","stop","bus","at","the","are","three"],"antwoord":"There are three trees at the bus stop.","waarom":"Eerst *there are*. Dan wat er is: *three trees*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there are three trees."]},
+          {"vertaling":"Er zit een vogel in de tuin.","woorden":["garden","a","bird","the","is","there","in"],"antwoord":"There is a bird in the garden.","waarom":"Eerst *there is*. Dan wat er is: *a bird*. Dan de rest: *in the garden*.","ookGoed":["In the garden there is a bird."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er zijn twee parken hier dichtbij.","woorden":["parks","there","are","two","near","is","here"],"over":"is","antwoord":"There are two parks near here.","waarom":"Eerst *there are*. Dan wat er is: *two parks*. Dan de rest: *near here*.","ookGoed":["Near here there are two parks."]},
+          {"vertaling":"Er zijn vijf jongens in de bus.","woorden":["on","is","are","bus","there","the","five","boys"],"over":"is","antwoord":"There are five boys on the bus.","waarom":"Eerst *there are*. Dan wat er is: *five boys*. Dan de rest: *on the bus*.","ookGoed":["On the bus there are five boys."]},
+          {"vertaling":"Er staat een bed in de hal.","woorden":["in","hall","bed","is","the","a","are","there"],"over":"are","antwoord":"There is a bed in the hall.","waarom":"Eerst *there is*. Dan wat er is: *a bed*. Dan de rest: *in the hall*.","ookGoed":["In the hall there is a bed."]},
+          {"vertaling":"Er ligt een brief op de tafel.","woorden":["the","is","are","on","table","there","letter","a"],"over":"are","antwoord":"There is a letter on the table.","waarom":"Eerst *there is*. Dan wat er is: *a letter*. Dan de rest: *on the table*.","ookGoed":["On the table there is a letter."]},
+          {"vertaling":"Er liggen zes appels onder het bed.","woorden":["bed","are","six","apples","is","the","there","under"],"over":"is","antwoord":"There are six apples under the bed.","waarom":"Eerst *there are*. Dan wat er is: *six apples*. Dan de rest: *under the bed*.","ookGoed":["Under the bed there are six apples."]},
+          {"vertaling":"Er staat een auto voor de school.","woorden":["a","front","there","in","car","are","the","school","of","is"],"over":"are","antwoord":"There is a car in front of the school.","waarom":"Eerst *there is*. Dan wat er is: *a car*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there is a car."]},
+          {"vertaling":"Er staan drie bomen voor de school.","woorden":["are","is","front","in","three","there","the","trees","of","school"],"over":"is","antwoord":"There are three trees in front of the school.","waarom":"Eerst *there are*. Dan wat er is: *three trees*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there are three trees."]},
+          {"vertaling":"Er zit een konijn in mijn kamer.","woorden":["are","my","rabbit","there","a","in","room","is"],"over":"are","antwoord":"There is a rabbit in my room.","waarom":"Eerst *there is*. Dan wat er is: *a rabbit*. Dan de rest: *in my room*.","ookGoed":["In my room there is a rabbit."]},
+          {"vertaling":"Er zitten vier honden in de tuin.","woorden":["dogs","is","four","there","garden","the","are","in"],"over":"is","antwoord":"There are four dogs in the garden.","waarom":"Eerst *there are*. Dan wat er is: *four dogs*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are four dogs."]},
+          {"vertaling":"Er is een café hier dichtbij.","woorden":["cafe","is","here","a","there","near","are"],"over":"are","antwoord":"There is a cafe near here.","waarom":"Eerst *there is*. Dan wat er is: *a cafe*. Dan de rest: *near here*.","ookGoed":["Near here there is a cafe."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zitten drie vogels in de tuin.","woorden":["in","are","birds","there","garden","three","the"],"antwoord":"There are three birds in the garden.","waarom":"Eerst *there are*. Dan wat er is: *three birds*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are three birds."]},
+          {"vertaling":"Er is een hotel in onze straat.","woorden":["hotel","is","street","our","a","there","in"],"antwoord":"There is a hotel in our street.","waarom":"Eerst *there is*. Dan wat er is: *a hotel*. Dan de rest: *in our street*.","ookGoed":["In our street there is a hotel."]},
+          {"vertaling":"Er zijn veel winkels hier dichtbij.","woorden":["shops","here","there","near","many","are"],"antwoord":"There are many shops near here.","waarom":"Eerst *there are*. Dan wat er is: *many shops*. Dan de rest: *near here*.","ookGoed":["Near here there are many shops."]},
+          {"vertaling":"Er zijn vijf jongens in de kamer.","woorden":["five","are","boys","room","there","the","in"],"antwoord":"There are five boys in the room.","waarom":"Eerst *there are*. Dan wat er is: *five boys*. Dan de rest: *in the room*.","ookGoed":["In the room there are five boys."]},
+          {"vertaling":"Er ligt een boek in de doos.","woorden":["the","box","a","there","is","in","book"],"antwoord":"There is a book in the box.","waarom":"Eerst *there is*. Dan wat er is: *a book*. Dan de rest: *in the box*.","ookGoed":["In the box there is a book."]},
+          {"vertaling":"Er liggen drie brieven op de tafel.","woorden":["on","three","table","are","the","there","letters"],"antwoord":"There are three letters on the table.","waarom":"Eerst *there are*. Dan wat er is: *three letters*. Dan de rest: *on the table*.","ookGoed":["On the table there are three letters."]},
+          {"vertaling":"Er staat een fiets dicht bij het station.","woorden":["bike","is","there","the","near","a","station"],"antwoord":"There is a bike near the station.","waarom":"Eerst *there is*. Dan wat er is: *a bike*. Dan de rest: *near the station*.","ookGoed":["Near the station there is a bike."]},
+          {"vertaling":"Er staan twee auto's dicht bij het station.","woorden":["cars","station","are","the","near","two","there"],"antwoord":"There are two cars near the station.","waarom":"Eerst *there are*. Dan wat er is: *two cars*. Dan de rest: *near the station*.","ookGoed":["Near the station there are two cars."]},
+          {"vertaling":"Er zit een kleine hond onder de auto.","woorden":["a","under","dog","the","is","small","car","there"],"antwoord":"There is a small dog under the car.","waarom":"Eerst *there is*. Dan wat er is: *a small dog*. Dan de rest: *under the car*.","ookGoed":["Under the car there is a small dog."]},
+          {"vertaling":"Er zitten twee spinnen in de tuin.","woorden":["in","the","are","spiders","there","garden","two"],"antwoord":"There are two spiders in the garden.","waarom":"Eerst *there are*. Dan wat er is: *two spiders*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are two spiders."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er is een kleine winkel in deze stad.","woorden":["this","there","town","a","is","small","shop","in"],"antwoord":"There is a small shop in this town.","waarom":"Eerst *there is*. Dan wat er is: *a small shop*. Dan de rest: *in this town*.","ookGoed":["In this town there is a small shop."]},
+          {"vertaling":"Er zijn twee parken in deze stad.","woorden":["are","this","two","town","parks","there","in"],"antwoord":"There are two parks in this town.","waarom":"Eerst *there are*. Dan wat er is: *two parks*. Dan de rest: *in this town*.","ookGoed":["In this town there are two parks."]},
+          {"vertaling":"Er zijn tien kinderen op het feest.","woorden":["the","children","party","are","ten","there","at"],"antwoord":"There are ten children at the party.","waarom":"Eerst *there are*. Dan wat er is: *ten children*. Dan de rest: *at the party*.","ookGoed":["At the party there are ten children."]},
+          {"vertaling":"Er ligt een rode pen op de stoel.","woorden":["a","chair","red","pen","is","the","on","there"],"antwoord":"There is a red pen on the chair.","waarom":"Eerst *there is*. Dan wat er is: *a red pen*. Dan de rest: *on the chair*.","ookGoed":["On the chair there is a red pen."]},
+          {"vertaling":"Er liggen zes appels op de stoel.","woorden":["chair","six","there","are","the","on","apples"],"antwoord":"There are six apples on the chair.","waarom":"Eerst *there are*. Dan wat er is: *six apples*. Dan de rest: *on the chair*.","ookGoed":["On the chair there are six apples."]},
+          {"vertaling":"Er staat een auto achter het huis.","woorden":["a","is","car","house","there","behind","the"],"antwoord":"There is a car behind the house.","waarom":"Eerst *there is*. Dan wat er is: *a car*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there is a car."]},
+          {"vertaling":"Er staan twee mannen voor de school.","woorden":["school","are","of","the","there","in","two","front","men"],"antwoord":"There are two men in front of the school.","waarom":"Eerst *there are*. Dan wat er is: *two men*. Dan de rest: *in front of the school*.","ookGoed":["In front of the school there are two men."]},
+          {"vertaling":"Er zit een kat achter de deur.","woorden":["door","behind","cat","the","a","is","there"],"antwoord":"There is a cat behind the door.","waarom":"Eerst *there is*. Dan wat er is: *a cat*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there is a cat."]},
+          {"vertaling":"Er is een bank hier dichtbij.","woorden":["bank","is","a","near","there","here"],"antwoord":"There is a bank near here.","waarom":"Eerst *there is*. Dan wat er is: *a bank*. Dan de rest: *near here*.","ookGoed":["Near here there is a bank."]},
+          {"vertaling":"Er zijn drie musea dicht bij het strand.","woorden":["the","near","three","there","are","museums","beach"],"antwoord":"There are three museums near the beach.","waarom":"Eerst *there are*. Dan wat er is: *three museums*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there are three museums."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*. Eén woord blijft over.", "vragen": [
+          {"vertaling":"Er zijn veel winkels in onze straat.","woorden":["many","is","our","shops","in","are","there","street"],"over":"is","antwoord":"There are many shops in our street.","waarom":"Eerst *there are*. Dan wat er is: *many shops*. Dan de rest: *in our street*.","ookGoed":["In our street there are many shops."]},
+          {"vertaling":"Er zijn tien kinderen in de tuin.","woorden":["in","ten","is","garden","children","there","are","the"],"over":"is","antwoord":"There are ten children in the garden.","waarom":"Eerst *there are*. Dan wat er is: *ten children*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are ten children."]},
+          {"vertaling":"Er staat een kleine tafel bij het raam.","woorden":["a","there","near","small","table","the","are","window","is"],"over":"are","antwoord":"There is a small table near the window.","waarom":"Eerst *there is*. Dan wat er is: *a small table*. Dan de rest: *near the window*.","ookGoed":["Near the window there is a small table."]},
+          {"vertaling":"Er ligt een telefoon in de doos.","woorden":["box","are","the","is","in","there","phone","a"],"over":"are","antwoord":"There is a phone in the box.","waarom":"Eerst *there is*. Dan wat er is: *a phone*. Dan de rest: *in the box*.","ookGoed":["In the box there is a phone."]},
+          {"vertaling":"Er liggen vier pennen op de tafel.","woorden":["on","four","pens","there","table","the","are","is"],"over":"is","antwoord":"There are four pens on the table.","waarom":"Eerst *there are*. Dan wat er is: *four pens*. Dan de rest: *on the table*.","ookGoed":["On the table there are four pens."]},
+          {"vertaling":"Er staat een fiets achter het huis.","woorden":["a","are","behind","is","the","house","bike","there"],"over":"are","antwoord":"There is a bike behind the house.","waarom":"Eerst *there is*. Dan wat er is: *a bike*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there is a bike."]},
+          {"vertaling":"Er staan twee mannen dicht bij het station.","woorden":["are","two","the","near","station","men","is","there"],"over":"is","antwoord":"There are two men near the station.","waarom":"Eerst *there are*. Dan wat er is: *two men*. Dan de rest: *near the station*.","ookGoed":["Near the station there are two men."]},
+          {"vertaling":"Er zit een kleine hond achter de deur.","woorden":["a","door","are","is","behind","the","small","there","dog"],"over":"are","antwoord":"There is a small dog behind the door.","waarom":"Eerst *there is*. Dan wat er is: *a small dog*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there is a small dog."]},
+          {"vertaling":"Er zitten twee katten achter de deur.","woorden":["is","two","the","door","behind","there","are","cats"],"over":"is","antwoord":"There are two cats behind the door.","waarom":"Eerst *there are*. Dan wat er is: *two cats*. Dan de rest: *behind the door*.","ookGoed":["Behind the door there are two cats."]},
+          {"vertaling":"Er is een bank in deze stad.","woorden":["this","a","in","there","bank","are","town","is"],"over":"are","antwoord":"There is a bank in this town.","waarom":"Eerst *there is*. Dan wat er is: *a bank*. Dan de rest: *in this town*.","ookGoed":["In this town there is a bank."]}] },
+        { "soort": "ordenen", "opdracht": "Maak een zin. Begin met *there*.", "vragen": [
+          {"vertaling":"Er zijn twee docenten in de tuin.","woorden":["two","are","garden","the","teachers","there","in"],"antwoord":"There are two teachers in the garden.","waarom":"Eerst *there are*. Dan wat er is: *two teachers*. Dan de rest: *in the garden*.","ookGoed":["In the garden there are two teachers."]},
+          {"vertaling":"Er ligt een appel op de tafel.","woorden":["the","table","apple","is","an","on","there"],"antwoord":"There is an apple on the table.","waarom":"Eerst *there is*. Dan wat er is: *an apple*. Dan de rest: *on the table*.","ookGoed":["On the table there is an apple."]},
+          {"vertaling":"Er liggen twee boeken op de vloer.","woorden":["are","there","two","floor","on","the","books"],"antwoord":"There are two books on the floor.","waarom":"Eerst *there are*. Dan wat er is: *two books*. Dan de rest: *on the floor*.","ookGoed":["On the floor there are two books."]},
+          {"vertaling":"Er staat een man bij de bushalte.","woorden":["at","stop","a","man","is","bus","there","the"],"antwoord":"There is a man at the bus stop.","waarom":"Eerst *there is*. Dan wat er is: *a man*. Dan de rest: *at the bus stop*.","ookGoed":["At the bus stop there is a man."]},
+          {"vertaling":"Er staan vijf meisjes achter het huis.","woorden":["girls","behind","house","the","are","five","there"],"antwoord":"There are five girls behind the house.","waarom":"Eerst *there are*. Dan wat er is: *five girls*. Dan de rest: *behind the house*.","ookGoed":["Behind the house there are five girls."]},
+          {"vertaling":"Er zit een spin in mijn kamer.","woorden":["a","in","my","there","is","room","spider"],"antwoord":"There is a spider in my room.","waarom":"Eerst *there is*. Dan wat er is: *a spider*. Dan de rest: *in my room*.","ookGoed":["In my room there is a spider."]},
+          {"vertaling":"Er is een park dicht bij het strand.","woorden":["the","near","beach","there","park","a","is"],"antwoord":"There is a park near the beach.","waarom":"Eerst *there is*. Dan wat er is: *a park*. Dan de rest: *near the beach*.","ookGoed":["Near the beach there is a park."]},
+          {"vertaling":"Er zijn twee banken in onze straat.","woorden":["two","street","our","banks","are","there","in"],"antwoord":"There are two banks in our street.","waarom":"Eerst *there are*. Dan wat er is: *two banks*. Dan de rest: *in our street*.","ookGoed":["In our street there are two banks."]},
+          {"vertaling":"Er zijn veel mensen in de bus.","woorden":["on","the","bus","people","are","there","many"],"antwoord":"There are many people on the bus.","waarom":"Eerst *there are*. Dan wat er is: *many people*. Dan de rest: *on the bus*.","ookGoed":["On the bus there are many people."]},
+          {"vertaling":"Er ligt een sleutel in de doos.","woorden":["the","is","there","in","key","box","a"],"antwoord":"There is a key in the box.","waarom":"Eerst *there is*. Dan wat er is: *a key*. Dan de rest: *in the box*.","ookGoed":["In the box there is a key."]}] }
+      ] },
+    { "type": "typen", "moeilijk": 3, "titel": "Typ het goede woord", "fout": {"anders":"Typ *is* of *are*. Kijk goed naar de letters."},
+      "slides": [
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ a park near my house.","antwoord":"is","vertaling":"Er is een park dicht bij mijn huis.","waarom":39,"fout":{"are":40,"am":126}},
+          {"zin":"There ___ two beds in the room.","antwoord":"are","vertaling":"Er staan twee bedden in de kamer.","waarom":"*Two beds*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Two beds*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *two beds*."}},
+          {"zin":"There ___ five players in a basketball team.","antwoord":"are","vertaling":"Er zitten vijf spelers in een basketbalteam.","waarom":"*Five players*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Five players*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *five players*."}},
+          {"zin":"There ___ a hole in my sock.","antwoord":"is","vertaling":"Er zit een gat in mijn sok.","waarom":"*A hole*: dat is er één. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *A hole*: dat is er één.","am":"*am* hoort alleen bij *I*. Hier staat *a hole*."}},
+          {"zin":"___ there a bus to the beach?","antwoord":"is","vertaling":"Is er een bus naar het strand?","waarom":95,"fout":{"are":118,"am":127}},
+          {"zin":"There ___ no lessons today.","antwoord":"are","vertaling":"Er zijn vandaag geen lessen.","waarom":"*No lessons*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *No lessons*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *no lessons*."}},
+          {"zin":"___ there many shops in your town?","antwoord":"are","vertaling":"Zijn er veel winkels in jouw stad?","waarom":87,"fout":{"is":88,"am":128}},
+          {"zin":"There ___ a new girl in our class.","antwoord":"is","vertaling":"Er zit een nieuw meisje in onze klas.","waarom":"*A new girl*: dat is er één. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *A new girl*: dat is er één.","am":"*am* hoort alleen bij *I*. Hier staat *a new girl*."}},
+          {"zin":"There ___ an email from the school.","antwoord":"is","vertaling":"Er is een e-mail van de school.","waarom":"*An email*: dat is er één. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *An email*: dat is er één.","am":"*am* hoort alleen bij *I*. Hier staat *an email*."}},
+          {"zin":"There ___ a lot of cars on the road.","antwoord":"are","vertaling":"Er zijn veel auto's op de weg.","waarom":"*A lot of cars*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *A lot of cars*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *a lot of cars*."}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"is","zin":"There ___ five apples in the bag.","antwoord":"are","vertaling":"Er zitten vijf appels in de tas.","waarom":"*Five apples*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Five apples*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *five apples*."}},
+          {"foutWoord":"are","zin":"There ___ a good film on TV tonight.","antwoord":"is","vertaling":"Er is vanavond een goede film op tv.","waarom":"*A good film*: dat is er één. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *A good film*: dat is er één.","am":"*am* hoort alleen bij *I*. Hier staat *a good film*."}},
+          {"foutWoord":"are","zin":"___ there a doctor here?","antwoord":"is","vertaling":"Is er hier een dokter?","waarom":"*A doctor*: dat is er één. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *A doctor*: dat is er één.","am":"*am* hoort alleen bij *I*. Hier staat *a doctor*."}},
+          {"foutWoord":"are","zin":"There ___ a small table in the room.","antwoord":"is","vertaling":"Er staat een kleine tafel in de kamer.","waarom":44,"fout":{"are":45,"am":129}},
+          {"foutWoord":"are","zin":"There ___ a letter on the floor.","antwoord":"is","vertaling":"Er ligt een brief op de vloer.","waarom":77,"fout":{"are":78,"am":130}},
+          {"foutWoord":"is","zin":"There ___ five keys in the box.","antwoord":"are","vertaling":"Er liggen vijf sleutels in de doos.","waarom":36,"fout":{"is":37,"am":131}},
+          {"foutWoord":"are","zin":"There ___ a bus near the station.","antwoord":"is","vertaling":"Er staat een bus dicht bij het station.","waarom":95,"fout":{"are":118,"am":127}},
+          {"foutWoord":"is","zin":"There ___ three trees behind the house.","antwoord":"are","vertaling":"Er staan drie bomen achter het huis.","waarom":89,"fout":{"is":90,"am":132}},
+          {"foutWoord":"are","zin":"There ___ a small dog in the garden.","antwoord":"is","vertaling":"Er zit een kleine hond in de tuin.","waarom":108,"fout":{"are":109,"am":133}},
+          {"foutWoord":"is","zin":"There ___ three birds in my room.","antwoord":"are","vertaling":"Er zitten drie vogels in mijn kamer.","waarom":55,"fout":{"is":56,"am":134}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ three rooms upstairs.","antwoord":"are","vertaling":"Er zijn boven drie kamers.","waarom":"*Three rooms*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Three rooms*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *three rooms*."}},
+          {"zin":"There ___ a blue bag under your chair.","antwoord":"is","vertaling":"Er staat een blauwe tas onder jouw stoel.","waarom":"*A blue bag*: dat is er één. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *A blue bag*: dat is er één.","am":"*am* hoort alleen bij *I*. Hier staat *a blue bag*."}},
+          {"zin":"___ there any buses on Sunday?","antwoord":"are","vertaling":"Rijden er bussen op zondag?","waarom":"*Any buses*: dat zijn er meer. Dan gebruik je *are*.","fout":{"is":"Bij één gebruik je *is*. *Any buses*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *any buses*."}},
+          {"zin":"There ___ ten children in the room.","antwoord":"are","vertaling":"Er zijn tien kinderen in de kamer.","waarom":103,"fout":{"is":104,"am":135}},
+          {"zin":"There ___ water on the floor.","antwoord":"is","vertaling":"Er ligt water op de vloer.","waarom":"*Water*: dat kun je niet tellen. Dan gebruik je *is*.","fout":{"are":"Bij meer dan één gebruik je *are*. *Water*: dat kun je niet tellen.","am":"*am* hoort alleen bij *I*. Hier staat *water*."}},
+          {"zin":"___ there a pool near here?","antwoord":"is","vertaling":"Is er een zwembad hier dichtbij?","waarom":34,"fout":{"are":35,"am":136}},
+          {"zin":"There ___ a TV near the window.","antwoord":"is","vertaling":"Er staat een tv bij het raam.","waarom":99,"fout":{"are":100,"am":"*am* hoort alleen bij *I*. Hier staat *a TV*."}},
+          {"zin":"___ there many people at the station?","antwoord":"are","vertaling":"Zijn er veel mensen op het station?","waarom":2,"fout":{"is":3,"am":137}},
+          {"zin":"There ___ an apple on the floor.","antwoord":"is","vertaling":"Er ligt een appel op de vloer.","waarom":29,"fout":{"are":33,"am":138}},
+          {"zin":"___ there a bank in this street?","antwoord":"is","vertaling":"Is er een bank in deze straat?","waarom":26,"fout":{"are":38,"am":139}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ six apples in the box.","antwoord":"are","vertaling":"Er liggen zes appels in de doos.","waarom":79,"fout":{"is":80,"am":140}},
+          {"zin":"___ there a supermarket near here?","antwoord":"is","vertaling":"Is er een supermarkt hier dichtbij?","waarom":73,"fout":{"are":74,"am":141}},
+          {"zin":"There ___ a girl at the bus stop.","antwoord":"is","vertaling":"Er staat een meisje bij de bushalte.","waarom":66,"fout":{"are":101,"am":142}},
+          {"zin":"___ there many people near here?","antwoord":"are","vertaling":"Zijn er veel mensen hier dichtbij?","waarom":2,"fout":{"is":3,"am":137}},
+          {"zin":"There ___ three buses at the bus stop.","antwoord":"are","vertaling":"Er staan drie bussen bij de bushalte.","waarom":67,"fout":{"is":102,"am":143}},
+          {"zin":"___ there any toilets at the station?","antwoord":"are","vertaling":"Zijn er toiletten op het station?","waarom":12,"fout":{"is":13,"am":144}},
+          {"zin":"There ___ a spider behind the door.","antwoord":"is","vertaling":"Er zit een spin achter de deur.","waarom":32,"fout":{"are":123,"am":145}},
+          {"zin":"___ there a toilet in this street?","antwoord":"is","vertaling":"Is er een toilet in deze straat?","waarom":6,"fout":{"are":7,"am":146}},
+          {"zin":"There ___ two cats in my room.","antwoord":"are","vertaling":"Er zitten twee katten in mijn kamer.","waarom":8,"fout":{"is":9,"am":147}},
+          {"zin":"___ there a bus stop in this street?","antwoord":"is","vertaling":"Is er een bushalte in deze straat?","waarom":91,"fout":{"are":92,"am":148}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg het anders. Begin met *there*. Typ de hele zin.", "vragen": [
+          {"van":"Three books are in my bag.","vertaling":"Er zitten drie boeken in mijn tas.","antwoord":"There are three books in my bag.","waarom":125},
+          {"van":"A shop is near the school.","vertaling":"Er is een winkel dicht bij de school.","antwoord":"There is a shop near the school.","waarom":125},
+          {"van":"Five people are in the lift.","vertaling":"Er zijn vijf mensen in de lift.","antwoord":"There are five people in the lift.","waarom":125},
+          {"van":"A map is on the table.","vertaling":"Er ligt een kaart op de tafel.","antwoord":"There is a map on the table.","waarom":125},
+          {"van":"Two lamps are on the desk.","vertaling":"Er liggen twee lampen op het bureau.","antwoord":"There are two lamps on the desk.","waarom":125},
+          {"van":"A game is under the sofa.","vertaling":"Er ligt een spel onder de bank.","antwoord":"There is a game under the sofa.","waarom":125},
+          {"van":"Ten maps are on the table.","vertaling":"Er liggen tien kaarten op de tafel.","antwoord":"There are ten maps on the table.","waarom":125},
+          {"van":"A lamp is on the desk.","vertaling":"Er ligt een lamp op het bureau.","antwoord":"There is a lamp on the desk.","waarom":125},
+          {"van":"Six cups are in the box.","vertaling":"Er liggen zes kopjes in de doos.","antwoord":"There are six cups in the box.","waarom":125},
+          {"van":"A cup is in the box.","vertaling":"Er ligt een kopje in de doos.","antwoord":"There is a cup in the box.","waarom":125}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"There are an apple under the bed.","antwoord":"There is an apple under the bed.","vertaling":"Er ligt een appel onder het bed.","waarom":29,"ookGoed":["Under the bed there is an apple."]},
+          {"van":"There is six apples on the table.","antwoord":"There are six apples on the table.","vertaling":"Er liggen zes appels op de tafel.","waarom":79,"ookGoed":["On the table there are six apples."]},
+          {"van":"There are a tree near the station.","antwoord":"There is a tree near the station.","vertaling":"Er staat een boom dicht bij het station.","waarom":98,"ookGoed":["Near the station there is a tree."]},
+          {"van":"There is three trees near the station.","antwoord":"There are three trees near the station.","vertaling":"Er staan drie bomen dicht bij het station.","waarom":89,"ookGoed":["Near the station there are three trees."]},
+          {"van":"There are a cat in the garden.","antwoord":"There is a cat in the garden.","vertaling":"Er zit een kat in de tuin.","waarom":24,"ookGoed":["In the garden there is a cat."]},
+          {"van":"There are a hotel in this town.","antwoord":"There is a hotel in this town.","vertaling":"Er is een hotel in deze stad.","waarom":4,"ookGoed":["In this town there is a hotel."]},
+          {"van":"There is two banks in this town.","antwoord":"There are two banks in this town.","vertaling":"Er zijn twee banken in deze stad.","waarom":65,"ookGoed":["In this town there are two banks."]},
+          {"van":"There are a red pen on the floor.","antwoord":"There is a red pen on the floor.","vertaling":"Er ligt een rode pen op de vloer.","waarom":107,"ookGoed":["On the floor there is a red pen."]},
+          {"van":"There is five keys on the chair.","antwoord":"There are five keys on the chair.","vertaling":"Er liggen vijf sleutels op de stoel.","waarom":36,"ookGoed":["On the chair there are five keys."]},
+          {"van":"There are a bike at the bus stop.","antwoord":"There is a bike at the bus stop.","vertaling":"Er staat een fiets bij de bushalte.","waarom":105,"ookGoed":["At the bus stop there is a bike."]}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"are","zin":"There ___ a small shop near the beach.","antwoord":"is","vertaling":"Er is een kleine winkel dicht bij het strand.","waarom":57,"fout":{"are":58,"am":149}},
+          {"foutWoord":"is","zin":"There ___ two parks near the beach.","antwoord":"are","vertaling":"Er zijn twee parken dicht bij het strand.","waarom":61,"fout":{"is":62,"am":150}},
+          {"foutWoord":"is","zin":"There ___ two teachers in the room.","antwoord":"are","vertaling":"Er zijn twee docenten in de kamer.","waarom":28,"fout":{"is":112,"am":151}},
+          {"foutWoord":"are","zin":"There ___ a bed near the window.","antwoord":"is","vertaling":"Er staat een bed bij het raam.","waarom":14,"fout":{"are":15,"am":152}},
+          {"foutWoord":"are","zin":"There ___ a red pen in the box.","antwoord":"is","vertaling":"Er ligt een rode pen in de doos.","waarom":107,"fout":{"are":116,"am":153}},
+          {"foutWoord":"is","zin":"There ___ three letters under the bed.","antwoord":"are","vertaling":"Er liggen drie brieven onder het bed.","waarom":121,"fout":{"is":122,"am":154}},
+          {"foutWoord":"are","zin":"There ___ a tree at the bus stop.","antwoord":"is","vertaling":"Er staat een boom bij de bushalte.","waarom":98,"fout":{"are":115,"am":155}},
+          {"foutWoord":"is","zin":"There ___ two cars at the bus stop.","antwoord":"are","vertaling":"Er staan twee auto's bij de bushalte.","waarom":119,"fout":{"is":120,"am":156}},
+          {"foutWoord":"are","zin":"There ___ a rabbit behind the door.","antwoord":"is","vertaling":"Er zit een konijn achter de deur.","waarom":68,"fout":{"are":84,"am":157}},
+          {"foutWoord":"is","zin":"There ___ two cats in the garden.","antwoord":"are","vertaling":"Er zitten twee katten in de tuin.","waarom":8,"fout":{"is":9,"am":147}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ a museum in this town.","antwoord":"is","vertaling":"Er is een museum in deze stad.","waarom":69,"fout":{"are":111,"am":158}},
+          {"zin":"___ there any shops in the hotel?","antwoord":"are","vertaling":"Zijn er winkels in het hotel?","waarom":63,"fout":{"is":64,"am":159}},
+          {"zin":"There ___ four cafes in our street.","antwoord":"are","vertaling":"Er zijn vier cafés in onze straat.","waarom":97,"fout":{"is":110,"am":"*am* hoort alleen bij *I*. Hier staat *four cafes*."}},
+          {"zin":"___ there a toilet near here?","antwoord":"is","vertaling":"Is er een toilet hier dichtbij?","waarom":6,"fout":{"are":7,"am":146}},
+          {"zin":"There ___ two teachers on the bus.","antwoord":"are","vertaling":"Er zijn twee docenten in de bus.","waarom":28,"fout":{"is":112,"am":151}},
+          {"zin":"___ there any shops at the station?","antwoord":"are","vertaling":"Zijn er winkels op het station?","waarom":63,"fout":{"is":64,"am":159}},
+          {"zin":"There ___ a big mirror in the room.","antwoord":"is","vertaling":"Er staat een grote spiegel in de kamer.","waarom":113,"fout":{"are":114,"am":160}},
+          {"zin":"There ___ a phone under the bed.","antwoord":"is","vertaling":"Er ligt een telefoon onder het bed.","waarom":46,"fout":{"are":47,"am":161}},
+          {"zin":"___ there any toilets in the hotel?","antwoord":"are","vertaling":"Zijn er toiletten in het hotel?","waarom":12,"fout":{"is":13,"am":144}},
+          {"zin":"___ there any taxis near here?","antwoord":"are","vertaling":"Zijn er taxi's hier dichtbij?","waarom":51,"fout":{"is":52,"am":162}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ five keys under the bed.","antwoord":"are","vertaling":"Er liggen vijf sleutels onder het bed.","waarom":36,"fout":{"is":37,"am":131}},
+          {"zin":"___ there many people in this street?","antwoord":"are","vertaling":"Zijn er veel mensen in deze straat?","waarom":2,"fout":{"is":3,"am":137}},
+          {"zin":"There ___ a tree in front of the school.","antwoord":"is","vertaling":"Er staat een boom voor de school.","waarom":98,"fout":{"are":115,"am":155}},
+          {"zin":"___ there a pool in this street?","antwoord":"is","vertaling":"Is er een zwembad in deze straat?","waarom":34,"fout":{"are":35,"am":136}},
+          {"zin":"There ___ three trees at the bus stop.","antwoord":"are","vertaling":"Er staan drie bomen bij de bushalte.","waarom":89,"fout":{"is":90,"am":132}},
+          {"zin":"___ there any toilets in this street?","antwoord":"are","vertaling":"Zijn er toiletten in deze straat?","waarom":12,"fout":{"is":13,"am":144}},
+          {"zin":"There ___ a bird in the garden.","antwoord":"is","vertaling":"Er zit een vogel in de tuin.","waarom":53,"fout":{"are":54,"am":"*am* hoort alleen bij *I*. Hier staat *a bird*."}},
+          {"zin":"___ there a bank near here?","antwoord":"is","vertaling":"Is er een bank hier dichtbij?","waarom":26,"fout":{"are":38,"am":139}},
+          {"zin":"There ___ three birds in the garden.","antwoord":"are","vertaling":"Er zitten drie vogels in de tuin.","waarom":55,"fout":{"is":56,"am":134}},
+          {"zin":"___ there any taxis at the station?","antwoord":"are","vertaling":"Zijn er taxi's op het station?","waarom":51,"fout":{"is":52,"am":162}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"are","zin":"There ___ a cafe in this town.","antwoord":"is","vertaling":"Er is een café in deze stad.","waarom":93,"fout":{"are":94,"am":"*am* hoort alleen bij *I*. Hier staat *a cafe*."}},
+          {"foutWoord":"is","zin":"There ___ many hotels in our street.","antwoord":"are","vertaling":"Er zijn veel hotels in onze straat.","waarom":70,"fout":{"is":163,"am":164}},
+          {"foutWoord":"is","zin":"There ___ many people at the party.","antwoord":"are","vertaling":"Er zijn veel mensen op het feest.","waarom":2,"fout":{"is":3,"am":137}},
+          {"foutWoord":"are","zin":"There ___ a big mirror in the hall.","antwoord":"is","vertaling":"Er staat een grote spiegel in de hal.","waarom":113,"fout":{"are":114,"am":160}},
+          {"foutWoord":"are","zin":"There ___ a book under the bed.","antwoord":"is","vertaling":"Er ligt een boek onder het bed.","waarom":0,"fout":{"are":1,"am":165}},
+          {"foutWoord":"is","zin":"There ___ two books on the table.","antwoord":"are","vertaling":"Er liggen twee boeken op de tafel.","waarom":30,"fout":{"is":117,"am":166}},
+          {"foutWoord":"are","zin":"There ___ a bike in front of the school.","antwoord":"is","vertaling":"Er staat een fiets voor de school.","waarom":105,"fout":{"are":106,"am":167}},
+          {"foutWoord":"is","zin":"There ___ ten bikes near the station.","antwoord":"are","vertaling":"Er staan tien fietsen dicht bij het station.","waarom":96,"fout":{"is":"Bij één gebruik je *is*. *Ten bikes*: dat zijn er meer.","am":"*am* hoort alleen bij *I*. Hier staat *ten bikes*."}},
+          {"foutWoord":"are","zin":"There ___ a spider under the car.","antwoord":"is","vertaling":"Er zit een spin onder de auto.","waarom":32,"fout":{"are":123,"am":145}},
+          {"foutWoord":"is","zin":"There ___ three birds behind the door.","antwoord":"are","vertaling":"Er zitten drie vogels achter de deur.","waarom":55,"fout":{"is":56,"am":134}}] },
+        { "soort": "zin-typen", "opdracht": "Er mist één woord. Typ de hele zin.", "vertalingVooraf": true, "vragen": [
+          {"van":"There a TV in the room.","antwoord":"There is a TV in the room.","vertaling":"Er staat een tv in de kamer.","waarom":99,"ookGoed":["In the room there is a TV."]},
+          {"van":"There a red pen under the bed.","antwoord":"There is a red pen under the bed.","vertaling":"Er ligt een rode pen onder het bed.","waarom":107,"ookGoed":["Under the bed there is a red pen."]},
+          {"van":"There two books on the chair.","antwoord":"There are two books on the chair.","vertaling":"Er liggen twee boeken op de stoel.","waarom":30,"ookGoed":["On the chair there are two books."]},
+          {"van":"There a bus at the bus stop.","antwoord":"There is a bus at the bus stop.","vertaling":"Er staat een bus bij de bushalte.","waarom":95,"ookGoed":["At the bus stop there is a bus."]},
+          {"van":"There two cars behind the house.","antwoord":"There are two cars behind the house.","vertaling":"Er staan twee auto's achter het huis.","waarom":119,"ookGoed":["Behind the house there are two cars."]},
+          {"van":"There a spider in the garden.","antwoord":"There is a spider in the garden.","vertaling":"Er zit een spin in de tuin.","waarom":32,"ookGoed":["In the garden there is a spider."]},
+          {"van":"There two spiders in my room.","antwoord":"There are two spiders in my room.","vertaling":"Er zitten twee spinnen in mijn kamer.","waarom":85,"ookGoed":["In my room there are two spiders."]},
+          {"van":"There a hotel near the beach.","antwoord":"There is a hotel near the beach.","vertaling":"Er is een hotel dicht bij het strand.","waarom":4,"ookGoed":["Near the beach there is a hotel."]},
+          {"van":"There two banks near the beach.","antwoord":"There are two banks near the beach.","vertaling":"Er zijn twee banken dicht bij het strand.","waarom":65,"ookGoed":["Near the beach there are two banks."]},
+          {"van":"There two teachers at the party.","antwoord":"There are two teachers at the party.","vertaling":"Er zijn twee docenten op het feest.","waarom":28,"ookGoed":["At the party there are two teachers."]}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ a hotel in our street.","antwoord":"is","vertaling":"Er is een hotel in onze straat.","waarom":4,"fout":{"are":5,"am":168}},
+          {"zin":"___ there a toilet in the hotel?","antwoord":"is","vertaling":"Is er een toilet in het hotel?","waarom":6,"fout":{"are":7,"am":146}},
+          {"zin":"There ___ many shops near here.","antwoord":"are","vertaling":"Er zijn veel winkels hier dichtbij.","waarom":87,"fout":{"is":88,"am":128}},
+          {"zin":"___ there many people in the hotel?","antwoord":"are","vertaling":"Zijn er veel mensen in het hotel?","waarom":2,"fout":{"is":3,"am":137}},
+          {"zin":"There ___ five boys in the room.","antwoord":"are","vertaling":"Er zijn vijf jongens in de kamer.","waarom":71,"fout":{"is":72,"am":169}},
+          {"zin":"___ there a lift at the station?","antwoord":"is","vertaling":"Is er een lift op het station?","waarom":59,"fout":{"are":60,"am":170}},
+          {"zin":"There ___ a book in the box.","antwoord":"is","vertaling":"Er ligt een boek in de doos.","waarom":0,"fout":{"are":1,"am":165}},
+          {"zin":"___ there any shops near here?","antwoord":"are","vertaling":"Zijn er winkels hier dichtbij?","waarom":63,"fout":{"is":64,"am":159}},
+          {"zin":"There ___ three letters on the table.","antwoord":"are","vertaling":"Er liggen drie brieven op de tafel.","waarom":121,"fout":{"is":122,"am":154}},
+          {"zin":"___ there a supermarket in this street?","antwoord":"is","vertaling":"Is er een supermarkt in deze straat?","waarom":73,"fout":{"are":74,"am":141}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ a bike near the station.","antwoord":"is","vertaling":"Er staat een fiets dicht bij het station.","waarom":105,"fout":{"are":106,"am":167}},
+          {"zin":"___ there any free tables at the station?","antwoord":"are","vertaling":"Zijn er vrije tafels op het station?","waarom":75,"fout":{"is":76,"am":171}},
+          {"zin":"There ___ two cars near the station.","antwoord":"are","vertaling":"Er staan twee auto's dicht bij het station.","waarom":119,"fout":{"is":120,"am":156}},
+          {"zin":"___ there any taxis in this street?","antwoord":"are","vertaling":"Zijn er taxi's in deze straat?","waarom":51,"fout":{"is":52,"am":162}},
+          {"zin":"There ___ a small dog under the car.","antwoord":"is","vertaling":"Er zit een kleine hond onder de auto.","waarom":108,"fout":{"are":109,"am":133}},
+          {"zin":"___ there a toilet at the station?","antwoord":"is","vertaling":"Is er een toilet op het station?","waarom":6,"fout":{"are":7,"am":146}},
+          {"zin":"There ___ two spiders in the garden.","antwoord":"are","vertaling":"Er zitten twee spinnen in de tuin.","waarom":85,"fout":{"is":86,"am":172}},
+          {"zin":"___ there any toilets near here?","antwoord":"are","vertaling":"Zijn er toiletten hier dichtbij?","waarom":12,"fout":{"is":13,"am":144}},
+          {"zin":"There ___ a small shop in this town.","antwoord":"is","vertaling":"Er is een kleine winkel in deze stad.","waarom":57,"fout":{"are":58,"am":149}},
+          {"zin":"___ there a bus stop near here?","antwoord":"is","vertaling":"Is er een bushalte hier dichtbij?","waarom":91,"fout":{"are":92,"am":148}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"are","zin":"There ___ a hotel near here.","antwoord":"is","vertaling":"Er is een hotel hier dichtbij.","waarom":4,"fout":{"are":5,"am":168}},
+          {"foutWoord":"is","zin":"There ___ two banks near here.","antwoord":"are","vertaling":"Er zijn twee banken hier dichtbij.","waarom":65,"fout":{"is":124,"am":173}},
+          {"foutWoord":"is","zin":"There ___ five boys at the party.","antwoord":"are","vertaling":"Er zijn vijf jongens op het feest.","waarom":71,"fout":{"is":72,"am":169}},
+          {"foutWoord":"are","zin":"There ___ a bed in the room.","antwoord":"is","vertaling":"Er staat een bed in de kamer.","waarom":14,"fout":{"are":15,"am":152}},
+          {"foutWoord":"are","zin":"There ___ a key on the chair.","antwoord":"is","vertaling":"Er ligt een sleutel op de stoel.","waarom":16,"fout":{"are":17,"am":174}},
+          {"foutWoord":"is","zin":"There ___ two phones on the chair.","antwoord":"are","vertaling":"Er liggen twee telefoons op de stoel.","waarom":18,"fout":{"is":19,"am":"*am* hoort alleen bij *I*. Hier staat *two phones*."}},
+          {"foutWoord":"are","zin":"There ___ a man behind the house.","antwoord":"is","vertaling":"Er staat een man achter het huis.","waarom":20,"fout":{"are":21,"am":175}},
+          {"foutWoord":"is","zin":"There ___ two men behind the house.","antwoord":"are","vertaling":"Er staan twee mannen achter het huis.","waarom":22,"fout":{"is":23,"am":176}},
+          {"foutWoord":"are","zin":"There ___ a cat in my room.","antwoord":"is","vertaling":"Er zit een kat in mijn kamer.","waarom":24,"fout":{"are":25,"am":177}},
+          {"foutWoord":"is","zin":"There ___ two cats under the car.","antwoord":"are","vertaling":"Er zitten twee katten onder de auto.","waarom":8,"fout":{"is":9,"am":147}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ two parks in this town.","antwoord":"are","vertaling":"Er zijn twee parken in deze stad.","waarom":61,"fout":{"is":62,"am":150}},
+          {"zin":"___ there any free tables in the hotel?","antwoord":"are","vertaling":"Zijn er vrije tafels in het hotel?","waarom":75,"fout":{"is":76,"am":171}},
+          {"zin":"There ___ ten children at the party.","antwoord":"are","vertaling":"Er zijn tien kinderen op het feest.","waarom":103,"fout":{"is":104,"am":135}},
+          {"zin":"___ there a lift in the hotel?","antwoord":"is","vertaling":"Is er een lift in het hotel?","waarom":59,"fout":{"are":60,"am":170}},
+          {"zin":"There ___ a red pen on the chair.","antwoord":"is","vertaling":"Er ligt een rode pen op de stoel.","waarom":107,"fout":{"are":116,"am":153}},
+          {"zin":"___ there any shops in this street?","antwoord":"are","vertaling":"Zijn er winkels in deze straat?","waarom":63,"fout":{"is":64,"am":159}},
+          {"zin":"There ___ six apples on the chair.","antwoord":"are","vertaling":"Er liggen zes appels op de stoel.","waarom":79,"fout":{"is":80,"am":140}},
+          {"zin":"There ___ a car behind the house.","antwoord":"is","vertaling":"Er staat een auto achter het huis.","waarom":81,"fout":{"are":82,"am":178}},
+          {"zin":"There ___ two men in front of the school.","antwoord":"are","vertaling":"Er staan twee mannen voor de school.","waarom":22,"fout":{"is":23,"am":176}},
+          {"zin":"There ___ a cat behind the door.","antwoord":"is","vertaling":"Er zit een kat achter de deur.","waarom":24,"fout":{"are":25,"am":177}}] },
+        { "soort": "zin-typen", "opdracht": "Zeg het anders. Begin met *there*. Typ de hele zin.", "vragen": [
+          {"van":"Three games are under the sofa.","vertaling":"Er liggen drie spellen onder de bank.","antwoord":"There are three games under the sofa.","waarom":125},
+          {"van":"A game is on the desk.","vertaling":"Er ligt een spel op het bureau.","antwoord":"There is a game on the desk.","waarom":125},
+          {"van":"Three games are on the desk.","vertaling":"Er liggen drie spellen op het bureau.","antwoord":"There are three games on the desk.","waarom":125},
+          {"van":"A cup is under the sofa.","vertaling":"Er ligt een kopje onder de bank.","antwoord":"There is a cup under the sofa.","waarom":125},
+          {"van":"Ten maps are in the box.","vertaling":"Er liggen tien kaarten in de doos.","antwoord":"There are ten maps in the box.","waarom":125},
+          {"van":"A lamp is in the box.","vertaling":"Er ligt een lamp in de doos.","antwoord":"There is a lamp in the box.","waarom":125},
+          {"van":"Two lamps are on the table.","vertaling":"Er liggen twee lampen op de tafel.","antwoord":"There are two lamps on the table.","waarom":125},
+          {"van":"A game is on the table.","vertaling":"Er ligt een spel op de tafel.","antwoord":"There is a game on the table.","waarom":125},
+          {"van":"Six cups are under the sofa.","vertaling":"Er liggen zes kopjes onder de bank.","antwoord":"There are six cups under the sofa.","waarom":125},
+          {"van":"A map is under the sofa.","vertaling":"Er ligt een kaart onder de bank.","antwoord":"There is a map under the sofa.","waarom":125}] },
+        { "soort": "zin-typen", "opdracht": "Eén woord is fout. Typ de hele zin goed.", "vragen": [
+          {"van":"There is ten bikes behind the house.","antwoord":"There are ten bikes behind the house.","vertaling":"Er staan tien fietsen achter het huis.","waarom":96,"ookGoed":["Behind the house there are ten bikes."]},
+          {"van":"There are a small dog in my room.","antwoord":"There is a small dog in my room.","vertaling":"Er zit een kleine hond in mijn kamer.","waarom":108,"ookGoed":["In my room there is a small dog."]},
+          {"van":"There are a bank in our street.","antwoord":"There is a bank in our street.","vertaling":"Er is een bank in onze straat.","waarom":26,"ookGoed":["In our street there is a bank."]},
+          {"van":"There is four cafes near here.","antwoord":"There are four cafes near here.","vertaling":"Er zijn vier cafés hier dichtbij.","waarom":97},
+          {"van":"There are a book on the chair.","antwoord":"There is a book on the chair.","vertaling":"Er ligt een boek op de stoel.","waarom":0,"ookGoed":["On the chair there is a book."]},
+          {"van":"There is three letters on the floor.","antwoord":"There are three letters on the floor.","vertaling":"Er liggen drie brieven op de vloer.","waarom":121,"ookGoed":["On the floor there are three letters."]},
+          {"van":"There are a girl near the station.","antwoord":"There is a girl near the station.","vertaling":"Er staat een meisje dicht bij het station.","waarom":66,"ookGoed":["Near the station there is a girl."]},
+          {"van":"There is two men at the bus stop.","antwoord":"There are two men at the bus stop.","vertaling":"Er staan twee mannen bij de bushalte.","waarom":22,"ookGoed":["At the bus stop there are two men."]},
+          {"van":"There are a small shop near here.","antwoord":"There is a small shop near here.","vertaling":"Er is een kleine winkel hier dichtbij.","waarom":57},
+          {"van":"There is many shops in this town.","antwoord":"There are many shops in this town.","vertaling":"Er zijn veel winkels in deze stad.","waarom":87,"ookGoed":["In this town there are many shops."]}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ a bank near here.","antwoord":"is","vertaling":"Er is een bank hier dichtbij.","waarom":26,"fout":{"are":38,"am":139}},
+          {"zin":"There ___ three museums near the beach.","antwoord":"are","vertaling":"Er zijn drie musea dicht bij het strand.","waarom":27,"fout":{"is":41,"am":179}},
+          {"zin":"There ___ two teachers in the garden.","antwoord":"are","vertaling":"Er zijn twee docenten in de tuin.","waarom":28,"fout":{"is":112,"am":151}},
+          {"zin":"There ___ an apple on the table.","antwoord":"is","vertaling":"Er ligt een appel op de tafel.","waarom":29,"fout":{"are":33,"am":138}},
+          {"zin":"There ___ two books on the floor.","antwoord":"are","vertaling":"Er liggen twee boeken op de vloer.","waarom":30,"fout":{"is":117,"am":166}},
+          {"zin":"There ___ five girls behind the house.","antwoord":"are","vertaling":"Er staan vijf meisjes achter het huis.","waarom":31,"fout":{"is":50,"am":180}},
+          {"zin":"There ___ a man at the bus stop.","antwoord":"is","vertaling":"Er staat een man bij de bushalte.","waarom":20,"fout":{"are":21,"am":175}},
+          {"zin":"There ___ a spider in my room.","antwoord":"is","vertaling":"Er zit een spin in mijn kamer.","waarom":32,"fout":{"are":123,"am":145}},
+          {"zin":"There ___ a park near the beach.","antwoord":"is","vertaling":"Er is een park dicht bij het strand.","waarom":39,"fout":{"are":40,"am":126}},
+          {"zin":"There ___ two banks in our street.","antwoord":"are","vertaling":"Er zijn twee banken in onze straat.","waarom":65,"fout":{"is":124,"am":173}}] },
+        { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
+          {"foutWoord":"are","zin":"There ___ a park in our street.","antwoord":"is","vertaling":"Er is een park in onze straat.","waarom":39,"fout":{"are":40,"am":126}},
+          {"foutWoord":"is","zin":"There ___ three museums in this town.","antwoord":"are","vertaling":"Er zijn drie musea in deze stad.","waarom":27,"fout":{"is":41,"am":179}},
+          {"foutWoord":"is","zin":"There ___ many people in the garden.","antwoord":"are","vertaling":"Er zijn veel mensen in de tuin.","waarom":2,"fout":{"is":3,"am":137}},
+          {"foutWoord":"are","zin":"There ___ a small table in the hall.","antwoord":"is","vertaling":"Er staat een kleine tafel in de hal.","waarom":44,"fout":{"are":45,"am":129}},
+          {"foutWoord":"are","zin":"There ___ a phone on the table.","antwoord":"is","vertaling":"Er ligt een telefoon op de tafel.","waarom":46,"fout":{"are":47,"am":161}},
+          {"foutWoord":"is","zin":"There ___ four pens on the floor.","antwoord":"are","vertaling":"Er liggen vier pennen op de vloer.","waarom":48,"fout":{"is":49,"am":181}},
+          {"foutWoord":"are","zin":"There ___ a car near the station.","antwoord":"is","vertaling":"Er staat een auto dicht bij het station.","waarom":81,"fout":{"are":82,"am":178}},
+          {"foutWoord":"is","zin":"There ___ five girls in front of the school.","antwoord":"are","vertaling":"Er staan vijf meisjes voor de school.","waarom":31,"fout":{"is":50,"am":180}},
+          {"foutWoord":"are","zin":"There ___ a rabbit in the garden.","antwoord":"is","vertaling":"Er zit een konijn in de tuin.","waarom":68,"fout":{"are":84,"am":157}},
+          {"foutWoord":"is","zin":"There ___ two spiders behind the door.","antwoord":"are","vertaling":"Er zitten twee spinnen achter de deur.","waarom":85,"fout":{"is":86,"am":172}}] },
+        { "soort": "typen", "opdracht": "Typ *is* of *are* op de lege plek.", "vragen": [
+          {"zin":"There ___ many people on the bus.","antwoord":"are","vertaling":"Er zijn veel mensen in de bus.","waarom":2,"fout":{"is":3,"am":137}},
+          {"zin":"There ___ a key in the box.","antwoord":"is","vertaling":"Er ligt een sleutel in de doos.","waarom":16,"fout":{"are":17,"am":174}},
+          {"zin":"There ___ a girl behind the house.","antwoord":"is","vertaling":"Er staat een meisje achter het huis.","waarom":66,"fout":{"are":101,"am":142}},
+          {"zin":"There ___ four pens in the box.","antwoord":"are","vertaling":"Er liggen vier pennen in de doos.","waarom":48,"fout":{"is":49,"am":181}},
+          {"zin":"There ___ three buses in front of the school.","antwoord":"are","vertaling":"Er staan drie bussen voor de school.","waarom":67,"fout":{"is":102,"am":143}},
+          {"zin":"There ___ a rabbit under the car.","antwoord":"is","vertaling":"Er zit een konijn onder de auto.","waarom":68,"fout":{"are":84,"am":157}},
+          {"zin":"There ___ a museum near here.","antwoord":"is","vertaling":"Er is een museum hier dichtbij.","waarom":69,"fout":{"are":111,"am":158}},
+          {"zin":"There ___ many hotels near here.","antwoord":"are","vertaling":"Er zijn veel hotels hier dichtbij.","waarom":70,"fout":{"is":163,"am":164}},
+          {"zin":"There ___ a letter on the chair.","antwoord":"is","vertaling":"Er ligt een brief op de stoel.","waarom":77,"fout":{"are":78,"am":130}},
+          {"zin":"There ___ a bus in front of the school.","antwoord":"is","vertaling":"Er staat een bus voor de school.","waarom":95,"fout":{"are":118,"am":127}}] }
+      ] }
+  ],
+  "teksten": [
+    "*A book*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A book*: dat is er één.",
+    "*Many people*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Many people*: dat zijn er meer.",
+    "*A hotel*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A hotel*: dat is er één.",
+    "*A toilet*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A toilet*: dat is er één.",
+    "*Two cats*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Two cats*: dat zijn er meer.",
+    "*there are* gebruik je bij meer dan één.",
+    "*it is* betekent: het is. Hier zoek je: er is.",
+    "*Any toilets*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Any toilets*: dat zijn er meer.",
+    "*A bed*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A bed*: dat is er één.",
+    "*A key*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A key*: dat is er één.",
+    "*Two phones*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Two phones*: dat zijn er meer.",
+    "*A man*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A man*: dat is er één.",
+    "*Two men*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Two men*: dat zijn er meer.",
+    "*A cat*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A cat*: dat is er één.",
+    "*A bank*: dat is er één. Dan gebruik je *is*.",
+    "*Three museums*: dat zijn er meer. Dan gebruik je *are*.",
+    "*Two teachers*: dat zijn er meer. Dan gebruik je *are*.",
+    "*An apple*: dat is er één. Dan gebruik je *is*.",
+    "*Two books*: dat zijn er meer. Dan gebruik je *are*.",
+    "*Five girls*: dat zijn er meer. Dan gebruik je *are*.",
+    "*A spider*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *An apple*: dat is er één.",
+    "*A pool*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A pool*: dat is er één.",
+    "*Five keys*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Five keys*: dat zijn er meer.",
+    "Bij meer dan één gebruik je *are*. *A bank*: dat is er één.",
+    "*A park*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A park*: dat is er één.",
+    "Bij één gebruik je *is*. *Three museums*: dat zijn er meer.",
+    "*there is* gebruik je bij één.",
+    "*it is* betekent: het is. Hier zoek je: er zijn.",
+    "*A small table*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A small table*: dat is er één.",
+    "*A phone*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A phone*: dat is er één.",
+    "*Four pens*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Four pens*: dat zijn er meer.",
+    "Bij één gebruik je *is*. *Five girls*: dat zijn er meer.",
+    "*Any taxis*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Any taxis*: dat zijn er meer.",
+    "*A bird*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A bird*: dat is er één.",
+    "*Three birds*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Three birds*: dat zijn er meer.",
+    "*A small shop*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A small shop*: dat is er één.",
+    "*A lift*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A lift*: dat is er één.",
+    "*Two parks*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Two parks*: dat zijn er meer.",
+    "*Any shops*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Any shops*: dat zijn er meer.",
+    "*Two banks*: dat zijn er meer. Dan gebruik je *are*.",
+    "*A girl*: dat is er één. Dan gebruik je *is*.",
+    "*Three buses*: dat zijn er meer. Dan gebruik je *are*.",
+    "*A rabbit*: dat is er één. Dan gebruik je *is*.",
+    "*A museum*: dat is er één. Dan gebruik je *is*.",
+    "*Many hotels*: dat zijn er meer. Dan gebruik je *are*.",
+    "*Five boys*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Five boys*: dat zijn er meer.",
+    "*A supermarket*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A supermarket*: dat is er één.",
+    "*Any free tables*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Any free tables*: dat zijn er meer.",
+    "*A letter*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A letter*: dat is er één.",
+    "*Six apples*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Six apples*: dat zijn er meer.",
+    "*A car*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A car*: dat is er één.",
+    "*a spider*: dat is er één. Dan gebruik je *there is*.",
+    "Bij meer dan één gebruik je *are*. *A rabbit*: dat is er één.",
+    "*Two spiders*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Two spiders*: dat zijn er meer.",
+    "*Many shops*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Many shops*: dat zijn er meer.",
+    "*Three trees*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Three trees*: dat zijn er meer.",
+    "*A bus stop*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A bus stop*: dat is er één.",
+    "*A cafe*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A cafe*: dat is er één.",
+    "*A bus*: dat is er één. Dan gebruik je *is*.",
+    "*Ten bikes*: dat zijn er meer. Dan gebruik je *are*.",
+    "*Four cafes*: dat zijn er meer. Dan gebruik je *are*.",
+    "*A tree*: dat is er één. Dan gebruik je *is*.",
+    "*A TV*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A TV*: dat is er één.",
+    "Bij meer dan één gebruik je *are*. *A girl*: dat is er één.",
+    "Bij één gebruik je *is*. *Three buses*: dat zijn er meer.",
+    "*Ten children*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Ten children*: dat zijn er meer.",
+    "*A bike*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A bike*: dat is er één.",
+    "*A red pen*: dat is er één. Dan gebruik je *is*.",
+    "*A small dog*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A small dog*: dat is er één.",
+    "Bij één gebruik je *is*. *Four cafes*: dat zijn er meer.",
+    "Bij meer dan één gebruik je *are*. *A museum*: dat is er één.",
+    "Bij één gebruik je *is*. *Two teachers*: dat zijn er meer.",
+    "*A big mirror*: dat is er één. Dan gebruik je *is*.",
+    "Bij meer dan één gebruik je *are*. *A big mirror*: dat is er één.",
+    "Bij meer dan één gebruik je *are*. *A tree*: dat is er één.",
+    "Bij meer dan één gebruik je *are*. *A red pen*: dat is er één.",
+    "Bij één gebruik je *is*. *Two books*: dat zijn er meer.",
+    "Bij meer dan één gebruik je *are*. *A bus*: dat is er één.",
+    "*Two cars*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Two cars*: dat zijn er meer.",
+    "*Three letters*: dat zijn er meer. Dan gebruik je *are*.",
+    "Bij één gebruik je *is*. *Three letters*: dat zijn er meer.",
+    "Bij meer dan één gebruik je *are*. *A spider*: dat is er één.",
+    "Bij één gebruik je *is*. *Two banks*: dat zijn er meer.",
+    "Bij één begin je met *there is*. Bij meer dan één begin je met *there are*.",
+    "*am* hoort alleen bij *I*. Hier staat *a park*.",
+    "*am* hoort alleen bij *I*. Hier staat *a bus*.",
+    "*am* hoort alleen bij *I*. Hier staat *many shops*.",
+    "*am* hoort alleen bij *I*. Hier staat *a small table*.",
+    "*am* hoort alleen bij *I*. Hier staat *a letter*.",
+    "*am* hoort alleen bij *I*. Hier staat *five keys*.",
+    "*am* hoort alleen bij *I*. Hier staat *three trees*.",
+    "*am* hoort alleen bij *I*. Hier staat *a small dog*.",
+    "*am* hoort alleen bij *I*. Hier staat *three birds*.",
+    "*am* hoort alleen bij *I*. Hier staat *ten children*.",
+    "*am* hoort alleen bij *I*. Hier staat *a pool*.",
+    "*am* hoort alleen bij *I*. Hier staat *many people*.",
+    "*am* hoort alleen bij *I*. Hier staat *an apple*.",
+    "*am* hoort alleen bij *I*. Hier staat *a bank*.",
+    "*am* hoort alleen bij *I*. Hier staat *six apples*.",
+    "*am* hoort alleen bij *I*. Hier staat *a supermarket*.",
+    "*am* hoort alleen bij *I*. Hier staat *a girl*.",
+    "*am* hoort alleen bij *I*. Hier staat *three buses*.",
+    "*am* hoort alleen bij *I*. Hier staat *any toilets*.",
+    "*am* hoort alleen bij *I*. Hier staat *a spider*.",
+    "*am* hoort alleen bij *I*. Hier staat *a toilet*.",
+    "*am* hoort alleen bij *I*. Hier staat *two cats*.",
+    "*am* hoort alleen bij *I*. Hier staat *a bus stop*.",
+    "*am* hoort alleen bij *I*. Hier staat *a small shop*.",
+    "*am* hoort alleen bij *I*. Hier staat *two parks*.",
+    "*am* hoort alleen bij *I*. Hier staat *two teachers*.",
+    "*am* hoort alleen bij *I*. Hier staat *a bed*.",
+    "*am* hoort alleen bij *I*. Hier staat *a red pen*.",
+    "*am* hoort alleen bij *I*. Hier staat *three letters*.",
+    "*am* hoort alleen bij *I*. Hier staat *a tree*.",
+    "*am* hoort alleen bij *I*. Hier staat *two cars*.",
+    "*am* hoort alleen bij *I*. Hier staat *a rabbit*.",
+    "*am* hoort alleen bij *I*. Hier staat *a museum*.",
+    "*am* hoort alleen bij *I*. Hier staat *any shops*.",
+    "*am* hoort alleen bij *I*. Hier staat *a big mirror*.",
+    "*am* hoort alleen bij *I*. Hier staat *a phone*.",
+    "*am* hoort alleen bij *I*. Hier staat *any taxis*.",
+    "Bij één gebruik je *is*. *Many hotels*: dat zijn er meer.",
+    "*am* hoort alleen bij *I*. Hier staat *many hotels*.",
+    "*am* hoort alleen bij *I*. Hier staat *a book*.",
+    "*am* hoort alleen bij *I*. Hier staat *two books*.",
+    "*am* hoort alleen bij *I*. Hier staat *a bike*.",
+    "*am* hoort alleen bij *I*. Hier staat *a hotel*.",
+    "*am* hoort alleen bij *I*. Hier staat *five boys*.",
+    "*am* hoort alleen bij *I*. Hier staat *a lift*.",
+    "*am* hoort alleen bij *I*. Hier staat *any free tables*.",
+    "*am* hoort alleen bij *I*. Hier staat *two spiders*.",
+    "*am* hoort alleen bij *I*. Hier staat *two banks*.",
+    "*am* hoort alleen bij *I*. Hier staat *a key*.",
+    "*am* hoort alleen bij *I*. Hier staat *a man*.",
+    "*am* hoort alleen bij *I*. Hier staat *two men*.",
+    "*am* hoort alleen bij *I*. Hier staat *a cat*.",
+    "*am* hoort alleen bij *I*. Hier staat *a car*.",
+    "*am* hoort alleen bij *I*. Hier staat *three museums*.",
+    "*am* hoort alleen bij *I*. Hier staat *five girls*.",
+    "*am* hoort alleen bij *I*. Hier staat *four pens*."
   ]
 }

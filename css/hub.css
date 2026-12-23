@@ -241,8 +241,10 @@
 .lijst .vakje, .lijst .kopie { grid-row: span 2; align-self: start; }
 .lijst .vakje { width: 2.25rem; height: 2.25rem; }
 .lijst a { align-self: end; line-height: 1.35; scroll-margin-block: 1rem 4.5rem; }
-.lijst b { display: block; }
-.lijst a span { color: var(--zacht); }
+.lijst a > :last-child { display: block; color: var(--zacht); }
+.lijst b { margin-right: 0.35rem; }
+/* Een B1-les die eerst herhaalt wat je van A2 kent */
+.basis { display: inline-block; padding: 0.05rem 0.65rem; border-radius: 1rem; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; }
 /* De hele rij is de link naar de les. Alleen de knop met het schakeltje ligt erbovenop. */
 .lijst a::after { content: ""; position: absolute; inset: 0; }
 .lijst a:focus-visible { outline: none; }
@@ -297,6 +299,8 @@
 .stops a { position: relative; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0.22rem solid var(--navy-3); border-radius: 50%; background: var(--navy); font-weight: 700; }
 .stops li:first-child a { border-color: #fff; background: #fff; color: var(--navy); }
 .stops + p { margin-bottom: 1.25rem; }
+/* Op een telefoon is de regel onder de haltes te lang voor één regel */
+@media (max-width: 27.99rem) { .stops + p { min-height: 2lh; } }
 
 /* ---------- Kies je grammatica ---------- */
 
@@ -316,16 +320,19 @@
 /* Ook hier houden we de plek vrij tot de lessen er zijn. */
 body[data-niveau] .werk { align-content: start; min-height: 100vh; }
 
-/* Knopjes om snel naar een onderwerp te gaan. Op een telefoon schuif je de rij opzij. */
-.snel { margin-inline: -1rem; overflow-x: auto; scroll-padding-inline: 1rem; scrollbar-width: none; }
+/* Knopjes om snel naar een onderwerp te gaan. Op een telefoon schuif je de rij opzij.
+   position: relative houdt ook de verborgen woorden binnen de rij. Zonder dat wordt de pagina te breed. */
+.snel { position: relative; margin-inline: -1rem; overflow-x: auto; scroll-padding-inline: 1rem; scrollbar-width: none; }
 .snel ul { display: flex; align-items: center; gap: 0.5rem; width: max-content; padding: 0.25rem 1rem; }
 .snel a { display: flex; align-items: center; max-width: calc(100vw - 2rem); min-height: 2.75rem; padding: 0.35rem 1rem; border: 1px solid var(--lijn); border-radius: 1.5rem; background: var(--wit); color: var(--blauw-donker); font-weight: 700; line-height: 1.25; }
+.snel .nr { display: grid; place-items: center; flex: none; width: 1.75rem; height: 1.75rem; margin: 0 0.6rem 0 -0.45rem; border-radius: 50%; background: var(--blauw-licht); letter-spacing: 0; }
 
 /* Een onderwerp: een kleine foto met de naam, en daaronder de lessen */
 .groepkop { display: grid; grid-template-columns: 4.5rem 1fr; align-items: center; gap: 0 1rem; margin-bottom: 1.1rem; }
 .groepkop img { grid-row: span 2; width: 100%; height: 4.5rem; border-radius: 12px; object-fit: cover; }
 .groepkop p { color: var(--zacht); line-height: 1.35; }
 .kaart.groep { padding-bottom: 0.6rem; }
+.stap { display: table; margin-bottom: 0.2rem; padding: 0.05rem 0.75rem; border-radius: 1rem; background: var(--navy); color: #fff; font-size: 1rem; line-height: 1.5; letter-spacing: inherit; }
 
 /* ---------- De balk onderaan op een telefoon ---------- */
 
@@ -400,7 +407,8 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .onderwerpen a { display: block; }
   .onderwerpen img { width: 100%; height: 6.5rem; }
   .snel { margin-inline: 0; }
-  .snel ul { flex-wrap: wrap; width: auto; padding: 0; }
+  .snel ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); align-items: stretch; width: auto; padding: 0; }
+  .snel a { max-width: none; height: 100%; border-radius: 12px; }
   .groepkop { grid-template-columns: 7.5rem 1fr auto; }
   .groepkop img { grid-row: auto; height: 5rem; }
   .verder { flex-direction: row; }

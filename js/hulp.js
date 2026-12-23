@@ -24,7 +24,10 @@ const icoon = (naam) => maak('span', { class: `i i-${naam}`, 'aria-hidden': 'tru
 function maakRij(les, voorbeeld, ...rest) {
   return maak('li', {},
     maak('span', { class: 'vakje' }, maak('span', { class: 'verborgen' }, 'Les '), `${les.nummer}`),
-    maak('a', { href: les.adres }, maak('b', { lang: 'en' }, les.titel), maak('span', {}, les.nl)),
+    maak('a', { href: les.adres },
+      maak('b', { lang: 'en' }, les.titel),
+      ...(les.basis ? [' ', maak('span', { class: 'basis' }, 'Basis')] : []),   // herhaalt eerst iets van A2
+      maak('span', {}, les.nl)),
     maak('span', { class: 'vb' }, ...voorbeeld),
     ...rest);
 }
