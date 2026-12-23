@@ -2,7 +2,7 @@
   "id": "passive-present",
   "niveau": "a2",
   "titel": "Passive: present simple",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat iets gedaan wordt.",
   "uitleg": [
     {
@@ -60,7 +60,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat wordt er gedaan? Maak de zin af.",
       "vragen": [
         {
@@ -76,7 +76,7 @@
         },
         {
           "zin": "English is ___ here.",
-          "opties": ["spoken", "speak", "spoke"],
+          "opties": ["speak", "spoke", "spoken"],
           "antwoord": "spoken",
           "vertaling": "Hier wordt Engels gesproken.",
           "waarom": "Het wordt gedaan. De vorm van *speak* is *spoken*.",
@@ -87,13 +87,24 @@
         },
         {
           "zin": "These phones ___ sold in every country.",
-          "opties": ["are", "is", "do"],
+          "opties": ["is", "are", "do"],
           "antwoord": "are",
           "vertaling": "Deze telefoons worden in elk land verkocht.",
           "waarom": "*These phones*: dat zijn er meer, net als *they*. Daar hoort *are* bij.",
           "fout": {
             "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *these phones*.",
             "do": "Na *do* komt het hele werkwoord. Hier staat een andere vorm."
+          }
+        },
+        {
+          "zin": "Honey ___ made by bees.",
+          "opties": ["is", "are", "does"],
+          "antwoord": "is",
+          "vertaling": "Honing wordt door bijen gemaakt.",
+          "waarom": "*Honey* is net als *it*. Daar hoort *is* bij.",
+          "fout": {
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *honey*.",
+            "does": "Na *does* komt het hele werkwoord. Hier staat een andere vorm."
           }
         },
         {
@@ -108,14 +119,61 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I love this cheese.",
+          "opties": ["It is making in a small village.", "It is made in a small village.", "It makes in a small village."],
+          "antwoord": "It is made in a small village.",
+          "vertaling": "Ik ben dol op deze kaas.\nHij wordt in een klein dorp gemaakt.",
+          "waarom": "Het wordt gedaan. De vorm van *make* is *made*.",
+          "fout": {
+            "It is making in a small village.": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "It makes in a small village.": "Kaas maakt zelf niets. Het wordt gedaan. Wat gebruik je dan?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "You can't buy these cards in a shop.",
+          "opties": ["They are selling online.", "They sell online.", "They are sold online."],
+          "antwoord": "They are sold online.",
+          "vertaling": "Je kunt deze kaarten niet in een winkel kopen.\nZe worden online verkocht.",
+          "waarom": "Het wordt gedaan. De vorm van *sell* is *sold*.",
+          "fout": {
+            "They are selling online.": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "They sell online.": "Kaarten verkopen zelf niets. Het wordt gedaan. Wat gebruik je dan?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Don't throw away your old phone!",
+          "opties": ["Old phones are used again.", "Old phones is used again.", "Old phones are using again."],
+          "antwoord": "Old phones are used again.",
+          "vertaling": "Gooi je oude telefoon niet weg!\nOude telefoons worden opnieuw gebruikt.",
+          "waarom": "Het wordt gedaan. Achter *use* komt alleen nog een *d*: *used*.",
+          "fout": {
+            "Old phones is used again.": "Bij één gebruik je *is*. *Old phones*: dat zijn er meer.",
+            "Old phones are using again.": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan."
+          }
+        },
+        {
           "zin": "Our floor is cleaned ___ a robot.",
-          "opties": ["from", "for", "by"],
+          "opties": ["from", "by", "for"],
           "antwoord": "by",
           "vertaling": "Onze vloer wordt door een robot schoongemaakt.",
           "waarom": "*by* betekent hier: door.",
           "fout": {
             "from": "*from* betekent: van of vanaf. Je bedoelt: door.",
             "for": "*for* betekent: voor. Je bedoelt: door."
+          }
+        },
+        {
+          "zin": "The doors ___ locked at night.",
+          "opties": ["is", "are", "do"],
+          "antwoord": "are",
+          "vertaling": "De deuren worden 's nachts op slot gedaan.",
+          "waarom": "*The doors*: dat zijn er meer, net als *they*. Daar hoort *are* bij.",
+          "fout": {
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *the doors*.",
+            "do": "Na *do* komt het hele werkwoord. Hier staat een andere vorm."
           }
         },
         {
@@ -131,7 +189,7 @@
         },
         {
           "zin": "This table is made ___ wood.",
-          "opties": ["by", "of", "at"],
+          "opties": ["of", "by", "at"],
           "antwoord": "of",
           "vertaling": "Deze tafel is van hout gemaakt.",
           "waarom": "*made of* betekent: gemaakt van.",
@@ -142,13 +200,65 @@
         },
         {
           "zin": "Milk ___ kept in the cupboard.",
-          "opties": ["doesn't", "aren't", "isn't"],
+          "opties": ["isn't", "doesn't", "aren't"],
           "antwoord": "isn't",
           "vertaling": "Melk wordt niet in de kast bewaard.",
           "waarom": "*Milk* is net als *it*. Daar hoort *isn't* bij.",
           "fout": {
             "doesn't": "Na *doesn't* komt het hele werkwoord. Hier staat een andere vorm.",
             "aren't": "*aren't* hoort bij *you*, *we* en *they*. Hier staat *milk*."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This word isn't ___ very often.",
+          "foutWoord": "use",
+          "antwoord": "used",
+          "vertaling": "Dit woord wordt niet vaak gebruikt.",
+          "waarom": "Het wordt gedaan. Achter *use* komt alleen nog een *d*: *used*.",
+          "tip": "Het wordt gedaan. Dan heb je *is* of *are* nodig, en de goede vorm van het werkwoord. Kijk ook naar *by*."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Dogs ___ allowed in this shop.",
+          "foutWoord": "don't",
+          "antwoord": "aren't",
+          "vertaling": "Honden worden in deze winkel niet toegelaten.",
+          "waarom": "*Dogs*: dat zijn er meer, net als *they*. Daar hoort *aren't* bij.",
+          "tip": "Het wordt gedaan. Dan heb je *is* of *are* nodig, en de goede vorm van het werkwoord. Kijk ook naar *by*."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Our school is cleaned ___ two men.",
+          "foutWoord": "from",
+          "antwoord": "by",
+          "vertaling": "Onze school wordt door twee mannen schoongemaakt.",
+          "waarom": "*by* betekent hier: door.",
+          "tip": "Het wordt gedaan. Dan heb je *is* of *are* nodig, en de goede vorm van het werkwoord. Kijk ook naar *by*."
+        },
+        {
+          "zin": "A lot of rice is ___ in Japan.",
+          "opties": ["ate", "eat", "eaten"],
+          "antwoord": "eaten",
+          "vertaling": "In Japan wordt veel rijst gegeten.",
+          "waarom": "Het wordt gedaan. De vorm van *eat* is *eaten*.",
+          "fout": {
+            "ate": "*ate* gebruik je zonder *is* of *was*. Welke vorm gebruik je na *have*?",
+            "eat": "Dit werkwoord moet nog veranderen. Welke vorm gebruik je ook na *have*?"
+          }
+        },
+        {
+          "zin": "Maths is ___ by Mr Brown.",
+          "opties": ["teach", "teaches", "taught"],
+          "antwoord": "taught",
+          "vertaling": "Wiskunde wordt gegeven door meneer Brown.",
+          "waarom": "Het wordt gedaan. De vorm van *teach* is *taught*.",
+          "fout": {
+            "teach": "Dit werkwoord moet nog veranderen. Welke vorm gebruik je ook na *have*?",
+            "teaches": "Dit werkwoord moet nog veranderen. Welke vorm gebruik je ook na *have*?"
           }
         },
         {
@@ -163,14 +273,14 @@
           }
         },
         {
-          "zin": "Maths is ___ by Mr Brown.",
-          "opties": ["taught", "teach", "teaches"],
-          "antwoord": "taught",
-          "vertaling": "Wiskunde wordt gegeven door meneer Brown.",
-          "waarom": "Het wordt gedaan. De vorm van *teach* is *taught*.",
+          "zin": "What ___ this game called?",
+          "opties": ["is", "does", "are"],
+          "antwoord": "is",
+          "vertaling": "Hoe heet dit spel?",
+          "waarom": "*This game*: dat is er één, net als *it*. Daar hoort *is* bij.",
           "fout": {
-            "teach": "Dit werkwoord moet nog veranderen. Welke vorm gebruik je ook na *have*?",
-            "teaches": "Dit werkwoord moet nog veranderen. Welke vorm gebruik je ook na *have*?"
+            "does": "Na *does* komt het hele werkwoord. Hier staat een andere vorm.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *this game*."
           }
         }
       ]
@@ -191,6 +301,12 @@
           "waarom": "Eerst *tea*. Dan *is*. Dan *grown*. Dan *in India*."
         },
         {
+          "vertaling": "Bananen worden in warme landen verbouwd.",
+          "woorden": ["grown", "are", "in", "bananas", "hot", "countries"],
+          "antwoord": "Bananas are grown in hot countries.",
+          "waarom": "Eerst *bananas*. Dan *are*. Dan *grown*. Dan *in hot countries*."
+        },
+        {
           "vertaling": "Deze auto's worden door robots gemaakt.",
           "woorden": ["made", "cars", "by", "robots", "these", "are"],
           "antwoord": "These cars are made by robots.",
@@ -204,10 +320,47 @@
           "waarom": "Eerst *the bins*. Dan *are*. Dan *emptied*. Dan *every Monday*."
         },
         {
+          "vertaling": "Onze brieven worden door een man op de fiets gebracht.",
+          "woorden": ["are", "on", "bike", "brought", "a", "a", "letters", "by", "man", "our"],
+          "antwoord": "Our letters are brought by a man on a bike.",
+          "waarom": "Eerst *our letters*. Dan *are*. Dan *brought*. Dan *by a man on a bike*."
+        },
+        {
+          "opdracht": "Zeg wat er gedaan wordt. Eén woord blijft over.",
+          "vertaling": "Het park wordt 's nachts gesloten.",
+          "woorden": ["night", "is", "at", "closed", "does", "the", "park"],
+          "over": "does",
+          "antwoord": "The park is closed at night.",
+          "ookGoed": ["At night the park is closed."],
+          "waarom": "Eerst *the park*. Dan *is*. Dan *closed*. Dan *at night*."
+        },
+        {
+          "opdracht": "Zeg wat er gedaan wordt. Eén woord blijft over.",
+          "vertaling": "Deze liedjes worden door kinderen gezongen.",
+          "woorden": ["songs", "are", "by", "these", "children", "sung", "sing"],
+          "over": "sing",
+          "antwoord": "These songs are sung by children.",
+          "waarom": "Eerst *these songs*. Dan *are*. Dan *sung*. Dan *by children*."
+        },
+        {
+          "opdracht": "Zeg wat er gedaan wordt. Eén woord blijft over.",
+          "vertaling": "Dit huis is van hout gemaakt.",
+          "woorden": ["is", "by", "made", "of", "this", "house", "wood"],
+          "over": "by",
+          "antwoord": "This house is made of wood.",
+          "waarom": "Eerst *this house*. Dan *is*. Dan *made*. Dan *of wood*."
+        },
+        {
           "vertaling": "Wordt het ontbijt om zeven uur geserveerd?",
           "woorden": ["seven", "is", "breakfast", "at", "served"],
           "antwoord": "Is breakfast served at seven?",
           "waarom": "Eerst *is*. Dan *breakfast*. Dan *served*. Dan *at seven*."
+        },
+        {
+          "vertaling": "Wordt dit speelgoed in China gemaakt?",
+          "woorden": ["in", "are", "made", "China", "toys", "these"],
+          "antwoord": "Are these toys made in China?",
+          "waarom": "Eerst *are*. Dan *these toys*. Dan *made*. Dan *in China*."
         },
         {
           "vertaling": "Hier wordt geen vlees gegeten.",
@@ -216,10 +369,44 @@
           "waarom": "Eerst *meat*. Dan *isn't*. Dan *eaten*. Dan *here*."
         },
         {
+          "vertaling": "De lunch wordt om twaalf uur geserveerd.",
+          "woorden": ["o'clock", "lunch", "served", "at", "twelve", "is"],
+          "antwoord": "Lunch is served at twelve o'clock.",
+          "ookGoed": ["At twelve o'clock lunch is served."],
+          "waarom": "Eerst *lunch*. Dan *is*. Dan *served*. Dan *at twelve o'clock*."
+        },
+        {
           "vertaling": "Hoe wordt dit woord gespeld?",
           "woorden": ["spelled", "how", "is", "word", "this"],
           "antwoord": "How is this word spelled?",
           "waarom": "Eerst *how*. Dan *is*. Dan *this word*. Dan *spelled*."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *This bread*.",
+          "van": "They bake this bread every morning.",
+          "vertaling": "Dit brood wordt elke ochtend gebakken.",
+          "woorden": ["morning", "baked", "bread", "is", "this", "every"],
+          "antwoord": "This bread is baked every morning.",
+          "ookGoed": ["Every morning this bread is baked."],
+          "waarom": "Het wordt gedaan. Dan gebruik je *is* of *are*, en het voltooid deelwoord."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *The windows*.",
+          "van": "They wash the windows once a month.",
+          "vertaling": "De ramen worden een keer per maand gewassen.",
+          "woorden": ["month", "washed", "windows", "are", "a", "once", "the"],
+          "antwoord": "The windows are washed once a month.",
+          "ookGoed": ["Once a month the windows are washed."],
+          "waarom": "Het wordt gedaan. Dan gebruik je *is* of *are*, en het voltooid deelwoord."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *English*.",
+          "van": "People speak English in many countries.",
+          "vertaling": "In veel landen wordt Engels gesproken.",
+          "woorden": ["many", "spoken", "is", "in", "countries", "English"],
+          "antwoord": "English is spoken in many countries.",
+          "ookGoed": ["In many countries English is spoken."],
+          "waarom": "Het wordt gedaan. Dan gebruik je *is* of *are*, en het voltooid deelwoord."
         },
         {
           "vertaling": "Hoe heet dit dier in het Engels?",
@@ -228,11 +415,23 @@
           "waarom": "Eerst *what*. Dan *is*. Dan *this animal*. Dan *called*. Dan *in English*."
         },
         {
+          "vertaling": "Waar worden deze fietsen verkocht?",
+          "woorden": ["bikes", "these", "are", "sold", "where"],
+          "antwoord": "Where are these bikes sold?",
+          "waarom": "Eerst *where*. Dan *are*. Dan *these bikes*. Dan *sold*."
+        },
+        {
           "vertaling": "Deze kamer wordt op zondag niet gebruikt.",
           "woorden": ["used", "on", "Sundays", "isn't", "room", "this"],
           "antwoord": "This room isn't used on Sundays.",
           "ookGoed": ["On Sundays this room isn't used."],
           "waarom": "Eerst *this room*. Dan *isn't*. Dan *used*. Dan *on Sundays*."
+        },
+        {
+          "vertaling": "Op elke school wordt Engels gegeven.",
+          "woorden": ["every", "in", "taught", "English", "is", "school"],
+          "antwoord": "English is taught in every school.",
+          "waarom": "Eerst *English*. Dan *is*. Dan *taught*. Dan *in every school*."
         }
       ]
     },
@@ -320,6 +519,29 @@
           }
         },
         {
+          "woord": "visit",
+          "zin": "Our school ___ by many parents today.",
+          "antwoord": "is visited",
+          "vertaling": "Onze school wordt vandaag door veel ouders bezocht.",
+          "waarom": "*Our school*: dat is er één, net als *it*. Daar hoort *is* bij. Achter *visit* komt *ed*: *visited*.",
+          "fout": {
+            "am visited": "*am* hoort alleen bij *I*. Hier staat *our school*.",
+            "are visited": "*are* hoort bij *you*, *we* en *they*. Hier staat *our school*.",
+            "was visited": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were visited": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is visit": "Bijna goed. Na *is* moet het werkwoord nog veranderen.",
+            "is visiting": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "visit": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *visit*.",
+            "visits": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *visit*.",
+            "has visited": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have visited": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes visited": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become visited": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became visited": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "visited": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
           "woord": "play",
           "zin": "Football ___ all over the world.",
           "antwoord": "is played",
@@ -340,6 +562,80 @@
             "become played": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "became played": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "played": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "are build",
+          "zin": "These boats ___ in Scotland.",
+          "antwoord": "are built",
+          "vertaling": "Deze boten worden in Schotland gebouwd.",
+          "waarom": "*These boats*: dat zijn er meer, net als *they*. Daar hoort *are* bij. De vorm van *build* is *built*.",
+          "fout": {
+            "am built": "*am* hoort alleen bij *I*. Hier staat *these boats*.",
+            "is built": "*is* hoort bij *he*, *she* en *it*. Hier staat *these boats*.",
+            "was built": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were built": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are build": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are building": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "are builded": "Bijna goed. *build* krijgt geen *ed*.",
+            "builded": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "build": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *build*.",
+            "builds": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *build*.",
+            "has built": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have built": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes built": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become built": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became built": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "built": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "is serve",
+          "zin": "Breakfast ___ until ten o'clock.",
+          "antwoord": "is served",
+          "vertaling": "Het ontbijt wordt tot tien uur geserveerd.",
+          "waarom": "*Breakfast* is net als *it*. Daar hoort *is* bij. Achter *serve* komt alleen nog een *d*: *served*.",
+          "fout": {
+            "am served": "*am* hoort alleen bij *I*. Hier staat *breakfast*.",
+            "are served": "*are* hoort bij *you*, *we* en *they*. Hier staat *breakfast*.",
+            "was served": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were served": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is serve": "Bijna goed. Na *is* moet het werkwoord nog veranderen.",
+            "is serving": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "serve": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *serve*.",
+            "serves": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *serve*.",
+            "has served": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have served": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes served": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become served": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became served": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "served": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "are checked",
+          "zin": "Our homework ___ every day.",
+          "antwoord": "is checked",
+          "vertaling": "Ons huiswerk wordt elke dag nagekeken.",
+          "waarom": "*Our homework* is net als *it*. Daar hoort *is* bij. Achter *check* komt *ed*: *checked*.",
+          "fout": {
+            "am checked": "*am* hoort alleen bij *I*. Hier staat *our homework*.",
+            "are checked": "*are* hoort bij *you*, *we* en *they*. Hier staat *our homework*.",
+            "was checked": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were checked": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is check": "Bijna goed. Na *is* moet het werkwoord nog veranderen.",
+            "is checking": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "check": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *check*.",
+            "checks": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *check*.",
+            "has checked": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have checked": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes checked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become checked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became checked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "checked": "Bijna goed. Er mist nog een woord: *is* of *are*?"
           }
         },
         {
@@ -367,6 +663,43 @@
             "become written": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "became written": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "written": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "not use",
+          "zin": "These words ___ any more.",
+          "antwoord": "aren't used",
+          "ookGoed": {
+            "are not used": "*are not* is de lange vorm van *aren't*. Dat is ook goed."
+          },
+          "vertaling": "Deze woorden worden niet meer gebruikt.",
+          "waarom": "*These words*: dat zijn er meer, net als *they*. Daar hoort *aren't* bij. Achter *use* komt alleen nog een *d*: *used*.",
+          "fout": {
+            "amn't used": "*am* hoort alleen bij *I*. Hier staat *these words*.",
+            "am not used": "*am* hoort alleen bij *I*. Hier staat *these words*.",
+            "isn't used": "*is* hoort bij *he*, *she* en *it*. Hier staat *these words*.",
+            "is not used": "*is* hoort bij *he*, *she* en *it*. Hier staat *these words*.",
+            "wasn't used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "was not used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "weren't used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were not used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are used": "Bijna goed. Er staat ook *not* bij.",
+            "don't use": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "don't used": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "doesn't use": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "doesn't used": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "didn't use": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "didn't used": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "aren't use": "Bijna goed. Na *aren't* moet het werkwoord nog veranderen.",
+            "aren't using": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "use": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *use*.",
+            "uses": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *use*.",
+            "has used": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have used": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes used": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become used": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became used": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "used": "Bijna goed. Er mist nog een woord: *is* of *are*?"
           }
         },
         {
@@ -455,6 +788,54 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *These shoes*. Typ de hele zin.",
+          "van": "They make these shoes in Italy.",
+          "vertaling": "Deze schoenen worden in Italië gemaakt.",
+          "antwoord": "These shoes are made in Italy.",
+          "ookGoed": ["In Italy these shoes are made."],
+          "waarom": "Het wordt gedaan. Dan gebruik je *is* of *are*, en het voltooid deelwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *The post*. Typ de hele zin.",
+          "van": "A robot brings the post.",
+          "vertaling": "De post wordt door een robot gebracht.",
+          "antwoord": "The post is brought by a robot.",
+          "waarom": "Het wordt gedaan. Dan gebruik je *is* of *are*, en het voltooid deelwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "This room is used at night.",
+          "vertaling": "Wordt deze kamer 's nachts gebruikt?",
+          "antwoord": "Is this room used at night?",
+          "waarom": "Bij een vraag staat *is* vooraan. Daarna komt wat er gebruikt wordt."
+        },
+        {
+          "woord": "wash",
+          "zin": "The dog ___ every Saturday.",
+          "antwoord": "is washed",
+          "vertaling": "De hond wordt elke zaterdag gewassen.",
+          "waarom": "*The dog*: dat is er één, net als *it*. Daar hoort *is* bij. Achter *wash* komt *ed*: *washed*.",
+          "fout": {
+            "am washed": "*am* hoort alleen bij *I*. Hier staat *the dog*.",
+            "are washed": "*are* hoort bij *you*, *we* en *they*. Hier staat *the dog*.",
+            "was washed": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were washed": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is wash": "Bijna goed. Na *is* moet het werkwoord nog veranderen.",
+            "is washing": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "wash": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *wash*.",
+            "washes": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *wash*.",
+            "has washed": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have washed": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes washed": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become washed": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became washed": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "washed": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
           "woord": "bake",
           "zin": "Those cakes ___ by my aunt.",
           "antwoord": "are baked",
@@ -499,21 +880,44 @@
             "became invited": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "invited": "Bijna goed. Er mist nog een woord: *is* of *are*?"
           }
+        },
+        {
+          "woord": "cut",
+          "zin": "The grass ___ twice a month.",
+          "antwoord": "is cut",
+          "vertaling": "Het gras wordt twee keer per maand gemaaid.",
+          "waarom": "*The grass* is net als *it*. Daar hoort *is* bij. De vorm van *cut* is *cut*.",
+          "fout": {
+            "am cut": "*am* hoort alleen bij *I*. Hier staat *the grass*.",
+            "are cut": "*are* hoort bij *you*, *we* en *they*. Hier staat *the grass*.",
+            "was cut": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were cut": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is cutting": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "is cutted": "Bijna goed. *cut* krijgt geen *ed*.",
+            "cutted": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "cuts": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *cut*.",
+            "has cut": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have cut": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes cut": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become cut": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became cut": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "cut": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "In dit restaurant werken geen mensen. Typ steeds *is* of *are* met de goede vorm.",
-      "verhaal": "The robot restaurant",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ steeds *is* of *are* met de goede vorm.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt twee dingen nodig: *is* of *are*, en de goede vorm van het werkwoord. Kijk in de uitleg."
       },
       "vragen": [
         {
+          "tekst": "The robot restaurant",
           "woord": "cook",
           "zin": "Welcome to the robot restaurant! All the food ___ by robots.",
           "antwoord": "is cooked",
@@ -731,6 +1135,316 @@
             "become tasted": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "became tasted": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
             "tasted": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "tekst": "A glass of orange juice",
+          "woord": "pick",
+          "zin": "Do you know how orange juice is made? First the oranges ___.",
+          "antwoord": "are picked",
+          "vertaling": "Weet je hoe sinaasappelsap wordt gemaakt? Eerst worden de sinaasappels geplukt.",
+          "waarom": "*The oranges*: dat zijn er meer, net als *they*. Daar hoort *are* bij. Achter *pick* komt *ed*: *picked*.",
+          "fout": {
+            "am picked": "*am* hoort alleen bij *I*. Hier staat *the oranges*.",
+            "is picked": "*is* hoort bij *he*, *she* en *it*. Hier staat *the oranges*.",
+            "was picked": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were picked": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are pick": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are picking": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "pick": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *pick*.",
+            "picks": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *pick*.",
+            "has picked": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have picked": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes picked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become picked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became picked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "picked": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "wash",
+          "zin": "Then they ___ in cold water.",
+          "antwoord": "are washed",
+          "vertaling": "Dan worden ze in koud water gewassen.",
+          "waarom": "Bij *they* hoort *are*. Achter *wash* komt *ed*: *washed*.",
+          "fout": {
+            "am washed": "*am* hoort alleen bij *I*. Hier staat *they*.",
+            "is washed": "*is* hoort bij *he*, *she* en *it*. Hier staat *they*.",
+            "was washed": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were washed": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are wash": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are washing": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "wash": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *wash*.",
+            "washes": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *wash*.",
+            "has washed": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have washed": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes washed": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become washed": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became washed": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "washed": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "give",
+          "zin": "The bad oranges ___ to the pigs.",
+          "antwoord": "are given",
+          "vertaling": "De slechte sinaasappels worden aan de varkens gegeven.",
+          "waarom": "*The bad oranges*: dat zijn er meer, net als *they*. Daar hoort *are* bij. De vorm van *give* is *given*.",
+          "fout": {
+            "am given": "*am* hoort alleen bij *I*. Hier staat *the bad oranges*.",
+            "is given": "*is* hoort bij *he*, *she* en *it*. Hier staat *the bad oranges*.",
+            "was given": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were given": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are give": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are giving": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "are gave": "Bijna goed. *gave* gebruik je zonder *are*. Kijk in de uitleg.",
+            "are gived": "Bijna goed. *give* krijgt geen *ed*.",
+            "gived": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "give": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *give*.",
+            "gives": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *give*.",
+            "gave": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *give*.",
+            "has given": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have given": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes given": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become given": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became given": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "given": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "cut",
+          "zin": "The good oranges ___ by a big machine.",
+          "antwoord": "are cut",
+          "vertaling": "De goede sinaasappels worden door een grote machine gesneden.",
+          "waarom": "*The good oranges*: dat zijn er meer, net als *they*. Daar hoort *are* bij. De vorm van *cut* is *cut*.",
+          "fout": {
+            "am cut": "*am* hoort alleen bij *I*. Hier staat *the good oranges*.",
+            "is cut": "*is* hoort bij *he*, *she* en *it*. Hier staat *the good oranges*.",
+            "was cut": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were cut": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are cutting": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "are cutted": "Bijna goed. *cut* krijgt geen *ed*.",
+            "cutted": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "cuts": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *cut*.",
+            "has cut": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have cut": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes cut": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become cut": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became cut": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "cut": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "put",
+          "zin": "After that, the juice ___ in bottles.",
+          "antwoord": "is put",
+          "vertaling": "Daarna wordt het sap in flessen gedaan.",
+          "waarom": "*The juice* is net als *it*. Daar hoort *is* bij. De vorm van *put* is *put*.",
+          "fout": {
+            "am put": "*am* hoort alleen bij *I*. Hier staat *the juice*.",
+            "are put": "*are* hoort bij *you*, *we* en *they*. Hier staat *the juice*.",
+            "was put": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were put": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is putting": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "is putted": "Bijna goed. *put* krijgt geen *ed*.",
+            "putted": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "puts": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *put*.",
+            "has put": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have put": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes put": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become put": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became put": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "put": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "sell",
+          "zin": "And then the bottles ___ … to me!",
+          "antwoord": "are sold",
+          "vertaling": "En dan worden de flessen verkocht … aan mij!",
+          "waarom": "*The bottles*: dat zijn er meer, net als *they*. Daar hoort *are* bij. De vorm van *sell* is *sold*.",
+          "fout": {
+            "am sold": "*am* hoort alleen bij *I*. Hier staat *the bottles*.",
+            "is sold": "*is* hoort bij *he*, *she* en *it*. Hier staat *the bottles*.",
+            "was sold": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were sold": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are sell": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are selling": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "are selled": "Bijna goed. *sell* krijgt geen *ed*.",
+            "selled": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "sell": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *sell*.",
+            "sells": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *sell*.",
+            "has sold": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have sold": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes sold": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become sold": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became sold": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "sold": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "tekst": "A school on a boat",
+          "woord": "give",
+          "zin": "Eva: My school is very strange. The lessons ___ on a boat!",
+          "antwoord": "are given",
+          "vertaling": "Eva: Mijn school is heel raar. De lessen worden op een boot gegeven!",
+          "waarom": "*The lessons*: dat zijn er meer, net als *they*. Daar hoort *are* bij. De vorm van *give* is *given*.",
+          "fout": {
+            "am given": "*am* hoort alleen bij *I*. Hier staat *the lessons*.",
+            "is given": "*is* hoort bij *he*, *she* en *it*. Hier staat *the lessons*.",
+            "was given": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were given": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are give": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are giving": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "are gave": "Bijna goed. *gave* gebruik je zonder *are*. Kijk in de uitleg.",
+            "are gived": "Bijna goed. *give* krijgt geen *ed*.",
+            "gived": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "give": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *give*.",
+            "gives": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *give*.",
+            "gave": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *give*.",
+            "has given": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have given": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes given": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become given": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became given": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "given": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "teach",
+          "zin": "Ali: Really? Who gives the lessons?\nEva: We ___ by an old sailor.",
+          "antwoord": "are taught",
+          "vertaling": "Ali: Echt? Wie geeft de lessen?\nEva: Wij krijgen les van een oude zeeman.",
+          "waarom": "Bij *we* hoort *are*. De vorm van *teach* is *taught*.",
+          "fout": {
+            "am taught": "*am* hoort alleen bij *I*. Hier staat *we*.",
+            "is taught": "*is* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "was taught": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were taught": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are teach": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are teaching": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "are teached": "Bijna goed. *teach* krijgt geen *ed*.",
+            "teached": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "teach": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *teach*.",
+            "teaches": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *teach*.",
+            "has taught": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have taught": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes taught": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become taught": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became taught": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "taught": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "not use",
+          "zin": "Ali: And your books?\nEva: Books ___. We look at the stars!",
+          "antwoord": "aren't used",
+          "ookGoed": {
+            "are not used": "*are not* is de lange vorm van *aren't*. Dat is ook goed."
+          },
+          "vertaling": "Ali: En jullie boeken?\nEva: Boeken worden niet gebruikt. Wij kijken naar de sterren!",
+          "waarom": "*Books*: dat zijn er meer, net als *they*. Daar hoort *aren't* bij. Achter *use* komt alleen nog een *d*: *used*.",
+          "fout": {
+            "amn't used": "*am* hoort alleen bij *I*. Hier staat *books*.",
+            "am not used": "*am* hoort alleen bij *I*. Hier staat *books*.",
+            "isn't used": "*is* hoort bij *he*, *she* en *it*. Hier staat *books*.",
+            "is not used": "*is* hoort bij *he*, *she* en *it*. Hier staat *books*.",
+            "wasn't used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "was not used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "weren't used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were not used": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are used": "Bijna goed. Er staat ook *not* bij.",
+            "don't use": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "don't used": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "doesn't use": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "doesn't used": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "didn't use": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "didn't used": "Het wordt gedaan. Dan gebruik je geen *do* of *did*, maar een vorm van *be*.",
+            "aren't use": "Bijna goed. Na *aren't* moet het werkwoord nog veranderen.",
+            "aren't using": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "use": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *use*.",
+            "uses": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *use*.",
+            "has used": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have used": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes used": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become used": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became used": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "used": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "write",
+          "zin": "Ali: Do you get homework?\nEva: Yes. It ___ on a map.",
+          "antwoord": "is written",
+          "vertaling": "Ali: Krijgen jullie huiswerk?\nEva: Ja. Het wordt op een kaart geschreven.",
+          "waarom": "Bij *it* hoort *is*. De vorm van *write* is *written*.",
+          "fout": {
+            "am written": "*am* hoort alleen bij *I*. Hier staat *it*.",
+            "are written": "*are* hoort bij *you*, *we* en *they*. Hier staat *it*.",
+            "was written": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were written": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is write": "Bijna goed. Na *is* moet het werkwoord nog veranderen.",
+            "is writing": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "is wrote": "Bijna goed. *wrote* gebruik je zonder *is*. Kijk in de uitleg.",
+            "is writed": "Bijna goed. *write* krijgt geen *ed*.",
+            "writed": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "write": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *write*.",
+            "writes": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *write*.",
+            "wrote": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *write*.",
+            "has written": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have written": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes written": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become written": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became written": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "written": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "catch",
+          "zin": "Ali: And what do you have for lunch?\nEva: Fish! It ___ in the morning.",
+          "antwoord": "is caught",
+          "vertaling": "Ali: En wat eten jullie als lunch?\nEva: Vis! Die wordt 's ochtends gevangen.",
+          "waarom": "Bij *it* hoort *is*. De vorm van *catch* is *caught*.",
+          "fout": {
+            "am caught": "*am* hoort alleen bij *I*. Hier staat *it*.",
+            "are caught": "*are* hoort bij *you*, *we* en *they*. Hier staat *it*.",
+            "was caught": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were caught": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "is catch": "Bijna goed. Na *is* moet het werkwoord nog veranderen.",
+            "is catching": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "is catched": "Bijna goed. *catch* krijgt geen *ed*.",
+            "catched": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van het werkwoord.",
+            "catch": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *catch*.",
+            "catches": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *catch*.",
+            "has caught": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have caught": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes caught": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become caught": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became caught": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "caught": "Bijna goed. Er mist nog een woord: *is* of *are*?"
+          }
+        },
+        {
+          "woord": "ask",
+          "zin": "Ali: Can I visit your school?\nEva: Of course. But visitors ___ to bring a towel!",
+          "antwoord": "are asked",
+          "vertaling": "Ali: Mag ik jullie school bezoeken?\nEva: Natuurlijk. Maar bezoekers worden gevraagd om een handdoek mee te nemen!",
+          "waarom": "*Visitors*: dat zijn er meer, net als *they*. Daar hoort *are* bij. Achter *ask* komt *ed*: *asked*.",
+          "fout": {
+            "am asked": "*am* hoort alleen bij *I*. Hier staat *visitors*.",
+            "is asked": "*is* hoort bij *he*, *she* en *it*. Hier staat *visitors*.",
+            "was asked": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "were asked": "Bijna goed. Dat is de *past simple*. Maar hier gaat het over nu.",
+            "are ask": "Bijna goed. Na *are* moet het werkwoord nog veranderen.",
+            "are asking": "Met *ing* zeg je wat iemand doet. Maar hier wordt het gedaan.",
+            "ask": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *ask*.",
+            "asks": "Je hebt twee woorden nodig: een vorm van *be*, en de goede vorm van *ask*.",
+            "has asked": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "have asked": "Met *has* of *have* doet iemand het zelf. Maar hier wordt het gedaan.",
+            "becomes asked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "become asked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "became asked": "In het Nederlands zeg je: worden. In het Engels gebruik je hier een vorm van *be*.",
+            "asked": "Bijna goed. Er mist nog een woord: *is* of *are*?"
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "perfect-or-past",
   "niveau": "a2",
   "titel": "Present perfect or past simple",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les weet je wanneer je de *present perfect* gebruikt, en wanneer de *past simple*.",
   "uitleg": [
     {
@@ -51,12 +51,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Staat er wanneer het was? Kies de goede vorm.",
       "vragen": [
         {
           "zin": "I ___ Emma yesterday.",
-          "opties": ["saw", "have seen", "see"],
+          "opties": ["have seen", "saw", "see"],
           "antwoord": "saw",
           "vertaling": "Ik heb Emma gisteren gezien.",
           "waarom": "*Yesterday*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *saw*.",
@@ -78,7 +78,7 @@
         },
         {
           "zin": "He ___ his leg last year.",
-          "opties": ["has broken", "broke", "breaks"],
+          "opties": ["has broken", "breaks", "broke"],
           "antwoord": "broke",
           "vertaling": "Hij heeft vorig jaar zijn been gebroken.",
           "waarom": "*Last year*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *broke*.",
@@ -88,8 +88,19 @@
           }
         },
         {
+          "zin": "He ___ his car last week.",
+          "opties": ["has sold", "sells", "sold"],
+          "antwoord": "sold",
+          "vertaling": "Hij heeft vorige week zijn auto verkocht.",
+          "waarom": "*Last week*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *sold*.",
+          "fout": {
+            "has sold": "*Last week*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "sells": "*sells* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
+          }
+        },
+        {
           "zin": "They ___ already gone home.",
-          "opties": ["did", "are", "have"],
+          "opties": ["have", "did", "are"],
           "antwoord": "have",
           "vertaling": "Zij zijn al naar huis gegaan.",
           "waarom": "*Already*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *have*.",
@@ -99,8 +110,42 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She has phoned him yesterday.", "She phoned him yesterday.", "She phones him yesterday."],
+          "antwoord": "She phoned him yesterday.",
+          "vertaling": "Zij heeft hem gisteren gebeld.",
+          "waarom": "*Yesterday*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *phoned*.",
+          "fout": {
+            "She has phoned him yesterday.": "*Yesterday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "She phones him yesterday.": "*phones* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She wore glasses since last year.", "She wears glasses since last year.", "She has worn glasses since last year."],
+          "antwoord": "She has worn glasses since last year.",
+          "vertaling": "Zij draagt al sinds vorig jaar een bril.",
+          "waarom": "*Since last year*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *has worn*.",
+          "fout": {
+            "She wore glasses since last year.": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since last year*.",
+            "She wears glasses since last year.": "*wears* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I was at the museum yesterday.",
+          "opties": ["I saw a famous painting there.", "I have seen a famous painting there.", "I see a famous painting there."],
+          "antwoord": "I saw a famous painting there.",
+          "vertaling": "Ik was gisteren in het museum.\nIk heb daar een beroemd schilderij gezien.",
+          "waarom": "*Yesterday*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *saw*.",
+          "fout": {
+            "I have seen a famous painting there.": "*Yesterday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "I see a famous painting there.": "*see* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
+          }
+        },
+        {
           "zin": "We ___ this table two weeks ago.",
-          "opties": ["have bought", "bought", "buy"],
+          "opties": ["have bought", "buy", "bought"],
           "antwoord": "bought",
           "vertaling": "Wij hebben deze tafel twee weken geleden gekocht.",
           "waarom": "*Two weeks ago*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *bought*.",
@@ -110,8 +155,19 @@
           }
         },
         {
+          "zin": "I ___ my book yet.",
+          "opties": ["didn't finish", "don't finish", "haven't finished"],
+          "antwoord": "haven't finished",
+          "vertaling": "Ik heb mijn boek nog niet uit.",
+          "waarom": "*Yet*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *haven't finished*.",
+          "fout": {
+            "didn't finish": "Dat gebruik je als je zegt wanneer het was. Dat staat hier niet.",
+            "don't finish": "*don't finish* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
+          }
+        },
+        {
           "zin": "The plane ___ yet.",
-          "opties": ["doesn't land", "isn't landing", "hasn't landed"],
+          "opties": ["hasn't landed", "doesn't land", "isn't landing"],
           "antwoord": "hasn't landed",
           "vertaling": "Het vliegtuig is nog niet geland.",
           "waarom": "*Yet*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *hasn't landed*.",
@@ -133,13 +189,54 @@
         },
         {
           "zin": "I ___ Max since last summer.",
-          "opties": ["knew", "know", "have known"],
+          "opties": ["knew", "have known", "know"],
           "antwoord": "have known",
           "vertaling": "Ik ken Max sinds vorige zomer.",
           "waarom": "*Since last summer*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *have known*.",
           "fout": {
             "knew": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since last summer*.",
             "know": "*know* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He ___ his arm last month.",
+          "foutWoord": "broken",
+          "antwoord": "broke",
+          "vertaling": "Hij heeft vorige maand zijn arm gebroken.",
+          "waarom": "*Last month*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *broke*.",
+          "tip": "Staat er wanneer het was, of is het nu nog zo? Kijk daarna naar het werkwoord."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We have ___ here since March.",
+          "foutWoord": "live",
+          "antwoord": "lived",
+          "vertaling": "Wij wonen hier al sinds maart.",
+          "waarom": "*Since March*: het is nu nog zo. Dan gebruik je *have* met het voltooid deelwoord: *lived*.",
+          "tip": "Staat er wanneer het was, of is het nu nog zo? Kijk daarna naar het werkwoord."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "When ___ you buy those shoes?",
+          "foutWoord": "have",
+          "antwoord": "did",
+          "vertaling": "Wanneer heb jij die schoenen gekocht?",
+          "waarom": "Je vraagt wanneer het was. Dan gebruik je *did* met het hele werkwoord.",
+          "tip": "Staat er wanneer het was, of is het nu nog zo? Kijk daarna naar het werkwoord."
+        },
+        {
+          "zin": "They ___ in Italy since May.",
+          "opties": ["lived", "have lived", "live"],
+          "antwoord": "have lived",
+          "vertaling": "Zij wonen al sinds mei in Italië.",
+          "waarom": "*Since May*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *have lived*.",
+          "fout": {
+            "lived": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since May*.",
+            "live": "*live* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
           }
         },
         {
@@ -162,6 +259,16 @@
             "leaves": "*leaves* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?",
             "leave": "*leave* gebruik je voor nu, of voor iets dat vaak gebeurt. Past dat hier?"
           }
+        },
+        {
+          "zin": "When ___ your new job?",
+          "opties": ["have you started", "did you start"],
+          "antwoord": "did you start",
+          "vertaling": "Wanneer ben jij met je nieuwe baan begonnen?",
+          "waarom": "Je vraagt wanneer het was. Dan gebruik je *did* met het hele werkwoord.",
+          "fout": {
+            "have you started": "Je vraagt wanneer het was. Kan er dan *have* of *has* bij?"
+          }
         }
       ]
     },
@@ -182,6 +289,13 @@
           "waarom": "Eerst wie: *I*. Je zegt wanneer het was, dus geen *have*: *met*."
         },
         {
+          "vertaling": "Zij ging om middernacht weg van het feest.",
+          "woorden": ["the", "party", "at", "midnight", "left", "she"],
+          "antwoord": "She left the party at midnight.",
+          "ookGoed": ["At midnight she left the party."],
+          "waarom": "Eerst wie: *she*. Je zegt wanneer het was, dus geen *have*: *left*."
+        },
+        {
           "vertaling": "Wij hebben nog nooit een wedstrijd gewonnen.",
           "woorden": ["a", "never", "we", "won", "have", "match"],
           "antwoord": "We have never won a match.",
@@ -195,11 +309,51 @@
           "waarom": "Eerst wie: *she*. Je zegt wanneer het was, dus geen *have*: *phoned*."
         },
         {
+          "vertaling": "Hij heeft de e-mail al geschreven.",
+          "woorden": ["already", "e-mail", "he", "written", "the", "has"],
+          "antwoord": "He has already written the e-mail.",
+          "ookGoed": ["He has written the e-mail already."],
+          "waarom": "Eerst wie: *he*. Je zegt niet wanneer, of het is nog zo: *has already*."
+        },
+        {
+          "opdracht": "Maak een goede zin. Begin met wie of wat. Eén woord blijft over.",
+          "vertaling": "Hij heeft gisteren een portemonnee gevonden.",
+          "woorden": ["has", "a", "found", "he", "wallet", "yesterday"],
+          "over": "has",
+          "antwoord": "He found a wallet yesterday.",
+          "ookGoed": ["Yesterday he found a wallet."],
+          "waarom": "Eerst wie: *he*. Je zegt wanneer het was, dus geen *have*: *found*."
+        },
+        {
+          "opdracht": "Maak een goede zin. Begin met wie of wat. Eén woord blijft over.",
+          "vertaling": "Ik heb nog nooit inktvis gegeten.",
+          "woorden": ["never", "ate", "eaten", "have", "octopus", "I"],
+          "over": "ate",
+          "antwoord": "I have never eaten octopus.",
+          "waarom": "Eerst wie: *I*. Je zegt niet wanneer, of het is nog zo: *have never*."
+        },
+        {
+          "opdracht": "Maak een goede zin. Begin met wie of wat. Eén woord blijft over.",
+          "vertaling": "Wij zijn in mei naar deze straat verhuisd.",
+          "woorden": ["in", "street", "we", "moved", "to", "this", "May", "have"],
+          "over": "have",
+          "antwoord": "We moved to this street in May.",
+          "ookGoed": ["In May we moved to this street."],
+          "waarom": "Eerst wie: *we*. Je zegt wanneer het was, dus geen *have*: *moved*."
+        },
+        {
           "vertaling": "Hij werkt hier sinds maandag.",
           "woorden": ["since", "worked", "here", "Monday", "he", "has"],
           "antwoord": "He has worked here since Monday.",
           "ookGoed": ["Since Monday he has worked here."],
           "waarom": "Eerst wie: *he*. Je zegt niet wanneer, of het is nog zo: *has worked*."
+        },
+        {
+          "vertaling": "Wij hebben vorig jaar de beker gewonnen.",
+          "woorden": ["the", "won", "year", "cup", "we", "last"],
+          "antwoord": "We won the cup last year.",
+          "ookGoed": ["Last year we won the cup."],
+          "waarom": "Eerst wie: *we*. Je zegt wanneer het was, dus geen *have*: *won*."
         },
         {
           "vertaling": "Zij hebben vorige maand het huis geverfd.",
@@ -209,10 +363,42 @@
           "waarom": "Eerst wie: *they*. Je zegt wanneer het was, dus geen *have*: *painted*."
         },
         {
+          "vertaling": "Ik ben mijn paraplu kwijt.",
+          "woorden": ["umbrella", "I", "have", "my", "lost"],
+          "antwoord": "I have lost my umbrella.",
+          "waarom": "Eerst wie: *I*. Je zegt niet wanneer, of het is nog zo: *have lost*."
+        },
+        {
           "vertaling": "De trein is net vertrokken.",
           "woorden": ["just", "train", "has", "left", "the"],
           "antwoord": "The train has just left.",
           "waarom": "Eerst wie: *the train*. Je zegt niet wanneer, of het is nog zo: *has just*."
+        },
+        {
+          "opdracht": "Zeg dat het gisteren was. Gebruik *yesterday*.",
+          "van": "I have washed my hair.",
+          "vertaling": "Ik heb gisteren mijn haar gewassen.",
+          "woorden": ["my", "yesterday", "hair", "I", "washed"],
+          "antwoord": "I washed my hair yesterday.",
+          "ookGoed": ["Yesterday I washed my hair."],
+          "waarom": "Je zegt wanneer het was. Dan gebruik je geen *have* of *has*."
+        },
+        {
+          "opdracht": "Zeg dat het gisteren was. Gebruik *yesterday*.",
+          "van": "She has sent a letter.",
+          "vertaling": "Zij heeft gisteren een brief gestuurd.",
+          "woorden": ["sent", "letter", "yesterday", "she", "a"],
+          "antwoord": "She sent a letter yesterday.",
+          "ookGoed": ["Yesterday she sent a letter."],
+          "waarom": "Je zegt wanneer het was. Dan gebruik je geen *have* of *has*."
+        },
+        {
+          "opdracht": "Vraag wanneer het was. Begin met *When*.",
+          "van": "They have sold their house.",
+          "vertaling": "Wanneer hebben zij hun huis verkocht?",
+          "woorden": ["did", "house", "sell", "they", "when", "their"],
+          "antwoord": "When did they sell their house?",
+          "waarom": "Je vraagt wanneer het was. Dan gebruik je *did* met het hele werkwoord."
         },
         {
           "vertaling": "Ik heb de boodschappen al gedaan.",
@@ -222,11 +408,25 @@
           "waarom": "Eerst wie: *I*. Je zegt niet wanneer, of het is nog zo: *have already*."
         },
         {
+          "vertaling": "Zij zijn al sinds zaterdag op vakantie.",
+          "woorden": ["Saturday", "on", "holiday", "they", "since", "been", "have"],
+          "antwoord": "They have been on holiday since Saturday.",
+          "ookGoed": ["Since Saturday they have been on holiday."],
+          "waarom": "Eerst wie: *they*. Je zegt niet wanneer, of het is nog zo: *have been*."
+        },
+        {
           "vertaling": "Onze kat is twee jaar geleden doodgegaan.",
           "woorden": ["cat", "ago", "two", "died", "our", "years"],
           "antwoord": "Our cat died two years ago.",
           "ookGoed": ["Two years ago our cat died."],
           "waarom": "Eerst wie: *our cat*. Je zegt wanneer het was, dus geen *have*: *died*."
+        },
+        {
+          "vertaling": "Mijn oma heeft deze jurk in 1970 gemaakt.",
+          "woorden": ["made", "in", "dress", "1970", "this", "my", "grandma"],
+          "antwoord": "My grandma made this dress in 1970.",
+          "ookGoed": ["In 1970 my grandma made this dress."],
+          "waarom": "Eerst wie: *my grandma*. Je zegt wanneer het was, dus geen *have*: *made*."
         }
       ]
     },
@@ -286,6 +486,21 @@
           }
         },
         {
+          "woord": "write",
+          "zin": "I ___ that letter last night.",
+          "antwoord": "wrote",
+          "vertaling": "Ik heb die brief gisteravond geschreven.",
+          "waarom": "*Last night*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *wrote*.",
+          "fout": {
+            "have written": "*Last night*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has written": "*Last night*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "writed": "*write* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "write": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "writes": "Dat gebruik je voor nu. Hier is het al gebeurd.",
+            "written": "Bijna goed. *written* gebruik je na *have* of *has*."
+          }
+        },
+        {
           "woord": "have",
           "zin": "Here is our dog. We ___ him since 2018.",
           "antwoord": "have had",
@@ -303,6 +518,55 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "has come",
+          "zin": "He ___ home an hour ago.",
+          "antwoord": "came",
+          "vertaling": "Hij kwam een uur geleden thuis.",
+          "waarom": "*An hour ago*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *came*.",
+          "fout": {
+            "have come": "*An hour ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has come": "*An hour ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "comed": "*come* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "come": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "comes": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "had",
+          "zin": "I ___ this watch since my birthday.",
+          "antwoord": "have had",
+          "vertaling": "Ik heb dit horloge al sinds mijn verjaardag.",
+          "waarom": "*Since my birthday*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *have had*.",
+          "fout": {
+            "has had": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have have": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have haved": "Bijna goed. *have* krijgt geen *ed*.",
+            "have having": "Na *have* en *has* komt geen *ing*.",
+            "am had": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is had": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are had": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "had": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since my birthday*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "have seen",
+          "zin": "We ___ Tom last Friday.",
+          "antwoord": "saw",
+          "vertaling": "Wij hebben Tom afgelopen vrijdag gezien.",
+          "waarom": "*Last Friday*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *saw*.",
+          "fout": {
+            "have seen": "*Last Friday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has seen": "*Last Friday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "seed": "*see* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "see": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "sees": "Dat gebruik je voor nu. Hier is het al gebeurd.",
+            "seen": "Bijna goed. *seen* gebruik je na *have* of *has*."
+          }
+        },
+        {
           "woord": "phone",
           "zin": "He ___ his mum an hour ago.",
           "antwoord": "phoned",
@@ -313,6 +577,25 @@
             "has phoned": "*An hour ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
             "phone": "Het is al gebeurd. Dan verandert het werkwoord.",
             "phones": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "woord": "know",
+          "zin": "She ___ him since 2021.",
+          "antwoord": "has known",
+          "vertaling": "Zij kent hem al sinds 2021.",
+          "waarom": "*Since 2021*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *has known*.",
+          "fout": {
+            "have known": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "has know": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has knew": "Bijna goed. *knew* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has knowed": "Bijna goed. *know* krijgt geen *ed*.",
+            "has knowing": "Na *have* en *has* komt geen *ing*.",
+            "am known": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is known": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are known": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "known": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "knew": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since 2021*."
           }
         },
         {
@@ -373,6 +656,46 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het gisteren was. Gebruik *yesterday*. Typ de hele zin.",
+          "van": "We have visited the museum.",
+          "vertaling": "Wij hebben gisteren het museum bezocht.",
+          "antwoord": "We visited the museum yesterday.",
+          "ookGoed": ["Yesterday we visited the museum."],
+          "waarom": "Je zegt wanneer het was. Dan gebruik je geen *have* of *has*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het gisteren was. Gebruik *yesterday*. Typ de hele zin.",
+          "van": "He has bought a hat.",
+          "vertaling": "Hij heeft gisteren een hoed gekocht.",
+          "antwoord": "He bought a hat yesterday.",
+          "ookGoed": ["Yesterday he bought a hat."],
+          "waarom": "Je zegt wanneer het was. Dan gebruik je geen *have* of *has*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vraag wanneer het was. Begin met *When*. Typ de hele zin.",
+          "van": "She has lost her key.",
+          "vertaling": "Wanneer is zij haar sleutel verloren?",
+          "antwoord": "When did she lose her key?",
+          "waarom": "Je vraagt wanneer het was. Dan gebruik je *did* met het hele werkwoord."
+        },
+        {
+          "woord": "sell",
+          "zin": "They ___ their boat two years ago.",
+          "antwoord": "sold",
+          "vertaling": "Zij hebben hun boot twee jaar geleden verkocht.",
+          "waarom": "*Two years ago*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *sold*.",
+          "fout": {
+            "have sold": "*Two years ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has sold": "*Two years ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "selled": "*sell* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "sell": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "sells": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
           "woord": "move",
           "zin": "My aunt ___ to Canada in 2018.",
           "antwoord": "moved",
@@ -404,21 +727,45 @@
             "was": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since Monday*.",
             "were": "Die vorm gebruik je als het voorbij is. Hier is het nu nog zo."
           }
+        },
+        {
+          "woord": "not finish",
+          "zin": "We ___ yet.",
+          "antwoord": "haven't finished",
+          "ookGoed": {
+            "have not finished": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Wij zijn nog niet klaar.",
+          "waarom": "*Yet*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *haven't finished*.",
+          "fout": {
+            "hasn't finished": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "has not finished": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "haven't finish": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't finishing": "Na *have* en *has* komt geen *ing*.",
+            "amn't finished": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't finished": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't finished": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "finished": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *yet*.",
+            "have finished": "Bijna goed. Er staat ook *not* bij.",
+            "didn't finish": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't finish": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't finish": "Hier gebruik je *haven't* of *hasn't*."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Eva schrijft een kaart aan Mila. Typ steeds de goede vorm. Soms met *have* of *has*, soms zonder.",
-      "verhaal": "A postcard from Scotland",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ steeds de goede vorm. Soms met *have* of *has*, soms zonder.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Kijk eerst: staat er wanneer het was? Dan geen *have*. Staat het er niet? Dan *have* of *has*."
       },
       "vragen": [
         {
+          "tekst": "A postcard from Scotland",
           "woord": "be",
           "zin": "Hi, Mila! We ___ in Scotland since Friday.",
           "antwoord": "have been",
@@ -560,6 +907,212 @@
             "didn't meet": "Hier gebruik je *haven't* of *hasn't*.",
             "don't meet": "Hier gebruik je *haven't* of *hasn't*.",
             "doesn't meet": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "tekst": "My first job",
+          "woord": "just + find",
+          "zin": "Hi, Grandpa! I ___ a job!",
+          "antwoord": "have just found",
+          "vertaling": "Hoi opa! Ik heb net een baantje gevonden!",
+          "waarom": "Je zegt niet wanneer. Dan gebruik je *have* of *has*: *have just found*.",
+          "fout": {
+            "has just found": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have just find": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have just finded": "Bijna goed. *find* krijgt geen *ed*.",
+            "have just finding": "Na *have* en *has* komt geen *ing*.",
+            "am just found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is just found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are just found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "just found": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have found": "Bijna goed. *just* mist nog.",
+            "have found just": "Bijna goed. *just* staat voor het werkwoord.",
+            "just have found": "Bijna goed. *just* staat achter *have*."
+          }
+        },
+        {
+          "woord": "start",
+          "zin": "I ___ last Saturday.",
+          "antwoord": "started",
+          "vertaling": "Ik ben afgelopen zaterdag begonnen.",
+          "waarom": "*Last Saturday*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *started*.",
+          "fout": {
+            "have started": "*Last Saturday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has started": "*Last Saturday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "start": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "starts": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "woord": "sell",
+          "zin": "I ___ thirty ice creams that day.",
+          "antwoord": "sold",
+          "vertaling": "Ik heb die dag dertig ijsjes verkocht.",
+          "waarom": "*That day*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *sold*.",
+          "fout": {
+            "have sold": "*That day*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has sold": "*That day*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "selled": "*sell* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "sell": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "sells": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "The shop ___ there since 1985.",
+          "antwoord": "has been",
+          "vertaling": "De winkel zit daar al sinds 1985.",
+          "waarom": "*Since 1985*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *has been*.",
+          "fout": {
+            "have been": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the shop*.",
+            "has be": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has was": "Bijna goed. *was* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has bed": "Bijna goed. *be* krijgt geen *ed*.",
+            "has being": "Na *have* en *has* komt geen *ing*.",
+            "am been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "been": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "was": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since 1985*.",
+            "were": "Die vorm gebruik je als het voorbij is. Hier is het nu nog zo."
+          }
+        },
+        {
+          "woord": "drop",
+          "zin": "On Sunday I ___ six ice creams on the floor.",
+          "antwoord": "dropped",
+          "vertaling": "Op zondag liet ik zes ijsjes op de grond vallen.",
+          "waarom": "*On Sunday*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *dropped*.",
+          "fout": {
+            "have dropped": "*On Sunday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has dropped": "*On Sunday*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "drop": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "drops": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "woord": "never + be",
+          "zin": "But my boss ___ angry with me!",
+          "antwoord": "has never been",
+          "vertaling": "Maar mijn baas is nog nooit boos op mij geweest!",
+          "waarom": "Je zegt niet wanneer. Dan gebruik je *have* of *has*: *has never been*.",
+          "fout": {
+            "have never been": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *my boss*.",
+            "has never be": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has never was": "Bijna goed. *was* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has never bed": "Bijna goed. *be* krijgt geen *ed*.",
+            "has never being": "Na *have* en *has* komt geen *ing*.",
+            "am never been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never been": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "never was": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "never were": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "has been": "Bijna goed. *never* mist nog.",
+            "has been never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never has been": "Bijna goed. *never* staat achter *has*.",
+            "hasn't never been": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "tekst": "Where is my bike?",
+          "woord": "just + take",
+          "zin": "Police: Good morning. What happened?\nZoe: Somebody ___ my bike!",
+          "antwoord": "has just taken",
+          "vertaling": "Politie: Goedemorgen. Wat is er gebeurd?\nZoe: Iemand heeft net mijn fiets meegenomen!",
+          "waarom": "Je zegt niet wanneer. Dan gebruik je *have* of *has*: *has just taken*.",
+          "fout": {
+            "have just taken": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *somebody*.",
+            "has just take": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has just took": "Bijna goed. *took* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has just taked": "Bijna goed. *take* krijgt geen *ed*.",
+            "has just taking": "Na *have* en *has* komt geen *ing*.",
+            "am just taken": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is just taken": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are just taken": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "just taken": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "just took": "Die vorm gebruik je als je zegt wanneer het was. Welk woord hoort er nog bij?",
+            "has taken": "Bijna goed. *just* mist nog.",
+            "has taken just": "Bijna goed. *just* staat voor het werkwoord.",
+            "just has taken": "Bijna goed. *just* staat achter *has*."
+          }
+        },
+        {
+          "woord": "leave",
+          "zin": "Zoe: I ___ it here an hour ago.",
+          "antwoord": "left",
+          "vertaling": "Zoe: Ik heb hem hier een uur geleden neergezet.",
+          "waarom": "*An hour ago*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *left*.",
+          "fout": {
+            "have left": "*An hour ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has left": "*An hour ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "leaved": "*leave* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "leave": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "leaves": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "woord": "have",
+          "zin": "Police: Do you know the number?\nZoe: No. I ___ this bike since 2023, but I don't know the number.",
+          "antwoord": "have had",
+          "vertaling": "Politie: Weet je het nummer?\nZoe: Nee. Ik heb deze fiets al sinds 2023, maar ik weet het nummer niet.",
+          "waarom": "*Since 2023*: het is nog niet voorbij, of je zegt niet wanneer. Dan gebruik je *have* of *has*: *have had*.",
+          "fout": {
+            "has had": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have have": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have haved": "Bijna goed. *have* krijgt geen *ed*.",
+            "have having": "Na *have* en *has* komt geen *ing*.",
+            "am had": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is had": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are had": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "had": "Die vorm gebruik je als het voorbij is. Kijk nog eens naar *since 2023*."
+          }
+        },
+        {
+          "woord": "already + find",
+          "zin": "Police: We ___ three bikes today. Is it red?",
+          "antwoord": "have already found",
+          "vertaling": "Politie: Wij hebben vandaag al drie fietsen gevonden. Is hij rood?",
+          "waarom": "Je zegt niet wanneer. Dan gebruik je *have* of *has*: *have already found*.",
+          "fout": {
+            "has already found": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "have already find": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have already finded": "Bijna goed. *find* krijgt geen *ed*.",
+            "have already finding": "Na *have* en *has* komt geen *ing*.",
+            "am already found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is already found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are already found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "already found": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have found": "Bijna goed. *already* mist nog.",
+            "have found already": "Bijna goed. *already* staat voor het werkwoord.",
+            "already have found": "Bijna goed. *already* staat achter *have*."
+          }
+        },
+        {
+          "woord": "paint",
+          "zin": "Zoe: Yes! My dad ___ it last week.",
+          "antwoord": "painted",
+          "vertaling": "Zoe: Ja! Mijn vader heeft hem vorige week geverfd.",
+          "waarom": "*Last week*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *painted*.",
+          "fout": {
+            "have painted": "*Last week*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has painted": "*Last week*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "paint": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "paints": "Dat gebruik je voor nu. Hier is het al gebeurd."
+          }
+        },
+        {
+          "woord": "bring",
+          "zin": "Police: Then it is here. A boy ___ it ten minutes ago.",
+          "antwoord": "brought",
+          "vertaling": "Politie: Dan is hij hier. Een jongen bracht hem tien minuten geleden.",
+          "waarom": "*Ten minutes ago*: je zegt wanneer het was. Dan gebruik je geen *have* of *has*: *brought*.",
+          "fout": {
+            "have brought": "*Ten minutes ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "has brought": "*Ten minutes ago*: je zegt wanneer het was. Kan er dan *have* of *has* bij?",
+            "bringed": "*bring* krijgt geen *ed*. Het is een onregelmatig werkwoord.",
+            "bring": "Het is al gebeurd. Dan verandert het werkwoord.",
+            "brings": "Dat gebruik je voor nu. Hier is het al gebeurd."
           }
         }
       ]

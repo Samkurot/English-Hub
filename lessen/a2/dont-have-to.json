@@ -2,7 +2,7 @@
   "id": "dont-have-to",
   "niveau": "a2",
   "titel": "Modal verbs: don't have to, mustn't",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les weet je het verschil tussen niet hoeven en niet mogen.",
   "uitleg": [
     {
@@ -68,7 +68,7 @@
         },
         {
           "zin": "Stop! You ___ open that door! There is a lion behind it!",
-          "opties": ["don't have to", "mustn't", "have to"],
+          "opties": ["don't have to", "have to", "mustn't"],
           "antwoord": "mustn't",
           "vertaling": "Stop! Je mag die deur niet opendoen! Er zit een leeuw achter!",
           "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
@@ -89,8 +89,19 @@
           }
         },
         {
+          "zin": "Tomorrow is a holiday. Mum ___ work.",
+          "opties": ["don't have to", "mustn't", "doesn't have to"],
+          "antwoord": "doesn't have to",
+          "vertaling": "Morgen is het een vrije dag. Mama hoeft niet te werken.",
+          "waarom": "Het hoeft niet. *Mum* is net als *she*. Daar hoort *doesn't* bij, en dan *have to*.",
+          "fout": {
+            "don't have to": "*don't* hoort bij *I*, *you*, *we* en *they*. Hier staat *Mum*.",
+            "mustn't": "*mustn't* betekent: het mag niet. Past dat hier?"
+          }
+        },
+        {
           "zin": "You ___ cheat in a test.",
-          "opties": ["don't have to", "have to", "mustn't"],
+          "opties": ["mustn't", "don't have to", "have to"],
           "antwoord": "mustn't",
           "vertaling": "Je mag niet spieken bij een toets.",
           "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
@@ -100,8 +111,44 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "The soup is ready.",
+          "opties": ["You mustn't make dinner.", "You don't have to make dinner.", "You doesn't have to make dinner."],
+          "antwoord": "You don't have to make dinner.",
+          "vertaling": "De soep is klaar.\nJe hoeft geen avondeten te maken.",
+          "waarom": "Het hoeft niet. Bij *you* hoort *don't have to*.",
+          "fout": {
+            "You mustn't make dinner.": "*mustn't* betekent: het mag niet. Past dat hier?",
+            "You doesn't have to make dinner.": "*doesn't* hoort bij *he*, *she* en *it*. Hier staat *you*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "That ice is very thin!",
+          "opties": ["You don't have to go on it.", "You have to go on it.", "You mustn't go on it."],
+          "antwoord": "You mustn't go on it.",
+          "vertaling": "Dat ijs is heel dun!\nJe mag er niet op.",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
+          "fout": {
+            "You don't have to go on it.": "*don't have to* betekent: het hoeft niet. Past dat hier?",
+            "You have to go on it.": "*have to* betekent: het moet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "There was no food in the house.",
+          "opties": ["They had to go shopping.", "They have to go shopping.", "They must go shopping."],
+          "antwoord": "They had to go shopping.",
+          "vertaling": "Er was geen eten in huis.\nZij moesten boodschappen doen.",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*.",
+          "fout": {
+            "They have to go shopping.": "*have to* gebruik je voor nu. Dit was vroeger.",
+            "They must go shopping.": "*must* gebruik je voor nu. Dit was vroeger."
+          }
+        },
+        {
           "zin": "The concert is free. You ___ pay.",
-          "opties": ["mustn't", "doesn't have to", "don't have to"],
+          "opties": ["don't have to", "mustn't", "doesn't have to"],
           "antwoord": "don't have to",
           "vertaling": "Het concert is gratis. Je hoeft niet te betalen.",
           "waarom": "Het hoeft niet. Bij *you* hoort *don't have to*.",
@@ -111,8 +158,19 @@
           }
         },
         {
+          "zin": "Shh! You ___ talk in the library.",
+          "opties": ["don't have to", "mustn't", "have to"],
+          "antwoord": "mustn't",
+          "vertaling": "Sst! Je mag niet praten in de bibliotheek.",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
+          "fout": {
+            "don't have to": "*don't have to* betekent: het hoeft niet. Past dat hier?",
+            "have to": "*have to* betekent: het moet. Past dat hier?"
+          }
+        },
+        {
           "zin": "Yesterday I ___ help my grandpa.",
-          "opties": ["had to", "have to", "must"],
+          "opties": ["have to", "had to", "must"],
           "antwoord": "had to",
           "vertaling": "Gisteren moest ik mijn opa helpen.",
           "waarom": "Het was vroeger. Moest of moesten is *had to*.",
@@ -134,7 +192,7 @@
         },
         {
           "zin": "There was no bus last night, so we ___ take a taxi.",
-          "opties": ["had to", "have to", "must"],
+          "opties": ["have to", "must", "had to"],
           "antwoord": "had to",
           "vertaling": "Er was gisteravond geen bus, dus wij moesten een taxi nemen.",
           "waarom": "Het was vroeger. Moest of moesten is *had to*.",
@@ -144,8 +202,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She ___ have to come.",
+          "foutWoord": "don't",
+          "antwoord": "doesn't",
+          "vertaling": "Zij hoeft niet te komen.",
+          "waarom": "Het hoeft niet. Bij *she* hoort *doesn't have to*.",
+          "tip": "Kijk naar het stuk met *have to* of *had to*, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You don't have to ___ for me.",
+          "foutWoord": "waiting",
+          "antwoord": "wait",
+          "vertaling": "Je hoeft niet op mij te wachten.",
+          "waarom": "Na *have to* komt altijd het hele werkwoord: *wait*.",
+          "tip": "Kijk naar het stuk met *have to* of *had to*, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Last night we ___ to walk home.",
+          "foutWoord": "have",
+          "antwoord": "had",
+          "vertaling": "Gisteravond moesten we naar huis lopen.",
+          "waarom": "*Last night*: het was vroeger. Dan gebruik je *had to*.",
+          "tip": "Kijk naar het stuk met *have to* of *had to*, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "zin": "The lift was broken, so I ___ take the stairs.",
+          "opties": ["had to", "have to", "must"],
+          "antwoord": "had to",
+          "vertaling": "De lift was kapot, dus ik moest de trap nemen.",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*.",
+          "fout": {
+            "have to": "*have to* gebruik je voor nu. Dit was vroeger.",
+            "must": "*must* gebruik je voor nu. Dit was vroeger."
+          }
+        },
+        {
           "zin": "We have a big dishwasher. I ___ wash the plates.",
-          "opties": ["mustn't", "doesn't have to", "don't have to"],
+          "opties": ["don't have to", "mustn't", "doesn't have to"],
           "antwoord": "don't have to",
           "vertaling": "Wij hebben een grote vaatwasser. Ik hoef de borden niet af te wassen.",
           "waarom": "Het hoeft niet. Bij *I* hoort *don't have to*.",
@@ -156,13 +255,24 @@
         },
         {
           "zin": "It is a surprise! You ___ tell Emma!",
-          "opties": ["mustn't", "don't have to", "have to"],
+          "opties": ["don't have to", "have to", "mustn't"],
           "antwoord": "mustn't",
           "vertaling": "Het is een verrassing! Je mag het niet aan Emma vertellen!",
           "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
           "fout": {
             "don't have to": "*don't have to* betekent: het hoeft niet. Past dat hier?",
             "have to": "*have to* betekent: het moet. Past dat hier?"
+          }
+        },
+        {
+          "zin": "I have two umbrellas. You ___ buy one.",
+          "opties": ["mustn't", "don't have to", "doesn't have to"],
+          "antwoord": "don't have to",
+          "vertaling": "Ik heb twee paraplu's. Je hoeft er geen te kopen.",
+          "waarom": "Het hoeft niet. Bij *you* hoort *don't have to*.",
+          "fout": {
+            "mustn't": "*mustn't* betekent: het mag niet. Past dat hier?",
+            "doesn't have to": "*doesn't* hoort bij *he*, *she* en *it*. Hier staat *you*."
           }
         }
       ]
@@ -183,6 +293,12 @@
           "waarom": "Eerst wie: *you*. Dan *don't have to*. Dan het werkwoord: *shout*. Dan de rest: *at me*."
         },
         {
+          "vertaling": "Wij hoeven ons niet te haasten.",
+          "woorden": ["have", "hurry", "we", "to", "don't"],
+          "antwoord": "We don't have to hurry.",
+          "waarom": "Eerst wie: *we*. Dan *don't have to*. Dan het werkwoord: *hurry*."
+        },
+        {
           "vertaling": "Zij hoeft vanavond niet te koken.",
           "woorden": ["to", "doesn't", "she", "tonight", "have", "cook"],
           "antwoord": "She doesn't have to cook tonight.",
@@ -196,10 +312,46 @@
           "waarom": "Eerst wie: *you*. Dan *mustn't*. Dan het werkwoord: *touch*. Dan de rest: *this button*."
         },
         {
+          "vertaling": "Je mag hier niet zitten.",
+          "woorden": ["here", "you", "sit", "mustn't"],
+          "antwoord": "You mustn't sit here.",
+          "waarom": "Eerst wie: *you*. Dan *mustn't*. Dan het werkwoord: *sit*. Dan de rest: *here*."
+        },
+        {
+          "opdracht": "Moet het, hoeft het niet, of mag het niet? Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Je hoeft je bord niet leeg te eten.",
+          "woorden": ["have", "you", "finish", "to", "plate", "must", "don't", "your"],
+          "over": "must",
+          "antwoord": "You don't have to finish your plate.",
+          "waarom": "Eerst wie: *you*. Dan *don't have to*. Dan het werkwoord: *finish*. Dan de rest: *your plate*."
+        },
+        {
+          "opdracht": "Moet het, hoeft het niet, of mag het niet? Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Zij mogen niet in deze rivier zwemmen.",
+          "woorden": ["river", "this", "they", "to", "in", "swim", "mustn't"],
+          "over": "to",
+          "antwoord": "They mustn't swim in this river.",
+          "waarom": "Eerst wie: *they*. Dan *mustn't*. Dan het werkwoord: *swim*. Dan de rest: *in this river*."
+        },
+        {
+          "opdracht": "Moet het, hoeft het niet, of mag het niet? Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Moeten wij dit boek lezen?",
+          "woorden": ["read", "this", "we", "do", "book", "must", "have", "to"],
+          "over": "must",
+          "antwoord": "Do we have to read this book?",
+          "waarom": "Een vraag begint met *Do*. Dan wie: *we*. Dan *have to* en het hele werkwoord: *read*."
+        },
+        {
           "vertaling": "Hij moest naar de tandarts.",
           "woorden": ["had", "he", "dentist", "to", "go", "to", "the"],
           "antwoord": "He had to go to the dentist.",
           "waarom": "Eerst wie: *he*. Dan *had to*. Dan het werkwoord: *go*. Dan de rest: *to the dentist*."
+        },
+        {
+          "vertaling": "Mijn broer moest zijn kamer opruimen.",
+          "woorden": ["room", "my", "had", "to", "his", "clean", "brother"],
+          "antwoord": "My brother had to clean his room.",
+          "waarom": "Eerst wie: *my brother*. Dan *had to*. Dan het werkwoord: *clean*. Dan de rest: *his room*."
         },
         {
           "vertaling": "Je mag de vogels niet voeren.",
@@ -208,10 +360,40 @@
           "waarom": "Eerst wie: *you*. Dan *mustn't*. Dan het werkwoord: *feed*. Dan de rest: *the birds*."
         },
         {
+          "vertaling": "Moet zij vandaag werken?",
+          "woorden": ["she", "does", "have", "to", "today", "work"],
+          "antwoord": "Does she have to work today?",
+          "waarom": "Een vraag begint met *Does*. Dan wie: *she*. Dan *have to* en het hele werkwoord: *work*."
+        },
+        {
           "vertaling": "Moet je nu gaan?",
           "woorden": ["leave", "do", "to", "now", "have", "you"],
           "antwoord": "Do you have to leave now?",
           "waarom": "Een vraag begint met *Do*. Dan wie: *you*. Dan *have to* en het hele werkwoord: *leave*."
+        },
+        {
+          "opdracht": "Zeg dat het niet hoeft. Gebruik *have to*.",
+          "van": "You must help me.",
+          "vertaling": "Je hoeft mij niet te helpen.",
+          "woorden": ["don't", "help", "to", "have", "me", "you"],
+          "antwoord": "You don't have to help me.",
+          "waarom": "Het hoeft niet. Dan gebruik je *don't have to* of *doesn't have to* met het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat het niet hoeft. Gebruik *have to*.",
+          "van": "He must wait.",
+          "vertaling": "Hij hoeft niet te wachten.",
+          "woorden": ["doesn't", "he", "have", "wait", "to"],
+          "antwoord": "He doesn't have to wait.",
+          "waarom": "Het hoeft niet. Dan gebruik je *don't have to* of *doesn't have to* met het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat het vroeger was.",
+          "van": "I have to walk to school.",
+          "vertaling": "Ik moest naar school lopen.",
+          "woorden": ["school", "to", "to", "I", "walk", "had"],
+          "antwoord": "I had to walk to school.",
+          "waarom": "Het was vroeger. Dan verandert *have to* in *had to*. Daarna komt het hele werkwoord."
         },
         {
           "vertaling": "Ik hoefde mijn drankje niet te betalen.",
@@ -220,11 +402,24 @@
           "waarom": "Eerst wie: *I*. Dan *didn't have to*. Dan het werkwoord: *pay*. Dan de rest: *for my drink*."
         },
         {
+          "vertaling": "Hij hoeft geen stropdas te dragen.",
+          "woorden": ["a", "doesn't", "have", "to", "tie", "he", "wear"],
+          "antwoord": "He doesn't have to wear a tie.",
+          "waarom": "Eerst wie: *he*. Dan *doesn't have to*. Dan het werkwoord: *wear*. Dan de rest: *a tie*."
+        },
+        {
           "vertaling": "Zij moesten twee uur wachten.",
           "woorden": ["to", "had", "two", "hours", "they", "for", "wait"],
           "antwoord": "They had to wait for two hours.",
           "ookGoed": ["For two hours they had to wait."],
           "waarom": "Eerst wie: *they*. Dan *had to*. Dan het werkwoord: *wait*. Dan de rest: *for two hours*."
+        },
+        {
+          "vertaling": "Ik moest om vijf uur opstaan.",
+          "woorden": ["had", "I", "at", "five", "up", "to", "get"],
+          "antwoord": "I had to get up at five.",
+          "ookGoed": ["At five I had to get up."],
+          "waarom": "Eerst wie: *I*. Dan *had to*. Dan het werkwoord: *get up*. Dan de rest: *at five*."
         }
       ]
     },
@@ -316,9 +511,106 @@
           }
         },
         {
+          "zin": "We ___ cook tonight. There is pizza!",
+          "antwoord": "don't have to",
+          "ookGoed": {
+            "do not have to": "*do not* is de lange vorm van *don't*. Dat is ook goed.",
+            "needn't": "*needn't* betekent hetzelfde als *don't have to*. Dat is ook goed.",
+            "don't need to": "*don't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Wij hoeven vanavond niet te koken. Er is pizza!",
+          "waarom": "Het hoeft niet. Bij *we* hoort *don't have to*.",
+          "fout": {
+            "doesn't have to": "*doesn't* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "doesn't has to": "Bijna goed. Na *doesn't* verandert het werkwoord niet meer.",
+            "mustn't": "*mustn't* betekent: het mag niet. Hier hoeft het niet.",
+            "haven't to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "hasn't to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "have not to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "has not to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "don't must": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't must": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "don't have": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't have": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "don't need": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't need": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "have to": "*have to* betekent dat het moet. Hier hoeft het niet.",
+            "has to": "*has to* betekent dat het moet. Hier hoeft het niet.",
+            "must": "*must* betekent dat het moet. Hier hoeft het niet."
+          }
+        },
+        {
           "zin": "I ___ help my dad last weekend.",
           "antwoord": "had to",
           "vertaling": "Ik moest vorig weekend mijn vader helpen.",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*.",
+          "fout": {
+            "must": "*must* gebruik je voor nu. Dit was vroeger.",
+            "have to": "*have to* gebruik je voor nu. Dit was vroeger.",
+            "has to": "*has to* gebruik je voor nu. Dit was vroeger.",
+            "had": "Bijna goed. Voor vroeger gebruik je twee woorden. Kijk in de uitleg.",
+            "musted": "Bijna goed. Voor vroeger gebruik je twee woorden. Kijk in de uitleg.",
+            "haved to": "Bijna goed. Voor vroeger gebruik je twee woorden. Kijk in de uitleg."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "don't have to",
+          "zin": "He ___ help us.",
+          "antwoord": "doesn't have to",
+          "ookGoed": {
+            "does not have to": "*does not* is de lange vorm van *doesn't*. Dat is ook goed.",
+            "needn't": "*needn't* betekent hetzelfde als *doesn't have to*. Dat is ook goed.",
+            "doesn't need to": "*doesn't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Hij hoeft ons niet te helpen.",
+          "waarom": "Het hoeft niet. Bij *he* hoort *doesn't have to*.",
+          "fout": {
+            "don't have to": "*don't* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*.",
+            "doesn't has to": "Bijna goed. Na *doesn't* verandert het werkwoord niet meer.",
+            "mustn't": "*mustn't* betekent: het mag niet. Hier hoeft het niet.",
+            "haven't to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "hasn't to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "have not to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "has not to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "don't must": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't must": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "don't have": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't have": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "don't need": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't need": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "have to": "*have to* betekent dat het moet. Hier hoeft het niet.",
+            "has to": "*has to* betekent dat het moet. Hier hoeft het niet.",
+            "must": "*must* betekent dat het moet. Hier hoeft het niet."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "don't have to",
+          "zin": "You ___ be late for the exam!",
+          "antwoord": "mustn't",
+          "ookGoed": {
+            "must not": "*must not* is de lange vorm van *mustn't*. Dat is ook goed.",
+            "can't": "*can't* kan ook. *mustn't* is strenger: het is echt verboden.",
+            "cannot": "*cannot* kan ook. *mustn't* is strenger: het is echt verboden."
+          },
+          "vertaling": "Je mag niet te laat komen voor het examen!",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
+          "fout": {
+            "don't have to": "*don't have to* betekent: het hoeft niet. Hier mag het niet.",
+            "doesn't have to": "*doesn't have to* betekent: het hoeft niet. Hier mag het niet.",
+            "needn't": "*needn't* betekent: het hoeft niet. Hier mag het niet.",
+            "don't must": "Bijna goed. Hoe maak je van *must* een woord met niet?",
+            "must": "Bijna goed. Hoe maak je van *must* een woord met niet?",
+            "doesn't must": "Bijna goed. Hoe maak je van *must* een woord met niet?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "must",
+          "zin": "I ___ wait an hour for the train yesterday.",
+          "antwoord": "had to",
+          "vertaling": "Ik moest gisteren een uur op de trein wachten.",
           "waarom": "Het was vroeger. Moest of moesten is *had to*.",
           "fout": {
             "must": "*must* gebruik je voor nu. Dit was vroeger.",
@@ -356,6 +648,25 @@
             "have to": "*have to* betekent dat het moet. Hier hoeft het niet.",
             "has to": "*has to* betekent dat het moet. Hier hoeft het niet.",
             "must": "*must* betekent dat het moet. Hier hoeft het niet."
+          }
+        },
+        {
+          "zin": "You ___ play with matches.",
+          "antwoord": "mustn't",
+          "ookGoed": {
+            "must not": "*must not* is de lange vorm van *mustn't*. Dat is ook goed.",
+            "can't": "*can't* kan ook. *mustn't* is strenger: het is echt verboden.",
+            "cannot": "*cannot* kan ook. *mustn't* is strenger: het is echt verboden."
+          },
+          "vertaling": "Je mag niet met lucifers spelen.",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*.",
+          "fout": {
+            "don't have to": "*don't have to* betekent: het hoeft niet. Hier mag het niet.",
+            "doesn't have to": "*doesn't have to* betekent: het hoeft niet. Hier mag het niet.",
+            "needn't": "*needn't* betekent: het hoeft niet. Hier mag het niet.",
+            "don't must": "Bijna goed. Hoe maak je van *must* een woord met niet?",
+            "must": "Bijna goed. Hoe maak je van *must* een woord met niet?",
+            "doesn't must": "Bijna goed. Hoe maak je van *must* een woord met niet?"
           }
         },
         {
@@ -421,6 +732,59 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet hoeft. Gebruik *have to*. Typ de hele zin.",
+          "van": "You must bring a present.",
+          "vertaling": "Je hoeft geen cadeau mee te nemen.",
+          "antwoord": "You don't have to bring a present.",
+          "waarom": "Het hoeft niet. Dan gebruik je *don't have to* of *doesn't have to* met het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet hoeft. Gebruik *have to*. Typ de hele zin.",
+          "van": "She must come by train.",
+          "vertaling": "Zij hoeft niet met de trein te komen.",
+          "antwoord": "She doesn't have to come by train.",
+          "waarom": "Het hoeft niet. Dan gebruik je *don't have to* of *doesn't have to* met het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het vroeger was. Typ de hele zin.",
+          "van": "We have to leave early.",
+          "vertaling": "Wij moesten vroeg vertrekken.",
+          "antwoord": "We had to leave early.",
+          "waarom": "Het was vroeger. Dan verandert *have to* in *had to*. Daarna komt het hele werkwoord."
+        },
+        {
+          "zin": "My sister ___ share her room.",
+          "antwoord": "doesn't have to",
+          "ookGoed": {
+            "does not have to": "*does not* is de lange vorm van *doesn't*. Dat is ook goed.",
+            "needn't": "*needn't* betekent hetzelfde als *doesn't have to*. Dat is ook goed.",
+            "doesn't need to": "*doesn't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Mijn zus hoeft haar kamer niet te delen.",
+          "waarom": "Het hoeft niet. *My sister* is net als *she*. Daar hoort *doesn't* bij, en dan *have to*.",
+          "fout": {
+            "don't have to": "*don't* hoort bij *I*, *you*, *we* en *they*. Hier staat *my sister*.",
+            "doesn't has to": "Bijna goed. Na *doesn't* verandert het werkwoord niet meer.",
+            "mustn't": "*mustn't* betekent: het mag niet. Hier hoeft het niet.",
+            "haven't to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "hasn't to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "have not to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "has not to": "Bijna goed. Bij niet gebruik je *don't* of *doesn't* ervoor.",
+            "don't must": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't must": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "don't have": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't have": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "don't need": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "doesn't need": "Bijna goed. Kijk nog eens in de uitleg hoe je zegt dat iets niet hoeft.",
+            "have to": "*have to* betekent dat het moet. Hier hoeft het niet.",
+            "has to": "*has to* betekent dat het moet. Hier hoeft het niet.",
+            "must": "*must* betekent dat het moet. Hier hoeft het niet."
+          }
+        },
+        {
           "zin": "You ___ eat these berries!",
           "antwoord": "mustn't",
           "ookGoed": {
@@ -467,6 +831,20 @@
             "has to": "*has to* betekent dat het moet. Hier hoeft het niet.",
             "must": "*must* betekent dat het moet. Hier hoeft het niet."
           }
+        },
+        {
+          "zin": "They ___ sell their car.",
+          "antwoord": "had to",
+          "vertaling": "Zij moesten hun auto verkopen.",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*.",
+          "fout": {
+            "must": "*must* gebruik je voor nu. Dit was vroeger.",
+            "have to": "*have to* gebruik je voor nu. Dit was vroeger.",
+            "has to": "*has to* gebruik je voor nu. Dit was vroeger.",
+            "had": "Bijna goed. Voor vroeger gebruik je twee woorden. Kijk in de uitleg.",
+            "musted": "Bijna goed. Voor vroeger gebruik je twee woorden. Kijk in de uitleg.",
+            "haved to": "Bijna goed. Voor vroeger gebruik je twee woorden. Kijk in de uitleg."
+          }
         }
       ]
     },
@@ -474,8 +852,7 @@
       "type": "typen",
       "moeilijk": 3,
       "titel": "Maak het verhaal af",
-      "opdracht": "Mevrouw Jones vertelt wat er moet, niet hoeft en niet mag. Kijk naar de Nederlandse zin. Typ ook het werkwoord dat erbij staat.",
-      "verhaal": "The camp by the lake",
+      "opdracht": "Wat moet, wat hoeft niet en wat mag niet? Kijk naar de Nederlandse zin. Typ ook het werkwoord dat erbij staat.",
       "vertalingVooraf": true,
       "woordUitleg": "Gebruik dit werkwoord",
       "fout": {
@@ -483,6 +860,7 @@
       },
       "vragen": [
         {
+          "tekst": "The camp by the lake",
           "woord": "cook",
           "zin": "\"Welcome to the camp! You ___. We do that.\"",
           "antwoord": "don't have to cook",
@@ -667,6 +1045,284 @@
             "don't have to bes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
             "don't have to being": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
             "don't have be": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "tekst": "The escape room",
+          "woord": "find",
+          "zin": "\"Welcome to the escape room! You ___ the key in one hour.\"",
+          "antwoord": "have to find",
+          "ookGoed": {
+            "must find": "*must* betekent hier hetzelfde. Dat is ook goed.",
+            "have got to find": "*have got to* betekent hetzelfde. Dat is ook goed.",
+            "need to find": "*need to* betekent hier bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "\"Welkom in de escaperoom! Jullie moeten in één uur de sleutel vinden.\"",
+          "waarom": "Het moet. Dan gebruik je *have to*. Dan het hele werkwoord: *find*.",
+          "fout": {
+            "don't have to find": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to find": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't find": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "has to find": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to find": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "have to": "Bijna goed. Het werkwoord mist nog.",
+            "find": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "have to finds": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "have to finding": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "have find": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "\"You ___ strong, but you have to be clever.\"",
+          "antwoord": "don't have to be",
+          "ookGoed": {
+            "do not have to be": "*do not* is de lange vorm van *don't*. Dat is ook goed.",
+            "needn't be": "*needn't* betekent hetzelfde. Dat is ook goed.",
+            "don't need to be": "*don't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "\"Jullie hoeven niet sterk te zijn, maar jullie moeten wel slim zijn.\"",
+          "waarom": "Het hoeft niet. Bij *you* hoort *don't have to*. Dan het hele werkwoord: *be*.",
+          "fout": {
+            "doesn't have to be": "*doesn't* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+            "mustn't be": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to be": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to be": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must be": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to be": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "don't have to": "Bijna goed. Het werkwoord mist nog.",
+            "be": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "don't have to bes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't have to being": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't have be": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "climb",
+          "zin": "\"You ___ on the furniture.\"",
+          "antwoord": "mustn't climb",
+          "ookGoed": {
+            "must not climb": "*must not* is de lange vorm van *mustn't*. Dat is ook goed.",
+            "can't climb": "*can't* kan ook. *mustn't* is strenger: het is echt verboden."
+          },
+          "vertaling": "\"Jullie mogen niet op de meubels klimmen.\"",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*. Dan het hele werkwoord: *climb*.",
+          "fout": {
+            "don't have to climb": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to climb": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to climb": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to climb": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must climb": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to climb": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't": "Bijna goed. Het werkwoord mist nog.",
+            "climb": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "mustn't climbs": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "mustn't climbing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "mustn't to climb": "Bijna goed. Na *mustn't* komt geen *to*."
+          }
+        },
+        {
+          "woord": "break",
+          "zin": "\"And you ___ anything!\"",
+          "antwoord": "mustn't break",
+          "ookGoed": {
+            "must not break": "*must not* is de lange vorm van *mustn't*. Dat is ook goed.",
+            "can't break": "*can't* kan ook. *mustn't* is strenger: het is echt verboden."
+          },
+          "vertaling": "\"En jullie mogen niets kapotmaken!\"",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*. Dan het hele werkwoord: *break*.",
+          "fout": {
+            "don't have to break": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to break": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to break": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to break": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must break": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to break": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't": "Bijna goed. Het werkwoord mist nog.",
+            "break": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "mustn't breaks": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "mustn't breaking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "mustn't to break": "Bijna goed. Na *mustn't* komt geen *to*."
+          }
+        },
+        {
+          "woord": "buy",
+          "zin": "\"Last week I ___ a new lamp.\"",
+          "antwoord": "had to buy",
+          "vertaling": "\"Vorige week moest ik een nieuwe lamp kopen.\"",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*. Dan het hele werkwoord: *buy*.",
+          "fout": {
+            "don't have to buy": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to buy": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't buy": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to buy": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to buy": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must buy": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to": "Bijna goed. Het werkwoord mist nog.",
+            "buy": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "had to buys": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had to buying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had buy": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "hurry",
+          "zin": "We find the key in ten minutes! \"Now we ___,\" says Omar.",
+          "antwoord": "don't have to hurry",
+          "ookGoed": {
+            "do not have to hurry": "*do not* is de lange vorm van *don't*. Dat is ook goed.",
+            "needn't hurry": "*needn't* betekent hetzelfde. Dat is ook goed.",
+            "don't need to hurry": "*don't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Wij vinden de sleutel in tien minuten! \"Nu hoeven we ons niet te haasten,\" zegt Omar.",
+          "waarom": "Het hoeft niet. Bij *we* hoort *don't have to*. Dan het hele werkwoord: *hurry*.",
+          "fout": {
+            "doesn't have to hurry": "*doesn't* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "mustn't hurry": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to hurry": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to hurry": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must hurry": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to hurry": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "don't have to": "Bijna goed. Het werkwoord mist nog.",
+            "hurry": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "don't have to hurries": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't have to hurrying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't have hurry": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "tekst": "Grandpa's old school",
+          "woord": "wear",
+          "zin": "My grandpa went to a strict school. He ___ a tie every day.",
+          "antwoord": "had to wear",
+          "vertaling": "Mijn opa zat op een strenge school. Hij moest elke dag een stropdas dragen.",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*. Dan het hele werkwoord: *wear*.",
+          "fout": {
+            "don't have to wear": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to wear": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't wear": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to wear": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to wear": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must wear": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to": "Bijna goed. Het werkwoord mist nog.",
+            "wear": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "had to wears": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had to wearing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had wear": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "stand",
+          "zin": "The students ___ up when the teacher came in.",
+          "antwoord": "had to stand",
+          "vertaling": "De leerlingen moesten opstaan als de leraar binnenkwam.",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*. Dan het hele werkwoord: *stand*.",
+          "fout": {
+            "don't have to stand": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to stand": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't stand": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to stand": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to stand": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must stand": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to": "Bijna goed. Het werkwoord mist nog.",
+            "stand": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "had to stands": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had to standing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had stand": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "do",
+          "zin": "At my school we ___ that.",
+          "antwoord": "don't have to do",
+          "ookGoed": {
+            "do not have to do": "*do not* is de lange vorm van *don't*. Dat is ook goed.",
+            "needn't do": "*needn't* betekent hetzelfde. Dat is ook goed.",
+            "don't need to do": "*don't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Op mijn school hoeven wij dat niet te doen.",
+          "waarom": "Het hoeft niet. Bij *we* hoort *don't have to*. Dan het hele werkwoord: *do*.",
+          "fout": {
+            "doesn't have to do": "*doesn't* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "mustn't do": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to do": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to do": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must do": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to do": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "don't have to": "Bijna goed. Het werkwoord mist nog.",
+            "do": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "don't have to does": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't have to doing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't have do": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "shout",
+          "zin": "My teacher ___. We listen!",
+          "antwoord": "doesn't have to shout",
+          "ookGoed": {
+            "does not have to shout": "*does not* is de lange vorm van *doesn't*. Dat is ook goed.",
+            "needn't shout": "*needn't* betekent hetzelfde. Dat is ook goed.",
+            "doesn't need to shout": "*doesn't need to* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Mijn docent hoeft niet te schreeuwen. Wij luisteren!",
+          "waarom": "Het hoeft niet. *My teacher*: dat is er één, net als *he* of *she*. Daar hoort *doesn't* bij, en dan *have to*. Dan het hele werkwoord: *shout*.",
+          "fout": {
+            "don't have to shout": "*don't* hoort bij *I*, *you*, *we* en *they*. Hier staat *my teacher*.",
+            "mustn't shout": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to shout": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to shout": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must shout": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to shout": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to": "Bijna goed. Het werkwoord mist nog.",
+            "shout": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "doesn't have to shouts": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "doesn't have to shouting": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "doesn't have shout": "Bijna goed. Er mist nog een klein woord: *to*."
+          }
+        },
+        {
+          "woord": "use",
+          "zin": "But we ___ our phones in class.",
+          "antwoord": "mustn't use",
+          "ookGoed": {
+            "must not use": "*must not* is de lange vorm van *mustn't*. Dat is ook goed.",
+            "can't use": "*can't* kan ook. *mustn't* is strenger: het is echt verboden."
+          },
+          "vertaling": "Maar wij mogen onze telefoon niet gebruiken in de klas.",
+          "waarom": "Het mag niet. Dan gebruik je *mustn't*. Dan het hele werkwoord: *use*.",
+          "fout": {
+            "don't have to use": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to use": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to use": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to use": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must use": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to use": "*had to* betekent: het moest, vroeger. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't": "Bijna goed. Het werkwoord mist nog.",
+            "use": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "mustn't uses": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "mustn't using": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "mustn't to use": "Bijna goed. Na *mustn't* komt geen *to*."
+          }
+        },
+        {
+          "woord": "write",
+          "zin": "\"Phones?\" says Grandpa. \"We ___ letters!\"",
+          "antwoord": "had to write",
+          "vertaling": "\"Telefoons?\" zegt opa. \"Wij moesten brieven schrijven!\"",
+          "waarom": "Het was vroeger. Moest of moesten is *had to*. Dan het hele werkwoord: *write*.",
+          "fout": {
+            "don't have to write": "*don't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "doesn't have to write": "*doesn't have to* betekent: het hoeft niet. Kijk nog eens naar de Nederlandse zin.",
+            "mustn't write": "*mustn't* betekent: het mag niet. Kijk nog eens naar de Nederlandse zin.",
+            "have to write": "*have to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "has to write": "*has to* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "must write": "*must* betekent: het moet. Kijk nog eens naar de Nederlandse zin.",
+            "had to": "Bijna goed. Het werkwoord mist nog.",
+            "write": "Bijna goed. Er moet nog iets voor het werkwoord. Kijk naar de Nederlandse zin.",
+            "had to writes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had to writing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "had write": "Bijna goed. Er mist nog een klein woord: *to*."
           }
         }
       ]

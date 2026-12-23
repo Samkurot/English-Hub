@@ -2,7 +2,7 @@
   "id": "was-were",
   "niveau": "pre-a1",
   "titel": "Past simple: was, were",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je vertellen hoe iets vroeger was, met *was* en *were*.",
   "uitleg": [
     {
@@ -62,7 +62,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Het gaat over vroeger. Kies de goede vorm.",
       "vragen": [
         {
@@ -116,6 +116,37 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We were in London last summer.", "We was in London last summer.", "We are in London last summer."],
+          "antwoord": "We were in London last summer.",
+          "vertaling": "Wij waren vorige zomer in Londen.",
+          "waarom": "Bij *we* hoort *were*, net als bij *you* en *they*.",
+          "fout": {
+            "We was in London last summer.": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *we*.",
+            "We are in London last summer.": "*are* gaat over nu. Hier gaat het over vroeger."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The soup was cold.", "The soup were cold."],
+          "antwoord": "The soup was cold.",
+          "vertaling": "De soep was koud.",
+          "waarom": "*The soup*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "The soup were cold.": "Bij meer dan één gebruik je *were*. *The soup*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Was your parents at the match?", "Were your parents at the match?"],
+          "antwoord": "Were your parents at the match?",
+          "vertaling": "Waren jouw ouders bij de wedstrijd?",
+          "waarom": "*Your parents*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "Was your parents at the match?": "Bij één gebruik je *was*. *Your parents*: dat zijn er meer."
+          }
+        },
+        {
           "zin": "The shops ___ closed on Sunday.",
           "opties": ["was", "were"],
           "antwoord": "were",
@@ -123,6 +154,16 @@
           "waarom": "*The shops*: dat zijn er meer. Dan gebruik je *were*.",
           "fout": {
             "was": "Bij één gebruik je *was*. *The shops*: dat zijn er meer."
+          }
+        },
+        {
+          "zin": "My grandmother ___ a nurse.",
+          "opties": ["was", "were"],
+          "antwoord": "was",
+          "vertaling": "Mijn oma was verpleegkundige.",
+          "waarom": "*My grandmother*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *My grandmother*: dat is er één."
           }
         },
         {
@@ -156,6 +197,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Lisa and Sam ___ late yesterday.",
+          "foutWoord": "was",
+          "antwoord": "were",
+          "vertaling": "Lisa en Sam waren gisteren te laat.",
+          "waarom": "*Lisa and Sam*: dat zijn er meer. Dan gebruik je *were*.",
+          "tip": "Over wie of wat gaat de zin? Kijk of het werkwoord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My phone ___ in my bag.",
+          "foutWoord": "were",
+          "antwoord": "was",
+          "vertaling": "Mijn telefoon zat in mijn tas.",
+          "waarom": "*My phone*: dat is er één. Dan gebruik je *was*.",
+          "tip": "Over wie of wat gaat de zin? Kijk of het werkwoord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You ___ at home last night.",
+          "foutWoord": "wasn't",
+          "antwoord": "weren't",
+          "vertaling": "Jij was gisteravond niet thuis.",
+          "waarom": "Bij *you* hoort *weren't*, net als bij *we* en *they*.",
+          "tip": "Over wie of wat gaat de zin? Kijk of het werkwoord daarbij past."
+        },
+        {
           "zin": "___ the test difficult?",
           "opties": ["was", "were"],
           "antwoord": "was",
@@ -183,6 +254,16 @@
           "waarom": "*My parents*: dat zijn er meer. Dan gebruik je *weren't*.",
           "fout": {
             "wasn't": "Bij één gebruik je *wasn't*. *My parents*: dat zijn er meer."
+          }
+        },
+        {
+          "zin": "The boys ___ tired.",
+          "opties": ["wasn't", "weren't"],
+          "antwoord": "weren't",
+          "vertaling": "De jongens waren niet moe.",
+          "waarom": "*The boys*: dat zijn er meer. Dan gebruik je *weren't*.",
+          "fout": {
+            "wasn't": "Bij één gebruik je *wasn't*. *The boys*: dat zijn er meer."
           }
         }
       ]
@@ -220,10 +301,42 @@
           "waarom": "Eerst wie of wat: *the food*. Dan *was*. Dan de rest: *very good*."
         },
         {
+          "vertaling": "Het weer was vorig weekend prachtig.",
+          "woorden": ["was", "the", "weekend", "beautiful", "last", "weather"],
+          "antwoord": "The weather was beautiful last weekend.",
+          "ookGoed": ["Last weekend the weather was beautiful."],
+          "waarom": "Eerst wie of wat: *the weather*. Dan *was*. Dan de rest: *beautiful*. Dan wanneer: *last weekend*."
+        },
+        {
           "vertaling": "Wij zaten in hetzelfde team.",
           "woorden": ["in", "were", "the", "same", "team", "we"],
           "antwoord": "We were in the same team.",
           "waarom": "Eerst wie of wat: *we*. Dan *were*. Dan de rest: *in the same team*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De kamers waren erg klein.",
+          "woorden": ["very", "was", "the", "rooms", "were", "small"],
+          "over": "was",
+          "antwoord": "The rooms were very small.",
+          "waarom": "Eerst wie of wat: *the rooms*. Dan *were*. Dan de rest: *very small*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik was maandag ziek.",
+          "woorden": ["was", "were", "on", "I", "ill", "Monday"],
+          "over": "were",
+          "antwoord": "I was ill on Monday.",
+          "ookGoed": ["On Monday I was ill."],
+          "waarom": "Eerst wie of wat: *I*. Dan *was*. Dan de rest: *ill*. Dan wanneer: *on Monday*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij was een beroemde zangeres.",
+          "woorden": ["a", "was", "she", "famous", "were", "singer"],
+          "over": "were",
+          "antwoord": "She was a famous singer.",
+          "waarom": "Eerst wie of wat: *she*. Dan *was*. Dan de rest: *a famous singer*."
         },
         {
           "vertaling": "Zij was vorige week ziek.",
@@ -231,6 +344,13 @@
           "antwoord": "She was ill last week.",
           "ookGoed": ["Last week she was ill."],
           "waarom": "Eerst wie of wat: *she*. Dan *was*. Dan de rest: *ill*. Dan wanneer: *last week*."
+        },
+        {
+          "vertaling": "Tim en ik waren gisteravond in de bioscoop.",
+          "woorden": ["and", "cinema", "last", "night", "I", "were", "at", "the", "Tim"],
+          "antwoord": "Tim and I were at the cinema last night.",
+          "ookGoed": ["Last night Tim and I were at the cinema."],
+          "waarom": "Eerst wie of wat: *Tim and I*. Dan *were*. Dan de rest: *at the cinema*. Dan wanneer: *last night*."
         },
         {
           "vertaling": "De kinderen waren gisteren in de dierentuin.",
@@ -252,6 +372,38 @@
           "waarom": "Eerst wie of wat: *my shoes*. Dan *were*. Dan de rest: *under the bed*."
         },
         {
+          "opdracht": "Zeg het over gisteren. Gebruik *yesterday*.",
+          "van": "I am at school today.",
+          "vertaling": "Ik was gisteren op school.",
+          "woorden": ["at", "was", "I", "yesterday", "school"],
+          "antwoord": "I was at school yesterday.",
+          "ookGoed": ["Yesterday I was at school."],
+          "waarom": "Het gaat over vroeger. *am* en *is* worden *was*. *are* wordt *were*."
+        },
+        {
+          "opdracht": "Zeg het over gisteren. Gebruik *yesterday*.",
+          "van": "They are in the garden today.",
+          "vertaling": "Zij waren gisteren in de tuin.",
+          "woorden": ["the", "garden", "they", "yesterday", "in", "were"],
+          "antwoord": "They were in the garden yesterday.",
+          "ookGoed": ["Yesterday they were in the garden."],
+          "waarom": "Het gaat over vroeger. *am* en *is* worden *was*. *are* wordt *were*."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "She was happy.",
+          "vertaling": "Was zij blij?",
+          "woorden": ["happy", "she", "was"],
+          "antwoord": "Was she happy?",
+          "waarom": "In een vraag zet je *was* of *were* vooraan."
+        },
+        {
+          "vertaling": "Mijn fiets stond achter het huis.",
+          "woorden": ["the", "bike", "was", "my", "behind", "house"],
+          "antwoord": "My bike was behind the house.",
+          "waarom": "Eerst wie of wat: *my bike*. Dan *was*. Dan de rest: *behind the house*."
+        },
+        {
           "vertaling": "Hij was niet boos.",
           "woorden": ["angry", "he", "was", "not"],
           "antwoord": "He was not angry.",
@@ -262,6 +414,12 @@
           "woorden": ["winner", "were", "you", "the"],
           "antwoord": "You were the winner.",
           "waarom": "Eerst wie of wat: *you*. Dan *were*. Dan de rest: *the winner*."
+        },
+        {
+          "vertaling": "Jij was heel grappig.",
+          "woorden": ["very", "funny", "were", "you"],
+          "antwoord": "You were very funny.",
+          "waarom": "Eerst wie of wat: *you*. Dan *were*. Dan de rest: *very funny*."
         }
       ]
     },
@@ -306,12 +464,54 @@
           }
         },
         {
+          "zin": "My socks ___ wet.",
+          "antwoord": "were",
+          "vertaling": "Mijn sokken waren nat.",
+          "waarom": "*My socks*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *My socks*: dat zijn er meer."
+          }
+        },
+        {
           "zin": "Sam and Tim ___ in the same class.",
           "antwoord": "were",
           "vertaling": "Sam en Tim zaten in dezelfde klas.",
           "waarom": "*Sam and Tim*: dat zijn er meer. Dan gebruik je *were*.",
           "fout": {
             "was": "Bij één gebruik je *was*. *Sam and Tim*: dat zijn er meer."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "was",
+          "zin": "The lessons ___ interesting.",
+          "antwoord": "were",
+          "vertaling": "De lessen waren interessant.",
+          "waarom": "*The lessons*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *The lessons*: dat zijn er meer."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "were",
+          "zin": "I ___ at my aunt's house.",
+          "antwoord": "was",
+          "vertaling": "Ik was bij mijn tante thuis.",
+          "waarom": "Bij *I* hoort *was*, net als bij *he*, *she* en *it*.",
+          "fout": {
+            "were": "*were* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "is",
+          "zin": "Omar ___ in class 1 last year.",
+          "antwoord": "was",
+          "vertaling": "Omar zat vorig jaar in klas 1.",
+          "waarom": "*Omar*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *Omar*: dat is er één."
           }
         },
         {
@@ -324,12 +524,30 @@
           }
         },
         {
+          "zin": "He ___ the best player.",
+          "antwoord": "was",
+          "vertaling": "Hij was de beste speler.",
+          "waarom": "Bij *he* hoort *was*, net als bij *I*, *she* en *it*.",
+          "fout": {
+            "were": "*were* hoort bij *you*, *we* en *they*. Hier staat *he*."
+          }
+        },
+        {
           "zin": "My grandfather ___ a baker.",
           "antwoord": "was",
           "vertaling": "Mijn opa was bakker.",
           "waarom": "*My grandfather*: dat is er één. Dan gebruik je *was*.",
           "fout": {
             "were": "Bij meer dan één gebruik je *were*. *My grandfather*: dat is er één."
+          }
+        },
+        {
+          "zin": "You ___ very kind to me.",
+          "antwoord": "were",
+          "vertaling": "Jij was heel aardig voor mij.",
+          "waarom": "Bij *you* hoort *were*, net als bij *we* en *they*.",
+          "fout": {
+            "was": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *you*."
           }
         },
         {
@@ -342,9 +560,36 @@
           }
         },
         {
-          "zin": "You ___ very kind to me.",
+          "soort": "zin-typen",
+          "opdracht": "Zeg het over gisteren. Gebruik *yesterday*. Typ de hele zin.",
+          "van": "The shop is closed today.",
+          "vertaling": "De winkel was gisteren dicht.",
+          "antwoord": "The shop was closed yesterday.",
+          "ookGoed": ["Yesterday the shop was closed."],
+          "waarom": "Het gaat over vroeger. *am* en *is* worden *was*. *are* wordt *were*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het over gisteren. Gebruik *yesterday*. Typ de hele zin.",
+          "van": "We are tired today.",
+          "vertaling": "Wij waren gisteren moe.",
+          "antwoord": "We were tired yesterday.",
+          "ookGoed": ["Yesterday we were tired."],
+          "waarom": "Het gaat over vroeger. *am* en *is* worden *was*. *are* wordt *were*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het over gisteren. Gebruik *yesterday*. Typ de hele zin.",
+          "van": "I am late today.",
+          "vertaling": "Ik was gisteren te laat.",
+          "antwoord": "I was late yesterday.",
+          "ookGoed": ["Yesterday I was late."],
+          "waarom": "Het gaat over vroeger. *am* en *is* worden *was*. *are* wordt *were*."
+        },
+        {
+          "zin": "___ you nervous before the test?",
           "antwoord": "were",
-          "vertaling": "Jij was heel aardig voor mij.",
+          "vertaling": "Was jij zenuwachtig voor de toets?",
           "waarom": "Bij *you* hoort *were*, net als bij *we* en *they*.",
           "fout": {
             "was": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *you*."
@@ -366,6 +611,15 @@
           "waarom": "Bij *it* hoort *was*, net als bij *I*, *he* en *she*.",
           "fout": {
             "were": "*were* hoort bij *you*, *we* en *they*. Hier staat *it*."
+          }
+        },
+        {
+          "zin": "The water ___ very cold.",
+          "antwoord": "was",
+          "vertaling": "Het water was erg koud.",
+          "waarom": "*The water*: dat kun je niet tellen. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *The water*: dat kun je niet tellen."
           }
         }
       ]

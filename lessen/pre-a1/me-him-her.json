@@ -2,7 +2,7 @@
   "id": "me-him-her",
   "niveau": "pre-a1",
   "titel": "Object pronouns",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je woorden gebruiken zoals mij, hem en ons.",
   "uitleg": [
     {
@@ -58,7 +58,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Welk woord past in de zin?",
       "vragen": [
         {
@@ -117,6 +117,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My brother plays with me.", "My brother plays with I.", "My brother plays with my."],
+          "antwoord": "My brother plays with me.",
+          "vertaling": "Mijn broer speelt met mij.",
+          "waarom": "Het woord staat achter *with*. Dan gebruik je *me*.",
+          "fout": {
+            "My brother plays with I.": "*I* staat vooraan in de zin. Hier zoek je een woord achter *with*.",
+            "My brother plays with my.": "*my* zegt van wie iets is."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Them live in a big house.", "Their live in a big house.", "They live in a big house."],
+          "antwoord": "They live in a big house.",
+          "vertaling": "Zij wonen in een groot huis.",
+          "waarom": "Hier begint de zin. Dan gebruik je *they*.",
+          "fout": {
+            "Them live in a big house.": "*them* betekent: hen of ze. Dat past niet aan het begin van de zin.",
+            "Their live in a big house.": "*their* zegt van wie iets is."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I can hear he.", "I can hear him.", "I can hear his."],
+          "antwoord": "I can hear him.",
+          "vertaling": "Ik kan hem horen.",
+          "waarom": "Het woord staat achter *hear*. Dan gebruik je *him*.",
+          "fout": {
+            "I can hear he.": "*he* staat vooraan in de zin. Hier zoek je een woord achter *hear*.",
+            "I can hear his.": "*his* zegt van wie iets is."
+          }
+        },
+        {
           "zin": "The teacher is angry with ___.",
           "opties": ["we", "us", "our"],
           "antwoord": "us",
@@ -125,6 +158,17 @@
           "fout": {
             "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *with*.",
             "our": "*our* zegt van wie iets is."
+          }
+        },
+        {
+          "zin": "I have a present for ___.",
+          "opties": ["your", "yours", "you"],
+          "antwoord": "you",
+          "vertaling": "Ik heb een cadeau voor jou.",
+          "waarom": "Het woord staat achter *for*. Dan gebruik je *you*.",
+          "fout": {
+            "your": "*your* zegt van wie iets is.",
+            "yours": "*yours* zegt van wie iets is."
           }
         },
         {
@@ -151,7 +195,7 @@
         },
         {
           "zin": "This is a good song. I love ___.",
-          "opties": ["he", "him", "it"],
+          "opties": ["it", "he", "him"],
           "antwoord": "it",
           "vertaling": "Dit is een goed liedje. Ik vind het geweldig.",
           "waarom": "Het woord staat achter *love*. Dan gebruik je *it*.",
@@ -159,6 +203,36 @@
             "he": "*he* is voor een jongen of man. En het staat vooraan in de zin.",
             "him": "*him* is voor een jongen of man. Hier gaat het over *a good song*."
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This letter is for ___.",
+          "foutWoord": "we",
+          "antwoord": "us",
+          "vertaling": "Deze brief is voor ons.",
+          "waarom": "Het woord staat achter *for*. Dan gebruik je *us*.",
+          "tip": "Staat het woord vooraan in de zin, of verderop? Kijk of de vorm daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ is my little sister.",
+          "foutWoord": "her",
+          "antwoord": "she",
+          "vertaling": "Zij is mijn kleine zusje.",
+          "waarom": "Hier begint de zin. Dan gebruik je *she*.",
+          "tip": "Staat het woord vooraan in de zin, of verderop? Kijk of de vorm daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I see ___ every day.",
+          "foutWoord": "they",
+          "antwoord": "them",
+          "vertaling": "Ik zie hen elke dag.",
+          "waarom": "Het woord staat achter *see*. Dan gebruik je *them*.",
+          "tip": "Staat het woord vooraan in de zin, of verderop? Kijk of de vorm daarbij past."
         },
         {
           "zin": "___ is from Spain.",
@@ -192,6 +266,17 @@
             "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *to*.",
             "his": "*his* zegt van wie iets is."
           }
+        },
+        {
+          "zin": "Look at ___!",
+          "opties": ["she", "her", "hers"],
+          "antwoord": "her",
+          "vertaling": "Kijk naar haar!",
+          "waarom": "Het woord staat achter *at*. Dan gebruik je *her*.",
+          "fout": {
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *at*.",
+            "hers": "*hers* zegt van wie iets is."
+          }
         }
       ]
     },
@@ -223,16 +308,52 @@
           "waarom": "Eerst *he*. Dan *plays*. Dan *with us*."
         },
         {
+          "vertaling": "Hij houdt van haar.",
+          "woorden": ["her", "loves", "he"],
+          "antwoord": "He loves her.",
+          "waarom": "Eerst *he*. Dan *loves*. Dan *her*."
+        },
+        {
           "vertaling": "Mijn hond vindt haar leuk.",
           "woorden": ["dog", "her", "likes", "my"],
           "antwoord": "My dog likes her.",
           "waarom": "Eerst *my dog*. Dan *likes*. Dan *her*."
         },
         {
+          "opdracht": "Maak de zin. Eén woord blijft over.",
+          "vertaling": "Zij kent mij.",
+          "woorden": ["knows", "me", "she", "I"],
+          "over": "I",
+          "antwoord": "She knows me.",
+          "waarom": "Eerst *she*. Dan *knows*. Dan *me*."
+        },
+        {
+          "opdracht": "Maak de zin. Eén woord blijft over.",
+          "vertaling": "Wij vinden hen aardig.",
+          "woorden": ["them", "they", "like", "we"],
+          "over": "they",
+          "antwoord": "We like them.",
+          "waarom": "Eerst *we*. Dan *like*. Dan *them*."
+        },
+        {
+          "opdracht": "Maak de zin. Eén woord blijft over.",
+          "vertaling": "De hond speelt met hem.",
+          "woorden": ["he", "plays", "with", "him", "the", "dog"],
+          "over": "he",
+          "antwoord": "The dog plays with him.",
+          "waarom": "Eerst *the dog*. Dan *plays*. Dan *with him*."
+        },
+        {
           "vertaling": "Geef mij jouw hand.",
           "woorden": ["me", "hand", "give", "your"],
           "antwoord": "Give me your hand.",
           "waarom": "Eerst *give*. Dan *me*. Dan *your hand*."
+        },
+        {
+          "vertaling": "Mijn ouders helpen ons.",
+          "woorden": ["us", "my", "parents", "help"],
+          "antwoord": "My parents help us.",
+          "waarom": "Eerst *my parents*. Dan *help*. Dan *us*."
         },
         {
           "vertaling": "Dit cadeau is voor hen.",
@@ -253,6 +374,36 @@
           "waarom": "Eerst *give*. Dan *the book*. Dan *to him*."
         },
         {
+          "opdracht": "Zeg het korter. Gebruik *him*, *her* of *them*.",
+          "van": "We help Tom.",
+          "vertaling": "Wij helpen hem.",
+          "woorden": ["him", "help", "we"],
+          "antwoord": "We help him.",
+          "waarom": "Achter het werkwoord, en achter *with* en *for*, gebruik je *him*, *her* of *them*."
+        },
+        {
+          "opdracht": "Zeg het korter. Gebruik *him*, *her* of *them*.",
+          "van": "She plays with Lisa.",
+          "vertaling": "Zij speelt met haar.",
+          "woorden": ["her", "with", "plays", "she"],
+          "antwoord": "She plays with her.",
+          "waarom": "Achter het werkwoord, en achter *with* en *for*, gebruik je *him*, *her* of *them*."
+        },
+        {
+          "opdracht": "Zeg het korter. Gebruik *him*, *her* of *them*.",
+          "van": "I love my grandparents.",
+          "vertaling": "Ik houd van hen.",
+          "woorden": ["them", "love", "I"],
+          "antwoord": "I love them.",
+          "waarom": "Achter het werkwoord, en achter *with* en *for*, gebruik je *him*, *her* of *them*."
+        },
+        {
+          "vertaling": "Jij kunt bij mij zitten.",
+          "woorden": ["me", "you", "sit", "with", "can"],
+          "antwoord": "You can sit with me.",
+          "waarom": "Eerst *you*. Dan *can*. Dan *sit*. Dan *with me*."
+        },
+        {
           "vertaling": "Wij kennen hen heel goed.",
           "woorden": ["very", "well", "them", "know", "we"],
           "antwoord": "We know them very well.",
@@ -263,6 +414,12 @@
           "woorden": ["us", "with", "dance"],
           "antwoord": "Dance with us.",
           "waarom": "Eerst *dance*. Dan *with us*."
+        },
+        {
+          "vertaling": "De taart is voor jou.",
+          "woorden": ["cake", "you", "is", "the", "for"],
+          "antwoord": "The cake is for you.",
+          "waarom": "Eerst *the cake*. Dan *is*. Dan *for you*."
         }
       ]
     },
@@ -333,6 +490,25 @@
           }
         },
         {
+          "zin": "This is Nina. Say hello to ___!",
+          "antwoord": "her",
+          "vertaling": "Dit is Nina. Zeg hallo tegen haar!",
+          "waarom": "*Nina*: dat is een meisje of vrouw. Achter *to* gebruik je dan *her*.",
+          "fout": {
+            "me": "*me* betekent: mij. Hier gaat het over *Nina*.",
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *Nina*.",
+            "him": "*him* betekent: hem. Hier gaat het over *Nina*.",
+            "it": "*it* betekent: het. Hier gaat het over *Nina*.",
+            "us": "*us* betekent: ons. Hier gaat het over *Nina*.",
+            "them": "*them* betekent: hen of ze. Hier gaat het over *Nina*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *to*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *to*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *to*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *to*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *to*."
+          }
+        },
+        {
           "zin": "We are thirsty. Give ___ some water, please.",
           "antwoord": "us",
           "vertaling": "Wij hebben dorst. Geef ons wat water, alsjeblieft.",
@@ -352,6 +528,69 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "he",
+          "zin": "Leo is new here. Help ___, please.",
+          "antwoord": "him",
+          "vertaling": "Leo is hier nieuw. Help hem, alsjeblieft.",
+          "waarom": "*Leo*: dat is een jongen of man. Achter *help* gebruik je dan *him*.",
+          "fout": {
+            "me": "*me* betekent: mij. Hier gaat het over *Leo*.",
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *Leo*.",
+            "her": "*her* betekent: haar. Hier gaat het over *Leo*.",
+            "it": "*it* betekent: het. Hier gaat het over *Leo*.",
+            "us": "*us* betekent: ons. Hier gaat het over *Leo*.",
+            "them": "*them* betekent: hen of ze. Hier gaat het over *Leo*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *help*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *help*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *help*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *help*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *help*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "I",
+          "zin": "I am over here. Look at ___!",
+          "antwoord": "me",
+          "vertaling": "Ik ben hier. Kijk naar mij!",
+          "waarom": "Het gaat over *I*. Achter *at* gebruik je dan *me*.",
+          "fout": {
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *I*.",
+            "him": "*him* betekent: hem. Hier gaat het over *I*.",
+            "her": "*her* betekent: haar. Hier gaat het over *I*.",
+            "it": "*it* betekent: het. Hier gaat het over *I*.",
+            "us": "*us* betekent: ons. Hier gaat het over *I*.",
+            "them": "*them* betekent: hen of ze. Hier gaat het over *I*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *at*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *at*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *at*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *at*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *at*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "they",
+          "zin": "These boxes are heavy. Can you carry ___?",
+          "antwoord": "them",
+          "vertaling": "Deze dozen zijn zwaar. Kun jij ze dragen?",
+          "waarom": "*These boxes*: dat zijn er meer. Achter *carry* gebruik je dan *them*.",
+          "fout": {
+            "me": "*me* betekent: mij. Hier gaat het over *these boxes*.",
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *these boxes*.",
+            "him": "*him* betekent: hem. Hier gaat het over *these boxes*.",
+            "her": "*her* betekent: haar. Hier gaat het over *these boxes*.",
+            "it": "*it* betekent: het. Hier gaat het over *these boxes*.",
+            "us": "*us* betekent: ons. Hier gaat het over *these boxes*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *carry*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *carry*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *carry*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *carry*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *carry*."
+          }
+        },
+        {
           "zin": "My grandparents are nice. I visit ___ every week.",
           "antwoord": "them",
           "vertaling": "Mijn opa en oma zijn lief. Ik bezoek hen elke week.",
@@ -368,6 +607,25 @@
             "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *visit*.",
             "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *visit*.",
             "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *visit*."
+          }
+        },
+        {
+          "zin": "My brother is in the garden. I can see ___.",
+          "antwoord": "him",
+          "vertaling": "Mijn broer is in de tuin. Ik kan hem zien.",
+          "waarom": "*My brother*: dat is een jongen of man. Achter *see* gebruik je dan *him*.",
+          "fout": {
+            "me": "*me* betekent: mij. Hier gaat het over *my brother*.",
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *my brother*.",
+            "her": "*her* betekent: haar. Hier gaat het over *my brother*.",
+            "it": "*it* betekent: het. Hier gaat het over *my brother*.",
+            "us": "*us* betekent: ons. Hier gaat het over *my brother*.",
+            "them": "*them* betekent: hen of ze. Hier gaat het over *my brother*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *see*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *see*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *see*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *see*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *see*."
           }
         },
         {
@@ -428,6 +686,49 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Gebruik *him*, *her* of *them*. Typ de hele zin.",
+          "van": "I see Daan.",
+          "vertaling": "Ik zie hem.",
+          "antwoord": "I see him.",
+          "waarom": "Achter het werkwoord, en achter *with* en *for*, gebruik je *him*, *her* of *them*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Gebruik *him*, *her* of *them*. Typ de hele zin.",
+          "van": "They know my sister.",
+          "vertaling": "Zij kennen haar.",
+          "antwoord": "They know her.",
+          "waarom": "Achter het werkwoord, en achter *with* en *for*, gebruik je *him*, *her* of *them*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Gebruik *him*, *her* of *them*. Typ de hele zin.",
+          "van": "He reads the books.",
+          "vertaling": "Hij leest ze.",
+          "antwoord": "He reads them.",
+          "waarom": "Achter het werkwoord, en achter *with* en *for*, gebruik je *him*, *her* of *them*."
+        },
+        {
+          "zin": "We have two parrots. I love ___.",
+          "antwoord": "them",
+          "vertaling": "Wij hebben twee papegaaien. Ik ben dol op ze.",
+          "waarom": "*Two parrots*: dat zijn er meer. Achter *love* gebruik je dan *them*.",
+          "fout": {
+            "me": "*me* betekent: mij. Hier gaat het over *two parrots*.",
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *two parrots*.",
+            "him": "*him* betekent: hem. Hier gaat het over *two parrots*.",
+            "her": "*her* betekent: haar. Hier gaat het over *two parrots*.",
+            "it": "*it* betekent: het. Hier gaat het over *two parrots*.",
+            "us": "*us* betekent: ons. Hier gaat het over *two parrots*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *love*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *love*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *love*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *love*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *love*."
+          }
+        },
+        {
           "zin": "These shoes are too small. I don't want ___.",
           "antwoord": "them",
           "vertaling": "Deze schoenen zijn te klein. Ik wil ze niet.",
@@ -463,6 +764,25 @@
             "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *with*.",
             "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *with*.",
             "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *with*."
+          }
+        },
+        {
+          "zin": "We are here! Wait for ___!",
+          "antwoord": "us",
+          "vertaling": "Wij zijn hier! Wacht op ons!",
+          "waarom": "Het gaat over *we*. Achter *for* gebruik je dan *us*.",
+          "fout": {
+            "me": "*me* betekent: mij. Hier gaat het over *we*.",
+            "you": "*you* betekent: jou of jullie. Hier gaat het over *we*.",
+            "him": "*him* betekent: hem. Hier gaat het over *we*.",
+            "her": "*her* betekent: haar. Hier gaat het over *we*.",
+            "it": "*it* betekent: het. Hier gaat het over *we*.",
+            "them": "*them* betekent: hen of ze. Hier gaat het over *we*.",
+            "i": "*I* staat vooraan in de zin. Hier zoek je een woord achter *for*.",
+            "he": "*he* staat vooraan in de zin. Hier zoek je een woord achter *for*.",
+            "she": "*she* staat vooraan in de zin. Hier zoek je een woord achter *for*.",
+            "we": "*we* staat vooraan in de zin. Hier zoek je een woord achter *for*.",
+            "they": "*they* staat vooraan in de zin. Hier zoek je een woord achter *for*."
           }
         }
       ]

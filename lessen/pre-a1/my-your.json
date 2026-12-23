@@ -2,7 +2,7 @@
   "id": "my-your",
   "niveau": "pre-a1",
   "titel": "Possessive adjectives",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen van wie iets is.",
   "uitleg": [
     {
@@ -57,12 +57,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kijk naar het vette woord. Van wie is het in de tweede zin?",
       "vragen": [
         {
           "zin": "*I* have a dog. ___ dog is brown.",
-          "opties": ["your", "his", "my"],
+          "opties": ["my", "your", "his"],
           "antwoord": "my",
           "vertaling": "Ik heb een hond. Mijn hond is bruin.",
           "waarom": "Bij *I* hoort *my*.",
@@ -73,7 +73,7 @@
         },
         {
           "zin": "*Lisa* has a brother. ___ brother is ten.",
-          "opties": ["her", "his", "their"],
+          "opties": ["his", "her", "their"],
           "antwoord": "her",
           "vertaling": "Lisa heeft een broer. Haar broer is tien.",
           "waarom": "*Lisa*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
@@ -106,7 +106,7 @@
         },
         {
           "zin": "*You* look tired. ___ eyes are red.",
-          "opties": ["my", "your", "her"],
+          "opties": ["your", "my", "her"],
           "antwoord": "your",
           "vertaling": "Jij ziet er moe uit. Jouw ogen zijn rood.",
           "waarom": "Bij *you* hoort *your*.",
@@ -116,8 +116,43 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "She is our new teacher.",
+          "opties": ["His name is Mrs Smith.", "Her name is Mrs Smith.", "My name is Mrs Smith."],
+          "antwoord": "Her name is Mrs Smith.",
+          "vertaling": "Zij is onze nieuwe docent.\nHaar naam is mevrouw Smith.",
+          "waarom": "Bij *she* hoort *her*.",
+          "fout": {
+            "His name is Mrs Smith.": "*his* hoort bij *he*. Hier gaat het om *she*.",
+            "My name is Mrs Smith.": "*my* hoort bij *I*. Hier gaat het om *she*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "We have a new kitchen.",
+          "opties": ["Our kitchen is white.", "My kitchen is white.", "Their kitchen is white."],
+          "antwoord": "Our kitchen is white.",
+          "vertaling": "Wij hebben een nieuwe keuken.\nOnze keuken is wit.",
+          "waarom": "Bij *we* hoort *our*.",
+          "fout": {
+            "My kitchen is white.": "*my* hoort bij *I*. Hier gaat het om *we*.",
+            "Their kitchen is white.": "*their* hoort bij *they*. Hier gaat het om *we*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He name is Ali.", "He's name is Ali.", "His name is Ali."],
+          "antwoord": "His name is Ali.",
+          "vertaling": "Zijn naam is Ali.",
+          "waarom": "Bij *he* hoort *his*. Dat woord zegt van wie iets is.",
+          "fout": {
+            "He name is Ali.": "*he* betekent: hij. Hier zoek je: zijn.",
+            "He's name is Ali.": "*he's* is kort voor *he is*. Hier zoek je: zijn."
+          }
+        },
+        {
           "zin": "*They* are rich. ___ car is very expensive.",
-          "opties": ["his", "their", "our"],
+          "opties": ["his", "our", "their"],
           "antwoord": "their",
           "vertaling": "Zij zijn rijk. Hun auto is heel duur.",
           "waarom": "Bij *they* hoort *their*.",
@@ -127,8 +162,19 @@
           }
         },
         {
+          "zin": "*Ben and Kim* have a shop. ___ shop is small.",
+          "opties": ["their", "his", "our"],
+          "antwoord": "their",
+          "vertaling": "Ben en Kim hebben een winkel. Hun winkel is klein.",
+          "waarom": "*Ben and Kim*: dat zijn er meer. Bij *they* hoort *their*.",
+          "fout": {
+            "his": "*his* hoort bij *he*. Hier gaat het om *Ben and Kim*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *Ben and Kim*."
+          }
+        },
+        {
           "zin": "*My mother* is a cook. ___ food is great.",
-          "opties": ["his", "her", "their"],
+          "opties": ["her", "his", "their"],
           "antwoord": "her",
           "vertaling": "Mijn moeder is kok. Haar eten is heerlijk.",
           "waarom": "*My mother*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
@@ -139,7 +185,7 @@
         },
         {
           "zin": "*The cat* is sad. ___ bowl is empty.",
-          "opties": ["my", "their", "its"],
+          "opties": ["my", "its", "their"],
           "antwoord": "its",
           "vertaling": "De kat is verdrietig. Zijn bakje is leeg.",
           "waarom": "*The cat*: dat is een dier of ding. Bij *it* hoort *its*.",
@@ -150,7 +196,7 @@
         },
         {
           "zin": "*Sam and Noor* are here. ___ coats are wet.",
-          "opties": ["their", "her", "our"],
+          "opties": ["her", "their", "our"],
           "antwoord": "their",
           "vertaling": "Sam en Noor zijn hier. Hun jassen zijn nat.",
           "waarom": "*Sam and Noor*: dat zijn er meer. Bij *they* hoort *their*.",
@@ -160,8 +206,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Emma is at home. ___ bike is outside.",
+          "foutWoord": "his",
+          "antwoord": "her",
+          "vertaling": "Emma is thuis. Haar fiets staat buiten.",
+          "waarom": "*Emma*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
+          "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They live in Utrecht. ___ house is old.",
+          "foutWoord": "her",
+          "antwoord": "their",
+          "vertaling": "Zij wonen in Utrecht. Hun huis is oud.",
+          "waarom": "Bij *they* hoort *their*.",
+          "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I have two rabbits. ___ rabbits are white.",
+          "foutWoord": "your",
+          "antwoord": "my",
+          "vertaling": "Ik heb twee konijnen. Mijn konijnen zijn wit.",
+          "waarom": "Bij *I* hoort *my*.",
+          "tip": "Over wie gaat het in de eerste zin? Kijk of de tweede zin daarbij past."
+        },
+        {
           "zin": "*Mr Brown* is a teacher. ___ classroom is upstairs.",
-          "opties": ["his", "her", "its"],
+          "opties": ["her", "his", "its"],
           "antwoord": "his",
           "vertaling": "Meneer Brown is docent. Zijn lokaal is boven.",
           "waarom": "*Mr Brown*: dat is een jongen of man. Bij *he* hoort *his*.",
@@ -190,6 +266,17 @@
           "fout": {
             "her": "*her* hoort bij *she*. Hier gaat het om *I*.",
             "our": "*our* hoort bij *we*. Hier gaat het om *I*."
+          }
+        },
+        {
+          "zin": "*You* are late. ___ friends are inside.",
+          "opties": ["my", "their", "your"],
+          "antwoord": "your",
+          "vertaling": "Jij bent te laat. Jouw vrienden zijn binnen.",
+          "waarom": "Bij *you* hoort *your*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *you*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *you*."
           }
         }
       ]
@@ -227,16 +314,52 @@
           "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our new car*."
         },
         {
+          "vertaling": "Onze tuin staat vol bloemen.",
+          "woorden": ["flowers", "of", "full", "our", "is", "garden"],
+          "antwoord": "Our garden is full of flowers.",
+          "waarom": "Eerst wie of wat: *our garden*. Dan *is*. Dan de rest: *full of flowers*."
+        },
+        {
           "vertaling": "Hun huis is heel groot.",
           "woorden": ["very", "their", "big", "house", "is"],
           "antwoord": "Their house is very big.",
           "waarom": "Eerst wie of wat: *their house*. Dan *is*. Dan de rest: *very big*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Haar moeder is verpleegkundige.",
+          "woorden": ["is", "mother", "nurse", "she", "her", "a"],
+          "over": "she",
+          "antwoord": "Her mother is a nurse.",
+          "waarom": "Eerst wie of wat: *her mother*. Dan *is*. Dan de rest: *a nurse*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Wij spelen met onze vrienden.",
+          "woorden": ["our", "us", "we", "with", "play", "friends"],
+          "over": "us",
+          "antwoord": "We play with our friends.",
+          "waarom": "Eerst wie of wat: *we*. Dan *play*. Dan de rest: *with our friends*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zijn schoenen zijn vies.",
+          "woorden": ["he", "are", "his", "shoes", "dirty"],
+          "over": "he",
+          "antwoord": "His shoes are dirty.",
+          "waarom": "Eerst wie of wat: *his shoes*. Dan *are*. Dan de rest: *dirty*."
+        },
+        {
           "vertaling": "Ik vind jouw jas leuk.",
           "woorden": ["your", "I", "like", "jacket"],
           "antwoord": "I like your jacket.",
           "waarom": "Eerst wie of wat: *I*. Dan *like*. Dan de rest: *your jacket*."
+        },
+        {
+          "vertaling": "Zijn telefoon ligt op de bank.",
+          "woorden": ["the", "his", "phone", "is", "sofa", "on"],
+          "antwoord": "His phone is on the sofa.",
+          "waarom": "Eerst wie of wat: *his phone*. Dan *is*. Dan de rest: *on the sofa*."
         },
         {
           "vertaling": "Zijn ouders zijn op vakantie.",
@@ -257,6 +380,36 @@
           "waarom": "Eerst wie of wat: *your keys*. Dan *are*. Dan de rest: *on the desk*."
         },
         {
+          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.",
+          "van": "She has a cat. The cat is black.",
+          "vertaling": "Haar kat is zwart.",
+          "woorden": ["cat", "black", "her", "is"],
+          "antwoord": "Her cat is black.",
+          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
+        },
+        {
+          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.",
+          "van": "I have a room. The room is small.",
+          "vertaling": "Mijn kamer is klein.",
+          "woorden": ["is", "small", "my", "room"],
+          "antwoord": "My room is small.",
+          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
+        },
+        {
+          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*.",
+          "van": "They have a teacher. The teacher is nice.",
+          "vertaling": "Hun docent is aardig.",
+          "woorden": ["teacher", "is", "nice", "their"],
+          "antwoord": "Their teacher is nice.",
+          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
+        },
+        {
+          "vertaling": "Hun hond is heel oud.",
+          "woorden": ["old", "very", "their", "is", "dog"],
+          "antwoord": "Their dog is very old.",
+          "waarom": "Eerst wie of wat: *their dog*. Dan *is*. Dan de rest: *very old*."
+        },
+        {
           "vertaling": "Zij is in haar kamer.",
           "woorden": ["in", "she", "room", "is", "her"],
           "antwoord": "She is in her room.",
@@ -267,6 +420,12 @@
           "woorden": ["with", "friends", "are", "they", "their"],
           "antwoord": "They are with their friends.",
           "waarom": "Eerst wie of wat: *they*. Dan *are*. Dan de rest: *with their friends*."
+        },
+        {
+          "vertaling": "Ik ben dol op mijn nieuwe kamer.",
+          "woorden": ["new", "room", "I", "my", "love"],
+          "antwoord": "I love my new room.",
+          "waarom": "Eerst wie of wat: *I*. Dan *love*. Dan de rest: *my new room*."
         }
       ]
     },
@@ -332,9 +491,72 @@
           }
         },
         {
+          "zin": "*Daan* is at school. ___ bag is in the car.",
+          "antwoord": "his",
+          "vertaling": "Daan is op school. Zijn tas ligt in de auto.",
+          "waarom": "*Daan*: dat is een jongen of man. Bij *he* hoort *his*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *Daan*.",
+            "your": "*your* hoort bij *you*. Hier gaat het om *Daan*.",
+            "her": "*her* hoort bij *she*. Hier gaat het om *Daan*.",
+            "its": "*its* hoort bij *it*. Hier gaat het om *Daan*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *Daan*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *Daan*."
+          }
+        },
+        {
           "zin": "*They* have two sons. ___ sons are tall.",
           "antwoord": "their",
           "vertaling": "Zij hebben twee zonen. Hun zonen zijn lang.",
+          "waarom": "Bij *they* hoort *their*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *they*.",
+            "your": "*your* hoort bij *you*. Hier gaat het om *they*.",
+            "his": "*his* hoort bij *he*. Hier gaat het om *they*.",
+            "her": "*her* hoort bij *she*. Hier gaat het om *they*.",
+            "its": "*its* hoort bij *it*. Hier gaat het om *they*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *they*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "his",
+          "zin": "Nina is at the door. ___ father is in the car.",
+          "antwoord": "her",
+          "vertaling": "Nina staat bij de deur. Haar vader zit in de auto.",
+          "waarom": "*Nina*: dat is een meisje of vrouw. Bij *she* hoort *her*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *Nina*.",
+            "your": "*your* hoort bij *you*. Hier gaat het om *Nina*.",
+            "his": "*his* hoort bij *he*. Hier gaat het om *Nina*.",
+            "its": "*its* hoort bij *it*. Hier gaat het om *Nina*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *Nina*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *Nina*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "me",
+          "zin": "I am cold. ___ coat is wet.",
+          "antwoord": "my",
+          "vertaling": "Ik heb het koud. Mijn jas is nat.",
+          "waarom": "Bij *I* hoort *my*.",
+          "fout": {
+            "your": "*your* hoort bij *you*. Hier gaat het om *I*.",
+            "his": "*his* hoort bij *he*. Hier gaat het om *I*.",
+            "her": "*her* hoort bij *she*. Hier gaat het om *I*.",
+            "its": "*its* hoort bij *it*. Hier gaat het om *I*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *I*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *I*.",
+            "me": "Dat is het foute woord. Wat moet het zijn?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "there",
+          "zin": "They are on holiday. ___ house is empty.",
+          "antwoord": "their",
+          "vertaling": "Zij zijn op vakantie. Hun huis is leeg.",
           "waarom": "Bij *they* hoort *their*.",
           "fout": {
             "my": "*my* hoort bij *I*. Hier gaat het om *they*.",
@@ -357,6 +579,20 @@
             "its": "*its* hoort bij *it*. Hier gaat het om *you*.",
             "our": "*our* hoort bij *we*. Hier gaat het om *you*.",
             "their": "*their* hoort bij *they*. Hier gaat het om *you*."
+          }
+        },
+        {
+          "zin": "*We* have a balcony. ___ balcony is very small.",
+          "antwoord": "our",
+          "vertaling": "Wij hebben een balkon. Ons balkon is heel klein.",
+          "waarom": "Bij *we* hoort *our*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *we*.",
+            "your": "*your* hoort bij *you*. Hier gaat het om *we*.",
+            "his": "*his* hoort bij *he*. Hier gaat het om *we*.",
+            "her": "*her* hoort bij *she*. Hier gaat het om *we*.",
+            "its": "*its* hoort bij *it*. Hier gaat het om *we*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *we*."
           }
         },
         {
@@ -402,6 +638,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.",
+          "van": "He has a bike. The bike is new.",
+          "vertaling": "Zijn fiets is nieuw.",
+          "antwoord": "His bike is new.",
+          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.",
+          "van": "We have a school. The school is big.",
+          "vertaling": "Onze school is groot.",
+          "antwoord": "Our school is big.",
+          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één korte zin van. Begin met een woord zoals *my* of *his*. Typ de hele zin.",
+          "van": "You have two dogs. The dogs are sweet.",
+          "vertaling": "Jouw honden zijn lief.",
+          "antwoord": "Your dogs are sweet.",
+          "waarom": "Kijk van wie het is. *I*: *my*. *you*: *your*. *he*: *his*. *she*: *her*. *we*: *our*. *they*: *their*."
+        },
+        {
+          "zin": "*You* are in my seat. ___ seat is over there.",
+          "antwoord": "your",
+          "vertaling": "Jij zit op mijn plek. Jouw plek is daar.",
+          "waarom": "Bij *you* hoort *your*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *you*.",
+            "his": "*his* hoort bij *he*. Hier gaat het om *you*.",
+            "her": "*her* hoort bij *she*. Hier gaat het om *you*.",
+            "its": "*its* hoort bij *it*. Hier gaat het om *you*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *you*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *you*."
+          }
+        },
+        {
           "zin": "*The boys* are happy. ___ team is number one.",
           "antwoord": "their",
           "vertaling": "De jongens zijn blij. Hun team is nummer één.",
@@ -427,6 +701,20 @@
             "its": "*its* hoort bij *it*. Hier gaat het om *I*.",
             "our": "*our* hoort bij *we*. Hier gaat het om *I*.",
             "their": "*their* hoort bij *they*. Hier gaat het om *I*."
+          }
+        },
+        {
+          "zin": "*The bird* is small. ___ wings are blue.",
+          "antwoord": "its",
+          "vertaling": "De vogel is klein. Zijn vleugels zijn blauw.",
+          "waarom": "*The bird*: dat is een dier of ding. Bij *it* hoort *its*.",
+          "fout": {
+            "my": "*my* hoort bij *I*. Hier gaat het om *the bird*.",
+            "your": "*your* hoort bij *you*. Hier gaat het om *the bird*.",
+            "his": "*his* hoort bij *he*. Hier gaat het om *the bird*.",
+            "her": "*her* hoort bij *she*. Hier gaat het om *the bird*.",
+            "our": "*our* hoort bij *we*. Hier gaat het om *the bird*.",
+            "their": "*their* hoort bij *they*. Hier gaat het om *the bird*."
           }
         }
       ]

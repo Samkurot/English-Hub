@@ -2,7 +2,7 @@
   "id": "like-ing",
   "niveau": "pre-a1",
   "titel": "Gerund: like + -ing",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand graag doet, of juist niet graag doet.",
   "uitleg": [
     {
@@ -49,12 +49,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Maak de zin af. Wat vindt iemand leuk, of niet leuk?",
       "vragen": [
         {
           "zin": "I like ___.",
-          "opties": ["read", "reading", "reads"],
+          "opties": ["read", "reads", "reading"],
           "antwoord": "reading",
           "vertaling": "Ik houd van lezen.",
           "waarom": "Achter *like* komt een werkwoord met *ing*: *reading*.",
@@ -98,13 +98,46 @@
         },
         {
           "zin": "Tom doesn't like ___.",
-          "opties": ["running", "run", "runs"],
+          "opties": ["run", "running", "runs"],
           "antwoord": "running",
           "vertaling": "Tom houdt niet van rennen.",
           "waarom": "Achter *like* komt een werkwoord met *ing*: *running*.",
           "fout": {
             "run": "Achter *like* is *run* niet genoeg. Er mist nog iets achter het werkwoord.",
             "runs": "Achter *like* komt geen werkwoord met een s."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He likes swimming.", "He likes swim.", "He likes swims."],
+          "antwoord": "He likes swimming.",
+          "vertaling": "Hij zwemt graag.",
+          "waarom": "Achter *likes* komt een werkwoord met *ing*: *swimming*.",
+          "fout": {
+            "He likes swim.": "Achter *likes* is *swim* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "He likes swims.": "Achter *likes* komt geen werkwoord met een s."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My sister don't like singing.", "My sister doesn't like singing.", "My sister not like singing."],
+          "antwoord": "My sister doesn't like singing.",
+          "vertaling": "Mijn zus houdt niet van zingen.",
+          "waarom": "*My sister*: dat is er één. Dan gebruik je *doesn't*.",
+          "fout": {
+            "My sister don't like singing.": "Bij meer dan één gebruik je *don't*. *My sister*: dat is er één.",
+            "My sister not like singing.": "*not* alleen is niet genoeg. Kijk in de uitleg."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I loves cooking.", "I loving cooking.", "I love cooking."],
+          "antwoord": "I love cooking.",
+          "vertaling": "Ik kook heel graag.",
+          "waarom": "Bij *I* komt er niets achter het werkwoord: *love*.",
+          "fout": {
+            "I loves cooking.": "*loves* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "I loving cooking.": "Je vertelt wat iemand altijd vindt. Dan gebruik je geen *loving*."
           }
         },
         {
@@ -119,8 +152,19 @@
           }
         },
         {
+          "zin": "My parents ___ travelling.",
+          "opties": ["love", "loves", "loving"],
+          "antwoord": "love",
+          "vertaling": "Mijn ouders reizen heel graag.",
+          "waarom": "*My parents*: dat zijn er meer. Dan komt er niets achter het werkwoord: *love*.",
+          "fout": {
+            "loves": "*loves* gebruik je bij één. *My parents*: dat zijn er meer.",
+            "loving": "Je vertelt wat iemand altijd vindt. Dan gebruik je geen *loving*."
+          }
+        },
+        {
           "zin": "My brother ___ getting up early.",
-          "opties": ["hate", "hates", "hating"],
+          "opties": ["hate", "hating", "hates"],
           "antwoord": "hates",
           "vertaling": "Mijn broer heeft een hekel aan vroeg opstaan.",
           "waarom": "*My brother*: dat is er één. Dan komt er een s achter het werkwoord: *hates*.",
@@ -131,7 +175,7 @@
         },
         {
           "zin": "We love ___.",
-          "opties": ["camp", "camps", "camping"],
+          "opties": ["camp", "camping", "camps"],
           "antwoord": "camping",
           "vertaling": "Wij zijn dol op kamperen.",
           "waarom": "Achter *love* komt een werkwoord met *ing*: *camping*.",
@@ -152,6 +196,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We like ___ to our neighbours.",
+          "foutWoord": "talk",
+          "antwoord": "talking",
+          "vertaling": "Wij praten graag met onze buren.",
+          "waarom": "Achter *like* komt een werkwoord met *ing*: *talking*.",
+          "tip": "Kijk naar *like*, *love* of *hate*, en naar het werkwoord erachter. Kloppen ze allebei?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My uncle ___ shopping.",
+          "foutWoord": "hate",
+          "antwoord": "hates",
+          "vertaling": "Mijn oom heeft een hekel aan winkelen.",
+          "waarom": "*My uncle*: dat is er één. Dan komt er een s achter het werkwoord: *hates*.",
+          "tip": "Kijk naar *like*, *love* of *hate*, en naar het werkwoord erachter. Kloppen ze allebei?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Does he like ___?",
+          "foutWoord": "fishes",
+          "antwoord": "fishing",
+          "vertaling": "Houdt hij van vissen?",
+          "waarom": "Achter *like* komt een werkwoord met *ing*: *fishing*.",
+          "tip": "Kijk naar *like*, *love* of *hate*, en naar het werkwoord erachter. Kloppen ze allebei?"
+        },
+        {
           "zin": "Emma ___ like dancing.",
           "opties": ["don't", "doesn't", "not"],
           "antwoord": "doesn't",
@@ -164,7 +238,7 @@
         },
         {
           "zin": "My dad likes ___ football.",
-          "opties": ["watch", "watches", "watching"],
+          "opties": ["watching", "watch", "watches"],
           "antwoord": "watching",
           "vertaling": "Mijn vader vindt voetbal kijken leuk.",
           "waarom": "Achter *likes* komt een werkwoord met *ing*: *watching*.",
@@ -182,6 +256,17 @@
           "fout": {
             "loves": "*loves* gebruik je bij één. *The dogs*: dat zijn er meer.",
             "loving": "Je vertelt wat iemand altijd vindt. Dan gebruik je geen *loving*."
+          }
+        },
+        {
+          "zin": "Do they like ___?",
+          "opties": ["skate", "skates", "skating"],
+          "antwoord": "skating",
+          "vertaling": "Schaatsen zij graag?",
+          "waarom": "Achter *like* komt een werkwoord met *ing*: *skating*.",
+          "fout": {
+            "skate": "Achter *like* is *skate* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "skates": "Achter *like* komt geen werkwoord met een s."
           }
         }
       ]
@@ -218,16 +303,52 @@
           "waarom": "Eerst wie of wat: *we*. Dan het werkwoord: *don't like*. Dan de rest: *walking in the rain*."
         },
         {
+          "vertaling": "Ik luister heel graag naar muziek.",
+          "woorden": ["to", "listening", "music", "love", "I"],
+          "antwoord": "I love listening to music.",
+          "waarom": "Eerst wie of wat: *I*. Dan het werkwoord: *love*. Dan de rest: *listening to music*."
+        },
+        {
           "vertaling": "Hij heeft een hekel aan afwassen.",
           "woorden": ["dishes", "the", "he", "hates", "doing"],
           "antwoord": "He hates doing the dishes.",
           "waarom": "Eerst wie of wat: *he*. Dan het werkwoord: *hates*. Dan de rest: *doing the dishes*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij schildert graag.",
+          "woorden": ["likes", "painting", "she", "like"],
+          "over": "like",
+          "antwoord": "She likes painting.",
+          "waarom": "Eerst wie of wat: *she*. Dan het werkwoord: *likes*. Dan de rest: *painting*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij doen heel graag spelletjes.",
+          "woorden": ["games", "playing", "they", "play", "love"],
+          "over": "play",
+          "antwoord": "They love playing games.",
+          "waarom": "Eerst wie of wat: *they*. Dan het werkwoord: *love*. Dan de rest: *playing games*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Mijn broer wast niet graag de auto.",
+          "woorden": ["the", "car", "don't", "washing", "doesn't", "like", "my", "brother"],
+          "over": "don't",
+          "antwoord": "My brother doesn't like washing the car.",
+          "waarom": "Eerst wie of wat: *my brother*. Dan het werkwoord: *doesn't like*. Dan de rest: *washing the car*."
+        },
+        {
           "vertaling": "Mijn zus vindt filmpjes maken leuk.",
           "woorden": ["sister", "making", "my", "likes", "videos"],
           "antwoord": "My sister likes making videos.",
           "waarom": "Eerst wie of wat: *my sister*. Dan het werkwoord: *likes*. Dan de rest: *making videos*."
+        },
+        {
+          "vertaling": "Hij werkt graag in de tuin.",
+          "woorden": ["likes", "the", "garden", "working", "in", "he"],
+          "antwoord": "He likes working in the garden.",
+          "waarom": "Eerst wie of wat: *he*. Dan het werkwoord: *likes*. Dan de rest: *working in the garden*."
         },
         {
           "vertaling": "Zij gaan heel graag naar het strand.",
@@ -248,6 +369,36 @@
           "waarom": "Eerst wie of wat: *my friends*. Dan het werkwoord: *like*. Dan de rest: *watching films*."
         },
         {
+          "opdracht": "Maak er één zin van.",
+          "van": "I play chess. I love it.",
+          "vertaling": "Ik schaak heel graag.",
+          "woorden": ["chess", "I", "love", "playing"],
+          "antwoord": "I love playing chess.",
+          "waarom": "Achter *like*, *love* en *hate* komt een werkwoord met *ing*."
+        },
+        {
+          "opdracht": "Maak er één zin van.",
+          "van": "He cleans his room. He hates it.",
+          "vertaling": "Hij heeft een hekel aan zijn kamer schoonmaken.",
+          "woorden": ["room", "his", "cleaning", "hates", "he"],
+          "antwoord": "He hates cleaning his room.",
+          "waarom": "Achter *like*, *love* en *hate* komt een werkwoord met *ing*."
+        },
+        {
+          "opdracht": "Maak er één zin van.",
+          "van": "We walk in the forest. We like it.",
+          "vertaling": "Wij wandelen graag in het bos.",
+          "woorden": ["in", "the", "walking", "we", "forest", "like"],
+          "antwoord": "We like walking in the forest.",
+          "waarom": "Achter *like*, *love* en *hate* komt een werkwoord met *ing*."
+        },
+        {
+          "vertaling": "Wij hebben een hekel aan zware tassen dragen.",
+          "woorden": ["bags", "we", "hate", "heavy", "carrying"],
+          "antwoord": "We hate carrying heavy bags.",
+          "waarom": "Eerst wie of wat: *we*. Dan het werkwoord: *hate*. Dan de rest: *carrying heavy bags*."
+        },
+        {
           "vertaling": "Jij praat heel graag.",
           "woorden": ["love", "talking", "you"],
           "antwoord": "You love talking.",
@@ -258,6 +409,12 @@
           "woorden": ["my", "likes", "our", "cat", "bed", "sleeping", "on"],
           "antwoord": "Our cat likes sleeping on my bed.",
           "waarom": "Eerst wie of wat: *our cat*. Dan het werkwoord: *likes*. Dan de rest: *sleeping on my bed*."
+        },
+        {
+          "vertaling": "Lisa houdt niet van vliegen.",
+          "woorden": ["like", "Lisa", "flying", "doesn't"],
+          "antwoord": "Lisa doesn't like flying.",
+          "waarom": "Eerst wie of wat: *Lisa*. Dan het werkwoord: *doesn't like*. Dan de rest: *flying*."
         }
       ]
     },
@@ -314,6 +471,21 @@
           }
         },
         {
+          "woord": "write",
+          "zin": "I like ___ stories.",
+          "antwoord": "writing",
+          "ookGoed": {
+            "to write": "*to write* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Ik schrijf graag verhalen.",
+          "waarom": "Achter *like* komt een werkwoord met *ing*. De e van *write* valt weg: *writing*.",
+          "fout": {
+            "write": "Achter *like* is *write* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "writes": "Achter *like* komt geen werkwoord met een s.",
+            "writeing": "Bijna goed. De e aan het einde valt weg."
+          }
+        },
+        {
           "woord": "ride",
           "zin": "He loves ___ his bike.",
           "antwoord": "riding",
@@ -329,6 +501,52 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "eat",
+          "zin": "I like ___ with my friends.",
+          "antwoord": "eating",
+          "ookGoed": {
+            "to eat": "*to eat* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Ik eet graag met mijn vrienden.",
+          "waarom": "Achter *like* komt een werkwoord met *ing*: *eating*.",
+          "fout": {
+            "eat": "Achter *like* is *eat* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "eats": "Achter *like* komt geen werkwoord met een s."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "sleeps",
+          "zin": "We love ___ in a tent.",
+          "antwoord": "sleeping",
+          "ookGoed": {
+            "to sleep": "*to sleep* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Wij slapen heel graag in een tent.",
+          "waarom": "Achter *love* komt een werkwoord met *ing*: *sleeping*.",
+          "fout": {
+            "sleep": "Achter *love* is *sleep* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "sleeps": "Achter *love* komt geen werkwoord met een s."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "drive",
+          "zin": "He doesn't like ___.",
+          "antwoord": "driving",
+          "ookGoed": {
+            "to drive": "*to drive* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Hij rijdt niet graag auto.",
+          "waarom": "Achter *like* komt een werkwoord met *ing*. De e van *drive* valt weg: *driving*.",
+          "fout": {
+            "drive": "Achter *like* is *drive* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "drives": "Achter *like* komt geen werkwoord met een s.",
+            "driveing": "Bijna goed. De e aan het einde valt weg."
+          }
+        },
+        {
           "woord": "bake",
           "zin": "My grandmother loves ___ cakes.",
           "antwoord": "baking",
@@ -341,6 +559,21 @@
             "bake": "Achter *loves* is *bake* niet genoeg. Er mist nog iets achter het werkwoord.",
             "bakes": "Achter *loves* komt geen werkwoord met een s.",
             "bakeing": "Bijna goed. De e aan het einde valt weg."
+          }
+        },
+        {
+          "woord": "win",
+          "zin": "We like ___!",
+          "antwoord": "winning",
+          "ookGoed": {
+            "to win": "*to win* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Wij winnen graag!",
+          "waarom": "Achter *like* komt een werkwoord met *ing*. Bij *win* schrijf je de laatste letter twee keer: *winning*.",
+          "fout": {
+            "win": "Achter *like* is *win* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "wins": "Achter *like* komt geen werkwoord met een s.",
+            "wining": "Bijna goed. Schrijf de laatste letter van het werkwoord twee keer."
           }
         },
         {
@@ -388,6 +621,47 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Typ de hele zin.",
+          "van": "She draws. She loves it.",
+          "vertaling": "Zij tekent heel graag.",
+          "antwoord": "She loves drawing.",
+          "ookGoed": ["She loves to draw."],
+          "waarom": "Achter *like*, *love* en *hate* komt een werkwoord met *ing*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Typ de hele zin.",
+          "van": "They swim in the sea. They like it.",
+          "vertaling": "Zij zwemmen graag in zee.",
+          "antwoord": "They like swimming in the sea.",
+          "ookGoed": ["They like to swim in the sea."],
+          "waarom": "Achter *like*, *love* en *hate* komt een werkwoord met *ing*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Typ de hele zin.",
+          "van": "I wear a tie. I hate it.",
+          "vertaling": "Ik heb een hekel aan een stropdas dragen.",
+          "antwoord": "I hate wearing a tie.",
+          "ookGoed": ["I hate to wear a tie."],
+          "waarom": "Achter *like*, *love* en *hate* komt een werkwoord met *ing*."
+        },
+        {
+          "woord": "jump",
+          "zin": "Does your dog like ___?",
+          "antwoord": "jumping",
+          "ookGoed": {
+            "to jump": "*to jump* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Springt jouw hond graag?",
+          "waarom": "Achter *like* komt een werkwoord met *ing*: *jumping*.",
+          "fout": {
+            "jump": "Achter *like* is *jump* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "jumps": "Achter *like* komt geen werkwoord met een s."
+          }
+        },
+        {
           "woord": "help",
           "zin": "Do you like ___ people?",
           "antwoord": "helping",
@@ -414,6 +688,21 @@
             "take": "Achter *like* is *take* niet genoeg. Er mist nog iets achter het werkwoord.",
             "takes": "Achter *like* komt geen werkwoord met een s.",
             "takeing": "Bijna goed. De e aan het einde valt weg."
+          }
+        },
+        {
+          "woord": "make",
+          "zin": "Yara loves ___ soup.",
+          "antwoord": "making",
+          "ookGoed": {
+            "to make": "*to make* kan hier ook. In deze les oefen je met *ing*."
+          },
+          "vertaling": "Yara maakt heel graag soep.",
+          "waarom": "Achter *loves* komt een werkwoord met *ing*. De e van *make* valt weg: *making*.",
+          "fout": {
+            "make": "Achter *loves* is *make* niet genoeg. Er mist nog iets achter het werkwoord.",
+            "makes": "Achter *loves* komt geen werkwoord met een s.",
+            "makeing": "Bijna goed. De e aan het einde valt weg."
           }
         }
       ]

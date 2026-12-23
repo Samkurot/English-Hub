@@ -2,7 +2,7 @@
   "id": "too-much-too-many",
   "niveau": "a2",
   "titel": "Quantifiers: too much, too many",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat er te veel is, of genoeg.",
   "uitleg": [
     {
@@ -52,7 +52,7 @@
       "vragen": [
         {
           "zin": "There are ___ people in this lift.",
-          "opties": ["too many", "too much", "too"],
+          "opties": ["too much", "too", "too many"],
           "antwoord": "too many",
           "vertaling": "Er zijn te veel mensen in deze lift.",
           "waarom": "*People*: die kun je tellen. Dan gebruik je *too many*.",
@@ -63,7 +63,7 @@
         },
         {
           "zin": "Yuck! There is ___ salt in the soup.",
-          "opties": ["too many", "too much", "too"],
+          "opties": ["too many", "too", "too much"],
           "antwoord": "too much",
           "vertaling": "Bah! Er zit te veel zout in de soep.",
           "waarom": "*Salt* kun je niet tellen. Dan gebruik je *too much*.",
@@ -74,7 +74,7 @@
         },
         {
           "zin": "We can't all sit down. We don't have ___ chairs.",
-          "opties": ["much", "too", "enough"],
+          "opties": ["enough", "much", "too"],
           "antwoord": "enough",
           "vertaling": "Wij kunnen niet allemaal zitten. Wij hebben niet genoeg stoelen.",
           "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough chairs*.",
@@ -84,8 +84,19 @@
           }
         },
         {
+          "zin": "There are ___ cars in the city.",
+          "opties": ["too many", "too much", "too"],
+          "antwoord": "too many",
+          "vertaling": "Er zijn te veel auto's in de stad.",
+          "waarom": "*Cars*: die kun je tellen. Dan gebruik je *too many*.",
+          "fout": {
+            "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *cars* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Cars* is een ding."
+          }
+        },
+        {
           "zin": "This shirt is ___ small for me.",
-          "opties": ["too much", "too many", "too"],
+          "opties": ["too", "too much", "too many"],
           "antwoord": "too",
           "vertaling": "Dit shirt is te klein voor mij.",
           "waarom": "*Small* zegt hoe iets is. Dan gebruik je alleen *too*.",
@@ -95,14 +106,60 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["There is too many noise in here.", "There is too noise in here.", "There is too much noise in here."],
+          "antwoord": "There is too much noise in here.",
+          "vertaling": "Er is hier te veel lawaai.",
+          "waarom": "*Noise* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "There is too many noise in here.": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *noise* tellen?",
+            "There is too noise in here.": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Noise* is een ding."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I can't carry this.",
+          "opties": ["I bought too much books.", "I bought too many books.", "I bought too books."],
+          "antwoord": "I bought too many books.",
+          "vertaling": "Ik kan dit niet dragen.\nIk heb te veel boeken gekocht.",
+          "waarom": "*Books*: die kun je tellen. Dan gebruik je *too many*.",
+          "fout": {
+            "I bought too much books.": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *books* tellen?",
+            "I bought too books.": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Books* is een ding."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "We can't make tea.",
+          "opties": ["We don't have enough water.", "We don't have too many water.", "We don't have too water."],
+          "antwoord": "We don't have enough water.",
+          "vertaling": "We kunnen geen thee zetten.\nWe hebben niet genoeg water.",
+          "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough water*.",
+          "fout": {
+            "We don't have too many water.": "*too many* betekent te veel. Past dat hier?",
+            "We don't have too water.": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Water* is een ding."
+          }
+        },
+        {
           "zin": "I feel sick. I ate ___ cookies.",
-          "opties": ["too many", "too much", "too"],
+          "opties": ["too much", "too many", "too"],
           "antwoord": "too many",
           "vertaling": "Ik ben misselijk. Ik heb te veel koekjes gegeten.",
           "waarom": "*Cookies*: die kun je tellen. Dan gebruik je *too many*.",
           "fout": {
             "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *cookies* tellen?",
             "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Cookies* is een ding."
+          }
+        },
+        {
+          "zin": "This coat is ___ expensive.",
+          "opties": ["too much", "too", "too many"],
+          "antwoord": "too",
+          "vertaling": "Deze jas is te duur.",
+          "waarom": "*Expensive* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* staat voor een ding. *Expensive* zegt hoe iets is.",
+            "too many": "*too many* staat voor een ding. *Expensive* zegt hoe iets is."
           }
         },
         {
@@ -129,13 +186,54 @@
         },
         {
           "zin": "My brother spends ___ time on his phone.",
-          "opties": ["too much", "too many", "too"],
+          "opties": ["too many", "too much", "too"],
           "antwoord": "too much",
           "vertaling": "Mijn broer besteedt te veel tijd aan zijn telefoon.",
           "waarom": "*Time* kun je niet tellen. Dan gebruik je *too much*.",
           "fout": {
             "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *time* tellen?",
             "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Time* is een ding."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There are too ___ chairs in this room.",
+          "foutWoord": "much",
+          "antwoord": "many",
+          "vertaling": "Er staan te veel stoelen in deze kamer.",
+          "waarom": "*Chairs*: die kun je tellen. Dan gebruik je *many*.",
+          "tip": "Kijk welk woord erna komt. Kun je het tellen, of zegt het hoe iets is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You put too ___ sugar in my coffee.",
+          "foutWoord": "many",
+          "antwoord": "much",
+          "vertaling": "Je hebt te veel suiker in mijn koffie gedaan.",
+          "waarom": "*Sugar* kun je niet tellen. Dan gebruik je *much*.",
+          "tip": "Kijk welk woord erna komt. Kun je het tellen, of zegt het hoe iets is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The film was ___ long.",
+          "foutWoord": "enough",
+          "antwoord": "too",
+          "vertaling": "De film was te lang.",
+          "waarom": "*Long* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "tip": "Kijk welk woord erna komt. Kun je het tellen, of zegt het hoe iets is?"
+        },
+        {
+          "zin": "He drinks ___ cola.",
+          "opties": ["too many", "too", "too much"],
+          "antwoord": "too much",
+          "vertaling": "Hij drinkt te veel cola.",
+          "waarom": "*Cola* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *cola* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Cola* is een ding."
           }
         },
         {
@@ -159,6 +257,17 @@
             "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *shoes* tellen?",
             "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Shoes* is een ding."
           }
+        },
+        {
+          "zin": "Do we have ___ forks for ten people?",
+          "opties": ["enough", "too much", "too"],
+          "antwoord": "enough",
+          "vertaling": "Hebben we genoeg vorken voor tien mensen?",
+          "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough forks*.",
+          "fout": {
+            "too much": "*too much* betekent te veel. Past dat hier?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Forks* is een ding."
+          }
         }
       ]
     },
@@ -178,6 +287,13 @@
           "waarom": "*Too many* staat vlak voor *cars*."
         },
         {
+          "vertaling": "Ik heb gisteren te veel pannenkoeken gegeten.",
+          "woorden": ["many", "I", "yesterday", "too", "pancakes", "ate"],
+          "antwoord": "I ate too many pancakes yesterday.",
+          "ookGoed": ["Yesterday I ate too many pancakes."],
+          "waarom": "*Too many* staat vlak voor *pancakes*."
+        },
+        {
           "vertaling": "Wij hebben niet genoeg tijd.",
           "woorden": ["have", "enough", "don't", "time", "we"],
           "antwoord": "We don't have enough time.",
@@ -190,10 +306,46 @@
           "waarom": "*Too much* staat vlak voor *cola*."
         },
         {
+          "vertaling": "Er is niet genoeg licht in deze kamer.",
+          "woorden": ["room", "there", "isn't", "this", "enough", "in", "light"],
+          "antwoord": "There isn't enough light in this room.",
+          "waarom": "*Enough* staat vlak voor *light*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag over te veel of genoeg. Eén woord blijft over.",
+          "vertaling": "Er ligt te veel papier op jouw bureau.",
+          "woorden": ["many", "much", "your", "paper", "desk", "too", "there", "on", "is"],
+          "over": "many",
+          "antwoord": "There is too much paper on your desk.",
+          "waarom": "*Too much* staat vlak voor *paper*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag over te veel of genoeg. Eén woord blijft over.",
+          "vertaling": "Wij hebben genoeg eten voor vanavond.",
+          "woorden": ["tonight", "we", "enough", "food", "too", "have", "for"],
+          "over": "too",
+          "antwoord": "We have enough food for tonight.",
+          "waarom": "*Enough* staat vlak voor *food*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag over te veel of genoeg. Eén woord blijft over.",
+          "vertaling": "Zij maakten te veel fouten.",
+          "woorden": ["many", "too", "mistakes", "much", "made", "they"],
+          "over": "much",
+          "antwoord": "They made too many mistakes.",
+          "waarom": "*Too many* staat vlak voor *mistakes*."
+        },
+        {
           "vertaling": "Er ligt te veel afval in het park.",
           "woorden": ["much", "park", "rubbish", "in", "there", "is", "the", "too"],
           "antwoord": "There is too much rubbish in the park.",
           "waarom": "*Too much* staat vlak voor *rubbish*."
+        },
+        {
+          "vertaling": "Zij geeft te veel geld uit aan kleren.",
+          "woorden": ["spends", "on", "clothes", "money", "much", "too", "she"],
+          "antwoord": "She spends too much money on clothes.",
+          "waarom": "*Too much* staat vlak voor *money*."
         },
         {
           "vertaling": "Hij stelt te veel vragen.",
@@ -202,10 +354,40 @@
           "waarom": "*Too many* staat vlak voor *questions*."
         },
         {
+          "vertaling": "Mijn tas is te zwaar voor mij.",
+          "woorden": ["too", "is", "for", "heavy", "me", "my", "bag"],
+          "antwoord": "My bag is too heavy for me.",
+          "waarom": "*Too* staat vlak voor *heavy*."
+        },
+        {
           "vertaling": "Hebben wij genoeg eieren?",
           "woorden": ["we", "eggs", "do", "have", "enough"],
           "antwoord": "Do we have enough eggs?",
           "waarom": "*Enough* staat vlak voor *eggs*."
+        },
+        {
+          "opdracht": "Zeg dat het te veel is. Gebruik *too much* of *too many*.",
+          "van": "There are a lot of dogs here.",
+          "vertaling": "Er zijn hier te veel honden.",
+          "woorden": ["many", "too", "are", "dogs", "here", "there"],
+          "antwoord": "There are too many dogs here.",
+          "waarom": "*too many* hoort bij dingen die je kunt tellen. *too much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "opdracht": "Zeg dat het te veel is. Gebruik *too much* of *too many*.",
+          "van": "He eats a lot of sugar.",
+          "vertaling": "Hij eet te veel suiker.",
+          "woorden": ["sugar", "eats", "too", "much", "he"],
+          "antwoord": "He eats too much sugar.",
+          "waarom": "*too many* hoort bij dingen die je kunt tellen. *too much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "opdracht": "Zeg dat het te veel is. Gebruik *too much* of *too many*.",
+          "van": "She has a lot of bags.",
+          "vertaling": "Zij heeft te veel tassen.",
+          "woorden": ["bags", "many", "has", "she", "too"],
+          "antwoord": "She has too many bags.",
+          "waarom": "*too many* hoort bij dingen die je kunt tellen. *too much* hoort bij dingen die je niet kunt tellen."
         },
         {
           "vertaling": "Dit bed is te klein voor twee mensen.",
@@ -214,11 +396,23 @@
           "waarom": "*Too* staat vlak voor *small*."
         },
         {
+          "vertaling": "Zijn er genoeg plaatsen voor iedereen?",
+          "woorden": ["there", "seats", "for", "enough", "everyone", "are"],
+          "antwoord": "Are there enough seats for everyone?",
+          "waarom": "*Enough* staat vlak voor *seats*."
+        },
+        {
           "vertaling": "Ik heb vandaag te veel huiswerk.",
           "woorden": ["have", "homework", "today", "too", "much", "I"],
           "antwoord": "I have too much homework today.",
           "ookGoed": ["Today I have too much homework."],
           "waarom": "*Too much* staat vlak voor *homework*."
+        },
+        {
+          "vertaling": "Jij hebt te veel speelgoed.",
+          "woorden": ["many", "have", "you", "too", "toys"],
+          "antwoord": "You have too many toys.",
+          "waarom": "*Too many* staat vlak voor *toys*."
         }
       ]
     },
@@ -244,8 +438,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *mistakes* tellen?",
             "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -260,8 +454,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *sugar* tellen?",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -276,8 +470,24 @@
             "to": "*too* betekent: te. In de Nederlandse zin staat: genoeg.",
             "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: genoeg.",
             "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: genoeg.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "We have ___ eggs. Let's make an omelette!",
+          "antwoord": "too many",
+          "vertaling": "We hebben te veel eieren. Laten we een omelet maken!",
+          "waarom": "*Eggs*: die kun je tellen. Dan gebruik je *too many*.",
+          "fout": {
+            "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *eggs* tellen?",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: te veel.",
+            "enough": "*enough* betekent: genoeg. In de Nederlandse zin staat: te veel.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *eggs* tellen?",
+            "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -292,8 +502,62 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: te.",
             "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: te.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "too much",
+          "zin": "There are ___ words on this page.",
+          "antwoord": "too many",
+          "vertaling": "Er staan te veel woorden op deze bladzijde.",
+          "waarom": "*Words*: die kun je tellen. Dan gebruik je *too many*.",
+          "fout": {
+            "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *words* tellen?",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: te veel.",
+            "enough": "*enough* betekent: genoeg. In de Nederlandse zin staat: te veel.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *words* tellen?",
+            "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "too many",
+          "zin": "There is ___ water in the pan.",
+          "antwoord": "too much",
+          "vertaling": "Er zit te veel water in de pan.",
+          "waarom": "*Water* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: te veel.",
+            "enough": "*enough* betekent: genoeg. In de Nederlandse zin staat: te veel.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "too much",
+          "zin": "This soup is ___ salty.",
+          "antwoord": "too",
+          "vertaling": "Deze soep is te zout.",
+          "waarom": "*Salty* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* betekent: te veel. In de Nederlandse zin staat: te.",
+            "too many": "*too many* betekent: te veel. In de Nederlandse zin staat: te.",
+            "enough": "*enough* betekent: genoeg. In de Nederlandse zin staat: te.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: te.",
+            "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: te.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -308,8 +572,24 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *games* tellen?",
             "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "He is ___ young for this game.",
+          "antwoord": "too",
+          "vertaling": "Hij is te jong voor dit spel.",
+          "waarom": "*Young* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* betekent: te veel. In de Nederlandse zin staat: te.",
+            "too many": "*too many* betekent: te veel. In de Nederlandse zin staat: te.",
+            "enough": "*enough* betekent: genoeg. In de Nederlandse zin staat: te.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: te.",
+            "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: te.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -324,8 +604,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *rain* tellen?",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -340,8 +620,8 @@
             "to": "*too* betekent: te. In de Nederlandse zin staat: genoeg.",
             "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: genoeg.",
             "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: genoeg.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -356,8 +636,48 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: te.",
             "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: te.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het te veel is. Gebruik *too much* of *too many*. Typ de hele zin.",
+          "van": "You buy a lot of shoes.",
+          "vertaling": "Jij koopt te veel schoenen.",
+          "antwoord": "You buy too many shoes.",
+          "waarom": "*too many* hoort bij dingen die je kunt tellen. *too much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het te veel is. Gebruik *too much* of *too many*. Typ de hele zin.",
+          "van": "I have a lot of work.",
+          "vertaling": "Ik heb te veel werk.",
+          "antwoord": "I have too much work.",
+          "waarom": "*too many* hoort bij dingen die je kunt tellen. *too much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het te veel is. Gebruik *too much* of *too many*. Typ de hele zin.",
+          "van": "There are a lot of rules.",
+          "vertaling": "Er zijn te veel regels.",
+          "antwoord": "There are too many rules.",
+          "waarom": "*too many* hoort bij dingen die je kunt tellen. *too much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "zin": "Don't put ___ cheese on my pizza, please.",
+          "antwoord": "too much",
+          "vertaling": "Doe niet te veel kaas op mijn pizza, alsjeblieft.",
+          "waarom": "*Cheese* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *cheese* tellen?",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: te veel.",
+            "enough": "*enough* betekent: genoeg. In de Nederlandse zin staat: te veel.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *cheese* tellen?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -372,8 +692,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *homework* tellen?",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -388,8 +708,24 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *children* tellen?",
             "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "Did you get ___ sleep last night?",
+          "antwoord": "enough",
+          "vertaling": "Heb je vannacht genoeg slaap gehad?",
+          "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough sleep*.",
+          "fout": {
+            "too much": "*too much* betekent: te veel. In de Nederlandse zin staat: genoeg.",
+            "too many": "*too many* betekent: te veel. In de Nederlandse zin staat: genoeg.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: genoeg.",
+            "to": "*too* betekent: te. In de Nederlandse zin staat: genoeg.",
+            "to much": "*too much* betekent: te veel. In de Nederlandse zin staat: genoeg.",
+            "to many": "*too many* betekent: te veel. In de Nederlandse zin staat: genoeg.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         }
       ]
@@ -397,14 +733,14 @@
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Kim geeft een feest. Typ *too much*, *too many*, *too* of *enough*.",
-      "verhaal": "A party in a small flat",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ *too much*, *too many*, *too* of *enough*.",
       "fout": {
         "anders": "Kies uit: *too much*, *too many*, *too* of *enough*. Kun je het tellen of niet?"
       },
       "vragen": [
         {
+          "tekst": "A party in a small flat",
           "zin": "Kim's flat is small. It is ___ small for a big party.",
           "antwoord": "too",
           "vertaling": "Het appartement van Kim is klein. Het is te klein voor een groot feest.",
@@ -416,8 +752,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* staat voor een ding. *Small* zegt hoe iets is.",
             "to many": "*too many* staat voor een ding. *Small* zegt hoe iets is.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -432,8 +768,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *people* tellen?",
             "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -448,8 +784,8 @@
             "to": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Chairs* is een ding.",
             "to much": "*too much* betekent te veel. Past dat hier?",
             "to many": "*too many* betekent te veel. Past dat hier?",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -464,8 +800,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *food* tellen?",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -480,8 +816,8 @@
             "to": "*too* staat voor het woord, niet erachter.",
             "to much": "*too much* staat voor een ding. Hier komt er niets achter.",
             "to many": "*too many* staat voor een ding. Hier komt er niets achter.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -496,8 +832,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* staat voor een ding. *Loud* zegt hoe iets is.",
             "to many": "*too many* staat voor een ding. *Loud* zegt hoe iets is.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -512,8 +848,8 @@
             "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
             "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *bikes* tellen?",
             "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         },
         {
@@ -528,8 +864,202 @@
             "to": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Cake* is een ding.",
             "to much": "*too much* betekent te veel. Past dat hier?",
             "to many": "*too many* betekent te veel. Past dat hier?",
-            "much": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin.",
-            "many": "Dat betekent veel. Kijk nog eens naar de Nederlandse zin."
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "tekst": "The school trip",
+          "zin": "There are ___ students on the bus. Two of them have to stand!",
+          "antwoord": "too many",
+          "vertaling": "Er zitten te veel leerlingen in de bus. Twee van hen moeten staan!",
+          "waarom": "*Students*: die kun je tellen. Dan gebruik je *too many*.",
+          "fout": {
+            "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *students* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Students* is een ding.",
+            "enough": "*enough* betekent genoeg. Past dat hier?",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *students* tellen?",
+            "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "The driver has ___ coffee in his cup. Oh no, his trousers!",
+          "antwoord": "too much",
+          "vertaling": "De chauffeur heeft te veel koffie in zijn beker. O nee, zijn broek!",
+          "waarom": "*Coffee* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *coffee* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Coffee* is een ding.",
+            "enough": "*enough* betekent genoeg. Past dat hier?",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *coffee* tellen?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "The water in the pool is ___ cold. Nobody wants to swim.",
+          "antwoord": "too",
+          "vertaling": "Het water in het zwembad is te koud. Niemand wil zwemmen.",
+          "waarom": "*Cold* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* staat voor een ding. *Cold* zegt hoe iets is.",
+            "too many": "*too many* staat voor een ding. *Cold* zegt hoe iets is.",
+            "enough": "*enough* staat achter een woord dat zegt hoe iets is.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* staat voor een ding. *Cold* zegt hoe iets is.",
+            "to many": "*too many* staat voor een ding. *Cold* zegt hoe iets is.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "We want to play football, but we don't have ___ players.",
+          "antwoord": "enough",
+          "vertaling": "We willen voetballen, maar we hebben niet genoeg spelers.",
+          "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough players*.",
+          "fout": {
+            "too much": "*too much* betekent te veel. Past dat hier?",
+            "too many": "*too many* betekent te veel. Past dat hier?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Players* is een ding.",
+            "to": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Players* is een ding.",
+            "to much": "*too much* betekent te veel. Past dat hier?",
+            "to many": "*too many* betekent te veel. Past dat hier?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "But lunch is great. There are ___ chips for everyone!",
+          "antwoord": "enough",
+          "vertaling": "Maar de lunch is geweldig. Er is genoeg friet voor iedereen!",
+          "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough chips*.",
+          "fout": {
+            "too much": "*too much* betekent te veel. Past dat hier?",
+            "too many": "*too many* betekent te veel. Past dat hier?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Chips* is een ding.",
+            "to": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Chips* is een ding.",
+            "to much": "*too much* betekent te veel. Past dat hier?",
+            "to many": "*too many* betekent te veel. Past dat hier?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "On the way home we are ___ tired to talk.",
+          "antwoord": "too",
+          "vertaling": "Op de terugweg zijn we te moe om te praten.",
+          "waarom": "*Tired* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* staat voor een ding. *Tired* zegt hoe iets is.",
+            "too many": "*too many* staat voor een ding. *Tired* zegt hoe iets is.",
+            "enough": "*enough* staat achter een woord dat zegt hoe iets is.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* staat voor een ding. *Tired* zegt hoe iets is.",
+            "to many": "*too many* staat voor een ding. *Tired* zegt hoe iets is.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "tekst": "A room full of plants",
+          "zin": "My aunt loves plants. There are ___ plants in her living room: you can't find the sofa!",
+          "antwoord": "too many",
+          "vertaling": "Mijn tante is dol op planten. Er staan te veel planten in haar woonkamer: je kunt de bank niet vinden!",
+          "waarom": "*Plants*: die kun je tellen. Dan gebruik je *too many*.",
+          "fout": {
+            "too much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *plants* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Plants* is een ding.",
+            "enough": "*enough* betekent genoeg. Past dat hier?",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* gebruik je bij dingen die je niet kunt tellen. Kun je *plants* tellen?",
+            "to many": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "\"I can't see the TV. That tree is ___ big!\" says my uncle.",
+          "antwoord": "too",
+          "vertaling": "\"Ik kan de tv niet zien. Die boom is te groot!\" zegt mijn oom.",
+          "waarom": "*Big* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* staat voor een ding. *Big* zegt hoe iets is.",
+            "too many": "*too many* staat voor een ding. *Big* zegt hoe iets is.",
+            "enough": "*enough* staat achter een woord dat zegt hoe iets is.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* staat voor een ding. *Big* zegt hoe iets is.",
+            "to many": "*too many* staat voor een ding. *Big* zegt hoe iets is.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "\"No, the TV is ___ small!\" says my aunt.",
+          "antwoord": "too",
+          "vertaling": "\"Nee, de tv is te klein!\" zegt mijn tante.",
+          "waarom": "*Small* zegt hoe iets is. Dan gebruik je alleen *too*.",
+          "fout": {
+            "too much": "*too much* staat voor een ding. *Small* zegt hoe iets is.",
+            "too many": "*too many* staat voor een ding. *Small* zegt hoe iets is.",
+            "enough": "*enough* staat achter een woord dat zegt hoe iets is.",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "*too much* staat voor een ding. *Small* zegt hoe iets is.",
+            "to many": "*too many* staat voor een ding. *Small* zegt hoe iets is.",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "One week she is away. My uncle gives the plants ___ water. The whole floor is wet!",
+          "antwoord": "too much",
+          "vertaling": "Eén week is zij weg. Mijn oom geeft de planten te veel water. De hele vloer is nat!",
+          "waarom": "*Water* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Water* is een ding.",
+            "enough": "*enough* betekent genoeg. Past dat hier?",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "He wants to dry it, but there aren't ___ towels.",
+          "antwoord": "enough",
+          "vertaling": "Hij wil hem drogen, maar er zijn niet genoeg handdoeken.",
+          "waarom": "*enough* betekent genoeg. Bij een ding staat het ervoor: *enough towels*.",
+          "fout": {
+            "too much": "*too much* betekent te veel. Past dat hier?",
+            "too many": "*too many* betekent te veel. Past dat hier?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Towels* is een ding.",
+            "to": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Towels* is een ding.",
+            "to much": "*too much* betekent te veel. Past dat hier?",
+            "to many": "*too many* betekent te veel. Past dat hier?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
+          }
+        },
+        {
+          "zin": "My aunt comes home. \"Help! There is ___ water in my shoes!\" she shouts.",
+          "antwoord": "too much",
+          "vertaling": "Mijn tante komt thuis. \"Help! Er zit te veel water in mijn schoenen!\" roept zij.",
+          "waarom": "*Water* kun je niet tellen. Dan gebruik je *too much*.",
+          "fout": {
+            "too many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "too": "*too* staat voor een woord dat zegt hoe iets is, zoals *big*. *Water* is een ding.",
+            "enough": "*enough* betekent genoeg. Past dat hier?",
+            "to": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to much": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "to many": "*too many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "much": "*much* betekent veel. Gaat het hier over veel, of over te veel?",
+            "many": "*many* betekent veel. Gaat het hier over veel, of over te veel?"
           }
         }
       ]

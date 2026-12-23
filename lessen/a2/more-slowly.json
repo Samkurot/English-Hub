@@ -2,7 +2,7 @@
   "id": "more-slowly",
   "niveau": "a2",
   "titel": "Comparative adverbs",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat iemand iets sneller, beter of langzamer doet.",
   "uitleg": [
     {
@@ -52,12 +52,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Hoe doet iemand het? Kies de goede vorm.",
       "vragen": [
         {
           "zin": "Please speak ___. I don't understand you.",
-          "opties": ["more slow", "most slowly", "more slowly"],
+          "opties": ["more slow", "more slowly", "most slowly"],
           "antwoord": "more slowly",
           "vertaling": "Praat alsjeblieft langzamer. Ik begrijp je niet.",
           "waarom": "*Slowly* eindigt op *ly*. Dan zet je *more* ervoor.",
@@ -68,7 +68,7 @@
         },
         {
           "zin": "My sister runs ___ than me.",
-          "opties": ["faster", "more fast", "fastest"],
+          "opties": ["more fast", "faster", "fastest"],
           "antwoord": "faster",
           "vertaling": "Mijn zus rent sneller dan ik.",
           "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *faster*.",
@@ -89,14 +89,60 @@
           }
         },
         {
+          "zin": "My dad drives ___ than my mum.",
+          "opties": ["more careful", "more carefully", "most carefully"],
+          "antwoord": "more carefully",
+          "vertaling": "Mijn vader rijdt voorzichtiger dan mijn moeder.",
+          "waarom": "*Carefully* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "more careful": "Je zegt hoe iemand iets doet. Dan heb je een woord nodig dat eindigt op *ly*.",
+            "most carefully": "*most* gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
           "zin": "He plays the piano ___ than his teacher.",
-          "opties": ["better", "well", "best"],
+          "opties": ["well", "better", "best"],
           "antwoord": "better",
           "vertaling": "Hij speelt beter piano dan zijn docent.",
           "waarom": "Dit woord moet je onthouden: *well* wordt *better*.",
           "fout": {
             "well": "Je vergelijkt. Dan verandert het woord.",
             "best": "*best* gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "You speak so quietly!",
+          "opties": ["Can you speak more loudly?", "Can you speak more loud?", "Can you speak most loudly?"],
+          "antwoord": "Can you speak more loudly?",
+          "vertaling": "U praat zo zacht!\nKunt u harder praten?",
+          "waarom": "*Loudly* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "Can you speak more loud?": "Je zegt hoe iemand iets doet. Dan heb je een woord nodig dat eindigt op *ly*.",
+            "Can you speak most loudly?": "*most* gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She dances well than a film star.", "She dances better than a film star.", "She dances best than a film star."],
+          "antwoord": "She dances better than a film star.",
+          "vertaling": "Zij danst beter dan een filmster.",
+          "waarom": "Dit woord moet je onthouden: *well* wordt *better*.",
+          "fout": {
+            "She dances well than a film star.": "Je vergelijkt. Dan verandert het woord.",
+            "She dances best than a film star.": "*best* gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Adam jumped 1 metre 50.",
+          "opties": ["Sam jumped high than Adam.", "Sam jumped highest than Adam.", "Sam jumped higher than Adam."],
+          "antwoord": "Sam jumped higher than Adam.",
+          "vertaling": "Adam sprong 1 meter 50.\nSam sprong hoger dan Adam.",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *higher*.",
+          "fout": {
+            "Sam jumped high than Adam.": "Je vergelijkt. Dan verandert het woord.",
+            "Sam jumped highest than Adam.": "*highest* gebruik je na *the*. Dat staat hier niet."
           }
         },
         {
@@ -111,8 +157,19 @@
           }
         },
         {
+          "zin": "The bus came ___ than I thought.",
+          "opties": ["early", "earliest", "earlier"],
+          "antwoord": "earlier",
+          "vertaling": "De bus kwam eerder dan ik dacht.",
+          "waarom": "Bij *early* verandert de *y*: *earlier*.",
+          "fout": {
+            "early": "Je vergelijkt. Dan verandert het woord.",
+            "earliest": "*earliest* gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
           "zin": "Emma sings the ___ of all.",
-          "opties": ["better", "best", "well"],
+          "opties": ["best", "better", "well"],
           "antwoord": "best",
           "vertaling": "Emma zingt het best van allemaal.",
           "waarom": "Dit woord moet je onthouden: *well* wordt *best*.",
@@ -144,8 +201,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Please eat more ___.",
+          "foutWoord": "slow",
+          "antwoord": "slowly",
+          "vertaling": "Eet alsjeblieft langzamer.",
+          "waarom": "Je zegt hoe iemand iets doet. Dan heb je *slowly* nodig.",
+          "tip": "Je zegt hoe iemand iets doet, en je vergelijkt. Welk woord heeft niet de goede vorm?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He works ___ than his boss.",
+          "foutWoord": "hardly",
+          "antwoord": "harder",
+          "vertaling": "Hij werkt harder dan zijn baas.",
+          "waarom": "*hardly* betekent: bijna niet. Hier heb je *harder* nodig.",
+          "tip": "Je zegt hoe iemand iets doet, en je vergelijkt. Welk woord heeft niet de goede vorm?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She sings the ___ of all.",
+          "foutWoord": "better",
+          "antwoord": "best",
+          "vertaling": "Zij zingt het best van allemaal.",
+          "waarom": "Dit woord moet je onthouden: *well* wordt *best*.",
+          "tip": "Je zegt hoe iemand iets doet, en je vergelijkt. Welk woord heeft niet de goede vorm?"
+        },
+        {
+          "zin": "Who runs the ___ in your class?",
+          "opties": ["fastest", "faster", "fast"],
+          "antwoord": "fastest",
+          "vertaling": "Wie rent het hardst in jouw klas?",
+          "waarom": "Er staat *the* voor. Dan komt er *est* achter: *fastest*.",
+          "fout": {
+            "faster": "Kijk naar *the*. Welke vorm komt daarna?",
+            "fast": "Kijk naar *the*. Welke vorm komt daarna?"
+          }
+        },
+        {
           "zin": "She closed the door ___ this time.",
-          "opties": ["more quiet", "more quietly", "most quietly"],
+          "opties": ["more quiet", "most quietly", "more quietly"],
           "antwoord": "more quietly",
           "vertaling": "Zij deed de deur dit keer zachter dicht.",
           "waarom": "*Quietly* eindigt op *ly*. Dan zet je *more* ervoor.",
@@ -163,6 +261,17 @@
           "fout": {
             "higher": "Kijk naar *the*. Welke vorm komt daarna?",
             "high": "Kijk naar *the*. Welke vorm komt daarna?"
+          }
+        },
+        {
+          "zin": "Grandma hears ___ than Grandpa.",
+          "opties": ["worse", "worst", "badly"],
+          "antwoord": "worse",
+          "vertaling": "Oma hoort slechter dan opa.",
+          "waarom": "Dit woord moet je onthouden: *badly* wordt *worse*.",
+          "fout": {
+            "worst": "*worst* gebruik je na *the*. Dat staat hier niet.",
+            "badly": "Je vergelijkt. Dan verandert het woord."
           }
         }
       ]
@@ -184,6 +293,12 @@
           "waarom": "Eerst *could*. Dan *you*. Dan *write*. Dan *more clearly*. Dan *please*."
         },
         {
+          "vertaling": "Ik sta eerder op dan mijn broer.",
+          "woorden": ["up", "earlier", "get", "brother", "I", "than", "my"],
+          "antwoord": "I get up earlier than my brother.",
+          "waarom": "Eerst *I*. Dan *get up*. Dan *earlier*. Dan *than my brother*."
+        },
+        {
           "vertaling": "Zij zwemt sneller dan haar broer.",
           "woorden": ["swims", "than", "her", "faster", "brother", "she"],
           "antwoord": "She swims faster than her brother.",
@@ -197,16 +312,60 @@
           "waarom": "Eerst *I*. Dan *can see*. Dan *better*. Dan *with my glasses*."
         },
         {
+          "vertaling": "Kunt u het duidelijker uitleggen?",
+          "woorden": ["explain", "you", "it", "more", "clearly", "can"],
+          "antwoord": "Can you explain it more clearly?",
+          "waarom": "Eerst *can*. Dan *you*. Dan *explain it*. Dan *more clearly*."
+        },
+        {
+          "opdracht": "Zeg hoe iemand iets doet. Eén woord blijft over.",
+          "vertaling": "Rijd voorzichtiger, alsjeblieft!",
+          "woorden": ["more", "carefully", "careful", "please", "drive"],
+          "over": "careful",
+          "antwoord": "Drive more carefully, please!",
+          "ookGoed": ["Please drive more carefully!"],
+          "waarom": "Eerst *drive*. Dan *more carefully*. Dan *please*."
+        },
+        {
+          "opdracht": "Zeg hoe iemand iets doet. Eén woord blijft over.",
+          "vertaling": "Hij leest sneller dan zijn docent.",
+          "woorden": ["reads", "his", "he", "fastest", "faster", "teacher", "than"],
+          "over": "fastest",
+          "antwoord": "He reads faster than his teacher.",
+          "waarom": "Eerst *he*. Dan *reads*. Dan *faster*. Dan *than his teacher*."
+        },
+        {
+          "opdracht": "Zeg hoe iemand iets doet. Eén woord blijft over.",
+          "vertaling": "Wij speelden beter dan vorige week.",
+          "woorden": ["than", "week", "well", "better", "last", "we", "played"],
+          "over": "well",
+          "antwoord": "We played better than last week.",
+          "waarom": "Eerst *we*. Dan *played*. Dan *better*. Dan *than last week*."
+        },
+        {
           "vertaling": "Hij komt altijd later aan dan ik.",
           "woorden": ["always", "he", "arrives", "than", "later", "me"],
           "antwoord": "He always arrives later than me.",
           "waarom": "Eerst *he*. Dan *always*. Dan *arrives*. Dan *later*. Dan *than me*."
         },
         {
+          "vertaling": "Opa loopt in de winter langzamer.",
+          "woorden": ["in", "slowly", "winter", "walks", "Grandpa", "more"],
+          "antwoord": "Grandpa walks more slowly in winter.",
+          "ookGoed": ["In winter Grandpa walks more slowly."],
+          "waarom": "Eerst *Grandpa*. Dan *walks*. Dan *more slowly*. Dan *in winter*."
+        },
+        {
           "vertaling": "Zij speelden slechter dan vorige week.",
           "woorden": ["last", "played", "week", "than", "worse", "they"],
           "antwoord": "They played worse than last week.",
           "waarom": "Eerst *they*. Dan *played*. Dan *worse*. Dan *than last week*."
+        },
+        {
+          "vertaling": "Zij spreekt beter Frans dan ik.",
+          "woorden": ["better", "French", "than", "speaks", "me", "she"],
+          "antwoord": "She speaks French better than me.",
+          "waarom": "Eerst *she*. Dan *speaks*. Dan *French*. Dan *better than me*."
         },
         {
           "vertaling": "Loop alsjeblieft wat stiller!",
@@ -216,6 +375,30 @@
           "waarom": "Eerst *walk*. Dan *more quietly*. Dan *please*."
         },
         {
+          "opdracht": "Vergelijk. Gebruik het woord tussen haakjes in de goede vorm.",
+          "van": "Tom is slow. His sister is fast. (slowly)",
+          "vertaling": "Tom loopt langzamer dan zijn zus.",
+          "woorden": ["than", "slowly", "his", "more", "walks", "Tom", "sister"],
+          "antwoord": "Tom walks more slowly than his sister.",
+          "waarom": "Eindigt het woord op *ly*? Dan zet je *more* ervoor. Is het een kort woord? Dan zet je *er* achter het woord."
+        },
+        {
+          "opdracht": "Vergelijk. Gebruik het woord tussen haakjes in de goede vorm.",
+          "van": "Mum gets up at six. Dad gets up at seven. (early)",
+          "vertaling": "Mama staat eerder op dan papa.",
+          "woorden": ["up", "Mum", "Dad", "gets", "earlier", "than"],
+          "antwoord": "Mum gets up earlier than Dad.",
+          "waarom": "Eindigt het woord op *ly*? Dan zet je *more* ervoor. Is het een kort woord? Dan zet je *er* achter het woord."
+        },
+        {
+          "opdracht": "Vergelijk. Gebruik het woord tussen haakjes in de goede vorm.",
+          "van": "Lisa runs 10 kilometres. Emma runs 5 kilometres. (far)",
+          "vertaling": "Lisa rent verder dan Emma.",
+          "woorden": ["runs", "Lisa", "Emma", "than", "further"],
+          "antwoord": "Lisa runs further than Emma.",
+          "waarom": "*far* is onregelmatig: *further*."
+        },
+        {
           "vertaling": "Je leert makkelijker na een goede nacht.",
           "woorden": ["more", "a", "learn", "easily", "night", "you", "good", "after"],
           "antwoord": "You learn more easily after a good night.",
@@ -223,10 +406,22 @@
           "waarom": "Eerst *you*. Dan *learn*. Dan *more easily*. Dan *after a good night*."
         },
         {
+          "vertaling": "Zij wonen verder van school dan wij.",
+          "woorden": ["than", "from", "they", "us", "further", "live", "school"],
+          "antwoord": "They live further from school than us.",
+          "waarom": "Eerst *they*. Dan *live*. Dan *further from school*. Dan *than us*."
+        },
+        {
           "vertaling": "Wie kookt het best in jouw familie?",
           "woorden": ["best", "your", "family", "cooks", "who", "the", "in"],
           "antwoord": "Who cooks the best in your family?",
           "waarom": "Eerst *who*. Dan *cooks*. Dan *the best*. Dan *in your family*."
+        },
+        {
+          "vertaling": "Wie schreeuwde het hardst?",
+          "woorden": ["loudest", "shouted", "who", "the"],
+          "antwoord": "Who shouted the loudest?",
+          "waarom": "Eerst *who*. Dan *shouted*. Dan *the loudest*."
         }
       ]
     },
@@ -286,6 +481,23 @@
           }
         },
         {
+          "woord": "quickly",
+          "zin": "Try to answer ___.",
+          "antwoord": "more quickly",
+          "ookGoed": {
+            "quicker": "*quicker* hoor je ook veel. Dat is ook goed."
+          },
+          "vertaling": "Probeer sneller te antwoorden.",
+          "waarom": "*Quickly* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "quickly": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more quick": "Bijna goed. Je zegt hoe iemand iets doet. Dan blijft *ly* staan.",
+            "quicklier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "quicklyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "most quickly": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
           "woord": "clearly",
           "zin": "Please write ___. I can't read this.",
           "antwoord": "more clearly",
@@ -301,6 +513,54 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "worst",
+          "zin": "He plays ___ than last year.",
+          "antwoord": "worse",
+          "vertaling": "Hij speelt slechter dan vorig jaar.",
+          "waarom": "Dit woord moet je onthouden: *badly* wordt *worse*.",
+          "fout": {
+            "badly": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more badly": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "more worse": "Bijna goed. Je hebt geen *more* nodig.",
+            "badlyer": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "badder": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "worser": "Bijna goed. Er hoort geen *er* achter.",
+            "worst": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "more careful",
+          "zin": "Listen ___!",
+          "antwoord": "more carefully",
+          "vertaling": "Luister beter!",
+          "waarom": "*Carefully* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "carefully": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more careful": "Bijna goed. Je zegt hoe iemand iets doet. Dan blijft *ly* staan.",
+            "carefuler": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "carefullier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "carefullyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "most carefully": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "more early",
+          "zin": "She arrived ___ than the others.",
+          "antwoord": "earlier",
+          "vertaling": "Zij kwam eerder aan dan de anderen.",
+          "waarom": "Bij *early* verandert de *y*: *earlier*.",
+          "fout": {
+            "early": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more early": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more earlier": "Bijna goed. Je hebt geen *more* nodig.",
+            "earlyer": "Bijna goed. De *y* verandert.",
+            "earliest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
           "woord": "early",
           "zin": "This year the snow came ___ than last year.",
           "antwoord": "earlier",
@@ -312,6 +572,22 @@
             "more earlier": "Bijna goed. Je hebt geen *more* nodig.",
             "earlyer": "Bijna goed. De *y* verandert.",
             "earliest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "well",
+          "zin": "My mum cooks ___ than the school cook!",
+          "antwoord": "better",
+          "vertaling": "Mijn moeder kookt beter dan de schoolkok!",
+          "waarom": "Dit woord moet je onthouden: *well* wordt *better*.",
+          "fout": {
+            "well": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more well": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "more better": "Bijna goed. Je hebt geen *more* nodig.",
+            "weller": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "gooder": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "good": "Je vergelijkt. Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "best": "Die vorm gebruik je na *the*. Dat staat hier niet."
           }
         },
         {
@@ -363,6 +639,48 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Vergelijk. Gebruik het woord tussen haakjes in de goede vorm. Typ de hele zin.",
+          "van": "Kim wakes up at eight. Ben wakes up at ten. (late)",
+          "vertaling": "Ben wordt later wakker dan Kim.",
+          "antwoord": "Ben wakes up later than Kim.",
+          "waarom": "Eindigt het woord op *ly*? Dan zet je *more* ervoor. Is het een kort woord? Dan zet je *er* achter het woord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vergelijk. Gebruik het woord tussen haakjes in de goede vorm. Typ de hele zin.",
+          "van": "The red car goes 90. The blue car goes 120. (fast)",
+          "vertaling": "De blauwe auto gaat harder dan de rode auto.",
+          "antwoord": "The blue car goes faster than the red car.",
+          "ookGoed": ["The blue car goes faster than the red one."],
+          "waarom": "Eindigt het woord op *ly*? Dan zet je *more* ervoor. Is het een kort woord? Dan zet je *er* achter het woord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vergelijk. Gebruik het woord tussen haakjes in de goede vorm. Typ de hele zin.",
+          "van": "Eva sings well. Noor sings very well. (well)",
+          "vertaling": "Noor zingt beter dan Eva.",
+          "antwoord": "Noor sings better than Eva.",
+          "waarom": "*well* is onregelmatig: *better*."
+        },
+        {
+          "woord": "far",
+          "zin": "We walked ___ than yesterday.",
+          "antwoord": "further",
+          "ookGoed": {
+            "farther": "*farther* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Wij liepen verder dan gisteren.",
+          "waarom": "Dit woord moet je onthouden: *far* wordt *further*.",
+          "fout": {
+            "far": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more far": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "more further": "Bijna goed. Je hebt geen *more* nodig.",
+            "farer": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "furthest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
           "woord": "fast",
           "zin": "He cycles ___ than the bus!",
           "antwoord": "faster",
@@ -389,20 +707,34 @@
             "easilyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
             "most easily": "Die vorm gebruik je na *the*. Dat staat hier niet."
           }
+        },
+        {
+          "woord": "late",
+          "zin": "The lesson finished ___ than usual.",
+          "antwoord": "later",
+          "vertaling": "De les was later klaar dan normaal.",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *later*.",
+          "fout": {
+            "late": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more late": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more later": "Bijna goed. Je hebt geen *more* nodig.",
+            "lateer": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "latest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Sam leert autorijden van papa. Typ het woord dat erbij staat in de goede vorm.",
-      "verhaal": "The driving lesson",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ het woord dat erbij staat in de goede vorm.",
       "fout": {
         "anders": "Eindigt het woord op *ly*? Zet er *more* voor. Is het een kort woord? Zet dan *er* achter het woord. Sommige woorden zijn onregelmatig."
       },
       "vragen": [
         {
+          "tekst": "The driving lesson",
           "woord": "slowly",
           "zin": "Sam is learning to drive. \"Drive ___!\" says Dad.",
           "antwoord": "more slowly",
@@ -521,6 +853,180 @@
             "more later": "Bijna goed. Je hebt geen *more* nodig.",
             "lateer": "Dit is een onregelmatig woord. Kijk in de uitleg.",
             "latest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "tekst": "The drums",
+          "woord": "quietly",
+          "zin": "Omar plays the drums. \"Can you play ___?\" asks the neighbour.",
+          "antwoord": "more quietly",
+          "vertaling": "Omar drumt. \"Kun je zachter spelen?\" vraagt de buurman.",
+          "waarom": "*Quietly* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "quietly": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more quiet": "Bijna goed. Je zegt hoe iemand iets doet. Dan blijft *ly* staan.",
+            "quieter": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "quietlier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "quietlyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "most quietly": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "fast",
+          "zin": "\"Sorry!\" says Omar. But the next day he plays even ___.",
+          "antwoord": "faster",
+          "vertaling": "\"Sorry!\" zegt Omar. Maar de volgende dag speelt hij nog sneller.",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *faster*.",
+          "fout": {
+            "fast": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more fast": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more faster": "Bijna goed. Je hebt geen *more* nodig.",
+            "fastest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "hard",
+          "zin": "\"I must practise ___, because I have a show on Friday,\" he says.",
+          "antwoord": "harder",
+          "vertaling": "\"Ik moet harder oefenen, want vrijdag heb ik een optreden,\" zegt hij.",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *harder*.",
+          "fout": {
+            "hard": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more hard": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more harder": "Bijna goed. Je hebt geen *more* nodig.",
+            "hardest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "well",
+          "zin": "On Friday the whole street comes to the show. Omar plays ___ than ever.",
+          "antwoord": "better",
+          "vertaling": "Op vrijdag komt de hele straat naar het optreden. Omar speelt beter dan ooit.",
+          "waarom": "Dit woord moet je onthouden: *well* wordt *better*.",
+          "fout": {
+            "well": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more well": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "more better": "Bijna goed. Je hebt geen *more* nodig.",
+            "weller": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "gooder": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "good": "Je vergelijkt. Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "best": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "loud",
+          "zin": "The neighbour shouts ___ than all the others: \"Bravo!\"",
+          "antwoord": "louder",
+          "vertaling": "De buurman roept harder dan alle anderen: \"Bravo!\"",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *louder*.",
+          "fout": {
+            "loud": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more loud": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more louder": "Bijna goed. Je hebt geen *more* nodig.",
+            "loudest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "long",
+          "zin": "\"Next year you can play ___,\" he says. \"But please, not in my street!\"",
+          "antwoord": "longer",
+          "vertaling": "\"Volgend jaar mag je langer spelen,\" zegt hij. \"Maar alsjeblieft, niet in mijn straat!\"",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *longer*.",
+          "fout": {
+            "long": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more long": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more longer": "Bijna goed. Je hebt geen *more* nodig.",
+            "longest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "tekst": "Grandma's phone",
+          "woord": "well",
+          "zin": "Grandma has a new phone. \"I can see you ___ now!\" she says.",
+          "antwoord": "better",
+          "vertaling": "Oma heeft een nieuwe telefoon. \"Ik kan je nu beter zien!\" zegt zij.",
+          "waarom": "Dit woord moet je onthouden: *well* wordt *better*.",
+          "fout": {
+            "well": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more well": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "more better": "Bijna goed. Je hebt geen *more* nodig.",
+            "weller": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "gooder": "Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "good": "Je vergelijkt. Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "best": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "slowly",
+          "zin": "She types ___ than a tortoise.",
+          "antwoord": "more slowly",
+          "ookGoed": {
+            "slower": "*slower* hoor je ook veel. Dat is ook goed."
+          },
+          "vertaling": "Zij typt langzamer dan een schildpad.",
+          "waarom": "*Slowly* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "slowly": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more slow": "Bijna goed. Je zegt hoe iemand iets doet. Dan blijft *ly* staan.",
+            "slowlier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "slowlyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "most slowly": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "easily",
+          "zin": "\"You can send messages ___ with your voice,\" I say.",
+          "antwoord": "more easily",
+          "vertaling": "\"Met je stem kun je makkelijker berichten sturen,\" zeg ik.",
+          "waarom": "*Easily* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "easily": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more easy": "Bijna goed. Je zegt hoe iemand iets doet. Dan blijft *ly* staan.",
+            "easier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "easilier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "easilyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "most easily": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "clearly",
+          "zin": "So Grandma talks to her phone. \"Please speak ___,\" says the phone.",
+          "antwoord": "more clearly",
+          "vertaling": "Dus oma praat tegen haar telefoon. \"Spreek alstublieft duidelijker,\" zegt de telefoon.",
+          "waarom": "*Clearly* eindigt op *ly*. Dan zet je *more* ervoor.",
+          "fout": {
+            "clearly": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more clear": "Bijna goed. Je zegt hoe iemand iets doet. Dan blijft *ly* staan.",
+            "clearer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "clearlier": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "clearlyer": "Dit woord eindigt op *ly*. Dan komt er geen *er* achter.",
+            "most clearly": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "loud",
+          "zin": "Grandma speaks even ___: \"I WANT TO CALL MY SISTER!\"",
+          "antwoord": "louder",
+          "vertaling": "Oma praat nog harder: \"IK WIL MIJN ZUS BELLEN!\"",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *louder*.",
+          "fout": {
+            "loud": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more loud": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more louder": "Bijna goed. Je hebt geen *more* nodig.",
+            "loudest": "Die vorm gebruik je na *the*. Dat staat hier niet."
+          }
+        },
+        {
+          "woord": "fast",
+          "zin": "\"I can hear you!\" says a voice. Her sister lives next door. She came ___ than the message!",
+          "antwoord": "faster",
+          "vertaling": "\"Ik kan je horen!\" zegt een stem. Haar zus woont hiernaast. Zij kwam sneller dan het bericht!",
+          "waarom": "Dit is een kort woord. Dan zet je *er* achter het woord: *faster*.",
+          "fout": {
+            "fast": "Je vergelijkt. Dan moet dit woord nog veranderen, of er moet iets voor.",
+            "more fast": "Dit is een kort woord. Dan gebruik je geen *more*.",
+            "more faster": "Bijna goed. Je hebt geen *more* nodig.",
+            "fastest": "Die vorm gebruik je na *the*. Dat staat hier niet."
           }
         }
       ]

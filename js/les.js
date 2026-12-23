@@ -47,23 +47,38 @@ function maakSterren(oefening) {
     maak('span', { 'aria-hidden': 'true' }, vol + '\u2606'.repeat(3 - oefening.moeilijk)), MOEILIJK[oefening.moeilijk]);
 }
 
-// Maakt een Engelse zin. Op de plek van ___ komt het element dat je meegeeft.
-function zinMetPlek(zin, element) {
+// Maakt een Engelse zin. Op de plek van ___ komt wat je meegeeft.
+function zinMetPlek(zin, ...elementen) {
   const [voor, na] = zin.split('___');
-  return maak('p', { class: 'zin', lang: 'en' }, ...opmaak(voor), element, ...opmaak(na));
+  return maak('p', { class: 'zin', lang: 'en' }, ...opmaak(voor), ...elementen, ...opmaak(na));
 }
 
 // Een zin met een vak om in te vullen. Een punt of aanhalingsteken blijft bij het vak op de regel.
-function zinMetVak(zin, vak) {
+function zinMetVak(zin, vak, ...ervoor) {
   const [heel, voor, na] = zin.match(/(["'(]*)___([.,!?:;"')…]*)/);
-  return zinMetPlek(zin.replace(heel, '___'), maak('span', { class: 'vast' }, voor, vak, na));
+  return zinMetPlek(zin.replace(heel, '___'), ...ervoor, maak('span', { class: 'vast' }, voor, vak, na));
 }
 
-// Het goede antwoord zoals het in de zin komt. Aan het begin van een zin met een hoofdletter.
-function ingevuld(vraag) {
-  const vooraan = /(^|[.!?:] |\n)"?___/.test(vraag.zin);
-  return maak('b', { class: 'ingevuld' }, bijElkaar(vooraan ? hoofdletter(vraag.antwoord) : vraag.antwoord));
+// Een woord zoals het op de lege plek komt. Aan het begin van een zin met een hoofdletter.
+function opDePlek(vraag, woord) {
+  return /(^|[.!?:] |\n)"?___/.test(vraag.zin) ? hoofdletter(woord) : woord;
 }
+
+// Het goede antwoord, met een blauw vakje erachter
+function ingevuld(vraag) {
+  return maak('b', { class: 'ingevuld' }, bijElkaar(opDePlek(vraag, vraag.antwoord)));
+}
+
+// Maakt een getypt antwoord netjes. Hoofdletters, extra spaties en leestekens tellen niet als fout.
+// Telefoons maken van ' vaak een krul (\u2019). Dat is ook goed.
+function netjes(tekst) {
+  return tekst.toLowerCase().replace(/[\u2018\u2019`\u00b4]/g, "'").replace(/\s+/g, ' ').trim().replace(/[\s.,!?]+$/, '');
+}
+
+const zonderTeken = (tekst) => tekst.replaceAll("'", '');
+
+// Voor een vak waarin de leerling typt: de browser verbetert niets.
+const TYPVAK = { lang: 'en', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false' };
 
 // Schuift de pagina tot het element te zien is. Is het al te zien, dan gebeurt er niets.
 function zetInBeeld(element) {
@@ -108,16 +123,18 @@ function toonUitleg() {
 }
 
 
-// ---------- De soorten oefeningen ----------
-// Elke functie maakt een vraag en geeft twee dingen terug:
+// ---------- De soorten vragen ----------
+// Elke functie maakt een vraag en geeft dit terug:
 //   werkplek      wat de leerling ziet en kan doen
 //   toonAntwoord  zet het goede antwoord in beeld
+//   uitleg        de regels die na het antwoord komen. Zonder uitleg is dat vraag.waarom.
 // Met goed(), fout(tekst) en tip(tekst) laat de vraag weten wat de leerling deed.
-// Met goed([regels]) kies je zelf welke uitleg erbij komt. Anders is dat vraag.waarom.
+// Met goed([regels]) komen er andere regels bij het antwoord.
 
+// Kies het woord dat op de lege plek past. Heeft de vraag geen zin? Dan zijn de keuzes zelf hele zinnen.
 function maakKiezen(vraag, oefening, { goed, fout }) {
   const plek = maak('span', { class: 'plek' }, maak('span', { class: 'verborgen', lang: 'nl' }, 'lege plek'));
-  const zin = zinMetVak(vraag.zin, plek);
+  const zin = vraag.zin ? zinMetVak(vraag.zin, plek) : maak('div', { class: 'geen-zin' });
   const opties = vraag.opties ?? oefening.opties;
   const keuzes = opties.map((woord) => {
     const knop = maakKnop(woord, 'woord', () => {
@@ -133,13 +150,14 @@ function maakKiezen(vraag, oefening, { goed, fout }) {
 
   // Lange keuzes staan op een telefoon onder elkaar. Vier keuzes staan twee aan twee.
   let stijl = 'keuzes';
-  if (opties.length === 4) stijl += ' vier';
+  if (!vraag.zin) stijl += ' zinnen';
+  else if (opties.length === 4) stijl += ' vier';
   else if (opties.some((keuze) => keuze.length > 4)) stijl += ' breed';
 
   return {
     werkplek: maak('div', {}, zin, maak('div', { class: stijl }, ...keuzes)),
     toonAntwoord() {
-      zin.replaceWith(zinMetPlek(vraag.zin, ingevuld(vraag)));
+      if (vraag.zin) zin.replaceWith(zinMetPlek(vraag.zin, ingevuld(vraag)));
       for (const knop of keuzes) {
         knop.setAttribute('aria-disabled', 'true');
         if (knop.textContent === vraag.antwoord) knop.classList.add('is-goed');
@@ -148,8 +166,36 @@ function maakKiezen(vraag, oefening, { goed, fout }) {
   };
 }
 
+// Eén woord in de zin is fout. De leerling klikt op dat woord.
+function maakFoutZoeken(vraag, oefening, { goed, fout }) {
+  const maakWoord = (stuk) => {
+    if (stuk.endsWith(':')) return maak('b', { class: 'spreker' }, stuk);   // wie er praat, zoals Tom:
+    const isFout = stuk.includes('___');
+    const woord = stuk.replace('___', opDePlek(vraag, vraag.foutWoord));
+    const knop = maakKnop(woord, 'woord', () => {
+      if (isFout) return goed();
+      if (knop.hasAttribute('aria-disabled')) return;
+      knop.setAttribute('aria-disabled', 'true');
+      fout(`Dit woord is goed: *${woord.replace(/[.,!?"]/g, '')}*. ${vraag.tip}`);
+    });
+    return knop;
+  };
+  const zin = maak('div', { class: 'zoekzin', lang: 'en' }, ...vraag.zin.replaceAll('*', '').split('\n')
+    .map((regel) => maak('div', { class: 'woorden' }, ...regel.split(' ').map(maakWoord))));
+
+  return {
+    werkplek: maak('div', {}, zin),
+    uitleg: [`Fout was: *${vraag.foutWoord}*. Goed is: *${vraag.antwoord}*.`, vraag.waarom],
+    toonAntwoord() {
+      zin.replaceWith(zinMetPlek(vraag.zin, ingevuld(vraag)));
+    },
+  };
+}
+
+// Maak een zin van losse woorden. Bij vraag.over blijft er één woord liggen.
 function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
-  const { woorden } = vraag;
+  const { woorden, over } = vraag;
+  const nodig = woorden.length - (over ? 1 : 0);
   const kaal = (zin) => zin.toLowerCase().replace(/[.!?]$|,/g, '');   // een komma telt niet mee
   let gekozen = [];   // de nummers van de gekozen woorden, op volgorde
   let gemaakteZin = vraag.antwoord;
@@ -177,7 +223,7 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
         bank.children[nummer].focus();
       });
     });
-    zin.replaceChildren(...(gekozen.length === woorden.length ? metEindteken(blokjes) : blokjes));
+    zin.replaceChildren(...(gekozen.length === nodig ? metEindteken(blokjes) : blokjes));
     if (gekozen.length === 0) zin.append(maak('span', { class: 'klein', lang: 'nl' }, 'Kies het eerste woord.'));
 
     bank.replaceChildren(...woorden.map((woord, nummer) => {
@@ -185,13 +231,14 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
       return maakKnop(woord, 'woord', () => {
         gekozen.push(nummer);
         teken();
-        (bank.querySelector('button') ?? controleer).focus();
+        (gekozen.length < nodig ? bank.querySelector('button') : controleer).focus();
       });
     }));
   }
 
   function kijkNa() {
-    if (gekozen.length < woorden.length) return tip('Gebruik eerst alle woorden.');
+    if (gekozen.length < nodig) return tip(over ? 'Je zin is nog niet af. Er blijft maar één woord over.' : 'Gebruik eerst alle woorden.');
+    if (gekozen.length > nodig) return tip('Eén woord hoort niet in de zin. Klik op dat woord. Dan gaat het terug.');
     const gemaakt = kaal(gekozen.map((nummer) => woorden[nummer]).join(' '));
     if (gemaakt === kaal(vraag.antwoord)) return goed();
     const andereVolgorde = vraag.ookGoed?.find((zin) => kaal(zin) === gemaakt);
@@ -199,10 +246,21 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
       gemaakteZin = andereVolgorde;
       return goed([`Deze volgorde kan ook: *${vraag.antwoord}*`]);
     }
+    if (over && gekozen.some((nummer) => woorden[nummer] === over)) return fout('Er staat een woord in je zin dat er niet in hoort. Kijk ook naar het woord dat je over hebt.');
     const eigenFout = Object.keys(vraag.fout ?? {}).find((zin) => kaal(zin) === gemaakt);
     if (eigenFout) return fout(vraag.fout[eigenFout]);
+    if (vraag.van) return fout(hoeVerGoed(gemaakt.split(' ')));
     const { begintMet, anders } = oefening.fout;
     fout(begintMet?.woorden.includes(gemaakt.split(' ')[0]) ? begintMet.tekst : anders);
+  }
+
+  // Bij een zin die je ombouwt: vertel tot waar de zin goed is.
+  function hoeVerGoed(rij) {
+    const goedeRijen = [vraag.antwoord, ...(vraag.ookGoed ?? [])].map((zin) => kaal(zin).split(' '));
+    const aantal = Math.max(...goedeRijen.map((goede) => rij.findIndex((woord, i) => woord !== goede[i])));
+    if (aantal < 1) return 'Het eerste woord klopt nog niet. Lees de opdracht nog een keer.';
+    const begin = gekozen.slice(0, aantal).map((nummer) => woorden[nummer]).join(' ');
+    return `Het begin is goed: *${hoofdletter(begin)}*. Kijk nog eens naar de woorden erachter.`;
   }
 
   const doen = maak('div', {},
@@ -214,28 +272,25 @@ function maakOrdenen(vraag, oefening, { goed, fout, tip }) {
 
   return {
     werkplek: maak('div', {}, doen),
+    uitleg: over ? [vraag.waarom, `Dit woord heb je niet nodig: *${over}*.`] : [vraag.waarom],
     toonAntwoord() {
       doen.replaceWith(maak('p', { class: 'zin', lang: 'en' }, maak('b', { class: 'ingevuld' }, gemaakteZin)));
     },
   };
 }
 
+// Typ het woord dat op de lege plek past. Bij vraag.foutWoord staat er een fout woord: typ het goede.
 function maakTypen(vraag, oefening, { goed, fout, tip }) {
   // Het vak is bij elke vraag even breed. Zo verklapt het niet hoe lang het antwoord is.
-  const lang = oefening.vragen.some((v) => v.antwoord.length > 8);
-  const invoer = maak('input', {
-    class: lang ? 'invoer lang' : 'invoer', type: 'text', lang: 'en', 'aria-label': 'Typ wat er ontbreekt',
-    autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false',
-  });
+  // Het is zo breed als het langste antwoord van de oefening.
+  const langste = Math.max(...oefening.vragen.map((v) => (v.zin ? v.antwoord.length : 0)));
+  const invoer = maak('input', { class: langste > 8 ? 'invoer lang' : 'invoer', style: `--letters: ${langste}`, type: 'text', 'aria-label': 'Typ wat er ontbreekt', ...TYPVAK });
+  const foutWoord = vraag.foutWoord ? [maak('span', { class: 'foutwoord' },
+    maak('span', { class: 'verborgen', lang: 'nl' }, 'Fout: '), opDePlek(vraag, vraag.foutWoord)), ' '] : [];
   const formulier = maak('form', {},
-    zinMetVak(vraag.zin, invoer),
+    zinMetVak(vraag.zin, invoer, ...foutWoord),
     maak('div', { class: 'knoppen' }, maak('button', { type: 'submit', class: 'knop' }, 'Controleer')));
 
-  // Hoofdletters, extra spaties en een punt achter het antwoord tellen niet als fout.
-  // Telefoons maken van ' vaak een krul (\u2019). Dat is ook goed.
-  const netjes = (tekst) => tekst.toLowerCase().replace(/[\u2018\u2019`\u00b4]/g, "'").replace(/\s+/g, ' ')
-    .trim().replace(/[\s.,!?]+$/, '');
-  const zonderTeken = (tekst) => tekst.replaceAll("'", '');
   const antwoord = netjes(vraag.antwoord);
   const ookGoed = new Map(Object.entries(vraag.ookGoed ?? {}));
   const bijFout = new Map(Object.entries({ ...oefening.fout, ...vraag.fout }));
@@ -274,11 +329,96 @@ function maakTypen(vraag, oefening, { goed, fout, tip }) {
   };
 }
 
+// Korte vormen worden lang. Zo is "she isn't" hetzelfde als "she is not".
+// Soms kan een korte vorm twee dingen zijn: "he's" is "he is" of "he has", "I'd" is "I would" of "I had".
+const KORT = [['is', 'would'], ['has', 'would'], ['is', 'had'], ['has', 'had']];
+function maakLang(zin, [s, d] = KORT[0]) {
+  return zin.replace(/\bwon't\b/g, 'will not').replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/n't\b/g, ' not')
+    .replace(/\b(he|she|it|that|there|here|what|who|where|when|how)'s\b/g, `$1 ${s}`)
+    .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will').replace(/'d\b/g, ` ${d}`);
+}
+
+// Vergelijkt de getypte zin met de goede zin. Zegt wat er nog niet klopt, maar geeft het antwoord niet.
+function watKloptNiet(getypt, goedeZin) {
+  if (zonderTeken(getypt) === zonderTeken(goedeZin)) return "Bijna goed. Kijk goed naar het teken '. Staat het op de goede plek?";
+  const nodig = maakLang(goedeZin).split(' ');
+  const teVeel = [];   // getypte woorden die niet in de goede zin staan
+  for (const woord of getypt.split(' ')) {
+    for (const deel of maakLang(woord).split(' ')) {
+      const i = nodig.indexOf(deel);
+      if (i >= 0) nodig.splice(i, 1);
+      else if (!teVeel.includes(woord)) teVeel.push(woord);
+    }
+  }
+  if (teVeel.length === 0 && nodig.length === 0) return 'Alle woorden zijn goed. Alleen de volgorde klopt nog niet.';
+  if (teVeel.length === 0) return nodig.length === 1 ? 'Bijna goed. Er mist nog één woord.' : 'Er missen nog een paar woorden.';
+  if (teVeel.length === 1) return nodig.length === 0 ? `Dit woord hoort niet in de zin: *${teVeel[0]}*.` : `Dit woord klopt nog niet: *${teVeel[0]}*.`;
+  if (teVeel.length === 2) return `Deze woorden kloppen nog niet: *${teVeel[0]}* en *${teVeel[1]}*.`;
+  return null;
+}
+
+// Typ een hele zin. De leerling maakt hem van een andere zin: vraag.van.
+function maakZinTypen(vraag, oefening, { goed, fout, tip }) {
+  const invoer = maak('textarea', { class: 'invoer heel', rows: 2, 'aria-label': 'Typ de hele zin', enterkeyhint: 'done', ...TYPVAK });
+  const formulier = maak('form', {}, invoer,
+    maak('div', { class: 'knoppen' }, maak('button', { type: 'submit', class: 'knop' }, 'Controleer')));
+
+  // Een komma telt niet mee. Korte en lange vormen zijn allebei goed.
+  const kaal = (zin) => netjes(zin).replaceAll(',', '');
+  const vormen = (zin) => KORT.map((kort) => maakLang(kaal(zin), kort));
+  const goedeVormen = [vraag.antwoord, ...(vraag.ookGoed ?? [])].flatMap(vormen);
+  const isGoed = (getypt) => vormen(getypt).some((vorm) => goedeVormen.includes(vorm)
+    || ['is', 'has'].some((s) => goedeVormen.includes(vorm.replace(/'s\b/g, ` ${s}`))));   // Tom's older = Tom is older
+
+  function uitlegBij(getypt) {
+    if (getypt === kaal(vraag.van)) return 'Dit is nog dezelfde zin. Wat moet er anders?';
+    return watKloptNiet(getypt, kaal(vraag.antwoord)) ?? 'Er klopt nog meer niet. Lees de opdracht en de zin nog een keer.';
+  }
+
+  // Met Enter controleer je de zin. Je begint dus geen nieuwe regel.
+  invoer.addEventListener('keydown', (toets) => {
+    if (toets.key !== 'Enter') return;
+    toets.preventDefault();
+    if (!toets.repeat) formulier.requestSubmit();
+  });
+  invoer.addEventListener('input', () => {
+    invoer.removeAttribute('aria-invalid');
+    // Past de zin niet meer in het vak? Dan komt er een regel bij.
+    while (invoer.scrollHeight > invoer.clientHeight + 4 && invoer.rows < 6) invoer.rows += 1;
+  });
+  formulier.addEventListener('submit', (gebeurtenis) => {
+    gebeurtenis.preventDefault();
+    const getypt = kaal(invoer.value);
+    if (getypt === kaal(vraag.antwoord)) return goed();
+    if (getypt !== kaal(vraag.van) && isGoed(getypt)) {
+      return goed([`Jouw zin is goed. Zo kan het ook: *${vraag.antwoord}*`, vraag.waarom]);
+    }
+    if (getypt) {
+      invoer.setAttribute('aria-invalid', 'true');
+      fout(uitlegBij(getypt));
+    } else {
+      tip('Typ eerst een zin in het vak.');
+    }
+    if (aanraakscherm.matches) invoer.blur();
+    else invoer.focus();
+  });
+
+  return {
+    werkplek: maak('div', {}, formulier),
+    invoer,
+    toonAntwoord() {
+      formulier.replaceWith(maak('p', { class: 'zin', lang: 'en' }, maak('b', { class: 'ingevuld' }, vraag.antwoord)));
+    },
+  };
+}
+
 // antwoordKnop: na twee fouten kan de leerling het goede antwoord bekijken.
 const soorten = {
   kiezen: { maak: maakKiezen, antwoordKnop: false },
+  'fout-zoeken': { maak: maakFoutZoeken, antwoordKnop: true },
   ordenen: { maak: maakOrdenen, antwoordKnop: true },
   typen: { maak: maakTypen, antwoordKnop: true },
+  'zin-typen': { maak: maakZinTypen, antwoordKnop: true },
 };
 
 
@@ -291,32 +431,42 @@ function toonOefening(nr) {
     maak('div', { class: 'oefenkop' },
       maak('p', { class: 'waar' }, maak('span', { class: 'niveau' }, `Les ${plaats.nummer}`), ' ', maak('span', { lang: 'en' }, plaats.titel)),
       maak('p', { class: 'label' }, `Oefening ${nr + 1}`, maakSterren(oefening)),
-      maak('h1', { tabindex: '-1' }, maak('span', { class: 'verborgen' }, `Oefening ${nr + 1}: `), ...opmaak(oefening.titel)),
-      maak('p', {}, ...opmaak(oefening.opdracht))),
+      maak('h1', { tabindex: '-1' }, maak('span', { class: 'verborgen' }, `Oefening ${nr + 1}: `), ...opmaak(oefening.titel))),
     vraagvak,
     maak('details', {}, maak('summary', {}, 'Bekijk de uitleg nog een keer'), ...maakUitleg()));
   toonVraag(nr, vraagvak);
 }
 
-// Een verhaal groeit: de zinnen die al klaar zijn, blijven boven de vraag staan.
-function maakVerhaal(oefening, aantalKlaar) {
-  return maak('div', { class: 'verhaal' }, maak('h3', { lang: 'en' }, oefening.verhaal),
-    ...oefening.vragen.slice(0, aantalKlaar).map((vraag) => zinMetPlek(vraag.zin, ingevuld(vraag))));
+// Sommige oefeningen gaan over een tekst, zoals een verhaal of een chat. Bij de eerste vraag van zo'n
+// tekst staat de naam: vraag.tekst. De zinnen die al klaar zijn, blijven boven de vraag staan.
+function maakTekst(vragen, nu) {
+  const begin = vragen.findLastIndex((vraag, i) => i <= nu && vraag.tekst);
+  if (begin < 0) return [];
+  return [maak('div', { class: 'verhaal' }, maak('h3', { lang: 'en' }, vragen[begin].tekst),
+    ...vragen.slice(begin, nu).map((vraag) => zinMetPlek(vraag.zin, ingevuld(vraag))))];
+}
+
+// Wat de leerling moet doen. Verandert de opdracht halverwege? Dan staat er een blauw kaartje voor.
+function maakOpdracht(oefening, nu) {
+  const [opdracht, vorige] = [nu, nu - 1].map((i) => oefening.vragen[i]?.opdracht ?? oefening.opdracht);
+  const kaartje = opdracht === vorige ? [] : [maak('span', { class: 'let-op' }, 'Andere opdracht'), ' '];
+  return maak('p', { class: 'opdracht' }, ...kaartje, ...opmaak(opdracht));
 }
 
 function toonVraag(nr, vraagvak) {
   const oefening = les.oefeningen[nr];
-  const soort = soorten[oefening.type];
   const aantal = oefening.vragen.length;
   const vraag = oefening.vragen[vraagNummers[nr]];
+  const soort = soorten[vraag.soort ?? oefening.type];
   let fouten = 0;
 
-  const verhaal = oefening.verhaal ? [maakVerhaal(oefening, vraagNummers[nr])] : [];
+  const tekst = maakTekst(oefening.vragen, vraagNummers[nr]);
 
   // De vertaling staat er vooraf als de leerling die nodig heeft. Anders komt hij pas na
   // het antwoord, want de vertaling kan het antwoord verklappen.
-  const vertalingVooraf = oefening.vertalingVooraf ?? oefening.type === 'ordenen';
-  const opgave = [];
+  const vertalingVooraf = !vraag.van && (oefening.vertalingVooraf ?? oefening.type === 'ordenen');
+  const opgave = [maakOpdracht(oefening, vraagNummers[nr])];
+  if (vraag.van) opgave.push(maak('p', { class: 'zin van', lang: 'en' }, vraag.van));
   if (vertalingVooraf) opgave.push(maak('p', { class: 'opgave' }, 'In het Nederlands: ', maak('b', {}, vraag.vertaling)));
   if (vraag.woord) opgave.push(maak('p', { class: 'opgave' }, `${oefening.woordUitleg ?? 'Gebruik dit woord'}: `, maak('b', { lang: oefening.woordTaal ?? 'en' }, vraag.woord)));
 
@@ -350,16 +500,16 @@ function toonVraag(nr, vraagvak) {
     },
   });
 
-  function rondAf(kop, teken, regels = [vraag.waarom]) {
+  function rondAf(kop, teken, regels = deel.uitleg ?? [vraag.waarom]) {
     deel.toonAntwoord();
     vulBalk(vraagNummers[nr] + 1);
 
     const laatsteVraag = vraagNummers[nr] === aantal - 1;
     const laatsteOefening = nr === les.oefeningen.length - 1;
-    let tekst = 'Volgende vraag';
-    if (laatsteVraag) tekst = laatsteOefening ? 'Rond de les af' : `Naar oefening ${nr + 2}`;
+    let naam = 'Volgende vraag';
+    if (laatsteVraag) naam = laatsteOefening ? 'Rond de les af' : `Naar oefening ${nr + 2}`;
 
-    const volgende = maakKnop(tekst, 'knop', () => {
+    const volgende = maakKnop(naam, 'knop', () => {
       if (laatsteVraag) {
         vraagNummers[nr] = 0;
         location.hash = laatsteOefening ? 'klaar' : `oefening-${nr + 2}`;
@@ -378,10 +528,10 @@ function toonVraag(nr, vraagvak) {
     volgende.focus({ preventScroll: true });
   }
 
-  vraagvak.replaceChildren(teller, balk, ...verhaal, ...opgave, deel.werkplek, onder);
+  vraagvak.replaceChildren(teller, balk, ...tekst, ...opgave, deel.werkplek, onder);
   naarVraag = () => {
     (deel.invoer && !aanraakscherm.matches ? deel.invoer : teller).focus({ preventScroll: true });
-    zetInBeeld(verhaal.length ? deel.werkplek : teller);
+    zetInBeeld(tekst.length ? deel.werkplek : teller);
   };
 }
 

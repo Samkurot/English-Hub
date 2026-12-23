@@ -2,7 +2,7 @@
   "id": "adjective-order",
   "niveau": "a2",
   "titel": "Order of adjectives",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les weet je de volgorde van woorden als mooi, oud en rood.",
   "uitleg": [
     {
@@ -67,7 +67,7 @@
         },
         {
           "zin": "She bought a ___ bag.",
-          "opties": ["beautiful new", "new beautiful"],
+          "opties": ["new beautiful", "beautiful new"],
           "antwoord": "beautiful new",
           "vertaling": "Zij heeft een mooie nieuwe tas gekocht.",
           "waarom": "Eerst wat je ervan vindt: *beautiful*. Dan hoe oud het is: *new*.",
@@ -77,7 +77,7 @@
         },
         {
           "zin": "They live in a ___ house.",
-          "opties": ["small white", "white small"],
+          "opties": ["white small", "small white"],
           "antwoord": "small white",
           "vertaling": "Zij wonen in een klein wit huis.",
           "waarom": "Eerst hoe groot het is: *small*. Dan welke kleur het heeft: *white*.",
@@ -86,8 +86,18 @@
           }
         },
         {
+          "zin": "We live near a ___ park.",
+          "opties": ["nice old", "old nice"],
+          "antwoord": "nice old",
+          "vertaling": "Wij wonen bij een mooi oud park.",
+          "waarom": "Eerst wat je ervan vindt: *nice*. Dan hoe oud het is: *old*.",
+          "fout": {
+            "old nice": "*nice* zegt wat je ervan vindt. *old* zegt hoe oud het is. Wat komt eerst?"
+          }
+        },
+        {
           "zin": "He drives an ___ car.",
-          "opties": ["Italian old", "old Italian"],
+          "opties": ["old Italian", "Italian old"],
           "antwoord": "old Italian",
           "vertaling": "Hij rijdt in een oude Italiaanse auto.",
           "waarom": "Eerst hoe oud het is: *old*. Dan waar het vandaan komt: *Italian*.",
@@ -96,13 +106,33 @@
           }
         },
         {
-          "zin": "We sat at a ___ table.",
-          "opties": ["wooden long", "long wooden"],
-          "antwoord": "long wooden",
-          "vertaling": "Wij zaten aan een lange houten tafel.",
-          "waarom": "Eerst hoe groot het is: *long*. Dan waar het van gemaakt is: *wooden*.",
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I want those yellow funny socks.", "I want those funny yellow socks."],
+          "antwoord": "I want those funny yellow socks.",
+          "vertaling": "Ik wil die grappige gele sokken.",
+          "waarom": "Eerst wat je ervan vindt: *funny*. Dan welke kleur het heeft: *yellow*.",
           "fout": {
-            "wooden long": "*long* zegt hoe groot het is. *wooden* zegt waar het van gemaakt is. Wat komt eerst?"
+            "I want those yellow funny socks.": "*funny* zegt wat je ervan vindt. *yellow* zegt welke kleur het heeft. Wat komt eerst?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He told a great little story.", "He told a little great story."],
+          "antwoord": "He told a great little story.",
+          "vertaling": "Hij vertelde een geweldig klein verhaal.",
+          "waarom": "Eerst wat je ervan vindt: *great*. Dan hoe groot het is: *little*.",
+          "fout": {
+            "He told a little great story.": "*great* zegt wat je ervan vindt. *little* zegt hoe groot het is. Wat komt eerst?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Look at those old brown horses!", "Look at those brown old horses!"],
+          "antwoord": "Look at those old brown horses!",
+          "vertaling": "Kijk die oude bruine paarden eens!",
+          "waarom": "Eerst hoe oud het is: *old*. Dan welke kleur het heeft: *brown*.",
+          "fout": {
+            "Look at those brown old horses!": "*old* zegt hoe oud het is. *brown* zegt welke kleur het heeft. Wat komt eerst?"
           }
         },
         {
@@ -116,8 +146,28 @@
           }
         },
         {
+          "zin": "She has ___ hair.",
+          "opties": ["long black", "black long"],
+          "antwoord": "long black",
+          "vertaling": "Zij heeft lang zwart haar.",
+          "waarom": "Eerst hoe groot het is: *long*. Dan welke kleur het heeft: *black*.",
+          "fout": {
+            "black long": "*long* zegt hoe groot het is. *black* zegt welke kleur het heeft. Wat komt eerst?"
+          }
+        },
+        {
+          "zin": "We sat at a ___ table.",
+          "opties": ["wooden long", "long wooden"],
+          "antwoord": "long wooden",
+          "vertaling": "Wij zaten aan een lange houten tafel.",
+          "waarom": "Eerst hoe groot het is: *long*. Dan waar het van gemaakt is: *wooden*.",
+          "fout": {
+            "wooden long": "*long* zegt hoe groot het is. *wooden* zegt waar het van gemaakt is. Wat komt eerst?"
+          }
+        },
+        {
           "zin": "My aunt has ___ hair.",
-          "opties": ["short brown", "brown short"],
+          "opties": ["brown short", "short brown"],
           "antwoord": "short brown",
           "vertaling": "Mijn tante heeft kort bruin haar.",
           "waarom": "Eerst hoe groot het is: *short*. Dan welke kleur het heeft: *brown*.",
@@ -127,13 +177,43 @@
         },
         {
           "zin": "He wore a ___ jumper.",
-          "opties": ["green horrible", "horrible green"],
+          "opties": ["horrible green", "green horrible"],
           "antwoord": "horrible green",
           "vertaling": "Hij droeg een vreselijke groene trui.",
           "waarom": "Eerst wat je ervan vindt: *horrible*. Dan welke kleur het heeft: *green*.",
           "fout": {
             "green horrible": "*horrible* zegt wat je ervan vindt. *green* zegt welke kleur het heeft. Wat komt eerst?"
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "It is ___ old grey cat.",
+          "foutWoord": "a",
+          "antwoord": "an",
+          "vertaling": "Het is een oude grijze kat.",
+          "waarom": "*old* begint met een klinker. Dan is het *an*.",
+          "tip": "De volgorde klopt hier wel. Kijk naar de vorm van de woorden."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She has a ___ new dress.",
+          "foutWoord": "beautifully",
+          "antwoord": "beautiful",
+          "vertaling": "Zij heeft een prachtige nieuwe jurk.",
+          "waarom": "Het woord hoort bij een ding: *dress*. Dan komt er geen *ly* achter: *beautiful*.",
+          "tip": "De volgorde klopt hier wel. Kijk naar de vorm van de woorden."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This is ___ lovely little town.",
+          "foutWoord": "an",
+          "antwoord": "a",
+          "vertaling": "Dit is een prachtig klein stadje.",
+          "waarom": "*lovely* begint niet met een klinker. Dan is het *a*.",
+          "tip": "De volgorde klopt hier wel. Kijk naar de vorm van de woorden."
         },
         {
           "zin": "I am reading a ___ book.",
@@ -146,6 +226,16 @@
           }
         },
         {
+          "zin": "They bought a ___ car.",
+          "opties": ["French new", "new French"],
+          "antwoord": "new French",
+          "vertaling": "Zij kochten een nieuwe Franse auto.",
+          "waarom": "Eerst hoe oud het is: *new*. Dan waar het vandaan komt: *French*.",
+          "fout": {
+            "French new": "*new* zegt hoe oud het is. *French* zegt waar het vandaan komt. Wat komt eerst?"
+          }
+        },
+        {
           "zin": "Who is that ___ man?",
           "opties": ["young strange", "strange young"],
           "antwoord": "strange young",
@@ -153,6 +243,16 @@
           "waarom": "Eerst wat je ervan vindt: *strange*. Dan hoe oud het is: *young*.",
           "fout": {
             "young strange": "*strange* zegt wat je ervan vindt. *young* zegt hoe oud het is. Wat komt eerst?"
+          }
+        },
+        {
+          "zin": "There is a ___ spider on your arm!",
+          "opties": ["small red", "red small"],
+          "antwoord": "small red",
+          "vertaling": "Er zit een kleine rode spin op je arm!",
+          "waarom": "Eerst hoe groot het is: *small*. Dan welke kleur het heeft: *red*.",
+          "fout": {
+            "red small": "*small* zegt hoe groot het is. *red* zegt welke kleur het heeft. Wat komt eerst?"
           }
         }
       ]
@@ -173,6 +273,12 @@
           "waarom": "Eerst hoe groot het is: *big*. Dan welke kleur het heeft: *brown*."
         },
         {
+          "vertaling": "Ik vond een kleine oude doos.",
+          "woorden": ["old", "box", "a", "small", "I", "found"],
+          "antwoord": "I found a small old box.",
+          "waarom": "Eerst hoe groot het is: *small*. Dan hoe oud het is: *old*."
+        },
+        {
           "vertaling": "Zij droeg een lange rode jurk.",
           "woorden": ["wore", "dress", "she", "red", "a", "long"],
           "antwoord": "She wore a long red dress.",
@@ -185,10 +291,46 @@
           "waarom": "Eerst wat je ervan vindt: *beautiful*. Dan hoe oud het is: *old*."
         },
         {
+          "vertaling": "Zij draagt een mooi wit jasje.",
+          "woorden": ["is", "wearing", "nice", "white", "a", "jacket", "she"],
+          "antwoord": "She is wearing a nice white jacket.",
+          "waarom": "Eerst wat je ervan vindt: *nice*. Dan welke kleur het heeft: *white*."
+        },
+        {
+          "opdracht": "Maak een zin. Denk aan de vaste volgorde. Eén woord blijft over.",
+          "vertaling": "Hij heeft een lange jonge zoon.",
+          "woorden": ["son", "has", "tall", "he", "and", "a", "young"],
+          "over": "and",
+          "antwoord": "He has a tall young son.",
+          "waarom": "Eerst hoe groot het is: *tall*. Dan hoe oud het is: *young*."
+        },
+        {
+          "opdracht": "Maak een zin. Denk aan de vaste volgorde. Eén woord blijft over.",
+          "vertaling": "Ik vind jouw nieuwe roze sportschoenen mooi.",
+          "woorden": ["pink", "new", "and", "trainers", "your", "like", "I"],
+          "over": "and",
+          "antwoord": "I like your new pink trainers.",
+          "waarom": "Eerst hoe oud het is: *new*. Dan welke kleur het heeft: *pink*."
+        },
+        {
+          "opdracht": "Maak een zin. Denk aan de vaste volgorde. Eén woord blijft over.",
+          "vertaling": "Zij woont in een prachtig wit huis.",
+          "woorden": ["house", "she", "lives", "white", "beautiful", "an", "in", "a"],
+          "over": "an",
+          "antwoord": "She lives in a beautiful white house.",
+          "waarom": "Eerst wat je ervan vindt: *beautiful*. Dan welke kleur het heeft: *white*."
+        },
+        {
           "vertaling": "Ik ben mijn nieuwe blauwe paraplu kwijt.",
           "woorden": ["my", "I", "blue", "lost", "umbrella", "new"],
           "antwoord": "I lost my new blue umbrella.",
           "waarom": "Eerst hoe oud het is: *new*. Dan welke kleur het heeft: *blue*."
+        },
+        {
+          "vertaling": "Zij hebben twee grote grijze katten.",
+          "woorden": ["cats", "big", "have", "they", "grey", "two"],
+          "antwoord": "They have two big grey cats.",
+          "waarom": "Eerst hoe groot het is: *big*. Dan welke kleur het heeft: *grey*."
         },
         {
           "vertaling": "Zij vonden een klein zwart katje.",
@@ -197,10 +339,40 @@
           "waarom": "Eerst hoe groot het is: *small*. Dan welke kleur het heeft: *black*."
         },
         {
+          "vertaling": "Wij zaten op een lange houten bank.",
+          "woorden": ["sat", "a", "wooden", "on", "bench", "we", "long"],
+          "antwoord": "We sat on a long wooden bench.",
+          "waarom": "Eerst hoe groot het is: *long*. Dan waar het van gemaakt is: *wooden*."
+        },
+        {
           "vertaling": "Vind je mijn mooie nieuwe schoenen leuk?",
           "woorden": ["nice", "do", "like", "my", "shoes", "you", "new"],
           "antwoord": "Do you like my nice new shoes?",
           "waarom": "Eerst wat je ervan vindt: *nice*. Dan hoe oud het is: *new*."
+        },
+        {
+          "opdracht": "Zet de woorden tussen haakjes in de zin. Let op de volgorde.",
+          "van": "I need a bag. (black + big)",
+          "vertaling": "Ik heb een grote zwarte tas nodig.",
+          "woorden": ["bag", "I", "a", "black", "need", "big"],
+          "antwoord": "I need a big black bag.",
+          "waarom": "Eerst hoe groot het is: *big*. Dan welke kleur het heeft: *black*."
+        },
+        {
+          "opdracht": "Zet de woorden tussen haakjes in de zin. Let op de volgorde.",
+          "van": "We have a dog. (brown + old)",
+          "vertaling": "Wij hebben een oude bruine hond.",
+          "woorden": ["have", "old", "an", "we", "brown", "dog"],
+          "antwoord": "We have an old brown dog.",
+          "waarom": "Eerst hoe oud het is: *old*. Dan welke kleur het heeft: *brown*."
+        },
+        {
+          "opdracht": "Zet de woorden tussen haakjes in de zin. Let op de volgorde.",
+          "van": "She sings a song. (English + beautiful)",
+          "vertaling": "Zij zingt een prachtig Engels lied.",
+          "woorden": ["English", "she", "song", "beautiful", "a", "sings"],
+          "antwoord": "She sings a beautiful English song.",
+          "waarom": "Eerst wat je ervan vindt: *beautiful*. Dan waar het vandaan komt: *English*."
         },
         {
           "vertaling": "Hij heeft zijn oude Japanse auto verkocht.",
@@ -209,10 +381,22 @@
           "waarom": "Eerst hoe oud het is: *old*. Dan waar het vandaan komt: *Japanese*."
         },
         {
+          "vertaling": "Hij gaf mij een prachtige rode roos.",
+          "woorden": ["lovely", "a", "me", "gave", "rose", "red", "he"],
+          "antwoord": "He gave me a lovely red rose.",
+          "waarom": "Eerst wat je ervan vindt: *lovely*. Dan welke kleur het heeft: *red*."
+        },
+        {
           "vertaling": "Wij zagen een prachtig klein wit huis.",
           "woorden": ["saw", "house", "a", "white", "lovely", "little", "we"],
           "antwoord": "We saw a lovely little white house.",
           "waarom": "Eerst wat je ervan vindt: *lovely*. Dan hoe groot het is: *little*. Dan welke kleur het heeft: *white*."
+        },
+        {
+          "vertaling": "Het was een vreemd klein dier.",
+          "woorden": ["little", "it", "animal", "strange", "a", "was"],
+          "antwoord": "It was a strange little animal.",
+          "waarom": "Eerst wat je ervan vindt: *strange*. Dan hoe groot het is: *little*."
         }
       ]
     },
@@ -278,6 +462,23 @@
           }
         },
         {
+          "woord": "wooden + big",
+          "zin": "He sleeps in a ___ bed.",
+          "antwoord": "big wooden",
+          "ookGoed": {
+            "big, wooden": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Hij slaapt in een groot houten bed.",
+          "waarom": "Eerst hoe groot het is: *big*. Dan waar het van gemaakt is: *wooden*.",
+          "fout": {
+            "wooden big": "Wissel om: *wooden* zegt waar het van gemaakt is. *big* zegt hoe groot het is. Wat komt eerst?",
+            "big and wooden": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "wooden and big": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "big": "Gebruik alle woorden die erbij staan.",
+            "wooden": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
           "woord": "black + long",
           "zin": "He found a ___ hair in his soup!",
           "antwoord": "long black",
@@ -295,6 +496,60 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "small lovely",
+          "zin": "We stayed in a ___ hotel.",
+          "antwoord": "lovely small",
+          "ookGoed": {
+            "lovely, small": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Wij sliepen in een heerlijk klein hotel.",
+          "waarom": "Eerst wat je ervan vindt: *lovely*. Dan hoe groot het is: *small*.",
+          "fout": {
+            "small lovely": "Wissel om: *small* zegt hoe groot het is. *lovely* zegt wat je ervan vindt. Wat komt eerst?",
+            "lovely and small": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "small and lovely": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "lovely": "Gebruik alle woorden die erbij staan.",
+            "small": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "Japanese new",
+          "zin": "He has a ___ watch.",
+          "antwoord": "new Japanese",
+          "ookGoed": {
+            "new, japanese": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Hij heeft een nieuw Japans horloge.",
+          "waarom": "Eerst hoe oud het is: *new*. Dan waar het vandaan komt: *Japanese*.",
+          "fout": {
+            "japanese new": "Wissel om: *Japanese* zegt waar het vandaan komt. *new* zegt hoe oud het is. Wat komt eerst?",
+            "new and japanese": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "japanese and new": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "new": "Gebruik alle woorden die erbij staan.",
+            "japanese": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "green long",
+          "zin": "There was a ___ snake in the garden!",
+          "antwoord": "long green",
+          "ookGoed": {
+            "long, green": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Er zat een lange groene slang in de tuin!",
+          "waarom": "Eerst hoe groot het is: *long*. Dan welke kleur het heeft: *green*.",
+          "fout": {
+            "green long": "Wissel om: *green* zegt welke kleur het heeft. *long* zegt hoe groot het is. Wat komt eerst?",
+            "long and green": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "green and long": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "long": "Gebruik alle woorden die erbij staan.",
+            "green": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
           "woord": "old + terrible",
           "zin": "We went there on a ___ bus.",
           "antwoord": "terrible old",
@@ -309,6 +564,23 @@
             "old and terrible": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
             "terrible": "Gebruik alle woorden die erbij staan.",
             "old": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "little + funny",
+          "zin": "Look at that ___ dog!",
+          "antwoord": "funny little",
+          "ookGoed": {
+            "funny, little": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Kijk dat grappige kleine hondje eens!",
+          "waarom": "Eerst wat je ervan vindt: *funny*. Dan hoe groot het is: *little*.",
+          "fout": {
+            "little funny": "Wissel om: *little* zegt hoe groot het is. *funny* zegt wat je ervan vindt. Wat komt eerst?",
+            "funny and little": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "little and funny": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "funny": "Gebruik alle woorden die erbij staan.",
+            "little": "Gebruik alle woorden die erbij staan."
           }
         },
         {
@@ -363,6 +635,47 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zet de woorden tussen haakjes in de zin. Let op de volgorde. Typ de hele zin.",
+          "van": "He has a bike. (red + new)",
+          "vertaling": "Hij heeft een nieuwe rode fiets.",
+          "antwoord": "He has a new red bike.",
+          "waarom": "Eerst hoe oud het is: *new*. Dan welke kleur het heeft: *red*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet de woorden tussen haakjes in de zin. Let op de volgorde. Typ de hele zin.",
+          "van": "They live in a house. (old + lovely)",
+          "vertaling": "Zij wonen in een prachtig oud huis.",
+          "antwoord": "They live in a lovely old house.",
+          "waarom": "Eerst wat je ervan vindt: *lovely*. Dan hoe oud het is: *old*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet de woorden tussen haakjes in de zin. Let op de volgorde. Typ de hele zin.",
+          "van": "I see a bird. (blue + small)",
+          "vertaling": "Ik zie een kleine blauwe vogel.",
+          "antwoord": "I see a small blue bird.",
+          "waarom": "Eerst hoe groot het is: *small*. Dan welke kleur het heeft: *blue*."
+        },
+        {
+          "woord": "yellow + nice",
+          "zin": "I bought some ___ flowers.",
+          "antwoord": "nice yellow",
+          "ookGoed": {
+            "nice, yellow": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Ik heb een paar mooie gele bloemen gekocht.",
+          "waarom": "Eerst wat je ervan vindt: *nice*. Dan welke kleur het heeft: *yellow*.",
+          "fout": {
+            "yellow nice": "Wissel om: *yellow* zegt welke kleur het heeft. *nice* zegt wat je ervan vindt. Wat komt eerst?",
+            "nice and yellow": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "yellow and nice": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "nice": "Gebruik alle woorden die erbij staan.",
+            "yellow": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
           "woord": "green + new",
           "zin": "Our house has a ___ door.",
           "antwoord": "new green",
@@ -395,21 +708,38 @@
             "strange": "Gebruik alle woorden die erbij staan.",
             "little": "Gebruik alle woorden die erbij staan."
           }
+        },
+        {
+          "woord": "blue + old",
+          "zin": "She drinks from an ___ cup.",
+          "antwoord": "old blue",
+          "ookGoed": {
+            "old, blue": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Zij drinkt uit een oude blauwe kop.",
+          "waarom": "Eerst hoe oud het is: *old*. Dan welke kleur het heeft: *blue*.",
+          "fout": {
+            "blue old": "Wissel om: *blue* zegt welke kleur het heeft. *old* zegt hoe oud het is. Wat komt eerst?",
+            "old and blue": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "blue and old": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "old": "Gebruik alle woorden die erbij staan.",
+            "blue": "Gebruik alle woorden die erbij staan."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Typ de woorden die erbij staan in de goede volgorde. Soms zijn het er drie.",
-      "verhaal": "Grandpa's car",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Typ alleen de woorden die erbij staan. Kijk in de uitleg wat eerst komt."
       },
       "vragen": [
         {
+          "tekst": "Grandpa's car",
           "woord": "red + old + beautiful",
           "zin": "My grandpa has a ___ car.",
           "antwoord": "beautiful old red",
@@ -552,6 +882,218 @@
             "horrible": "Gebruik alle woorden die erbij staan.",
             "little": "Gebruik alle woorden die erbij staan.",
             "black": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "tekst": "The old shop",
+          "woord": "old + strange",
+          "zin": "In our street there is a ___ shop.",
+          "antwoord": "strange old",
+          "ookGoed": {
+            "strange, old": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "In onze straat is een vreemde oude winkel.",
+          "waarom": "Eerst wat je ervan vindt: *strange*. Dan hoe oud het is: *old*.",
+          "fout": {
+            "old strange": "Wissel om: *old* zegt hoe oud het is. *strange* zegt wat je ervan vindt. Wat komt eerst?",
+            "strange and old": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "old and strange": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "strange": "Gebruik alle woorden die erbij staan.",
+            "old": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "green + small",
+          "zin": "You go in through a ___ door.",
+          "antwoord": "small green",
+          "ookGoed": {
+            "small, green": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Je gaat naar binnen door een kleine groene deur.",
+          "waarom": "Eerst hoe groot het is: *small*. Dan welke kleur het heeft: *green*.",
+          "fout": {
+            "green small": "Wissel om: *green* zegt welke kleur het heeft. *small* zegt hoe groot het is. Wat komt eerst?",
+            "small and green": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "green and small": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "small": "Gebruik alle woorden die erbij staan.",
+            "green": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "young + tall",
+          "zin": "A ___ woman says hello.",
+          "antwoord": "tall young",
+          "ookGoed": {
+            "tall, young": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Een lange jonge vrouw zegt hallo.",
+          "waarom": "Eerst hoe groot het is: *tall*. Dan hoe oud het is: *young*.",
+          "fout": {
+            "young tall": "Wissel om: *young* zegt hoe oud het is. *tall* zegt hoe groot het is. Wat komt eerst?",
+            "tall and young": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "young and tall": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "tall": "Gebruik alle woorden die erbij staan.",
+            "young": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "wooden + big",
+          "zin": "There are ___ toys everywhere.",
+          "antwoord": "big wooden",
+          "ookGoed": {
+            "big, wooden": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Overal staat groot houten speelgoed.",
+          "waarom": "Eerst hoe groot het is: *big*. Dan waar het van gemaakt is: *wooden*.",
+          "fout": {
+            "wooden big": "Wissel om: *wooden* zegt waar het van gemaakt is. *big* zegt hoe groot het is. Wat komt eerst?",
+            "big and wooden": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "wooden and big": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "big": "Gebruik alle woorden die erbij staan.",
+            "wooden": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "Italian + old + beautiful",
+          "zin": "I buy a ___ clock.",
+          "antwoord": "beautiful old Italian",
+          "ookGoed": {
+            "beautiful, old, italian": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Ik koop een prachtige oude Italiaanse klok.",
+          "waarom": "Eerst wat je ervan vindt: *beautiful*. Dan hoe oud het is: *old*. Dan waar het vandaan komt: *Italian*.",
+          "fout": {
+            "beautiful italian old": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "old beautiful italian": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "old italian beautiful": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "italian beautiful old": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "italian old beautiful": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "beautiful": "Gebruik alle woorden die erbij staan.",
+            "old": "Gebruik alle woorden die erbij staan.",
+            "italian": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "white + little",
+          "zin": "At home a ___ mouse jumps out of it!",
+          "antwoord": "little white",
+          "ookGoed": {
+            "little, white": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Thuis springt er een klein wit muisje uit!",
+          "waarom": "Eerst hoe groot het is: *little*. Dan welke kleur het heeft: *white*.",
+          "fout": {
+            "white little": "Wissel om: *white* zegt welke kleur het heeft. *little* zegt hoe groot het is. Wat komt eerst?",
+            "little and white": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "white and little": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "little": "Gebruik alle woorden die erbij staan.",
+            "white": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "tekst": "Where is Bella?",
+          "woord": "grey + big",
+          "zin": "Help! We can't find our cat Bella. She is a ___ cat.",
+          "antwoord": "big grey",
+          "ookGoed": {
+            "big, grey": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Help! Wij kunnen onze kat Bella niet vinden. Zij is een grote grijze kat.",
+          "waarom": "Eerst hoe groot het is: *big*. Dan welke kleur het heeft: *grey*.",
+          "fout": {
+            "grey big": "Wissel om: *grey* zegt welke kleur het heeft. *big* zegt hoe groot het is. Wat komt eerst?",
+            "big and grey": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "grey and big": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "big": "Gebruik alle woorden die erbij staan.",
+            "grey": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "long + funny",
+          "zin": "She has a ___ tail.",
+          "antwoord": "funny long",
+          "ookGoed": {
+            "funny, long": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Zij heeft een grappige lange staart.",
+          "waarom": "Eerst wat je ervan vindt: *funny*. Dan hoe groot het is: *long*.",
+          "fout": {
+            "long funny": "Wissel om: *long* zegt hoe groot het is. *funny* zegt wat je ervan vindt. Wat komt eerst?",
+            "funny and long": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "long and funny": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "funny": "Gebruik alle woorden die erbij staan.",
+            "long": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "pink + new",
+          "zin": "She is wearing a ___ scarf.",
+          "antwoord": "new pink",
+          "ookGoed": {
+            "new, pink": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Zij draagt een nieuw roze sjaaltje.",
+          "waarom": "Eerst hoe oud het is: *new*. Dan welke kleur het heeft: *pink*.",
+          "fout": {
+            "pink new": "Wissel om: *pink* zegt welke kleur het heeft. *new* zegt hoe oud het is. Wat komt eerst?",
+            "new and pink": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "pink and new": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "new": "Gebruik alle woorden die erbij staan.",
+            "pink": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "blue + old",
+          "zin": "She loves her ___ blanket.",
+          "antwoord": "old blue",
+          "ookGoed": {
+            "old, blue": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Zij is dol op haar oude blauwe deken.",
+          "waarom": "Eerst hoe oud het is: *old*. Dan welke kleur het heeft: *blue*.",
+          "fout": {
+            "blue old": "Wissel om: *blue* zegt welke kleur het heeft. *old* zegt hoe oud het is. Wat komt eerst?",
+            "old and blue": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "blue and old": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "old": "Gebruik alle woorden die erbij staan.",
+            "blue": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "old + big",
+          "zin": "Maybe she is sitting in a ___ tree.",
+          "antwoord": "big old",
+          "ookGoed": {
+            "big, old": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Misschien zit zij in een grote oude boom.",
+          "waarom": "Eerst hoe groot het is: *big*. Dan hoe oud het is: *old*.",
+          "fout": {
+            "old big": "Wissel om: *old* zegt hoe oud het is. *big* zegt hoe groot het is. Wat komt eerst?",
+            "big and old": "Bijna goed. Tussen deze woorden staat geen *and*.",
+            "old and big": "Tussen deze woorden staat geen *and*. Kijk ook naar de volgorde.",
+            "big": "Gebruik alle woorden die erbij staan.",
+            "old": "Gebruik alle woorden die erbij staan."
+          }
+        },
+        {
+          "woord": "white + big + lovely",
+          "zin": "Did you find her? Then we have a ___ cake for you!",
+          "antwoord": "lovely big white",
+          "ookGoed": {
+            "lovely, big, white": "Dat is goed. Meestal staat er geen komma tussen."
+          },
+          "vertaling": "Heb jij haar gevonden? Dan hebben wij een heerlijke grote witte taart voor jou!",
+          "waarom": "Eerst wat je ervan vindt: *lovely*. Dan hoe groot het is: *big*. Dan welke kleur het heeft: *white*.",
+          "fout": {
+            "lovely white big": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "big lovely white": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "big white lovely": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "white lovely big": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "white big lovely": "De woorden kloppen. De volgorde nog niet. Eerst wat je ervan vindt. Kijk in de uitleg wat daarna komt.",
+            "lovely": "Gebruik alle woorden die erbij staan.",
+            "big": "Gebruik alle woorden die erbij staan.",
+            "white": "Gebruik alle woorden die erbij staan."
           }
         }
       ]

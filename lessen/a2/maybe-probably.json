@@ -2,7 +2,7 @@
   "id": "maybe-probably",
   "niveau": "a2",
   "titel": "Adverbs of probability",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen hoe zeker je iets weet.",
   "uitleg": [
     {
@@ -59,7 +59,7 @@
       "vragen": [
         {
           "zin": "___ Tom is ill.",
-          "opties": ["maybe", "may be", "probably"],
+          "opties": ["may be", "probably", "maybe"],
           "antwoord": "maybe",
           "vertaling": "Misschien is Tom ziek.",
           "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
@@ -70,7 +70,7 @@
         },
         {
           "zin": "Maybe ___ at home.",
-          "opties": ["he is", "is he", "he"],
+          "opties": ["is he", "he is", "he"],
           "antwoord": "he is",
           "vertaling": "Misschien is hij thuis.",
           "waarom": "Na *maybe* komt eerst wie, en dan het werkwoord: *he is*.",
@@ -81,7 +81,7 @@
         },
         {
           "zin": "She is ___ at work.",
-          "opties": ["maybe", "never", "probably"],
+          "opties": ["maybe", "probably", "never"],
           "antwoord": "probably",
           "vertaling": "Zij is waarschijnlijk op haar werk.",
           "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *is*.",
@@ -91,8 +91,19 @@
           }
         },
         {
+          "zin": "___ it is a mistake.",
+          "opties": ["may be", "probably", "maybe"],
+          "antwoord": "maybe",
+          "vertaling": "Misschien is het een vergissing.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien."
+          }
+        },
+        {
           "zin": "___ we can help you.",
-          "opties": ["probably", "perhaps", "always"],
+          "opties": ["perhaps", "probably", "always"],
           "antwoord": "perhaps",
           "vertaling": "Misschien kunnen wij je helpen.",
           "waarom": "Misschien: dat is *perhaps*. Het is één woord en het staat vooraan.",
@@ -102,8 +113,41 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Perhaps is she ill.", "Perhaps she ill.", "Perhaps she is ill."],
+          "antwoord": "Perhaps she is ill.",
+          "vertaling": "Misschien is zij ziek.",
+          "waarom": "*Perhaps* staat vooraan. Daarna komt eerst wie, en dan het werkwoord.",
+          "fout": {
+            "Perhaps is she ill.": "Zo doe je het in het Nederlands. Wat komt er in het Engels eerst: wie of het werkwoord?",
+            "Perhaps she ill.": "Er mist nog een werkwoord in deze zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He probably works here.", "He works probably here.", "He probably work here."],
+          "antwoord": "He probably works here.",
+          "vertaling": "Hij werkt hier waarschijnlijk.",
+          "waarom": "*probably* staat voor een gewoon werkwoord: *probably works*.",
+          "fout": {
+            "He works probably here.": "Zo doe je het in het Nederlands. Waar staat *probably* in het Engels?",
+            "He probably work here.": "Bijna goed. Het gaat over *he*. Wat hoort er dan achter het werkwoord?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["May be we can go by train.", "Maybe we can go by train.", "Probably we can go by train."],
+          "antwoord": "Maybe we can go by train.",
+          "vertaling": "Misschien kunnen we met de trein gaan.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "May be we can go by train.": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "Probably we can go by train.": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien."
+          }
+        },
+        {
           "zin": "They ___ here.",
-          "opties": ["live probably", "probably lives", "probably live"],
+          "opties": ["probably live", "live probably", "probably lives"],
           "antwoord": "probably live",
           "vertaling": "Zij wonen hier waarschijnlijk.",
           "waarom": "*probably* staat voor het werkwoord: *probably live*.",
@@ -113,8 +157,19 @@
           }
         },
         {
+          "zin": "This is ___ your coat.",
+          "opties": ["probably", "maybe", "perhaps"],
+          "antwoord": "probably",
+          "vertaling": "Dit is waarschijnlijk jouw jas.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *is*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
           "zin": "Maybe ___ win.",
-          "opties": ["will they", "they will", "they won't"],
+          "opties": ["they will", "will they", "they won't"],
           "antwoord": "they will",
           "vertaling": "Misschien winnen zij.",
           "waarom": "Na *maybe* komt eerst wie, en dan het werkwoord: *they will win*.",
@@ -146,8 +201,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Perhaps he ___ busy.",
+          "foutWoord": "be",
+          "antwoord": "is",
+          "vertaling": "Misschien heeft hij het druk.",
+          "waarom": "Na *Perhaps* komt een gewone zin. Bij *he* hoort dan *is*.",
+          "tip": "Hoe zeker is het in het Nederlands? En past het werkwoord bij wie het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She ___ won't come.",
+          "foutWoord": "maybe",
+          "antwoord": "probably",
+          "vertaling": "Zij komt waarschijnlijk niet.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat voor *won't*.",
+          "tip": "Hoe zeker is het in het Nederlands? En past het werkwoord bij wie het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ they are at home.",
+          "foutWoord": "probably",
+          "antwoord": "maybe",
+          "vertaling": "Misschien zijn zij thuis.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "tip": "Hoe zeker is het in het Nederlands? En past het werkwoord bij wie het is?"
+        },
+        {
+          "zin": "She ___ in the kitchen.",
+          "opties": ["maybe", "may be", "probably"],
+          "antwoord": "may be",
+          "vertaling": "Misschien is zij in de keuken.",
+          "waarom": "Er was nog geen werkwoord in de zin. Dan gebruik je twee woorden: *may* en *be*.",
+          "fout": {
+            "maybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien."
+          }
+        },
+        {
           "zin": "The train will ___ be late.",
-          "opties": ["probably", "maybe", "perhaps"],
+          "opties": ["maybe", "probably", "perhaps"],
           "antwoord": "probably",
           "vertaling": "De trein komt waarschijnlijk te laat.",
           "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *will*.",
@@ -165,6 +261,17 @@
           "fout": {
             "knows Lisa": "Zo draai je het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
             "does Lisa know": "Zo stel je een vraag. Na *perhaps* komt een gewone zin."
+          }
+        },
+        {
+          "zin": "Maybe ___ go now.",
+          "opties": ["should we", "we shouldn't", "we should"],
+          "antwoord": "we should",
+          "vertaling": "Misschien moeten we nu gaan.",
+          "waarom": "*Maybe* staat vooraan. Daarna komt eerst wie, en dan het werkwoord.",
+          "fout": {
+            "should we": "Zo doe je het in het Nederlands. Wat komt er in het Engels eerst: wie of het werkwoord?",
+            "we shouldn't": "Dat betekent dat we beter niet kunnen gaan. Past dat bij de Nederlandse zin?"
           }
         }
       ]
@@ -185,6 +292,12 @@
           "waarom": "Eerst *maybe*. Dan wie of wat: *they*. Dan pas het werkwoord: *are*."
         },
         {
+          "vertaling": "Misschien heeft hij hulp nodig.",
+          "woorden": ["needs", "some", "help", "he", "maybe"],
+          "antwoord": "Maybe he needs some help.",
+          "waarom": "Eerst *maybe*. Dan wie of wat: *he*. Dan pas het werkwoord: *needs*."
+        },
+        {
           "vertaling": "Hij gaat waarschijnlijk winnen.",
           "woorden": ["win", "he", "probably", "will"],
           "antwoord": "He will probably win.",
@@ -198,11 +311,49 @@
           "waarom": "Eerst *perhaps*. Dan wie of wat: *she*. Dan pas het werkwoord: *has*."
         },
         {
+          "vertaling": "Zij zitten waarschijnlijk in de trein.",
+          "woorden": ["on", "they", "are", "probably", "train", "the"],
+          "antwoord": "They are probably on the train.",
+          "ookGoed": ["Probably they are on the train.", "They probably are on the train."],
+          "waarom": "Eerst wie of wat: *they*. Dan *are*, met *probably* erachter."
+        },
+        {
+          "opdracht": "Staat er *maybe* of *perhaps*? Begin dan met dat woord. Eén woord blijft over.",
+          "vertaling": "Misschien is dit de verkeerde straat.",
+          "woorden": ["is", "be", "wrong", "the", "perhaps", "street", "this"],
+          "over": "be",
+          "antwoord": "Perhaps this is the wrong street.",
+          "waarom": "Eerst *perhaps*. Dan wie of wat: *this*. Dan pas het werkwoord: *is*."
+        },
+        {
+          "opdracht": "Staat er *maybe* of *perhaps*? Begin dan met dat woord. Eén woord blijft over.",
+          "vertaling": "Zij weet waarschijnlijk het antwoord.",
+          "woorden": ["the", "maybe", "knows", "she", "probably", "answer"],
+          "over": "maybe",
+          "antwoord": "She probably knows the answer.",
+          "ookGoed": ["Probably she knows the answer."],
+          "waarom": "Eerst wie of wat: *she*. *probably* staat voor *knows*."
+        },
+        {
+          "opdracht": "Staat er *maybe* of *perhaps*? Begin dan met dat woord. Eén woord blijft over.",
+          "vertaling": "Misschien is er hier een winkel in de buurt.",
+          "woorden": ["a", "maybe", "near", "here", "are", "is", "shop", "there"],
+          "over": "are",
+          "antwoord": "Maybe there is a shop near here.",
+          "waarom": "Eerst *maybe*. Dan wie of wat: *there*. Dan pas het werkwoord: *is*."
+        },
+        {
           "vertaling": "Wij hebben waarschijnlijk geen tijd.",
           "woorden": ["won't", "probably", "we", "have", "time"],
           "antwoord": "We probably won't have time.",
           "ookGoed": ["Probably we won't have time."],
           "waarom": "Eerst wie of wat: *we*. *probably* staat voor *won't*."
+        },
+        {
+          "vertaling": "Misschien kun je het aan de docent vragen.",
+          "woorden": ["can", "perhaps", "ask", "teacher", "you", "the"],
+          "antwoord": "Perhaps you can ask the teacher.",
+          "waarom": "Eerst *perhaps*. Dan wie of wat: *you*. Dan pas het werkwoord: *can*."
         },
         {
           "vertaling": "Je hebt waarschijnlijk een nieuwe fiets nodig.",
@@ -212,10 +363,42 @@
           "waarom": "Eerst wie of wat: *you*. *probably* staat voor *need*."
         },
         {
+          "vertaling": "Ik heb mijn sleutels waarschijnlijk thuis laten liggen.",
+          "woorden": ["my", "home", "left", "probably", "keys", "at", "I"],
+          "antwoord": "I probably left my keys at home.",
+          "ookGoed": ["Probably I left my keys at home."],
+          "waarom": "Eerst wie of wat: *I*. *probably* staat voor *left*."
+        },
+        {
           "vertaling": "Misschien ligt het onder het bed.",
           "woorden": ["bed", "maybe", "under", "is", "the", "it"],
           "antwoord": "Maybe it is under the bed.",
           "waarom": "Eerst *maybe*. Dan wie of wat: *it*. Dan pas het werkwoord: *is*."
+        },
+        {
+          "opdracht": "Zet *maybe* in de zin.",
+          "van": "They are lost.",
+          "vertaling": "Misschien zijn zij verdwaald.",
+          "woorden": ["lost", "maybe", "are", "they"],
+          "antwoord": "Maybe they are lost.",
+          "waarom": "*maybe* staat vooraan. Daarna komt eerst wie, en dan het werkwoord."
+        },
+        {
+          "opdracht": "Zet *maybe* in de zin.",
+          "van": "Tom has a map.",
+          "vertaling": "Misschien heeft Tom een kaart.",
+          "woorden": ["Tom", "has", "map", "a", "maybe"],
+          "antwoord": "Maybe Tom has a map.",
+          "waarom": "*maybe* staat vooraan. Daarna komt eerst wie, en dan het werkwoord."
+        },
+        {
+          "opdracht": "Zet *probably* in de zin.",
+          "van": "She is late.",
+          "vertaling": "Zij is waarschijnlijk te laat.",
+          "woorden": ["late", "is", "she", "probably"],
+          "antwoord": "She is probably late.",
+          "ookGoed": ["She probably is late.", "Probably she is late."],
+          "waarom": "*probably* staat achter *is*."
         },
         {
           "vertaling": "De winkel is waarschijnlijk dicht.",
@@ -225,10 +408,23 @@
           "waarom": "Eerst wie of wat: *the shop*. Dan *is*, met *probably* erachter."
         },
         {
+          "vertaling": "Het wordt waarschijnlijk koud.",
+          "woorden": ["be", "cold", "probably", "will", "it"],
+          "antwoord": "It will probably be cold.",
+          "ookGoed": ["It probably will be cold.", "Probably it will be cold."],
+          "waarom": "Eerst wie of wat: *it*. Dan *will*, met *probably* erachter."
+        },
+        {
           "vertaling": "Misschien kunnen wij samen gaan.",
           "woorden": ["together", "can", "we", "go", "maybe"],
           "antwoord": "Maybe we can go together.",
           "waarom": "Eerst *maybe*. Dan wie of wat: *we*. Dan pas het werkwoord: *can*."
+        },
+        {
+          "vertaling": "Misschien moeten we hier wachten.",
+          "woorden": ["here", "maybe", "wait", "should", "we"],
+          "antwoord": "Maybe we should wait here.",
+          "waarom": "Eerst *maybe*. Dan wie of wat: *we*. Dan pas het werkwoord: *should*."
         }
       ]
     },
@@ -324,6 +520,29 @@
           }
         },
         {
+          "zin": "___ you need new glasses.",
+          "antwoord": "maybe",
+          "ookGoed": {
+            "perhaps": "*perhaps* is ook goed. Het betekent hetzelfde."
+          },
+          "vertaling": "Misschien heb jij een nieuwe bril nodig.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
           "zin": "The swimming pool ___ closed.",
           "antwoord": "may be",
           "ookGoed": {
@@ -358,10 +577,113 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "may be",
+          "zin": "___ your friend can help us.",
+          "antwoord": "maybe",
+          "ookGoed": {
+            "perhaps": "*perhaps* is ook goed. Het betekent hetzelfde."
+          },
+          "vertaling": "Misschien kan jouw vriend ons helpen.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "maybe",
+          "zin": "This answer ___ wrong.",
+          "antwoord": "may be",
+          "ookGoed": {
+            "might be": "*might be* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could be* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Misschien is dit antwoord fout.",
+          "waarom": "Er was nog geen werkwoord in de zin. Dan gebruik je twee woorden: *may* en *be*.",
+          "fout": {
+            "maybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "perhaps": "*perhaps* is één woord. In deze zin mist nog een werkwoord.",
+            "is": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "are": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "be": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "mabe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mayby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maybee": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mabey": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "meybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mebe": "*maybe* is één woord. In deze zin mist nog een werkwoord."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "maybe",
+          "zin": "I am ___ the oldest person here.",
+          "antwoord": "probably",
+          "vertaling": "Ik ben hier waarschijnlijk de oudste.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *am*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
           "zin": "We ___ won't go out tonight.",
           "antwoord": "probably",
           "vertaling": "Wij gaan vanavond waarschijnlijk niet uit.",
           "waarom": "Waarschijnlijk: dat is *probably*. Het staat voor *won't*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
+          "zin": "The bank is ___ closed on Sunday.",
+          "antwoord": "probably",
+          "vertaling": "De bank is op zondag waarschijnlijk dicht.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *is*.",
           "fout": {
             "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
             "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
@@ -455,6 +777,65 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zet *maybe* in de zin. Typ de hele zin.",
+          "van": "You are right.",
+          "vertaling": "Misschien heb jij gelijk.",
+          "antwoord": "Maybe you are right.",
+          "waarom": "*maybe* staat vooraan. Daarna komt eerst wie, en dan het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet *maybe* in de zin. Typ de hele zin.",
+          "van": "It is too late.",
+          "vertaling": "Misschien is het te laat.",
+          "antwoord": "Maybe it is too late.",
+          "waarom": "*maybe* staat vooraan. Daarna komt eerst wie, en dan het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet *probably* in de zin. Typ de hele zin.",
+          "van": "They know our secret.",
+          "vertaling": "Zij kennen waarschijnlijk ons geheim.",
+          "antwoord": "They probably know our secret.",
+          "ookGoed": ["Probably they know our secret."],
+          "waarom": "*probably* staat voor een gewoon werkwoord."
+        },
+        {
+          "zin": "The children ___ upstairs.",
+          "antwoord": "may be",
+          "ookGoed": {
+            "might be": "*might be* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could be* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Misschien zijn de kinderen boven.",
+          "waarom": "Er was nog geen werkwoord in de zin. Dan gebruik je twee woorden: *may* en *be*.",
+          "fout": {
+            "maybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "perhaps": "*perhaps* is één woord. In deze zin mist nog een werkwoord.",
+            "is": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "are": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "be": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "mabe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mayby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maybee": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mabey": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "meybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mebe": "*maybe* is één woord. In deze zin mist nog een werkwoord."
+          }
+        },
+        {
           "zin": "___ they are on holiday.",
           "antwoord": "maybe",
           "ookGoed": {
@@ -496,15 +877,34 @@
             "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
             "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
           }
+        },
+        {
+          "zin": "He will ___ become a teacher.",
+          "antwoord": "probably",
+          "vertaling": "Hij wordt waarschijnlijk docent.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *will*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Kijk naar de Nederlandse zin. Typ *maybe*, *may be* of *probably*.",
-      "verhaal": "Where is our teacher?",
       "vertalingVooraf": true,
       "fout": {
         "probaly": "Bijna goed. Kijk naar de spelling. Het woord eindigt op *ably*.",
@@ -529,6 +929,7 @@
       },
       "vragen": [
         {
+          "tekst": "Where is our teacher?",
           "zin": "It is nine o'clock. There is no teacher. \"___ she is ill,\" says Adam.",
           "antwoord": "maybe",
           "ookGoed": {
@@ -723,6 +1124,302 @@
             "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
             "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
             "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
+          "tekst": "The wrong suitcase",
+          "zin": "I open my suitcase in the hotel. These are ___ not my clothes!",
+          "antwoord": "probably",
+          "vertaling": "Ik open mijn koffer in het hotel. Dit zijn waarschijnlijk niet mijn kleren!",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *are*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
+          "zin": "\"___ you took the wrong suitcase,\" says my wife.",
+          "antwoord": "maybe",
+          "ookGoed": {
+            "perhaps": "*perhaps* is ook goed. Het betekent hetzelfde."
+          },
+          "vertaling": "\"Misschien heb je de verkeerde koffer gepakt,\" zegt mijn vrouw.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
+          "zin": "I find a very small football shirt. It ___ a child's suitcase.",
+          "antwoord": "may be",
+          "ookGoed": {
+            "might be": "*might be* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could be* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Ik vind een heel klein voetbalshirt. Misschien is het de koffer van een kind.",
+          "waarom": "Er was nog geen werkwoord in de zin. Dan gebruik je twee woorden: *may* en *be*.",
+          "fout": {
+            "maybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "perhaps": "*perhaps* is één woord. In deze zin mist nog een werkwoord.",
+            "is": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "are": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "be": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "mabe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mayby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maybee": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mabey": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "meybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mebe": "*maybe* is één woord. In deze zin mist nog een werkwoord."
+          }
+        },
+        {
+          "zin": "\"The child is ___ very sad now,\" I say.",
+          "antwoord": "probably",
+          "vertaling": "\"Het kind is nu waarschijnlijk heel verdrietig,\" zeg ik.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *is*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
+          "zin": "\"___ there is a name in the bag,\" says my wife.",
+          "antwoord": "maybe",
+          "ookGoed": {
+            "perhaps": "*perhaps* is ook goed. Het betekent hetzelfde."
+          },
+          "vertaling": "\"Misschien zit er een naam in de tas,\" zegt mijn vrouw.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
+          "zin": "Yes, there is a phone number! I call it. \"Is your suitcase blue? It is ___ here!\" says a little voice.",
+          "antwoord": "probably",
+          "vertaling": "Ja, er staat een telefoonnummer in! Ik bel het. \"Is uw koffer blauw? Hij is waarschijnlijk hier!\" zegt een klein stemmetje.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *is*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
+          "tekst": "What shall we give him?",
+          "zin": "Today is Leo's birthday. \"___ he wants a book,\" says Ella.",
+          "antwoord": "maybe",
+          "ookGoed": {
+            "perhaps": "*perhaps* is ook goed. Het betekent hetzelfde."
+          },
+          "vertaling": "Vandaag is Leo jarig. \"Misschien wil hij een boek,\" zegt Ella.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
+          "zin": "\"No, he ___ has a hundred books!\" says Finn.",
+          "antwoord": "probably",
+          "vertaling": "\"Nee, hij heeft waarschijnlijk honderd boeken!\" zegt Finn.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat voor het werkwoord: *has*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
+          "zin": "\"A ball ___ a good idea,\" says Mia.",
+          "antwoord": "may be",
+          "ookGoed": {
+            "might be": "*might be* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could be* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "\"Misschien is een bal een goed idee,\" zegt Mia.",
+          "waarom": "Er was nog geen werkwoord in de zin. Dan gebruik je twee woorden: *may* en *be*.",
+          "fout": {
+            "maybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "perhaps": "*perhaps* is één woord. In deze zin mist nog een werkwoord.",
+            "is": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "are": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "be": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "mabe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mayby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maybee": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mabey": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "meybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mebe": "*maybe* is één woord. In deze zin mist nog een werkwoord."
+          }
+        },
+        {
+          "zin": "\"___ we can ask his mum,\" says Ella.",
+          "antwoord": "maybe",
+          "ookGoed": {
+            "perhaps": "*perhaps* is ook goed. Het betekent hetzelfde."
+          },
+          "vertaling": "\"Misschien kunnen we het aan zijn moeder vragen,\" zegt Ella.",
+          "waarom": "Misschien: dat is *maybe*. Het is één woord en het staat vooraan.",
+          "fout": {
+            "may be": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "might": "Dat zijn twee woorden: *may* en het werkwoord *be*. Er staat hier al een werkwoord."
+          }
+        },
+        {
+          "zin": "His mum laughs. \"He will ___ be happy with a cake,\" she says.",
+          "antwoord": "probably",
+          "vertaling": "Zijn moeder lacht. \"Hij is waarschijnlijk blij met een taart,\" zegt zij.",
+          "waarom": "Waarschijnlijk: dat is *probably*. Het staat achter *will*.",
+          "fout": {
+            "maybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may be": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "perhaps": "*perhaps* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mayby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maybee": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mabey": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "maby": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "meybe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "mebe": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "may": "*maybe* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk.",
+            "might": "*may be* betekent: misschien. In de Nederlandse zin staat: waarschijnlijk."
+          }
+        },
+        {
+          "zin": "\"But his dog ___ faster than Leo. Put the cake on a high table!\"",
+          "antwoord": "may be",
+          "ookGoed": {
+            "might be": "*might be* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could be* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "\"Maar misschien is zijn hond sneller dan Leo. Zet de taart op een hoge tafel!\"",
+          "waarom": "Er was nog geen werkwoord in de zin. Dan gebruik je twee woorden: *may* en *be*.",
+          "fout": {
+            "maybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "probably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "perhaps": "*perhaps* is één woord. In deze zin mist nog een werkwoord.",
+            "is": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "are": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "be": "In de Nederlandse zin staat ook: misschien. Hoe zeg je dat?",
+            "probaly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probally": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probley": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propably": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabely": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probabily": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "probable": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "propebly": "*probably* betekent: waarschijnlijk. In de Nederlandse zin staat: misschien.",
+            "mabe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mayby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maybee": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mabey": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "maby": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "meybe": "*maybe* is één woord. In deze zin mist nog een werkwoord.",
+            "mebe": "*maybe* is één woord. In deze zin mist nog een werkwoord."
           }
         }
       ]

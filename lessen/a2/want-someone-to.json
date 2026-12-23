@@ -2,7 +2,7 @@
   "id": "want-someone-to",
   "niveau": "a2",
   "titel": "Infinitive: want someone to",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen wat jij wilt dat een ander doet.",
   "uitleg": [
     {
@@ -53,7 +53,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat moet een ander doen? Maak de zin af.",
       "vragen": [
         {
@@ -69,7 +69,7 @@
         },
         {
           "zin": "Mum wants ___ to clean his room.",
-          "opties": ["him", "he", "his"],
+          "opties": ["he", "his", "him"],
           "antwoord": "him",
           "vertaling": "Mama wil dat hij zijn kamer opruimt.",
           "waarom": "Na *wants* gebruik je *him*.",
@@ -80,18 +80,29 @@
         },
         {
           "zin": "She asked us ___ down.",
-          "opties": ["sit", "sitting", "to sit"],
+          "opties": ["sit", "to sit", "sitting"],
           "antwoord": "to sit",
           "vertaling": "Zij vroeg ons om te gaan zitten.",
           "waarom": "Eerst wie, dan *to* en het hele werkwoord: *to sit*.",
           "fout": {
-            "sit": "Je hebt *to* en het hele werkwoord nodig.",
-            "sitting": "Je hebt *to* en het hele werkwoord nodig."
+            "sit": "Er mist nog een klein woord voor het werkwoord.",
+            "sitting": "Hier past geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
+          "zin": "I want ___.",
+          "opties": ["that he stays", "him to stay", "he stays"],
+          "antwoord": "him to stay",
+          "vertaling": "Ik wil dat hij blijft.",
+          "waarom": "Eerst wie: *him*. Dan *to* en het hele werkwoord.",
+          "fout": {
+            "that he stays": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "he stays": "*he* staat vooraan in een zin. Na *want* heb je een andere vorm nodig."
           }
         },
         {
           "zin": "The teacher told ___ to be quiet.",
-          "opties": ["we", "us", "our"],
+          "opties": ["us", "we", "our"],
           "antwoord": "us",
           "vertaling": "De docent zei dat wij stil moesten zijn.",
           "waarom": "Na *told* gebruik je *us*.",
@@ -101,8 +112,42 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We would like that you sing a song.", "We would like you sing a song.", "We would like you to sing a song."],
+          "antwoord": "We would like you to sing a song.",
+          "vertaling": "Wij willen graag dat jij een lied zingt.",
+          "waarom": "Eerst wie: *you*. Dan *to* en het hele werkwoord.",
+          "fout": {
+            "We would like that you sing a song.": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "We would like you sing a song.": "Bijna goed. Er mist een klein woord voor het werkwoord."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Your friends are very loud.",
+          "opties": ["Can you ask them to stop?", "Can you ask they to stop?", "Can you ask their to stop?"],
+          "antwoord": "Can you ask them to stop?",
+          "vertaling": "Jouw vrienden maken veel lawaai.\nKun jij hun vragen om te stoppen?",
+          "waarom": "Na *ask* gebruik je *them*.",
+          "fout": {
+            "Can you ask they to stop?": "*they* staat vooraan in een zin. Na *ask* heb je een andere vorm nodig.",
+            "Can you ask their to stop?": "*their* zegt van wie iets is. Dat past hier niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Dad asked us be quiet.", "Dad asked us to be quiet.", "Dad asked us being quiet."],
+          "antwoord": "Dad asked us to be quiet.",
+          "vertaling": "Papa vroeg ons om stil te zijn.",
+          "waarom": "Eerst wie, dan *to* en het hele werkwoord: *to be*.",
+          "fout": {
+            "Dad asked us be quiet.": "Er mist nog een klein woord voor het werkwoord.",
+            "Dad asked us being quiet.": "Hier past geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
           "zin": "Mum told us ___ run.",
-          "opties": ["not to", "don't", "no to"],
+          "opties": ["don't", "no to", "not to"],
           "antwoord": "not to",
           "vertaling": "Mama zei dat wij niet moesten rennen.",
           "waarom": "Moet iemand iets niet doen? Dan zeg je *not to*.",
@@ -112,8 +157,19 @@
           }
         },
         {
+          "zin": "The police told us ___.",
+          "opties": ["stop", "to stop", "stopping"],
+          "antwoord": "to stop",
+          "vertaling": "De politie zei dat wij moesten stoppen.",
+          "waarom": "Eerst wie, dan *to* en het hele werkwoord: *to stop*.",
+          "fout": {
+            "stop": "Er mist nog een klein woord voor het werkwoord.",
+            "stopping": "Hier past geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
           "zin": "Do you want ___ open the window?",
-          "opties": ["I to", "that I", "me to"],
+          "opties": ["me to", "I to", "that I"],
           "antwoord": "me to",
           "vertaling": "Wil je dat ik het raam opendoe?",
           "waarom": "Eerst wie: *me*. Dan *to* en het hele werkwoord.",
@@ -145,8 +201,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I want ___ to come home.",
+          "foutWoord": "she",
+          "antwoord": "her",
+          "vertaling": "Ik wil dat zij naar huis komt.",
+          "waarom": "Na *want* gebruik je *her*.",
+          "tip": "Kijk na het eerste werkwoord: wie moet het doen? En welke vorm heeft het tweede werkwoord?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He asked me to ___ him.",
+          "foutWoord": "helped",
+          "antwoord": "help",
+          "vertaling": "Hij vroeg mij om hem te helpen.",
+          "waarom": "Na *to* komt het hele werkwoord: *help*.",
+          "tip": "Kijk na het eerste werkwoord: wie moet het doen? En welke vorm heeft het tweede werkwoord?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The teacher told us ___ to run.",
+          "foutWoord": "don't",
+          "antwoord": "not",
+          "vertaling": "De docent zei dat wij niet moesten rennen.",
+          "waarom": "Moet iemand iets niet doen? Dan zeg je *not to*.",
+          "tip": "Kijk na het eerste werkwoord: wie moet het doen? En welke vorm heeft het tweede werkwoord?"
+        },
+        {
+          "zin": "My boss asked ___ to work on Saturday.",
+          "opties": ["I", "me", "my"],
+          "antwoord": "me",
+          "vertaling": "Mijn baas vroeg mij om op zaterdag te werken.",
+          "waarom": "Na *asked* gebruik je *me*.",
+          "fout": {
+            "I": "*I* staat vooraan in een zin. Na *asked* heb je een andere vorm nodig.",
+            "my": "*my* zegt van wie iets is. Dat past hier niet."
+          }
+        },
+        {
           "zin": "They want ___ in their team.",
-          "opties": ["that we play", "us to play", "we to play"],
+          "opties": ["us to play", "that we play", "we to play"],
           "antwoord": "us to play",
           "vertaling": "Zij willen dat wij in hun team spelen.",
           "waarom": "Eerst wie: *us*. Dan *to* en het hele werkwoord.",
@@ -157,13 +254,24 @@
         },
         {
           "zin": "Can you tell ___ to call me?",
-          "opties": ["her", "she", "hers"],
+          "opties": ["she", "hers", "her"],
           "antwoord": "her",
           "vertaling": "Kun je tegen haar zeggen dat ze mij moet bellen?",
           "waarom": "Na *tell* gebruik je *her*.",
           "fout": {
             "she": "*she* staat vooraan in een zin. Na *tell* heb je een andere vorm nodig.",
             "hers": "*hers* zegt van wie iets is. Dat past hier niet."
+          }
+        },
+        {
+          "zin": "She told the children ___ shout.",
+          "opties": ["not to", "don't", "no to"],
+          "antwoord": "not to",
+          "vertaling": "Zij zei tegen de kinderen dat ze niet moesten schreeuwen.",
+          "waarom": "Moet iemand iets niet doen? Dan zeg je *not to*.",
+          "fout": {
+            "don't": "*don't* past hier niet. Welke twee woorden zet je voor het werkwoord?",
+            "no to": "Bijna goed. Niet: dat is hier een ander woord dan *no*."
           }
         }
       ]
@@ -184,6 +292,12 @@
           "waarom": "Eerst *I*. Dan *want*. Dan *you*. Dan *to listen*. Dan *to me*."
         },
         {
+          "vertaling": "Zij wil dat haar zoon meer groente eet.",
+          "woorden": ["to", "eat", "vegetables", "son", "wants", "her", "she", "more"],
+          "antwoord": "She wants her son to eat more vegetables.",
+          "waarom": "Eerst *she*. Dan *wants*. Dan *her son*. Dan *to eat*. Dan *more vegetables*."
+        },
+        {
           "vertaling": "Mijn ouders willen dat ik vanavond leer.",
           "woorden": ["tonight", "me", "to", "parents", "my", "want", "study"],
           "antwoord": "My parents want me to study tonight.",
@@ -197,10 +311,46 @@
           "waarom": "Eerst *she*. Dan *asked*. Dan *him*. Dan *to dance*."
         },
         {
+          "vertaling": "Ik vroeg mijn vader om ons naar huis te rijden.",
+          "woorden": ["home", "my", "us", "dad", "to", "I", "asked", "drive"],
+          "antwoord": "I asked my dad to drive us home.",
+          "waarom": "Eerst *I*. Dan *asked*. Dan *my dad*. Dan *to drive*. Dan *us home*."
+        },
+        {
+          "opdracht": "Eerst wie iets wil. Dan wie het moet doen. Eén woord blijft over.",
+          "vertaling": "Ik wil dat jij bij mij blijft.",
+          "woorden": ["to", "stay", "that", "with", "me", "you", "want", "I"],
+          "over": "that",
+          "antwoord": "I want you to stay with me.",
+          "waarom": "Eerst *I*. Dan *want*. Dan *you*. Dan *to stay*. Dan *with me*."
+        },
+        {
+          "opdracht": "Eerst wie iets wil. Dan wie het moet doen. Eén woord blijft over.",
+          "vertaling": "Zij zei dat hij weg moest gaan.",
+          "woorden": ["him", "told", "she", "he", "go", "away", "to"],
+          "over": "he",
+          "antwoord": "She told him to go away.",
+          "waarom": "Eerst *she*. Dan *told*. Dan *him*. Dan *to go*. Dan *away*."
+        },
+        {
+          "opdracht": "Eerst wie iets wil. Dan wie het moet doen. Eén woord blijft over.",
+          "vertaling": "Mijn moeder vroeg mij om melk te kopen.",
+          "woorden": ["buy", "my", "some", "asked", "to", "milk", "mum", "me", "buying"],
+          "over": "buying",
+          "antwoord": "My mum asked me to buy some milk.",
+          "waarom": "Eerst *my mum*. Dan *asked*. Dan *me*. Dan *to buy*. Dan *some milk*."
+        },
+        {
           "vertaling": "De dokter zei dat zij in bed moest blijven.",
           "woorden": ["to", "her", "stay", "told", "doctor", "bed", "the", "in"],
           "antwoord": "The doctor told her to stay in bed.",
           "waarom": "Eerst *the doctor*. Dan *told*. Dan *her*. Dan *to stay*. Dan *in bed*."
+        },
+        {
+          "vertaling": "Willen zij dat wij wachten?",
+          "woorden": ["they", "to", "us", "want", "wait", "do"],
+          "antwoord": "Do they want us to wait?",
+          "waarom": "Eerst *do*. Dan *they*. Dan *want*. Dan *us*. Dan *to wait*."
         },
         {
           "vertaling": "Wil je dat ik je help?",
@@ -209,10 +359,40 @@
           "waarom": "Eerst *do*. Dan *you*. Dan *want*. Dan *me*. Dan *to help*. Dan *you*."
         },
         {
+          "vertaling": "Hij zei dat ik me geen zorgen moest maken.",
+          "woorden": ["me", "worry", "he", "told", "not", "to"],
+          "antwoord": "He told me not to worry.",
+          "waarom": "Eerst *he*. Dan *told*. Dan *me*. Dan *not to worry*."
+        },
+        {
           "vertaling": "Hij zei dat wij niet te laat moesten komen.",
           "woorden": ["not", "us", "told", "he", "to", "be", "late"],
           "antwoord": "He told us not to be late.",
           "waarom": "Eerst *he*. Dan *told*. Dan *us*. Dan *not to*. Dan *be late*."
+        },
+        {
+          "opdracht": "Zeg wat iemand wil. Gebruik *wants* en *to*.",
+          "van": "\"Please sit down, Adam!\" says the teacher.",
+          "vertaling": "De docent wil dat Adam gaat zitten.",
+          "woorden": ["to", "the", "down", "sit", "wants", "teacher", "Adam"],
+          "antwoord": "The teacher wants Adam to sit down.",
+          "waarom": "Eerst wie iets wil, dan *wants*, dan wie het moet doen. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg wat iemand wil. Gebruik *wants* en *to*.",
+          "van": "\"Come with us!\" says Kim to me.",
+          "vertaling": "Kim wil dat ik met hen meega.",
+          "woorden": ["with", "to", "me", "wants", "come", "them", "Kim"],
+          "antwoord": "Kim wants me to come with them.",
+          "waarom": "Eerst wie iets wil, dan *wants*, dan wie het moet doen. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg wat iemand wil. Gebruik *wants* en *to*.",
+          "van": "\"Go away, dog!\" says my aunt.",
+          "vertaling": "Mijn tante wil dat de hond weggaat.",
+          "woorden": ["dog", "wants", "the", "go", "my", "to", "aunt", "away"],
+          "antwoord": "My aunt wants the dog to go away.",
+          "waarom": "Eerst wie iets wil, dan *wants*, dan wie het moet doen. Daarna komt *to* met het hele werkwoord."
         },
         {
           "vertaling": "Wij zouden graag willen dat je met ons meegaat.",
@@ -221,10 +401,22 @@
           "waarom": "Eerst *we*. Dan *would like*. Dan *you*. Dan *to come*. Dan *with us*."
         },
         {
+          "vertaling": "Wij willen dat ons team wint.",
+          "woorden": ["want", "to", "our", "team", "win", "we"],
+          "antwoord": "We want our team to win.",
+          "waarom": "Eerst *we*. Dan *want*. Dan *our team*. Dan *to win*."
+        },
+        {
           "vertaling": "Kun je hun vragen om buiten te wachten?",
           "woorden": ["wait", "you", "can", "them", "to", "outside", "ask"],
           "antwoord": "Can you ask them to wait outside?",
           "waarom": "Eerst *can*. Dan *you*. Dan *ask*. Dan *them*. Dan *to wait*. Dan *outside*."
+        },
+        {
+          "vertaling": "Wil je dat ik jouw tas draag?",
+          "woorden": ["you", "me", "carry", "bag", "would", "your", "to", "like"],
+          "antwoord": "Would you like me to carry your bag?",
+          "waarom": "Eerst *would*. Dan *you*. Dan *like*. Dan *me*. Dan *to carry*. Dan *your bag*."
         }
       ]
     },
@@ -328,6 +520,36 @@
           }
         },
         {
+          "woord": "I + get",
+          "zin": "My parents want ___ good marks.",
+          "antwoord": "me to get",
+          "vertaling": "Mijn ouders willen dat ik goede cijfers haal.",
+          "waarom": "Eerst wie: *I* wordt hier *me*. Dan *to* en het hele werkwoord: *to get*.",
+          "fout": {
+            "i to get": "Bijna goed. *I* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "me get": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "me to gets": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "me gets": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "me getting": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "me to getting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that i get": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that i gets": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that i to get": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me get": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me gets": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me to get": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "i get": "Kijk naar twee dingen: *I* krijgt een andere vorm, en er mist een klein woord.",
+            "i gets": "Kijk naar twee dingen: *I* krijgt een andere vorm, en er mist een klein woord.",
+            "to get": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to get me": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to me get": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for me to get": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to me to get": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "my to get": "Bijna goed. *my* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "mine to get": "Bijna goed. *mine* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
           "woord": "we + write",
           "zin": "The teacher told ___ a story.",
           "antwoord": "us to write",
@@ -358,6 +580,108 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "they to be",
+          "zin": "We want ___ our friends.",
+          "antwoord": "them to be",
+          "vertaling": "Wij willen dat zij onze vrienden zijn.",
+          "waarom": "Eerst wie: *they* wordt hier *them*. Dan *to* en het hele werkwoord: *to be*.",
+          "fout": {
+            "they to be": "Bijna goed. *they* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "them be": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "them to is": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "them is": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "them to are": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "them are": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "them to am": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "them am": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "them being": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "them to being": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that they be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that they is": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that they are": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that they am": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that they to be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them is": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them are": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them am": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them to be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "they be": "Kijk naar twee dingen: *they* krijgt een andere vorm, en er mist een klein woord.",
+            "they is": "Kijk naar twee dingen: *they* krijgt een andere vorm, en er mist een klein woord.",
+            "they are": "Kijk naar twee dingen: *they* krijgt een andere vorm, en er mist een klein woord.",
+            "they am": "Kijk naar twee dingen: *they* krijgt een andere vorm, en er mist een klein woord.",
+            "to be": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to be them": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to them be": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for them to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to them to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "their to be": "Bijna goed. *their* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "theirs to be": "Bijna goed. *theirs* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "her close",
+          "zin": "He told ___ the window.",
+          "antwoord": "her to close",
+          "vertaling": "Hij zei dat zij het raam moest dichtdoen.",
+          "waarom": "Eerst wie: *she* wordt hier *her*. Dan *to* en het hele werkwoord: *to close*.",
+          "fout": {
+            "she to close": "Bijna goed. *she* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "her close": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "her to closes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "her closes": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "her closing": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "her to closing": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that she close": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that she closes": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that she to close": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that her close": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that her closes": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that her to close": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "she close": "Kijk naar twee dingen: *she* krijgt een andere vorm, en er mist een klein woord.",
+            "she closes": "Kijk naar twee dingen: *she* krijgt een andere vorm, en er mist een klein woord.",
+            "to close": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to close her": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to her close": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for her to close": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to her to close": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "hers to close": "Bijna goed. *hers* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "us dancing",
+          "zin": "They asked ___.",
+          "antwoord": "us to dance",
+          "vertaling": "Zij vroegen ons om te dansen.",
+          "waarom": "Eerst wie: *we* wordt hier *us*. Dan *to* en het hele werkwoord: *to dance*.",
+          "fout": {
+            "we to dance": "Bijna goed. *we* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "us dance": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "us to dances": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "us dances": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "us dancing": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "us to dancing": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that we dance": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we dances": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we to dance": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us dance": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us dances": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us to dance": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "we dance": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "we dances": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "to dance": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to dance us": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to us dance": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for us to dance": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to us to dance": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "our to dance": "Bijna goed. *our* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "ours to dance": "Bijna goed. *ours* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
           "woord": "she + sing",
           "zin": "I would like ___ a song.",
           "antwoord": "her to sing",
@@ -384,6 +708,35 @@
             "for her to sing": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
             "to her to sing": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
             "hers to sing": "Bijna goed. *hers* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "he + turn",
+          "zin": "Can you tell ___ down the music?",
+          "antwoord": "him to turn",
+          "vertaling": "Kun jij zeggen dat hij de muziek zachter moet zetten?",
+          "waarom": "Eerst wie: *he* wordt hier *him*. Dan *to* en het hele werkwoord: *to turn*.",
+          "fout": {
+            "he to turn": "Bijna goed. *he* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "him turn": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "him to turns": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "him turns": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "him turning": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "him to turning": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that he turn": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that he turns": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that he to turn": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him turn": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him turns": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him to turn": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "he turn": "Kijk naar twee dingen: *he* krijgt een andere vorm, en er mist een klein woord.",
+            "he turns": "Kijk naar twee dingen: *he* krijgt een andere vorm, en er mist een klein woord.",
+            "to turn": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to turn him": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to him turn": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for him to turn": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to him to turn": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "his to turn": "Bijna goed. *his* zegt van wie iets is. Je hebt een andere vorm nodig."
           }
         },
         {
@@ -469,6 +822,61 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg wat iemand wil. Gebruik *wants* en *to*. Typ de hele zin.",
+          "van": "\"Call me, Lisa!\" says Grandma.",
+          "vertaling": "Oma wil dat Lisa haar belt.",
+          "antwoord": "Grandma wants Lisa to call her.",
+          "waarom": "Eerst wie iets wil, dan *wants*, dan wie het moet doen. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg wat iemand wil. Gebruik *wants* en *to*. Typ de hele zin.",
+          "van": "\"Play with me!\" says my sister to my dad.",
+          "vertaling": "Mijn zus wil dat mijn vader met haar speelt.",
+          "antwoord": "My sister wants my dad to play with her.",
+          "waarom": "Eerst wie iets wil, dan *wants*, dan wie het moet doen. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg wat iemand wil. Gebruik *wants* en *to*. Typ de hele zin.",
+          "van": "\"Please listen!\" says the trainer to us.",
+          "vertaling": "De trainer wil dat wij luisteren.",
+          "antwoord": "The trainer wants us to listen.",
+          "ookGoed": ["The trainer wants us to listen to him.", "The trainer wants us to listen to her."],
+          "waarom": "Eerst wie iets wil, dan *wants*, dan wie het moet doen. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "woord": "we + visit",
+          "zin": "She would like ___ her.",
+          "antwoord": "us to visit",
+          "vertaling": "Zij wil graag dat wij haar bezoeken.",
+          "waarom": "Eerst wie: *we* wordt hier *us*. Dan *to* en het hele werkwoord: *to visit*.",
+          "fout": {
+            "we to visit": "Bijna goed. *we* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "us visit": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "us to visits": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "us visits": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "us visiting": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "us to visiting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that we visit": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we visits": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we to visit": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us visit": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us visits": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us to visit": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "we visit": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "we visits": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "to visit": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to visit us": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to us visit": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for us to visit": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to us to visit": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "our to visit": "Bijna goed. *our* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "ours to visit": "Bijna goed. *ours* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
           "woord": "she + see",
           "zin": "He doesn't want ___ the present.",
           "antwoord": "her to see",
@@ -518,21 +926,43 @@
             "for your brother to call": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
             "to your brother to call": "Bijna goed. Er staat een klein woord te veel. Begin met wie."
           }
+        },
+        {
+          "woord": "my uncle + teach",
+          "zin": "I asked ___ me chess.",
+          "antwoord": "my uncle to teach",
+          "vertaling": "Ik vroeg mijn oom om mij te leren schaken.",
+          "waarom": "Eerst wie: *my uncle*. Dan *to* en het hele werkwoord: *to teach*.",
+          "fout": {
+            "my uncle teach": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "my uncle to teaches": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "my uncle teaches": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "my uncle teaching": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "my uncle to teaching": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that my uncle teach": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that my uncle teaches": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that my uncle to teach": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "to teach": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to teach my uncle": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to my uncle teach": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for my uncle to teach": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to my uncle to teach": "Bijna goed. Er staat een klein woord te veel. Begin met wie."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "De klas doet een toneelstuk. Gebruik de woorden die erbij staan, met *to* ertussen.",
-      "verhaal": "The school play",
+      "titel": "Maak de teksten af",
+      "opdracht": "Gebruik de woorden die erbij staan, met *to* ertussen.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Typ eerst wie, zoals *me* of *him*. Dan *to*, en dan het hele werkwoord."
       },
       "vragen": [
         {
+          "tekst": "The school play",
           "woord": "we + learn",
           "zin": "We are doing a play at school. Our teacher wants ___ the words.",
           "antwoord": "us to learn",
@@ -769,6 +1199,343 @@
             "to me to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
             "my to be": "Bijna goed. *my* zegt van wie iets is. Je hebt een andere vorm nodig.",
             "mine to be": "Bijna goed. *mine* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "tekst": "Doctor Lily",
+          "woord": "I + play",
+          "zin": "My little sister Lily is five. She always wants ___ with her.",
+          "antwoord": "me to play",
+          "vertaling": "Mijn zusje Lily is vijf. Zij wil altijd dat ik met haar speel.",
+          "waarom": "Eerst wie: *I* wordt hier *me*. Dan *to* en het hele werkwoord: *to play*.",
+          "fout": {
+            "i to play": "Bijna goed. *I* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "me play": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "me to plays": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "me plays": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "me playing": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "me to playing": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that i play": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that i plays": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that i to play": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me play": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me plays": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me to play": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "i play": "Kijk naar twee dingen: *I* krijgt een andere vorm, en er mist een klein woord.",
+            "i plays": "Kijk naar twee dingen: *I* krijgt een andere vorm, en er mist een klein woord.",
+            "to play": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to play me": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to me play": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for me to play": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to me to play": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "my to play": "Bijna goed. *my* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "mine to play": "Bijna goed. *mine* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "Dad + lie",
+          "zin": "Today she is a doctor. She tells ___ on the sofa.",
+          "antwoord": "Dad to lie",
+          "vertaling": "Vandaag is zij dokter. Zij zegt dat papa op de bank moet gaan liggen.",
+          "waarom": "Eerst wie: *Dad*. Dan *to* en het hele werkwoord: *to lie*.",
+          "fout": {
+            "dad lie": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "dad to lies": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "dad lies": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "dad lying": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "dad to lying": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that dad lie": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that dad lies": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that dad to lie": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "to lie": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to lie dad": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to dad lie": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for dad to lie": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to dad to lie": "Bijna goed. Er staat een klein woord te veel. Begin met wie."
+          }
+        },
+        {
+          "woord": "he + open",
+          "zin": "She asks ___ his mouth.",
+          "antwoord": "him to open",
+          "vertaling": "Zij vraagt hem om zijn mond open te doen.",
+          "waarom": "Eerst wie: *he* wordt hier *him*. Dan *to* en het hele werkwoord: *to open*.",
+          "fout": {
+            "he to open": "Bijna goed. *he* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "him open": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "him to opens": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "him opens": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "him opening": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "him to opening": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that he open": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that he opens": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that he to open": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him open": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him opens": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him to open": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "he open": "Kijk naar twee dingen: *he* krijgt een andere vorm, en er mist een klein woord.",
+            "he opens": "Kijk naar twee dingen: *he* krijgt een andere vorm, en er mist een klein woord.",
+            "to open": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to open him": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to him open": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for him to open": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to him to open": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "his to open": "Bijna goed. *his* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "our dog + wear",
+          "zin": "Then she wants ___ a big hat.",
+          "antwoord": "our dog to wear",
+          "vertaling": "Dan wil zij dat onze hond een grote hoed draagt.",
+          "waarom": "Eerst wie: *our dog*. Dan *to* en het hele werkwoord: *to wear*.",
+          "fout": {
+            "our dog wear": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "our dog to wears": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "our dog wears": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "our dog wearing": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "our dog to wearing": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that our dog wear": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that our dog wears": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that our dog to wear": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "to wear": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to wear our dog": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to our dog wear": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for our dog to wear": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to our dog to wear": "Bijna goed. Er staat een klein woord te veel. Begin met wie."
+          }
+        },
+        {
+          "woord": "you + be",
+          "zin": "\"I would like ___ quiet now,\" she says to us.",
+          "antwoord": "you to be",
+          "vertaling": "\"Ik wil graag dat jullie nu stil zijn,\" zegt zij tegen ons.",
+          "waarom": "Eerst wie: *you*. Dan *to* en het hele werkwoord: *to be*.",
+          "fout": {
+            "you be": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "you to is": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "you is": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "you to are": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "you are": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "you to am": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "you am": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "you being": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "you to being": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that you be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that you is": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that you are": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that you am": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that you to be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "to be": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to be you": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to you be": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for you to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to you to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "your to be": "Bijna goed. *your* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "yours to be": "Bijna goed. *yours* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "he + rest",
+          "zin": "After an hour Dad is asleep. \"Good!\" says Lily. \"I told ___!\"",
+          "antwoord": "him to rest",
+          "vertaling": "Na een uur slaapt papa. \"Goed zo!\" zegt Lily. \"Ik heb gezegd dat hij moest rusten!\"",
+          "waarom": "Eerst wie: *he* wordt hier *him*. Dan *to* en het hele werkwoord: *to rest*.",
+          "fout": {
+            "he to rest": "Bijna goed. *he* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "him rest": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "him to rests": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "him rests": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "him resting": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "him to resting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that he rest": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that he rests": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that he to rest": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him rest": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him rests": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that him to rest": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "he rest": "Kijk naar twee dingen: *he* krijgt een andere vorm, en er mist een klein woord.",
+            "he rests": "Kijk naar twee dingen: *he* krijgt een andere vorm, en er mist een klein woord.",
+            "to rest": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to rest him": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to him rest": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for him to rest": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to him to rest": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "his to rest": "Bijna goed. *his* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "tekst": "Moving house",
+          "woord": "everyone + help",
+          "zin": "We are moving today. Mum wants ___.",
+          "antwoord": "everyone to help",
+          "vertaling": "Wij verhuizen vandaag. Mama wil dat iedereen helpt.",
+          "waarom": "Eerst wie: *everyone*. Dan *to* en het hele werkwoord: *to help*.",
+          "fout": {
+            "everyone help": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "everyone to helps": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "everyone helps": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "everyone helping": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "everyone to helping": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that everyone help": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that everyone helps": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that everyone to help": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "to help": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to help everyone": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to everyone help": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for everyone to help": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to everyone to help": "Bijna goed. Er staat een klein woord te veel. Begin met wie."
+          }
+        },
+        {
+          "woord": "my brother + carry",
+          "zin": "She asks ___ the books.",
+          "antwoord": "my brother to carry",
+          "vertaling": "Zij vraagt mijn broer om de boeken te dragen.",
+          "waarom": "Eerst wie: *my brother*. Dan *to* en het hele werkwoord: *to carry*.",
+          "fout": {
+            "my brother carry": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "my brother to carries": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "my brother carries": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "my brother carrying": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "my brother to carrying": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that my brother carry": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that my brother carries": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that my brother to carry": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "to carry": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to carry my brother": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to my brother carry": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for my brother to carry": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to my brother to carry": "Bijna goed. Er staat een klein woord te veel. Begin met wie."
+          }
+        },
+        {
+          "woord": "we + be",
+          "zin": "She tells ___ careful with the big mirror.",
+          "antwoord": "us to be",
+          "vertaling": "Zij zegt dat wij voorzichtig moeten zijn met de grote spiegel.",
+          "waarom": "Eerst wie: *we* wordt hier *us*. Dan *to* en het hele werkwoord: *to be*.",
+          "fout": {
+            "we to be": "Bijna goed. *we* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "us be": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "us to is": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "us is": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "us to are": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "us are": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "us to am": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "us am": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "us being": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "us to being": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that we be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we is": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we are": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we am": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that we to be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us is": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us are": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us am": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that us to be": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "we be": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "we is": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "we are": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "we am": "Kijk naar twee dingen: *we* krijgt een andere vorm, en er mist een klein woord.",
+            "to be": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to be us": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to us be": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for us to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to us to be": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "our to be": "Bijna goed. *our* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "ours to be": "Bijna goed. *ours* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "they + take",
+          "zin": "Two friends come. We ask ___ the sofa downstairs.",
+          "antwoord": "them to take",
+          "vertaling": "Er komen twee vrienden. Wij vragen hun om de bank naar beneden te brengen.",
+          "waarom": "Eerst wie: *they* wordt hier *them*. Dan *to* en het hele werkwoord: *to take*.",
+          "fout": {
+            "they to take": "Bijna goed. *they* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "them take": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "them to takes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "them takes": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "them taking": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "them to taking": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that they take": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that they takes": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that they to take": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them take": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them takes": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that them to take": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "they take": "Kijk naar twee dingen: *they* krijgt een andere vorm, en er mist een klein woord.",
+            "they takes": "Kijk naar twee dingen: *they* krijgt een andere vorm, en er mist een klein woord.",
+            "to take": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to take them": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to them take": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for them to take": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to them to take": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "their to take": "Bijna goed. *their* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "theirs to take": "Bijna goed. *theirs* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "I + drive",
+          "zin": "\"Do you want ___ the van?\" asks Grandma.",
+          "antwoord": "me to drive",
+          "vertaling": "\"Willen jullie dat ik het busje rijd?\" vraagt oma.",
+          "waarom": "Eerst wie: *I* wordt hier *me*. Dan *to* en het hele werkwoord: *to drive*.",
+          "fout": {
+            "i to drive": "Bijna goed. *I* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "me drive": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "me to drives": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "me drives": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "me driving": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "me to driving": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that i drive": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that i drives": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that i to drive": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me drive": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me drives": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that me to drive": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "i drive": "Kijk naar twee dingen: *I* krijgt een andere vorm, en er mist een klein woord.",
+            "i drives": "Kijk naar twee dingen: *I* krijgt een andere vorm, en er mist een klein woord.",
+            "to drive": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to drive me": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to me drive": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for me to drive": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to me to drive": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "my to drive": "Bijna goed. *my* zegt van wie iets is. Je hebt een andere vorm nodig.",
+            "mine to drive": "Bijna goed. *mine* zegt van wie iets is. Je hebt een andere vorm nodig."
+          }
+        },
+        {
+          "woord": "she + go",
+          "zin": "Dad tells ___ slowly, but she arrives before everybody else!",
+          "antwoord": "her to go",
+          "vertaling": "Papa zegt dat zij langzaam moet gaan, maar zij komt eerder aan dan alle anderen!",
+          "waarom": "Eerst wie: *she* wordt hier *her*. Dan *to* en het hele werkwoord: *to go*.",
+          "fout": {
+            "she to go": "Bijna goed. *she* krijgt hier een andere vorm. Kijk in de uitleg.",
+            "her go": "Bijna goed. Er mist een klein woord voor het werkwoord.",
+            "her to goes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "her goes": "Bijna goed. Je hebt *to* en het hele werkwoord nodig.",
+            "her going": "Hier komt geen *ing*. Je hebt *to* en het hele werkwoord nodig.",
+            "her to going": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "that she go": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that she goes": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that she to go": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that her go": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that her goes": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "that her to go": "In het Nederlands zeg je: dat. In het Engels gebruik je hier geen *that*.",
+            "she go": "Kijk naar twee dingen: *she* krijgt een andere vorm, en er mist een klein woord.",
+            "she goes": "Kijk naar twee dingen: *she* krijgt een andere vorm, en er mist een klein woord.",
+            "to go": "Bijna goed. Wie moet het doen? Dat mist nog.",
+            "to go her": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "to her go": "Kijk naar de volgorde: eerst wie, dan *to* en het werkwoord.",
+            "for her to go": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "to her to go": "Bijna goed. Er staat een klein woord te veel. Begin met wie.",
+            "hers to go": "Bijna goed. *hers* zegt van wie iets is. Je hebt een andere vorm nodig."
           }
         }
       ]

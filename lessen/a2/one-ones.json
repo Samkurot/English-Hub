@@ -2,7 +2,7 @@
   "id": "one-ones",
   "niveau": "a2",
   "titel": "Pronouns: one, ones",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les hoef je hetzelfde woord niet steeds te herhalen.",
   "uitleg": [
     {
@@ -52,7 +52,7 @@
       "vragen": [
         {
           "zin": "Do you want the big pizza or the small ___?",
-          "opties": ["one", "ones", "it"],
+          "opties": ["ones", "one", "it"],
           "antwoord": "one",
           "vertaling": "Wil je de grote pizza of de kleine?",
           "waarom": "Het gaat over *pizza*. Dat is er één. Dan gebruik je *one*.",
@@ -63,7 +63,7 @@
         },
         {
           "zin": "These shoes are old. I need new ___.",
-          "opties": ["ones", "one", "them"],
+          "opties": ["one", "them", "ones"],
           "antwoord": "ones",
           "vertaling": "Deze schoenen zijn oud. Ik heb nieuwe nodig.",
           "waarom": "Het gaat over *shoes*. Dat zijn er meer. Dan gebruik je *ones*.",
@@ -84,6 +84,17 @@
           }
         },
         {
+          "zin": "I don't want the small bag. I want the big ___.",
+          "opties": ["one", "ones", "it"],
+          "antwoord": "one",
+          "vertaling": "Ik wil niet de kleine tas. Ik wil de grote.",
+          "waarom": "Het gaat over *bag*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "ones": "*ones* gebruik je bij meer dingen. Hier gaat het over *bag*.",
+            "it": "*it* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
           "zin": "I like green apples, but not red ___.",
           "opties": ["ones", "one", "them"],
           "antwoord": "ones",
@@ -92,6 +103,42 @@
           "fout": {
             "one": "*one* gebruik je bij één ding. Hier gaat het over *apples*.",
             "them": "*them* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "My umbrella is broken.",
+          "opties": ["I must buy a new one.", "I must buy a new ones.", "I must buy a new it."],
+          "antwoord": "I must buy a new one.",
+          "vertaling": "Mijn paraplu is kapot.\nIk moet een nieuwe kopen.",
+          "waarom": "Het gaat over *umbrella*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "I must buy a new ones.": "*ones* gebruik je bij meer dingen. Hier gaat het over *umbrella*.",
+            "I must buy a new it.": "*it* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I love grapes.",
+          "opties": ["The green one are the best.", "The green ones are the best.", "The green them are the best."],
+          "antwoord": "The green ones are the best.",
+          "vertaling": "Ik ben dol op druiven.\nDe groene zijn het lekkerst.",
+          "waarom": "Het gaat over *grapes*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "The green one are the best.": "*one* gebruik je bij één ding. Hier gaat het over *grapes*.",
+            "The green them are the best.": "*them* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "This coat is too big.",
+          "opties": ["Do you have a smaller ones?", "Do you have a smaller it?", "Do you have a smaller one?"],
+          "antwoord": "Do you have a smaller one?",
+          "vertaling": "Deze jas is te groot.\nHeeft u een kleinere?",
+          "waarom": "Het gaat over *coat*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "Do you have a smaller ones?": "*ones* gebruik je bij meer dingen. Hier gaat het over *coat*.",
+            "Do you have a smaller it?": "*it* past niet na een woord als *big*, *new* of *that*."
           }
         },
         {
@@ -106,8 +153,19 @@
           }
         },
         {
-          "zin": "Our new neighbours are nice. The old ___ were never at home.",
+          "zin": "My gloves are old. I need warm ___.",
           "opties": ["one", "them", "ones"],
+          "antwoord": "ones",
+          "vertaling": "Mijn handschoenen zijn oud. Ik heb warme nodig.",
+          "waarom": "Het gaat over *gloves*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "one": "*one* gebruik je bij één ding. Hier gaat het over *gloves*.",
+            "them": "*them* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
+          "zin": "Our new neighbours are nice. The old ___ were never at home.",
+          "opties": ["ones", "one", "them"],
           "antwoord": "ones",
           "vertaling": "Onze nieuwe buren zijn aardig. De oude waren nooit thuis.",
           "waarom": "Het gaat over *neighbours*. Dat zijn er meer. Dan gebruik je *ones*.",
@@ -118,7 +176,7 @@
         },
         {
           "zin": "This glass is dirty. Can I have a clean ___?",
-          "opties": ["ones", "one", "it"],
+          "opties": ["ones", "it", "one"],
           "antwoord": "one",
           "vertaling": "Dit glas is vies. Mag ik een schoon glas?",
           "waarom": "Het gaat over *glass*. Dat is er één. Dan gebruik je *one*.",
@@ -139,8 +197,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I like your new shoes, but I don't like the blue ___.",
+          "foutWoord": "one",
+          "antwoord": "ones",
+          "vertaling": "Ik vind jouw nieuwe schoenen mooi, maar de blauwe niet.",
+          "waarom": "Het gaat over *shoes*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "tip": "Over welk ding gaat het? Is het er één, of zijn het er meer?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This bus is full. Let's take the next ___.",
+          "foutWoord": "ones",
+          "antwoord": "one",
+          "vertaling": "Deze bus is vol. Laten we de volgende nemen.",
+          "waarom": "Het gaat over *bus*. Dat is er één. Dan gebruik je *one*.",
+          "tip": "Over welk ding gaat het? Is het er één, of zijn het er meer?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My old bike was red. The new ___ is green.",
+          "foutWoord": "it",
+          "antwoord": "one",
+          "vertaling": "Mijn oude fiets was rood. De nieuwe is groen.",
+          "waarom": "Het gaat over *bike*. Dat is er één. Dan gebruik je *one*.",
+          "tip": "Over welk ding gaat het? Is het er één, of zijn het er meer?"
+        },
+        {
+          "zin": "My pencil is too short. Do you have another ___?",
+          "opties": ["ones", "one", "it"],
+          "antwoord": "one",
+          "vertaling": "Mijn potlood is te kort. Heb je een ander?",
+          "waarom": "Het gaat over *pencil*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "ones": "*ones* gebruik je bij meer dingen. Hier gaat het over *pencil*.",
+            "it": "*it* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
           "zin": "These cookies are for you. The ___ on the table are for Grandma.",
-          "opties": ["ones", "one", "them"],
+          "opties": ["one", "ones", "them"],
           "antwoord": "ones",
           "vertaling": "Deze koekjes zijn voor jou. Die op tafel zijn voor oma.",
           "waarom": "Het gaat over *cookies*. Dat zijn er meer. Dan gebruik je *ones*.",
@@ -151,13 +250,24 @@
         },
         {
           "zin": "This road is very busy. Let's take another ___.",
-          "opties": ["ones", "it", "one"],
+          "opties": ["one", "ones", "it"],
           "antwoord": "one",
           "vertaling": "Deze weg is heel druk. Laten we een andere nemen.",
           "waarom": "Het gaat over *road*. Dat is er één. Dan gebruik je *one*.",
           "fout": {
             "ones": "*ones* gebruik je bij meer dingen. Hier gaat het over *road*.",
             "it": "*it* past niet na een woord als *big*, *new* of *that*."
+          }
+        },
+        {
+          "zin": "The white eggs are from our chickens. The brown ___ are from the shop.",
+          "opties": ["ones", "one", "them"],
+          "antwoord": "ones",
+          "vertaling": "De witte eieren zijn van onze kippen. De bruine zijn uit de winkel.",
+          "waarom": "Het gaat over *eggs*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "one": "*one* gebruik je bij één ding. Hier gaat het over *eggs*.",
+            "them": "*them* past niet na een woord als *big*, *new* of *that*."
           }
         }
       ]
@@ -178,6 +288,12 @@
           "waarom": "Eerst *can*. Dan *I*. Dan *have*. Dan *the blue one*."
         },
         {
+          "vertaling": "Ik wil de lange.",
+          "woorden": ["the", "I", "one", "long", "want"],
+          "antwoord": "I want the long one.",
+          "waarom": "Eerst *I*. Dan *want*. Dan *the long one*."
+        },
+        {
           "vertaling": "Deze bril is beter dan mijn oude.",
           "woorden": ["ones", "are", "my", "than", "old", "better", "glasses", "these"],
           "antwoord": "These glasses are better than my old ones.",
@@ -190,10 +306,46 @@
           "waarom": "Eerst *which one*. Dan *is*. Dan *your bike*."
         },
         {
+          "vertaling": "Zijn dit jouw nieuwe?",
+          "woorden": ["new", "are", "these", "your", "ones"],
+          "antwoord": "Are these your new ones?",
+          "waarom": "Eerst *are*. Dan *these*. Dan *your new ones*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag met *one* of *ones*. Eén woord blijft over.",
+          "vertaling": "Kun je mij de andere geven?",
+          "woorden": ["the", "me", "you", "one", "give", "can", "other", "it"],
+          "over": "it",
+          "antwoord": "Can you give me the other one?",
+          "waarom": "Eerst *can*. Dan *you*. Dan *give*. Dan *me*. Dan *the other one*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag met *one* of *ones*. Eén woord blijft over.",
+          "vertaling": "Ik heb een paar schone nodig.",
+          "woorden": ["one", "I", "some", "clean", "need", "ones"],
+          "over": "one",
+          "antwoord": "I need some clean ones.",
+          "waarom": "Eerst *I*. Dan *need*. Dan *some clean ones*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag met *one* of *ones*. Eén woord blijft over.",
+          "vertaling": "Deze is voor oma.",
+          "woorden": ["Grandma", "is", "ones", "for", "one", "this"],
+          "over": "ones",
+          "antwoord": "This one is for Grandma.",
+          "waarom": "Eerst *this one*. Dan *is*. Dan *for Grandma*."
+        },
+        {
           "vertaling": "Ik vind de kleine niet mooi.",
           "woorden": ["ones", "the", "small", "I", "like", "don't"],
           "antwoord": "I don't like the small ones.",
           "waarom": "Eerst *I*. Dan *don't like*. Dan *the small ones*."
+        },
+        {
+          "vertaling": "De rode zijn te duur.",
+          "woorden": ["too", "ones", "expensive", "red", "are", "the"],
+          "antwoord": "The red ones are too expensive.",
+          "waarom": "Eerst *the red ones*. Dan *are*. Dan *too expensive*."
         },
         {
           "vertaling": "Deze oefening is makkelijker dan de eerste.",
@@ -202,10 +354,40 @@
           "waarom": "Eerst *this exercise*. Dan *is*. Dan *easier*. Dan *than the first one*."
         },
         {
+          "vertaling": "Welke vind jij mooi?",
+          "woorden": ["ones", "which", "you", "do", "like"],
+          "antwoord": "Which ones do you like?",
+          "waarom": "Eerst *which ones*. Dan *do*. Dan *you*. Dan *like*."
+        },
+        {
           "vertaling": "Heeft u een goedkopere?",
           "woorden": ["cheaper", "do", "a", "have", "you", "one"],
           "antwoord": "Do you have a cheaper one?",
           "waarom": "Eerst *do*. Dan *you*. Dan *have*. Dan *a cheaper one*."
+        },
+        {
+          "opdracht": "Zeg het korter. Gebruik *one* of *ones*.",
+          "van": "I like the black car.",
+          "vertaling": "Ik vind de zwarte mooi.",
+          "woorden": ["black", "the", "I", "like", "one"],
+          "antwoord": "I like the black one.",
+          "waarom": "Voor één ding gebruik je *one*. Voor meer dingen gebruik je *ones*."
+        },
+        {
+          "opdracht": "Zeg het korter. Gebruik *one* of *ones*.",
+          "van": "She wants the big apples.",
+          "vertaling": "Zij wil de grote.",
+          "woorden": ["the", "big", "wants", "she", "ones"],
+          "antwoord": "She wants the big ones.",
+          "waarom": "Voor één ding gebruik je *one*. Voor meer dingen gebruik je *ones*."
+        },
+        {
+          "opdracht": "Zeg het korter. Gebruik *one* of *ones*.",
+          "van": "Which bag is yours?",
+          "vertaling": "Welke is van jou?",
+          "woorden": ["one", "is", "yours", "which"],
+          "antwoord": "Which one is yours?",
+          "waarom": "Voor één ding gebruik je *one*. Voor meer dingen gebruik je *ones*."
         },
         {
           "vertaling": "Die op tafel zijn van mij.",
@@ -214,10 +396,23 @@
           "waarom": "Eerst *the ones*. Dan *on the table*. Dan *are*. Dan *mine*."
         },
         {
+          "vertaling": "Mijn telefoon is nieuwer dan die.",
+          "woorden": ["that", "my", "is", "newer", "one", "phone", "than"],
+          "antwoord": "My phone is newer than that one.",
+          "waarom": "Eerst *my phone*. Dan *is*. Dan *newer*. Dan *than that one*."
+        },
+        {
           "vertaling": "Onze auto is ouder dan die daar.",
           "woorden": ["is", "one", "that", "car", "than", "our", "older"],
           "antwoord": "Our car is older than that one.",
           "waarom": "Eerst *our car*. Dan *is*. Dan *older*. Dan *than that one*."
+        },
+        {
+          "vertaling": "Zij heeft gisteren een blauwe gekocht.",
+          "woorden": ["one", "blue", "she", "bought", "yesterday", "a"],
+          "antwoord": "She bought a blue one yesterday.",
+          "ookGoed": ["Yesterday she bought a blue one."],
+          "waarom": "Eerst *she*. Dan *bought*. Dan *a blue one*. Dan *yesterday*."
         }
       ]
     },
@@ -276,6 +471,21 @@
           }
         },
         {
+          "woord": "clean",
+          "zin": "This plate is dirty. I need a ___.",
+          "antwoord": "clean one",
+          "vertaling": "Dit bord is vies. Ik heb een schoon bord nodig.",
+          "waarom": "Het gaat over *plate*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "clean": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "clean ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *clean* ervoor.",
+            "ones": "Zet *clean* ervoor. En kijk of het er één is, of meer.",
+            "one clean": "Bijna goed. Wissel de twee woorden om.",
+            "cleans": "Bijna goed. Achter *clean* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
           "woord": "big",
           "zin": "Those strawberries are small. The ___ are more expensive.",
           "antwoord": "big ones",
@@ -291,6 +501,54 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "second",
+          "zin": "The first film was good, but the ___ was boring.",
+          "antwoord": "second one",
+          "vertaling": "De eerste film was goed, maar de tweede was saai.",
+          "waarom": "Het gaat over *film*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "second": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "second ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *second* ervoor.",
+            "ones": "Zet *second* ervoor. En kijk of het er één is, of meer.",
+            "one second": "Bijna goed. Wissel de twee woorden om.",
+            "seconds": "Bijna goed. Achter *second* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "white one",
+          "zin": "The yellow flowers are nice, but I like the ___ more.",
+          "antwoord": "white ones",
+          "vertaling": "De gele bloemen zijn mooi, maar ik vind de witte mooier.",
+          "waarom": "Het gaat over *flowers*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "white": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "white one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *white* ervoor.",
+            "one": "Zet *white* ervoor. En kijk of het er één is, of meer.",
+            "ones white": "Bijna goed. Wissel de twee woorden om.",
+            "whites": "Bijna goed. Achter *white* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "cheaper ones",
+          "zin": "That hotel is expensive. This is a ___.",
+          "antwoord": "cheaper one",
+          "vertaling": "Dat hotel is duur. Dit is een goedkoper hotel.",
+          "waarom": "Het gaat over *hotel*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "cheaper": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "cheaper ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *cheaper* ervoor.",
+            "ones": "Zet *cheaper* ervoor. En kijk of het er één is, of meer.",
+            "one cheaper": "Bijna goed. Wissel de twee woorden om.",
+            "cheapers": "Bijna goed. Achter *cheaper* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
           "woord": "green",
           "zin": "The red car is my dad's. The ___ is my aunt's.",
           "antwoord": "green one",
@@ -303,6 +561,21 @@
             "ones": "Zet *green* ervoor. En kijk of het er één is, of meer.",
             "one green": "Bijna goed. Wissel de twee woorden om.",
             "greens": "Bijna goed. Achter *green* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "grey",
+          "zin": "I don't like black trousers. I always buy ___.",
+          "antwoord": "grey ones",
+          "vertaling": "Ik hou niet van zwarte broeken. Ik koop altijd grijze.",
+          "waarom": "Het gaat over *trousers*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "grey": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "grey one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *grey* ervoor.",
+            "one": "Zet *grey* ervoor. En kijk of het er één is, of meer.",
+            "ones grey": "Bijna goed. Wissel de twee woorden om.",
+            "greys": "Bijna goed. Achter *grey* komt geen *s*. Er komt nog een woord."
           }
         },
         {
@@ -351,6 +624,45 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Gebruik *one* of *ones*. Typ de hele zin.",
+          "van": "He bought the green jacket.",
+          "vertaling": "Hij heeft de groene gekocht.",
+          "antwoord": "He bought the green one.",
+          "waarom": "Voor één ding gebruik je *one*. Voor meer dingen gebruik je *ones*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Gebruik *one* of *ones*. Typ de hele zin.",
+          "van": "I don't want the old shoes.",
+          "vertaling": "Ik wil de oude niet.",
+          "antwoord": "I don't want the old ones.",
+          "waarom": "Voor één ding gebruik je *one*. Voor meer dingen gebruik je *ones*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Gebruik *one* of *ones*. Typ de hele zin.",
+          "van": "Do you have a smaller hat?",
+          "vertaling": "Heb je een kleinere?",
+          "antwoord": "Do you have a smaller one?",
+          "waarom": "Voor één ding gebruik je *one*. Voor meer dingen gebruik je *ones*."
+        },
+        {
+          "woord": "bigger",
+          "zin": "Our house is very small. We want a ___.",
+          "antwoord": "bigger one",
+          "vertaling": "Ons huis is heel klein. Wij willen een groter huis.",
+          "waarom": "Het gaat over *house*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "bigger": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "bigger ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *bigger* ervoor.",
+            "ones": "Zet *bigger* ervoor. En kijk of het er één is, of meer.",
+            "one bigger": "Bijna goed. Wissel de twee woorden om.",
+            "biggers": "Bijna goed. Achter *bigger* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
           "woord": "blue",
           "zin": "The white trainers are nice, but the ___ are cheaper.",
           "antwoord": "blue ones",
@@ -379,20 +691,35 @@
             "one brown": "Bijna goed. Wissel de twee woorden om.",
             "browns": "Bijna goed. Achter *brown* komt geen *s*. Er komt nog een woord."
           }
+        },
+        {
+          "woord": "last",
+          "zin": "The first questions were easy, but the ___ were difficult.",
+          "antwoord": "last ones",
+          "vertaling": "De eerste vragen waren makkelijk, maar de laatste waren moeilijk.",
+          "waarom": "Het gaat over *questions*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "last": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "last one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *last* ervoor.",
+            "one": "Zet *last* ervoor. En kijk of het er één is, of meer.",
+            "ones last": "Bijna goed. Wissel de twee woorden om.",
+            "lasts": "Bijna goed. Achter *last* komt geen *s*. Er komt nog een woord."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Eva mag een puppy kiezen. Typ *one* of *ones*. Staat er een woord bij? Typ dat ervoor.",
-      "verhaal": "The right puppy",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ *one* of *ones*. Staat er een woord bij? Typ dat ervoor.",
       "fout": {
         "anders": "Is het er één, of zijn het er meer? Kies *one* of *ones*. Staat er een woord bij? Zet dat ervoor."
       },
       "vragen": [
         {
+          "tekst": "The right puppy",
           "zin": "There are six puppies at the farm. \"Which ___ is the best?\" asks Dad.",
           "antwoord": "one",
           "vertaling": "Er zijn zes puppy's op de boerderij. \"Welke is de beste?\" vraagt papa.",
@@ -495,6 +822,178 @@
             "ones": "Zet *quiet* ervoor. En kijk of het er één is, of meer.",
             "one quiet": "Bijna goed. Wissel de twee woorden om.",
             "quiets": "Bijna goed. Achter *quiet* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "tekst": "The flea market",
+          "woord": "green",
+          "zin": "Mum and I are at a flea market. \"Look at those lamps!\" she says. \"The ___ are lovely!\"",
+          "antwoord": "green ones",
+          "vertaling": "Mama en ik zijn op een rommelmarkt. \"Kijk die lampen eens!\" zegt zij. \"De groene zijn prachtig!\"",
+          "waarom": "Het gaat over *lamps*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "green": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "green one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *green* ervoor.",
+            "one": "Zet *green* ervoor. En kijk of het er één is, of meer.",
+            "ones green": "Bijna goed. Wissel de twee woorden om.",
+            "greens": "Bijna goed. Achter *green* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "second",
+          "zin": "\"We already have a green lamp,\" I say. \"We don't need a ___.\"",
+          "antwoord": "second one",
+          "vertaling": "\"We hebben al een groene lamp,\" zeg ik. \"We hebben geen tweede nodig.\"",
+          "waarom": "Het gaat over *lamp*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "second": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "second ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *second* ervoor.",
+            "ones": "Zet *second* ervoor. En kijk of het er één is, of meer.",
+            "one second": "Bijna goed. Wissel de twee woorden om.",
+            "seconds": "Bijna goed. Achter *second* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "old",
+          "zin": "I look at the books. The ___ smell like our cellar.",
+          "antwoord": "old ones",
+          "vertaling": "Ik kijk naar de boeken. De oude ruiken naar onze kelder.",
+          "waarom": "Het gaat over *books*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "old": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "old one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *old* ervoor.",
+            "one": "Zet *old* ervoor. En kijk of het er één is, of meer.",
+            "ones old": "Bijna goed. Wissel de twee woorden om.",
+            "olds": "Bijna goed. Achter *old* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "zin": "Mum finds a chair. \"Is this ___ for sale?\" she asks the man.",
+          "antwoord": "one",
+          "vertaling": "Mama vindt een stoel. \"Is deze te koop?\" vraagt zij aan de man.",
+          "waarom": "Het gaat over *chair*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "it": "Dat past hier niet. Kies *one* of *ones*."
+          }
+        },
+        {
+          "woord": "broken",
+          "zin": "\"No!\" says the man. \"That is my own chair! Take the ___ over there.\"",
+          "antwoord": "broken one",
+          "vertaling": "\"Nee!\" zegt de man. \"Dat is mijn eigen stoel! Neem die kapotte daar maar.\"",
+          "waarom": "Het gaat over *chair*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "broken": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "broken ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *broken* ervoor.",
+            "ones": "Zet *broken* ervoor. En kijk of het er één is, of meer.",
+            "one broken": "Bijna goed. Wissel de twee woorden om.",
+            "brokens": "Bijna goed. Achter *broken* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "funny",
+          "zin": "So now we have four good chairs and a ___!",
+          "antwoord": "funny one",
+          "vertaling": "Dus nu hebben we vier goede stoelen en een grappige!",
+          "waarom": "Er staat *a* voor. Het gaat dus over één stoel. Dan gebruik je *one*.",
+          "fout": {
+            "funny": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "funny ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *funny* ervoor.",
+            "ones": "Zet *funny* ervoor. En kijk of het er één is, of meer.",
+            "one funny": "Bijna goed. Wissel de twee woorden om.",
+            "funnys": "Bijna goed. Achter *funny* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "tekst": "Which film?",
+          "woord": "new",
+          "zin": "Dad: Which film shall we watch?\nKim: The ___ with the talking horse!",
+          "antwoord": "new one",
+          "vertaling": "Papa: Welke film zullen we kijken?\nKim: De nieuwe met het pratende paard!",
+          "waarom": "Het gaat over *film*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "new": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "new ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *new* ervoor.",
+            "ones": "Zet *new* ervoor. En kijk of het er één is, of meer.",
+            "one new": "Bijna goed. Wissel de twee woorden om.",
+            "news": "Bijna goed. Achter *new* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "funny",
+          "zin": "Dad: No! I like old films. The ___ are the best.",
+          "antwoord": "funny ones",
+          "vertaling": "Papa: Nee! Ik hou van oude films. De grappige zijn het leukst.",
+          "waarom": "Het gaat over *films*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "funny": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "funny one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *funny* ervoor.",
+            "one": "Zet *funny* ervoor. En kijk of het er één is, of meer.",
+            "ones funny": "Bijna goed. Wissel de twee woorden om.",
+            "funnys": "Bijna goed. Achter *funny* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "short",
+          "zin": "Kim: Here is an old film. It is a ___, only twenty minutes.",
+          "antwoord": "short one",
+          "vertaling": "Kim: Hier is een oude film. Het is een korte, maar twintig minuten.",
+          "waarom": "Het gaat over *film*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "short": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "short ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *short* ervoor.",
+            "ones": "Zet *short* ervoor. En kijk of het er één is, of meer.",
+            "one short": "Bijna goed. Wissel de twee woorden om.",
+            "shorts": "Bijna goed. Achter *short* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "woord": "warm",
+          "zin": "Dad: Good! And where are our blankets? I want the ___.",
+          "antwoord": "warm ones",
+          "vertaling": "Papa: Goed! En waar zijn onze dekens? Ik wil de warme.",
+          "waarom": "Het gaat over *blankets*. Dat zijn er meer. Dan gebruik je *ones*.",
+          "fout": {
+            "warm": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "warm one": "*one* gebruik je bij één ding. Gaat het hier over één ding of over meer?",
+            "ones": "Bijna goed. Zet *warm* ervoor.",
+            "one": "Zet *warm* ervoor. En kijk of het er één is, of meer.",
+            "ones warm": "Bijna goed. Wissel de twee woorden om.",
+            "warms": "Bijna goed. Achter *warm* komt geen *s*. Er komt nog een woord."
+          }
+        },
+        {
+          "zin": "Kim: Oh no, this film is in Chinese!\nDad: Then we'll watch another ___.",
+          "antwoord": "one",
+          "vertaling": "Kim: O nee, deze film is in het Chinees!\nPapa: Dan kijken we een andere.",
+          "waarom": "Het gaat over *film*. Dat is er één. Dan gebruik je *one*.",
+          "fout": {
+            "ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "it": "Dat past hier niet. Kies *one* of *ones*."
+          }
+        },
+        {
+          "woord": "first",
+          "zin": "Kim: Yes! The ___, with the talking horse!",
+          "antwoord": "first one",
+          "vertaling": "Kim: Ja! De eerste, met het pratende paard!",
+          "waarom": "Het gaat over één film. Dan gebruik je *one*.",
+          "fout": {
+            "first": "Bijna goed. In het Engels komt er nog *one* of *ones* achter.",
+            "first ones": "*ones* gebruik je bij meer dingen. Gaat het hier over één ding of over meer?",
+            "one": "Bijna goed. Zet *first* ervoor.",
+            "ones": "Zet *first* ervoor. En kijk of het er één is, of meer.",
+            "one first": "Bijna goed. Wissel de twee woorden om.",
+            "firsts": "Bijna goed. Achter *first* komt geen *s*. Er komt nog een woord."
           }
         }
       ]

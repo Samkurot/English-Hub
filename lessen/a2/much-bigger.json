@@ -2,7 +2,7 @@
   "id": "much-bigger",
   "niveau": "a2",
   "titel": "Comparatives and superlatives",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen of een verschil groot of klein is.",
   "uitleg": [
     {
@@ -50,12 +50,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Hoe groot is het verschil? Maak de zin af.",
       "vragen": [
         {
           "zin": "An elephant is ___ bigger than a dog.",
-          "opties": ["very", "many", "much"],
+          "opties": ["much", "very", "many"],
           "antwoord": "much",
           "vertaling": "Een olifant is veel groter dan een hond.",
           "waarom": "Voor een woord als *bigger* gebruik je *much*.",
@@ -66,7 +66,7 @@
         },
         {
           "zin": "My brother is ___ older than me. He is twelve and I am eleven.",
-          "opties": ["very", "a bit", "a few"],
+          "opties": ["very", "a few", "a bit"],
           "antwoord": "a bit",
           "vertaling": "Mijn broer is een beetje ouder dan ik. Hij is twaalf en ik ben elf.",
           "waarom": "Het verschil is klein. Dan gebruik je *a bit*.",
@@ -77,13 +77,24 @@
         },
         {
           "zin": "This bag is ___ expensive than that one. It is only ten euros.",
-          "opties": ["least", "little", "less"],
+          "opties": ["least", "less", "little"],
           "antwoord": "less",
           "vertaling": "Deze tas is minder duur dan die daar. Hij is maar tien euro.",
           "waarom": "Minder duur: dat is *less expensive*.",
           "fout": {
             "least": "*least* betekent: het minst. Hier staat *than*.",
             "little": "*little* betekent: een beetje, of klein. Je bedoelt: minder."
+          }
+        },
+        {
+          "zin": "This tree is ___ older than our house.",
+          "opties": ["very", "many", "much"],
+          "antwoord": "much",
+          "vertaling": "Deze boom is veel ouder dan ons huis.",
+          "waarom": "Veel ouder: dat is *much older*.",
+          "fout": {
+            "very": "*very* gebruik je bij een woord zoals *old*. Hier staat *older*.",
+            "many": "*many* gebruik je bij dingen die je kunt tellen."
           }
         },
         {
@@ -98,6 +109,40 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "It is 30 degrees in Spain and 10 degrees here.",
+          "opties": ["Spain is much warmer.", "Spain is very warmer.", "Spain is many warmer."],
+          "antwoord": "Spain is much warmer.",
+          "vertaling": "Het is 30 graden in Spanje en 10 graden hier.\nSpanje is veel warmer.",
+          "waarom": "Veel warmer: dat is *much warmer*.",
+          "fout": {
+            "Spain is very warmer.": "*very* gebruik je bij een woord zoals *warm*. Hier staat *warmer*.",
+            "Spain is many warmer.": "*many* gebruik je bij dingen die je kunt tellen."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["That is the best song I have never heard.", "That is the best song I have always heard.", "That is the best song I have ever heard."],
+          "antwoord": "That is the best song I have ever heard.",
+          "vertaling": "Dat is het beste lied dat ik ooit heb gehoord.",
+          "waarom": "Ooit: dat is *ever*.",
+          "fout": {
+            "That is the best song I have never heard.": "*never* betekent: nooit. Past dat bij het beste lied?",
+            "That is the best song I have always heard.": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She is one of the nicest teacher at our school.", "She is one of the nicest teachers at our school.", "She is one of the nicest a teacher at our school."],
+          "antwoord": "She is one of the nicest teachers at our school.",
+          "vertaling": "Zij is een van de aardigste docenten van onze school.",
+          "waarom": "Na *one of the nicest* komen meer personen: *teachers*.",
+          "fout": {
+            "She is one of the nicest teacher at our school.": "Zij is er een van. Hoeveel docenten zijn er dan?",
+            "She is one of the nicest a teacher at our school.": "Zij is er een van. Hoeveel docenten zijn er dan?"
+          }
+        },
+        {
           "zin": "Adam is one of my best ___.",
           "opties": ["friend", "friends", "a friend"],
           "antwoord": "friends",
@@ -109,8 +154,19 @@
           }
         },
         {
+          "zin": "This exam was ___ difficult than I thought.",
+          "opties": ["least", "less", "little"],
+          "antwoord": "less",
+          "vertaling": "Dit examen was minder moeilijk dan ik dacht.",
+          "waarom": "Minder moeilijk: dat is *less difficult*.",
+          "fout": {
+            "least": "*least* betekent: het minst. Hier staat *than*.",
+            "little": "*little* betekent: weinig of klein. Hier vergelijk je twee dingen."
+          }
+        },
+        {
           "zin": "My new school is ___ than my old one.",
-          "opties": ["much better", "much good", "very better"],
+          "opties": ["much good", "very better", "much better"],
           "antwoord": "much better",
           "vertaling": "Mijn nieuwe school is veel beter dan mijn oude.",
           "waarom": "Voor een woord als *better* gebruik je *much*.",
@@ -121,7 +177,7 @@
         },
         {
           "zin": "That was the ___ interesting lesson of the week.",
-          "opties": ["least", "less", "little"],
+          "opties": ["less", "little", "least"],
           "antwoord": "least",
           "vertaling": "Dat was de minst interessante les van de week.",
           "waarom": "De minst interessante: dat is *the least interesting*.",
@@ -142,8 +198,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My phone is ___ newer than yours.",
+          "foutWoord": "very",
+          "antwoord": "much",
+          "vertaling": "Mijn telefoon is veel nieuwer dan die van jou.",
+          "waarom": "Voor een woord als *newer* gebruik je *much*, niet *very*.",
+          "tip": "Kijk naar stukjes als *than* en *one of the*. Wat hoort daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This is one of the oldest ___ in Scotland.",
+          "foutWoord": "castle",
+          "antwoord": "castles",
+          "vertaling": "Dit is een van de oudste kastelen van Schotland.",
+          "waarom": "Na *one of the oldest* komen meer dingen: *castles*.",
+          "tip": "Kijk naar stukjes als *than* en *one of the*. Wat hoort daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The train is ___ expensive than the plane.",
+          "foutWoord": "least",
+          "antwoord": "less",
+          "vertaling": "De trein is minder duur dan het vliegtuig.",
+          "waarom": "Er staat *than*. Dan gebruik je *less*.",
+          "tip": "Kijk naar stukjes als *than* en *one of the*. Wat hoort daarbij?"
+        },
+        {
+          "zin": "It is one of the ___ beaches in the world.",
+          "opties": ["most beautiful", "more beautiful", "beautiful"],
+          "antwoord": "most beautiful",
+          "vertaling": "Het is een van de mooiste stranden van de wereld.",
+          "waarom": "Er staat *one of the* voor. Dan gebruik je *most beautiful*.",
+          "fout": {
+            "more beautiful": "Dat gebruik je samen met *than*. Staat dat hier?",
+            "beautiful": "Kijk naar *one of the*. Blijft het woord dan hetzelfde?"
+          }
+        },
+        {
           "zin": "In summer Rome is ___ warmer than Amsterdam.",
-          "opties": ["very", "many", "much"],
+          "opties": ["much", "very", "many"],
           "antwoord": "much",
           "vertaling": "In de zomer is Rome veel warmer dan Amsterdam.",
           "waarom": "Voor een woord als *warmer* gebruik je *much*.",
@@ -161,6 +258,17 @@
           "fout": {
             "a few": "*a few* gebruik je bij dingen die je kunt tellen.",
             "very": "*very* staat voor een gewoon woord, zoals *cold*. Hier staat *colder*."
+          }
+        },
+        {
+          "zin": "Can you walk a bit ___?",
+          "opties": ["fast", "faster", "fastest"],
+          "antwoord": "faster",
+          "vertaling": "Kun je iets sneller lopen?",
+          "waarom": "Iets sneller: dat is *a bit faster*.",
+          "fout": {
+            "fast": "Je vergelijkt met hoe het nu gaat. Blijft het woord dan hetzelfde?",
+            "fastest": "*fastest* gebruik je na *the*."
           }
         }
       ]
@@ -181,6 +289,12 @@
           "waarom": "Eerst *your room*. Dan *is*. Dan *much bigger*. Dan *than mine*."
         },
         {
+          "vertaling": "Mijn nieuwe kamer is veel lichter dan de oude.",
+          "woorden": ["lighter", "old", "my", "much", "than", "room", "new", "the", "one", "is"],
+          "antwoord": "My new room is much lighter than the old one.",
+          "waarom": "Eerst *my new room*. Dan *is*. Dan *much lighter*. Dan *than the old one*."
+        },
+        {
           "vertaling": "Deze oefening is een beetje makkelijker dan de vorige.",
           "woorden": ["one", "exercise", "bit", "the", "this", "easier", "is", "a", "than", "last"],
           "antwoord": "This exercise is a bit easier than the last one.",
@@ -193,10 +307,46 @@
           "waarom": "Eerst *my bike*. Dan *is*. Dan *less heavy*. Dan *than yours*."
         },
         {
+          "vertaling": "Deze film is minder spannend dan het boek.",
+          "woorden": ["less", "this", "is", "the", "than", "exciting", "book", "film"],
+          "antwoord": "This film is less exciting than the book.",
+          "waarom": "Eerst *this film*. Dan *is*. Dan *less exciting*. Dan *than the book*."
+        },
+        {
+          "opdracht": "Vergelijk en let op de volgorde. Eén woord blijft over.",
+          "vertaling": "Een slak is veel langzamer dan een muis.",
+          "woorden": ["very", "than", "a", "mouse", "snail", "much", "slower", "a", "is"],
+          "over": "very",
+          "antwoord": "A snail is much slower than a mouse.",
+          "waarom": "Eerst *a snail*. Dan *is*. Dan *much slower*. Dan *than a mouse*."
+        },
+        {
+          "opdracht": "Vergelijk en let op de volgorde. Eén woord blijft over.",
+          "vertaling": "Die vraag was minder makkelijk dan deze.",
+          "woorden": ["was", "that", "this", "easy", "less", "question", "one", "than", "easier"],
+          "over": "easier",
+          "antwoord": "That question was less easy than this one.",
+          "waarom": "Eerst *that question*. Dan *was*. Dan *less easy*. Dan *than this one*."
+        },
+        {
+          "opdracht": "Vergelijk en let op de volgorde. Eén woord blijft over.",
+          "vertaling": "Zij is een van mijn beste vriendinnen.",
+          "woorden": ["best", "is", "she", "one", "my", "better", "of", "friends"],
+          "over": "better",
+          "antwoord": "She is one of my best friends.",
+          "waarom": "Eerst *she*. Dan *is*. Dan *one of my best*. Dan *friends*."
+        },
+        {
           "vertaling": "Zij is een van de beste spelers van het team.",
           "woorden": ["the", "one", "of", "team", "the", "is", "best", "she", "players", "in"],
           "antwoord": "She is one of the best players in the team.",
           "waarom": "Eerst *she*. Dan *is*. Dan *one of the best*. Dan *players*. Dan *in the team*."
+        },
+        {
+          "vertaling": "Jij bent een van de aardigste mensen die ik ken.",
+          "woorden": ["are", "you", "know", "one", "of", "nicest", "the", "I", "people"],
+          "antwoord": "You are one of the nicest people I know.",
+          "waarom": "Eerst *you*. Dan *are*. Dan *one of the nicest*. Dan *people*. Dan *I know*."
         },
         {
           "vertaling": "Het is het beste boek dat ik ooit heb gelezen.",
@@ -205,10 +355,41 @@
           "waarom": "Eerst *it*. Dan *is*. Dan *the best book*. Dan *I have ever read*."
         },
         {
+          "vertaling": "Ik voel me vandaag iets beter.",
+          "woorden": ["better", "a", "feel", "I", "today", "bit"],
+          "antwoord": "I feel a bit better today.",
+          "ookGoed": ["Today I feel a bit better."],
+          "waarom": "Eerst *I*. Dan *feel*. Dan *a bit better*. Dan *today*."
+        },
+        {
           "vertaling": "Mijn vader kookt veel beter dan ik.",
           "woorden": ["dad", "me", "cooks", "better", "than", "much", "my"],
           "antwoord": "My dad cooks much better than me.",
           "waarom": "Eerst *my dad*. Dan *cooks*. Dan *much better*. Dan *than me*."
+        },
+        {
+          "opdracht": "Zeg dat het verschil groot is. Gebruik *much*.",
+          "van": "Your dog is bigger than mine.",
+          "vertaling": "Jouw hond is veel groter dan die van mij.",
+          "woorden": ["is", "mine", "much", "bigger", "than", "your", "dog"],
+          "antwoord": "Your dog is much bigger than mine.",
+          "waarom": "Is het verschil groot? Dan zet je *much* voor een woord als *bigger*."
+        },
+        {
+          "opdracht": "Zeg dat het verschil groot is. Gebruik *much*.",
+          "van": "The plane is faster than the boat.",
+          "vertaling": "Het vliegtuig is veel sneller dan de boot.",
+          "woorden": ["is", "much", "boat", "faster", "the", "than", "the", "plane"],
+          "antwoord": "The plane is much faster than the boat.",
+          "waarom": "Is het verschil groot? Dan zet je *much* voor een woord als *bigger*."
+        },
+        {
+          "opdracht": "Zeg het met *less*. Begin met *The book*.",
+          "van": "The film is more interesting than the book.",
+          "vertaling": "Het boek is minder interessant dan de film.",
+          "woorden": ["less", "is", "film", "book", "interesting", "the", "the", "than"],
+          "antwoord": "The book is less interesting than the film.",
+          "waarom": "Na *less* verandert het woord niet: *interesting*."
         },
         {
           "vertaling": "Is deze jas minder duur dan die daar?",
@@ -217,10 +398,22 @@
           "waarom": "Eerst *is*. Dan *this jacket*. Dan *less expensive*. Dan *than that one*."
         },
         {
+          "vertaling": "Het is de slechtste pizza die ik ooit heb gegeten.",
+          "woorden": ["ever", "have", "eaten", "I", "is", "pizza", "it", "worst", "the"],
+          "antwoord": "It is the worst pizza I have ever eaten.",
+          "waarom": "Eerst *it*. Dan *is*. Dan *the worst pizza*. Dan *I have ever eaten*."
+        },
+        {
           "vertaling": "Hij is een van mijn oudste vrienden.",
           "woorden": ["oldest", "my", "friends", "of", "he", "one", "is"],
           "antwoord": "He is one of my oldest friends.",
           "waarom": "Eerst *he*. Dan *is*. Dan *one of my oldest*. Dan *friends*."
+        },
+        {
+          "vertaling": "Is zijn huis veel groter dan dat van ons?",
+          "woorden": ["house", "much", "is", "than", "ours", "his", "bigger"],
+          "antwoord": "Is his house much bigger than ours?",
+          "waarom": "Eerst *is*. Dan *his house*. Dan *much bigger*. Dan *than ours*."
         }
       ]
     },
@@ -277,6 +470,20 @@
           }
         },
         {
+          "woord": "much + strong",
+          "zin": "A horse is ___ than a cat.",
+          "antwoord": "much stronger",
+          "vertaling": "Een paard is veel sterker dan een kat.",
+          "waarom": "Na *much* verandert *strong*: *stronger*.",
+          "fout": {
+            "much strong": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "much strongest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "much more strong": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "stronger": "Bijna goed. *much* mist nog.",
+            "very stronger": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
           "woord": "old",
           "zin": "This is one of the ___ houses in the village.",
           "antwoord": "oldest",
@@ -286,6 +493,48 @@
             "older": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *the* ervoor.",
             "old": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
             "most old": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "much hot",
+          "zin": "My soup is ___ than yours.",
+          "antwoord": "much hotter",
+          "vertaling": "Mijn soep is veel heter dan die van jou.",
+          "waarom": "Na *much* verandert *hot*: *hotter*.",
+          "fout": {
+            "much hot": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "much hottest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "much more hot": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "much hoter": "Bijna goed. Kijk goed naar de spelling, of zet er *more* voor.",
+            "hotter": "Bijna goed. *much* mist nog.",
+            "very hotter": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "bigger",
+          "zin": "This is one of the ___ shops in town.",
+          "antwoord": "biggest",
+          "vertaling": "Dit is een van de grootste winkels van de stad.",
+          "waarom": "Na *the* verandert *big*: *biggest*.",
+          "fout": {
+            "bigger": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *the* ervoor.",
+            "big": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
+            "most big": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*.",
+            "bigest": "Bijna goed. Kijk goed naar de spelling. Sommige woorden zijn onregelmatig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "least comfortable",
+          "zin": "The old sofa was ___ than this one.",
+          "antwoord": "less comfortable",
+          "vertaling": "De oude bank was minder comfortabel dan deze.",
+          "waarom": "Na *less* verandert het woord niet: *comfortable*.",
+          "fout": {
+            "less more comfortable": "Bijna goed. Na *less* verandert het woord niet.",
+            "least comfortable": "*least* betekent: het minst. Hier staat *than*."
           }
         },
         {
@@ -300,6 +549,17 @@
             "much expensiver": "Bijna goed. Kijk goed naar de spelling, of zet er *more* voor.",
             "more expensive": "Bijna goed. *much* mist nog.",
             "very more expensive": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "woord": "less + easy",
+          "zin": "The second test was ___ than the first one.",
+          "antwoord": "less easy",
+          "vertaling": "De tweede toets was minder makkelijk dan de eerste.",
+          "waarom": "Na *less* verandert het woord niet: *easy*.",
+          "fout": {
+            "less easier": "Bijna goed. Na *less* verandert het woord niet.",
+            "least easy": "*least* betekent: het minst. Hier staat *than*."
           }
         },
         {
@@ -345,6 +605,43 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het verschil groot is. Gebruik *much*. Typ de hele zin.",
+          "van": "My bag is heavier than yours.",
+          "vertaling": "Mijn tas is veel zwaarder dan die van jou.",
+          "antwoord": "My bag is much heavier than yours.",
+          "waarom": "Is het verschil groot? Dan zet je *much* voor een woord als *bigger*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het verschil groot is. Gebruik *much*. Typ de hele zin.",
+          "van": "Rome is warmer than London.",
+          "vertaling": "Rome is veel warmer dan Londen.",
+          "antwoord": "Rome is much warmer than London.",
+          "waarom": "Is het verschil groot? Dan zet je *much* voor een woord als *bigger*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *less*. Begin met *The black coat*. Typ de hele zin.",
+          "van": "The blue coat is more expensive than the black coat.",
+          "vertaling": "De zwarte jas is minder duur dan de blauwe jas.",
+          "antwoord": "The black coat is less expensive than the blue coat.",
+          "ookGoed": ["The black coat is less expensive than the blue one."],
+          "waarom": "Na *less* verandert het woord niet: *expensive*."
+        },
+        {
+          "woord": "long",
+          "zin": "It is one of the ___ rivers in Europe.",
+          "antwoord": "longest",
+          "vertaling": "Het is een van de langste rivieren van Europa.",
+          "waarom": "Na *the* verandert *long*: *longest*.",
+          "fout": {
+            "longer": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *the* ervoor.",
+            "long": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
+            "most long": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*."
+          }
+        },
+        {
           "woord": "a bit + short",
           "zin": "My sister is ___ than me.",
           "antwoord": "a bit shorter",
@@ -371,21 +668,38 @@
             "less more interesting": "Bijna goed. Na *less* verandert het woord niet.",
             "least interesting": "*least* betekent: het minst. Hier staat *than*."
           }
+        },
+        {
+          "woord": "a bit + loud",
+          "zin": "Can you speak ___, please?",
+          "antwoord": "a bit louder",
+          "ookGoed": {
+            "a little louder": "*a little* betekent hetzelfde als *a bit*. Dat is ook goed."
+          },
+          "vertaling": "Kunt u iets harder praten, alstublieft?",
+          "waarom": "Na *a bit* verandert *loud*: *louder*.",
+          "fout": {
+            "a bit loud": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "a bit loudest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "a bit more loud": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "louder": "Bijna goed. *a bit* mist nog.",
+            "very louder": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Lees over de vakantie van Nina. Gebruik de woorden die erbij staan in de goede vorm.",
-      "verhaal": "A week in Rome",
+      "titel": "Maak de teksten af",
+      "opdracht": "Gebruik de woorden die erbij staan in de goede vorm.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Na *much* en *a bit* verandert het woord, zoals *bigger*. Na *less* verandert het niet. Na *one of the* komt een woord als *biggest*."
       },
       "vragen": [
         {
+          "tekst": "A week in Rome",
           "woord": "much + big",
           "zin": "Our hotel in Rome was ___ than our house.",
           "antwoord": "much bigger",
@@ -490,6 +804,175 @@
             "nice": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
             "most nice": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*.",
             "niceest": "Bijna goed. Kijk goed naar de spelling. Sommige woorden zijn onregelmatig."
+          }
+        },
+        {
+          "tekst": "The new boy",
+          "woord": "much + tall",
+          "zin": "Yusuf is new in our class. He is ___ than our teacher!",
+          "antwoord": "much taller",
+          "vertaling": "Yusuf is nieuw in onze klas. Hij is veel langer dan onze docent!",
+          "waarom": "Na *much* verandert *tall*: *taller*.",
+          "fout": {
+            "much tall": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "much tallest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "much more tall": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "taller": "Bijna goed. *much* mist nog.",
+            "very taller": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "woord": "a bit + good",
+          "zin": "His Dutch is good, but his English is ___.",
+          "antwoord": "a bit better",
+          "ookGoed": {
+            "a little better": "*a little* betekent hetzelfde als *a bit*. Dat is ook goed."
+          },
+          "vertaling": "Zijn Nederlands is goed, maar zijn Engels is iets beter.",
+          "waarom": "Na *a bit* verandert *good*: *better*.",
+          "fout": {
+            "a bit more good": "Bijna goed. Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "a bit gooder": "Bijna goed. Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "a bit badder": "Bijna goed. Dit is een onregelmatig woord. Kijk in de uitleg.",
+            "a bit good": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "a bit best": "Bijna goed. Die vorm gebruik je na *the*.",
+            "better": "Bijna goed. *a bit* mist nog.",
+            "very better": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "woord": "less + spicy",
+          "zin": "He says our food is ___ than the food in his country.",
+          "antwoord": "less spicy",
+          "vertaling": "Hij zegt dat ons eten minder pittig is dan het eten in zijn land.",
+          "waarom": "Na *less* verandert het woord niet: *spicy*.",
+          "fout": {
+            "less spicier": "Bijna goed. Na *less* verandert het woord niet.",
+            "least spicy": "*least* betekent: het minst. Hier staat *than*."
+          }
+        },
+        {
+          "woord": "strange",
+          "zin": "One day he makes soup for us. It is one of the ___ soups I have ever eaten.",
+          "antwoord": "strangest",
+          "vertaling": "Op een dag maakt hij soep voor ons. Het is een van de vreemdste soepen die ik ooit heb gegeten.",
+          "waarom": "Na *the* verandert *strange*: *strangest*.",
+          "fout": {
+            "stranger": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *the* ervoor.",
+            "strange": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
+            "most strange": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*.",
+            "strangeest": "Bijna goed. Kijk goed naar de spelling. Sommige woorden zijn onregelmatig."
+          }
+        },
+        {
+          "woord": "much + hot",
+          "zin": "I drink three glasses of water, but my mouth is ___ than before!",
+          "antwoord": "much hotter",
+          "vertaling": "Ik drink drie glazen water, maar mijn mond is veel heter dan eerst!",
+          "waarom": "Na *much* verandert *hot*: *hotter*.",
+          "fout": {
+            "much hot": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "much hottest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "much more hot": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "much hoter": "Bijna goed. Kijk goed naar de spelling, of zet er *more* voor.",
+            "hotter": "Bijna goed. *much* mist nog.",
+            "very hotter": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "woord": "good",
+          "zin": "Yusuf laughs. Now he is one of my ___ friends.",
+          "antwoord": "best",
+          "vertaling": "Yusuf lacht. Nu is hij een van mijn beste vrienden.",
+          "waarom": "Na *one of my* verandert *good*: *best*.",
+          "fout": {
+            "better": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *one of my* ervoor.",
+            "good": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
+            "most good": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*.",
+            "goodest": "Bijna goed. Kijk goed naar de spelling. Sommige woorden zijn onregelmatig."
+          }
+        },
+        {
+          "tekst": "The snail race",
+          "woord": "slow",
+          "zin": "Every summer there is a snail race in our village. It is one of the ___ races in the world.",
+          "antwoord": "slowest",
+          "vertaling": "Elke zomer is er een slakkenrace in ons dorp. Het is een van de langzaamste wedstrijden van de wereld.",
+          "waarom": "Na *the* verandert *slow*: *slowest*.",
+          "fout": {
+            "slower": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *the* ervoor.",
+            "slow": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
+            "most slow": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*."
+          }
+        },
+        {
+          "woord": "much + small",
+          "zin": "My snail is called Turbo. He is ___ than the other snails.",
+          "antwoord": "much smaller",
+          "vertaling": "Mijn slak heet Turbo. Hij is veel kleiner dan de andere slakken.",
+          "waarom": "Na *much* verandert *small*: *smaller*.",
+          "fout": {
+            "much small": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "much smallest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "much more small": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "smaller": "Bijna goed. *much* mist nog.",
+            "very smaller": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "woord": "a bit + fast",
+          "zin": "This year the snails are ___ than last year, because it is raining.",
+          "antwoord": "a bit faster",
+          "ookGoed": {
+            "a little faster": "*a little* betekent hetzelfde als *a bit*. Dat is ook goed."
+          },
+          "vertaling": "Dit jaar zijn de slakken iets sneller dan vorig jaar, want het regent.",
+          "waarom": "Na *a bit* verandert *fast*: *faster*.",
+          "fout": {
+            "a bit fast": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "a bit fastest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "a bit more fast": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "faster": "Bijna goed. *a bit* mist nog.",
+            "very faster": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
+          }
+        },
+        {
+          "woord": "less + interesting",
+          "zin": "After ten minutes Turbo stops. The race is ___ than the grass.",
+          "antwoord": "less interesting",
+          "vertaling": "Na tien minuten stopt Turbo. De wedstrijd is minder interessant dan het gras.",
+          "waarom": "Na *less* verandert het woord niet: *interesting*.",
+          "fout": {
+            "less more interesting": "Bijna goed. Na *less* verandert het woord niet.",
+            "least interesting": "*least* betekent: het minst. Hier staat *than*."
+          }
+        },
+        {
+          "woord": "funny",
+          "zin": "He is last. \"That was the ___ race I have ever seen!\" says Grandpa.",
+          "antwoord": "funniest",
+          "vertaling": "Hij is laatste. \"Dat was de grappigste wedstrijd die ik ooit heb gezien!\" zegt opa.",
+          "waarom": "Na *the* verandert *funny*: *funniest*.",
+          "fout": {
+            "funnier": "Bijna goed. Die vorm gebruik je met *than*. Hier staat *the* ervoor.",
+            "funny": "Bijna goed. Dit woord moet nog veranderen. Kijk naar *the*.",
+            "most funny": "Bijna goed. Dit is een kort woord. Dan gebruik je geen *most*.",
+            "funnyest": "Bijna goed. Kijk goed naar de spelling. Sommige woorden zijn onregelmatig."
+          }
+        },
+        {
+          "woord": "much + happy",
+          "zin": "But Turbo is ___ now. He has eaten half the grass!",
+          "antwoord": "much happier",
+          "vertaling": "Maar Turbo is nu veel blijer. Hij heeft het halve gras opgegeten!",
+          "waarom": "Na *much* verandert *happy*: *happier*.",
+          "fout": {
+            "much happy": "Bijna goed. Kijk naar *than*. Dan verandert het laatste woord.",
+            "much happiest": "Bijna goed. Die vorm gebruik je na *the*.",
+            "much more happy": "Bijna goed. Dit is een kort woord. Zet *er* achter het woord, zonder *more*.",
+            "much happyer": "Bijna goed. Kijk goed naar de spelling, of zet er *more* voor.",
+            "happier": "Bijna goed. *much* mist nog.",
+            "very happier": "Voor zo'n woord gebruik je geen *very*. Kijk wat erbij staat."
           }
         }
       ]

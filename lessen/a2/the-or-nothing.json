@@ -2,7 +2,7 @@
   "id": "the-or-nothing",
   "niveau": "a2",
   "titel": "Articles: the or no article",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les weet je wanneer je *the* gebruikt, en wanneer niets.",
   "uitleg": [
     {
@@ -69,7 +69,7 @@
         },
         {
           "zin": "He wants to walk on ___ one day.",
-          "opties": ["moon", "the moon"],
+          "opties": ["the moon", "moon"],
           "antwoord": "the moon",
           "vertaling": "Hij wil ooit op de maan lopen.",
           "waarom": "Er is er maar één van. Dan gebruik je *the*.",
@@ -79,7 +79,7 @@
         },
         {
           "zin": "We have ___ at seven o'clock.",
-          "opties": ["breakfast", "the breakfast"],
+          "opties": ["the breakfast", "breakfast"],
           "antwoord": "breakfast",
           "vertaling": "Wij ontbijten om zeven uur.",
           "waarom": "Bij een maaltijd staat geen *the*.",
@@ -88,8 +88,18 @@
           }
         },
         {
+          "zin": "My parents don't drink ___.",
+          "opties": ["the coffee", "coffee"],
+          "antwoord": "coffee",
+          "vertaling": "Mijn ouders drinken geen koffie.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*.",
+          "fout": {
+            "the coffee": "Hier staat *the* erbij. Gaat het hier over iets wat je kunt aanwijzen, of over iets in het algemeen?"
+          }
+        },
+        {
           "zin": "___ in this shop is too loud.",
-          "opties": ["music", "the music"],
+          "opties": ["the music", "music"],
           "antwoord": "the music",
           "vertaling": "De muziek in deze winkel is te hard.",
           "waarom": "Je weet precies welke het is. Dan gebruik je *the*.",
@@ -98,13 +108,53 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We had dinner at eight.", "We had the dinner at eight."],
+          "antwoord": "We had dinner at eight.",
+          "vertaling": "Wij aten om acht uur.",
+          "waarom": "Bij een maaltijd staat geen *the*.",
+          "fout": {
+            "We had the dinner at eight.": "Hier staat *the* erbij. Dit is een maaltijd. Kijk in de uitleg wat je dan doet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The sky was full of stars.", "Sky was full of stars."],
+          "antwoord": "The sky was full of stars.",
+          "vertaling": "De lucht was vol sterren.",
+          "waarom": "Er is er maar één van. Dan gebruik je *the*.",
+          "fout": {
+            "Sky was full of stars.": "Hier mist *the*. Hoeveel zijn er hiervan in de hele wereld?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She was born in the France.", "She was born in France."],
+          "antwoord": "She was born in France.",
+          "vertaling": "Zij is in Frankrijk geboren.",
+          "waarom": "Bij een land of een stad staat geen *the*.",
+          "fout": {
+            "She was born in the France.": "Hier staat *the* erbij. Dit is een land of een stad. Kijk in de uitleg wat je dan doet."
+          }
+        },
+        {
           "zin": "I want to live in ___.",
-          "opties": ["the Italy", "Italy"],
+          "opties": ["Italy", "the Italy"],
           "antwoord": "Italy",
           "vertaling": "Ik wil in Italië wonen.",
           "waarom": "Bij een land of een stad staat geen *the*.",
           "fout": {
             "the Italy": "Hier staat *the* erbij. Dit is een land of een stad. Kijk in de uitleg wat je dan doet."
+          }
+        },
+        {
+          "zin": "___ is terrible today.",
+          "opties": ["weather", "the weather"],
+          "antwoord": "the weather",
+          "vertaling": "Het weer is vandaag vreselijk.",
+          "waarom": "Je weet precies welke het is. Dan gebruik je *the*.",
+          "fout": {
+            "weather": "Hier mist *the*. Weet je welke het is, of gaat het over alles?"
           }
         },
         {
@@ -119,7 +169,7 @@
         },
         {
           "zin": "___ sleep a lot.",
-          "opties": ["cats", "the cats"],
+          "opties": ["the cats", "cats"],
           "antwoord": "cats",
           "vertaling": "Katten slapen veel.",
           "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*.",
@@ -129,7 +179,7 @@
         },
         {
           "zin": "My sister is ill. She is in ___.",
-          "opties": ["the bed", "bed"],
+          "opties": ["bed", "the bed"],
           "antwoord": "bed",
           "vertaling": "Mijn zus is ziek. Zij ligt in bed.",
           "waarom": "Bij deze plek staat geen *the*. Je gaat er vaak heen.",
@@ -138,8 +188,48 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ sun is very hot.",
+          "foutWoord": "a",
+          "antwoord": "the",
+          "vertaling": "De zon is heel heet.",
+          "waarom": "Er is maar één zon. Dan gebruik je *the*.",
+          "tip": "Van welk ding is er maar één, of weet je precies welke het is? Kijk welk woord daarvoor staat."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He looked at ___ moon all night.",
+          "foutWoord": "a",
+          "antwoord": "the",
+          "vertaling": "Hij keek de hele nacht naar de maan.",
+          "waarom": "Er is maar één maan. Dan gebruik je *the*.",
+          "tip": "Van welk ding is er maar één, of weet je precies welke het is? Kijk welk woord daarvoor staat."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Where is ___ key of this door?",
+          "foutWoord": "a",
+          "antwoord": "the",
+          "vertaling": "Waar is de sleutel van deze deur?",
+          "waarom": "Je weet precies welke sleutel het is. Dan gebruik je *the*.",
+          "tip": "Van welk ding is er maar één, of weet je precies welke het is? Kijk welk woord daarvoor staat."
+        },
+        {
+          "zin": "He goes to ___ by train.",
+          "opties": ["the work", "work"],
+          "antwoord": "work",
+          "vertaling": "Hij gaat met de trein naar zijn werk.",
+          "waarom": "Bij deze plek staat geen *the*. Je gaat er vaak heen.",
+          "fout": {
+            "the work": "Hier staat *the* erbij. Dit is een plek waar je vaak heen gaat. Kijk in de uitleg wat je dan doet."
+          }
+        },
+        {
           "zin": "___ of my bike are gone!",
-          "opties": ["the keys", "keys"],
+          "opties": ["keys", "the keys"],
           "antwoord": "the keys",
           "vertaling": "De sleutels van mijn fiets zijn weg!",
           "waarom": "Je weet precies welke het is. Dan gebruik je *the*.",
@@ -155,6 +245,16 @@
           "waarom": "Bij een sport staat geen *the*.",
           "fout": {
             "the tennis": "Hier staat *the* erbij. Dit is een sport. Kijk in de uitleg wat je dan doet."
+          }
+        },
+        {
+          "zin": "They play ___ on Mondays.",
+          "opties": ["basketball", "the basketball"],
+          "antwoord": "basketball",
+          "vertaling": "Zij basketballen op maandag.",
+          "waarom": "Bij een sport staat geen *the*.",
+          "fout": {
+            "the basketball": "Hier staat *the* erbij. Dit is een sport. Kijk in de uitleg wat je dan doet."
           }
         }
       ]
@@ -175,6 +275,12 @@
           "waarom": "Eerst *my brother*. Dan *loves*. Dan *old cars*."
         },
         {
+          "vertaling": "Zij houdt van klassieke muziek.",
+          "woorden": ["classical", "music", "she", "likes"],
+          "antwoord": "She likes classical music.",
+          "waarom": "Eerst *she*. Dan *likes*. Dan *classical music*."
+        },
+        {
           "vertaling": "De kinderen zijn op school.",
           "woorden": ["children", "school", "at", "are", "the"],
           "antwoord": "The children are at school.",
@@ -188,16 +294,62 @@
           "waarom": "Eerst *we*. Dan *play*. Dan *football*. Dan *in the park*."
         },
         {
+          "vertaling": "De sterren zijn vanavond prachtig.",
+          "woorden": ["are", "stars", "beautiful", "tonight", "the"],
+          "antwoord": "The stars are beautiful tonight.",
+          "ookGoed": ["Tonight the stars are beautiful."],
+          "waarom": "Eerst *the stars*. Dan *are*. Dan *beautiful*. Dan *tonight*."
+        },
+        {
+          "opdracht": "Maak een zin. Kijk goed waar *the* hoort. Eén woord blijft over.",
+          "vertaling": "De baby gaat om zeven uur naar bed.",
+          "woorden": ["goes", "seven", "the", "to", "bed", "at", "a", "baby"],
+          "over": "a",
+          "antwoord": "The baby goes to bed at seven.",
+          "ookGoed": ["At seven the baby goes to bed."],
+          "waarom": "Eerst *the baby*. Dan *goes*. Dan *to bed*. Dan *at seven*."
+        },
+        {
+          "opdracht": "Maak een zin. Kijk goed waar *the* hoort. Eén woord blijft over.",
+          "vertaling": "Honden zijn goede vrienden.",
+          "woorden": ["friends", "are", "dogs", "the", "good"],
+          "over": "the",
+          "antwoord": "Dogs are good friends.",
+          "waarom": "Eerst *dogs*. Dan *are*. Dan *good friends*."
+        },
+        {
+          "opdracht": "Maak een zin. Kijk goed waar *the* hoort. Eén woord blijft over.",
+          "vertaling": "Zij hockeyt na school.",
+          "woorden": ["hockey", "plays", "she", "the", "after", "school"],
+          "over": "the",
+          "antwoord": "She plays hockey after school.",
+          "ookGoed": ["After school she plays hockey."],
+          "waarom": "Eerst *she*. Dan *plays*. Dan *hockey*. Dan *after school*."
+        },
+        {
           "vertaling": "Olifanten zijn heel slim.",
           "woorden": ["are", "clever", "elephants", "very"],
           "antwoord": "Elephants are very clever.",
           "waarom": "Eerst *elephants*. Dan *are*. Dan *very clever*."
         },
         {
+          "vertaling": "Mijn vader gaat met de fiets naar zijn werk.",
+          "woorden": ["goes", "by", "my", "work", "dad", "to", "bike"],
+          "antwoord": "My dad goes to work by bike.",
+          "waarom": "Eerst *my dad*. Dan *goes*. Dan *to work*. Dan *by bike*."
+        },
+        {
           "vertaling": "De appels in deze winkel zijn duur.",
           "woorden": ["this", "expensive", "the", "in", "shop", "are", "apples"],
           "antwoord": "The apples in this shop are expensive.",
           "waarom": "Eerst *the apples*. Dan *in this shop*. Dan *are*. Dan *expensive*."
+        },
+        {
+          "vertaling": "Wij ontbijten in de keuken.",
+          "woorden": ["breakfast", "the", "have", "kitchen", "in", "we"],
+          "antwoord": "We have breakfast in the kitchen.",
+          "ookGoed": ["In the kitchen we have breakfast."],
+          "waarom": "Eerst *we*. Dan *have*. Dan *breakfast*. Dan *in the kitchen*."
         },
         {
           "vertaling": "Ik eet om zes uur.",
@@ -207,10 +359,40 @@
           "waarom": "Eerst *I*. Dan *have*. Dan *dinner*. Dan *at six*."
         },
         {
+          "opdracht": "Zeg het in het algemeen: over alles.",
+          "van": "I like the old cars in this museum.",
+          "vertaling": "Ik hou van oude auto's.",
+          "woorden": ["like", "I", "cars", "old"],
+          "antwoord": "I like old cars.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*."
+        },
+        {
+          "opdracht": "Zeg het in het algemeen: over alles.",
+          "van": "The books in this shop are expensive.",
+          "vertaling": "Boeken zijn duur.",
+          "woorden": ["expensive", "books", "are"],
+          "antwoord": "Books are expensive.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*."
+        },
+        {
+          "opdracht": "Zeg het in het algemeen: over alles.",
+          "van": "She loves the chocolate from this shop.",
+          "vertaling": "Zij is dol op chocola.",
+          "woorden": ["chocolate", "she", "loves"],
+          "antwoord": "She loves chocolate.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*."
+        },
+        {
           "vertaling": "De wereld is heel groot.",
           "woorden": ["very", "world", "big", "the", "is"],
           "antwoord": "The world is very big.",
           "waarom": "Eerst *the world*. Dan *is*. Dan *very big*."
+        },
+        {
+          "vertaling": "De melk in de koelkast is oud.",
+          "woorden": ["is", "the", "milk", "in", "the", "fridge", "old"],
+          "antwoord": "The milk in the fridge is old.",
+          "waarom": "Eerst *the milk*. Dan *in the fridge*. Dan *is*. Dan *old*."
         },
         {
           "vertaling": "Papa is 's morgens op zijn werk.",
@@ -218,6 +400,12 @@
           "antwoord": "Dad is at work in the morning.",
           "ookGoed": ["In the morning Dad is at work."],
           "waarom": "Eerst *Dad*. Dan *is*. Dan *at work*. Dan *in the morning*."
+        },
+        {
+          "vertaling": "Kinderen hebben veel slaap nodig.",
+          "woorden": ["sleep", "children", "need", "a", "of", "lot"],
+          "antwoord": "Children need a lot of sleep.",
+          "waarom": "Eerst *children*. Dan *need*. Dan *a lot of*. Dan *sleep*."
         }
       ]
     },
@@ -268,6 +456,18 @@
           }
         },
         {
+          "woord": "fish",
+          "zin": "My brother doesn't eat ___.",
+          "antwoord": "fish",
+          "vertaling": "Mijn broer eet geen vis.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*.",
+          "fout": {
+            "the fish": "Bijna goed. Gaat het hier over iets wat je kunt aanwijzen, of over iets in het algemeen?",
+            "a fish": "Hier past geen *a*.",
+            "an fish": "Hier past geen *an*."
+          }
+        },
+        {
           "woord": "water",
           "zin": "___ in this lake is cold.",
           "antwoord": "the water",
@@ -280,6 +480,45 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "the bed",
+          "zin": "I am going to ___.",
+          "antwoord": "bed",
+          "vertaling": "Ik ga naar bed.",
+          "waarom": "Bij deze plek staat geen *the*. Je gaat er vaak heen.",
+          "fout": {
+            "the bed": "Bijna goed. Dit is een plek waar je vaak heen gaat. Kijk in de uitleg wat je dan doet.",
+            "a bed": "Hier past geen *a*.",
+            "an bed": "Hier past geen *an*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "moon",
+          "zin": "Is there water on ___?",
+          "antwoord": "the moon",
+          "vertaling": "Is er water op de maan?",
+          "waarom": "Er is er maar één van. Dan gebruik je *the*.",
+          "fout": {
+            "moon": "Bijna goed. Hoeveel zijn er hiervan in de hele wereld?",
+            "a moon": "Hier past geen *a*.",
+            "an moon": "Hier past geen *an*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "the Italian",
+          "zin": "He is learning ___.",
+          "antwoord": "Italian",
+          "vertaling": "Hij leert Italiaans.",
+          "waarom": "Bij een taal staat geen *the*.",
+          "fout": {
+            "the italian": "Bijna goed. Dit is een taal. Kijk in de uitleg wat je dan doet.",
+            "a italian": "Hier past geen *a*.",
+            "an italian": "Hier past geen *an*."
+          }
+        },
+        {
           "woord": "home",
           "zin": "Grandpa is at ___.",
           "antwoord": "home",
@@ -289,6 +528,18 @@
             "the home": "Bijna goed. Dit is een plek waar je vaak heen gaat. Kijk in de uitleg wat je dan doet.",
             "a home": "Hier past geen *a*.",
             "an home": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "breakfast",
+          "zin": "They have ___ at six.",
+          "antwoord": "breakfast",
+          "vertaling": "Zij ontbijten om zes uur.",
+          "waarom": "Bij een maaltijd staat geen *the*.",
+          "fout": {
+            "the breakfast": "Bijna goed. Dit is een maaltijd. Kijk in de uitleg wat je dan doet.",
+            "a breakfast": "Hier past geen *a*.",
+            "an breakfast": "Hier past geen *an*."
           }
         },
         {
@@ -328,6 +579,42 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het in het algemeen: over alles. Typ de hele zin.",
+          "van": "The horses on this farm are strong.",
+          "vertaling": "Paarden zijn sterk.",
+          "antwoord": "Horses are strong.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het in het algemeen: over alles. Typ de hele zin.",
+          "van": "I hate the rain today.",
+          "vertaling": "Ik heb een hekel aan regen.",
+          "antwoord": "I hate rain.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "Your dad is at work.",
+          "vertaling": "Is jouw vader op zijn werk?",
+          "antwoord": "Is your dad at work?",
+          "waarom": "Bij *at work* staat geen *the*. Je gaat er vaak heen."
+        },
+        {
+          "woord": "children",
+          "zin": "___ in my street play outside.",
+          "antwoord": "the children",
+          "vertaling": "De kinderen in mijn straat spelen buiten.",
+          "waarom": "Je weet precies welke het is. Dan gebruik je *the*.",
+          "fout": {
+            "children": "Bijna goed. Weet je welke het is, of gaat het over alles?",
+            "a children": "Hier past geen *a*.",
+            "an children": "Hier past geen *an*."
+          }
+        },
+        {
           "woord": "English",
           "zin": "He speaks ___ very well.",
           "antwoord": "English",
@@ -350,20 +637,32 @@
             "a scissors": "Hier past geen *a*.",
             "an scissors": "Hier past geen *an*."
           }
+        },
+        {
+          "woord": "Spain",
+          "zin": "We went to ___ last summer.",
+          "antwoord": "Spain",
+          "vertaling": "Wij gingen vorige zomer naar Spanje.",
+          "waarom": "Bij een land of een stad staat geen *the*.",
+          "fout": {
+            "the spain": "Bijna goed. Dit is een land of een stad. Kijk in de uitleg wat je dan doet.",
+            "a spain": "Hier past geen *a*.",
+            "an spain": "Hier past geen *an*."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Omar verhuist naar Londen. Typ het woord dat erbij staat. Zet er *the* voor als dat moet.",
-      "verhaal": "Omar in London",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ het woord dat erbij staat. Zet er *the* voor als dat moet.",
       "fout": {
         "anders": "Typ het woord dat erbij staat. Beslis of *the* ervoor hoort."
       },
       "vragen": [
         {
+          "tekst": "Omar in London",
           "woord": "London",
           "zin": "Omar moved to ___ last year.",
           "antwoord": "London",
@@ -457,6 +756,152 @@
             "world": "Bijna goed. Hoeveel zijn er hiervan in de hele wereld?",
             "a world": "Hier past geen *a*.",
             "an world": "Hier past geen *an*."
+          }
+        },
+        {
+          "tekst": "A letter from Iceland",
+          "woord": "Iceland",
+          "zin": "Dear Grandma, we are in ___!",
+          "antwoord": "Iceland",
+          "vertaling": "Lieve oma, wij zijn in IJsland!",
+          "waarom": "Bij een land of een stad staat geen *the*.",
+          "fout": {
+            "the iceland": "Bijna goed. Dit is een land of een stad. Kijk in de uitleg wat je dan doet.",
+            "a iceland": "Hier past geen *a*.",
+            "an iceland": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "sun",
+          "zin": "It is summer, and ___ shines all night!",
+          "antwoord": "the sun",
+          "vertaling": "Het is zomer, en de zon schijnt de hele nacht!",
+          "waarom": "Er is er maar één van. Dan gebruik je *the*.",
+          "fout": {
+            "sun": "Bijna goed. Hoeveel zijn er hiervan in de hele wereld?",
+            "a sun": "Hier past geen *a*.",
+            "an sun": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "bed",
+          "zin": "I can't sleep. I was in ___ at eleven, but it was still light.",
+          "antwoord": "bed",
+          "vertaling": "Ik kan niet slapen. Ik lag om elf uur in bed, maar het was nog licht.",
+          "waarom": "Bij deze plek staat geen *the*. Je gaat er vaak heen.",
+          "fout": {
+            "the bed": "Bijna goed. Dit is een plek waar je vaak heen gaat. Kijk in de uitleg wat je dan doet.",
+            "a bed": "Hier past geen *a*.",
+            "an bed": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "fish",
+          "zin": "We eat ___ every day.",
+          "antwoord": "fish",
+          "vertaling": "Wij eten elke dag vis.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*.",
+          "fout": {
+            "the fish": "Bijna goed. Gaat het hier over iets wat je kunt aanwijzen, of over iets in het algemeen?",
+            "a fish": "Hier past geen *a*.",
+            "an fish": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "lunch",
+          "zin": "Yesterday we had ___ next to a volcano.",
+          "antwoord": "lunch",
+          "vertaling": "Gisteren lunchten wij naast een vulkaan.",
+          "waarom": "Bij een maaltijd staat geen *the*.",
+          "fout": {
+            "the lunch": "Bijna goed. Dit is een maaltijd. Kijk in de uitleg wat je dan doet.",
+            "a lunch": "Hier past geen *a*.",
+            "an lunch": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "ground",
+          "zin": "___ there was warm under my feet!",
+          "antwoord": "the ground",
+          "vertaling": "De grond was daar warm onder mijn voeten!",
+          "waarom": "Je weet precies welke het is. Dan gebruik je *the*.",
+          "fout": {
+            "ground": "Bijna goed. Weet je welke het is, of gaat het over alles?",
+            "a ground": "Hier past geen *a*.",
+            "an ground": "Hier past geen *an*."
+          }
+        },
+        {
+          "tekst": "Max and the cat",
+          "woord": "cats",
+          "zin": "My dog Max doesn't like ___.",
+          "antwoord": "cats",
+          "vertaling": "Mijn hond Max houdt niet van katten.",
+          "waarom": "Je praat over iets in het algemeen. Dan staat er geen *the*.",
+          "fout": {
+            "the cats": "Bijna goed. Gaat het hier over iets wat je kunt aanwijzen, of over iets in het algemeen?",
+            "a cats": "Hier past geen *a*.",
+            "an cats": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "cat",
+          "zin": "But he loves ___ next door.",
+          "antwoord": "the cat",
+          "vertaling": "Maar hij is dol op de kat van de buren.",
+          "waarom": "Je weet precies welke het is. Dan gebruik je *the*.",
+          "fout": {
+            "cat": "Bijna goed. Weet je welke het is, of gaat het over alles?",
+            "a cat": "Hier past geen *a*.",
+            "an cat": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "school",
+          "zin": "When I am at ___, they sleep together in our garden.",
+          "antwoord": "school",
+          "vertaling": "Als ik op school ben, slapen zij samen in onze tuin.",
+          "waarom": "Bij deze plek staat geen *the*. Je gaat er vaak heen.",
+          "fout": {
+            "the school": "Bijna goed. Dit is een plek waar je vaak heen gaat. Kijk in de uitleg wat je dan doet.",
+            "a school": "Hier past geen *a*.",
+            "an school": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "dinner",
+          "zin": "After ___ Max gives her some of his food.",
+          "antwoord": "dinner",
+          "vertaling": "Na het avondeten geeft Max haar wat van zijn eten.",
+          "waarom": "Bij een maaltijd staat geen *the*.",
+          "fout": {
+            "the dinner": "Bijna goed. Dit is een maaltijd. Kijk in de uitleg wat je dan doet.",
+            "a dinner": "Hier past geen *a*.",
+            "an dinner": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "moon",
+          "zin": "At night they look at ___.",
+          "antwoord": "the moon",
+          "vertaling": "'s Nachts kijken zij naar de maan.",
+          "waarom": "Er is er maar één van. Dan gebruik je *the*.",
+          "fout": {
+            "moon": "Bijna goed. Hoeveel zijn er hiervan in de hele wereld?",
+            "a moon": "Hier past geen *a*.",
+            "an moon": "Hier past geen *an*."
+          }
+        },
+        {
+          "woord": "football",
+          "zin": "Max even plays ___ with her. She always wins!",
+          "antwoord": "football",
+          "vertaling": "Max voetbalt zelfs met haar. Zij wint altijd!",
+          "waarom": "Bij een sport staat geen *the*.",
+          "fout": {
+            "the football": "Bijna goed. Dit is een sport. Kijk in de uitleg wat je dan doet.",
+            "a football": "Hier past geen *a*.",
+            "an football": "Hier past geen *an*."
           }
         }
       ]

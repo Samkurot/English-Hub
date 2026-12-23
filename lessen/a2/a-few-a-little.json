@@ -2,7 +2,7 @@
   "id": "a-few-a-little",
   "niveau": "a2",
   "titel": "Quantifiers: a few, a little, a lot of",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat er een paar, een beetje of veel van iets is.",
   "uitleg": [
     {
@@ -66,7 +66,7 @@
         },
         {
           "zin": "Can I have ___ sugar in my tea?",
-          "opties": ["a little", "a few", "many"],
+          "opties": ["a few", "many", "a little"],
           "antwoord": "a little",
           "vertaling": "Mag ik een beetje suiker in mijn thee?",
           "waarom": "*Sugar* kun je niet tellen. Dan gebruik je *a little*.",
@@ -77,13 +77,24 @@
         },
         {
           "zin": "The beach is very busy. There are ___ people here.",
-          "opties": ["a little", "much", "a lot of"],
+          "opties": ["a little", "a lot of", "much"],
           "antwoord": "a lot of",
           "vertaling": "Het strand is heel druk. Er zijn hier veel mensen.",
           "waarom": "*a lot of* betekent veel. Het kan bij alles.",
           "fout": {
             "a little": "*a little* gebruik je bij dingen die je niet kunt tellen. Kun je *people* tellen?",
             "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *people* tellen?"
+          }
+        },
+        {
+          "zin": "There are only ___ biscuits left.",
+          "opties": ["a few", "a little", "much"],
+          "antwoord": "a few",
+          "vertaling": "Er zijn nog maar een paar koekjes over.",
+          "waarom": "*Biscuits*: die kun je tellen. Dan gebruik je *a few*.",
+          "fout": {
+            "a little": "*a little* gebruik je bij dingen die je niet kunt tellen. Kun je *biscuits* tellen?",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *biscuits* tellen?"
           }
         },
         {
@@ -98,8 +109,41 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I know a little words in Spanish.", "I know much words in Spanish.", "I know a few words in Spanish."],
+          "antwoord": "I know a few words in Spanish.",
+          "vertaling": "Ik ken een paar woorden Spaans.",
+          "waarom": "*Words*: die kun je tellen. Dan gebruik je *a few*.",
+          "fout": {
+            "I know a little words in Spanish.": "*a little* gebruik je bij dingen die je niet kunt tellen. Kun je *words* tellen?",
+            "I know much words in Spanish.": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *words* tellen?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["There isn't many space in this car.", "There isn't much space in this car.", "There isn't a few space in this car."],
+          "antwoord": "There isn't much space in this car.",
+          "vertaling": "Er is niet veel ruimte in deze auto.",
+          "waarom": "*Space* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "There isn't many space in this car.": "*many* gebruik je bij dingen die je kunt tellen. Kun je *space* tellen?",
+            "There isn't a few space in this car.": "*a few* gebruik je bij dingen die je kunt tellen. Kun je *space* tellen?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He gave me a little help.", "He gave me a few help.", "He gave me many help."],
+          "antwoord": "He gave me a little help.",
+          "vertaling": "Hij gaf mij een beetje hulp.",
+          "waarom": "*Help* kun je niet tellen. Dan gebruik je *a little*.",
+          "fout": {
+            "He gave me a few help.": "*a few* gebruik je bij dingen die je kunt tellen. Kun je *help* tellen?",
+            "He gave me many help.": "*many* gebruik je bij dingen die je kunt tellen. Kun je *help* tellen?"
+          }
+        },
+        {
           "zin": "Wait for me! I need ___ minutes.",
-          "opties": ["a few", "a little", "much"],
+          "opties": ["a little", "much", "a few"],
           "antwoord": "a few",
           "vertaling": "Wacht op mij! Ik heb een paar minuten nodig.",
           "waarom": "*Minutes*: die kun je tellen. Dan gebruik je *a few*.",
@@ -109,8 +153,19 @@
           }
         },
         {
+          "zin": "Put ___ oil in the pan.",
+          "opties": ["a few", "many", "a little"],
+          "antwoord": "a little",
+          "vertaling": "Doe een beetje olie in de pan.",
+          "waarom": "*Oil* kun je niet tellen. Dan gebruik je *a little*.",
+          "fout": {
+            "a few": "*a few* gebruik je bij dingen die je kunt tellen. Kun je *oil* tellen?",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *oil* tellen?"
+          }
+        },
+        {
           "zin": "He can't buy that car. He doesn't have ___ money.",
-          "opties": ["many", "a few", "much"],
+          "opties": ["much", "many", "a few"],
           "antwoord": "much",
           "vertaling": "Hij kan die auto niet kopen. Hij heeft niet veel geld.",
           "waarom": "*Money* kun je niet tellen. Dan gebruik je *much*.",
@@ -121,7 +176,7 @@
         },
         {
           "zin": "This is a quiet street. There aren't ___ cars here.",
-          "opties": ["many", "much", "a little"],
+          "opties": ["much", "many", "a little"],
           "antwoord": "many",
           "vertaling": "Dit is een rustige straat. Er zijn hier niet veel auto's.",
           "waarom": "*Cars*: die kun je tellen. Dan gebruik je *many*.",
@@ -142,8 +197,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There aren't ___ people on the beach.",
+          "foutWoord": "much",
+          "antwoord": "many",
+          "vertaling": "Er zijn niet veel mensen op het strand.",
+          "waarom": "*People*: die kun je tellen. Dan gebruik je *many*.",
+          "tip": "Kun je het tellen of niet? Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She has a ___ time now.",
+          "foutWoord": "few",
+          "antwoord": "little",
+          "vertaling": "Zij heeft nu een beetje tijd.",
+          "waarom": "*Time* kun je niet tellen. Dan gebruik je *a little*.",
+          "tip": "Kun je het tellen of niet? Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I need a ___ eggs for this cake.",
+          "foutWoord": "little",
+          "antwoord": "few",
+          "vertaling": "Ik heb een paar eieren nodig voor deze taart.",
+          "waarom": "*Eggs*: die kun je tellen. Dan gebruik je *a few*.",
+          "tip": "Kun je het tellen of niet? Welk woord past daar niet bij?"
+        },
+        {
+          "zin": "We don't have ___ plates. Use a bowl!",
+          "opties": ["much", "many", "a little"],
+          "antwoord": "many",
+          "vertaling": "Wij hebben niet veel borden. Gebruik een kom!",
+          "waarom": "*Plates*: die kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *plates* tellen?",
+            "a little": "*a little* gebruik je bij dingen die je niet kunt tellen. Kun je *plates* tellen?"
+          }
+        },
+        {
           "zin": "I took ___ photos. Do you want to see all two hundred?",
-          "opties": ["a little", "a lot of", "much"],
+          "opties": ["a little", "much", "a lot of"],
           "antwoord": "a lot of",
           "vertaling": "Ik heb veel foto's gemaakt. Wil je ze alle tweehonderd zien?",
           "waarom": "*a lot of* betekent veel. Het kan bij alles.",
@@ -154,13 +250,24 @@
         },
         {
           "zin": "There isn't ___ snow this winter.",
-          "opties": ["many", "a few", "much"],
+          "opties": ["much", "many", "a few"],
           "antwoord": "much",
           "vertaling": "Er is deze winter niet veel sneeuw.",
           "waarom": "*Snow* kun je niet tellen. Dan gebruik je *much*.",
           "fout": {
             "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *snow* tellen?",
             "a few": "*a few* gebruik je bij dingen die je kunt tellen. Kun je *snow* tellen?"
+          }
+        },
+        {
+          "zin": "It is very loud. The children are making ___ noise.",
+          "opties": ["a lot of", "a few", "many"],
+          "antwoord": "a lot of",
+          "vertaling": "Het is erg luid. De kinderen maken veel lawaai.",
+          "waarom": "*a lot of* betekent veel. Het kan bij alles.",
+          "fout": {
+            "a few": "*a few* gebruik je bij dingen die je kunt tellen. Kun je *noise* tellen?",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *noise* tellen?"
           }
         }
       ]
@@ -181,6 +288,12 @@
           "waarom": "*A little* staat vlak voor het ding: *a little milk*."
         },
         {
+          "vertaling": "Er zijn een paar wolken in de lucht.",
+          "woorden": ["few", "in", "there", "the", "sky", "clouds", "a", "are"],
+          "antwoord": "There are a few clouds in the sky.",
+          "waarom": "*A few* staat vlak voor het ding: *a few clouds*."
+        },
+        {
           "vertaling": "Zij heeft veel boeken in haar kamer.",
           "woorden": ["of", "lot", "in", "her", "has", "a", "room", "she", "books"],
           "antwoord": "She has a lot of books in her room.",
@@ -194,10 +307,46 @@
           "waarom": "*Much* staat vlak voor het ding: *much bread*."
         },
         {
+          "vertaling": "Ik eet veel groente.",
+          "woorden": ["lot", "eat", "vegetables", "a", "of", "I"],
+          "antwoord": "I eat a lot of vegetables.",
+          "waarom": "*A lot of* staat vlak voor het ding: *a lot of vegetables*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Er zit niet veel suiker in deze thee.",
+          "woorden": ["many", "there", "this", "in", "tea", "much", "sugar", "isn't"],
+          "over": "many",
+          "antwoord": "There isn't much sugar in this tea.",
+          "waarom": "*Much* staat vlak voor het ding: *much sugar*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Ik heb een paar vragen voor jou.",
+          "woorden": ["a", "few", "for", "little", "you", "have", "I", "questions"],
+          "over": "little",
+          "antwoord": "I have a few questions for you.",
+          "waarom": "*A few* staat vlak voor het ding: *a few questions*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Hij doet een beetje zout op zijn eieren.",
+          "woorden": ["eggs", "few", "a", "puts", "his", "on", "salt", "little", "he"],
+          "over": "few",
+          "antwoord": "He puts a little salt on his eggs.",
+          "waarom": "*A little* staat vlak voor het ding: *a little salt*."
+        },
+        {
           "vertaling": "Er zijn niet veel bomen in onze straat.",
           "woorden": ["our", "trees", "street", "in", "many", "aren't", "there"],
           "antwoord": "There aren't many trees in our street.",
           "waarom": "*Many* staat vlak voor het ding: *many trees*."
+        },
+        {
+          "vertaling": "Hij heeft hier niet veel vrienden.",
+          "woorden": ["doesn't", "here", "he", "have", "friends", "many"],
+          "antwoord": "He doesn't have many friends here.",
+          "waarom": "*Many* staat vlak voor het ding: *many friends*."
         },
         {
           "vertaling": "Hij drinkt 's morgens een beetje koffie.",
@@ -207,11 +356,41 @@
           "waarom": "*A little* staat vlak voor het ding: *a little coffee*."
         },
         {
+          "vertaling": "Wij hebben nog een beetje geld over.",
+          "woorden": ["have", "little", "a", "we", "money", "left"],
+          "antwoord": "We have a little money left.",
+          "waarom": "*A little* staat vlak voor het ding: *a little money*."
+        },
+        {
           "vertaling": "Vandaag zijn er een paar leerlingen ziek.",
           "woorden": ["students", "a", "ill", "few", "are", "today"],
           "antwoord": "A few students are ill today.",
           "ookGoed": ["Today a few students are ill."],
           "waarom": "*A few* staat vlak voor het ding: *a few students*."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *much* of *many*.",
+          "van": "There are a lot of tourists here.",
+          "vertaling": "Er zijn hier niet veel toeristen.",
+          "woorden": ["tourists", "here", "many", "aren't", "there"],
+          "antwoord": "There aren't many tourists here.",
+          "waarom": "*many* hoort bij dingen die je kunt tellen. *much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *much* of *many*.",
+          "van": "We have a lot of homework.",
+          "vertaling": "Wij hebben niet veel huiswerk.",
+          "woorden": ["have", "homework", "don't", "much", "we"],
+          "antwoord": "We don't have much homework.",
+          "waarom": "*many* hoort bij dingen die je kunt tellen. *much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *much* of *many*.",
+          "van": "She drinks a lot of tea.",
+          "vertaling": "Zij drinkt niet veel thee.",
+          "woorden": ["tea", "she", "drink", "doesn't", "much"],
+          "antwoord": "She doesn't drink much tea.",
+          "waarom": "*many* hoort bij dingen die je kunt tellen. *much* hoort bij dingen die je niet kunt tellen."
         },
         {
           "vertaling": "Heb jij veel huiswerk?",
@@ -220,10 +399,22 @@
           "waarom": "*A lot of* staat vlak voor het ding: *a lot of homework*."
         },
         {
+          "vertaling": "Is er veel verkeer op deze weg?",
+          "woorden": ["this", "road", "traffic", "there", "much", "on", "is"],
+          "antwoord": "Is there much traffic on this road?",
+          "waarom": "*Much* staat vlak voor het ding: *much traffic*."
+        },
+        {
           "vertaling": "Ik heb een paar appels voor je gekocht.",
           "woorden": ["bought", "I", "for", "a", "you", "few", "apples"],
           "antwoord": "I bought a few apples for you.",
           "waarom": "*A few* staat vlak voor het ding: *a few apples*."
+        },
+        {
+          "vertaling": "Zij nodigde een paar mensen uit voor het eten.",
+          "woorden": ["to", "dinner", "invited", "a", "she", "people", "few"],
+          "antwoord": "She invited a few people to dinner.",
+          "waarom": "*A few* staat vlak voor het ding: *a few people*."
         }
       ]
     },
@@ -288,6 +479,23 @@
           }
         },
         {
+          "zin": "Can you wait a ___ seconds?",
+          "antwoord": "few",
+          "vertaling": "Kun je een paar seconden wachten?",
+          "waarom": "*Seconds*: die kun je tellen. Dan gebruik je *a few*.",
+          "fout": {
+            "little": "*little* gebruik je bij dingen die je niet kunt tellen. Kun je *seconds* tellen?",
+            "many": "*many* betekent: veel. Kijk nog eens naar de hele zin.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *seconds* tellen?",
+            "a few": "Bijna goed. Er staat al *a* in de zin.",
+            "a little": "*little* gebruik je bij dingen die je niet kunt tellen. Kun je *seconds* tellen?",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *few* of *little*.",
+            "a lot of": "Er staat al *a* in de zin. En je oefent hier *few* of *little*.",
+            "any": "*any* past niet na *a*. Je oefent hier *few* of *little*."
+          }
+        },
+        {
           "zin": "We don't have ___ eggs.",
           "antwoord": "many",
           "vertaling": "Wij hebben niet veel eieren.",
@@ -305,6 +513,63 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "few",
+          "zin": "We have a ___ rain today.",
+          "antwoord": "little",
+          "vertaling": "Wij hebben vandaag een beetje regen.",
+          "waarom": "*Rain* kun je niet tellen. Dan gebruik je *a little*.",
+          "fout": {
+            "few": "*few* gebruik je bij dingen die je kunt tellen. Kun je *rain* tellen?",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *rain* tellen?",
+            "much": "*much* betekent: veel. Kijk nog eens naar de hele zin.",
+            "a few": "*few* gebruik je bij dingen die je kunt tellen. Kun je *rain* tellen?",
+            "a little": "Bijna goed. Er staat al *a* in de zin.",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *few* of *little*.",
+            "a lot of": "Er staat al *a* in de zin. En je oefent hier *few* of *little*.",
+            "any": "*any* past niet na *a*. Je oefent hier *few* of *little*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "much",
+          "zin": "I don't know ___ songs.",
+          "antwoord": "many",
+          "vertaling": "Ik ken niet veel liedjes.",
+          "waarom": "*Songs*: die kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "few": "*few* betekent hier: een paar. Kijk nog eens naar de hele zin.",
+            "little": "*little* gebruik je bij dingen die je niet kunt tellen. Kun je *songs* tellen?",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *songs* tellen?",
+            "a few": "*a few* past niet na *don't*. Je wilt zeggen: niet veel.",
+            "a little": "*a little* gebruik je bij dingen die je niet kunt tellen. Kun je *songs* tellen?",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Voor *lot of* moet *a* staan. En je oefent hier *many* of *much*.",
+            "a lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *many* of *much*.",
+            "any": "*any* kan ook in het Engels. Maar in deze zin oefen je *many* of *much*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "little",
+          "zin": "She made a ___ mistakes.",
+          "antwoord": "few",
+          "vertaling": "Zij maakte een paar fouten.",
+          "waarom": "*Mistakes*: die kun je tellen. Dan gebruik je *a few*.",
+          "fout": {
+            "little": "*little* gebruik je bij dingen die je niet kunt tellen. Kun je *mistakes* tellen?",
+            "many": "*many* betekent: veel. Kijk nog eens naar de hele zin.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *mistakes* tellen?",
+            "a few": "Bijna goed. Er staat al *a* in de zin.",
+            "a little": "*little* gebruik je bij dingen die je niet kunt tellen. Kun je *mistakes* tellen?",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *few* of *little*.",
+            "a lot of": "Er staat al *a* in de zin. En je oefent hier *few* of *little*.",
+            "any": "*any* past niet na *a*. Je oefent hier *few* of *little*."
+          }
+        },
+        {
           "zin": "She stayed for a ___ days.",
           "antwoord": "few",
           "vertaling": "Zij bleef een paar dagen.",
@@ -319,6 +584,23 @@
             "lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *few* of *little*.",
             "a lot of": "Er staat al *a* in de zin. En je oefent hier *few* of *little*.",
             "any": "*any* past niet na *a*. Je oefent hier *few* of *little*."
+          }
+        },
+        {
+          "zin": "There isn't ___ paper in the printer.",
+          "antwoord": "much",
+          "vertaling": "Er zit niet veel papier in de printer.",
+          "waarom": "*Paper* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "few": "*few* gebruik je bij dingen die je kunt tellen. Kun je *paper* tellen?",
+            "little": "*little* betekent hier: een beetje. Kijk nog eens naar de hele zin.",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *paper* tellen?",
+            "a few": "*a few* gebruik je bij dingen die je kunt tellen. Kun je *paper* tellen?",
+            "a little": "*a little* past niet na *isn't*. Je wilt zeggen: niet veel.",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Voor *lot of* moet *a* staan. En je oefent hier *many* of *much*.",
+            "a lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *many* of *much*.",
+            "any": "*any* kan ook in het Engels. Maar in deze zin oefen je *many* of *much*."
           }
         },
         {
@@ -373,6 +655,47 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Gebruik *much* of *many*. Typ de hele zin.",
+          "van": "There are a lot of lions here.",
+          "vertaling": "Er zijn hier niet veel leeuwen.",
+          "antwoord": "There aren't many lions here.",
+          "waarom": "*many* hoort bij dingen die je kunt tellen. *much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Gebruik *much* of *many*. Typ de hele zin.",
+          "van": "He has a lot of money.",
+          "vertaling": "Hij heeft niet veel geld.",
+          "antwoord": "He doesn't have much money.",
+          "waarom": "*many* hoort bij dingen die je kunt tellen. *much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Gebruik *much* of *many*. Typ de hele zin.",
+          "van": "They eat a lot of meat.",
+          "vertaling": "Zij eten niet veel vlees.",
+          "antwoord": "They don't eat much meat.",
+          "waarom": "*many* hoort bij dingen die je kunt tellen. *much* hoort bij dingen die je niet kunt tellen."
+        },
+        {
+          "zin": "I have a ___ bread for the ducks.",
+          "antwoord": "little",
+          "vertaling": "Ik heb een beetje brood voor de eenden.",
+          "waarom": "*Bread* kun je niet tellen. Dan gebruik je *a little*.",
+          "fout": {
+            "few": "*few* gebruik je bij dingen die je kunt tellen. Kun je *bread* tellen?",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *bread* tellen?",
+            "much": "*much* betekent: veel. Kijk nog eens naar de hele zin.",
+            "a few": "*few* gebruik je bij dingen die je kunt tellen. Kun je *bread* tellen?",
+            "a little": "Bijna goed. Er staat al *a* in de zin.",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *few* of *little*.",
+            "a lot of": "Er staat al *a* in de zin. En je oefent hier *few* of *little*.",
+            "any": "*any* past niet na *a*. Je oefent hier *few* of *little*."
+          }
+        },
+        {
           "zin": "Listen! I have a ___ ideas.",
           "antwoord": "few",
           "vertaling": "Luister! Ik heb een paar ideeën.",
@@ -405,21 +728,38 @@
             "a lot of": "Er staat al *a* in de zin. En je oefent hier *few* of *little*.",
             "any": "*any* past niet na *a*. Je oefent hier *few* of *little*."
           }
+        },
+        {
+          "zin": "He doesn't read ___ books.",
+          "antwoord": "many",
+          "vertaling": "Hij leest niet veel boeken.",
+          "waarom": "*Books*: die kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "few": "*few* betekent hier: een paar. Kijk nog eens naar de hele zin.",
+            "little": "*little* gebruik je bij dingen die je niet kunt tellen. Kun je *books* tellen?",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *books* tellen?",
+            "a few": "*a few* past niet na *doesn't*. Je wilt zeggen: niet veel.",
+            "a little": "*a little* gebruik je bij dingen die je niet kunt tellen. Kun je *books* tellen?",
+            "lot": "Na *lot* moet *of* staan. En je oefent hier een ander woord.",
+            "lot of": "Voor *lot of* moet *a* staan. En je oefent hier *many* of *much*.",
+            "a lot of": "Dat kan ook in het Engels. Maar in deze zin oefen je *many* of *much*.",
+            "any": "*any* kan ook in het Engels. Maar in deze zin oefen je *many* of *much*."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Kijk naar de Nederlandse zin. Typ *a few*, *a little*, *a lot of*, *many* of *much*.",
-      "verhaal": "Adam makes pancakes",
       "vertalingVooraf": true,
       "fout": {
         "anders": "Kies uit: *a few*, *a little*, *a lot of*, *many* of *much*. Kun je het tellen of niet?"
       },
       "vragen": [
         {
+          "tekst": "Adam makes pancakes",
           "zin": "Adam wants to make pancakes. He finds ___ eggs in the fridge.",
           "antwoord": "a few",
           "ookGoed": {
@@ -562,6 +902,230 @@
             "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
             "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
             "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *pancakes* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "tekst": "Our small garden",
+          "zin": "We have a small garden behind the house. There are ___ trees in it.",
+          "antwoord": "a few",
+          "ookGoed": {
+            "a couple of": "*a couple of* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Wij hebben een kleine tuin achter het huis. Er staan een paar bomen in.",
+          "waarom": "*Trees*: die kun je tellen. Dan gebruik je *a few*.",
+          "fout": {
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: een paar.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "a lot of": "*a lot of* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "few": "Bijna goed. Er mist nog een klein woord voor.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: een paar.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "lot of": "*lot of* betekent: veel. In de Nederlandse zin staat: een paar."
+          }
+        },
+        {
+          "zin": "In spring there are ___ flowers.",
+          "antwoord": "a lot of",
+          "ookGoed": {
+            "lots of": "*lots of* betekent hetzelfde als *a lot of*. Dat is ook goed.",
+            "many": "*many* kan ook. Maar in een gewone zin hoor je vaker *a lot of*."
+          },
+          "vertaling": "In de lente zijn er veel bloemen.",
+          "waarom": "Veel is *a lot of*. Dat kan bij alles.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *flowers* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "zin": "The flowers don't need ___ water.",
+          "antwoord": "much",
+          "ookGoed": {
+            "a lot of": "*a lot of* kan ook. Bij niet hoor je vaak *much*.",
+            "lots of": "*lots of* kan ook. Bij niet hoor je vaak *much*."
+          },
+          "vertaling": "De bloemen hebben niet veel water nodig.",
+          "waarom": "*Water* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *water* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "zin": "My dad puts out ___ food for the birds every day.",
+          "antwoord": "a little",
+          "vertaling": "Mijn vader legt elke dag een beetje eten neer voor de vogels.",
+          "waarom": "*Food* kun je niet tellen. Dan gebruik je *a little*.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: een beetje.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "a lot of": "*a lot of* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: een beetje.",
+            "little": "Bijna goed. Er mist nog een klein woord voor.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "lot of": "*lot of* betekent: veel. In de Nederlandse zin staat: een beetje."
+          }
+        },
+        {
+          "zin": "But we don't see ___ birds.",
+          "antwoord": "many",
+          "ookGoed": {
+            "a lot of": "*a lot of* kan ook. Bij niet hoor je vaak *many*.",
+            "lots of": "*lots of* kan ook. Bij niet hoor je vaak *many*."
+          },
+          "vertaling": "Maar we zien niet veel vogels.",
+          "waarom": "*Birds*: die kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *birds* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "zin": "I know why. We have ___ cats!",
+          "antwoord": "a lot of",
+          "ookGoed": {
+            "lots of": "*lots of* betekent hetzelfde als *a lot of*. Dat is ook goed.",
+            "many": "*many* kan ook. Maar in een gewone zin hoor je vaker *a lot of*."
+          },
+          "vertaling": "Ik weet waarom. Wij hebben veel katten!",
+          "waarom": "Veel is *a lot of*. Dat kan bij alles.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *cats* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "tekst": "A day without my phone",
+          "zin": "Today I left my phone at home. I only have ___ money and a book.",
+          "antwoord": "a little",
+          "vertaling": "Vandaag heb ik mijn telefoon thuisgelaten. Ik heb alleen een beetje geld en een boek.",
+          "waarom": "*Money* kun je niet tellen. Dan gebruik je *a little*.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: een beetje.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "a lot of": "*a lot of* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: een beetje.",
+            "little": "Bijna goed. Er mist nog een klein woord voor.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "lot of": "*lot of* betekent: veel. In de Nederlandse zin staat: een beetje."
+          }
+        },
+        {
+          "zin": "There aren't ___ people on the train.",
+          "antwoord": "many",
+          "ookGoed": {
+            "a lot of": "*a lot of* kan ook. Bij niet hoor je vaak *many*.",
+            "lots of": "*lots of* kan ook. Bij niet hoor je vaak *many*."
+          },
+          "vertaling": "Er zitten niet veel mensen in de trein.",
+          "waarom": "*People*: die kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *people* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "zin": "I read ___ pages of my book.",
+          "antwoord": "a few",
+          "ookGoed": {
+            "a couple of": "*a couple of* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Ik lees een paar bladzijden van mijn boek.",
+          "waarom": "*Pages*: die kun je tellen. Dan gebruik je *a few*.",
+          "fout": {
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: een paar.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "a lot of": "*a lot of* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "few": "Bijna goed. Er mist nog een klein woord voor.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: een paar.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een paar.",
+            "lot of": "*lot of* betekent: veel. In de Nederlandse zin staat: een paar."
+          }
+        },
+        {
+          "zin": "An old man sits down next to me. He tells me ___ stories.",
+          "antwoord": "a lot of",
+          "ookGoed": {
+            "lots of": "*lots of* betekent hetzelfde als *a lot of*. Dat is ook goed.",
+            "many": "*many* kan ook. Maar in een gewone zin hoor je vaker *a lot of*."
+          },
+          "vertaling": "Een oude man komt naast mij zitten. Hij vertelt mij veel verhalen.",
+          "waarom": "Veel is *a lot of*. Dat kan bij alles.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *stories* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "zin": "I don't have ___ time, but I want to hear more.",
+          "antwoord": "much",
+          "ookGoed": {
+            "a lot of": "*a lot of* kan ook. Bij niet hoor je vaak *much*.",
+            "lots of": "*lots of* kan ook. Bij niet hoor je vaak *much*."
+          },
+          "vertaling": "Ik heb niet veel tijd, maar ik wil meer horen.",
+          "waarom": "*Time* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Kun je *time* tellen?",
+            "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
+            "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
+            "a lot": "Bijna goed. Er mist nog een klein woord achter.",
+            "lot of": "Bijna goed. Er mist nog een klein woord voor."
+          }
+        },
+        {
+          "zin": "At home there are ___ messages on my phone. I'll read them tomorrow!",
+          "antwoord": "a lot of",
+          "ookGoed": {
+            "lots of": "*lots of* betekent hetzelfde als *a lot of*. Dat is ook goed.",
+            "many": "*many* kan ook. Maar in een gewone zin hoor je vaker *a lot of*."
+          },
+          "vertaling": "Thuis staan er veel berichten op mijn telefoon. Die lees ik morgen wel!",
+          "waarom": "Veel is *a lot of*. Dat kan bij alles.",
+          "fout": {
+            "a few": "*a few* betekent: een paar. In de Nederlandse zin staat: veel.",
+            "a little": "*a little* betekent: een beetje. In de Nederlandse zin staat: veel.",
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Kun je *messages* tellen?",
             "few": "*few* hoort bij: een paar. In de Nederlandse zin staat: veel.",
             "little": "*little* hoort bij: een beetje. In de Nederlandse zin staat: veel.",
             "a lot": "Bijna goed. Er mist nog een klein woord achter.",

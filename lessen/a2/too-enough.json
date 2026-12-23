@@ -2,7 +2,7 @@
   "id": "too-enough",
   "niveau": "a2",
   "titel": "Adverbs of degree: too, enough",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat iets te klein is, of groot genoeg.",
   "uitleg": [
     {
@@ -51,12 +51,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Te, genoeg of erg? Maak de zin af.",
       "vragen": [
         {
           "zin": "I can't drink this tea. It is ___ hot.",
-          "opties": ["too", "to", "enough"],
+          "opties": ["to", "too", "enough"],
           "antwoord": "too",
           "vertaling": "Ik kan deze thee niet drinken. Hij is te heet.",
           "waarom": "Er is een probleem. *too* betekent te. Het staat voor het woord.",
@@ -78,9 +78,20 @@
         },
         {
           "zin": "I can't sleep. This bed is ___ short.",
-          "opties": ["too", "to", "enough"],
+          "opties": ["to", "enough", "too"],
           "antwoord": "too",
           "vertaling": "Ik kan niet slapen. Dit bed is te kort.",
+          "waarom": "Er is een probleem. *too* betekent te. Het staat voor het woord.",
+          "fout": {
+            "to": "*to* met één *o* betekent iets anders. Kijk goed naar de spelling.",
+            "enough": "*enough* staat achter het woord, niet ervoor."
+          }
+        },
+        {
+          "zin": "Slow down! You are driving ___ fast.",
+          "opties": ["too", "to", "enough"],
+          "antwoord": "too",
+          "vertaling": "Rij langzamer! Je rijdt te hard.",
           "waarom": "Er is een probleem. *too* betekent te. Het staat voor het woord.",
           "fout": {
             "to": "*to* met één *o* betekent iets anders. Kijk goed naar de spelling.",
@@ -99,8 +110,42 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I can't eat this soup.",
+          "opties": ["It is salty too.", "It is enough salty.", "It is too salty."],
+          "antwoord": "It is too salty.",
+          "vertaling": "Ik kan deze soep niet eten.\nHij is te zout.",
+          "waarom": "Te: *too* staat voor het woord: *too salty*.",
+          "fout": {
+            "It is salty too.": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?",
+            "It is enough salty.": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This box is strong enough for our books.", "This box is enough strong for our books.", "This box is strong too for our books."],
+          "antwoord": "This box is strong enough for our books.",
+          "vertaling": "Deze doos is sterk genoeg voor onze boeken.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *strong enough*.",
+          "fout": {
+            "This box is enough strong for our books.": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?",
+            "This box is strong too for our books.": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We are too late see the start.", "We are too late to see the start.", "We are too late seeing the start."],
+          "antwoord": "We are too late to see the start.",
+          "vertaling": "Wij zijn te laat om het begin te zien.",
+          "waarom": "Om te: dat is *to* met het hele werkwoord.",
+          "fout": {
+            "We are too late see the start.": "Hier hoort *to* met het hele werkwoord.",
+            "We are too late seeing the start.": "Hier hoort *to* met het hele werkwoord."
+          }
+        },
+        {
           "zin": "I am too tired ___ tonight.",
-          "opties": ["cook", "to cook", "cooking"],
+          "opties": ["to cook", "cook", "cooking"],
           "antwoord": "to cook",
           "vertaling": "Ik ben vanavond te moe om te koken.",
           "waarom": "Om te: dat is *to* met het hele werkwoord.",
@@ -110,8 +155,19 @@
           }
         },
         {
+          "zin": "She is tall ___ to reach the top shelf.",
+          "opties": ["too", "very", "enough"],
+          "antwoord": "enough",
+          "vertaling": "Zij is lang genoeg om bij de bovenste plank te komen.",
+          "waarom": "*enough* betekent genoeg. Het staat achter het woord.",
+          "fout": {
+            "too": "*too* staat voor het woord, niet erachter.",
+            "very": "*very* betekent erg. Het staat voor het woord, niet erachter."
+          }
+        },
+        {
           "zin": "I can't lift this box. It is ___.",
-          "opties": ["heavy too", "enough heavy", "too heavy"],
+          "opties": ["heavy too", "too heavy", "enough heavy"],
           "antwoord": "too heavy",
           "vertaling": "Ik kan deze doos niet optillen. Hij is te zwaar.",
           "waarom": "Te: *too* staat voor het woord: *too heavy*.",
@@ -133,13 +189,54 @@
         },
         {
           "zin": "The other team won. We weren't fast ___.",
-          "opties": ["too", "very", "enough"],
+          "opties": ["enough", "too", "very"],
           "antwoord": "enough",
           "vertaling": "Het andere team won. Wij waren niet snel genoeg.",
           "waarom": "*enough* betekent genoeg. Het staat achter het woord.",
           "fout": {
             "too": "*too* staat voor het woord, niet erachter.",
             "very": "*very* betekent erg. Het staat voor het woord, niet erachter."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This film is ___ long for children.",
+          "foutWoord": "to",
+          "antwoord": "too",
+          "vertaling": "Deze film is te lang voor kinderen.",
+          "waarom": "Er is een probleem. *too* betekent te. Het staat voor het woord.",
+          "tip": "*too* staat voor het woord. *enough* staat erachter. Om te is *to*. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My bike isn't fast ___.",
+          "foutWoord": "too",
+          "antwoord": "enough",
+          "vertaling": "Mijn fiets is niet snel genoeg.",
+          "waarom": "*enough* betekent genoeg. Het staat achter het woord.",
+          "tip": "*too* staat voor het woord. *enough* staat erachter. Om te is *to*. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I am too tired ___ play.",
+          "foutWoord": "for",
+          "antwoord": "to",
+          "vertaling": "Ik ben te moe om te spelen.",
+          "waarom": "Om te: dat is *to* met het hele werkwoord: *to play*.",
+          "tip": "*too* staat voor het woord. *enough* staat erachter. Om te is *to*. Wat klopt er niet?"
+        },
+        {
+          "zin": "It is ___ for lunch.",
+          "opties": ["early too", "too early", "enough early"],
+          "antwoord": "too early",
+          "vertaling": "Het is te vroeg voor de lunch.",
+          "waarom": "Te: *too* staat voor het woord: *too early*.",
+          "fout": {
+            "early too": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?",
+            "enough early": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?"
           }
         },
         {
@@ -163,6 +260,17 @@
             "enough good": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?",
             "good too": "Kijk naar de volgorde. Staat *too* voor of achter het woord? En *enough*?"
           }
+        },
+        {
+          "zin": "My sister is ___ clever. She always gets good marks.",
+          "opties": ["too", "enough", "very"],
+          "antwoord": "very",
+          "vertaling": "Mijn zus is erg slim. Zij haalt altijd goede cijfers.",
+          "waarom": "*very* betekent erg. Er is geen probleem.",
+          "fout": {
+            "too": "*too* betekent te. Dan is er een probleem. Is dat hier zo?",
+            "enough": "*enough* staat achter het woord, niet ervoor."
+          }
         }
       ]
     },
@@ -182,6 +290,12 @@
           "waarom": "Te staat voor het woord: *too heavy*."
         },
         {
+          "vertaling": "Mijn koffie is te heet om te drinken.",
+          "woorden": ["too", "coffee", "is", "to", "drink", "my", "hot"],
+          "antwoord": "My coffee is too hot to drink.",
+          "waarom": "Te staat voor het woord: *too hot*."
+        },
+        {
           "vertaling": "De stoel is niet sterk genoeg.",
           "woorden": ["chair", "the", "enough", "isn't", "strong"],
           "antwoord": "The chair isn't strong enough.",
@@ -194,10 +308,46 @@
           "waarom": "Te staat voor het woord: *too shy*."
         },
         {
+          "vertaling": "Is dit mes scherp genoeg?",
+          "woorden": ["sharp", "this", "enough", "is", "knife"],
+          "antwoord": "Is this knife sharp enough?",
+          "waarom": "Genoeg staat achter het woord: *sharp enough*."
+        },
+        {
+          "opdracht": "Maak een zin met te, genoeg of best wel. Eén woord blijft over.",
+          "vertaling": "Deze kamer is niet groot genoeg voor ons.",
+          "woorden": ["room", "enough", "us", "for", "this", "big", "too", "isn't"],
+          "over": "too",
+          "antwoord": "This room isn't big enough for us.",
+          "waarom": "Genoeg staat achter het woord: *big enough*."
+        },
+        {
+          "opdracht": "Maak een zin met te, genoeg of best wel. Eén woord blijft over.",
+          "vertaling": "Het water is te koud om in te zwemmen.",
+          "woorden": ["to", "is", "in", "too", "water", "the", "swim", "cold", "enough"],
+          "over": "enough",
+          "antwoord": "The water is too cold to swim in.",
+          "waarom": "Te staat voor het woord: *too cold*."
+        },
+        {
+          "opdracht": "Maak een zin met te, genoeg of best wel. Eén woord blijft over.",
+          "vertaling": "Zij is goed genoeg om te winnen.",
+          "woorden": ["good", "is", "for", "win", "enough", "to", "she"],
+          "over": "for",
+          "antwoord": "She is good enough to win.",
+          "waarom": "Genoeg staat achter het woord: *good enough*."
+        },
+        {
           "vertaling": "Het is warm genoeg om te zwemmen.",
           "woorden": ["to", "swim", "it", "warm", "enough", "is"],
           "antwoord": "It is warm enough to swim.",
           "waarom": "Genoeg staat achter het woord: *warm enough*."
+        },
+        {
+          "vertaling": "Jij bent oud genoeg om te beslissen.",
+          "woorden": ["decide", "to", "enough", "old", "are", "you"],
+          "antwoord": "You are old enough to decide.",
+          "waarom": "Genoeg staat achter het woord: *old enough*."
         },
         {
           "vertaling": "Ben jij dapper genoeg om te springen?",
@@ -206,10 +356,40 @@
           "waarom": "Genoeg staat achter het woord: *brave enough*."
         },
         {
+          "vertaling": "De muziek is te hard voor oma.",
+          "woorden": ["loud", "the", "Grandma", "too", "music", "for", "is"],
+          "antwoord": "The music is too loud for Grandma.",
+          "waarom": "Te staat voor het woord: *too loud*."
+        },
+        {
           "vertaling": "Wij waren te laat voor de trein.",
           "woorden": ["were", "late", "we", "too", "the", "train", "for"],
           "antwoord": "We were too late for the train.",
           "waarom": "Te staat voor het woord: *too late*."
+        },
+        {
+          "opdracht": "Maak er één zin van met *too*.",
+          "van": "The box is very heavy. I can't lift it.",
+          "vertaling": "De doos is te zwaar om op te tillen.",
+          "woorden": ["to", "the", "lift", "heavy", "too", "box", "is"],
+          "antwoord": "The box is too heavy to lift.",
+          "waarom": "*too* staat voor het woord. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "opdracht": "Maak er één zin van met *too*.",
+          "van": "She is very tired. She can't work.",
+          "vertaling": "Zij is te moe om te werken.",
+          "woorden": ["work", "too", "tired", "to", "is", "she"],
+          "antwoord": "She is too tired to work.",
+          "waarom": "*too* staat voor het woord. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "opdracht": "Maak er één zin van met *enough*.",
+          "van": "He is strong. He can carry me.",
+          "vertaling": "Hij is sterk genoeg om mij te dragen.",
+          "woorden": ["enough", "he", "strong", "is", "carry", "me", "to"],
+          "antwoord": "He is strong enough to carry me.",
+          "waarom": "*enough* staat achter het woord. Daarna komt *to* met het hele werkwoord."
         },
         {
           "vertaling": "Deze oefening is best moeilijk.",
@@ -218,10 +398,22 @@
           "waarom": "Best wel staat voor het woord: *quite difficult*."
         },
         {
+          "vertaling": "Jouw Engels is best goed.",
+          "woorden": ["good", "quite", "English", "is", "your"],
+          "antwoord": "Your English is quite good.",
+          "waarom": "Best wel staat voor het woord: *quite good*."
+        },
+        {
           "vertaling": "Het is te koud om buiten te eten.",
           "woorden": ["too", "to", "cold", "eat", "is", "it", "outside"],
           "antwoord": "It is too cold to eat outside.",
           "waarom": "Te staat voor het woord: *too cold*."
+        },
+        {
+          "vertaling": "Hij is te klein om het scherm te zien.",
+          "woorden": ["screen", "he", "to", "the", "see", "too", "is", "small"],
+          "antwoord": "He is too small to see the screen.",
+          "waarom": "Te staat voor het woord: *too small*."
         }
       ]
     },
@@ -280,6 +472,20 @@
           }
         },
         {
+          "woord": "sweet",
+          "zin": "The tea isn't ___.",
+          "antwoord": "sweet enough",
+          "vertaling": "De thee is niet zoet genoeg.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *sweet enough*.",
+          "fout": {
+            "sweet": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "enough sweet": "Bijna goed. *enough* staat achter het woord.",
+            "too sweet": "*too* betekent te. In de Nederlandse zin staat: genoeg.",
+            "sweet enouch": "Bijna goed. Let op de spelling van het tweede woord.",
+            "sweet enaugh": "Bijna goed. Let op de spelling van het tweede woord."
+          }
+        },
+        {
           "woord": "clean",
           "zin": "Is the room ___?",
           "antwoord": "clean enough",
@@ -291,6 +497,53 @@
             "too clean": "*too* betekent te. In de Nederlandse zin staat: genoeg.",
             "clean enouch": "Bijna goed. Let op de spelling van het tweede woord.",
             "clean enaugh": "Bijna goed. Let op de spelling van het tweede woord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "to expensive",
+          "zin": "These shoes are ___.",
+          "antwoord": "too expensive",
+          "vertaling": "Deze schoenen zijn te duur.",
+          "waarom": "Te: *too* staat voor het woord: *too expensive*.",
+          "fout": {
+            "expensive": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "to expensive": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "expensive too": "Bijna goed. *too* staat voor het woord.",
+            "expensive enough": "*enough* betekent genoeg. In de Nederlandse zin staat: te.",
+            "very expensive": "*very* betekent erg. In de Nederlandse zin staat: te.",
+            "too much expensive": "Bijna goed. Bij *expensive* heb je geen *much* nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "enough tall",
+          "zin": "She isn't ___ for this ride.",
+          "antwoord": "tall enough",
+          "vertaling": "Zij is niet lang genoeg voor deze attractie.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *tall enough*.",
+          "fout": {
+            "tall": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "enough tall": "Bijna goed. *enough* staat achter het woord.",
+            "too tall": "*too* betekent te. In de Nederlandse zin staat: genoeg.",
+            "tall enouch": "Bijna goed. Let op de spelling van het tweede woord.",
+            "tall enaugh": "Bijna goed. Let op de spelling van het tweede woord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "young too",
+          "zin": "You are ___ to drive.",
+          "antwoord": "too young",
+          "vertaling": "Jij bent te jong om te rijden.",
+          "waarom": "Te: *too* staat voor het woord: *too young*.",
+          "fout": {
+            "young": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "to young": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "young too": "Bijna goed. *too* staat voor het woord.",
+            "young enough": "*enough* betekent genoeg. In de Nederlandse zin staat: te.",
+            "very young": "*very* betekent erg. In de Nederlandse zin staat: te.",
+            "too much young": "Bijna goed. Bij *young* heb je geen *much* nodig."
           }
         },
         {
@@ -306,6 +559,21 @@
             "difficult enough": "*enough* betekent genoeg. In de Nederlandse zin staat: te.",
             "very difficult": "*very* betekent erg. In de Nederlandse zin staat: te.",
             "too much difficult": "Bijna goed. Bij *difficult* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "loud",
+          "zin": "Your music is ___!",
+          "antwoord": "too loud",
+          "vertaling": "Jouw muziek staat te hard!",
+          "waarom": "Te: *too* staat voor het woord: *too loud*.",
+          "fout": {
+            "loud": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "to loud": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "loud too": "Bijna goed. *too* staat voor het woord.",
+            "loud enough": "*enough* betekent genoeg. In de Nederlandse zin staat: te.",
+            "very loud": "*very* betekent erg. In de Nederlandse zin staat: te.",
+            "too much loud": "Bijna goed. Bij *loud* heb je geen *much* nodig."
           }
         },
         {
@@ -352,6 +620,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van met *too*. Typ de hele zin.",
+          "van": "I am very full. I can't eat more.",
+          "vertaling": "Ik zit te vol om nog meer te eten.",
+          "antwoord": "I am too full to eat more.",
+          "waarom": "*too* staat voor het woord. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van met *too*. Typ de hele zin.",
+          "van": "He is very busy. He can't help us.",
+          "vertaling": "Hij heeft het te druk om ons te helpen.",
+          "antwoord": "He is too busy to help us.",
+          "waarom": "*too* staat voor het woord. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van met *enough*. Typ de hele zin.",
+          "van": "The dog is clever. It can open doors.",
+          "vertaling": "De hond is slim genoeg om deuren open te maken.",
+          "antwoord": "The dog is clever enough to open doors.",
+          "waarom": "*enough* staat achter het woord. Daarna komt *to* met het hele werkwoord."
+        },
+        {
+          "woord": "long",
+          "zin": "Is this rope ___?",
+          "antwoord": "long enough",
+          "vertaling": "Is dit touw lang genoeg?",
+          "waarom": "Genoeg: *enough* staat achter het woord: *long enough*.",
+          "fout": {
+            "long": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "enough long": "Bijna goed. *enough* staat achter het woord.",
+            "too long": "*too* betekent te. In de Nederlandse zin staat: genoeg.",
+            "long enouch": "Bijna goed. Let op de spelling van het tweede woord.",
+            "long enaugh": "Bijna goed. Let op de spelling van het tweede woord."
+          }
+        },
+        {
           "woord": "late",
           "zin": "She got up ___ for school.",
           "antwoord": "too late",
@@ -379,20 +685,35 @@
             "warm enouch": "Bijna goed. Let op de spelling van het tweede woord.",
             "warm enaugh": "Bijna goed. Let op de spelling van het tweede woord."
           }
+        },
+        {
+          "woord": "dark",
+          "zin": "It is ___ in here. I can't read the map.",
+          "antwoord": "too dark",
+          "vertaling": "Het is hier te donker. Ik kan de kaart niet lezen.",
+          "waarom": "Te: *too* staat voor het woord: *too dark*.",
+          "fout": {
+            "dark": "Bijna goed. Er mist nog een woord. Staat er in het Nederlands te of genoeg?",
+            "to dark": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "dark too": "Bijna goed. *too* staat voor het woord.",
+            "dark enough": "*enough* betekent genoeg. In de Nederlandse zin staat: te.",
+            "very dark": "*very* betekent erg. In de Nederlandse zin staat: te.",
+            "too much dark": "Bijna goed. Bij *dark* heb je geen *much* nodig."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Opa zoekt een nieuwe fiets. Is het te, of is het genoeg? Typ het woord dat erbij staat, met *too* of *enough*.",
-      "verhaal": "Grandpa buys a bike",
+      "titel": "Maak de teksten af",
+      "opdracht": "Is het te, of is het genoeg? Typ het woord dat erbij staat, met *too* of *enough*.",
       "fout": {
         "anders": "Is er een probleem? Dan is het *too*. Of is het genoeg? Dan is het *enough*. Let ook op de volgorde."
       },
       "vragen": [
         {
+          "tekst": "Grandpa buys a bike",
           "woord": "small",
           "zin": "Grandpa wants a new bike. The first bike is ___. His knees touch his nose!",
           "antwoord": "too small",
@@ -501,6 +822,170 @@
             "quick": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
             "enough quick": "Bijna goed. *enough* staat achter het woord.",
             "too quick": "*too* betekent te. Lees de hele zin nog eens."
+          }
+        },
+        {
+          "tekst": "The school band",
+          "woord": "small",
+          "zin": "Our band has a problem. The room is ___ for all our instruments.",
+          "antwoord": "too small",
+          "vertaling": "Onze band heeft een probleem. De kamer is te klein voor al onze instrumenten.",
+          "waarom": "Te: *too* staat voor het woord: *too small*.",
+          "fout": {
+            "small": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "to small": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "small too": "Bijna goed. *too* staat voor het woord.",
+            "small enough": "*enough* betekent genoeg. Lees de hele zin nog eens. Wat is het probleem?",
+            "very small": "*very* betekent erg. Hier heb je *too* of *enough* nodig.",
+            "too much small": "Bijna goed. Bij *small* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "loud",
+          "zin": "Ali plays the drums. \"You are ___!\" say the neighbours.",
+          "antwoord": "too loud",
+          "vertaling": "Ali speelt drums. \"Jij bent te luid!\" zeggen de buren.",
+          "waarom": "Te: *too* staat voor het woord: *too loud*.",
+          "fout": {
+            "loud": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "to loud": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "loud too": "Bijna goed. *too* staat voor het woord.",
+            "loud enough": "*enough* betekent genoeg. Lees de hele zin nog eens. Wat is het probleem?",
+            "very loud": "*very* betekent erg. Hier heb je *too* of *enough* nodig.",
+            "too much loud": "Bijna goed. Bij *loud* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "strong",
+          "zin": "Kim sings, but we can't hear her. Her voice isn't ___.",
+          "antwoord": "strong enough",
+          "vertaling": "Kim zingt, maar we horen haar niet. Haar stem is niet sterk genoeg.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *strong enough*.",
+          "fout": {
+            "strong": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "enough strong": "Bijna goed. *enough* staat achter het woord.",
+            "too strong": "*too* betekent te. Lees de hele zin nog eens."
+          }
+        },
+        {
+          "woord": "old",
+          "zin": "My guitar doesn't work any more. It is ___.",
+          "antwoord": "too old",
+          "vertaling": "Mijn gitaar doet het niet meer. Hij is te oud.",
+          "waarom": "Te: *too* staat voor het woord: *too old*.",
+          "fout": {
+            "old": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "to old": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "old too": "Bijna goed. *too* staat voor het woord.",
+            "old enough": "*enough* betekent genoeg. Lees de hele zin nog eens. Wat is het probleem?",
+            "very old": "*very* betekent erg. Hier heb je *too* of *enough* nodig.",
+            "too much old": "Bijna goed. Bij *old* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "good",
+          "zin": "\"Are we ___ for the school party?\" I ask.",
+          "antwoord": "good enough",
+          "vertaling": "\"Zijn we goed genoeg voor het schoolfeest?\" vraag ik.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *good enough*.",
+          "fout": {
+            "good": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "enough good": "Bijna goed. *enough* staat achter het woord.",
+            "too good": "*too* betekent te. Lees de hele zin nog eens."
+          }
+        },
+        {
+          "woord": "nice",
+          "zin": "\"Yes!\" says our teacher. \"The people in this school are ___ to listen to anything!\"",
+          "antwoord": "nice enough",
+          "vertaling": "\"Ja!\" zegt onze docent. \"De mensen op deze school zijn aardig genoeg om naar alles te luisteren!\"",
+          "waarom": "Genoeg: *enough* staat achter het woord: *nice enough*.",
+          "fout": {
+            "nice": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "enough nice": "Bijna goed. *enough* staat achter het woord.",
+            "too nice": "*too* betekent te. Lees de hele zin nog eens."
+          }
+        },
+        {
+          "tekst": "A new sofa",
+          "woord": "short",
+          "zin": "Mum wants a new sofa. The red one is ___. Dad can't lie on it.",
+          "antwoord": "too short",
+          "vertaling": "Mama wil een nieuwe bank. De rode is te kort. Papa kan er niet op liggen.",
+          "waarom": "Te: *too* staat voor het woord: *too short*.",
+          "fout": {
+            "short": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "to short": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "short too": "Bijna goed. *too* staat voor het woord.",
+            "short enough": "*enough* betekent genoeg. Lees de hele zin nog eens. Wat is het probleem?",
+            "very short": "*very* betekent erg. Hier heb je *too* of *enough* nodig.",
+            "too much short": "Bijna goed. Bij *short* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "soft",
+          "zin": "The white one isn't ___. It feels like a table.",
+          "antwoord": "soft enough",
+          "vertaling": "De witte is niet zacht genoeg. Hij voelt als een tafel.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *soft enough*.",
+          "fout": {
+            "soft": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "enough soft": "Bijna goed. *enough* staat achter het woord.",
+            "too soft": "*too* betekent te. Lees de hele zin nog eens."
+          }
+        },
+        {
+          "woord": "expensive",
+          "zin": "The black one is perfect, but it costs 3,000 euros. That is ___.",
+          "antwoord": "too expensive",
+          "vertaling": "De zwarte is perfect, maar hij kost 3000 euro. Dat is te duur.",
+          "waarom": "Te: *too* staat voor het woord: *too expensive*.",
+          "fout": {
+            "expensive": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "to expensive": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "expensive too": "Bijna goed. *too* staat voor het woord.",
+            "expensive enough": "*enough* betekent genoeg. Lees de hele zin nog eens. Wat is het probleem?",
+            "very expensive": "*very* betekent erg. Hier heb je *too* of *enough* nodig.",
+            "too much expensive": "Bijna goed. Bij *expensive* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "cheap",
+          "zin": "The green one is only fifty euros. That is ___ for us.",
+          "antwoord": "cheap enough",
+          "vertaling": "De groene kost maar vijftig euro. Dat is goedkoop genoeg voor ons.",
+          "waarom": "Genoeg: *enough* staat achter het woord: *cheap enough*.",
+          "fout": {
+            "cheap": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "enough cheap": "Bijna goed. *enough* staat achter het woord.",
+            "too cheap": "*too* betekent te. Lees de hele zin nog eens."
+          }
+        },
+        {
+          "woord": "dark",
+          "zin": "\"But that green is ___ for our living room,\" says Mum.",
+          "antwoord": "too dark",
+          "vertaling": "\"Maar dat groen is te donker voor onze woonkamer,\" zegt mama.",
+          "waarom": "Te: *too* staat voor het woord: *too dark*.",
+          "fout": {
+            "dark": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "to dark": "Bijna goed. In het woord voor te zitten twee letters *o*.",
+            "dark too": "Bijna goed. *too* staat voor het woord.",
+            "dark enough": "*enough* betekent genoeg. Lees de hele zin nog eens. Wat is het probleem?",
+            "very dark": "*very* betekent erg. Hier heb je *too* of *enough* nodig.",
+            "too much dark": "Bijna goed. Bij *dark* heb je geen *much* nodig."
+          }
+        },
+        {
+          "woord": "comfortable",
+          "zin": "Then Dad falls asleep on the green sofa. \"OK,\" says Mum. \"It is ___ for him!\"",
+          "antwoord": "comfortable enough",
+          "vertaling": "Dan valt papa op de groene bank in slaap. \"Oké,\" zegt mama. \"Hij is comfortabel genoeg voor hem!\"",
+          "waarom": "Genoeg: *enough* staat achter het woord: *comfortable enough*.",
+          "fout": {
+            "comfortable": "Bijna goed. Er mist nog een woord: *too* of *enough*?",
+            "enough comfortable": "Bijna goed. *enough* staat achter het woord.",
+            "too comfortable": "*too* betekent te. Lees de hele zin nog eens."
           }
         }
       ]

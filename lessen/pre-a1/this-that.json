@@ -2,7 +2,7 @@
   "id": "this-that",
   "niveau": "pre-a1",
   "titel": "Demonstratives",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je iets aanwijzen met *this*, *that*, *these* en *those*.",
   "uitleg": [
     {
@@ -55,7 +55,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kijk naar de Nederlandse zin. Kies *this*, *that*, *these* of *those*.",
       "opties": ["this", "that", "these", "those"],
       "vertalingVooraf": true,
@@ -116,6 +116,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This boy is my neighbour.", "Those boy is my neighbour.", "That boy is my neighbour."],
+          "antwoord": "That boy is my neighbour.",
+          "vertaling": "Die jongen is mijn buurjongen.",
+          "waarom": "*Boy*: dat is er één. In de Nederlandse zin is het verder weg. Dan gebruik je *that*.",
+          "fout": {
+            "This boy is my neighbour.": "*this* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin.",
+            "Those boy is my neighbour.": "*those* gebruik je bij meer dan één. *Boy*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This boots are too big.", "These boots are too big.", "Those boots are too big."],
+          "antwoord": "These boots are too big.",
+          "vertaling": "Deze laarzen zijn te groot.",
+          "waarom": "*Boots*: dat zijn er meer. In de Nederlandse zin is het dichtbij. Dan gebruik je *these*.",
+          "fout": {
+            "This boots are too big.": "*this* gebruik je bij één. *Boots*: dat zijn er meer.",
+            "Those boots are too big.": "*those* is voor verder weg: dat of die. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Is this your phone?", "Is these your phone?", "Is that your phone?"],
+          "antwoord": "Is this your phone?",
+          "vertaling": "Is dit jouw telefoon?",
+          "waarom": "*Phone*: dat is er één. In de Nederlandse zin is het dichtbij. Dan gebruik je *this*.",
+          "fout": {
+            "Is these your phone?": "*these* gebruik je bij meer dan één. *Phone*: dat is er één.",
+            "Is that your phone?": "*that* is voor verder weg: dat of die. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "___ house is empty.",
           "antwoord": "that",
           "vertaling": "Dat huis is leeg.",
@@ -124,6 +157,17 @@
             "this": "*this* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin.",
             "these": "*these* gebruik je bij meer dan één. *House*: dat is er één.",
             "those": "*those* gebruik je bij meer dan één. *House*: dat is er één."
+          }
+        },
+        {
+          "zin": "___ clouds are dark.",
+          "antwoord": "those",
+          "vertaling": "Die wolken zijn donker.",
+          "waarom": "*Clouds*: dat zijn er meer. In de Nederlandse zin is het verder weg. Dan gebruik je *those*.",
+          "fout": {
+            "this": "*this* gebruik je bij één. *Clouds*: dat zijn er meer.",
+            "that": "*that* gebruik je bij één. *Clouds*: dat zijn er meer.",
+            "these": "*these* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin."
           }
         },
         {
@@ -160,6 +204,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ books are very old.",
+          "foutWoord": "this",
+          "antwoord": "these",
+          "vertaling": "Deze boeken zijn heel oud.",
+          "waarom": "*Books*: dat zijn er meer. In de Nederlandse zin is het dichtbij. Dan gebruik je *these*.",
+          "tip": "Is het er één, of zijn het er meer? Kijk of alle woorden daarbij passen."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ house is for sale.",
+          "foutWoord": "those",
+          "antwoord": "that",
+          "vertaling": "Dat huis is te koop.",
+          "waarom": "*House*: dat is er één. In de Nederlandse zin is het verder weg. Dan gebruik je *that*.",
+          "tip": "Is het er één, of zijn het er meer? Kijk of alle woorden daarbij passen."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I like ___ pictures.",
+          "foutWoord": "that",
+          "antwoord": "those",
+          "vertaling": "Ik vind die foto's mooi.",
+          "waarom": "*Pictures*: dat zijn er meer. In de Nederlandse zin is het verder weg. Dan gebruik je *those*.",
+          "tip": "Is het er één, of zijn het er meer? Kijk of alle woorden daarbij passen."
+        },
+        {
           "zin": "___ man is my uncle.",
           "antwoord": "that",
           "vertaling": "Die man is mijn oom.",
@@ -190,6 +264,17 @@
             "this": "*this* gebruik je bij één. *Girls*: dat zijn er meer.",
             "that": "*that* gebruik je bij één. *Girls*: dat zijn er meer.",
             "these": "*these* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "___ train goes to Rotterdam.",
+          "antwoord": "this",
+          "vertaling": "Deze trein gaat naar Rotterdam.",
+          "waarom": "*Train*: dat is er één. In de Nederlandse zin is het dichtbij. Dan gebruik je *this*.",
+          "fout": {
+            "that": "*that* is voor verder weg: dat of die. Kijk naar de Nederlandse zin.",
+            "these": "*these* gebruik je bij meer dan één. *Train*: dat is er één.",
+            "those": "*those* gebruik je bij meer dan één. *Train*: dat is er één."
           }
         }
       ]
@@ -226,16 +311,52 @@
           "waarom": "Eerst wie of wat: *these bananas*. Dan *are*. Dan de rest: *green*."
         },
         {
+          "vertaling": "Deze schoenen zijn te klein.",
+          "woorden": ["are", "shoes", "too", "these", "small"],
+          "antwoord": "These shoes are too small.",
+          "waarom": "Eerst wie of wat: *these shoes*. Dan *are*. Dan de rest: *too small*."
+        },
+        {
           "vertaling": "Die vogels zijn prachtig.",
           "woorden": ["are", "birds", "beautiful", "those"],
           "antwoord": "Those birds are beautiful.",
           "waarom": "Eerst wie of wat: *those birds*. Dan *are*. Dan de rest: *beautiful*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Deze bloemen zijn voor jou.",
+          "woorden": ["this", "you", "for", "flowers", "are", "these"],
+          "over": "this",
+          "antwoord": "These flowers are for you.",
+          "waarom": "Eerst wie of wat: *these flowers*. Dan *are*. Dan de rest: *for you*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Die man is mijn docent.",
+          "woorden": ["teacher", "those", "is", "that", "my", "man"],
+          "over": "those",
+          "antwoord": "That man is my teacher.",
+          "waarom": "Eerst wie of wat: *that man*. Dan *is*. Dan de rest: *my teacher*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik ken deze straat.",
+          "woorden": ["know", "street", "these", "I", "this"],
+          "over": "these",
+          "antwoord": "I know this street.",
+          "waarom": "Eerst wie of wat: *I*. Dan *know*. Dan de rest: *this street*."
+        },
+        {
           "vertaling": "Deze kamer is te klein.",
           "woorden": ["small", "this", "too", "is", "room"],
           "antwoord": "This room is too small.",
           "waarom": "Eerst wie of wat: *this room*. Dan *is*. Dan de rest: *too small*."
+        },
+        {
+          "vertaling": "Die fiets is niet van mij.",
+          "woorden": ["is", "not", "bike", "that", "mine"],
+          "antwoord": "That bike is not mine.",
+          "waarom": "Eerst wie of wat: *that bike*. Dan *is*. Dan de rest: *not mine*."
         },
         {
           "vertaling": "Dat is een heel goed idee.",
@@ -256,6 +377,36 @@
           "waarom": "Eerst wie of wat: *those cookies*. Dan *are*. Dan de rest: *for my teacher*."
         },
         {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "This bag is new.",
+          "vertaling": "Deze tassen zijn nieuw.",
+          "woorden": ["new", "are", "bags", "these"],
+          "antwoord": "These bags are new.",
+          "waarom": "*this* wordt *these* en *that* wordt *those*. Het woord erachter krijgt een *s*, en *is* wordt *are*."
+        },
+        {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "That tree is tall.",
+          "vertaling": "Die bomen zijn hoog.",
+          "woorden": ["tall", "are", "those", "trees"],
+          "antwoord": "Those trees are tall.",
+          "waarom": "*this* wordt *these* en *that* wordt *those*. Het woord erachter krijgt een *s*, en *is* wordt *are*."
+        },
+        {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "This answer is wrong.",
+          "vertaling": "Deze antwoorden zijn fout.",
+          "woorden": ["answers", "these", "wrong", "are"],
+          "antwoord": "These answers are wrong.",
+          "waarom": "*this* wordt *these* en *that* wordt *those*. Het woord erachter krijgt een *s*, en *is* wordt *are*."
+        },
+        {
+          "vertaling": "Dit is mijn favoriete spel.",
+          "woorden": ["my", "is", "this", "favourite", "game"],
+          "antwoord": "This is my favourite game.",
+          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my favourite game*."
+        },
+        {
           "vertaling": "Ik vind dit liedje leuk.",
           "woorden": ["this", "like", "song", "I"],
           "antwoord": "I like this song.",
@@ -266,6 +417,12 @@
           "woorden": ["a", "that", "famous", "woman", "is", "writer"],
           "antwoord": "That woman is a famous writer.",
           "waarom": "Eerst wie of wat: *that woman*. Dan *is*. Dan de rest: *a famous writer*."
+        },
+        {
+          "vertaling": "Die huizen zijn heel oud.",
+          "woorden": ["old", "are", "very", "those", "houses"],
+          "antwoord": "Those houses are very old.",
+          "waarom": "Eerst wie of wat: *those houses*. Dan *are*. Dan de rest: *very old*."
         }
       ]
     },
@@ -313,6 +470,17 @@
           }
         },
         {
+          "zin": "___ boat is very fast.",
+          "antwoord": "that",
+          "vertaling": "Die boot is heel snel.",
+          "waarom": "*Boat*: dat is er één. In de Nederlandse zin is het verder weg. Dan gebruik je *that*.",
+          "fout": {
+            "this": "*this* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin.",
+            "these": "*these* gebruik je bij meer dan één. *Boat*: dat is er één.",
+            "those": "*those* gebruik je bij meer dan één. *Boat*: dat is er één."
+          }
+        },
+        {
           "zin": "___ eggs are for the cake.",
           "antwoord": "these",
           "vertaling": "Deze eieren zijn voor de taart.",
@@ -324,6 +492,45 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "that",
+          "zin": "___ children are in my class.",
+          "antwoord": "those",
+          "vertaling": "Die kinderen zitten bij mij in de klas.",
+          "waarom": "*Children*: dat zijn er meer. In de Nederlandse zin is het verder weg. Dan gebruik je *those*.",
+          "fout": {
+            "this": "*this* gebruik je bij één. *Children*: dat zijn er meer.",
+            "that": "*that* gebruik je bij één. *Children*: dat zijn er meer.",
+            "these": "*these* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "these",
+          "zin": "___ room is warm.",
+          "antwoord": "this",
+          "vertaling": "Deze kamer is warm.",
+          "waarom": "*Room*: dat is er één. In de Nederlandse zin is het dichtbij. Dan gebruik je *this*.",
+          "fout": {
+            "that": "*that* is voor verder weg: dat of die. Kijk naar de Nederlandse zin.",
+            "these": "*these* gebruik je bij meer dan één. *Room*: dat is er één.",
+            "those": "*those* gebruik je bij meer dan één. *Room*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "those",
+          "zin": "Is ___ your sister?",
+          "antwoord": "that",
+          "vertaling": "Is dat jouw zus?",
+          "waarom": "*Sister*: dat is er één. In de Nederlandse zin is het verder weg. Dan gebruik je *that*.",
+          "fout": {
+            "this": "*this* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin.",
+            "these": "*these* gebruik je bij meer dan één. *Sister*: dat is er één.",
+            "those": "*those* gebruik je bij meer dan één. *Sister*: dat is er één."
+          }
+        },
+        {
           "zin": "___ is our school.",
           "antwoord": "that",
           "vertaling": "Dat is onze school.",
@@ -332,6 +539,17 @@
             "this": "*this* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin.",
             "these": "*these* gebruik je bij meer dan één. *School*: dat is er één.",
             "those": "*those* gebruik je bij meer dan één. *School*: dat is er één."
+          }
+        },
+        {
+          "zin": "___ questions are easy.",
+          "antwoord": "these",
+          "vertaling": "Deze vragen zijn makkelijk.",
+          "waarom": "*Questions*: dat zijn er meer. In de Nederlandse zin is het dichtbij. Dan gebruik je *these*.",
+          "fout": {
+            "this": "*this* gebruik je bij één. *Questions*: dat zijn er meer.",
+            "that": "*that* gebruik je bij één. *Questions*: dat zijn er meer.",
+            "those": "*those* is voor verder weg: dat of die. Kijk naar de Nederlandse zin."
           }
         },
         {
@@ -368,6 +586,41 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "That cake is good.",
+          "vertaling": "Die taarten zijn lekker.",
+          "antwoord": "Those cakes are good.",
+          "waarom": "*this* wordt *these* en *that* wordt *those*. Het woord erachter krijgt een *s*, en *is* wordt *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "This pencil is short.",
+          "vertaling": "Deze potloden zijn kort.",
+          "antwoord": "These pencils are short.",
+          "waarom": "*this* wordt *these* en *that* wordt *those*. Het woord erachter krijgt een *s*, en *is* wordt *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "That window is open.",
+          "vertaling": "Die ramen staan open.",
+          "antwoord": "Those windows are open.",
+          "waarom": "*this* wordt *these* en *that* wordt *those*. Het woord erachter krijgt een *s*, en *is* wordt *are*."
+        },
+        {
+          "zin": "Can I try ___ hat?",
+          "antwoord": "this",
+          "vertaling": "Mag ik deze hoed passen?",
+          "waarom": "*Hat*: dat is er één. In de Nederlandse zin is het dichtbij. Dan gebruik je *this*.",
+          "fout": {
+            "that": "*that* is voor verder weg: dat of die. Kijk naar de Nederlandse zin.",
+            "these": "*these* gebruik je bij meer dan één. *Hat*: dat is er één.",
+            "those": "*those* gebruik je bij meer dan één. *Hat*: dat is er één."
+          }
+        },
+        {
           "zin": "Is ___ your bus?",
           "antwoord": "that",
           "vertaling": "Is dat jouw bus?",
@@ -386,6 +639,17 @@
           "fout": {
             "this": "*this* gebruik je bij één. *People*: dat zijn er meer.",
             "that": "*that* gebruik je bij één. *People*: dat zijn er meer.",
+            "these": "*these* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "___ dogs are from the farm.",
+          "antwoord": "those",
+          "vertaling": "Die honden komen van de boerderij.",
+          "waarom": "*Dogs*: dat zijn er meer. In de Nederlandse zin is het verder weg. Dan gebruik je *those*.",
+          "fout": {
+            "this": "*this* gebruik je bij één. *Dogs*: dat zijn er meer.",
+            "that": "*that* gebruik je bij één. *Dogs*: dat zijn er meer.",
             "these": "*these* is voor dichtbij: dit of deze. Kijk naar de Nederlandse zin."
           }
         }

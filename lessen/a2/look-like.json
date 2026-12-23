@@ -2,7 +2,7 @@
   "id": "look-like",
   "niveau": "a2",
   "titel": "Sense verbs: look, sound, taste",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen hoe iets eruitziet, klinkt, ruikt, smaakt of voelt.",
   "uitleg": [
     {
@@ -53,7 +53,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Komt er een ding achter, of hoe iets is? Kies wat past.",
       "vragen": [
         {
@@ -80,7 +80,7 @@
         },
         {
           "zin": "This soup tastes ___.",
-          "opties": ["well", "good", "like good"],
+          "opties": ["well", "like good", "good"],
           "antwoord": "good",
           "vertaling": "Deze soep smaakt goed.",
           "waarom": "Na *taste* komt een gewoon woord, zoals *good*.",
@@ -90,14 +90,59 @@
           }
         },
         {
+          "zin": "Your brother ___ a football player.",
+          "opties": ["looks", "looks like", "look like"],
+          "antwoord": "looks like",
+          "vertaling": "Jouw broer lijkt op een voetballer.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. *Your brother* is net als *he*. Dan komt er een *s* achter het werkwoord: *looks*.",
+          "fout": {
+            "looks": "Er komt een ding of een persoon achter. Wat mist er nog?",
+            "look like": "Kijk goed bij wie of wat het hoort: *your brother*. Komt er dan een *s* achter het werkwoord?"
+          }
+        },
+        {
           "zin": "That plan ___ interesting!",
-          "opties": ["sounds", "sounds like", "sound"],
+          "opties": ["sounds like", "sounds", "sound"],
           "antwoord": "sounds",
           "vertaling": "Dat plan klinkt interessant!",
           "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *That plan*: dat is er één. Dan komt er een *s* achter het werkwoord: *sounds*.",
           "fout": {
             "sounds like": "*like* gebruik je als er een ding of een persoon achter komt. Is dat hier zo?",
             "sound": "Kijk goed wat het is: *that plan*. Komt er dan een *s* achter het werkwoord?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My sister looks our dad.", "My sister look like our dad.", "My sister looks like our dad."],
+          "antwoord": "My sister looks like our dad.",
+          "vertaling": "Mijn zus lijkt op onze vader.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. *My sister* is net als *she*. Dan komt er een *s* achter het werkwoord: *looks*.",
+          "fout": {
+            "My sister looks our dad.": "Er komt een ding of een persoon achter. Wat mist er nog?",
+            "My sister look like our dad.": "Kijk goed bij wie of wat het hoort: *my sister*. Komt er dan een *s* achter het werkwoord?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I haven't seen their new house.",
+          "opties": ["What is it like?", "What does it like?", "What has it like?"],
+          "antwoord": "What is it like?",
+          "vertaling": "Ik heb hun nieuwe huis niet gezien.\nHoe is het?",
+          "waarom": "Je vraagt hoe iets is: *What is it like?*",
+          "fout": {
+            "What does it like?": "*does* gebruik je met *look like*. *look* staat hier niet.",
+            "What has it like?": "*has* past hier niet. Je vraagt hoe iets is."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["These trousers feel like soft.", "These trousers feel soft.", "These trousers feels soft."],
+          "antwoord": "These trousers feel soft.",
+          "vertaling": "Deze broek voelt zacht.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *These trousers*: dat zijn er meer. Dan komt er niets achter het werkwoord: *feel*.",
+          "fout": {
+            "These trousers feel like soft.": "*like* gebruik je als er een ding of een persoon achter komt. Is dat hier zo?",
+            "These trousers feels soft.": "Kijk goed bij wie of wat het hoort: *these trousers*. Komt er dan een *s* achter het werkwoord?"
           }
         },
         {
@@ -109,6 +154,17 @@
           "fout": {
             "as": "Welk woord hoort bij *look* als je vraagt hoe iemand eruitziet?",
             "how": "Er staat al *What* vooraan. Welk woord hoort bij *look*?"
+          }
+        },
+        {
+          "zin": "This bread ___ great!",
+          "opties": ["smells like", "smells", "smell"],
+          "antwoord": "smells",
+          "vertaling": "Dit brood ruikt heerlijk!",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *This bread*: dat is er één. Dan komt er een *s* achter het werkwoord: *smells*.",
+          "fout": {
+            "smells like": "*like* gebruik je als er een ding of een persoon achter komt. Is dat hier zo?",
+            "smell": "Kijk goed bij wie of wat het hoort: *this bread*. Komt er dan een *s* achter het werkwoord?"
           }
         },
         {
@@ -145,8 +201,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "That sounds ___ a dog.",
+          "foutWoord": "as",
+          "antwoord": "like",
+          "vertaling": "Dat klinkt als een hond.",
+          "waarom": "Daarna komt een ding, een dier of een persoon. Dan gebruik je *like*.",
+          "tip": "Kijk wat er achter het werkwoord komt. En past het werkwoord bij wie of wat het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This cake tastes ___.",
+          "foutWoord": "well",
+          "antwoord": "good",
+          "vertaling": "Deze taart smaakt goed.",
+          "waarom": "Na *taste* komt een gewoon woord, zoals *good*.",
+          "tip": "Kijk wat er achter het werkwoord komt. En past het werkwoord bij wie of wat het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The boys ___ happy.",
+          "foutWoord": "looks",
+          "antwoord": "look",
+          "vertaling": "De jongens zien er blij uit.",
+          "waarom": "*The boys*: dat zijn er meer. Dan komt er geen *s* achter *look*.",
+          "tip": "Kijk wat er achter het werkwoord komt. En past het werkwoord bij wie of wat het is?"
+        },
+        {
+          "zin": "Her stories ___ strange.",
+          "opties": ["sound like", "sound", "sounds"],
+          "antwoord": "sound",
+          "vertaling": "Haar verhalen klinken vreemd.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *Her stories*: dat zijn er meer. Dan komt er niets achter het werkwoord: *sound*.",
+          "fout": {
+            "sound like": "*like* gebruik je als er een ding of een persoon achter komt. Is dat hier zo?",
+            "sounds": "Kijk goed bij wie of wat het hoort: *her stories*. Komt er dan een *s* achter het werkwoord?"
+          }
+        },
+        {
           "zin": "It ___ a snake, but it is a stick.",
-          "opties": ["looks", "looks like", "look like"],
+          "opties": ["looks like", "looks", "look like"],
           "antwoord": "looks like",
           "vertaling": "Het lijkt op een slang, maar het is een stok.",
           "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *looks*.",
@@ -157,13 +254,24 @@
         },
         {
           "zin": "Turn it off! The music sounds ___.",
-          "opties": ["terribly", "terrible", "like terrible"],
+          "opties": ["terrible", "terribly", "like terrible"],
           "antwoord": "terrible",
           "vertaling": "Zet het uit! De muziek klinkt vreselijk.",
           "waarom": "Na *sound* komt een gewoon woord, zonder *ly*.",
           "fout": {
             "terribly": "Na *sound* komt een woord zonder *ly*.",
             "like terrible": "*like* gebruik je als er een ding of een persoon achter komt."
+          }
+        },
+        {
+          "zin": "This soup tastes ___.",
+          "opties": ["awfully", "awful", "like awful"],
+          "antwoord": "awful",
+          "vertaling": "Deze soep smaakt vreselijk.",
+          "waarom": "Na *taste* komt een gewoon woord, zoals *awful*.",
+          "fout": {
+            "awfully": "Na *taste* komt een woord zonder *ly*.",
+            "like awful": "*like* gebruik je als er een ding of een persoon achter komt."
           }
         }
       ]
@@ -185,6 +293,12 @@
           "waarom": "Eerst *you*. Dan *look*. Dan *really happy*. Dan *today*."
         },
         {
+          "vertaling": "Je nieuwe kapsel ziet er heel goed uit.",
+          "woorden": ["very", "haircut", "good", "your", "new", "looks"],
+          "antwoord": "Your new haircut looks very good.",
+          "waarom": "Eerst *your new haircut*. Dan *looks*. Dan *very good*."
+        },
+        {
           "vertaling": "Mijn zus lijkt op onze moeder.",
           "woorden": ["looks", "my", "mum", "like", "our", "sister"],
           "antwoord": "My sister looks like our mum.",
@@ -197,10 +311,46 @@
           "waarom": "Eerst *what*. Dan *does*. Dan *your teacher*. Dan *look like*."
         },
         {
+          "vertaling": "Deze muziek klinkt als regen.",
+          "woorden": ["like", "this", "music", "sounds", "rain"],
+          "antwoord": "This music sounds like rain.",
+          "waarom": "Eerst *this music*. Dan *sounds like*. Dan *rain*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Deze bloem ruikt zoet.",
+          "woorden": ["like", "this", "smells", "sweet", "flower"],
+          "over": "like",
+          "antwoord": "This flower smells sweet.",
+          "waarom": "Eerst *this flower*. Dan *smells*. Dan *sweet*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Jij lijkt op je oma.",
+          "woorden": ["grandma", "as", "look", "your", "you", "like"],
+          "over": "as",
+          "antwoord": "You look like your grandma.",
+          "waarom": "Eerst *you*. Dan *look like*. Dan *your grandma*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Wat is haar broer voor iemand?",
+          "woorden": ["does", "what", "her", "is", "like", "brother"],
+          "over": "does",
+          "antwoord": "What is her brother like?",
+          "waarom": "Eerst *what*. Dan *is*. Dan *her brother*. Dan *like*."
+        },
+        {
           "vertaling": "Deze taart smaakt naar oude kaas!",
           "woorden": ["cheese", "cake", "tastes", "like", "old", "this"],
           "antwoord": "This cake tastes like old cheese!",
           "waarom": "Eerst *this cake*. Dan *tastes like*. Dan *old cheese*."
+        },
+        {
+          "vertaling": "Hoe ziet jouw zus eruit?",
+          "woorden": ["like", "what", "look", "does", "your", "sister"],
+          "antwoord": "What does your sister look like?",
+          "waarom": "Eerst *what*. Dan *does*. Dan *your sister*. Dan *look like*."
         },
         {
           "vertaling": "Wat is jouw nieuwe buurman voor iemand?",
@@ -209,10 +359,40 @@
           "waarom": "Eerst *what*. Dan *is*. Dan *your new neighbour*. Dan *like*."
         },
         {
+          "vertaling": "Hoe was het hotel?",
+          "woorden": ["was", "what", "the", "like", "hotel"],
+          "antwoord": "What was the hotel like?",
+          "waarom": "Eerst *what*. Dan *was*. Dan *the hotel*. Dan *like*."
+        },
+        {
           "vertaling": "Dat plan klinkt heel goed.",
           "woorden": ["plan", "very", "good", "that", "sounds"],
           "antwoord": "That plan sounds very good.",
           "waarom": "Eerst *that plan*. Dan *sounds*. Dan *very good*."
+        },
+        {
+          "opdracht": "Dit is het antwoord. Maak er de vraag bij. Gebruik *What* en *like*.",
+          "van": "My brother is very kind.",
+          "vertaling": "Wat is jouw broer voor iemand?",
+          "woorden": ["brother", "is", "your", "like", "what"],
+          "antwoord": "What is your brother like?",
+          "waarom": "Vraag je hoe iemand eruitziet? Dan gebruik je *does* en *look like*. Vraag je wat voor persoon iemand is, of hoe iets is? Dan gebruik je een vorm van *be* en *like*."
+        },
+        {
+          "opdracht": "Dit is het antwoord. Maak er de vraag bij. Gebruik *What* en *like*.",
+          "van": "He is thin and he has black hair.",
+          "vertaling": "Hoe ziet jouw oom eruit?",
+          "woorden": ["your", "what", "uncle", "look", "does", "like"],
+          "antwoord": "What does your uncle look like?",
+          "waarom": "Vraag je hoe iemand eruitziet? Dan gebruik je *does* en *look like*. Vraag je wat voor persoon iemand is, of hoe iets is? Dan gebruik je een vorm van *be* en *like*."
+        },
+        {
+          "opdracht": "Dit is het antwoord. Maak er de vraag bij. Gebruik *What* en *like*.",
+          "van": "The film was long and sad.",
+          "vertaling": "Hoe was de film?",
+          "woorden": ["film", "was", "the", "what", "like"],
+          "antwoord": "What was the film like?",
+          "waarom": "Vraag je hoe iemand eruitziet? Dan gebruik je *does* en *look like*. Vraag je wat voor persoon iemand is, of hoe iets is? Dan gebruik je een vorm van *be* en *like*."
         },
         {
           "vertaling": "Hoe was het weer?",
@@ -221,11 +401,23 @@
           "waarom": "Eerst *what*. Dan *was*. Dan *the weather*. Dan *like*."
         },
         {
+          "vertaling": "Jouw handen voelen als ijs!",
+          "woorden": ["ice", "like", "feel", "hands", "your"],
+          "antwoord": "Your hands feel like ice!",
+          "waarom": "Eerst *your hands*. Dan *feel like*. Dan *ice*."
+        },
+        {
           "vertaling": "Het ruikt hier naar vis.",
           "woorden": ["smells", "in", "here", "like", "it", "fish"],
           "antwoord": "It smells like fish in here.",
           "ookGoed": ["In here it smells like fish."],
           "waarom": "Eerst *it*. Dan *smells like*. Dan *fish*. Dan *in here*."
+        },
+        {
+          "vertaling": "De kinderen zien er verveeld uit.",
+          "woorden": ["bored", "children", "the", "look"],
+          "antwoord": "The children look bored.",
+          "waarom": "Eerst *the children*. Dan *look*. Dan *bored*."
         }
       ]
     },
@@ -303,6 +495,30 @@
           }
         },
         {
+          "woord": "look",
+          "zin": "Our garden ___ a jungle!",
+          "antwoord": "looks like",
+          "vertaling": "Onze tuin lijkt wel een jungle!",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. *Our garden*: dat is er één. Dan komt er een *s* achter het werkwoord: *looks*.",
+          "fout": {
+            "looks": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "look like": "Bijna goed. Kijk goed wie of wat het is: *our garden*. Komt er dan een *s* achter het werkwoord?",
+            "look": "Kijk naar twee dingen. Is het *our garden*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looks on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "looks to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "looks after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "looks as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
           "woord": "taste",
           "zin": "This juice ___ water.",
           "antwoord": "tastes like",
@@ -327,6 +543,73 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "looks like",
+          "zin": "Your dog ___ sad.",
+          "antwoord": "looks",
+          "vertaling": "Jouw hond ziet er verdrietig uit.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *Your dog*: dat is er één. Dan komt er een *s* achter het werkwoord: *looks*.",
+          "fout": {
+            "looks like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "look": "Bijna goed. Kijk goed wie of wat het is: *your dog*. Komt er dan een *s* achter het werkwoord?",
+            "look like": "Kijk naar twee dingen. Is het *your dog*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "tastes",
+          "zin": "This tea ___ soap!",
+          "antwoord": "tastes like",
+          "vertaling": "Deze thee smaakt naar zeep!",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. *This tea*: dat is er één. Dan komt er een *s* achter het werkwoord: *tastes*.",
+          "fout": {
+            "tastes": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "taste like": "Bijna goed. Kijk goed wie of wat het is: *this tea*. Komt er dan een *s* achter het werkwoord?",
+            "taste": "Kijk naar twee dingen. Is het *this tea*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tastes on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "tastes to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "tastes after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "tastes as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "feels",
+          "zin": "My new shoes ___ great.",
+          "antwoord": "feel",
+          "vertaling": "Mijn nieuwe schoenen voelen geweldig.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *My new shoes*: dat zijn er meer. Dan komt er niets achter het werkwoord: *feel*.",
+          "fout": {
+            "feel like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "feels": "Bijna goed. Kijk goed wie of wat het is: *my new shoes*. Komt er dan een *s* achter het werkwoord?",
+            "feels like": "Kijk naar twee dingen. Is het *my new shoes*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
           "woord": "sound",
           "zin": "Your idea ___ great!",
           "antwoord": "sounds",
@@ -344,6 +627,26 @@
             "am sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
             "sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
             "sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "taste",
+          "zin": "These grapes ___ sour.",
+          "antwoord": "taste",
+          "vertaling": "Deze druiven smaken zuur.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *These grapes*: dat zijn er meer. Dan komt er niets achter het werkwoord: *taste*.",
+          "fout": {
+            "taste like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "tastes": "Bijna goed. Kijk goed wie of wat het is: *these grapes*. Komt er dan een *s* achter het werkwoord?",
+            "tastes like": "Kijk naar twee dingen. Is het *these grapes*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
           }
         },
         {
@@ -415,6 +718,50 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Dit is het antwoord. Maak er de vraag bij. Gebruik *What* en *like*. Typ de hele zin.",
+          "van": "My new room is small, but nice.",
+          "vertaling": "Hoe is jouw nieuwe kamer?",
+          "antwoord": "What is your new room like?",
+          "waarom": "Vraag je hoe iemand eruitziet? Dan gebruik je *does* en *look like*. Vraag je wat voor persoon iemand is, of hoe iets is? Dan gebruik je een vorm van *be* en *like*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Dit is het antwoord. Maak er de vraag bij. Gebruik *What* en *like*. Typ de hele zin.",
+          "van": "He is short and he has a beard.",
+          "vertaling": "Hoe ziet hij eruit?",
+          "antwoord": "What does he look like?",
+          "waarom": "Vraag je hoe iemand eruitziet? Dan gebruik je *does* en *look like*. Vraag je wat voor persoon iemand is, of hoe iets is? Dan gebruik je een vorm van *be* en *like*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Dit is het antwoord. Maak er de vraag bij. Gebruik *What* en *like*. Typ de hele zin.",
+          "van": "The party was great.",
+          "vertaling": "Hoe was het feest?",
+          "antwoord": "What was the party like?",
+          "waarom": "Vraag je hoe iemand eruitziet? Dan gebruik je *does* en *look like*. Vraag je wat voor persoon iemand is, of hoe iets is? Dan gebruik je een vorm van *be* en *like*."
+        },
+        {
+          "woord": "sound",
+          "zin": "Your voice ___ different today.",
+          "antwoord": "sounds",
+          "vertaling": "Jouw stem klinkt vandaag anders.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *Your voice*: dat is er één. Dan komt er een *s* achter het werkwoord: *sounds*.",
+          "fout": {
+            "sounds like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "sound": "Bijna goed. Kijk goed wie of wat het is: *your voice*. Komt er dan een *s* achter het werkwoord?",
+            "sound like": "Kijk naar twee dingen. Is het *your voice*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
           "woord": "taste",
           "zin": "These cookies ___ awful!",
           "antwoord": "taste",
@@ -457,20 +804,44 @@
             "smells after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
             "smells as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
           }
+        },
+        {
+          "woord": "smell",
+          "zin": "This shampoo ___ lemons.",
+          "antwoord": "smells like",
+          "vertaling": "Deze shampoo ruikt naar citroenen.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. *This shampoo*: dat is er één. Dan komt er een *s* achter het werkwoord: *smells*.",
+          "fout": {
+            "smells": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "smell like": "Bijna goed. Kijk goed wie of wat het is: *this shampoo*. Komt er dan een *s* achter het werkwoord?",
+            "smell": "Kijk naar twee dingen. Is het *this shampoo*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smells on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "smells to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "smells after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "smells as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Typ het werkwoord. Komt er een ding of een persoon achter? Zet er dan *like* bij.",
-      "verhaal": "Adam makes dinner",
       "fout": {
         "anders": "Typ het werkwoord. Komt er een ding of een persoon achter? Dan komt *like* erbij."
       },
       "vragen": [
         {
+          "tekst": "Adam makes dinner",
           "woord": "smell",
           "zin": "Adam is making dinner. \"That ___ strange,\" says Mum.",
           "antwoord": "smells",
@@ -632,6 +1003,268 @@
             "looks like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
             "look": "Bijna goed. Kijk goed wie of wat het is: *your chocolate cake*. Komt er dan een *s* achter het werkwoord?",
             "look like": "Kijk naar twee dingen. Is het *your chocolate cake*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "tekst": "Grandpa's perfume",
+          "woord": "smell",
+          "zin": "Grandpa has a little green bottle. \"This perfume ___ wonderful!\" he says.",
+          "antwoord": "smells",
+          "vertaling": "Opa heeft een groen flesje. \"Deze parfum ruikt heerlijk!\" zegt hij.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *This perfume*: dat is er één. Dan komt er een *s* achter het werkwoord: *smells*.",
+          "fout": {
+            "smells like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "smell": "Bijna goed. Kijk goed wie of wat het is: *this perfume*. Komt er dan een *s* achter het werkwoord?",
+            "smell like": "Kijk naar twee dingen. Is het *this perfume*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "smell",
+          "zin": "\"No, Grandpa! It ___ fish!\" says my sister.",
+          "antwoord": "smells like",
+          "vertaling": "\"Nee, opa! Hij ruikt naar vis!\" zegt mijn zus.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *smells*.",
+          "fout": {
+            "smells": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "smell like": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "smell": "Kijk naar twee dingen. Is het *it*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smells on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "smells to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "smells after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "smells as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
+          "woord": "look",
+          "zin": "Grandpa looks at the bottle. \"The words on it ___ strange,\" he says.",
+          "antwoord": "look",
+          "vertaling": "Opa kijkt naar het flesje. \"De woorden erop zien er vreemd uit,\" zegt hij.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. *The words*: dat zijn er meer. Dan komt er niets achter het werkwoord: *look*.",
+          "fout": {
+            "look like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "looks": "Bijna goed. Kijk goed wie of wat het is: *the words*. Komt er dan een *s* achter het werkwoord?",
+            "looks like": "Kijk naar twee dingen. Is het *the words*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "sound",
+          "zin": "I read the words. \"They ___ Spanish,\" I say.",
+          "antwoord": "sound",
+          "vertaling": "Ik lees de woorden voor. \"Ze klinken Spaans,\" zeg ik.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. Bij *they* komt er niets achter het werkwoord: *sound*.",
+          "fout": {
+            "sound like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "sounds": "Bijna goed. Kijk goed wie of wat het is: *they*. Komt er dan een *s* achter het werkwoord?",
+            "sounds like": "Kijk naar twee dingen. Is het *they*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "look",
+          "zin": "Our cat comes in. She ___ very happy.",
+          "antwoord": "looks",
+          "vertaling": "Onze kat komt binnen. Zij ziet er heel blij uit.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. Bij *she* komt er een *s* achter het werkwoord: *looks*.",
+          "fout": {
+            "looks like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "look": "Bijna goed. Kijk goed wie of wat het is: *she*. Komt er dan een *s* achter het werkwoord?",
+            "look like": "Kijk naar twee dingen. Is het *she*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "taste",
+          "zin": "\"Grandpa, this is cat food! It ___ fish,\" says my sister. \"How do you know that?\" I ask.",
+          "antwoord": "tastes like",
+          "vertaling": "\"Opa, dit is kattenvoer! Het smaakt naar vis,\" zegt mijn zus. \"Hoe weet jij dat?\" vraag ik.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *tastes*.",
+          "fout": {
+            "tastes": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "taste like": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "taste": "Kijk naar twee dingen. Is het *it*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tasting": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tasting like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "tastes on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "tastes to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "tastes after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "tastes as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
+          "tekst": "The game",
+          "woord": "feel",
+          "zin": "We are playing a game. I can't see anything. Lisa gives me something. \"It ___ soft,\" I say.",
+          "antwoord": "feels",
+          "vertaling": "Wij doen een spel. Ik kan niets zien. Lisa geeft mij iets. \"Het voelt zacht,\" zeg ik.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *feels*.",
+          "fout": {
+            "feels like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "feel": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "feel like": "Kijk naar twee dingen. Is het *it*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "feel",
+          "zin": "\"Is it an animal? It ___ a mouse!\"",
+          "antwoord": "feels like",
+          "vertaling": "\"Is het een dier? Het voelt als een muis!\"",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *feels*.",
+          "fout": {
+            "feels": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "feel like": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "feel": "Kijk naar twee dingen. Is het *it*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feeling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feeling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "feels on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "feels to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "feels after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "feels as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
+          "woord": "smell",
+          "zin": "\"No! Smell it,\" says Lisa. I do. \"It ___ terrible!\"",
+          "antwoord": "smells",
+          "vertaling": "\"Nee! Ruik eraan,\" zegt Lisa. Dat doe ik. \"Het ruikt vreselijk!\"",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *smells*.",
+          "fout": {
+            "smells like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "smell": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "smell like": "Kijk naar twee dingen. Is het *it*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "smelling like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*."
+          }
+        },
+        {
+          "woord": "sound",
+          "zin": "Everybody laughs. They ___ monkeys.",
+          "antwoord": "sound like",
+          "vertaling": "Iedereen lacht. Zij klinken als apen.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. Bij *they* komt er niets achter het werkwoord: *sound*.",
+          "fout": {
+            "sound": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "sounds like": "Bijna goed. Kijk goed wie of wat het is: *they*. Komt er dan een *s* achter het werkwoord?",
+            "sounds": "Kijk naar twee dingen. Is het *they*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sounding": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sounding like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "sound on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "sound to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "sound after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "sound as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
+          "woord": "look",
+          "zin": "Then I open my eyes. It ___ an old sock.",
+          "antwoord": "looks like",
+          "vertaling": "Dan doe ik mijn ogen open. Het lijkt op een oude sok.",
+          "waarom": "Daarna komt een ding of een persoon. Dan heb je *like* nodig. Bij *it* komt er een *s* achter het werkwoord: *looks*.",
+          "fout": {
+            "looks": "Bijna goed. Er komt een ding of een persoon achter. Wat mist er nog?",
+            "look like": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "look": "Kijk naar twee dingen. Is het *it*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
+            "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "are looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "am looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
+            "looks on": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "looks to": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "looks after": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*.",
+            "looks as": "In het Nederlands zeg je op of naar. In het Engels gebruik je *like*."
+          }
+        },
+        {
+          "woord": "look",
+          "zin": "It is Dad's sock! \"You ___ a bit green,\" says Lisa.",
+          "antwoord": "look",
+          "vertaling": "Het is de sok van papa! \"Je ziet een beetje groen,\" zegt Lisa.",
+          "waarom": "Daarna komt geen ding, maar hoe het is. Dan heb je geen *like* nodig. Bij *you* komt er niets achter het werkwoord: *look*.",
+          "fout": {
+            "look like": "Bijna goed. Er komt geen ding achter. Heb je *like* dan nodig?",
+            "looks": "Bijna goed. Kijk goed wie of wat het is: *you*. Komt er dan een *s* achter het werkwoord?",
+            "looks like": "Kijk naar twee dingen. Is het *you*: komt er dan een *s*? En komt er een ding achter: heb je *like* nodig?",
             "is looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
             "is looking like": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",
             "are looking": "Bij deze werkwoorden gebruik je de *present simple*, zonder *ing*.",

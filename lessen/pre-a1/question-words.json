@@ -2,7 +2,7 @@
   "id": "question-words",
   "niveau": "pre-a1",
   "titel": "Question words",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je vragen maken met wie, wat, waar, wanneer, waarom en hoe.",
   "uitleg": [
     {
@@ -59,7 +59,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees ook het antwoord. Welk vraagwoord past?",
       "vragen": [
         {
@@ -97,7 +97,7 @@
         },
         {
           "zin": "___ is the party? It is on Friday.",
-          "opties": ["when", "where", "why"],
+          "opties": ["where", "why", "when"],
           "antwoord": "when",
           "vertaling": "Wanneer is het feest? Het is op vrijdag.",
           "waarom": "Het antwoord is een dag of een tijd. *when* betekent: wanneer.",
@@ -118,8 +118,44 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "It is in June.",
+          "opties": ["When is the school trip?", "Where is the school trip?", "Why is the school trip?"],
+          "antwoord": "When is the school trip?",
+          "vertaling": "Het is in juni.\nWanneer is het schoolreisje?",
+          "waarom": "Het antwoord is een dag of een tijd. *when* betekent: wanneer.",
+          "fout": {
+            "Where is the school trip?": "*where* betekent: waar. Vertelt het antwoord waar het is?",
+            "Why is the school trip?": "*why* betekent: waarom. Dan begint het antwoord met *because*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "He is my cousin.",
+          "opties": ["Where is that boy?", "How old is that boy?", "Who is that boy?"],
+          "antwoord": "Who is that boy?",
+          "vertaling": "Hij is mijn neef.\nWie is die jongen?",
+          "waarom": "Het antwoord is een persoon. *who* betekent: wie.",
+          "fout": {
+            "Where is that boy?": "*where* betekent: waar. Vertelt het antwoord waar hij is?",
+            "How old is that boy?": "*how old* betekent: hoe oud. Staat er een leeftijd in het antwoord?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "She goes by bus.",
+          "opties": ["When does she go to work?", "How does she go to work?", "Why does she go to work?"],
+          "antwoord": "How does she go to work?",
+          "vertaling": "Zij gaat met de bus.\nHoe gaat zij naar haar werk?",
+          "waarom": "Het antwoord is hoe iets gaat. *how* betekent: hoe.",
+          "fout": {
+            "When does she go to work?": "*when* betekent: wanneer. Staat er een tijd of een dag in het antwoord?",
+            "Why does she go to work?": "*why* betekent: waarom. Dan begint het antwoord met *because*."
+          }
+        },
+        {
           "zin": "___ are you? I am fine.",
-          "opties": ["who", "how", "what"],
+          "opties": ["who", "what", "how"],
           "antwoord": "how",
           "vertaling": "Hoe gaat het met jou? Het gaat goed met mij.",
           "waarom": "Het antwoord is hoe iets gaat. *how* betekent: hoe.",
@@ -129,8 +165,19 @@
           }
         },
         {
+          "zin": "___ do you like summer? Because it is warm.",
+          "opties": ["when", "why", "who"],
+          "antwoord": "why",
+          "vertaling": "Waarom houd je van de zomer? Omdat het warm is.",
+          "waarom": "Het antwoord is een reden. *why* betekent: waarom.",
+          "fout": {
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
           "zin": "___ do you want? I want a drink.",
-          "opties": ["what", "when", "who"],
+          "opties": ["when", "what", "who"],
           "antwoord": "what",
           "vertaling": "Wat wil jij? Ik wil iets drinken.",
           "waarom": "Het antwoord is een ding of een naam. *what* betekent: wat.",
@@ -152,7 +199,7 @@
         },
         {
           "zin": "___ are my shoes? They are under your bed.",
-          "opties": ["who", "why", "where"],
+          "opties": ["where", "who", "why"],
           "antwoord": "where",
           "vertaling": "Waar zijn mijn schoenen? Zij staan onder jouw bed.",
           "waarom": "Het antwoord is een plaats. *where* betekent: waar.",
@@ -162,8 +209,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ is my coat? It is behind the door.",
+          "foutWoord": "when",
+          "antwoord": "where",
+          "vertaling": "Waar is mijn jas? Hij hangt achter de deur.",
+          "waarom": "Het antwoord is een plaats. *where* betekent: waar.",
+          "tip": "Lees ook het antwoord. Past het vraagwoord daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ are you angry? Because you are late.",
+          "foutWoord": "what",
+          "antwoord": "why",
+          "vertaling": "Waarom ben je boos? Omdat jij te laat bent.",
+          "waarom": "Het antwoord is een reden. *why* betekent: waarom.",
+          "tip": "Lees ook het antwoord. Past het vraagwoord daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ is your best friend? It is Sara.",
+          "foutWoord": "how",
+          "antwoord": "who",
+          "vertaling": "Wie is jouw beste vriend? Dat is Sara.",
+          "waarom": "Het antwoord is een persoon. *who* betekent: wie.",
+          "tip": "Lees ook het antwoord. Past het vraagwoord daarbij?"
+        },
+        {
           "zin": "___ is your teacher? It is Mrs Smith.",
-          "opties": ["how", "when", "who"],
+          "opties": ["who", "how", "when"],
           "antwoord": "who",
           "vertaling": "Wie is jouw docent? Het is mevrouw Smith.",
           "waarom": "Het antwoord is een persoon. *who* betekent: wie.",
@@ -192,6 +269,17 @@
           "fout": {
             "how old": "*how old* betekent: hoe oud. Kijk naar het antwoord achter de vraag.",
             "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
+          "zin": "___ is in your bag? There is a book in my bag.",
+          "opties": ["what", "who", "where"],
+          "antwoord": "what",
+          "vertaling": "Wat zit er in jouw tas? Er zit een boek in mijn tas.",
+          "waarom": "Het antwoord is een ding of een naam. *what* betekent: wat.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag."
           }
         }
       ]
@@ -228,16 +316,52 @@
           "waarom": "Eerst *who*. Dan *are*. Dan *those boys*."
         },
         {
+          "vertaling": "Wat zit er in die doos?",
+          "woorden": ["box", "that", "in", "is", "what"],
+          "antwoord": "What is in that box?",
+          "waarom": "Eerst *what*. Dan *is*. Dan *in that box*."
+        },
+        {
           "vertaling": "Hoe maak jij deze taart?",
           "woorden": ["this", "make", "how", "you", "cake", "do"],
           "antwoord": "How do you make this cake?",
           "waarom": "Eerst *how*. Dan *do*. Dan *you*. Dan *make*. Dan *this cake*."
         },
         {
+          "opdracht": "Maak een vraag. Begin met het vraagwoord. Eén woord blijft over.",
+          "vertaling": "Waar is het station?",
+          "woorden": ["is", "when", "station", "the", "where"],
+          "over": "when",
+          "antwoord": "Where is the station?",
+          "waarom": "Eerst *where*. Dan *is*. Dan *the station*."
+        },
+        {
+          "opdracht": "Maak een vraag. Begin met het vraagwoord. Eén woord blijft over.",
+          "vertaling": "Wie is de nieuwe jongen?",
+          "woorden": ["new", "how", "the", "boy", "is", "who"],
+          "over": "how",
+          "antwoord": "Who is the new boy?",
+          "waarom": "Eerst *who*. Dan *is*. Dan *the new boy*."
+        },
+        {
+          "opdracht": "Maak een vraag. Begin met het vraagwoord. Eén woord blijft over.",
+          "vertaling": "Hoe laat is het?",
+          "woorden": ["is", "how", "time", "what", "it"],
+          "over": "how",
+          "antwoord": "What time is it?",
+          "waarom": "Eerst *what time*. Dan *is*. Dan *it*."
+        },
+        {
           "vertaling": "Wanneer begint de les?",
           "woorden": ["does", "lesson", "when", "the", "start"],
           "antwoord": "When does the lesson start?",
           "waarom": "Eerst *when*. Dan *does*. Dan *the lesson*. Dan *start*."
+        },
+        {
+          "vertaling": "Waar woont jouw tante?",
+          "woorden": ["aunt", "live", "does", "where", "your"],
+          "antwoord": "Where does your aunt live?",
+          "waarom": "Eerst *where*. Dan *does*. Dan *your aunt*. Dan *live*."
         },
         {
           "vertaling": "Waarom is zij boos?",
@@ -258,6 +382,36 @@
           "waarom": "Eerst *what*. Dan *can*. Dan *you*. Dan *see*."
         },
         {
+          "opdracht": "Maak een vraag met *where*.",
+          "van": "She is in the garden.",
+          "vertaling": "Waar is zij?",
+          "woorden": ["she", "where", "is"],
+          "antwoord": "Where is she?",
+          "waarom": "Eerst het vraagwoord. Dan *is* of *are*. Dan wie of wat."
+        },
+        {
+          "opdracht": "Maak een vraag met *what*.",
+          "van": "His name is Jack.",
+          "vertaling": "Wat is zijn naam?",
+          "woorden": ["name", "his", "what", "is"],
+          "antwoord": "What is his name?",
+          "waarom": "Eerst het vraagwoord. Dan *is* of *are*. Dan wie of wat."
+        },
+        {
+          "opdracht": "Maak een vraag met *when*.",
+          "van": "The party is on Saturday.",
+          "vertaling": "Wanneer is het feest?",
+          "woorden": ["the", "is", "when", "party"],
+          "antwoord": "When is the party?",
+          "waarom": "Eerst het vraagwoord. Dan *is* of *are*. Dan wie of wat."
+        },
+        {
+          "vertaling": "Waarom vind jij dit liedje leuk?",
+          "woorden": ["like", "do", "this", "you", "why", "song"],
+          "antwoord": "Why do you like this song?",
+          "waarom": "Eerst *why*. Dan *do*. Dan *you*. Dan *like*. Dan *this song*."
+        },
+        {
           "vertaling": "Hoe oud is jouw hond?",
           "woorden": ["is", "your", "old", "how", "dog"],
           "antwoord": "How old is your dog?",
@@ -268,6 +422,12 @@
           "woorden": ["eat", "the", "what", "he", "does", "in", "morning"],
           "antwoord": "What does he eat in the morning?",
           "waarom": "Eerst *what*. Dan *does*. Dan *he*. Dan *eat*. Dan *in the morning*."
+        },
+        {
+          "vertaling": "Wanneer ben jij jarig?",
+          "woorden": ["is", "your", "when", "birthday"],
+          "antwoord": "When is your birthday?",
+          "waarom": "Eerst *when*. Dan *is*. Dan *your birthday*."
         }
       ]
     },
@@ -323,6 +483,20 @@
           }
         },
         {
+          "zin": "___ is Anna? She is at the dentist.",
+          "antwoord": "where",
+          "vertaling": "Waar is Anna? Zij is bij de tandarts.",
+          "waarom": "Het antwoord is een plaats. *where* betekent: waar.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
+            "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
           "zin": "___ is the concert? It is on Monday.",
           "antwoord": "when",
           "vertaling": "Wanneer is het concert? Het is op maandag.",
@@ -331,6 +505,54 @@
             "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
             "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
             "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
+            "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "who",
+          "zin": "___ do you want for lunch? I want soup.",
+          "antwoord": "what",
+          "vertaling": "Wat wil je als lunch? Ik wil soep.",
+          "waarom": "Het antwoord is een ding of een naam. *what* betekent: wat.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
+            "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "what",
+          "zin": "___ are your parents? They are fine.",
+          "antwoord": "how",
+          "vertaling": "Hoe gaat het met jouw ouders? Het gaat goed met ze.",
+          "waarom": "Het antwoord is hoe iets gaat. *how* betekent: hoe.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
+            "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
+            "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "who",
+          "zin": "___ are the toilets? They are upstairs.",
+          "antwoord": "where",
+          "vertaling": "Waar zijn de toiletten? Zij zijn boven.",
+          "waarom": "Het antwoord is een plaats. *where* betekent: waar.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
             "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
             "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
             "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
@@ -347,6 +569,20 @@
             "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
             "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
             "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
+          "zin": "___ does the museum open? It opens at ten.",
+          "antwoord": "when",
+          "vertaling": "Wanneer gaat het museum open? Het gaat om tien uur open.",
+          "waarom": "Het antwoord is een dag of een tijd. *when* betekent: wanneer.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
+            "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
+            "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
             "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
           }
         },
@@ -393,6 +629,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak een vraag met *where*. Typ de hele zin.",
+          "van": "My parents are at the station.",
+          "vertaling": "Waar zijn jouw ouders?",
+          "antwoord": "Where are your parents?",
+          "waarom": "Eerst het vraagwoord. Dan *is* of *are*. Dan wie of wat."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak een vraag met *what*. Typ de hele zin.",
+          "van": "My favourite sport is tennis.",
+          "vertaling": "Wat is jouw favoriete sport?",
+          "antwoord": "What is your favourite sport?",
+          "waarom": "Eerst het vraagwoord. Dan *is* of *are*. Dan wie of wat."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak een vraag met *when*. Typ de hele zin.",
+          "van": "The film is at eight.",
+          "vertaling": "Wanneer is de film?",
+          "antwoord": "When is the film?",
+          "waarom": "Eerst het vraagwoord. Dan *is* of *are*. Dan wie of wat."
+        },
+        {
+          "zin": "___ is he tired? Because it is very late.",
+          "antwoord": "why",
+          "vertaling": "Waarom is hij moe? Omdat het heel laat is.",
+          "waarom": "Het antwoord is een reden. *why* betekent: waarom.",
+          "fout": {
+            "who": "*who* betekent: wie. Kijk naar het antwoord achter de vraag.",
+            "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
+            "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
+            "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
           "zin": "___ can help me? I can help you.",
           "antwoord": "who",
           "vertaling": "Wie kan mij helpen? Ik kan jou helpen.",
@@ -417,6 +691,20 @@
             "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
             "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
             "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
+          }
+        },
+        {
+          "zin": "___ lives in that house? My teacher lives there.",
+          "antwoord": "who",
+          "vertaling": "Wie woont er in dat huis? Mijn docent woont daar.",
+          "waarom": "Het antwoord is een persoon. *who* betekent: wie.",
+          "fout": {
+            "what": "*what* betekent: wat. Kijk naar het antwoord achter de vraag.",
+            "where": "*where* betekent: waar. Kijk naar het antwoord achter de vraag.",
+            "when": "*when* betekent: wanneer. Kijk naar het antwoord achter de vraag.",
+            "why": "*why* betekent: waarom. Kijk naar het antwoord achter de vraag.",
+            "how": "*how* betekent: hoe. Kijk naar het antwoord achter de vraag.",
             "which": "*which* betekent: welke. Kijk naar het antwoord achter de vraag."
           }
         }

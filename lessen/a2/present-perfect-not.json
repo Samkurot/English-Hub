@@ -2,7 +2,7 @@
   "id": "present-perfect-not",
   "niveau": "a2",
   "titel": "Present perfect: negative and questions",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vragen of iets gebeurd is, en zeggen dat iets niet gebeurd is.",
   "uitleg": [
     {
@@ -55,12 +55,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Maak de vraag, het antwoord of de zin met niet af.",
       "vragen": [
         {
           "zin": "I ___ finished my lunch.",
-          "opties": ["haven't", "hasn't", "don't"],
+          "opties": ["hasn't", "haven't", "don't"],
           "antwoord": "haven't",
           "vertaling": "Ik heb mijn lunch niet op.",
           "waarom": "Bij *I* hoort *haven't*.",
@@ -71,7 +71,7 @@
         },
         {
           "zin": "___ you seen my keys?",
-          "opties": ["have", "has", "do"],
+          "opties": ["has", "do", "have"],
           "antwoord": "have",
           "vertaling": "Heb jij mijn sleutels gezien?",
           "waarom": "Bij *you* hoort *have*.",
@@ -82,7 +82,7 @@
         },
         {
           "zin": "She ___ answered my message.",
-          "opties": ["hasn't", "haven't", "isn't"],
+          "opties": ["haven't", "hasn't", "isn't"],
           "antwoord": "hasn't",
           "vertaling": "Zij heeft mijn berichtje niet beantwoord.",
           "waarom": "Bij *she* hoort *hasn't*.",
@@ -92,8 +92,19 @@
           }
         },
         {
+          "zin": "We ___ booked a hotel.",
+          "opties": ["haven't", "hasn't", "aren't"],
+          "antwoord": "haven't",
+          "vertaling": "Wij hebben geen hotel geboekt.",
+          "waarom": "Bij *we* hoort *haven't*.",
+          "fout": {
+            "hasn't": "*hasn't* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "aren't": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*."
+          }
+        },
+        {
           "zin": "___ the rain stopped?",
-          "opties": ["have", "has", "is"],
+          "opties": ["have", "is", "has"],
           "antwoord": "has",
           "vertaling": "Is het gestopt met regenen?",
           "waarom": "*The rain*: dat is er één, net als *it*. Daar hoort *has* bij.",
@@ -103,8 +114,41 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Has she found her shoes?", "Have she found her shoes?", "Is she found her shoes?"],
+          "antwoord": "Has she found her shoes?",
+          "vertaling": "Heeft zij haar schoenen gevonden?",
+          "waarom": "Bij *she* hoort *has*.",
+          "fout": {
+            "Have she found her shoes?": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "Is she found her shoes?": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["They hasn't answered.", "They haven't answered.", "They aren't answered."],
+          "antwoord": "They haven't answered.",
+          "vertaling": "Zij hebben niet geantwoord.",
+          "waarom": "Bij *they* hoort *haven't*.",
+          "fout": {
+            "They hasn't answered.": "*hasn't* hoort bij *he*, *she* en *it*. Hier staat *they*.",
+            "They aren't answered.": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I haven't see him today.", "I haven't saw him today.", "I haven't seen him today."],
+          "antwoord": "I haven't seen him today.",
+          "vertaling": "Ik heb hem vandaag niet gezien.",
+          "waarom": "Na *have* en *has* komt een andere vorm van *see*: *seen*.",
+          "fout": {
+            "I haven't see him today.": "Na *have* en *has* verandert het werkwoord. *see* is dan niet goed.",
+            "I haven't saw him today.": "*saw* gebruik je zonder *have* of *has*. Hier staat wel *have* of *has*."
+          }
+        },
+        {
           "zin": "Where ___ they gone?",
-          "opties": ["have", "has", "are"],
+          "opties": ["has", "are", "have"],
           "antwoord": "have",
           "vertaling": "Waar zijn zij heen gegaan?",
           "waarom": "Bij *they* hoort *have*.",
@@ -114,8 +158,19 @@
           }
         },
         {
+          "zin": "___ your team played this week?",
+          "opties": ["have", "has", "did"],
+          "antwoord": "has",
+          "vertaling": "Heeft jouw team deze week gespeeld?",
+          "waarom": "*Your team*: dat is er één, net als *it*. Daar hoort *has* bij.",
+          "fout": {
+            "have": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *your team*.",
+            "did": "Na *did* komt het hele werkwoord. Hier staat een andere vorm."
+          }
+        },
+        {
           "zin": "Have you fed the cat? Yes, I ___.",
-          "opties": ["has", "have", "did"],
+          "opties": ["have", "has", "did"],
           "antwoord": "have",
           "vertaling": "Heb jij de kat eten gegeven? Ja.",
           "waarom": "In een kort antwoord komt *have* uit de vraag terug: *Yes, I have*.",
@@ -126,7 +181,7 @@
         },
         {
           "zin": "Has Emma left? No, she ___.",
-          "opties": ["haven't", "isn't", "hasn't"],
+          "opties": ["hasn't", "haven't", "isn't"],
           "antwoord": "hasn't",
           "vertaling": "Is Emma weg? Nee.",
           "waarom": "In een kort antwoord komt *has* uit de vraag terug. Bij *no* wordt dat *hasn't*.",
@@ -147,6 +202,47 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ you written the letter?",
+          "foutWoord": "has",
+          "antwoord": "have",
+          "vertaling": "Heb jij de brief geschreven?",
+          "waarom": "Bij *you* hoort *have*.",
+          "tip": "Je hebt *have* of *has* nodig, met een voltooid deelwoord. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He hasn't ___ his dinner.",
+          "foutWoord": "ate",
+          "antwoord": "eaten",
+          "vertaling": "Hij heeft zijn eten niet opgegeten.",
+          "waarom": "Na *have* en *has* komt een andere vorm van *eat*: *eaten*.",
+          "tip": "Je hebt *have* of *has* nodig, met een voltooid deelwoord. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The guests ___ arrived.",
+          "foutWoord": "aren't",
+          "antwoord": "haven't",
+          "vertaling": "De gasten zijn niet aangekomen.",
+          "waarom": "*The guests*: dat zijn er meer, net als *they*. Daar hoort *haven't* bij.",
+          "tip": "Je hebt *have* of *has* nodig, met een voltooid deelwoord. Wat klopt er niet?"
+        },
+        {
+          "zin": "Have they ___ the dog with them?",
+          "opties": ["taken", "take", "took"],
+          "antwoord": "taken",
+          "vertaling": "Hebben zij de hond meegenomen?",
+          "waarom": "Na *have* en *has* komt een andere vorm van *take*: *taken*.",
+          "fout": {
+            "take": "Na *have* en *has* verandert het werkwoord. *take* is dan niet goed.",
+            "took": "*took* gebruik je zonder *have* of *has*. Hier staat wel *have* of *has*."
+          }
+        },
+        {
           "zin": "We haven't ___ your sister.",
           "opties": ["meet", "meeting", "met"],
           "antwoord": "met",
@@ -159,13 +255,24 @@
         },
         {
           "zin": "Has the film ___?",
-          "opties": ["begin", "began", "begun"],
+          "opties": ["begin", "begun", "began"],
           "antwoord": "begun",
           "vertaling": "Is de film begonnen?",
           "waarom": "Na *have* en *has* komt een andere vorm van *begin*: *begun*.",
           "fout": {
             "begin": "Na *have* en *has* verandert het werkwoord. *begin* is dan niet goed.",
             "began": "*began* gebruik je zonder *have* of *has*. Hier staat wel *have* of *has*."
+          }
+        },
+        {
+          "zin": "Have you cleaned your room? No, I ___.",
+          "opties": ["haven't", "hasn't", "don't"],
+          "antwoord": "haven't",
+          "vertaling": "Heb jij je kamer schoongemaakt? Nee.",
+          "waarom": "Bij *I* hoort *haven't*.",
+          "fout": {
+            "hasn't": "*hasn't* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "don't": "Na *don't* komt het hele werkwoord. Hier staat een andere vorm."
           }
         }
       ]
@@ -186,6 +293,12 @@
           "waarom": "Bij een vraag staat *have* voor wie: *you*. Dan het werkwoord: *seen*."
         },
         {
+          "vertaling": "Hebben zij de badkamer schoongemaakt?",
+          "woorden": ["bathroom", "the", "have", "cleaned", "they"],
+          "antwoord": "Have they cleaned the bathroom?",
+          "waarom": "Bij een vraag staat *have* voor wie: *they*. Dan het werkwoord: *cleaned*."
+        },
+        {
           "vertaling": "Hij heeft zijn huiswerk niet gemaakt.",
           "woorden": ["homework", "he", "done", "hasn't", "his"],
           "antwoord": "He hasn't done his homework.",
@@ -198,10 +311,46 @@
           "waarom": "Bij een vraag staat *have* voor wie: *you*. Dan het werkwoord: *done*."
         },
         {
+          "vertaling": "Zij heeft haar cadeaus niet opengemaakt.",
+          "woorden": ["presents", "opened", "her", "hasn't", "she"],
+          "antwoord": "She hasn't opened her presents.",
+          "waarom": "Eerst wie: *she*. Dan *hasn't*. Dan het werkwoord: *opened*."
+        },
+        {
+          "opdracht": "Maak een vraag of een zin met niet. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Is zij naar huis gegaan?",
+          "woorden": ["home", "gone", "has", "she", "is"],
+          "over": "is",
+          "antwoord": "Has she gone home?",
+          "waarom": "Bij een vraag staat *has* voor wie: *she*. Dan het werkwoord: *gone*."
+        },
+        {
+          "opdracht": "Maak een vraag of een zin met niet. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Ik heb de afwas niet gedaan.",
+          "woorden": ["don't", "the", "done", "haven't", "I", "dishes"],
+          "over": "don't",
+          "antwoord": "I haven't done the dishes.",
+          "waarom": "Eerst wie: *I*. Dan *haven't*. Dan het werkwoord: *done*."
+        },
+        {
+          "opdracht": "Maak een vraag of een zin met niet. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Heb jij mijn telefoon gezien?",
+          "woorden": ["you", "have", "seen", "my", "phone", "saw"],
+          "over": "saw",
+          "antwoord": "Have you seen my phone?",
+          "waarom": "Bij een vraag staat *have* voor wie: *you*. Dan het werkwoord: *seen*."
+        },
+        {
           "vertaling": "Wij hebben de kaartjes niet betaald.",
           "woorden": ["tickets", "the", "haven't", "for", "paid", "we"],
           "antwoord": "We haven't paid for the tickets.",
           "waarom": "Eerst wie: *we*. Dan *haven't*. Dan het werkwoord: *paid*."
+        },
+        {
+          "vertaling": "Wat heeft hij kapotgemaakt?",
+          "woorden": ["broken", "what", "he", "has"],
+          "antwoord": "What has he broken?",
+          "waarom": "Bij een vraag staat *has* voor wie: *he*. Dan het werkwoord: *broken*."
         },
         {
           "vertaling": "Heeft jouw broer werk gevonden?",
@@ -210,10 +359,40 @@
           "waarom": "Bij een vraag staat *has* voor wie: *your brother*. Dan het werkwoord: *found*."
         },
         {
+          "vertaling": "Wij hebben de sleutel niet gevonden.",
+          "woorden": ["the", "key", "found", "haven't", "we"],
+          "antwoord": "We haven't found the key.",
+          "waarom": "Eerst wie: *we*. Dan *haven't*. Dan het werkwoord: *found*."
+        },
+        {
           "vertaling": "Ik heb het niemand verteld.",
           "woorden": ["haven't", "told", "I", "anyone"],
           "antwoord": "I haven't told anyone.",
           "waarom": "Eerst wie: *I*. Dan *haven't*. Dan het werkwoord: *told*."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "They have bought a car.",
+          "vertaling": "Hebben zij een auto gekocht?",
+          "woorden": ["they", "car", "have", "a", "bought"],
+          "antwoord": "Have they bought a car?",
+          "waarom": "In een vraag staat *have* of *has* voor wie."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "He has called his mother.",
+          "vertaling": "Heeft hij zijn moeder gebeld?",
+          "woorden": ["called", "mother", "has", "his", "he"],
+          "antwoord": "Has he called his mother?",
+          "waarom": "In een vraag staat *have* of *has* voor wie."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van.",
+          "van": "I have lost my ticket.",
+          "vertaling": "Ik ben mijn kaartje niet kwijt.",
+          "woorden": ["my", "I", "ticket", "lost", "haven't"],
+          "antwoord": "I haven't lost my ticket.",
+          "waarom": "Bij niet gebruik je *haven't* of *hasn't*. Het voltooid deelwoord blijft hetzelfde."
         },
         {
           "vertaling": "Waar is de hond heen?",
@@ -222,10 +401,22 @@
           "waarom": "Bij een vraag staat *has* voor wie: *the dog*. Dan het werkwoord: *gone*."
         },
         {
+          "vertaling": "Heeft jouw tante haar huis verkocht?",
+          "woorden": ["house", "her", "has", "sold", "aunt", "your"],
+          "antwoord": "Has your aunt sold her house?",
+          "waarom": "Bij een vraag staat *has* voor wie: *your aunt*. Dan het werkwoord: *sold*."
+        },
+        {
           "vertaling": "Waarom hebben zij de winkel dichtgedaan?",
           "woorden": ["shop", "they", "why", "the", "have", "closed"],
           "antwoord": "Why have they closed the shop?",
           "waarom": "Bij een vraag staat *have* voor wie: *they*. Dan het werkwoord: *closed*."
+        },
+        {
+          "vertaling": "Waar heb jij mijn jas gelegd?",
+          "woorden": ["put", "have", "my", "jacket", "where", "you"],
+          "antwoord": "Where have you put my jacket?",
+          "waarom": "Bij een vraag staat *have* voor wie: *you*. Dan het werkwoord: *put*."
         }
       ]
     },
@@ -306,6 +497,32 @@
           }
         },
         {
+          "woord": "not write",
+          "zin": "She ___ the report.",
+          "antwoord": "hasn't written",
+          "ookGoed": {
+            "has not written": "*has not* is de lange vorm van *hasn't*. Dat is ook goed."
+          },
+          "vertaling": "Zij heeft het verslag niet geschreven.",
+          "waarom": "Bij *she* hoort *hasn't*. De vorm van *write* is *written*.",
+          "fout": {
+            "haven't written": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "have not written": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "hasn't write": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "hasn't wrote": "Bijna goed. *wrote* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "hasn't writed": "Bijna goed. *write* krijgt geen *ed*.",
+            "hasn't writing": "Na *have* en *has* komt geen *ing*.",
+            "amn't written": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't written": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't written": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "written": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has written": "Bijna goed. Er staat ook *not* bij.",
+            "didn't write": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't write": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't write": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
           "woord": "she + win",
           "zin": "___ the race?",
           "antwoord": "has she won",
@@ -321,6 +538,81 @@
             "are she won": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
             "she has won": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
             "did she win": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "don't seen",
+          "zin": "I ___ this photo.",
+          "antwoord": "haven't seen",
+          "ookGoed": {
+            "have not seen": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Ik heb deze foto niet gezien.",
+          "waarom": "Bij *I* hoort *haven't*. De vorm van *see* is *seen*.",
+          "fout": {
+            "hasn't seen": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "has not seen": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "haven't see": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't saw": "Bijna goed. *saw* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "haven't seed": "Bijna goed. *see* krijgt geen *ed*.",
+            "haven't seeing": "Na *have* en *has* komt geen *ing*.",
+            "amn't seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "seen": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have seen": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "didn't see": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't see": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't see": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't seen": "Dat is het foute stukje. Wat moet het zijn?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "are they gone",
+          "zin": "___ home?",
+          "antwoord": "have they gone",
+          "vertaling": "Zijn zij naar huis gegaan?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *they*. De vorm van *go* is *gone*.",
+          "fout": {
+            "has they gone": "Kijk goed wie het is: *they*. Is het dan *have* of *has*?",
+            "have they go": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have they went": "Bijna goed. *went* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have they goed": "Bijna goed. *go* krijgt geen *ed*.",
+            "have they going": "Na *have* en *has* komt geen *ing*.",
+            "am they gone": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is they gone": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are they gone": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "they have gone": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did they go": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "hasn't did",
+          "zin": "Tim ___ the test.",
+          "antwoord": "hasn't done",
+          "ookGoed": {
+            "has not done": "*has not* is de lange vorm van *hasn't*. Dat is ook goed."
+          },
+          "vertaling": "Tim heeft de toets niet gemaakt.",
+          "waarom": "*Tim* is net als *he*. Daar hoort *hasn't* bij. De vorm van *do* is *done*.",
+          "fout": {
+            "haven't done": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *Tim*.",
+            "have not done": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *Tim*.",
+            "hasn't do": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "hasn't did": "Bijna goed. *did* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "hasn't doed": "Bijna goed. *do* krijgt geen *ed*.",
+            "hasn't doing": "Na *have* en *has* komt geen *ing*.",
+            "amn't done": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't done": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't done": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "done": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has done": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "didn't do": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't do": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't do": "Hier gebruik je *haven't* of *hasn't*."
           }
         },
         {
@@ -347,6 +639,23 @@
             "didn't eat": "Hier gebruik je *haven't* of *hasn't*.",
             "don't eat": "Hier gebruik je *haven't* of *hasn't*.",
             "doesn't eat": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "you + finish",
+          "zin": "___ your lunch?",
+          "antwoord": "have you finished",
+          "vertaling": "Heb jij je lunch op?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Achter *finish* komt *ed*: *finished*.",
+          "fout": {
+            "has you finished": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you finish": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you finishing": "Na *have* en *has* komt geen *ing*.",
+            "am you finished": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you finished": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you finished": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have finished": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you finish": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
           }
         },
         {
@@ -409,6 +718,54 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "She has finished the book.",
+          "vertaling": "Heeft zij het boek uit?",
+          "antwoord": "Has she finished the book?",
+          "waarom": "In een vraag staat *have* of *has* voor wie."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "You have washed your hands.",
+          "vertaling": "Heb jij je handen gewassen?",
+          "antwoord": "Have you washed your hands?",
+          "waarom": "In een vraag staat *have* of *has* voor wie."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Typ de hele zin.",
+          "van": "The train has left.",
+          "vertaling": "De trein is niet vertrokken.",
+          "antwoord": "The train hasn't left.",
+          "waarom": "Bij niet gebruik je *haven't* of *hasn't*. Het voltooid deelwoord blijft hetzelfde."
+        },
+        {
+          "woord": "not open",
+          "zin": "The children ___ the box.",
+          "antwoord": "haven't opened",
+          "ookGoed": {
+            "have not opened": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "De kinderen hebben de doos niet opengemaakt.",
+          "waarom": "*The children*: dat zijn er meer, net als *they*. Daar hoort *haven't* bij. Achter *open* komt *ed*: *opened*.",
+          "fout": {
+            "hasn't opened": "*has* hoort bij *he*, *she* en *it*. Hier staat *the children*.",
+            "has not opened": "*has* hoort bij *he*, *she* en *it*. Hier staat *the children*.",
+            "haven't open": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't opening": "Na *have* en *has* komt geen *ing*.",
+            "amn't opened": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't opened": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't opened": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "opened": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have opened": "Bijna goed. Er staat ook *not* bij.",
+            "didn't open": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't open": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't open": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
           "woord": "he + read",
           "zin": "___ your letter?",
           "antwoord": "has he read",
@@ -450,6 +807,24 @@
             "don't see": "Hier gebruik je *haven't* of *hasn't*.",
             "doesn't see": "Hier gebruik je *haven't* of *hasn't*."
           }
+        },
+        {
+          "woord": "she + lose",
+          "zin": "___ her passport?",
+          "antwoord": "has she lost",
+          "vertaling": "Is zij haar paspoort kwijt?",
+          "waarom": "Bij een vraag staat *has* vooraan, en dan wie: *she*. De vorm van *lose* is *lost*.",
+          "fout": {
+            "have she lost": "Kijk goed wie het is: *she*. Is het dan *have* of *has*?",
+            "has she lose": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has she losed": "Bijna goed. *lose* krijgt geen *ed*.",
+            "has she losing": "Na *have* en *has* komt geen *ing*.",
+            "am she lost": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is she lost": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are she lost": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "she has lost": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did she lose": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
         }
       ]
     },
@@ -458,13 +833,13 @@
       "moeilijk": 3,
       "titel": "Maak het gesprek af",
       "opdracht": "Gebruik de woorden die erbij staan. Maak een vraag, of een zin met niet.",
-      "verhaal": "Where is Max?",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt twee dingen nodig: *have* of *has*, en de goede vorm van het werkwoord. Kijk in de uitleg."
       },
       "vragen": [
         {
+          "tekst": "Where is Max?",
           "woord": "you + see",
           "zin": "Mum: Max isn't in his room. ___ him?",
           "antwoord": "have you seen",
@@ -631,6 +1006,265 @@
             "are you forgotten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
             "you have forgotten": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
             "did you forget": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "tekst": "Mum on the phone",
+          "woord": "you + do",
+          "zin": "Mum: Hi, Ben! ___ your homework?",
+          "antwoord": "have you done",
+          "vertaling": "Mama: Hoi Ben! Heb je je huiswerk gedaan?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. De vorm van *do* is *done*.",
+          "fout": {
+            "has you done": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you do": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you did": "Bijna goed. *did* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have you doed": "Bijna goed. *do* krijgt geen *ed*.",
+            "have you doing": "Na *have* en *has* komt geen *ing*.",
+            "am you done": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you done": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you done": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have done": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you do": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "not clean",
+          "zin": "Ben: Yes, but I ___ my room.",
+          "antwoord": "haven't cleaned",
+          "ookGoed": {
+            "have not cleaned": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Ben: Ja, maar ik heb mijn kamer niet schoongemaakt.",
+          "waarom": "Bij *I* hoort *haven't*. Achter *clean* komt *ed*: *cleaned*.",
+          "fout": {
+            "hasn't cleaned": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "has not cleaned": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "haven't clean": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't cleaning": "Na *have* en *has* komt geen *ing*.",
+            "amn't cleaned": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't cleaned": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't cleaned": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "cleaned": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have cleaned": "Bijna goed. Er staat ook *not* bij.",
+            "didn't clean": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't clean": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't clean": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "your sister + eat",
+          "zin": "Mum: ___ anything?",
+          "antwoord": "has your sister eaten",
+          "vertaling": "Mama: Heeft je zus iets gegeten?",
+          "waarom": "Bij een vraag staat *has* vooraan, en dan wie: *your sister*. De vorm van *eat* is *eaten*.",
+          "fout": {
+            "have your sister eaten": "Kijk goed wie het is: *your sister*. Is het dan *have* of *has*?",
+            "has your sister eat": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has your sister ate": "Bijna goed. *ate* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has your sister eated": "Bijna goed. *eat* krijgt geen *ed*.",
+            "has your sister eating": "Na *have* en *has* komt geen *ing*.",
+            "am your sister eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is your sister eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are your sister eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "your sister has eaten": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did your sister eat": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "not touch",
+          "zin": "Ben: Yes, she has. But the cat ___ its food.",
+          "antwoord": "hasn't touched",
+          "ookGoed": {
+            "has not touched": "*has not* is de lange vorm van *hasn't*. Dat is ook goed."
+          },
+          "vertaling": "Ben: Ja. Maar de kat heeft zijn eten niet aangeraakt.",
+          "waarom": "*The cat*: dat is er één, net als *it*. Daar hoort *hasn't* bij. Achter *touch* komt *ed*: *touched*.",
+          "fout": {
+            "haven't touched": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the cat*.",
+            "have not touched": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the cat*.",
+            "hasn't touch": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "hasn't touching": "Na *have* en *has* komt geen *ing*.",
+            "amn't touched": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't touched": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't touched": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "touched": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has touched": "Bijna goed. Er staat ook *not* bij.",
+            "didn't touch": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't touch": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't touch": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "you + call",
+          "zin": "Mum: Oh no! ___ the vet?",
+          "antwoord": "have you called",
+          "vertaling": "Mama: O nee! Heb je de dierenarts gebeld?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Achter *call* komt *ed*: *called*.",
+          "fout": {
+            "has you called": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you call": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you calling": "Na *have* en *has* komt geen *ing*.",
+            "am you called": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you called": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you called": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have called": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you call": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "not find",
+          "zin": "Ben: No, I ___ the number. Wait! The cat is eating my sandwich.",
+          "antwoord": "haven't found",
+          "ookGoed": {
+            "have not found": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Ben: Nee, ik heb het nummer niet gevonden. Wacht! De kat eet mijn broodje op.",
+          "waarom": "Bij *I* hoort *haven't*. De vorm van *find* is *found*.",
+          "fout": {
+            "hasn't found": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "has not found": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "haven't find": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't finded": "Bijna goed. *find* krijgt geen *ed*.",
+            "haven't finding": "Na *have* en *has* komt geen *ing*.",
+            "amn't found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "found": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have found": "Bijna goed. Er staat ook *not* bij.",
+            "didn't find": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't find": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't find": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "tekst": "A teacher and her book",
+          "woord": "you + write",
+          "zin": "Leo: Mrs Brown, ___ a book?",
+          "antwoord": "have you written",
+          "vertaling": "Leo: Mevrouw Brown, hebt u een boek geschreven?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. De vorm van *write* is *written*.",
+          "fout": {
+            "has you written": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you write": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you wrote": "Bijna goed. *wrote* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have you writed": "Bijna goed. *write* krijgt geen *ed*.",
+            "have you writing": "Na *have* en *has* komt geen *ing*.",
+            "am you written": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you written": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you written": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have written": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you write": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "not buy",
+          "zin": "Mrs Brown: Yes, but people ___ it!",
+          "antwoord": "haven't bought",
+          "ookGoed": {
+            "have not bought": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Mevrouw Brown: Ja, maar de mensen hebben het niet gekocht!",
+          "waarom": "*People*: dat zijn er meer, net als *they*. Daar hoort *haven't* bij. De vorm van *buy* is *bought*.",
+          "fout": {
+            "hasn't bought": "*has* hoort bij *he*, *she* en *it*. Hier staat *people*.",
+            "has not bought": "*has* hoort bij *he*, *she* en *it*. Hier staat *people*.",
+            "haven't buy": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't buyed": "Bijna goed. *buy* krijgt geen *ed*.",
+            "haven't buying": "Na *have* en *has* komt geen *ing*.",
+            "amn't bought": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't bought": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't bought": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "bought": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have bought": "Bijna goed. Er staat ook *not* bij.",
+            "didn't buy": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't buy": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't buy": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "your husband + read",
+          "zin": "Leo: ___ it?",
+          "antwoord": "has your husband read",
+          "vertaling": "Leo: Heeft uw man het gelezen?",
+          "waarom": "Bij een vraag staat *has* vooraan, en dan wie: *your husband*. De vorm van *read* is *read*.",
+          "fout": {
+            "have your husband read": "Kijk goed wie het is: *your husband*. Is het dan *have* of *has*?",
+            "has your husband readed": "Bijna goed. *read* krijgt geen *ed*.",
+            "has your husband reading": "Na *have* en *has* komt geen *ing*.",
+            "am your husband read": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is your husband read": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are your husband read": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "your husband has read": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did your husband read": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "not open",
+          "zin": "Mrs Brown: No, he ___ it.",
+          "antwoord": "hasn't opened",
+          "ookGoed": {
+            "has not opened": "*has not* is de lange vorm van *hasn't*. Dat is ook goed."
+          },
+          "vertaling": "Mevrouw Brown: Nee, hij heeft het niet opengeslagen.",
+          "waarom": "Bij *he* hoort *hasn't*. Achter *open* komt *ed*: *opened*.",
+          "fout": {
+            "haven't opened": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*.",
+            "have not opened": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*.",
+            "hasn't open": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "hasn't opening": "Na *have* en *has* komt geen *ing*.",
+            "amn't opened": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't opened": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't opened": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "opened": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has opened": "Bijna goed. Er staat ook *not* bij.",
+            "didn't open": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't open": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't open": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "your students + see",
+          "zin": "Leo: ___ it?",
+          "antwoord": "have your students seen",
+          "vertaling": "Leo: Hebben uw leerlingen het gezien?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *your students*. De vorm van *see* is *seen*.",
+          "fout": {
+            "has your students seen": "Kijk goed wie het is: *your students*. Is het dan *have* of *has*?",
+            "have your students see": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have your students saw": "Bijna goed. *saw* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have your students seed": "Bijna goed. *see* krijgt geen *ed*.",
+            "have your students seeing": "Na *have* en *has* komt geen *ing*.",
+            "am your students seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is your students seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are your students seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "your students have seen": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did your students see": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "not tell",
+          "zin": "Mrs Brown: No, I ___ them. It is a surprise!",
+          "antwoord": "haven't told",
+          "ookGoed": {
+            "have not told": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Mevrouw Brown: Nee, ik heb het hun niet verteld. Het is een verrassing!",
+          "waarom": "Bij *I* hoort *haven't*. De vorm van *tell* is *told*.",
+          "fout": {
+            "hasn't told": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "has not told": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "haven't tell": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't telled": "Bijna goed. *tell* krijgt geen *ed*.",
+            "haven't telling": "Na *have* en *has* komt geen *ing*.",
+            "amn't told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "told": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have told": "Bijna goed. Er staat ook *not* bij.",
+            "didn't tell": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't tell": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't tell": "Hier gebruik je *haven't* of *hasn't*."
           }
         }
       ]

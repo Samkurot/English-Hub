@@ -1,6 +1,6 @@
 'use strict';
 
-// English Hub: de pagina Grammatica, met alle lessen van één niveau (a1.html en a2.html).
+// English Hub: de pagina Grammatica, met alle lessen van één niveau (a1.html, a2.html en b1.html).
 // De namen van de onderwerpen en de lessen staan in lessen/overzicht.json.
 // De hulpjes maak(), maakRij() en begin() komen uit js/hulp.js.
 

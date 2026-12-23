@@ -2,7 +2,7 @@
   "id": "must-have-to",
   "niveau": "pre-a1",
   "titel": "Modal verbs: must, mustn't, have to",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand moet, en wat niet mag.",
   "uitleg": [
     {
@@ -52,7 +52,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat moet, en wat mag niet?",
       "vragen": [
         {
@@ -106,11 +106,53 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Emma have to learn ten words.", "Emma has to learn ten words."],
+          "antwoord": "Emma has to learn ten words.",
+          "vertaling": "Emma moet tien woorden leren.",
+          "waarom": "*Emma*: dat is er één. Dan gebruik je *has to*.",
+          "fout": {
+            "Emma have to learn ten words.": "Bij meer dan één gebruik je *have to*. *Emma*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We must go now.", "We must goes now.", "We must to go now."],
+          "antwoord": "We must go now.",
+          "vertaling": "Wij moeten nu gaan.",
+          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *go*.",
+          "fout": {
+            "We must goes now.": "Achter *must* komt er nooit een s achter het werkwoord.",
+            "We must to go now.": "Achter *must* komt geen *to*. Dat gebruik je wel achter *have*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "The sign says: no dogs.",
+          "opties": ["Dogs mustn't come in.", "Dogs must come in."],
+          "antwoord": "Dogs mustn't come in.",
+          "vertaling": "Op het bord staat: geen honden.\nHonden mogen niet naar binnen.",
+          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *mustn't*.",
+          "fout": {
+            "Dogs must come in.": "*must* betekent: moeten. Past dat hier?"
+          }
+        },
+        {
           "zin": "The ice is thin. You ___ walk on it.",
           "opties": ["must", "mustn't"],
           "antwoord": "mustn't",
           "vertaling": "Het ijs is dun. Jij mag er niet op lopen.",
           "waarom": "Dun ijs is gevaarlijk. Het mag niet: *mustn't*.",
+          "fout": {
+            "must": "*must* betekent: moeten. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Grandpa is asleep. You ___ shout.",
+          "opties": ["must", "mustn't"],
+          "antwoord": "mustn't",
+          "vertaling": "Opa slaapt. Je mag niet schreeuwen.",
+          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *mustn't*.",
           "fout": {
             "must": "*must* betekent: moeten. Past dat hier?"
           }
@@ -147,6 +189,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You must ___ your hands.",
+          "foutWoord": "washes",
+          "antwoord": "wash",
+          "vertaling": "Je moet je handen wassen.",
+          "waarom": "Achter *must* komt het hele werkwoord, zonder *to*: *wash*.",
+          "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He ___ to clean the kitchen.",
+          "foutWoord": "have",
+          "antwoord": "has",
+          "vertaling": "Hij moet de keuken schoonmaken.",
+          "waarom": "Bij *he* hoort *has to*, net als bij *she* en *it*.",
+          "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You mustn't ___ your phone in class.",
+          "foutWoord": "using",
+          "antwoord": "use",
+          "vertaling": "Je mag in de klas je telefoon niet gebruiken.",
+          "waarom": "Achter *mustn't* komt het hele werkwoord: *use*.",
+          "tip": "Kijk naar het woord voor *moeten* of *niet mogen*. Kijk ook naar het werkwoord erachter."
+        },
+        {
           "zin": "This is not your bag. You ___ open it.",
           "opties": ["must", "mustn't"],
           "antwoord": "mustn't",
@@ -175,6 +247,16 @@
           "waarom": "Bij *we* hoort *have to*, net als bij *I*, *you* en *they*.",
           "fout": {
             "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "zin": "The children ___ go to bed.",
+          "opties": ["have to", "has to"],
+          "antwoord": "have to",
+          "vertaling": "De kinderen moeten naar bed.",
+          "waarom": "*The children*: dat zijn er meer. Dan gebruik je *have to*.",
+          "fout": {
+            "has to": "Bij één gebruik je *has to*. *The children*: dat zijn er meer."
           }
         }
       ]
@@ -211,16 +293,52 @@
           "waarom": "Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *help*. Dan de rest: *my father*."
         },
         {
+          "vertaling": "Je moet naar je coach luisteren.",
+          "woorden": ["your", "to", "you", "coach", "listen", "must"],
+          "antwoord": "You must listen to your coach.",
+          "waarom": "Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *listen*. Dan de rest: *to your coach*."
+        },
+        {
           "vertaling": "Zij moet deze woorden leren.",
           "woorden": ["these", "has", "she", "words", "learn", "to"],
           "antwoord": "She has to learn these words.",
           "waarom": "Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *learn*. Dan de rest: *these words*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij moet dit boek lezen.",
+          "woorden": ["read", "has", "he", "book", "to", "this", "have"],
+          "over": "have",
+          "antwoord": "He has to read this book.",
+          "waarom": "Eerst wie of wat: *he*. Dan *has to*. Dan het werkwoord: *read*. Dan de rest: *this book*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Je moet linksaf gaan.",
+          "woorden": ["turns", "turn", "you", "left", "must"],
+          "over": "turns",
+          "antwoord": "You must turn left.",
+          "waarom": "Eerst wie of wat: *you*. Dan *must*. Dan het werkwoord: *turn*. Dan de rest: *left*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij mogen hier niet zwemmen.",
+          "woorden": ["mustn't", "swim", "must", "here", "they"],
+          "over": "must",
+          "antwoord": "They mustn't swim here.",
+          "waarom": "Eerst wie of wat: *they*. Dan *mustn't*. Dan het werkwoord: *swim*. Dan de rest: *here*."
+        },
+        {
           "vertaling": "Jij mag niet rennen in de gang.",
           "woorden": ["run", "mustn't", "the", "corridor", "in", "you"],
           "antwoord": "You mustn't run in the corridor.",
           "waarom": "Eerst wie of wat: *you*. Dan *mustn't*. Dan het werkwoord: *run*. Dan de rest: *in the corridor*."
+        },
+        {
+          "vertaling": "Ik moet de kat eten geven.",
+          "woorden": ["the", "have", "to", "feed", "I", "cat"],
+          "antwoord": "I have to feed the cat.",
+          "waarom": "Eerst wie of wat: *I*. Dan *have to*. Dan het werkwoord: *feed*. Dan de rest: *the cat*."
         },
         {
           "vertaling": "Hij moet vandaag zijn huiswerk afmaken.",
@@ -242,6 +360,36 @@
           "waarom": "Eerst wie of wat: *everybody*. Dan *must*. Dan het werkwoord: *wait*. Dan de rest: *outside*."
         },
         {
+          "opdracht": "Zeg hetzelfde met *have to* of *has to*.",
+          "van": "I must go home.",
+          "vertaling": "Ik moet naar huis.",
+          "woorden": ["go", "have", "home", "to", "I"],
+          "antwoord": "I have to go home.",
+          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
+        },
+        {
+          "opdracht": "Zeg hetzelfde met *have to* of *has to*.",
+          "van": "She must wait here.",
+          "vertaling": "Zij moet hier wachten.",
+          "woorden": ["has", "she", "to", "here", "wait"],
+          "antwoord": "She has to wait here.",
+          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
+        },
+        {
+          "opdracht": "Zeg hetzelfde met *have to* of *has to*.",
+          "van": "My father must buy milk.",
+          "vertaling": "Mijn vader moet melk kopen.",
+          "woorden": ["to", "milk", "father", "has", "my", "buy"],
+          "antwoord": "My father has to buy milk.",
+          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
+        },
+        {
+          "vertaling": "Wij mogen de sleutel niet vergeten.",
+          "woorden": ["forget", "key", "mustn't", "we", "the"],
+          "antwoord": "We mustn't forget the key.",
+          "waarom": "Eerst wie of wat: *we*. Dan *mustn't*. Dan het werkwoord: *forget*. Dan de rest: *the key*."
+        },
+        {
           "vertaling": "Wij moeten om acht uur weg.",
           "woorden": ["eight", "we", "have", "to", "at", "leave"],
           "antwoord": "We have to leave at eight.",
@@ -253,6 +401,12 @@
           "woorden": ["eat", "chocolate", "mustn't", "dogs"],
           "antwoord": "Dogs mustn't eat chocolate.",
           "waarom": "Eerst wie of wat: *dogs*. Dan *mustn't*. Dan het werkwoord: *eat*. Dan de rest: *chocolate*."
+        },
+        {
+          "vertaling": "Zij moet de trein nemen.",
+          "woorden": ["train", "she", "has", "to", "the", "take"],
+          "antwoord": "She has to take the train.",
+          "waarom": "Eerst wie of wat: *she*. Dan *has to*. Dan het werkwoord: *take*. Dan de rest: *the train*."
         }
       ]
     },
@@ -293,18 +447,6 @@
           }
         },
         {
-          "zin": "Tom ___ feed the rabbits.",
-          "antwoord": "has to",
-          "ookGoed": {
-            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
-          },
-          "vertaling": "Tom moet de konijnen eten geven.",
-          "waarom": "*Tom*: dat is er één. Dan gebruik je *has to*.",
-          "fout": {
-            "have to": "Bij meer dan één gebruik je *have to*. *Tom*: dat is er één."
-          }
-        },
-        {
           "zin": "We ___ clean our room.",
           "antwoord": "have to",
           "ookGoed": {
@@ -317,6 +459,72 @@
           }
         },
         {
+          "zin": "My sister ___ go to the dentist.",
+          "antwoord": "has to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Mijn zus moet naar de tandarts.",
+          "waarom": "*My sister*: dat is er één. Dan gebruik je *has to*.",
+          "fout": {
+            "have to": "Bij meer dan één gebruik je *have to*. *My sister*: dat is er één."
+          }
+        },
+        {
+          "zin": "Tom ___ feed the rabbits.",
+          "antwoord": "has to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Tom moet de konijnen eten geven.",
+          "waarom": "*Tom*: dat is er één. Dan gebruik je *has to*.",
+          "fout": {
+            "have to": "Bij meer dan één gebruik je *have to*. *Tom*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "have to",
+          "zin": "She ___ help her brother.",
+          "antwoord": "has to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Zij moet haar broer helpen.",
+          "waarom": "Bij *she* hoort *has to*, net als bij *he* en *it*.",
+          "fout": {
+            "have to": "*have to* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "has to",
+          "zin": "We ___ be quick.",
+          "antwoord": "have to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Wij moeten snel zijn.",
+          "waarom": "Bij *we* hoort *have to*, net als bij *I*, *you* en *they*.",
+          "fout": {
+            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "have to",
+          "zin": "My brother ___ make lunch.",
+          "antwoord": "has to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Mijn broer moet de lunch maken.",
+          "waarom": "*My brother*: dat is er één. Dan gebruik je *has to*.",
+          "fout": {
+            "have to": "Bij meer dan één gebruik je *have to*. *My brother*: dat is er één."
+          }
+        },
+        {
           "zin": "You ___ turn left.",
           "antwoord": "have to",
           "ookGoed": {
@@ -326,6 +534,18 @@
           "waarom": "Bij *you* hoort *have to*, net als bij *I*, *we* en *they*.",
           "fout": {
             "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *you*."
+          }
+        },
+        {
+          "zin": "I ___ find my passport.",
+          "antwoord": "have to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Ik moet mijn paspoort vinden.",
+          "waarom": "Bij *I* hoort *have to*, net als bij *you*, *we* en *they*.",
+          "fout": {
+            "has to": "*has to* hoort bij *he*, *she* en *it*. Hier staat *I*."
           }
         },
         {
@@ -365,6 +585,42 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.",
+          "van": "We must walk.",
+          "vertaling": "Wij moeten lopen.",
+          "antwoord": "We have to walk.",
+          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.",
+          "van": "He must phone his mother.",
+          "vertaling": "Hij moet zijn moeder bellen.",
+          "antwoord": "He has to phone his mother.",
+          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg hetzelfde met *have to* of *has to*. Typ de hele zin.",
+          "van": "The students must read this.",
+          "vertaling": "De leerlingen moeten dit lezen.",
+          "antwoord": "The students have to read this.",
+          "waarom": "*have to* en *has to* betekenen ook: moeten. *has to* hoort bij *he*, *she*, *it* en bij één."
+        },
+        {
+          "zin": "My friends ___ go home at nine.",
+          "antwoord": "have to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "Mijn vrienden moeten om negen uur naar huis.",
+          "waarom": "*My friends*: dat zijn er meer. Dan gebruik je *have to*.",
+          "fout": {
+            "has to": "Bij één gebruik je *has to*. *My friends*: dat zijn er meer."
+          }
+        },
+        {
           "zin": "He ___ stay in bed.",
           "antwoord": "has to",
           "ookGoed": {
@@ -386,6 +642,18 @@
           "waarom": "*The car*: dat is er één. Dan gebruik je *has to*.",
           "fout": {
             "have to": "Bij meer dan één gebruik je *have to*. *The car*: dat is er één."
+          }
+        },
+        {
+          "zin": "The bus ___ wait for the train.",
+          "antwoord": "has to",
+          "ookGoed": {
+            "must": "*must* betekent ook: moeten. In deze oefening gebruik je *have to* of *has to*."
+          },
+          "vertaling": "De bus moet op de trein wachten.",
+          "waarom": "*The bus*: dat is er één. Dan gebruik je *has to*.",
+          "fout": {
+            "have to": "Bij meer dan één gebruik je *have to*. *The bus*: dat is er één."
           }
         }
       ]

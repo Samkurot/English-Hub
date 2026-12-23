@@ -2,7 +2,7 @@
   "id": "may-might",
   "niveau": "a2",
   "titel": "Modal verbs: may, might",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat iets misschien gebeurt.",
   "uitleg": [
     {
@@ -56,7 +56,7 @@
       "vragen": [
         {
           "zin": "Take your umbrella. It ___ rain later.",
-          "opties": ["does", "is", "might"],
+          "opties": ["does", "might", "is"],
           "antwoord": "might",
           "vertaling": "Neem je paraplu mee. Misschien gaat het later regenen.",
           "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*.",
@@ -88,8 +88,19 @@
           }
         },
         {
+          "zin": "Don't call her now. She ___ be asleep.",
+          "opties": ["might", "is", "does"],
+          "antwoord": "might",
+          "vertaling": "Bel haar nu niet. Misschien slaapt zij.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*.",
+          "fout": {
+            "is": "*is* past niet bij het werkwoord dat erna komt.",
+            "does": "*does* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
           "zin": "I am not sure yet. I ___ go to Spain this summer.",
-          "opties": ["will", "am", "may"],
+          "opties": ["will", "may", "am"],
           "antwoord": "may",
           "vertaling": "Ik weet het nog niet zeker. Misschien ga ik deze zomer naar Spanje.",
           "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*.",
@@ -99,8 +110,43 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "The sky is grey.",
+          "opties": ["It might rain.", "It is rain.", "It does rain."],
+          "antwoord": "It might rain.",
+          "vertaling": "De lucht is grijs.\nMisschien gaat het regenen.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*.",
+          "fout": {
+            "It is rain.": "*is* past niet bij het werkwoord dat erna komt.",
+            "It does rain.": "*does* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She might forgets your name.", "She might forgetting your name.", "She might forget your name."],
+          "antwoord": "She might forget your name.",
+          "vertaling": "Misschien vergeet zij jouw naam.",
+          "waarom": "Na *may* en *might* komt altijd het hele werkwoord: *forget*.",
+          "fout": {
+            "She might forgets your name.": "Kijk naar *may* of *might*. Daarna komt altijd het hele werkwoord.",
+            "She might forgetting your name.": "Kijk naar *may* of *might*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I don't know yet.",
+          "opties": ["I not might come.", "I might not come.", "I am not come."],
+          "antwoord": "I might not come.",
+          "vertaling": "Ik weet het nog niet.\nMisschien kom ik niet.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Bij niet zet je *not* erachter.",
+          "fout": {
+            "I not might come.": "Bijna goed. Let op de volgorde van de twee woorden.",
+            "I am not come.": "*am not* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
           "zin": "I know it for sure! Our team ___ win!",
-          "opties": ["might", "is", "will"],
+          "opties": ["will", "might", "is"],
           "antwoord": "will",
           "vertaling": "Ik weet het zeker! Ons team gaat winnen!",
           "waarom": "Het is zeker. Dan gebruik je *will*.",
@@ -110,8 +156,19 @@
           }
         },
         {
+          "zin": "I don't know what this is. It may ___ a key.",
+          "opties": ["is", "being", "be"],
+          "antwoord": "be",
+          "vertaling": "Ik weet niet wat dit is. Misschien is het een sleutel.",
+          "waarom": "Na *may* en *might* komt altijd het hele werkwoord: *be*.",
+          "fout": {
+            "is": "Kijk naar *may* of *might*. Daarna komt altijd het hele werkwoord.",
+            "being": "Kijk naar *may* of *might*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
           "zin": "We are tired. We ___ go to the party.",
-          "opties": ["might not", "not might", "aren't"],
+          "opties": ["not might", "aren't", "might not"],
           "antwoord": "might not",
           "vertaling": "Wij zijn moe. Misschien gaan wij niet naar het feest.",
           "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Bij niet zet je *not* erachter.",
@@ -122,7 +179,7 @@
         },
         {
           "zin": "Your answer may ___ right.",
-          "opties": ["be", "is", "being"],
+          "opties": ["is", "be", "being"],
           "antwoord": "be",
           "vertaling": "Misschien is jouw antwoord goed.",
           "waarom": "Na *may* en *might* komt altijd het hele werkwoord: *be*.",
@@ -143,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He may ___ the race.",
+          "foutWoord": "wins",
+          "antwoord": "win",
+          "vertaling": "Misschien wint hij de wedstrijd.",
+          "waarom": "Na *may* en *might* komt altijd het hele werkwoord: *win*.",
+          "tip": "Na *may* en *might* komt altijd het hele werkwoord. Welk woord klopt er dan niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They might ___ lost.",
+          "foutWoord": "are",
+          "antwoord": "be",
+          "vertaling": "Misschien zijn zij verdwaald.",
+          "waarom": "Na *may* en *might* komt altijd het hele werkwoord: *be*.",
+          "tip": "Na *may* en *might* komt altijd het hele werkwoord. Welk woord klopt er dan niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We might ___ to Italy next year.",
+          "foutWoord": "going",
+          "antwoord": "go",
+          "vertaling": "Misschien gaan wij volgend jaar naar Italië.",
+          "waarom": "Na *may* en *might* komt altijd het hele werkwoord: *go*.",
+          "tip": "Na *may* en *might* komt altijd het hele werkwoord. Welk woord klopt er dan niet?"
+        },
+        {
+          "zin": "I am not sure, but they ___ have a car.",
+          "opties": ["not may", "may not", "aren't"],
+          "antwoord": "may not",
+          "vertaling": "Ik weet het niet zeker, maar misschien hebben zij geen auto.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Bij niet zet je *not* erachter.",
+          "fout": {
+            "not may": "Bijna goed. Let op de volgorde van de twee woorden.",
+            "aren't": "*aren't* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
           "zin": "Where is Lisa? I don't know. She ___ be in the garden.",
-          "opties": ["is", "may", "does"],
+          "opties": ["is", "does", "may"],
           "antwoord": "may",
           "vertaling": "Waar is Lisa? Ik weet het niet. Misschien is zij in de tuin.",
           "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*.",
@@ -155,13 +253,24 @@
         },
         {
           "zin": "Today is my last day as a fifteen-year-old. I ___ be sixteen tomorrow!",
-          "opties": ["may", "will", "am"],
+          "opties": ["will", "may", "am"],
           "antwoord": "will",
           "vertaling": "Vandaag ben ik voor het laatst vijftien. Morgen word ik zestien!",
           "waarom": "Het is zeker. Dan gebruik je *will*.",
           "fout": {
             "may": "*may* betekent dat je het niet zeker weet. Lees de hele zin nog eens.",
             "am": "Kijk naar *may* of *might*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
+          "zin": "I promise: I ___ be there tomorrow.",
+          "opties": ["might", "am", "will"],
+          "antwoord": "will",
+          "vertaling": "Ik beloof het: ik ben er morgen.",
+          "waarom": "Het is zeker. Dan gebruik je *will*.",
+          "fout": {
+            "might": "*might* betekent dat je het niet zeker weet. Lees de hele zin nog eens.",
+            "am": "*am* past niet bij het werkwoord dat erna komt."
           }
         }
       ]
@@ -183,6 +292,13 @@
           "waarom": "Eerst wie of wat: *it*. Dan *might*. Dan het werkwoord: *snow*. Dan de rest: *tonight*."
         },
         {
+          "vertaling": "Misschien komt zij morgen bij ons op bezoek.",
+          "woorden": ["us", "visit", "tomorrow", "she", "might"],
+          "antwoord": "She might visit us tomorrow.",
+          "ookGoed": ["Tomorrow she might visit us."],
+          "waarom": "Eerst wie of wat: *she*. Dan *might*. Dan het werkwoord: *visit*. Dan de rest: *us*. Dan wanneer: *tomorrow*."
+        },
+        {
           "vertaling": "Misschien is de winkel dicht.",
           "woorden": ["may", "be", "closed", "shop", "the"],
           "antwoord": "The shop may be closed.",
@@ -196,10 +312,48 @@
           "waarom": "Eerst wie of wat: *we*. Dan *might*. Dan het werkwoord: *buy*. Dan de rest: *a boat*. Dan wanneer: *next year*."
         },
         {
+          "vertaling": "Misschien is deze melk oud.",
+          "woorden": ["may", "milk", "be", "this", "old"],
+          "antwoord": "This milk may be old.",
+          "waarom": "Eerst wie of wat: *this milk*. Dan *may*. Dan het werkwoord: *be*. Dan de rest: *old*."
+        },
+        {
+          "opdracht": "Zeg wat er misschien gebeurt. Eén woord blijft over.",
+          "vertaling": "Misschien blijven wij vanavond thuis.",
+          "woorden": ["home", "maybe", "stay", "at", "tonight", "we", "might"],
+          "over": "maybe",
+          "antwoord": "We might stay at home tonight.",
+          "ookGoed": ["Tonight we might stay at home."],
+          "waarom": "Eerst wie of wat: *we*. Dan *might*. Dan het werkwoord: *stay*. Dan de rest: *at home*. Dan wanneer: *tonight*."
+        },
+        {
+          "opdracht": "Zeg wat er misschien gebeurt. Eén woord blijft over.",
+          "vertaling": "Misschien ligt jouw tas in de auto.",
+          "woorden": ["be", "car", "may", "your", "in", "bag", "is", "the"],
+          "over": "is",
+          "antwoord": "Your bag may be in the car.",
+          "waarom": "Eerst wie of wat: *your bag*. Dan *may*. Dan het werkwoord: *be*. Dan de rest: *in the car*."
+        },
+        {
+          "opdracht": "Zeg wat er misschien gebeurt. Eén woord blijft over.",
+          "vertaling": "Misschien krijg ik dit vandaag niet af.",
+          "woorden": ["not", "might", "don't", "I", "finish", "today", "this"],
+          "over": "don't",
+          "antwoord": "I might not finish this today.",
+          "ookGoed": ["Today I might not finish this."],
+          "waarom": "Eerst wie of wat: *I*. Dan *might not*. Dan het werkwoord: *finish*. Dan de rest: *this*. Dan wanneer: *today*."
+        },
+        {
           "vertaling": "Misschien weet zij het antwoord niet.",
           "woorden": ["answer", "the", "she", "know", "may", "not"],
           "antwoord": "She may not know the answer.",
           "waarom": "Eerst wie of wat: *she*. Dan *may not*. Dan het werkwoord: *know*. Dan de rest: *the answer*."
+        },
+        {
+          "vertaling": "Misschien ga ik Italiaans leren.",
+          "woorden": ["might", "Italian", "learn", "I"],
+          "antwoord": "I might learn Italian.",
+          "waarom": "Eerst wie of wat: *I*. Dan *might*. Dan het werkwoord: *learn*. Dan de rest: *Italian*."
         },
         {
           "vertaling": "Misschien kom ik morgen niet naar school.",
@@ -209,10 +363,40 @@
           "waarom": "Eerst wie of wat: *I*. Dan *might not*. Dan het werkwoord: *come*. Dan de rest: *to school*. Dan wanneer: *tomorrow*."
         },
         {
+          "vertaling": "Misschien hebben zij niet genoeg stoelen.",
+          "woorden": ["not", "have", "chairs", "enough", "may", "they"],
+          "antwoord": "They may not have enough chairs.",
+          "waarom": "Eerst wie of wat: *they*. Dan *may not*. Dan het werkwoord: *have*. Dan de rest: *enough chairs*."
+        },
+        {
           "vertaling": "Misschien komen zij laat aan.",
           "woorden": ["may", "late", "arrive", "they"],
           "antwoord": "They may arrive late.",
           "waarom": "Eerst wie of wat: *they*. Dan *may*. Dan het werkwoord: *arrive*. Dan de rest: *late*."
+        },
+        {
+          "opdracht": "Zeg dat het misschien zo is. Gebruik *might*.",
+          "van": "She is at school.",
+          "vertaling": "Misschien is zij op school.",
+          "woorden": ["be", "at", "school", "might", "she"],
+          "antwoord": "She might be at school.",
+          "waarom": "Na *might* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat het misschien zo is. Gebruik *might*.",
+          "van": "He knows the answer.",
+          "vertaling": "Misschien weet hij het antwoord.",
+          "woorden": ["know", "might", "the", "he", "answer"],
+          "antwoord": "He might know the answer.",
+          "waarom": "Na *might* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat het misschien zo is. Gebruik *might*.",
+          "van": "They don't like fish.",
+          "vertaling": "Misschien lusten zij geen vis.",
+          "woorden": ["like", "not", "they", "fish", "might"],
+          "antwoord": "They might not like fish.",
+          "waarom": "Bij niet zet je *not* achter *might*. Dan komt het hele werkwoord."
         },
         {
           "vertaling": "Misschien heb je een warme jas nodig.",
@@ -221,10 +405,23 @@
           "waarom": "Eerst wie of wat: *you*. Dan *might*. Dan het werkwoord: *need*. Dan de rest: *a warm jacket*."
         },
         {
+          "vertaling": "Misschien herinnert hij zich jou niet.",
+          "woorden": ["might", "he", "not", "remember", "you"],
+          "antwoord": "He might not remember you.",
+          "waarom": "Eerst wie of wat: *he*. Dan *might not*. Dan het werkwoord: *remember*. Dan de rest: *you*."
+        },
+        {
           "vertaling": "Misschien vindt hij dit cadeau niet leuk.",
           "woorden": ["present", "he", "this", "like", "not", "might"],
           "antwoord": "He might not like this present.",
           "waarom": "Eerst wie of wat: *he*. Dan *might not*. Dan het werkwoord: *like*. Dan de rest: *this present*."
+        },
+        {
+          "vertaling": "Misschien is de trein vandaag te laat.",
+          "woorden": ["today", "be", "might", "train", "late", "the"],
+          "antwoord": "The train might be late today.",
+          "ookGoed": ["Today the train might be late."],
+          "waarom": "Eerst wie of wat: *the train*. Dan *might*. Dan het werkwoord: *be*. Dan de rest: *late*. Dan wanneer: *today*."
         }
       ]
     },
@@ -346,6 +543,35 @@
           }
         },
         {
+          "woord": "take",
+          "zin": "Take a book with you. The journey ___ a long time.",
+          "antwoord": "might take",
+          "ookGoed": {
+            "may take": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could take": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Neem een boek mee. De reis duurt misschien lang.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *take*.",
+          "fout": {
+            "may takes": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may taking": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may took": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may taken": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to take": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "takes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might takes": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might taking": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might took": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might taken": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to take": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will take": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't take": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can take": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
           "woord": "know",
           "zin": "Ask Emma. She ___ the way.",
           "antwoord": "might know",
@@ -375,6 +601,118 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "might to break",
+          "zin": "Don't run! You ___ something.",
+          "antwoord": "might break",
+          "ookGoed": {
+            "may break": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could break": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Niet rennen! Misschien maak je iets kapot.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *break*.",
+          "fout": {
+            "may breaks": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may breaking": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may broke": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may broken": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to break": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "break": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "breaks": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to break": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might breaks": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might breaking": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might broke": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might broken": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to break": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will break": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't break": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can break": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "might is",
+          "zin": "He ___ at the gym.",
+          "antwoord": "might be",
+          "ookGoed": {
+            "may be": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Misschien is hij in de sportschool.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *be*.",
+          "fout": {
+            "may bes": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may being": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may was": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may been": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to be": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may is": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may are": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may am": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "bes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might bes": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might being": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might was": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might been": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to be": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might is": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might are": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might am": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "maybe": "*maybe* is één woord. Het staat vaak vooraan in de zin. Hier heb je twee woorden nodig.",
+            "maybe is": "*maybe* staat vooraan in de zin. Hier heb je *might* nodig.",
+            "will be": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't be": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can be": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "not might see",
+          "zin": "We ___ him today.",
+          "antwoord": "might not see",
+          "ookGoed": {
+            "may not see": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "mightn't see": "*mightn't* is de korte vorm van *might not*. Dat is ook goed."
+          },
+          "vertaling": "Misschien zien wij hem vandaag niet.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. *not* staat erachter. Dan het hele werkwoord: *see*.",
+          "fout": {
+            "may not sees": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not seeing": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not saw": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not seen": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not to see": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may see": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "don't may see": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "doesn't may see": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "not may see": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "may see not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "don't see": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't see": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not see": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "see": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "sees": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to see": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might not sees": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not seeing": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not saw": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not seen": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not to see": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might see": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "don't might see": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "doesn't might see": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "not might see": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "might see not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "will see": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't see": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can see": "Je bedoelt: misschien. Dan gebruik je *might*.",
+            "could not see": "Dat betekent dat iets niet kon. Hier is het misschien."
+          }
+        },
+        {
           "woord": "go",
           "zin": "We don't have a plan. We ___ to the beach.",
           "antwoord": "might go",
@@ -401,6 +739,43 @@
             "will go": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
             "won't go": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
             "can go": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "Where is my phone? It ___ under the sofa.",
+          "antwoord": "might be",
+          "ookGoed": {
+            "may be": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Waar is mijn telefoon? Misschien ligt hij onder de bank.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *be*.",
+          "fout": {
+            "may bes": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may being": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may was": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may been": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to be": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may is": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may are": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may am": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "bes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might bes": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might being": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might was": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might been": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to be": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might is": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might are": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might am": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "maybe": "*maybe* is één woord. Het staat vaak vooraan in de zin. Hier heb je twee woorden nodig.",
+            "maybe is": "*maybe* staat vooraan in de zin. Hier heb je *might* nodig.",
+            "will be": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't be": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can be": "Je bedoelt: misschien. Dan gebruik je *might*."
           }
         },
         {
@@ -499,6 +874,73 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het misschien zo is. Gebruik *might*. Typ de hele zin.",
+          "van": "It is true.",
+          "vertaling": "Misschien is het waar.",
+          "antwoord": "It might be true.",
+          "waarom": "Na *might* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het misschien zo is. Gebruik *might*. Typ de hele zin.",
+          "van": "She works here.",
+          "vertaling": "Misschien werkt zij hier.",
+          "antwoord": "She might work here.",
+          "waarom": "Na *might* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het misschien zo is. Gebruik *might*. Typ de hele zin.",
+          "van": "You don't need a ticket.",
+          "vertaling": "Misschien heb je geen kaartje nodig.",
+          "antwoord": "You might not need a ticket.",
+          "waarom": "Bij niet zet je *not* achter *might*. Dan komt het hele werkwoord."
+        },
+        {
+          "woord": "not go",
+          "zin": "I don't feel well. I ___ to training.",
+          "antwoord": "might not go",
+          "ookGoed": {
+            "may not go": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "mightn't go": "*mightn't* is de korte vorm van *might not*. Dat is ook goed."
+          },
+          "vertaling": "Ik voel me niet goed. Misschien ga ik niet naar de training.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. *not* staat erachter. Dan het hele werkwoord: *go*.",
+          "fout": {
+            "may not goes": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not going": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not went": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not gone": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not to go": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may go": "Bijna goed. Er staat ook *not* bij.",
+            "don't may go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "doesn't may go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "not may go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "may go not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "don't go": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't go": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "goes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might not goes": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not going": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not went": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not gone": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not to go": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might go": "Bijna goed. Er staat ook *not* bij.",
+            "don't might go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "doesn't might go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "not might go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "might go not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "will go": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't go": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can go": "Je bedoelt: misschien. Dan gebruik je *might*.",
+            "could not go": "Dat betekent dat iets niet kon. Hier is het misschien."
+          }
+        },
+        {
           "woord": "not pass",
           "zin": "This test is very difficult. I ___.",
           "antwoord": "might not pass",
@@ -575,21 +1017,48 @@
             "won't be": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
             "can be": "Je bedoelt: misschien. Dan gebruik je *might*."
           }
+        },
+        {
+          "woord": "want",
+          "zin": "She reads a lot. She ___ this book.",
+          "antwoord": "might want",
+          "ookGoed": {
+            "may want": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could want": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Zij leest veel. Misschien wil zij dit boek.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *want*.",
+          "fout": {
+            "may wants": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may wanting": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may wanted": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to want": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "want": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "wants": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to want": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might wants": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might wanting": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might wanted": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to want": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will want": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't want": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can want": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Wat is er in de keuken? Niemand weet het zeker. Typ *might* en het werkwoord. *may* is ook goed.",
-      "verhaal": "A noise in the night",
+      "titel": "Maak de teksten af",
+      "opdracht": "Niemand weet het zeker. Typ *might* en het werkwoord. *may* is ook goed.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt *might* nodig, en dan het hele werkwoord. Staat er *not* bij? Dat komt achter *might*."
       },
       "vragen": [
         {
+          "tekst": "A noise in the night",
           "woord": "be",
           "zin": "It is late. I hear a noise in the kitchen. It ___ the cat.",
           "antwoord": "might be",
@@ -853,6 +1322,384 @@
             "will tell": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
             "won't tell": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
             "can tell": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "tekst": "What is in the box?",
+          "woord": "be",
+          "zin": "There is a big box in front of our door. It ___ a present!",
+          "antwoord": "might be",
+          "ookGoed": {
+            "may be": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Er staat een grote doos voor onze deur. Misschien is het een cadeau!",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *be*.",
+          "fout": {
+            "may bes": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may being": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may was": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may been": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to be": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may is": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may are": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may am": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "bes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might bes": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might being": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might was": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might been": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to be": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might is": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might are": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might am": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "maybe": "*maybe* is één woord. Het staat vaak vooraan in de zin. Hier heb je twee woorden nodig.",
+            "maybe is": "*maybe* staat vooraan in de zin. Hier heb je *might* nodig.",
+            "will be": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't be": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can be": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "come",
+          "zin": "My brother looks at it. \"It ___ from Aunt Rose,\" he says.",
+          "antwoord": "might come",
+          "ookGoed": {
+            "may come": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could come": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Mijn broer kijkt ernaar. \"Misschien komt hij van tante Rose,\" zegt hij.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *come*.",
+          "fout": {
+            "may comes": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may coming": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may came": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to come": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "come": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "comes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to come": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might comes": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might coming": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might came": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to come": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will come": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't come": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can come": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "break",
+          "zin": "\"Don't shake it!\" says Mum. \"You ___ it.\"",
+          "antwoord": "might break",
+          "ookGoed": {
+            "may break": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could break": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "\"Niet schudden!\" zegt mama. \"Misschien maak je het kapot.\"",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *break*.",
+          "fout": {
+            "may breaks": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may breaking": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may broke": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may broken": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to break": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "break": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "breaks": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to break": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might breaks": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might breaking": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might broke": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might broken": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to break": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will break": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't break": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can break": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "Then I hear a noise. There ___ an animal in the box!",
+          "antwoord": "might be",
+          "ookGoed": {
+            "may be": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could be": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Dan hoor ik iets. Misschien zit er een dier in de doos!",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *be*.",
+          "fout": {
+            "may bes": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may being": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may was": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may been": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to be": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may is": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may are": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may am": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "bes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might bes": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might being": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might was": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might been": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to be": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might is": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might are": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might am": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "maybe": "*maybe* is één woord. Het staat vaak vooraan in de zin. Hier heb je twee woorden nodig.",
+            "maybe is": "*maybe* staat vooraan in de zin. Hier heb je *might* nodig.",
+            "will be": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't be": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can be": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "need",
+          "zin": "\"We ___ gloves,\" says Dad.",
+          "antwoord": "might need",
+          "ookGoed": {
+            "may need": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could need": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "\"Misschien hebben we handschoenen nodig,\" zegt papa.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *need*.",
+          "fout": {
+            "may needs": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may needing": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may needed": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to need": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "need": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "needs": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to need": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might needs": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might needing": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might needed": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to need": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will need": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't need": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can need": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "not like",
+          "zin": "We open the box. It is a robot for the kitchen! \"It ___ our kitchen,\" says Mum.",
+          "antwoord": "might not like",
+          "ookGoed": {
+            "may not like": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "mightn't like": "*mightn't* is de korte vorm van *might not*. Dat is ook goed."
+          },
+          "vertaling": "Wij maken de doos open. Het is een keukenrobot! \"Misschien vindt hij onze keuken niet leuk,\" zegt mama.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. *not* staat erachter. Dan het hele werkwoord: *like*.",
+          "fout": {
+            "may not likes": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not liking": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not liked": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not to like": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may like": "Bijna goed. Er staat ook *not* bij.",
+            "don't may like": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "doesn't may like": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "not may like": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "may like not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "don't like": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't like": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not like": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "like": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "likes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to like": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might not likes": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not liking": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not liked": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not to like": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might like": "Bijna goed. Er staat ook *not* bij.",
+            "don't might like": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "doesn't might like": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "not might like": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "might like not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "will like": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't like": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can like": "Je bedoelt: misschien. Dan gebruik je *might*.",
+            "could not like": "Dat betekent dat iets niet kon. Hier is het misschien."
+          }
+        },
+        {
+          "tekst": "Plans for the summer",
+          "woord": "visit",
+          "zin": "Sam: Do you have plans for the summer?\nEva: Not really. We ___ my cousins in Wales.",
+          "antwoord": "might visit",
+          "ookGoed": {
+            "may visit": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could visit": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Sam: Heb je plannen voor de zomer?\nEva: Niet echt. Misschien gaan we op bezoek bij mijn neven en nichten in Wales.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *visit*.",
+          "fout": {
+            "may visits": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may visiting": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may visited": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to visit": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "visit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "visits": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to visit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might visits": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might visiting": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might visited": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to visit": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will visit": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't visit": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can visit": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "look",
+          "zin": "Sam: Nice! I ___ for a job.",
+          "antwoord": "might look",
+          "ookGoed": {
+            "may look": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could look": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Sam: Leuk! Misschien ga ik een baantje zoeken.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *look*.",
+          "fout": {
+            "may looks": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may looking": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may looked": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to look": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "look": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "looks": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to look": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might looks": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might looking": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might looked": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to look": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will look": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't look": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can look": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "have",
+          "zin": "Eva: Ask at the ice cream shop. They ___ a job for you.",
+          "antwoord": "might have",
+          "ookGoed": {
+            "may have": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could have": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Eva: Vraag het bij de ijswinkel. Misschien hebben zij een baantje voor jou.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *have*.",
+          "fout": {
+            "may has": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may having": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may had": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to have": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "have": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "has": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to have": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might has": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might having": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might had": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to have": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will have": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't have": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can have": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "earn",
+          "zin": "Sam: Good idea! I ___ a lot of money!",
+          "antwoord": "might earn",
+          "ookGoed": {
+            "may earn": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could earn": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Sam: Goed idee! Misschien verdien ik veel geld!",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *earn*.",
+          "fout": {
+            "may earns": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may earning": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may earned": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to earn": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "earn": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "earns": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to earn": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might earns": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might earning": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might earned": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to earn": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will earn": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't earn": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can earn": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "eat",
+          "zin": "Eva: Or you ___ all the ice cream!",
+          "antwoord": "might eat",
+          "ookGoed": {
+            "may eat": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "could eat": "*could* kan hier ook. Het betekent bijna hetzelfde."
+          },
+          "vertaling": "Eva: Of misschien eet je al het ijs op!",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. Dan het hele werkwoord: *eat*.",
+          "fout": {
+            "may eats": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may eating": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may ate": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may eaten": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "may to eat": "Bijna goed. Na *may* komt altijd het hele werkwoord.",
+            "eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "eats": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might eats": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might eating": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might ate": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might eaten": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "might to eat": "Bijna goed. Na *might* komt altijd het hele werkwoord.",
+            "will eat": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't eat": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can eat": "Je bedoelt: misschien. Dan gebruik je *might*."
+          }
+        },
+        {
+          "woord": "not want",
+          "zin": "Sam: Hmm. They ___ me in the shop, then.",
+          "antwoord": "might not want",
+          "ookGoed": {
+            "may not want": "*may* is ook goed. Het betekent bijna hetzelfde.",
+            "mightn't want": "*mightn't* is de korte vorm van *might not*. Dat is ook goed."
+          },
+          "vertaling": "Sam: Hmm. Dan willen ze mij misschien niet in de winkel.",
+          "waarom": "Je weet het niet zeker. Dan gebruik je *may* of *might*. *not* staat erachter. Dan het hele werkwoord: *want*.",
+          "fout": {
+            "may not wants": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not wanting": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not wanted": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may not to want": "Bijna goed. Na *may not* komt altijd het hele werkwoord.",
+            "may want": "Bijna goed. Er staat ook *not* bij.",
+            "don't may want": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "doesn't may want": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "not may want": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "may want not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *may*.",
+            "don't want": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't want": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not want": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "want": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "wants": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to want": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "might not wants": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not wanting": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not wanted": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might not to want": "Bijna goed. Na *might not* komt altijd het hele werkwoord.",
+            "might want": "Bijna goed. Er staat ook *not* bij.",
+            "don't might want": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "doesn't might want": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "not might want": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "might want not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *might*.",
+            "will want": "*will* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "won't want": "*won't* gebruik je als je het bijna zeker weet. Hier is het misschien.",
+            "can want": "Je bedoelt: misschien. Dan gebruik je *might*.",
+            "could not want": "Dat betekent dat iets niet kon. Hier is het misschien."
           }
         }
       ]

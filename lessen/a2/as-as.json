@@ -2,7 +2,7 @@
   "id": "as-as",
   "niveau": "a2",
   "titel": "Comparison: as … as",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat twee dingen hetzelfde zijn, of juist niet.",
   "uitleg": [
     {
@@ -51,12 +51,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Net zo, of niet? Maak de zin af.",
       "vragen": [
         {
           "zin": "My sister is as ___ as me.",
-          "opties": ["taller", "tall", "tallest"],
+          "opties": ["taller", "tallest", "tall"],
           "antwoord": "tall",
           "vertaling": "Mijn zus is net zo lang als ik.",
           "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *tall*.",
@@ -67,7 +67,7 @@
         },
         {
           "zin": "This test is as difficult ___ the last one.",
-          "opties": ["as", "than", "of"],
+          "opties": ["than", "as", "of"],
           "antwoord": "as",
           "vertaling": "Deze toets is net zo moeilijk als de vorige.",
           "waarom": "Net zo … als: dan staat er *as* voor en *as* achter.",
@@ -78,13 +78,24 @@
         },
         {
           "zin": "The train isn't ___ fast as the plane.",
-          "opties": ["more", "as", "than"],
+          "opties": ["more", "than", "as"],
           "antwoord": "as",
           "vertaling": "De trein is niet zo snel als het vliegtuig.",
           "waarom": "Net zo … als: dan staat er *as* voor en *as* achter.",
           "fout": {
             "more": "*more* past hier niet. Kijk naar de andere woorden in de zin.",
             "than": "*than* komt alleen na een woord zoals *bigger*. Is dat hier zo?"
+          }
+        },
+        {
+          "zin": "Your hair is as ___ as mine.",
+          "opties": ["long", "longer", "longest"],
+          "antwoord": "long",
+          "vertaling": "Jouw haar is net zo lang als dat van mij.",
+          "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *long*.",
+          "fout": {
+            "longer": "Kijk naar *as*. Verandert het woord dan?",
+            "longest": "Kijk naar *as*. Verandert het woord dan?"
           }
         },
         {
@@ -99,8 +110,43 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This street isn't as busier as our street.", "This street isn't as busy as our street.", "This street isn't as busiest as our street."],
+          "antwoord": "This street isn't as busy as our street.",
+          "vertaling": "Deze straat is niet zo druk als onze straat.",
+          "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *busy*.",
+          "fout": {
+            "This street isn't as busier as our street.": "Kijk naar *as*. Verandert het woord dan?",
+            "This street isn't as busiest as our street.": "Kijk naar *as*. Verandert het woord dan?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "My coat is blue.",
+          "opties": ["Your coat is the same colour than mine.", "Your coat is the same colour of mine.", "Your coat is the same colour as mine."],
+          "antwoord": "Your coat is the same colour as mine.",
+          "vertaling": "Mijn jas is blauw.\nJouw jas heeft dezelfde kleur als de mijne.",
+          "waarom": "Dezelfde kleur als: dat is *the same colour as*.",
+          "fout": {
+            "Your coat is the same colour than mine.": "*than* komt alleen na een woord zoals *bigger*. Is dat hier zo?",
+            "Your coat is the same colour of mine.": "*of* past hier niet. Kijk naar de andere woorden in de zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Both boys are 1 metre 60.",
+          "opties": ["Tim is as tall as Sam.", "Tim is as taller as Sam.", "Tim is as tallest as Sam."],
+          "antwoord": "Tim is as tall as Sam.",
+          "vertaling": "Beide jongens zijn 1 meter 60.\nTim is net zo lang als Sam.",
+          "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *tall*.",
+          "fout": {
+            "Tim is as taller as Sam.": "Kijk naar *as*. Verandert het woord dan?",
+            "Tim is as tallest as Sam.": "Kijk naar *as*. Verandert het woord dan?"
+          }
+        },
+        {
           "zin": "London is ___ than Leiden.",
-          "opties": ["big", "biggest", "bigger"],
+          "opties": ["bigger", "big", "biggest"],
           "antwoord": "bigger",
           "vertaling": "Londen is groter dan Leiden.",
           "waarom": "Er staat *than*. Dan verandert het woord: *bigger*.",
@@ -110,8 +156,19 @@
           }
         },
         {
+          "zin": "He is the same age ___ my brother.",
+          "opties": ["than", "as", "of"],
+          "antwoord": "as",
+          "vertaling": "Hij is even oud als mijn broer.",
+          "waarom": "Even oud als: dat is *the same age as*.",
+          "fout": {
+            "than": "*than* komt alleen na een woord zoals *bigger*. Is dat hier zo?",
+            "of": "*of* past hier niet. Kijk naar de andere woorden in de zin."
+          }
+        },
+        {
           "zin": "Is it as ___ as yesterday?",
-          "opties": ["cold", "colder", "coldest"],
+          "opties": ["colder", "coldest", "cold"],
           "antwoord": "cold",
           "vertaling": "Is het net zo koud als gisteren?",
           "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *cold*.",
@@ -122,7 +179,7 @@
         },
         {
           "zin": "The book is different ___ the film.",
-          "opties": ["from", "as", "of"],
+          "opties": ["as", "from", "of"],
           "antwoord": "from",
           "vertaling": "Het boek is anders dan de film.",
           "waarom": "Anders dan: dat is *different from*.",
@@ -133,7 +190,7 @@
         },
         {
           "zin": "He doesn't run as ___ as his brother.",
-          "opties": ["faster", "fastest", "fast"],
+          "opties": ["fast", "faster", "fastest"],
           "antwoord": "fast",
           "vertaling": "Hij rent niet zo snel als zijn broer.",
           "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *fast*.",
@@ -143,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He can jump as ___ as a cat.",
+          "foutWoord": "higher",
+          "antwoord": "high",
+          "vertaling": "Hij kan net zo hoog springen als een kat.",
+          "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *high*.",
+          "tip": "Kijk naar de woorden voor en achter het woord dat je vergelijkt. Past alles bij elkaar?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Your answer is different ___ mine.",
+          "foutWoord": "as",
+          "antwoord": "from",
+          "vertaling": "Jouw antwoord is anders dan dat van mij.",
+          "waarom": "Anders dan: dat is *different from*.",
+          "tip": "Kijk naar de woorden voor en achter het woord dat je vergelijkt. Past alles bij elkaar?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The sea isn't as warm ___ the pool.",
+          "foutWoord": "than",
+          "antwoord": "as",
+          "vertaling": "De zee is niet zo warm als het zwembad.",
+          "waarom": "Net zo … als: dan staat er *as* voor en *as* achter.",
+          "tip": "Kijk naar de woorden voor en achter het woord dat je vergelijkt. Past alles bij elkaar?"
+        },
+        {
+          "zin": "A bus is ___ than a train.",
+          "opties": ["slow", "slower", "slowest"],
+          "antwoord": "slower",
+          "vertaling": "Een bus is langzamer dan een trein.",
+          "waarom": "Er staat *than*. Dan verandert het woord: *slower*.",
+          "fout": {
+            "slow": "Kijk naar *than*. Welke vorm komt daarvoor?",
+            "slowest": "Kijk naar *than*. Welke vorm komt daarvoor?"
+          }
+        },
+        {
           "zin": "My soup isn't as ___ as yours.",
-          "opties": ["better", "best", "good"],
+          "opties": ["good", "better", "best"],
           "antwoord": "good",
           "vertaling": "Mijn soep is niet zo lekker als die van jou.",
           "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *good*.",
@@ -162,6 +260,17 @@
           "fout": {
             "more expensive": "Kijk naar *as*. Verandert het woord dan?",
             "most expensive": "Kijk naar *as*. Verandert het woord dan?"
+          }
+        },
+        {
+          "zin": "Is your bag as ___ as mine?",
+          "opties": ["heavier", "heaviest", "heavy"],
+          "antwoord": "heavy",
+          "vertaling": "Is jouw tas net zo zwaar als de mijne?",
+          "waarom": "Er staat *as* voor en *as* achter. Dan verandert het woord niet: *heavy*.",
+          "fout": {
+            "heavier": "Kijk naar *as*. Verandert het woord dan?",
+            "heaviest": "Kijk naar *as*. Verandert het woord dan?"
           }
         }
       ]
@@ -182,6 +291,12 @@
           "waarom": "Eerst *my dog*. Dan *is*. Dan *as big as*. Dan *a horse*."
         },
         {
+          "vertaling": "Jouw hond is net zo grappig als mijn kat.",
+          "woorden": ["funny", "cat", "as", "dog", "your", "my", "as", "is"],
+          "antwoord": "Your dog is as funny as my cat.",
+          "waarom": "Eerst *your dog*. Dan *is*. Dan *as funny as*. Dan *my cat*."
+        },
+        {
           "vertaling": "De film is niet zo goed als het boek.",
           "woorden": ["good", "as", "book", "the", "as", "film", "isn't", "the"],
           "antwoord": "The film isn't as good as the book.",
@@ -194,10 +309,46 @@
           "waarom": "Eerst *she*. Dan *can swim*. Dan *as fast as*. Dan *you*."
         },
         {
+          "vertaling": "Wiskunde is niet zo makkelijk als Engels.",
+          "woorden": ["as", "easy", "English", "maths", "as", "isn't"],
+          "antwoord": "Maths isn't as easy as English.",
+          "waarom": "Eerst *maths*. Dan *isn't*. Dan *as easy as*. Dan *English*."
+        },
+        {
+          "opdracht": "Vergelijk twee dingen. Eén woord blijft over.",
+          "vertaling": "Zij is net zo oud als mijn moeder.",
+          "woorden": ["my", "as", "than", "she", "mum", "old", "is", "as"],
+          "over": "than",
+          "antwoord": "She is as old as my mum.",
+          "waarom": "Eerst *she*. Dan *is*. Dan *as old as*. Dan *my mum*."
+        },
+        {
+          "opdracht": "Vergelijk twee dingen. Eén woord blijft over.",
+          "vertaling": "Deze stoel is niet zo zacht als die.",
+          "woorden": ["soft", "chair", "as", "this", "softer", "isn't", "that", "as", "one"],
+          "over": "softer",
+          "antwoord": "This chair isn't as soft as that one.",
+          "waarom": "Eerst *this chair*. Dan *isn't*. Dan *as soft as*. Dan *that one*."
+        },
+        {
+          "opdracht": "Vergelijk twee dingen. Eén woord blijft over.",
+          "vertaling": "Hij heeft dezelfde telefoon als ik.",
+          "woorden": ["same", "has", "than", "phone", "the", "he", "me", "as"],
+          "over": "than",
+          "antwoord": "He has the same phone as me.",
+          "waarom": "Eerst *he*. Dan *has*. Dan *the same phone as*. Dan *me*."
+        },
+        {
           "vertaling": "Mijn jas is hetzelfde als die van jou.",
           "woorden": ["the", "my", "is", "yours", "coat", "same", "as"],
           "antwoord": "My coat is the same as yours.",
           "waarom": "Eerst *my coat*. Dan *is*. Dan *the same as*. Dan *yours*."
+        },
+        {
+          "vertaling": "Heb jij net zo'n honger als ik?",
+          "woorden": ["you", "as", "are", "as", "hungry", "me"],
+          "antwoord": "Are you as hungry as me?",
+          "waarom": "Eerst *are*. Dan *you*. Dan *as hungry as*. Dan *me*."
         },
         {
           "vertaling": "Is jouw kamer net zo klein als die van mij?",
@@ -206,10 +357,40 @@
           "waarom": "Eerst *is*. Dan *your room*. Dan *as small as*. Dan *mine*."
         },
         {
+          "vertaling": "Hij rent zo hard als de wind.",
+          "woorden": ["as", "fast", "the", "runs", "as", "wind", "he"],
+          "antwoord": "He runs as fast as the wind.",
+          "waarom": "Eerst *he*. Dan *runs*. Dan *as fast as*. Dan *the wind*."
+        },
+        {
           "vertaling": "Ik ben niet zo oud als Max.",
           "woorden": ["old", "as", "am", "I", "as", "Max", "not"],
           "antwoord": "I am not as old as Max.",
           "waarom": "Eerst *I*. Dan *am not*. Dan *as old as*. Dan *Max*."
+        },
+        {
+          "opdracht": "Zeg het met *as … as*. Gebruik het woord tussen haakjes.",
+          "van": "Tom is 1 metre 70. Adam is 1 metre 70 too. (tall)",
+          "vertaling": "Adam is net zo lang als Tom.",
+          "woorden": ["is", "Tom", "as", "tall", "as", "Adam"],
+          "antwoord": "Adam is as tall as Tom.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter het woord."
+        },
+        {
+          "opdracht": "Zeg het met *as … as*. Gebruik het woord tussen haakjes.",
+          "van": "My bag is 5 kilos. Your bag is 5 kilos too. (heavy)",
+          "vertaling": "Mijn tas is net zo zwaar als die van jou.",
+          "woorden": ["heavy", "as", "as", "my", "yours", "bag", "is"],
+          "antwoord": "My bag is as heavy as yours.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter het woord."
+        },
+        {
+          "opdracht": "Zeg het met *as … as*. Gebruik het woord tussen haakjes.",
+          "van": "The red shoes are 40 euros. The blue shoes are 40 euros too. (expensive)",
+          "vertaling": "De rode schoenen zijn net zo duur als de blauwe.",
+          "woorden": ["are", "the", "red", "the", "expensive", "shoes", "ones", "blue", "as", "as"],
+          "antwoord": "The red shoes are as expensive as the blue ones.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter het woord."
         },
         {
           "vertaling": "Dit liedje is anders dan de andere.",
@@ -218,10 +399,22 @@
           "waarom": "Eerst *this song*. Dan *is*. Dan *different from*. Dan *the others*."
         },
         {
+          "vertaling": "Onze auto heeft dezelfde kleur als die van jullie.",
+          "woorden": ["colour", "same", "the", "as", "is", "yours", "car", "our"],
+          "antwoord": "Our car is the same colour as yours.",
+          "waarom": "Eerst *our car*. Dan *is*. Dan *the same colour as*. Dan *yours*."
+        },
+        {
           "vertaling": "Vandaag is het net zo heet als gisteren.",
           "woorden": ["yesterday", "is", "as", "as", "hot", "today"],
           "antwoord": "Today is as hot as yesterday.",
           "waarom": "Eerst *today*. Dan *is*. Dan *as hot as*. Dan *yesterday*."
+        },
+        {
+          "vertaling": "Mijn nieuwe baan is heel anders dan mijn oude.",
+          "woorden": ["is", "different", "my", "my", "old", "job", "one", "from", "new", "very"],
+          "antwoord": "My new job is very different from my old one.",
+          "waarom": "Eerst *my new job*. Dan *is*. Dan *very different from*. Dan *my old one*."
         }
       ]
     },
@@ -307,6 +500,30 @@
           }
         },
         {
+          "woord": "difficult",
+          "zin": "Is Spanish ___ English?",
+          "antwoord": "as difficult as",
+          "ookGoed": {
+            "just as difficult as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Is Spaans net zo moeilijk als Engels?",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Difficult* verandert niet.",
+          "fout": {
+            "as difficult": "Bijna goed. Er hoort ook iets achter het woord.",
+            "difficult as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "difficult": "Er hoort nog iets voor en iets achter het woord.",
+            "as more difficult as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "more difficult than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "more difficult as": "Tussen *as* en *as* verandert het woord niet.",
+            "as difficult than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as difficult like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like difficult as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so difficult as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also difficult as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even difficult as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
           "woord": "big",
           "zin": "A mouse isn't ___ a cat.",
           "antwoord": "as big as",
@@ -331,6 +548,81 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "as lazier as",
+          "zin": "He is ___ his cat.",
+          "antwoord": "as lazy as",
+          "ookGoed": {
+            "just as lazy as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Hij is net zo lui als zijn kat.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Lazy* verandert niet.",
+          "fout": {
+            "as lazy": "Bijna goed. Er hoort ook iets achter het woord.",
+            "lazy as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "lazy": "Er hoort nog iets voor en iets achter het woord.",
+            "as lazier as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "lazier than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "lazier as": "Tussen *as* en *as* verandert het woord niet.",
+            "as lazy than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as lazy like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like lazy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so lazy as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also lazy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even lazy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "as cold than",
+          "zin": "Winter here isn't ___ in Norway.",
+          "antwoord": "as cold as",
+          "ookGoed": {
+            "just as cold as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so cold as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "De winter is hier niet zo koud als in Noorwegen.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Cold* verandert niet.",
+          "fout": {
+            "as cold": "Bijna goed. Er hoort ook iets achter het woord.",
+            "cold as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "cold": "Er hoort nog iets voor en iets achter het woord.",
+            "as colder as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "colder than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "colder as": "Tussen *as* en *as* verandert het woord niet.",
+            "as cold than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as cold like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like cold as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also cold as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even cold as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "wide as",
+          "zin": "This river is ___ a lake.",
+          "antwoord": "as wide as",
+          "ookGoed": {
+            "just as wide as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Deze rivier is zo breed als een meer.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Wide* verandert niet.",
+          "fout": {
+            "as wide": "Bijna goed. Er hoort ook iets achter het woord.",
+            "wide as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "wide": "Er hoort nog iets voor en iets achter het woord.",
+            "as wider as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "wider than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "wider as": "Tussen *as* en *as* verandert het woord niet.",
+            "as wide than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as wide like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like wide as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so wide as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also wide as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even wide as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
           "woord": "old",
           "zin": "Is your school ___ ours?",
           "antwoord": "as old as",
@@ -352,6 +644,30 @@
             "so old as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
             "also old as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
             "even old as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "nice",
+          "zin": "The hotel wasn't ___ the photos.",
+          "antwoord": "as nice as",
+          "ookGoed": {
+            "just as nice as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so nice as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "Het hotel was niet zo mooi als de foto's.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Nice* verandert niet.",
+          "fout": {
+            "as nice": "Bijna goed. Er hoort ook iets achter het woord.",
+            "nice as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "nice": "Er hoort nog iets voor en iets achter het woord.",
+            "as nicer as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "nicer than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "nicer as": "Tussen *as* en *as* verandert het woord niet.",
+            "as nice than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as nice like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like nice as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also nice as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even nice as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
           }
         },
         {
@@ -427,6 +743,57 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *as … as*. Gebruik het woord tussen haakjes. Typ de hele zin.",
+          "van": "I am fourteen. My cousin is fourteen too. (old)",
+          "vertaling": "Ik ben net zo oud als mijn neef.",
+          "antwoord": "I am as old as my cousin.",
+          "ookGoed": ["My cousin is as old as me.", "My cousin is as old as I am.", "My cousin is as old as I."],
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter het woord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *as … as*. Gebruik het woord tussen haakjes. Typ de hele zin.",
+          "van": "Rosa is 1 metre 60. Eva is 1 metre 60 too. (tall)",
+          "vertaling": "Rosa is net zo lang als Eva.",
+          "antwoord": "Rosa is as tall as Eva.",
+          "ookGoed": ["Eva is as tall as Rosa."],
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter het woord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *as … as*. Gebruik het woord tussen haakjes. Typ de hele zin.",
+          "van": "The bus is ten euros. The train is ten euros too. (expensive)",
+          "vertaling": "De bus is net zo duur als de trein.",
+          "antwoord": "The bus is as expensive as the train.",
+          "ookGoed": ["The train is as expensive as the bus."],
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter het woord."
+        },
+        {
+          "woord": "busy",
+          "zin": "My grandma is ___ my mum.",
+          "antwoord": "as busy as",
+          "ookGoed": {
+            "just as busy as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Mijn oma heeft het net zo druk als mijn moeder.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Busy* verandert niet.",
+          "fout": {
+            "as busy": "Bijna goed. Er hoort ook iets achter het woord.",
+            "busy as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "busy": "Er hoort nog iets voor en iets achter het woord.",
+            "as busier as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "busier than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "busier as": "Tussen *as* en *as* verandert het woord niet.",
+            "as busy than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as busy like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like busy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so busy as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also busy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even busy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
           "woord": "fast",
           "zin": "You can't run ___ me!",
           "antwoord": "as fast as",
@@ -473,20 +840,44 @@
             "also funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
             "even funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
           }
+        },
+        {
+          "woord": "hard",
+          "zin": "This bread is ___ a stone!",
+          "antwoord": "as hard as",
+          "ookGoed": {
+            "just as hard as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Dit brood is zo hard als een steen!",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Hard* verandert niet.",
+          "fout": {
+            "as hard": "Bijna goed. Er hoort ook iets achter het woord.",
+            "hard as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "hard": "Er hoort nog iets voor en iets achter het woord.",
+            "as harder as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "harder than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "harder as": "Tussen *as* en *as* verandert het woord niet.",
+            "as hard than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as hard like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like hard as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so hard as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also hard as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even hard as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Max is zeven. Hij vindt zichzelf heel bijzonder. Vergelijk met *as*.",
-      "verhaal": "My cousin Max",
+      "titel": "Maak de teksten af",
+      "opdracht": "Vergelijk met *as*.",
       "fout": {
         "anders": "Net zo … als: dat is *as*, dan het woord, en dan weer *as*."
       },
       "vragen": [
         {
+          "tekst": "My cousin Max",
           "woord": "strong",
           "zin": "My cousin Max says: \"I am ___ a bear!\"",
           "antwoord": "as strong as",
@@ -523,9 +914,9 @@
             "as brave": "Bijna goed. Er hoort ook iets achter het woord.",
             "brave as": "Bijna goed. Er hoort ook iets voor het woord.",
             "brave": "Er hoort nog iets voor en iets achter het woord.",
-            "as braveer as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
-            "braveer than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
-            "braveer as": "Tussen *as* en *as* verandert het woord niet.",
+            "as braver as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "braver than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "braver as": "Tussen *as* en *as* verandert het woord niet.",
             "as brave than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
             "as brave like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
             "like brave as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
@@ -595,9 +986,9 @@
             "as red": "Bijna goed. Er hoort ook iets achter het woord.",
             "red as": "Bijna goed. Er hoort ook iets voor het woord.",
             "red": "Er hoort nog iets voor en iets achter het woord.",
-            "as reder as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
-            "reder than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
-            "reder as": "Tussen *as* en *as* verandert het woord niet.",
+            "as redder as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "redder than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "redder as": "Tussen *as* en *as* verandert het woord niet.",
             "as red than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
             "as red like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
             "like red as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
@@ -676,6 +1067,296 @@
             "like funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
             "also funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
             "even funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "tekst": "Grandma's new bike",
+          "woord": "fast",
+          "zin": "My grandma has a new bike. It is ___ a car!",
+          "antwoord": "as fast as",
+          "ookGoed": {
+            "just as fast as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Mijn oma heeft een nieuwe fiets. Hij is zo snel als een auto!",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Fast* verandert niet.",
+          "fout": {
+            "as fast": "Bijna goed. Er hoort ook iets achter het woord.",
+            "fast as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "fast": "Er hoort nog iets voor en iets achter het woord.",
+            "as faster as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "faster than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "faster as": "Tussen *as* en *as* verandert het woord niet.",
+            "as fast than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as fast like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like fast as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so fast as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also fast as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even fast as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "young",
+          "zin": "\"Grandma, you aren't ___ you think!\" says Dad.",
+          "antwoord": "as young as",
+          "ookGoed": {
+            "just as young as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so young as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "\"Oma, je bent niet zo jong als je denkt!\" zegt papa.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Young* verandert niet.",
+          "fout": {
+            "as young": "Bijna goed. Er hoort ook iets achter het woord.",
+            "young as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "young": "Er hoort nog iets voor en iets achter het woord.",
+            "as younger as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "younger than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "younger as": "Tussen *as* en *as* verandert het woord niet.",
+            "as young than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as young like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like young as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also young as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even young as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "strong",
+          "zin": "\"And you aren't ___ me!\" says Grandma.",
+          "antwoord": "as strong as",
+          "ookGoed": {
+            "just as strong as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so strong as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "\"En jij bent niet zo sterk als ik!\" zegt oma.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Strong* verandert niet.",
+          "fout": {
+            "as strong": "Bijna goed. Er hoort ook iets achter het woord.",
+            "strong as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "strong": "Er hoort nog iets voor en iets achter het woord.",
+            "as stronger as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "stronger than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "stronger as": "Tussen *as* en *as* verandert het woord niet.",
+            "as strong than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as strong like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like strong as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also strong as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even strong as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "old",
+          "zin": "The next day they have a race. Dad's bike is ___ the street.",
+          "antwoord": "as old as",
+          "ookGoed": {
+            "just as old as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "De volgende dag houden ze een wedstrijd. De fiets van papa is zo oud als de straat.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Old* verandert niet.",
+          "fout": {
+            "as old": "Bijna goed. Er hoort ook iets achter het woord.",
+            "old as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "old": "Er hoort nog iets voor en iets achter het woord.",
+            "as older as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "older than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "older as": "Tussen *as* en *as* verandert het woord niet.",
+            "as old than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as old like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like old as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so old as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also old as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even old as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "white",
+          "zin": "After one kilometre his face is ___ a sheet.",
+          "antwoord": "as white as",
+          "ookGoed": {
+            "just as white as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Na één kilometer is zijn gezicht zo wit als een laken.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *White* verandert niet.",
+          "fout": {
+            "as white": "Bijna goed. Er hoort ook iets achter het woord.",
+            "white as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "white": "Er hoort nog iets voor en iets achter het woord.",
+            "as whiter as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "whiter than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "whiter as": "Tussen *as* en *as* verandert het woord niet.",
+            "as white than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as white like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like white as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so white as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also white as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even white as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "cold",
+          "zin": "Grandma waits for him with tea. \"This tea is ___ snow,\" she says. \"Where were you?\"",
+          "antwoord": "as cold as",
+          "ookGoed": {
+            "just as cold as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Oma wacht op hem met thee. \"Deze thee is zo koud als sneeuw,\" zegt zij. \"Waar was je?\"",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Cold* verandert niet.",
+          "fout": {
+            "as cold": "Bijna goed. Er hoort ook iets achter het woord.",
+            "cold as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "cold": "Er hoort nog iets voor en iets achter het woord.",
+            "as colder as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "colder than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "colder as": "Tussen *as* en *as* verandert het woord niet.",
+            "as cold than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as cold like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like cold as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so cold as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also cold as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even cold as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "tekst": "Two brothers",
+          "woord": "tall",
+          "zin": "Ben and Luke are brothers. Luke is fifteen, but Ben is already ___ him.",
+          "antwoord": "as tall as",
+          "ookGoed": {
+            "just as tall as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Ben en Luke zijn broers. Luke is vijftien, maar Ben is al net zo lang als hij.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Tall* verandert niet.",
+          "fout": {
+            "as tall": "Bijna goed. Er hoort ook iets achter het woord.",
+            "tall as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "tall": "Er hoort nog iets voor en iets achter het woord.",
+            "as taller as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "taller than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "taller as": "Tussen *as* en *as* verandert het woord niet.",
+            "as tall than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as tall like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like tall as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so tall as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also tall as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even tall as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "tidy",
+          "zin": "Ben's room isn't ___ Luke's room.",
+          "antwoord": "as tidy as",
+          "ookGoed": {
+            "just as tidy as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so tidy as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "De kamer van Ben is niet zo netjes als die van Luke.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Tidy* verandert niet.",
+          "fout": {
+            "as tidy": "Bijna goed. Er hoort ook iets achter het woord.",
+            "tidy as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "tidy": "Er hoort nog iets voor en iets achter het woord.",
+            "as tidier as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "tidier than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "tidier as": "Tussen *as* en *as* verandert het woord niet.",
+            "as tidy than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as tidy like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like tidy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also tidy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even tidy as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "good",
+          "zin": "And at school Ben isn't ___ Luke at maths.",
+          "antwoord": "as good as",
+          "ookGoed": {
+            "just as good as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so good as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "En op school is Ben niet zo goed in wiskunde als Luke.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Good* verandert niet.",
+          "fout": {
+            "as good": "Bijna goed. Er hoort ook iets achter het woord.",
+            "good as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "good": "Er hoort nog iets voor en iets achter het woord.",
+            "as better as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "better than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "better as": "Tussen *as* en *as* verandert het woord niet.",
+            "as good than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as good like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like good as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also good as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even good as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "funny",
+          "zin": "But Ben is ___ a clown.",
+          "antwoord": "as funny as",
+          "ookGoed": {
+            "just as funny as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Maar Ben is zo grappig als een clown.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Funny* verandert niet.",
+          "fout": {
+            "as funny": "Bijna goed. Er hoort ook iets achter het woord.",
+            "funny as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "funny": "Er hoort nog iets voor en iets achter het woord.",
+            "as funnier as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "funnier than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "funnier as": "Tussen *as* en *as* verandert het woord niet.",
+            "as funny than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as funny like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so funny as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even funny as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "thick",
+          "zin": "Yesterday they cooked together. Their soup was ___ bread!",
+          "antwoord": "as thick as",
+          "ookGoed": {
+            "just as thick as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo."
+          },
+          "vertaling": "Gisteren kookten zij samen. Hun soep was zo dik als brood!",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Thick* verandert niet.",
+          "fout": {
+            "as thick": "Bijna goed. Er hoort ook iets achter het woord.",
+            "thick as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "thick": "Er hoort nog iets voor en iets achter het woord.",
+            "as thicker as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "thicker than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "thicker as": "Tussen *as* en *as* verandert het woord niet.",
+            "as thick than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as thick like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like thick as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "so thick as": "Bijna goed. In het Nederlands zeg je: zo. In het Engels gebruik je twee keer *as*.",
+            "also thick as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even thick as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
+          }
+        },
+        {
+          "woord": "bad",
+          "zin": "\"It's not ___ it looks,\" said Ben. Then the dog tried it and ran away.",
+          "antwoord": "as bad as",
+          "ookGoed": {
+            "just as bad as": "*just* kan erbij. Dan zeg je extra duidelijk: precies zo.",
+            "so bad as": "Bij niet kan *so* ook. Meestal hoor je twee keer *as*."
+          },
+          "vertaling": "\"Het is niet zo erg als het lijkt,\" zei Ben. Toen proefde de hond ervan en rende weg.",
+          "waarom": "Net zo … als: dan zet je *as* voor en *as* achter. *Bad* verandert niet.",
+          "fout": {
+            "as bad": "Bijna goed. Er hoort ook iets achter het woord.",
+            "bad as": "Bijna goed. Er hoort ook iets voor het woord.",
+            "bad": "Er hoort nog iets voor en iets achter het woord.",
+            "as worse as": "Bijna goed. Tussen *as* en *as* verandert het woord niet.",
+            "worse than": "Dat is ook een vergelijking, maar dan zijn ze niet hetzelfde. Gebruik hier *as*.",
+            "worse as": "Tussen *as* en *as* verandert het woord niet.",
+            "as bad than": "Bijna goed. *than* hoort bij een woord zoals *bigger*. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "as bad like": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "like bad as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "also bad as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord.",
+            "even bad as": "Bijna goed. Hier gebruik je twee keer hetzelfde kleine woord."
           }
         }
       ]

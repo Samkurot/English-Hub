@@ -2,7 +2,7 @@
   "id": "some-any",
   "niveau": "pre-a1",
   "titel": "Quantifiers: some, any",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les weet je wanneer je *some* en wanneer je *any* gebruikt.",
   "uitleg": [
     {
@@ -49,7 +49,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kies *some* of *any*.",
       "opties": ["some", "any"],
       "vragen": [
@@ -99,12 +99,52 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We have any milk.", "We have some milk."],
+          "antwoord": "We have some milk.",
+          "vertaling": "Wij hebben wat melk.",
+          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
+          "fout": {
+            "We have any milk.": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She doesn't have any homework today.", "She doesn't have some homework today.", "She doesn't have no homework today."],
+          "antwoord": "She doesn't have any homework today.",
+          "vertaling": "Zij heeft vandaag geen huiswerk.",
+          "waarom": "In de zin staat *doesn't*. Dan gebruik je *any*.",
+          "fout": {
+            "She doesn't have some homework today.": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*.",
+            "She doesn't have no homework today.": "In de zin staat al *doesn't*. Dan zeg je geen *no* meer."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Do you have any plans for tonight?", "Do you have some plans for tonight?"],
+          "antwoord": "Do you have any plans for tonight?",
+          "vertaling": "Heb je plannen voor vanavond?",
+          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
+          "fout": {
+            "Do you have some plans for tonight?": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
+          }
+        },
+        {
           "zin": "Are there ___ shops near here?",
           "antwoord": "any",
           "vertaling": "Zijn er winkels in de buurt?",
           "waarom": "Dit is een vraag. Dan gebruik je *any*.",
           "fout": {
             "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
+          }
+        },
+        {
+          "zin": "There are ___ nice shops in this street.",
+          "antwoord": "some",
+          "vertaling": "Er zijn een paar leuke winkels in deze straat.",
+          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
+          "fout": {
+            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
           }
         },
         {
@@ -135,6 +175,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I have ___ questions for you.",
+          "foutWoord": "any",
+          "antwoord": "some",
+          "vertaling": "Ik heb een paar vragen voor jou.",
+          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
+          "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There isn't ___ milk in the fridge.",
+          "foutWoord": "some",
+          "antwoord": "any",
+          "vertaling": "Er staat geen melk in de koelkast.",
+          "waarom": "In de zin staat *isn't*. Dan gebruik je *any*.",
+          "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We don't have ___ time.",
+          "foutWoord": "some",
+          "antwoord": "any",
+          "vertaling": "Wij hebben geen tijd.",
+          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
+          "tip": "Is het een gewone zin, of staat er *not* in? Past *some* of *any* daarbij?"
+        },
+        {
           "zin": "There is ___ juice in the glass.",
           "antwoord": "some",
           "vertaling": "Er zit wat sap in het glas.",
@@ -159,6 +229,15 @@
           "waarom": "Dit is een vraag. Dan gebruik je *any*.",
           "fout": {
             "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
+          }
+        },
+        {
+          "zin": "They don't have ___ money.",
+          "antwoord": "any",
+          "vertaling": "Zij hebben geen geld.",
+          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
+          "fout": {
+            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
           }
         }
       ]
@@ -196,16 +275,54 @@
           "waarom": "Eerst *we*. Dan *don't have*. Dan *any milk*."
         },
         {
+          "vertaling": "Ik wil wat ijs.",
+          "woorden": ["cream", "ice", "I", "want", "some"],
+          "antwoord": "I want some ice cream.",
+          "waarom": "Eerst *I*. Dan *want*. Dan *some ice cream*."
+        },
+        {
           "vertaling": "Zij wil wat sinaasappelsap.",
           "woorden": ["some", "she", "wants", "orange", "juice"],
           "antwoord": "She wants some orange juice.",
           "waarom": "Eerst *she*. Dan *wants*. Dan *some orange juice*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij heeft wat hulp nodig.",
+          "woorden": ["needs", "some", "help", "any", "he"],
+          "over": "any",
+          "antwoord": "He needs some help.",
+          "waarom": "Eerst *he*. Dan *needs*. Dan *some help*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Er zit geen suiker in mijn thee.",
+          "woorden": ["no", "my", "tea", "any", "sugar", "isn't", "in", "there"],
+          "over": "no",
+          "antwoord": "There isn't any sugar in my tea.",
+          "ookGoed": ["In my tea there isn't any sugar."],
+          "waarom": "Eerst *there isn't*. Dan *any sugar*. Dan *in my tea*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik koop elke week een paar appels.",
+          "woorden": ["week", "I", "buy", "apples", "every", "some", "a"],
+          "over": "a",
+          "antwoord": "I buy some apples every week.",
+          "ookGoed": ["Every week I buy some apples."],
+          "waarom": "Eerst *I*. Dan *buy*. Dan *some apples*. Dan *every week*."
+        },
+        {
           "vertaling": "Hij heeft geen zussen.",
           "woorden": ["have", "he", "sisters", "any", "doesn't"],
           "antwoord": "He doesn't have any sisters.",
           "waarom": "Eerst *he*. Dan *doesn't have*. Dan *any sisters*."
+        },
+        {
+          "vertaling": "Wij hebben geen eieren.",
+          "woorden": ["eggs", "have", "we", "don't", "any"],
+          "antwoord": "We don't have any eggs.",
+          "waarom": "Eerst *we*. Dan *don't have*. Dan *any eggs*."
         },
         {
           "vertaling": "Er zitten geen pennen in mijn tas.",
@@ -227,6 +344,37 @@
           "waarom": "Eerst *I*. Dan *don't need*. Dan *any help*."
         },
         {
+          "opdracht": "Maak er een zin met niet of geen van.",
+          "van": "I have some pens.",
+          "vertaling": "Ik heb geen pennen.",
+          "woorden": ["any", "don't", "have", "I", "pens"],
+          "antwoord": "I don't have any pens.",
+          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
+        },
+        {
+          "opdracht": "Maak er een zin met niet of geen van.",
+          "van": "There is some cheese.",
+          "vertaling": "Er is geen kaas.",
+          "woorden": ["cheese", "isn't", "there", "any"],
+          "antwoord": "There isn't any cheese.",
+          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
+        },
+        {
+          "opdracht": "Maak er een zin met niet of geen van.",
+          "van": "She wants some tea.",
+          "vertaling": "Zij wil geen thee.",
+          "woorden": ["any", "want", "tea", "she", "doesn't"],
+          "antwoord": "She doesn't want any tea.",
+          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
+        },
+        {
+          "vertaling": "Er staan een paar mensen bij de deur.",
+          "woorden": ["are", "people", "there", "door", "the", "at", "some"],
+          "antwoord": "There are some people at the door.",
+          "ookGoed": ["At the door there are some people."],
+          "waarom": "Eerst *there are*. Dan *some people*. Dan *at the door*."
+        },
+        {
           "vertaling": "Wij kopen elke ochtend wat brood.",
           "woorden": ["some", "every", "buy", "bread", "we", "morning"],
           "antwoord": "We buy some bread every morning.",
@@ -238,6 +386,12 @@
           "woorden": ["brother", "my", "any", "vegetables", "doesn't", "eat"],
           "antwoord": "My brother doesn't eat any vegetables.",
           "waarom": "Eerst *my brother*. Dan *doesn't eat*. Dan *any vegetables*."
+        },
+        {
+          "vertaling": "Zij heeft een paar mooie foto's.",
+          "woorden": ["has", "nice", "she", "some", "photos"],
+          "antwoord": "She has some nice photos.",
+          "waarom": "Eerst *she*. Dan *has*. Dan *some nice photos*."
         }
       ]
     },
@@ -279,6 +433,15 @@
           }
         },
         {
+          "zin": "She has ___ money in her pocket.",
+          "antwoord": "some",
+          "vertaling": "Zij heeft wat geld in haar zak.",
+          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
+          "fout": {
+            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
+          }
+        },
+        {
           "zin": "There are ___ letters for you.",
           "antwoord": "some",
           "vertaling": "Er zijn een paar brieven voor jou.",
@@ -288,12 +451,36 @@
           }
         },
         {
-          "zin": "Would you like ___ water?",
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "any",
+          "zin": "There are ___ cups on the table.",
           "antwoord": "some",
-          "vertaling": "Wil je wat water?",
-          "waarom": "Je biedt iets aan. Dan gebruik je *some*.",
+          "vertaling": "Er staan een paar kopjes op de tafel.",
+          "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
           "fout": {
-            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
+            "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "some",
+          "zin": "He doesn't need ___ money.",
+          "antwoord": "any",
+          "vertaling": "Hij heeft geen geld nodig.",
+          "waarom": "In de zin staat *doesn't*. Dan gebruik je *any*.",
+          "fout": {
+            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "some",
+          "zin": "Is there ___ milk in your coffee?",
+          "antwoord": "any",
+          "vertaling": "Zit er melk in jouw koffie?",
+          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
+          "fout": {
+            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
           }
         },
         {
@@ -306,12 +493,21 @@
           }
         },
         {
-          "zin": "Is there ___ cheese in the fridge?",
+          "zin": "I don't know ___ people here.",
           "antwoord": "any",
-          "vertaling": "Is er kaas in de koelkast?",
-          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
+          "vertaling": "Ik ken hier geen mensen.",
+          "waarom": "In de zin staat *don't*. Dan gebruik je *any*.",
           "fout": {
-            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
+            "some": "*some* gebruik je in een gewone zin. Zoek in deze zin het woord met *not*."
+          }
+        },
+        {
+          "zin": "Would you like ___ water?",
+          "antwoord": "some",
+          "vertaling": "Wil je wat water?",
+          "waarom": "Je biedt iets aan. Dan gebruik je *some*.",
+          "fout": {
+            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
           }
         },
         {
@@ -321,6 +517,48 @@
           "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
           "fout": {
             "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
+          }
+        },
+        {
+          "zin": "Is there ___ cheese in the fridge?",
+          "antwoord": "any",
+          "vertaling": "Is er kaas in de koelkast?",
+          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
+          "fout": {
+            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
+          }
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.",
+          "van": "We have some plates.",
+          "vertaling": "Wij hebben geen borden.",
+          "antwoord": "We don't have any plates.",
+          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.",
+          "van": "He eats some fruit.",
+          "vertaling": "Hij eet geen fruit.",
+          "antwoord": "He doesn't eat any fruit.",
+          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet of geen van. Typ de hele zin.",
+          "van": "There are some trees.",
+          "vertaling": "Er zijn geen bomen.",
+          "antwoord": "There aren't any trees.",
+          "waarom": "Bij *don't*, *doesn't*, *isn't* en *aren't* gebruik je *any*."
+        },
+        {
+          "zin": "Are there ___ chairs in that room?",
+          "antwoord": "any",
+          "vertaling": "Staan er stoelen in die kamer?",
+          "waarom": "Dit is een vraag. Dan gebruik je *any*.",
+          "fout": {
+            "some": "*some* gebruik je in een gewone zin. Kijk naar het einde van de zin."
           }
         },
         {
@@ -339,6 +577,15 @@
           "waarom": "Dit is een gewone zin. Dan gebruik je *some*.",
           "fout": {
             "any": "*any* gebruik je in een vraag of bij niet. Is dit een vraag? Staat er *not* in?"
+          }
+        },
+        {
+          "zin": "Would you like ___ soup?",
+          "antwoord": "some",
+          "vertaling": "Wil je wat soep?",
+          "waarom": "Je biedt iets aan. Dan gebruik je *some*.",
+          "fout": {
+            "any": "*any* gebruik je in de meeste vragen. Maar hier bied je iets aan, of je wilt iets hebben."
           }
         }
       ]

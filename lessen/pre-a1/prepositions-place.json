@@ -2,7 +2,7 @@
   "id": "prepositions-place",
   "niveau": "pre-a1",
   "titel": "Prepositions of place",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen waar iets of iemand is.",
   "uitleg": [
     {
@@ -58,7 +58,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kijk naar de Nederlandse zin. Waar is het?",
       "vertalingVooraf": true,
       "vragen": [
@@ -75,7 +75,7 @@
         },
         {
           "zin": "The milk is ___ the fridge.",
-          "opties": ["in", "on", "at"],
+          "opties": ["on", "in", "at"],
           "antwoord": "in",
           "vertaling": "De melk staat in de koelkast.",
           "waarom": "*in* betekent: in.",
@@ -86,7 +86,7 @@
         },
         {
           "zin": "Your book is ___ the chair.",
-          "opties": ["on", "in", "under"],
+          "opties": ["in", "under", "on"],
           "antwoord": "on",
           "vertaling": "Jouw boek ligt op de stoel.",
           "waarom": "*on* betekent: op of aan.",
@@ -96,19 +96,8 @@
           }
         },
         {
-          "zin": "The bank is ___ the supermarket.",
-          "opties": ["behind", "between", "next to"],
-          "antwoord": "next to",
-          "vertaling": "De bank is naast de supermarkt.",
-          "waarom": "*next to* betekent: naast.",
-          "fout": {
-            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
-            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin."
-          }
-        },
-        {
           "zin": "The garden is ___ the house.",
-          "opties": ["in front of", "behind", "under"],
+          "opties": ["in front of", "under", "behind"],
           "antwoord": "behind",
           "vertaling": "De tuin is achter het huis.",
           "waarom": "*behind* betekent: achter.",
@@ -118,14 +107,69 @@
           }
         },
         {
+          "zin": "The bank is ___ the supermarket.",
+          "opties": ["behind", "next to", "between"],
+          "antwoord": "next to",
+          "vertaling": "De bank is naast de supermarkt.",
+          "waarom": "*next to* betekent: naast.",
+          "fout": {
+            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The ball is under the car.", "The ball is on the car.", "The ball is in the car."],
+          "antwoord": "The ball is under the car.",
+          "vertaling": "De bal ligt onder de auto.",
+          "waarom": "*under* betekent: onder.",
+          "fout": {
+            "The ball is on the car.": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
+            "The ball is in the car.": "*in* betekent: in. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She sits behind her parents.", "She sits between her parents.", "She sits next to her parents."],
+          "antwoord": "She sits between her parents.",
+          "vertaling": "Zij zit tussen haar ouders.",
+          "waarom": "*between* betekent: tussen.",
+          "fout": {
+            "She sits behind her parents.": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "She sits next to her parents.": "*next to* betekent: naast. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The school is in the river.", "The school is on the river.", "The school is near the river."],
+          "antwoord": "The school is near the river.",
+          "vertaling": "De school is dicht bij de rivier.",
+          "waarom": "*near* betekent: dicht bij.",
+          "fout": {
+            "The school is in the river.": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "The school is on the river.": "*on* betekent: op of aan. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "There is a car ___ the school.",
-          "opties": ["behind", "next to", "in front of"],
+          "opties": ["behind", "in front of", "next to"],
           "antwoord": "in front of",
           "vertaling": "Er staat een auto voor de school.",
           "waarom": "*in front of* betekent: voor.",
           "fout": {
             "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
             "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "My bike is ___ the garage.",
+          "opties": ["behind", "in", "between"],
+          "antwoord": "behind",
+          "vertaling": "Mijn fiets staat achter de garage.",
+          "waarom": "*behind* betekent: achter.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin."
           }
         },
         {
@@ -141,7 +185,7 @@
         },
         {
           "zin": "We live ___ the station.",
-          "opties": ["between", "near", "on"],
+          "opties": ["between", "on", "near"],
           "antwoord": "near",
           "vertaling": "Wij wonen dicht bij het station.",
           "waarom": "*near* betekent: dicht bij.",
@@ -152,7 +196,7 @@
         },
         {
           "zin": "He waits ___ the bus stop.",
-          "opties": ["in", "under", "at"],
+          "opties": ["at", "in", "under"],
           "antwoord": "at",
           "vertaling": "Hij wacht bij de bushalte.",
           "waarom": "*at* betekent: bij.",
@@ -162,8 +206,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The keys are ___ the box.",
+          "foutWoord": "on",
+          "antwoord": "in",
+          "vertaling": "De sleutels zitten in de doos.",
+          "waarom": "*in* betekent: in.",
+          "tip": "Kijk naar de Nederlandse zin. Waar is het?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The dog is ___ the chair.",
+          "foutWoord": "behind",
+          "antwoord": "under",
+          "vertaling": "De hond ligt onder de stoel.",
+          "waarom": "*under* betekent: onder.",
+          "tip": "Kijk naar de Nederlandse zin. Waar is het?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Your coat is ___ the door.",
+          "foutWoord": "under",
+          "antwoord": "behind",
+          "vertaling": "Jouw jas hangt achter de deur.",
+          "waarom": "*behind* betekent: achter.",
+          "tip": "Kijk naar de Nederlandse zin. Waar is het?"
+        },
+        {
           "zin": "The picture is ___ the wall.",
-          "opties": ["on", "at", "in"],
+          "opties": ["at", "on", "in"],
           "antwoord": "on",
           "vertaling": "Het schilderij hangt aan de muur.",
           "waarom": "Aan de muur is in het Engels: *on the wall*.",
@@ -174,7 +248,7 @@
         },
         {
           "zin": "My phone is ___ my pocket.",
-          "opties": ["on", "at", "in"],
+          "opties": ["in", "on", "at"],
           "antwoord": "in",
           "vertaling": "Mijn telefoon zit in mijn zak.",
           "waarom": "*in* betekent: in.",
@@ -185,13 +259,24 @@
         },
         {
           "zin": "The dog sleeps ___ my bed.",
-          "opties": ["between", "under", "behind"],
+          "opties": ["under", "between", "behind"],
           "antwoord": "under",
           "vertaling": "De hond slaapt onder mijn bed.",
           "waarom": "*under* betekent: onder.",
           "fout": {
             "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
             "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "The cat is ___ the roof.",
+          "opties": ["in", "under", "on"],
+          "antwoord": "on",
+          "vertaling": "De kat zit op het dak.",
+          "waarom": "*on* betekent: op of aan.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin."
           }
         }
       ]
@@ -228,6 +313,12 @@
           "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan waar: *in the car*."
         },
         {
+          "vertaling": "Mijn schoenen staan onder het bed.",
+          "woorden": ["are", "bed", "my", "under", "the", "shoes"],
+          "antwoord": "My shoes are under the bed.",
+          "waarom": "Eerst wie of wat: *my shoes*. Dan *are*. Dan waar: *under the bed*."
+        },
+        {
           "vertaling": "De bushalte is dicht bij mijn huis.",
           "woorden": ["stop", "near", "the", "house", "is", "my", "bus"],
           "antwoord": "The bus stop is near my house.",
@@ -235,10 +326,46 @@
           "waarom": "Eerst wie of wat: *the bus stop*. Dan *is*. Dan waar: *near my house*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De bal ligt achter de boom.",
+          "woorden": ["is", "tree", "the", "ball", "under", "behind", "the"],
+          "over": "under",
+          "antwoord": "The ball is behind the tree.",
+          "waarom": "Eerst wie of wat: *the ball*. Dan *is*. Dan waar: *behind the tree*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik ben bij de bushalte.",
+          "woorden": ["stop", "at", "bus", "am", "I", "in", "the"],
+          "over": "in",
+          "antwoord": "I am at the bus stop.",
+          "waarom": "Eerst wie of wat: *I*. Dan *am*. Dan waar: *at the bus stop*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Mijn huis is dicht bij het station.",
+          "woorden": ["the", "house", "station", "on", "my", "near", "is"],
+          "over": "on",
+          "antwoord": "My house is near the station.",
+          "waarom": "Eerst wie of wat: *my house*. Dan *is*. Dan waar: *near the station*.",
+          "fout": {
+            "The station is near my house.": "Dit is goed Engels. Maar in het Nederlands begint de zin met het huis."
+          }
+        },
+        {
           "vertaling": "Jouw bril ligt onder de krant.",
           "woorden": ["glasses", "newspaper", "your", "the", "are", "under"],
           "antwoord": "Your glasses are under the newspaper.",
           "waarom": "Eerst wie of wat: *your glasses*. Dan *are*. Dan waar: *under the newspaper*."
+        },
+        {
+          "vertaling": "Het café is naast de bioscoop.",
+          "woorden": ["cafe", "the", "is", "next", "the", "cinema", "to"],
+          "antwoord": "The cafe is next to the cinema.",
+          "waarom": "Eerst wie of wat: *the cafe*. Dan *is*. Dan waar: *next to the cinema*.",
+          "fout": {
+            "The cinema is next to the cafe.": "Dit is goed Engels. Maar in het Nederlands begint de zin met het café."
+          }
         },
         {
           "vertaling": "De lamp staat tussen de bedden.",
@@ -259,6 +386,36 @@
           "waarom": "Eerst wie of wat: *Emma*. Dan *is*. Dan waar: *at the dentist*."
         },
         {
+          "opdracht": "Maak het tegenovergestelde.",
+          "van": "The cat is under the bed.",
+          "vertaling": "De kat ligt op het bed.",
+          "woorden": ["on", "cat", "the", "bed", "is", "the"],
+          "antwoord": "The cat is on the bed.",
+          "waarom": "Het tegenovergestelde van *on* is *under*. Het tegenovergestelde van *in front of* is *behind*."
+        },
+        {
+          "opdracht": "Maak het tegenovergestelde.",
+          "van": "The car is in front of the hotel.",
+          "vertaling": "De auto staat achter het hotel.",
+          "woorden": ["is", "car", "the", "the", "hotel", "behind"],
+          "antwoord": "The car is behind the hotel.",
+          "waarom": "Het tegenovergestelde van *on* is *under*. Het tegenovergestelde van *in front of* is *behind*."
+        },
+        {
+          "opdracht": "Maak het tegenovergestelde.",
+          "van": "The box is on the chair.",
+          "vertaling": "De doos staat onder de stoel.",
+          "woorden": ["is", "the", "the", "chair", "box", "under"],
+          "antwoord": "The box is under the chair.",
+          "waarom": "Het tegenovergestelde van *on* is *under*. Het tegenovergestelde van *in front of* is *behind*."
+        },
+        {
+          "vertaling": "De kinderen staan voor de school.",
+          "woorden": ["in", "the", "front", "are", "children", "of", "the", "school"],
+          "antwoord": "The children are in front of the school.",
+          "waarom": "Eerst wie of wat: *the children*. Dan *are*. Dan waar: *in front of the school*."
+        },
+        {
           "vertaling": "De borden staan in de keuken.",
           "woorden": ["in", "kitchen", "the", "the", "plates", "are"],
           "antwoord": "The plates are in the kitchen.",
@@ -269,6 +426,12 @@
           "woorden": ["sit", "to", "my", "next", "friend", "I"],
           "antwoord": "I sit next to my friend.",
           "waarom": "Eerst wie of wat: *I*. Dan *sit*. Dan waar: *next to my friend*."
+        },
+        {
+          "vertaling": "De krant ligt op de tafel.",
+          "woorden": ["is", "the", "newspaper", "table", "on", "the"],
+          "antwoord": "The newspaper is on the table.",
+          "waarom": "Eerst wie of wat: *the newspaper*. Dan *is*. Dan waar: *on the table*."
         }
       ]
     },
@@ -349,9 +512,97 @@
           }
         },
         {
+          "zin": "The cat is ___ the blanket.",
+          "antwoord": "under",
+          "ookGoed": {
+            "underneath": "*underneath* betekent ook: onder."
+          },
+          "vertaling": "De kat ligt onder de deken.",
+          "waarom": "*under* betekent: onder.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "on": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
+            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "next": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "The park is ___ the school.",
           "antwoord": "behind",
           "vertaling": "Het park is achter de school.",
+          "waarom": "*behind* betekent: achter.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "on": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "next": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "at",
+          "zin": "The plane is ___ the sky.",
+          "antwoord": "in",
+          "ookGoed": {
+            "inside": "*inside* betekent ook: in."
+          },
+          "vertaling": "Het vliegtuig is in de lucht.",
+          "waarom": "*in* betekent: in.",
+          "fout": {
+            "on": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
+            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "next": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "in",
+          "zin": "The cups are ___ the table.",
+          "antwoord": "on",
+          "vertaling": "De kopjes staan op de tafel.",
+          "waarom": "*on* betekent: op of aan.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
+            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "next": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "under",
+          "zin": "I sit ___ my best friend.",
+          "antwoord": "behind",
+          "vertaling": "Ik zit achter mijn beste vriend.",
           "waarom": "*behind* betekent: achter.",
           "fout": {
             "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
@@ -374,6 +625,27 @@
             "beside": "*beside* betekent ook: naast."
           },
           "vertaling": "Ik zit naast Lisa.",
+          "waarom": "*next to* betekent: naast.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "on": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
+            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "My seat is ___ the window.",
+          "antwoord": "next to",
+          "ookGoed": {
+            "beside": "*beside* betekent ook: naast."
+          },
+          "vertaling": "Mijn plek is naast het raam.",
           "waarom": "*next to* betekent: naast.",
           "fout": {
             "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
@@ -449,6 +721,49 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak het tegenovergestelde. Typ de hele zin.",
+          "van": "The bag is on the table.",
+          "vertaling": "De tas staat onder de tafel.",
+          "antwoord": "The bag is under the table.",
+          "waarom": "Het tegenovergestelde van *on* is *under*. Het tegenovergestelde van *in front of* is *behind*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak het tegenovergestelde. Typ de hele zin.",
+          "van": "The tree is behind the school.",
+          "vertaling": "De boom staat voor de school.",
+          "antwoord": "The tree is in front of the school.",
+          "waarom": "Het tegenovergestelde van *on* is *under*. Het tegenovergestelde van *in front of* is *behind*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak het tegenovergestelde. Typ de hele zin.",
+          "van": "The shoes are under the bench.",
+          "vertaling": "De schoenen staan op de bank.",
+          "antwoord": "The shoes are on the bench.",
+          "waarom": "Het tegenovergestelde van *on* is *under*. Het tegenovergestelde van *in front of* is *behind*."
+        },
+        {
+          "zin": "The car park is ___ the shops.",
+          "antwoord": "behind",
+          "vertaling": "De parkeerplaats is achter de winkels.",
+          "waarom": "*behind* betekent: achter.",
+          "fout": {
+            "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "on": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "next": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "The beach is ___ our hotel.",
           "antwoord": "near",
           "ookGoed": {
@@ -477,6 +792,28 @@
           "waarom": "Aan de muur is in het Engels: *on the wall*.",
           "fout": {
             "in": "*in* betekent: in. Kijk naar de Nederlandse zin.",
+            "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
+            "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
+            "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",
+            "near": "*near* betekent: dicht bij. Kijk naar de Nederlandse zin.",
+            "at": "*at* betekent: bij. Kijk naar de Nederlandse zin.",
+            "next to": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front of": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "next": "*next to* betekent: naast. Kijk naar de Nederlandse zin.",
+            "in front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin.",
+            "front": "*in front of* betekent: voor. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "The baby is ___ the bath.",
+          "antwoord": "in",
+          "ookGoed": {
+            "inside": "*inside* betekent ook: in."
+          },
+          "vertaling": "De baby zit in bad.",
+          "waarom": "*in* betekent: in.",
+          "fout": {
+            "on": "*on* betekent: op of aan. Kijk naar de Nederlandse zin.",
             "under": "*under* betekent: onder. Kijk naar de Nederlandse zin.",
             "behind": "*behind* betekent: achter. Kijk naar de Nederlandse zin.",
             "between": "*between* betekent: tussen. Kijk naar de Nederlandse zin.",

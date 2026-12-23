@@ -2,7 +2,7 @@
   "id": "place-before-time",
   "niveau": "a2",
   "titel": "Word order: place and time",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les zet je de woorden in een lange zin op de goede plek.",
   "uitleg": [
     {
@@ -57,7 +57,7 @@
         },
         {
           "zin": "She plays ___.",
-          "opties": ["chess very well", "very well chess"],
+          "opties": ["very well chess", "chess very well"],
           "antwoord": "chess very well",
           "vertaling": "Zij schaakt heel goed.",
           "waarom": "Achter het werkwoord komt eerst wat: *chess*.",
@@ -67,7 +67,7 @@
         },
         {
           "zin": "Tomorrow ___ a museum.",
-          "opties": ["visit we", "we visit"],
+          "opties": ["we visit", "visit we"],
           "antwoord": "we visit",
           "vertaling": "Morgen bezoeken wij een museum.",
           "waarom": "De zin begint met *Tomorrow*. Je draait niets om: eerst wie, dan het werkwoord.",
@@ -86,8 +86,48 @@
           }
         },
         {
+          "zin": "We go ___.",
+          "opties": ["on Saturday to the market", "to the market on Saturday"],
+          "antwoord": "to the market on Saturday",
+          "vertaling": "Wij gaan zaterdag naar de markt.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {
+            "on Saturday to the market": "Dit is de Nederlandse volgorde. In het Engels komt eerst waar, en dan wanneer."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I eat lunch at school every day.", "I eat every day at school lunch."],
+          "antwoord": "I eat lunch at school every day.",
+          "vertaling": "Ik eet elke dag op school mijn lunch.",
+          "waarom": "Achter het werkwoord komt eerst wat: *lunch*.",
+          "fout": {
+            "I eat every day at school lunch.": "Wat iemand doet, moet meteen achter het werkwoord staan."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["In winter drink we hot chocolate.", "In winter we drink hot chocolate."],
+          "antwoord": "In winter we drink hot chocolate.",
+          "vertaling": "In de winter drinken wij warme chocolademelk.",
+          "waarom": "De zin begint met *In winter*. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "In winter drink we hot chocolate.": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She walks to work every morning.", "She walks every morning to work."],
+          "antwoord": "She walks to work every morning.",
+          "vertaling": "Zij loopt elke ochtend naar haar werk.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {
+            "She walks every morning to work.": "Dit is de Nederlandse volgorde. In het Engels komt eerst waar, en dan wanneer."
+          }
+        },
+        {
           "zin": "I like ___.",
-          "opties": ["this game a lot", "a lot this game"],
+          "opties": ["a lot this game", "this game a lot"],
           "antwoord": "this game a lot",
           "vertaling": "Ik vind dit spel erg leuk.",
           "waarom": "Achter het werkwoord komt eerst wat: *this game*.",
@@ -96,23 +136,23 @@
           }
         },
         {
+          "zin": "On Monday ___ a test.",
+          "opties": ["she has", "has she"],
+          "antwoord": "she has",
+          "vertaling": "Op maandag heeft zij een toets.",
+          "waarom": "De zin begint met *On Monday*. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "has she": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord."
+          }
+        },
+        {
           "zin": "After dinner ___ the dishes.",
-          "opties": ["washes he", "he washes"],
+          "opties": ["he washes", "washes he"],
           "antwoord": "he washes",
           "vertaling": "Na het eten wast hij af.",
           "waarom": "De zin begint met *After dinner*. Je draait niets om: eerst wie, dan het werkwoord.",
           "fout": {
             "washes he": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord."
-          }
-        },
-        {
-          "zin": "In summer ___ at nine.",
-          "opties": ["opens the shop", "the shop opens"],
-          "antwoord": "the shop opens",
-          "vertaling": "In de zomer gaat de winkel om negen uur open.",
-          "waarom": "De zin begint met *In summer*. Je draait niets om: eerst wie, dan het werkwoord.",
-          "fout": {
-            "opens the shop": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord."
           }
         },
         {
@@ -126,8 +166,68 @@
           }
         },
         {
+          "zin": "In summer ___ at nine.",
+          "opties": ["opens the shop", "the shop opens"],
+          "antwoord": "the shop opens",
+          "vertaling": "In de zomer gaat de winkel om negen uur open.",
+          "waarom": "De zin begint met *In summer*. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "opens the shop": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We have dinner at home ___ six.",
+          "foutWoord": "on",
+          "antwoord": "at",
+          "vertaling": "Wij eten om zes uur thuis.",
+          "waarom": "Bij een tijd op de klok gebruik je *at*.",
+          "tip": "Kijk naar de kleine woorden bij de plaats en de tijd. Eén daarvan klopt niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He walks ___ school every day.",
+          "foutWoord": "at",
+          "antwoord": "to",
+          "vertaling": "Hij loopt elke dag naar school.",
+          "waarom": "Naar school is *to school*.",
+          "tip": "Kijk naar de kleine woorden bij de plaats en de tijd. Eén daarvan klopt niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She was at the station ___ Monday.",
+          "foutWoord": "in",
+          "antwoord": "on",
+          "vertaling": "Zij was maandag op het station.",
+          "waarom": "Bij een dag gebruik je *on*.",
+          "tip": "Kijk naar de kleine woorden bij de plaats en de tijd. Eén daarvan klopt niet."
+        },
+        {
+          "zin": "He speaks ___.",
+          "opties": ["English very well", "very well English"],
+          "antwoord": "English very well",
+          "vertaling": "Hij spreekt heel goed Engels.",
+          "waarom": "Achter het werkwoord komt eerst wat: *English*.",
+          "fout": {
+            "very well English": "Wat iemand doet, moet meteen achter het werkwoord staan."
+          }
+        },
+        {
+          "zin": "We were ___.",
+          "opties": ["in Rome last month", "last month in Rome"],
+          "antwoord": "in Rome last month",
+          "vertaling": "Wij waren vorige maand in Rome.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {
+            "last month in Rome": "Dit is de Nederlandse volgorde. In het Engels komt eerst waar, en dan wanneer."
+          }
+        },
+        {
           "zin": "You did ___.",
-          "opties": ["your homework very quickly", "very quickly your homework"],
+          "opties": ["very quickly your homework", "your homework very quickly"],
           "antwoord": "your homework very quickly",
           "vertaling": "Jij hebt heel snel je huiswerk gemaakt.",
           "waarom": "Achter het werkwoord komt eerst wat: *your homework*.",
@@ -136,13 +236,13 @@
           }
         },
         {
-          "zin": "We were ___.",
-          "opties": ["last month in Rome", "in Rome last month"],
-          "antwoord": "in Rome last month",
-          "vertaling": "Wij waren vorige maand in Rome.",
+          "zin": "They were ___.",
+          "opties": ["yesterday at the zoo", "at the zoo yesterday"],
+          "antwoord": "at the zoo yesterday",
+          "vertaling": "Zij waren gisteren in de dierentuin.",
           "waarom": "Eerst waar, dan wanneer.",
           "fout": {
-            "last month in Rome": "Dit is de Nederlandse volgorde. In het Engels komt eerst waar, en dan wanneer."
+            "yesterday at the zoo": "Dit is de Nederlandse volgorde. In het Engels komt eerst waar, en dan wanneer."
           }
         }
       ]
@@ -163,6 +263,13 @@
           "waarom": "Eerst wie: *he*. Dan het werkwoord: *plays*. Dan wat: *the guitar*. Dan hoe, waar of wanneer: *very well*."
         },
         {
+          "vertaling": "Zij leest 's ochtends de krant.",
+          "woorden": ["newspaper", "the", "morning", "reads", "she", "the", "in"],
+          "antwoord": "She reads the newspaper in the morning.",
+          "ookGoed": ["In the morning she reads the newspaper."],
+          "waarom": "Eerst wie: *she*. Dan het werkwoord: *reads*. Dan wat: *the newspaper*. Dan hoe, waar of wanneer: *in the morning*."
+        },
+        {
           "vertaling": "Ik zag jouw broer gisteren op het station.",
           "woorden": ["station", "saw", "yesterday", "your", "the", "I", "at", "brother"],
           "antwoord": "I saw your brother at the station yesterday.",
@@ -177,10 +284,49 @@
           "waarom": "Eerst wie: *she*. Dan het werkwoord: *does*. Dan wat: *her homework*. Dan hoe, waar of wanneer: *in the library*."
         },
         {
+          "vertaling": "Ik kwam vorige zondag jouw zus tegen bij het zwembad.",
+          "woorden": ["your", "pool", "met", "last", "I", "at", "Sunday", "the", "sister"],
+          "antwoord": "I met your sister at the pool last Sunday.",
+          "ookGoed": ["Last Sunday I met your sister at the pool."],
+          "waarom": "Eerst wie: *I*. Dan het werkwoord: *met*. Dan wat: *your sister*. Dan waar: *at the pool*. Dan wanneer: *last Sunday*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Let op: het Engels heeft een andere volgorde dan het Nederlands. Eén woord blijft over.",
+          "vertaling": "Ik vind jouw jas heel mooi.",
+          "woorden": ["much", "your", "find", "jacket", "I", "like", "very"],
+          "over": "find",
+          "antwoord": "I like your jacket very much.",
+          "waarom": "Eerst wie: *I*. Dan het werkwoord: *like*. Dan wat: *your jacket*. Dan hoe, waar of wanneer: *very much*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Let op: het Engels heeft een andere volgorde dan het Nederlands. Eén woord blijft over.",
+          "vertaling": "Hij doet op vrijdag de boodschappen.",
+          "woorden": ["the", "he", "does", "on", "makes", "shopping", "Fridays"],
+          "over": "makes",
+          "antwoord": "He does the shopping on Fridays.",
+          "ookGoed": ["On Fridays he does the shopping."],
+          "waarom": "Eerst wie: *he*. Dan het werkwoord: *does*. Dan wat: *the shopping*. Dan hoe, waar of wanneer: *on Fridays*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Let op: het Engels heeft een andere volgorde dan het Nederlands. Eén woord blijft over.",
+          "vertaling": "Wij zagen vorig jaar een walvis in zee.",
+          "woorden": ["see", "a", "sea", "whale", "the", "last", "we", "year", "in", "saw"],
+          "over": "see",
+          "antwoord": "We saw a whale in the sea last year.",
+          "ookGoed": ["Last year we saw a whale in the sea."],
+          "waarom": "Eerst wie: *we*. Dan het werkwoord: *saw*. Dan wat: *a whale*. Dan waar: *in the sea*. Dan wanneer: *last year*."
+        },
+        {
           "vertaling": "Mijn ouders vinden dit restaurant erg leuk.",
           "woorden": ["lot", "a", "like", "restaurant", "parents", "this", "my"],
           "antwoord": "My parents like this restaurant a lot.",
           "waarom": "Eerst wie: *my parents*. Dan het werkwoord: *like*. Dan wat: *this restaurant*. Dan hoe, waar of wanneer: *a lot*."
+        },
+        {
+          "vertaling": "Hij rijdt heel hard in zijn auto.",
+          "woorden": ["drives", "fast", "he", "very", "his", "car"],
+          "antwoord": "He drives his car very fast.",
+          "waarom": "Eerst wie: *he*. Dan het werkwoord: *drives*. Dan wat: *his car*. Dan hoe, waar of wanneer: *very fast*."
         },
         {
           "vertaling": "Hij heeft maandag een toets op school.",
@@ -190,11 +336,42 @@
           "waarom": "Eerst wie: *he*. Dan het werkwoord: *has*. Dan wat: *a test*. Dan waar: *at school*. Dan wanneer: *on Monday*."
         },
         {
+          "vertaling": "Wij hebben dinsdag Engels in lokaal 12.",
+          "woorden": ["Tuesday", "12", "in", "on", "have", "room", "English", "we"],
+          "antwoord": "We have English in room 12 on Tuesday.",
+          "ookGoed": ["On Tuesday we have English in room 12."],
+          "waarom": "Eerst wie: *we*. Dan het werkwoord: *have*. Dan wat: *English*. Dan waar: *in room 12*. Dan wanneer: *on Tuesday*."
+        },
+        {
           "vertaling": "Wij kochten vorige zomer ansichtkaarten in Parijs.",
           "woorden": ["Paris", "last", "bought", "summer", "in", "some", "postcards", "we"],
           "antwoord": "We bought some postcards in Paris last summer.",
           "ookGoed": ["Last summer we bought some postcards in Paris."],
           "waarom": "Eerst wie: *we*. Dan het werkwoord: *bought*. Dan wat: *some postcards*. Dan waar: *in Paris*. Dan wanneer: *last summer*."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met de tijd.",
+          "van": "We eat pancakes on Sunday.",
+          "vertaling": "Op zondag eten wij pannenkoeken.",
+          "woorden": ["we", "on", "pancakes", "eat", "Sunday"],
+          "antwoord": "On Sunday we eat pancakes.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met de tijd.",
+          "van": "I saw him last night.",
+          "vertaling": "Gisteravond zag ik hem.",
+          "woorden": ["I", "night", "him", "last", "saw"],
+          "antwoord": "Last night I saw him.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met de tijd.",
+          "van": "The museum opens at ten.",
+          "vertaling": "Om tien uur gaat het museum open.",
+          "woorden": ["museum", "opens", "at", "the", "ten"],
+          "antwoord": "At ten the museum opens.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord."
         },
         {
           "vertaling": "Jij spreekt heel goed Nederlands.",
@@ -203,11 +380,24 @@
           "waarom": "Eerst wie: *you*. Dan het werkwoord: *speak*. Dan wat: *Dutch*. Dan hoe, waar of wanneer: *very well*."
         },
         {
+          "vertaling": "Mijn zus speelt echt goed viool.",
+          "woorden": ["well", "plays", "sister", "really", "my", "the", "violin"],
+          "antwoord": "My sister plays the violin really well.",
+          "waarom": "Eerst wie: *my sister*. Dan het werkwoord: *plays*. Dan wat: *the violin*. Dan hoe, waar of wanneer: *really well*."
+        },
+        {
           "vertaling": "Zij hebben dit weekend een feestje thuis.",
           "woorden": ["party", "they", "have", "weekend", "this", "home", "a", "at"],
           "antwoord": "They have a party at home this weekend.",
           "ookGoed": ["This weekend they have a party at home."],
           "waarom": "Eerst wie: *they*. Dan het werkwoord: *have*. Dan wat: *a party*. Dan waar: *at home*. Dan wanneer: *this weekend*."
+        },
+        {
+          "vertaling": "Zij kijken elk weekend thuis films.",
+          "woorden": ["home", "they", "every", "weekend", "films", "watch", "at"],
+          "antwoord": "They watch films at home every weekend.",
+          "ookGoed": ["Every weekend they watch films at home."],
+          "waarom": "Eerst wie: *they*. Dan het werkwoord: *watch*. Dan wat: *films*. Dan waar: *at home*. Dan wanneer: *every weekend*."
         }
       ]
     },
@@ -247,6 +437,13 @@
           }
         },
         {
+          "zin": "He cycles ___ every day.",
+          "antwoord": "to work",
+          "vertaling": "Hij fietst elke dag naar zijn werk.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {}
+        },
+        {
           "zin": "We were ___ last week.",
           "antwoord": "in Paris",
           "vertaling": "Wij waren vorige week in Parijs.",
@@ -254,11 +451,57 @@
           "fout": {}
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "goes she",
+          "zin": "On Friday ___ to dance class.",
+          "antwoord": "she goes",
+          "vertaling": "Op vrijdag gaat zij naar dansles.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "goes she": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "goes": "Bijna goed. Wie doet het? Dat mist nog.",
+            "she": "Bijna goed. Het werkwoord mist nog."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "very well football",
+          "zin": "He plays ___.",
+          "antwoord": "football very well",
+          "vertaling": "Hij voetbalt heel goed.",
+          "waarom": "Wat of wie het is, staat meteen achter het werkwoord.",
+          "fout": {
+            "very well football": "Dat is het foute stukje. Wat moet het zijn?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "every day to the park",
+          "zin": "She walks ___.",
+          "antwoord": "to the park every day",
+          "vertaling": "Zij loopt elke dag naar het park.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {
+            "every day to the park": "Dat is het foute stukje. Wat moet het zijn?"
+          }
+        },
+        {
           "zin": "He knows ___ now.",
           "antwoord": "the answer",
           "vertaling": "Hij weet nu het antwoord.",
           "waarom": "Wat of wie het is, staat meteen achter het werkwoord.",
           "fout": {}
+        },
+        {
+          "zin": "Yesterday ___ home late.",
+          "antwoord": "he came",
+          "vertaling": "Gisteren kwam hij laat thuis.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "came he": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "came": "Bijna goed. Wie doet het? Dat mist nog.",
+            "he": "Bijna goed. Het werkwoord mist nog."
+          }
         },
         {
           "zin": "After school ___ basketball.",
@@ -289,6 +532,37 @@
           "fout": {}
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met de tijd. Typ de hele zin.",
+          "van": "She works in a restaurant on Saturday.",
+          "vertaling": "Op zaterdag werkt zij in een restaurant.",
+          "antwoord": "On Saturday she works in a restaurant.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met de tijd. Typ de hele zin.",
+          "van": "We go to bed at ten.",
+          "vertaling": "Om tien uur gaan wij naar bed.",
+          "antwoord": "At ten we go to bed.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met de tijd. Typ de hele zin.",
+          "van": "They moved to Utrecht last year.",
+          "vertaling": "Vorig jaar verhuisden zij naar Utrecht.",
+          "antwoord": "Last year they moved to Utrecht.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord."
+        },
+        {
+          "zin": "I saw ___ in the kitchen.",
+          "antwoord": "a mouse",
+          "vertaling": "Ik zag een muis in de keuken.",
+          "waarom": "Wat of wie het is, staat meteen achter het werkwoord.",
+          "fout": {}
+        },
+        {
           "zin": "In the evening ___ a book.",
           "antwoord": "she reads",
           "vertaling": "'s Avonds leest zij een boek.",
@@ -307,21 +581,28 @@
           "fout": {
             "to her work": "Bijna goed. In het Engels is dit korter. Je hoeft niet te zeggen van wie het werk is."
           }
+        },
+        {
+          "zin": "They were ___ last weekend.",
+          "antwoord": "in London",
+          "vertaling": "Zij waren vorig weekend in Londen.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {}
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Lees de Nederlandse zin. Typ het stukje dat mist.",
-      "verhaal": "A day at the beach",
       "vertalingVooraf": true,
       "fout": {
         "anders": "Kijk naar de Nederlandse zin. Welk stukje staat nog niet in de Engelse zin?"
       },
       "vragen": [
         {
+          "tekst": "A day at the beach",
           "zin": "Last Saturday ___ to the beach.",
           "antwoord": "we went",
           "vertaling": "Vorige zaterdag gingen wij naar het strand.",
@@ -397,6 +678,122 @@
             "were": "Bijna goed. Wie doet het? Dat mist nog.",
             "we": "Bijna goed. Het werkwoord mist nog."
           }
+        },
+        {
+          "tekst": "A postcard from Rome",
+          "zin": "Hi Grandma! We arrived ___ on Friday.",
+          "antwoord": "in Rome",
+          "vertaling": "Hoi oma! Wij kwamen vrijdag in Rome aan.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {}
+        },
+        {
+          "zin": "On Saturday ___ the old city.",
+          "antwoord": "we saw",
+          "vertaling": "Op zaterdag zagen wij de oude stad.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "saw we": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "saw": "Bijna goed. Wie doet het? Dat mist nog.",
+            "we": "Bijna goed. Het werkwoord mist nog."
+          }
+        },
+        {
+          "zin": "I ate ___ in the evening!",
+          "antwoord": "two pizzas",
+          "vertaling": "Ik at 's avonds twee pizza's!",
+          "waarom": "Wat of wie het is, staat meteen achter het werkwoord.",
+          "fout": {}
+        },
+        {
+          "zin": "Yesterday ___ his sunglasses.",
+          "antwoord": "Dad lost",
+          "vertaling": "Gisteren verloor papa zijn zonnebril.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "lost dad": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "lost": "Bijna goed. Wie doet het? Dat mist nog.",
+            "dad": "Bijna goed. Het werkwoord mist nog."
+          }
+        },
+        {
+          "zin": "We found them ___ later that night.",
+          "antwoord": "in the hotel",
+          "vertaling": "Wij vonden hem later die avond in het hotel.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {}
+        },
+        {
+          "zin": "Tomorrow ___ to the beach.",
+          "antwoord": "we go",
+          "ookGoed": {
+            "we're going": "*we're going* kan hier ook.",
+            "we are going": "*we are going* kan hier ook."
+          },
+          "vertaling": "Morgen gaan wij naar het strand.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "go we": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "go": "Bijna goed. Wie doet het? Dat mist nog.",
+            "we": "Bijna goed. Het werkwoord mist nog."
+          }
+        },
+        {
+          "tekst": "My new job",
+          "zin": "Guess what? I have ___ now!",
+          "antwoord": "a job",
+          "vertaling": "Raad eens? Ik heb nu een baan!",
+          "waarom": "Wat of wie het is, staat meteen achter het werkwoord.",
+          "fout": {}
+        },
+        {
+          "zin": "I work ___ on Saturdays.",
+          "antwoord": "in a bakery",
+          "ookGoed": {
+            "at a bakery": "*at a bakery* kan hier ook."
+          },
+          "vertaling": "Ik werk op zaterdag in een bakkerij.",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {}
+        },
+        {
+          "zin": "In the morning ___ coffee.",
+          "antwoord": "I make",
+          "vertaling": "'s Ochtends zet ik koffie.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "make i": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "make": "Bijna goed. Wie doet het? Dat mist nog.",
+            "i": "Bijna goed. Het werkwoord mist nog."
+          }
+        },
+        {
+          "zin": "I speak ___ with the tourists.",
+          "antwoord": "English",
+          "vertaling": "Ik spreek Engels met de toeristen.",
+          "waarom": "Wat of wie het is, staat meteen achter het werkwoord.",
+          "fout": {}
+        },
+        {
+          "zin": "At twelve ___ a warm sandwich.",
+          "antwoord": "I eat",
+          "ookGoed": {
+            "i have": "*I have* kan hier ook."
+          },
+          "vertaling": "Om twaalf uur eet ik een warm broodje.",
+          "waarom": "De zin begint met wanneer. Je draait niets om: eerst wie, dan het werkwoord.",
+          "fout": {
+            "eat i": "Je draait het om, net als in het Nederlands. In het Engels komt eerst wie, en dan het werkwoord.",
+            "eat": "Bijna goed. Wie doet het? Dat mist nog.",
+            "i": "Bijna goed. Het werkwoord mist nog."
+          }
+        },
+        {
+          "zin": "I go ___ very early on Fridays!",
+          "antwoord": "to bed",
+          "vertaling": "Ik ga op vrijdag heel vroeg naar bed!",
+          "waarom": "Eerst waar, dan wanneer.",
+          "fout": {}
         }
       ]
     }

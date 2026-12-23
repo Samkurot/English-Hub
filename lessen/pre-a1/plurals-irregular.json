@@ -2,7 +2,7 @@
   "id": "plurals-irregular",
   "niveau": "pre-a1",
   "titel": "Irregular plurals",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les ken je woorden met een onregelmatig meervoud.",
   "uitleg": [
     {
@@ -55,7 +55,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Is het er één, of zijn het er meer? Kies het goede woord.",
       "vragen": [
         {
@@ -109,6 +109,36 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Two person are in the lift.", "Two people are in the lift."],
+          "antwoord": "Two people are in the lift.",
+          "vertaling": "Er zijn twee mensen in de lift.",
+          "waarom": "*Two*: dat zijn er meer. Je zegt: één *person*, twee *people*.",
+          "fout": {
+            "Two person are in the lift.": "*person*: dat is er één. Kijk nog eens naar *two*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["One tooth is loose.", "One teeth is loose."],
+          "antwoord": "One tooth is loose.",
+          "vertaling": "Eén tand zit los.",
+          "waarom": "*One*: dat is er één. Je zegt: één *tooth*, twee *teeth*.",
+          "fout": {
+            "One teeth is loose.": "*teeth*: dat zijn er meer. Kijk nog eens naar *one*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The women are at the door.", "The woman are at the door."],
+          "antwoord": "The women are at the door.",
+          "vertaling": "De vrouwen staan bij de deur.",
+          "waarom": "*Are*: dat zijn er meer. Je zegt: één *woman*, twee *women*.",
+          "fout": {
+            "The woman are at the door.": "*woman*: dat is er één. Kijk nog eens naar *are*."
+          }
+        },
+        {
           "zin": "All my ___ are white.",
           "opties": ["teeth", "tooth"],
           "antwoord": "teeth",
@@ -116,6 +146,16 @@
           "waarom": "*All*: dat zijn er meer. Je zegt: één *tooth*, twee *teeth*.",
           "fout": {
             "tooth": "*tooth*: dat is er één. Kijk nog eens naar *all*."
+          }
+        },
+        {
+          "zin": "Both ___ are tall.",
+          "opties": ["men", "man"],
+          "antwoord": "men",
+          "vertaling": "Beide mannen zijn lang.",
+          "waarom": "*Both*: dat zijn er meer. Je zegt: één *man*, twee *men*.",
+          "fout": {
+            "man": "*man*: dat is er één. Kijk nog eens naar *both*."
           }
         },
         {
@@ -130,7 +170,7 @@
         },
         {
           "zin": "The ___ are sharp.",
-          "opties": ["knives", "knife"],
+          "opties": ["knife", "knives"],
           "antwoord": "knives",
           "vertaling": "De messen zijn scherp.",
           "waarom": "*Are*: dat zijn er meer. Je zegt: één *knife*, twee *knives*.",
@@ -147,6 +187,36 @@
           "fout": {
             "woman": "*woman*: dat is er één. Kijk nog eens naar *three*."
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Five ___ are in the park.",
+          "foutWoord": "child",
+          "antwoord": "children",
+          "vertaling": "Vijf kinderen zijn in het park.",
+          "waarom": "*Five*: dat zijn er meer. Je zegt: één *child*, twee *children*.",
+          "tip": "Hoeveel zijn het er? Eén, of meer? Kijk of het woord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My left ___ is cold.",
+          "foutWoord": "feet",
+          "antwoord": "foot",
+          "vertaling": "Mijn linkervoet is koud.",
+          "waarom": "*Is*: dat is er één. Je zegt: één *foot*, twee *feet*.",
+          "tip": "Hoeveel zijn het er? Eén, of meer? Kijk of het woord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The ___ are very small.",
+          "foutWoord": "mouse",
+          "antwoord": "mice",
+          "vertaling": "De muizen zijn heel klein.",
+          "waarom": "*Are*: dat zijn er meer. Je zegt: één *mouse*, twee *mice*.",
+          "tip": "Hoeveel zijn het er? Eén, of meer? Kijk of het woord daarbij past."
         },
         {
           "zin": "One ___ is late.",
@@ -176,6 +246,16 @@
           "waarom": "*Many*: dat zijn er meer. Je zegt: één *leaf*, twee *leaves*.",
           "fout": {
             "leaf": "*leaf*: dat is er één. Kijk nog eens naar *many*."
+          }
+        },
+        {
+          "zin": "There is a ___ in your hair.",
+          "opties": ["leaf", "leaves"],
+          "antwoord": "leaf",
+          "vertaling": "Er zit een blad in je haar.",
+          "waarom": "*A*: dat is er één. Je zegt: één *leaf*, twee *leaves*.",
+          "fout": {
+            "leaves": "*leaves*: dat zijn er meer. Kijk nog eens naar *a*."
           }
         }
       ]
@@ -212,16 +292,52 @@
           "waarom": "Eerst wie of wat: *my feet*. Dan *are*. Dan de rest: *too big*."
         },
         {
+          "vertaling": "De kinderen zijn op school.",
+          "woorden": ["children", "school", "at", "are", "the"],
+          "antwoord": "The children are at school.",
+          "waarom": "Eerst wie of wat: *the children*. Dan *are*. Dan de rest: *at school*."
+        },
+        {
           "vertaling": "Deze mensen komen uit Spanje.",
           "woorden": ["are", "people", "these", "Spain", "from"],
           "antwoord": "These people are from Spain.",
           "waarom": "Eerst wie of wat: *these people*. Dan *are*. Dan de rest: *from Spain*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De vrouwen zijn op kantoor.",
+          "woorden": ["office", "in", "the", "are", "women", "the", "woman"],
+          "over": "woman",
+          "antwoord": "The women are in the office.",
+          "waarom": "Eerst wie of wat: *the women*. Dan *are*. Dan de rest: *in the office*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Twee mannen wachten buiten.",
+          "woorden": ["outside", "man", "wait", "two", "men"],
+          "over": "man",
+          "antwoord": "Two men wait outside.",
+          "waarom": "Eerst wie of wat: *two men*. Dan *wait*. Dan de rest: *outside*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De messen zijn vies.",
+          "woorden": ["knife", "knives", "the", "are", "dirty"],
+          "over": "knife",
+          "antwoord": "The knives are dirty.",
+          "waarom": "Eerst wie of wat: *the knives*. Dan *are*. Dan de rest: *dirty*."
+        },
+        {
           "vertaling": "De kinderen spelen buiten.",
           "woorden": ["children", "play", "the", "outside"],
           "antwoord": "The children play outside.",
           "waarom": "Eerst wie of wat: *the children*. Dan *play*. Dan de rest: *outside*."
+        },
+        {
+          "vertaling": "Schapen zijn boerderijdieren.",
+          "woorden": ["farm", "animals", "are", "sheep"],
+          "antwoord": "Sheep are farm animals.",
+          "waarom": "Eerst wie of wat: *sheep*. Dan *are*. Dan de rest: *farm animals*."
         },
         {
           "vertaling": "De muizen zitten onder het bed.",
@@ -242,6 +358,36 @@
           "waarom": "Eerst wie of wat: *your teeth*. Dan *are*. Dan de rest: *very white*."
         },
         {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "The child is quiet.",
+          "vertaling": "De kinderen zijn stil.",
+          "woorden": ["quiet", "are", "children", "the"],
+          "antwoord": "The children are quiet.",
+          "waarom": "Dit woord krijgt geen gewone *s*. Het hele woord verandert. En *is* wordt *are*."
+        },
+        {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "The man is late.",
+          "vertaling": "De mannen zijn te laat.",
+          "woorden": ["are", "the", "late", "men"],
+          "antwoord": "The men are late.",
+          "waarom": "Dit woord krijgt geen gewone *s*. Het hele woord verandert. En *is* wordt *are*."
+        },
+        {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "The mouse is white.",
+          "vertaling": "De muizen zijn wit.",
+          "woorden": ["white", "the", "are", "mice"],
+          "antwoord": "The mice are white.",
+          "waarom": "Dit woord krijgt geen gewone *s*. Het hele woord verandert. En *is* wordt *are*."
+        },
+        {
+          "vertaling": "De bladeren zijn bruin.",
+          "woorden": ["brown", "the", "leaves", "are"],
+          "antwoord": "The leaves are brown.",
+          "waarom": "Eerst wie of wat: *the leaves*. Dan *are*. Dan de rest: *brown*."
+        },
+        {
           "vertaling": "Wij hebben drie vissen.",
           "woorden": ["three", "have", "fish", "we"],
           "antwoord": "We have three fish.",
@@ -252,6 +398,12 @@
           "woorden": ["knives", "the", "are", "the", "table", "on"],
           "antwoord": "The knives are on the table.",
           "waarom": "Eerst wie of wat: *the knives*. Dan *are*. Dan de rest: *on the table*."
+        },
+        {
+          "vertaling": "Sommige mensen wonen op een boot.",
+          "woorden": ["live", "some", "a", "boat", "people", "on"],
+          "antwoord": "Some people live on a boat.",
+          "waarom": "Eerst wie of wat: *some people*. Dan *live*. Dan de rest: *on a boat*."
         }
       ]
     },
@@ -302,6 +454,18 @@
           }
         },
         {
+          "woord": "woman",
+          "zin": "These ___ are teachers.",
+          "antwoord": "women",
+          "vertaling": "Deze vrouwen zijn docent.",
+          "waarom": "Je zegt: één *woman*, twee *women*.",
+          "fout": {
+            "woman": "Dat is er één. Het woord moet nog veranderen.",
+            "womans": "Dit woord krijgt geen *s*. Het hele woord verandert.",
+            "womens": "Bijna goed. Er komt geen *s* meer achter."
+          }
+        },
+        {
           "woord": "mouse",
           "zin": "The cat eats three ___.",
           "antwoord": "mice",
@@ -314,6 +478,45 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "tooth",
+          "zin": "The dentist looks at my ___.",
+          "antwoord": "teeth",
+          "vertaling": "De tandarts kijkt naar mijn tanden.",
+          "waarom": "Je zegt: één *tooth*, twee *teeth*.",
+          "fout": {
+            "tooth": "Dat is er één. Het woord moet nog veranderen.",
+            "tooths": "Dit woord krijgt geen *s*. Het hele woord verandert.",
+            "teeths": "Bijna goed. Er komt geen *s* meer achter."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "man",
+          "zin": "Three ___ are on the roof.",
+          "antwoord": "men",
+          "vertaling": "Drie mannen staan op het dak.",
+          "waarom": "Je zegt: één *man*, twee *men*.",
+          "fout": {
+            "man": "Dat is er één. Het woord moet nog veranderen.",
+            "mans": "Dit woord krijgt geen *s*. Het hele woord verandert.",
+            "mens": "Bijna goed. Er komt geen *s* meer achter."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "child",
+          "zin": "Our neighbours have four ___.",
+          "antwoord": "children",
+          "vertaling": "Onze buren hebben vier kinderen.",
+          "waarom": "Je zegt: één *child*, twee *children*.",
+          "fout": {
+            "child": "Dat is er één. Het woord moet nog veranderen.",
+            "childs": "Dit woord krijgt geen *s*. Het hele woord verandert.",
+            "childrens": "Bijna goed. Er komt geen *s* meer achter."
+          }
+        },
+        {
           "woord": "man",
           "zin": "The ___ are police officers.",
           "antwoord": "men",
@@ -323,6 +526,18 @@
             "man": "Dat is er één. Het woord moet nog veranderen.",
             "mans": "Dit woord krijgt geen *s*. Het hele woord verandert.",
             "mens": "Bijna goed. Er komt geen *s* meer achter."
+          }
+        },
+        {
+          "woord": "person",
+          "zin": "Hundreds of ___ are at the concert.",
+          "antwoord": "people",
+          "vertaling": "Er zijn honderden mensen bij het concert.",
+          "waarom": "Je zegt: één *person*, twee *people*.",
+          "fout": {
+            "person": "Dat is er één. Het woord moet nog veranderen.",
+            "persons": "Dit woord krijgt geen *s*. Het hele woord verandert.",
+            "peoples": "Bijna goed. Er komt geen *s* meer achter."
           }
         },
         {
@@ -361,6 +576,42 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "The woman is at work.",
+          "vertaling": "De vrouwen zijn op hun werk.",
+          "antwoord": "The women are at work.",
+          "waarom": "Dit woord krijgt geen gewone *s*. Het hele woord verandert. En *is* wordt *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "The knife is new.",
+          "vertaling": "De messen zijn nieuw.",
+          "antwoord": "The knives are new.",
+          "waarom": "Dit woord krijgt geen gewone *s*. Het hele woord verandert. En *is* wordt *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "My foot is wet.",
+          "vertaling": "Mijn voeten zijn nat.",
+          "antwoord": "My feet are wet.",
+          "waarom": "Dit woord krijgt geen gewone *s*. Het hele woord verandert. En *is* wordt *are*."
+        },
+        {
+          "woord": "foot",
+          "zin": "The dog has white ___.",
+          "antwoord": "feet",
+          "vertaling": "De hond heeft witte poten.",
+          "waarom": "Je zegt: één *foot*, twee *feet*.",
+          "fout": {
+            "foot": "Dat is er één. Het woord moet nog veranderen.",
+            "foots": "Dit woord krijgt geen *s*. Het hele woord verandert.",
+            "feets": "Bijna goed. Er komt geen *s* meer achter."
+          }
+        },
+        {
           "woord": "sheep",
           "zin": "There are ten ___ on the farm.",
           "antwoord": "sheep",
@@ -381,6 +632,17 @@
           "waarom": "*fish* verandert niet. Eén *fish*, twee *fish*.",
           "fout": {
             "fishs": "Dit woord krijgt geen *s*. Het verandert niet."
+          }
+        },
+        {
+          "woord": "leaf",
+          "zin": "In autumn the ___ are red.",
+          "antwoord": "leaves",
+          "vertaling": "In de herfst zijn de bladeren rood.",
+          "waarom": "Je zegt: één *leaf*, twee *leaves*.",
+          "fout": {
+            "leaf": "Dat is er één. Het woord moet nog veranderen.",
+            "leafs": "Bijna goed. De f verandert ook."
           }
         }
       ]

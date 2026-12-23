@@ -2,9 +2,8 @@
   "id": "to-be-not",
   "niveau": "pre-a1",
   "titel": "To be: negative",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen dat iets niet zo is. Je gebruikt dan *not*.",
-
   "uitleg": [
     {
       "kop": "Wat betekent *not*?",
@@ -54,7 +53,6 @@
       ]
     }
   ],
-
   "oefeningen": [
     {
       "type": "kiezen",
@@ -114,6 +112,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My parents am not angry.", "My parents are not angry.", "My parents is not angry."],
+          "antwoord": "My parents are not angry.",
+          "vertaling": "Mijn ouders zijn niet boos.",
+          "waarom": "*My parents*: dat zijn meer personen. Dan gebruik je *are not*.",
+          "fout": {
+            "My parents am not angry.": "*am not* hoort alleen bij *I*. Hier staat *my parents*.",
+            "My parents is not angry.": "Bij één gebruik je *is not*. *My parents*: dat zijn meer personen."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He not is my brother.", "He are not my brother.", "He is not my brother."],
+          "antwoord": "He is not my brother.",
+          "vertaling": "Hij is niet mijn broer.",
+          "waarom": "Bij *he* hoort *is*, dus ook *is not*.",
+          "fout": {
+            "He not is my brother.": "Dit zijn de goede woorden. Maar *not* komt altijd na *is*.",
+            "He are not my brother.": "*are not* hoort bij *you*, *we* en *they*. Hier staat *he*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I am not good at singing.", "I not am good at singing.", "I is not good at singing."],
+          "antwoord": "I am not good at singing.",
+          "vertaling": "Ik ben niet goed in zingen.",
+          "waarom": "Bij *I* hoort *am*, dus ook *am not*.",
+          "fout": {
+            "I not am good at singing.": "Dit zijn de goede woorden. Maar *not* komt altijd na *am*.",
+            "I is not good at singing.": "*is not* hoort bij *he*, *she* en *it*. Hier staat *I*."
+          }
+        },
+        {
           "zin": "I ___ outside.",
           "antwoord": "am not",
           "vertaling": "Ik ben niet buiten.",
@@ -121,6 +152,16 @@
           "fout": {
             "is not": "*is not* hoort bij *he*, *she* en *it*. Hier staat *I*.",
             "are not": "*are not* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
+          "zin": "You ___ in my class.",
+          "antwoord": "are not",
+          "vertaling": "Jij zit niet bij mij in de klas.",
+          "waarom": "Bij *you* hoort *are*, dus ook *are not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *you*.",
+            "is not": "*is not* hoort bij *he*, *she* en *it*. Hier staat *you*."
           }
         },
         {
@@ -154,6 +195,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The soup ___ not hot.",
+          "foutWoord": "are",
+          "antwoord": "is",
+          "vertaling": "De soep is niet heet.",
+          "waarom": "*The soup*: dat is één ding. Dan gebruik je *is not*.",
+          "tip": "Kijk naar de woorden voor de rest van de zin. Past alles bij elkaar?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You ___ not late.",
+          "foutWoord": "is",
+          "antwoord": "are",
+          "vertaling": "Jij bent niet te laat.",
+          "waarom": "Bij *you* hoort *are*, dus ook *are not*.",
+          "tip": "Kijk naar de woorden voor de rest van de zin. Past alles bij elkaar?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I am ___ hungry.",
+          "foutWoord": "no",
+          "antwoord": "not",
+          "vertaling": "Ik heb geen honger.",
+          "waarom": "Na *am*, *is* en *are* zeg je *not*. Met *no* kan het hier niet.",
+          "tip": "Kijk naar de woorden voor de rest van de zin. Past alles bij elkaar?"
+        },
+        {
           "zin": "They ___ at the party.",
           "antwoord": "are not",
           "vertaling": "Zij zijn niet op het feest.",
@@ -182,6 +253,16 @@
             "am not": "*am not* hoort alleen bij *I*. Hier staat *we*.",
             "is not": "*is not* hoort bij *he*, *she* en *it*. Hier staat *we*."
           }
+        },
+        {
+          "zin": "It ___ my turn.",
+          "antwoord": "is not",
+          "vertaling": "Ik ben niet aan de beurt.",
+          "waarom": "Bij *it* hoort *is*, dus ook *is not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *it*.",
+            "are not": "*are not* hoort bij *you*, *we* en *they*. Hier staat *it*."
+          }
         }
       ]
     },
@@ -200,43 +281,79 @@
       "vragen": [
         {
           "vertaling": "Ik ben niet te laat.",
-          "woorden": ["late", "not", "I", "am"],
+          "woorden": ["am", "late", "I", "not"],
           "antwoord": "I am not late.",
           "waarom": "Eerst wie: *I*. Dan *am not*. Dan de rest: *late*."
         },
         {
           "vertaling": "Zij is niet oud.",
-          "woorden": ["not", "she", "old", "is"],
+          "woorden": ["is", "old", "not", "she"],
           "antwoord": "She is not old.",
           "waarom": "Eerst wie: *she*. Dan *is not*. Dan de rest: *old*."
         },
         {
           "vertaling": "Zij zijn niet bang.",
-          "woorden": ["afraid", "are", "they", "not"],
+          "woorden": ["afraid", "not", "they", "are"],
           "antwoord": "They are not afraid.",
           "waarom": "Eerst wie: *they*. Dan *are not*. Dan de rest: *afraid*."
         },
         {
+          "vertaling": "Hij zit niet in het team.",
+          "woorden": ["the", "he", "in", "team", "not", "is"],
+          "antwoord": "He is not in the team.",
+          "waarom": "Eerst wie: *he*. Dan *is not*. Dan de rest: *in the team*."
+        },
+        {
           "vertaling": "Het is niet makkelijk.",
-          "woorden": ["easy", "it", "not", "is"],
+          "woorden": ["is", "easy", "it", "not"],
           "antwoord": "It is not easy.",
           "waarom": "Eerst wat: *it*. Dan *is not*. Dan de rest: *easy*."
         },
         {
+          "opdracht": "Maak een zin met *not*. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "De bus is niet vol.",
+          "woorden": ["bus", "not", "is", "full", "the", "no"],
+          "over": "no",
+          "antwoord": "The bus is not full.",
+          "waarom": "Eerst wat: *the bus*. Dan *is not*. Dan de rest: *full*."
+        },
+        {
+          "opdracht": "Maak een zin met *not*. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Het zijn niet mijn schoenen.",
+          "woorden": ["are", "not", "shoes", "my", "is", "they"],
+          "over": "is",
+          "antwoord": "They are not my shoes.",
+          "waarom": "Eerst wie: *they*. Dan *are not*. Dan de rest: *my shoes*."
+        },
+        {
+          "opdracht": "Maak een zin met *not*. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Ik ben geen kind.",
+          "woorden": ["a", "not", "child", "no", "am", "I"],
+          "over": "no",
+          "antwoord": "I am not a child.",
+          "waarom": "Eerst wie: *I*. Dan *am not*. Dan de rest: *a child*."
+        },
+        {
           "vertaling": "Mijn tas is niet vol.",
-          "woorden": ["full", "my", "not", "bag", "is"],
+          "woorden": ["full", "is", "bag", "my", "not"],
           "antwoord": "My bag is not full.",
           "waarom": "Eerst wat: *my bag*. Dan *is not*. Dan de rest: *full*."
         },
         {
+          "vertaling": "Mijn sleutels zijn niet hier.",
+          "woorden": ["not", "here", "are", "my", "keys"],
+          "antwoord": "My keys are not here.",
+          "waarom": "Eerst wat: *my keys*. Dan *are not*. Dan de rest: *here*."
+        },
+        {
           "vertaling": "Het water is niet warm.",
-          "woorden": ["warm", "is", "the", "not", "water"],
+          "woorden": ["water", "is", "not", "warm", "the"],
           "antwoord": "The water is not warm.",
           "waarom": "Eerst wat: *the water*. Dan *is not*. Dan de rest: *warm*."
         },
         {
           "vertaling": "De katten zijn niet buiten.",
-          "woorden": ["not", "cats", "the", "outside", "are"],
+          "woorden": ["outside", "not", "cats", "are", "the"],
           "antwoord": "The cats are not outside.",
           "waarom": "Eerst wie of wat: *the cats*. Dan *are not*. Dan de rest: *outside*."
         },
@@ -247,16 +364,52 @@
           "waarom": "Eerst wie: *you*. Dan *are not*. Dan de rest: *at school*."
         },
         {
+          "opdracht": "Maak er een zin met *not* van.",
+          "van": "He is tall.",
+          "vertaling": "Hij is niet lang.",
+          "woorden": ["tall", "is", "not", "he"],
+          "antwoord": "He is not tall.",
+          "waarom": "*not* komt direct na *am*, *is* of *are*."
+        },
+        {
+          "opdracht": "Maak er een zin met *not* van.",
+          "van": "The apples are sweet.",
+          "vertaling": "De appels zijn niet zoet.",
+          "woorden": ["are", "sweet", "not", "apples", "the"],
+          "antwoord": "The apples are not sweet.",
+          "waarom": "*not* komt direct na *am*, *is* of *are*."
+        },
+        {
+          "opdracht": "Maak er een zin met *not* van.",
+          "van": "I am in the kitchen.",
+          "vertaling": "Ik ben niet in de keuken.",
+          "woorden": ["am", "kitchen", "not", "in", "the", "I"],
+          "antwoord": "I am not in the kitchen.",
+          "waarom": "*not* komt direct na *am*, *is* of *are*."
+        },
+        {
+          "vertaling": "Het examen is niet vandaag.",
+          "woorden": ["exam", "not", "today", "the", "is"],
+          "antwoord": "The exam is not today.",
+          "waarom": "Eerst wat: *the exam*. Dan *is not*. Dan de rest: *today*."
+        },
+        {
           "vertaling": "Wij zijn niet in de tuin.",
-          "woorden": ["garden", "not", "we", "the", "are", "in"],
+          "woorden": ["are", "we", "the", "garden", "in", "not"],
           "antwoord": "We are not in the garden.",
           "waarom": "Eerst wie: *we*. Dan *are not*. Dan de rest: *in the garden*."
         },
         {
           "vertaling": "Onze docent is niet thuis.",
-          "woorden": ["home", "our", "not", "is", "at", "teacher"],
+          "woorden": ["teacher", "home", "at", "our", "is", "not"],
           "antwoord": "Our teacher is not at home.",
           "waarom": "Eerst wie: *our teacher*. Dan *is not*. Dan de rest: *at home*."
+        },
+        {
+          "vertaling": "Wij komen niet uit Londen.",
+          "woorden": ["from", "not", "we", "London", "are"],
+          "antwoord": "We are not from London.",
+          "waarom": "Eerst wie: *we*. Dan *are not*. Dan de rest: *from London*."
         }
       ]
     },
@@ -276,7 +429,9 @@
         {
           "zin": "My bike ___ new.",
           "antwoord": "is not",
-          "ookGoed": { "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed." },
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
           "vertaling": "Mijn fiets is niet nieuw.",
           "waarom": "*My bike*: dat is één ding. Dan gebruik je *is not*.",
           "fout": {
@@ -287,7 +442,9 @@
         {
           "zin": "The windows ___ open.",
           "antwoord": "are not",
-          "ookGoed": { "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed." },
+          "ookGoed": {
+            "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed."
+          },
           "vertaling": "De ramen zijn niet open.",
           "waarom": "*The windows*: dat zijn meer dingen. Dan gebruik je *are not*.",
           "fout": {
@@ -306,9 +463,24 @@
           }
         },
         {
+          "zin": "The music ___ loud.",
+          "antwoord": "is not",
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
+          "vertaling": "De muziek staat niet hard.",
+          "waarom": "*The music*: dat is één ding. Dan gebruik je *is not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *the music*.",
+            "are not": "Bij meer dan één gebruik je *are not*. *The music*: dat is één ding."
+          }
+        },
+        {
           "zin": "My sister ___ angry.",
           "antwoord": "is not",
-          "ookGoed": { "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed." },
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
           "vertaling": "Mijn zus is niet boos.",
           "waarom": "*My sister*: dat is één persoon. Dan gebruik je *is not*.",
           "fout": {
@@ -317,9 +489,53 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "are not",
+          "zin": "The door ___ locked.",
+          "antwoord": "is not",
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
+          "vertaling": "De deur is niet op slot.",
+          "waarom": "*The door*: dat is één ding. Dan gebruik je *is not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *the door*.",
+            "are not": "Bij meer dan één gebruik je *are not*. *The door*: dat is één ding."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "is not",
+          "zin": "My brothers ___ at home.",
+          "antwoord": "are not",
+          "ookGoed": {
+            "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed."
+          },
+          "vertaling": "Mijn broers zijn niet thuis.",
+          "waarom": "*My brothers*: dat zijn meer personen. Dan gebruik je *are not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *my brothers*.",
+            "is not": "Bij één gebruik je *is not*. *My brothers*: dat zijn meer personen."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "is not",
+          "zin": "I ___ your enemy.",
+          "antwoord": "am not",
+          "vertaling": "Ik ben niet je vijand.",
+          "waarom": "Bij *I* hoort *am*, dus ook *am not*.",
+          "fout": {
+            "is not": "*is not* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "are not": "*are not* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
           "zin": "Yara and Tim ___ late.",
           "antwoord": "are not",
-          "ookGoed": { "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed." },
+          "ookGoed": {
+            "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed."
+          },
           "vertaling": "Yara en Tim zijn niet te laat.",
           "waarom": "*Yara and Tim*: dat zijn twee personen. Dan gebruik je *are not*.",
           "fout": {
@@ -328,9 +544,24 @@
           }
         },
         {
+          "zin": "Your answers ___ wrong.",
+          "antwoord": "are not",
+          "ookGoed": {
+            "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed."
+          },
+          "vertaling": "Jouw antwoorden zijn niet fout.",
+          "waarom": "*Your answers*: dat zijn meer dingen. Dan gebruik je *are not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *your answers*.",
+            "is not": "Bij één gebruik je *is not*. *Your answers*: dat zijn meer dingen."
+          }
+        },
+        {
           "zin": "The test ___ difficult.",
           "antwoord": "is not",
-          "ookGoed": { "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed." },
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
           "vertaling": "De toets is niet moeilijk.",
           "waarom": "*The test*: dat is één ding. Dan gebruik je *is not*.",
           "fout": {
@@ -351,7 +582,9 @@
         {
           "zin": "The shoes ___ clean.",
           "antwoord": "are not",
-          "ookGoed": { "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed." },
+          "ookGoed": {
+            "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed."
+          },
           "vertaling": "De schoenen zijn niet schoon.",
           "waarom": "*The shoes*: dat zijn meer dingen. Dan gebruik je *are not*.",
           "fout": {
@@ -360,9 +593,48 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met *not* van. Typ de hele zin.",
+          "van": "She is my cousin.",
+          "vertaling": "Zij is niet mijn nicht.",
+          "antwoord": "She is not my cousin.",
+          "waarom": "*not* komt direct na *am*, *is* of *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met *not* van. Typ de hele zin.",
+          "van": "The lessons are long.",
+          "vertaling": "De lessen zijn niet lang.",
+          "antwoord": "The lessons are not long.",
+          "waarom": "*not* komt direct na *am*, *is* of *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met *not* van. Typ de hele zin.",
+          "van": "I am from Belgium.",
+          "vertaling": "Ik kom niet uit België.",
+          "antwoord": "I am not from Belgium.",
+          "waarom": "*not* komt direct na *am*, *is* of *are*."
+        },
+        {
+          "zin": "Is this your coat? No, it ___ my coat.",
+          "antwoord": "is not",
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
+          "vertaling": "Is dit jouw jas? Nee, het is niet mijn jas.",
+          "waarom": "Bij *it* hoort *is*, dus ook *is not*.",
+          "fout": {
+            "am not": "*am not* hoort alleen bij *I*. Hier staat *it*.",
+            "are not": "*are not* hoort bij *you*, *we* en *they*. Hier staat *it*."
+          }
+        },
+        {
           "zin": "The film ___ long.",
           "antwoord": "is not",
-          "ookGoed": { "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed." },
+          "ookGoed": {
+            "isn't": "*isn't* is de korte vorm van *is not*. Dat is ook goed."
+          },
           "vertaling": "De film is niet lang.",
           "waarom": "*The film*: dat is één ding. Dan gebruik je *is not*.",
           "fout": {
@@ -373,12 +645,24 @@
         {
           "zin": "My friends ___ tired.",
           "antwoord": "are not",
-          "ookGoed": { "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed." },
+          "ookGoed": {
+            "aren't": "*aren't* is de korte vorm van *are not*. Dat is ook goed."
+          },
           "vertaling": "Mijn vrienden zijn niet moe.",
           "waarom": "*My friends*: dat zijn meer personen. Dan gebruik je *are not*.",
           "fout": {
             "am not": "*am not* hoort alleen bij *I*. Hier staat *my friends*.",
             "is not": "Bij één gebruik je *is not*. *My friends*: dat zijn meer personen."
+          }
+        },
+        {
+          "zin": "I ___ ready for bed.",
+          "antwoord": "am not",
+          "vertaling": "Ik ben nog niet klaar om te slapen.",
+          "waarom": "Bij *I* hoort *am*, dus ook *am not*.",
+          "fout": {
+            "is not": "*is not* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "are not": "*are not* hoort bij *you*, *we* en *they*. Hier staat *I*."
           }
         }
       ]

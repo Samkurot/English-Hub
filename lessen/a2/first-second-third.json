@@ -2,7 +2,7 @@
   "id": "first-second-third",
   "niveau": "a2",
   "titel": "Ordinal numbers",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen het hoeveelste iets is, en een datum noemen.",
   "uitleg": [
     {
@@ -52,14 +52,14 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Het hoeveelste is het? Kijk naar het getal.",
       "woordUitleg": "Het getal is",
       "vragen": [
         {
           "woord": "1",
           "zin": "January is the ___ month of the year.",
-          "opties": ["first", "one", "third"],
+          "opties": ["one", "third", "first"],
           "antwoord": "first",
           "vertaling": "Januari is de eerste maand van het jaar.",
           "waarom": "Dit woord moet je onthouden: *one* wordt *first*.",
@@ -83,7 +83,7 @@
         {
           "woord": "3",
           "zin": "My room is on the ___ floor.",
-          "opties": ["three", "tenth", "third"],
+          "opties": ["three", "third", "tenth"],
           "antwoord": "third",
           "vertaling": "Mijn kamer is op de derde verdieping.",
           "waarom": "Dit woord moet je onthouden: *three* wordt *third*.",
@@ -93,15 +93,62 @@
           }
         },
         {
+          "woord": "6",
+          "zin": "Saturday is the ___ day of the week.",
+          "opties": ["six", "sixth", "fifth"],
+          "antwoord": "sixth",
+          "vertaling": "Zaterdag is de zesde dag van de week.",
+          "waarom": "Achter *six* komt *th*: *sixth*.",
+          "fout": {
+            "six": "Met *six* tel je. Hier zeg je het hoeveelste het is.",
+            "fifth": "*fifth* hoort bij het getal 5. Je hebt 6 nodig."
+          }
+        },
+        {
           "woord": "5",
           "zin": "Today is the ___ of June.",
-          "opties": ["five", "fifteenth", "fifth"],
+          "opties": ["five", "fifth", "fifteenth"],
           "antwoord": "fifth",
           "vertaling": "Vandaag is het 5 juni.",
           "waarom": "Er komt *th* achter, maar de spelling verandert ook: *five* wordt *fifth*.",
           "fout": {
             "five": "Met *five* tel je. Hier zeg je het hoeveelste het is.",
             "fifteenth": "*fifteenth* hoort bij het getal 15. Je hebt 5 nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["March is the three month of the year.", "March is the third month of the year.", "March is the first month of the year."],
+          "antwoord": "March is the third month of the year.",
+          "vertaling": "Maart is de derde maand van het jaar.",
+          "waarom": "Dit woord moet je onthouden: *three* wordt *third*.",
+          "fout": {
+            "March is the three month of the year.": "Met *three* tel je. Hier zeg je het hoeveelste het is.",
+            "March is the first month of the year.": "*first* hoort bij het getal 1. Je hebt 3 nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "She is twelve today.",
+          "opties": ["It is her twelfth birthday.", "It is her twelve birthday.", "It is her twentieth birthday."],
+          "antwoord": "It is her twelfth birthday.",
+          "vertaling": "Zij wordt vandaag twaalf.\nHet is haar twaalfde verjaardag.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *twelve* wordt *twelfth*.",
+          "fout": {
+            "It is her twelve birthday.": "Met *twelve* tel je. Hier zeg je het hoeveelste het is.",
+            "It is her twentieth birthday.": "*twentieth* hoort bij het getal 20. Je hebt 12 nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "One girl was faster.",
+          "opties": ["I was two.", "I was third.", "I was second."],
+          "antwoord": "I was second.",
+          "vertaling": "Eén meisje was sneller.\nIk was tweede.",
+          "waarom": "Dit woord moet je onthouden: *two* wordt *second*.",
+          "fout": {
+            "I was two.": "Met *two* tel je. Hier zeg je het hoeveelste het is.",
+            "I was third.": "*third* hoort bij het getal 3. Je hebt 2 nodig."
           }
         },
         {
@@ -114,6 +161,18 @@
           "fout": {
             "twelve": "Met *twelve* tel je. Hier zeg je het hoeveelste het is.",
             "twentieth": "*twentieth* hoort bij het getal 20. Je hebt 12 nodig."
+          }
+        },
+        {
+          "woord": "30",
+          "zin": "Her birthday is on the ___ of June.",
+          "opties": ["thirtieth", "thirty", "third"],
+          "antwoord": "thirtieth",
+          "vertaling": "Zij is jarig op dertig juni.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *thirty* wordt *thirtieth*.",
+          "fout": {
+            "thirty": "Met *thirty* tel je. Hier zeg je het hoeveelste het is.",
+            "third": "*third* hoort bij het getal 3. Je hebt 30 nodig."
           }
         },
         {
@@ -131,7 +190,7 @@
         {
           "woord": "20",
           "zin": "The school party is on the ___ of March.",
-          "opties": ["twenty", "twentieth", "twelfth"],
+          "opties": ["twentieth", "twenty", "twelfth"],
           "antwoord": "twentieth",
           "vertaling": "Het schoolfeest is op 20 maart.",
           "waarom": "Er komt *th* achter, maar de spelling verandert ook: *twenty* wordt *twentieth*.",
@@ -153,6 +212,48 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This is my ___ day here.",
+          "foutWoord": "three",
+          "antwoord": "third",
+          "vertaling": "Dit is mijn derde dag hier.",
+          "waarom": "Dit woord moet je onthouden: *three* wordt *third*.",
+          "tip": "Het hoeveelste is het? Daar is een speciaal woord voor. Welk woord klopt er dan niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The exam is on the ___ of May.",
+          "foutWoord": "twenty-one",
+          "antwoord": "twenty-first",
+          "vertaling": "Het examen is op eenentwintig mei.",
+          "waarom": "Alleen het laatste stuk verandert: *twenty-one* wordt *twenty-first*.",
+          "tip": "Het hoeveelste is het? Daar is een speciaal woord voor. Welk woord klopt er dan niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Turn right at the ___ street.",
+          "foutWoord": "four",
+          "antwoord": "fourth",
+          "vertaling": "Ga bij de vierde straat rechts.",
+          "waarom": "Achter *four* komt *th*: *fourth*.",
+          "tip": "Het hoeveelste is het? Daar is een speciaal woord voor. Welk woord klopt er dan niet?"
+        },
+        {
+          "woord": "7",
+          "zin": "He lives on the ___ floor.",
+          "opties": ["seven", "second", "seventh"],
+          "antwoord": "seventh",
+          "vertaling": "Hij woont op de zevende verdieping.",
+          "waarom": "Achter *seven* komt *th*: *seventh*.",
+          "fout": {
+            "seven": "Met *seven* tel je. Hier zeg je het hoeveelste het is.",
+            "second": "*second* hoort bij het getal 2. Je hebt 7 nodig."
+          }
+        },
+        {
           "woord": "2",
           "zin": "Turn left at the ___ street.",
           "opties": ["second", "two", "seventh"],
@@ -167,13 +268,25 @@
         {
           "woord": "10",
           "zin": "This is the ___ time I have told you!",
-          "opties": ["ten", "tenth", "third"],
+          "opties": ["ten", "third", "tenth"],
           "antwoord": "tenth",
           "vertaling": "Dit is de tiende keer dat ik het je vertel!",
           "waarom": "Achter *ten* komt *th*: *tenth*.",
           "fout": {
             "ten": "Met *ten* tel je. Hier zeg je het hoeveelste het is.",
             "third": "*third* hoort bij het getal 3. Je hebt 10 nodig."
+          }
+        },
+        {
+          "woord": "8",
+          "zin": "This is the ___ film about this family.",
+          "opties": ["eight", "eighth", "ninth"],
+          "antwoord": "eighth",
+          "vertaling": "Dit is de achtste film over deze familie.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *eight* wordt *eighth*.",
+          "fout": {
+            "eight": "Met *eight* tel je. Hier zeg je het hoeveelste het is.",
+            "ninth": "*ninth* hoort bij het getal 9. Je hebt 8 nodig."
           }
         }
       ]
@@ -194,6 +307,12 @@
           "waarom": "Eerst *her birthday*. Dan *is*. Dan *on the second*. Dan *of April*."
         },
         {
+          "vertaling": "Mijn eerste les is op maandag.",
+          "woorden": ["lesson", "Monday", "first", "is", "my", "on"],
+          "antwoord": "My first lesson is on Monday.",
+          "waarom": "Eerst *my first lesson*. Dan *is*. Dan *on Monday*."
+        },
+        {
           "vertaling": "Dit is mijn eerste dag op het werk.",
           "woorden": ["is", "my", "work", "day", "first", "this", "at"],
           "antwoord": "This is my first day at work.",
@@ -206,10 +325,46 @@
           "waarom": "Eerst *we*. Dan *live*. Dan *on the third floor*."
         },
         {
+          "vertaling": "Zij is geboren op drie maart.",
+          "woorden": ["March", "on", "the", "of", "she", "born", "third", "was"],
+          "antwoord": "She was born on the third of March.",
+          "waarom": "Eerst *she*. Dan *was born*. Dan *on the third*. Dan *of March*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Wij zitten op de vijfde rij.",
+          "woorden": ["the", "five", "in", "fifth", "sit", "we", "row"],
+          "over": "five",
+          "antwoord": "We sit in the fifth row.",
+          "waarom": "Eerst *we*. Dan *sit*. Dan *in the fifth row*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Het feest is op twaalf juni.",
+          "woorden": ["on", "twelfth", "twelve", "of", "the", "the", "party", "is", "June"],
+          "over": "twelve",
+          "antwoord": "The party is on the twelfth of June.",
+          "waarom": "Eerst *the party*. Dan *is*. Dan *on the twelfth*. Dan *of June*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Neem de derde deur rechts.",
+          "woorden": ["on", "the", "right", "the", "take", "door", "three", "third"],
+          "over": "three",
+          "antwoord": "Take the third door on the right.",
+          "waarom": "Eerst *take*. Dan *the third door*. Dan *on the right*."
+        },
+        {
           "vertaling": "Neem de tweede straat links.",
           "woorden": ["the", "the", "street", "take", "second", "on", "left"],
           "antwoord": "Take the second street on the left.",
           "waarom": "Eerst *take*. Dan *the second street*. Dan *on the left*."
+        },
+        {
+          "vertaling": "Dit is vandaag de tweede keer.",
+          "woorden": ["the", "this", "today", "is", "second", "time"],
+          "antwoord": "This is the second time today.",
+          "waarom": "Eerst *this*. Dan *is*. Dan *the second time*. Dan *today*."
         },
         {
           "vertaling": "De eerste les begint om half negen.",
@@ -218,10 +373,40 @@
           "waarom": "Eerst *the first lesson*. Dan *starts*. Dan *at half past eight*."
         },
         {
+          "vertaling": "De tweede bus is altijd te laat.",
+          "woorden": ["always", "late", "bus", "is", "the", "second"],
+          "antwoord": "The second bus is always late.",
+          "waarom": "Eerst *the second bus*. Dan *is*. Dan *always*. Dan *late*."
+        },
+        {
           "vertaling": "Wie was de eerste man op de maan?",
           "woorden": ["first", "on", "the", "who", "the", "man", "moon", "was"],
           "antwoord": "Who was the first man on the moon?",
           "waarom": "Eerst *who*. Dan *was*. Dan *the first man*. Dan *on the moon*."
+        },
+        {
+          "opdracht": "Zeg het hoeveelste het is. Begin met *This is*.",
+          "van": "I ate five biscuits. Here is number six.",
+          "vertaling": "Dit is mijn zesde koekje.",
+          "woorden": ["my", "biscuit", "this", "sixth", "is"],
+          "antwoord": "This is my sixth biscuit.",
+          "waarom": "Het hoeveelste: dan gebruik je een woord zoals *first*, *third* of *tenth*."
+        },
+        {
+          "opdracht": "Zeg het hoeveelste het is. Begin met *This is*.",
+          "van": "She won four prizes. Here is number five.",
+          "vertaling": "Dit is haar vijfde prijs.",
+          "woorden": ["her", "is", "this", "fifth", "prize"],
+          "antwoord": "This is her fifth prize.",
+          "waarom": "Het hoeveelste: dan gebruik je een woord zoals *first*, *third* of *tenth*."
+        },
+        {
+          "opdracht": "Zeg het hoeveelste het is. Begin met *This is*.",
+          "van": "They have one dog. Here is number two.",
+          "vertaling": "Dit is hun tweede hond.",
+          "woorden": ["second", "this", "is", "their", "dog"],
+          "antwoord": "This is their second dog.",
+          "waarom": "Het hoeveelste: dan gebruik je een woord zoals *first*, *third* of *tenth*."
         },
         {
           "vertaling": "Hij won zijn derde race.",
@@ -230,10 +415,23 @@
           "waarom": "Eerst *he*. Dan *won*. Dan *his third*. Dan *race*."
         },
         {
+          "vertaling": "Wie was eerste in de wedstrijd?",
+          "woorden": ["the", "first", "was", "who", "in", "race"],
+          "antwoord": "Who was first in the race?",
+          "waarom": "Eerst *who*. Dan *was*. Dan *first*. Dan *in the race*."
+        },
+        {
           "vertaling": "Vandaag is het 21 mei.",
           "woorden": ["of", "the", "today", "May", "twenty-first", "is"],
           "antwoord": "Today is the twenty-first of May.",
           "waarom": "Eerst *today*. Dan *is*. Dan *the twenty-first*. Dan *of May*."
+        },
+        {
+          "vertaling": "Hij las vorige week zijn tiende boek.",
+          "woorden": ["tenth", "he", "last", "book", "his", "read", "week"],
+          "antwoord": "He read his tenth book last week.",
+          "ookGoed": ["Last week he read his tenth book."],
+          "waarom": "Eerst *he*. Dan *read*. Dan *his tenth book*. Dan *last week*."
         }
       ]
     },
@@ -303,6 +501,23 @@
           }
         },
         {
+          "woord": "4",
+          "zin": "April is the ___ month.",
+          "antwoord": "fourth",
+          "vertaling": "April is de vierde maand.",
+          "waarom": "Achter *four* komt *th*: *fourth*.",
+          "fout": {
+            "4": "Schrijf het met letters.",
+            "four": "Met *four* tel je. Hier zeg je het hoeveelste het is.",
+            "4st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "4nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "4rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "4th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "forth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "fourd": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
           "woord": "5",
           "zin": "The lift stops at the ___ floor.",
           "antwoord": "fifth",
@@ -322,6 +537,64 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "one",
+          "zin": "It is my grandpa's ___ computer.",
+          "antwoord": "first",
+          "vertaling": "Het is de eerste computer van mijn opa.",
+          "waarom": "Dit woord moet je onthouden: *one* wordt *first*.",
+          "fout": {
+            "1": "Schrijf het met letters.",
+            "one": "Met *one* tel je. Hier zeg je het hoeveelste het is.",
+            "1st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "1nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "1rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "1th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "oneth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "firsth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "three",
+          "zin": "They got married on the ___ of May.",
+          "antwoord": "third",
+          "vertaling": "Zij zijn op drie mei getrouwd.",
+          "waarom": "Dit woord moet je onthouden: *three* wordt *third*.",
+          "fout": {
+            "3": "Schrijf het met letters.",
+            "three": "Met *three* tel je. Hier zeg je het hoeveelste het is.",
+            "3st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "3nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "3rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "3th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "threeth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "thrid": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "thirth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "theird": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "two",
+          "zin": "She is in the ___ car.",
+          "antwoord": "second",
+          "vertaling": "Zij zit in de tweede auto.",
+          "waarom": "Dit woord moet je onthouden: *two* wordt *second*.",
+          "fout": {
+            "2": "Schrijf het met letters.",
+            "two": "Met *two* tel je. Hier zeg je het hoeveelste het is.",
+            "2st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "2nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "2rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "2th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "twoth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twond": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "secend": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "secund": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
           "woord": "8",
           "zin": "August is the ___ month.",
           "antwoord": "eighth",
@@ -338,6 +611,21 @@
             "eigth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
             "eighteth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
             "eight th": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "7",
+          "zin": "She lives in the ___ house on the left.",
+          "antwoord": "seventh",
+          "vertaling": "Zij woont in het zevende huis links.",
+          "waarom": "Achter *seven* komt *th*: *seventh*.",
+          "fout": {
+            "7": "Schrijf het met letters.",
+            "seven": "Met *seven* tel je. Hier zeg je het hoeveelste het is.",
+            "7st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "7nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "7rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "7th": "Zo schrijf je het kort. Schrijf het nu met letters."
           }
         },
         {
@@ -395,6 +683,48 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het hoeveelste het is. Begin met *This is*. Typ de hele zin.",
+          "van": "He has three sons. Here is number four.",
+          "vertaling": "Dit is zijn vierde zoon.",
+          "antwoord": "This is his fourth son.",
+          "waarom": "Het hoeveelste: dan gebruik je een woord zoals *first*, *third* of *tenth*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het hoeveelste het is. Begin met *This is*. Typ de hele zin.",
+          "van": "We saw eight castles. Here is number nine.",
+          "vertaling": "Dit is ons negende kasteel.",
+          "antwoord": "This is our ninth castle.",
+          "waarom": "Het hoeveelste: dan gebruik je een woord zoals *first*, *third* of *tenth*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het hoeveelste het is. Begin met *This is*. Typ de hele zin.",
+          "van": "I had two jobs. Here is number three.",
+          "vertaling": "Dit is mijn derde baan.",
+          "antwoord": "This is my third job.",
+          "waarom": "Het hoeveelste: dan gebruik je een woord zoals *first*, *third* of *tenth*."
+        },
+        {
+          "woord": "20",
+          "zin": "Today is the ___ of September.",
+          "antwoord": "twentieth",
+          "vertaling": "Vandaag is het twintig september.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *twenty* wordt *twentieth*.",
+          "fout": {
+            "20": "Schrijf het met letters.",
+            "twenty": "Met *twenty* tel je. Hier zeg je het hoeveelste het is.",
+            "20st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "20nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "20rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "20th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "twentyth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twentith": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twenteeth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
           "woord": "21",
           "zin": "Tomorrow is my sister's ___ birthday.",
           "antwoord": "twenty-first",
@@ -430,21 +760,37 @@
             "nineth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
             "ninht": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
           }
+        },
+        {
+          "woord": "10",
+          "zin": "This is our ___ lesson.",
+          "antwoord": "tenth",
+          "vertaling": "Dit is onze tiende les.",
+          "waarom": "Achter *ten* komt *th*: *tenth*.",
+          "fout": {
+            "10": "Schrijf het met letters.",
+            "ten": "Met *ten* tel je. Hier zeg je het hoeveelste het is.",
+            "10st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "10nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "10rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "10th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "tenht": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Sara rijdt een wedstrijd. Het hoeveelste is het? Schrijf het met letters.",
-      "verhaal": "The bike race",
+      "titel": "Maak de teksten af",
+      "opdracht": "Het hoeveelste is het? Schrijf het met letters.",
       "woordUitleg": "Het getal is",
       "fout": {
         "anders": "Schrijf het met letters. Kijk in de uitleg naar de spelling."
       },
       "vragen": [
         {
+          "tekst": "The bike race",
           "woord": "2",
           "zin": "Today is the ___ of June, the day of the big bike race.",
           "antwoord": "second",
@@ -587,6 +933,224 @@
             "1th": "Zo schrijf je het kort. Schrijf het nu met letters.",
             "oneth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
             "firsth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "tekst": "A tall hotel",
+          "woord": "30",
+          "zin": "Our hotel has thirty floors. Our room is on the ___ floor.",
+          "antwoord": "thirtieth",
+          "vertaling": "Ons hotel heeft dertig verdiepingen. Onze kamer is op de dertigste verdieping.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *thirty* wordt *thirtieth*.",
+          "fout": {
+            "30": "Schrijf het met letters.",
+            "thirty": "Met *thirty* tel je. Hier zeg je het hoeveelste het is.",
+            "30st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "30nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "30rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "30th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "thirtyth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "thirtith": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "thirteenth": "Dat is de dertiende. Je hebt 30 nodig."
+          }
+        },
+        {
+          "woord": "3",
+          "zin": "The lift is broken. On the ___ floor we are still laughing.",
+          "antwoord": "third",
+          "vertaling": "De lift is kapot. Op de derde verdieping lachen we nog.",
+          "waarom": "Dit woord moet je onthouden: *three* wordt *third*.",
+          "fout": {
+            "3": "Schrijf het met letters.",
+            "three": "Met *three* tel je. Hier zeg je het hoeveelste het is.",
+            "3st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "3nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "3rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "3th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "threeth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "thrid": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "thirth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "theird": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "10",
+          "zin": "On the ___ floor Dad needs some water.",
+          "antwoord": "tenth",
+          "vertaling": "Op de tiende verdieping heeft papa water nodig.",
+          "waarom": "Achter *ten* komt *th*: *tenth*.",
+          "fout": {
+            "10": "Schrijf het met letters.",
+            "ten": "Met *ten* tel je. Hier zeg je het hoeveelste het is.",
+            "10st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "10nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "10rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "10th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "tenht": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "15",
+          "zin": "On the ___ floor nobody talks any more.",
+          "antwoord": "fifteenth",
+          "vertaling": "Op de vijftiende verdieping praat niemand meer.",
+          "waarom": "Achter *fifteen* komt *th*: *fifteenth*.",
+          "fout": {
+            "15": "Schrijf het met letters.",
+            "fifteen": "Met *fifteen* tel je. Hier zeg je het hoeveelste het is.",
+            "15st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "15nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "15rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "15th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "fiveteenth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "fifteen th": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "21",
+          "zin": "On the ___ floor we sleep for ten minutes.",
+          "antwoord": "twenty-first",
+          "ookGoed": {
+            "twenty first": "Goed. Netjes is met een streepje: *twenty-first*."
+          },
+          "vertaling": "Op de eenentwintigste verdieping slapen we tien minuten.",
+          "waarom": "Alleen het laatste stuk verandert: *twenty-one* wordt *twenty-first*.",
+          "fout": {
+            "21": "Schrijf het met letters.",
+            "twenty-one": "Met *twenty-one* tel je. Hier zeg je het hoeveelste het is.",
+            "21st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "21nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "21rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "21th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "twenty-oneth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twentieth-first": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "1",
+          "zin": "At last! I am the ___ one at the top. But where is the key?",
+          "antwoord": "first",
+          "vertaling": "Eindelijk! Ik ben als eerste boven. Maar waar is de sleutel?",
+          "waarom": "Dit woord moet je onthouden: *one* wordt *first*.",
+          "fout": {
+            "1": "Schrijf het met letters.",
+            "one": "Met *one* tel je. Hier zeg je het hoeveelste het is.",
+            "1st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "1nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "1rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "1th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "oneth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "firsth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "tekst": "Birthdays in my family",
+          "woord": "2",
+          "zin": "My mum's birthday is on the ___ of January.",
+          "antwoord": "second",
+          "vertaling": "Mijn moeder is jarig op twee januari.",
+          "waarom": "Dit woord moet je onthouden: *two* wordt *second*.",
+          "fout": {
+            "2": "Schrijf het met letters.",
+            "two": "Met *two* tel je. Hier zeg je het hoeveelste het is.",
+            "2st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "2nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "2rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "2th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "twoth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twond": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "secend": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "secund": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "5",
+          "zin": "My dad's birthday is on the ___ of May.",
+          "antwoord": "fifth",
+          "vertaling": "Mijn vader is jarig op vijf mei.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *five* wordt *fifth*.",
+          "fout": {
+            "5": "Schrijf het met letters.",
+            "five": "Met *five* tel je. Hier zeg je het hoeveelste het is.",
+            "5st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "5nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "5rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "5th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "fiveth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "fivth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "fith": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "fifht": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "9",
+          "zin": "My brother's birthday is on the ___ of May, so we have one big party.",
+          "antwoord": "ninth",
+          "vertaling": "Mijn broer is jarig op negen mei, dus we geven één groot feest.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *nine* wordt *ninth*.",
+          "fout": {
+            "9": "Schrijf het met letters.",
+            "nine": "Met *nine* tel je. Hier zeg je het hoeveelste het is.",
+            "9st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "9nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "9rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "9th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "nineth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "ninht": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "12",
+          "zin": "Grandma will be ninety on the ___ of October.",
+          "antwoord": "twelfth",
+          "vertaling": "Oma wordt negentig op twaalf oktober.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *twelve* wordt *twelfth*.",
+          "fout": {
+            "12": "Schrijf het met letters.",
+            "twelve": "Met *twelve* tel je. Hier zeg je het hoeveelste het is.",
+            "12st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "12nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "12rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "12th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "twelveth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twelfht": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twelth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twelvth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "20",
+          "zin": "My birthday is on the ___ of December.",
+          "antwoord": "twentieth",
+          "vertaling": "Ik ben jarig op twintig december.",
+          "waarom": "Er komt *th* achter, maar de spelling verandert ook: *twenty* wordt *twentieth*.",
+          "fout": {
+            "20": "Schrijf het met letters.",
+            "twenty": "Met *twenty* tel je. Hier zeg je het hoeveelste het is.",
+            "20st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "20nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "20rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "20th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "twentyth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twentith": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "twenteeth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
+          }
+        },
+        {
+          "woord": "4",
+          "zin": "And the cat? We don't know, so we always have a party on the ___ of July!",
+          "antwoord": "fourth",
+          "vertaling": "En de kat? Dat weten we niet, dus we geven altijd een feest op vier juli!",
+          "waarom": "Achter *four* komt *th*: *fourth*.",
+          "fout": {
+            "4": "Schrijf het met letters.",
+            "four": "Met *four* tel je. Hier zeg je het hoeveelste het is.",
+            "4st": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "4nd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "4rd": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "4th": "Zo schrijf je het kort. Schrijf het nu met letters.",
+            "forth": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft.",
+            "fourd": "Bijna goed. Kijk in de uitleg hoe je dit woord schrijft."
           }
         }
       ]

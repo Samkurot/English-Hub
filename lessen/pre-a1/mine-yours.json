@@ -2,7 +2,7 @@
   "id": "mine-yours",
   "niveau": "pre-a1",
   "titel": "Possessive pronouns",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen: het is van mij, of het is van jou.",
   "uitleg": [
     {
@@ -46,7 +46,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Komt er nog een ding achter de lege plek? Kies dan het goede woord.",
       "vragen": [
         {
@@ -100,10 +100,51 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["These gloves are hers.", "These gloves are her."],
+          "antwoord": "These gloves are hers.",
+          "vertaling": "Deze handschoenen zijn van haar.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *hers*: van haar.",
+          "fout": {
+            "These gloves are her.": "Na *her* komt altijd een ding of een persoon. Staat dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Is this yours bike?", "Is this your bike?"],
+          "antwoord": "Is this your bike?",
+          "vertaling": "Is dit jouw fiets?",
+          "waarom": "Er komt een ding achter. Dan gebruik je *your*.",
+          "fout": {
+            "Is this yours bike?": "*yours* staat altijd alleen. Hier staat er een ding achter."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The red car is theirs.", "The red car is their.", "The red car is they."],
+          "antwoord": "The red car is theirs.",
+          "vertaling": "De rode auto is van hen.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *theirs*: van hen.",
+          "fout": {
+            "The red car is their.": "Na *their* komt altijd een ding of een persoon. Staat dat hier?",
+            "The red car is they.": "*they* betekent: zij. Hier zoek je: van hen."
+          }
+        },
+        {
           "zin": "I like ___ new shoes.",
           "opties": ["my", "mine"],
           "antwoord": "my",
           "vertaling": "Ik vind mijn nieuwe schoenen mooi.",
+          "waarom": "Er komt een ding achter. Dan gebruik je *my*.",
+          "fout": {
+            "mine": "*mine* staat altijd alleen. Kijk wat er na de lege plek komt."
+          }
+        },
+        {
+          "zin": "This is not ___ coat.",
+          "opties": ["my", "mine"],
+          "antwoord": "my",
+          "vertaling": "Dit is niet mijn jas.",
           "waarom": "Er komt een ding achter. Dan gebruik je *my*.",
           "fout": {
             "mine": "*mine* staat altijd alleen. Kijk wat er na de lege plek komt."
@@ -117,16 +158,6 @@
           "waarom": "Er komt geen ding achter. Dan gebruik je *yours*: van jou of van jullie.",
           "fout": {
             "your": "Na *your* komt altijd een ding of een persoon. Staat dat hier?"
-          }
-        },
-        {
-          "zin": "These seats are ___.",
-          "opties": ["our", "ours"],
-          "antwoord": "ours",
-          "vertaling": "Deze plaatsen zijn van ons.",
-          "waarom": "Er komt geen ding achter. Dan gebruik je *ours*: van ons.",
-          "fout": {
-            "our": "Na *our* komt altijd een ding of een persoon. Staat dat hier?"
           }
         },
         {
@@ -150,6 +181,46 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The green pen is ___.",
+          "foutWoord": "my",
+          "antwoord": "mine",
+          "vertaling": "De groene pen is van mij.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *mine*: van mij.",
+          "tip": "Van wie is het? Kijk of er nog een ding achter dat woord staat. Past het woord daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Where is ___ bag?",
+          "foutWoord": "yours",
+          "antwoord": "your",
+          "vertaling": "Waar is jouw tas?",
+          "waarom": "Er komt een ding achter. Dan gebruik je *your*.",
+          "tip": "Van wie is het? Kijk of er nog een ding achter dat woord staat. Past het woord daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "That ball is ___.",
+          "foutWoord": "our",
+          "antwoord": "ours",
+          "vertaling": "Die bal is van ons.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *ours*: van ons.",
+          "tip": "Van wie is het? Kijk of er nog een ding achter dat woord staat. Past het woord daarbij?"
+        },
+        {
+          "zin": "These seats are ___.",
+          "opties": ["our", "ours"],
+          "antwoord": "ours",
+          "vertaling": "Deze plaatsen zijn van ons.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *ours*: van ons.",
+          "fout": {
+            "our": "Na *our* komt altijd een ding of een persoon. Staat dat hier?"
+          }
+        },
+        {
           "zin": "Whose phone is this? It is ___.",
           "opties": ["my", "mine"],
           "antwoord": "mine",
@@ -167,6 +238,16 @@
           "waarom": "Er komt geen ding achter. Dan gebruik je *yours*: van jou of van jullie.",
           "fout": {
             "your": "Na *your* komt altijd een ding of een persoon. Staat dat hier?"
+          }
+        },
+        {
+          "zin": "The big dog is ___.",
+          "opties": ["our", "ours"],
+          "antwoord": "ours",
+          "vertaling": "De grote hond is van ons.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *ours*: van ons.",
+          "fout": {
+            "our": "Na *our* komt altijd een ding of een persoon. Staat dat hier?"
           }
         }
       ]
@@ -203,16 +284,52 @@
           "waarom": "Eerst wie of wat: *these shoes*. Dan *are*. Dan de rest: *his*."
         },
         {
+          "vertaling": "Het laatste koekje is van jou.",
+          "woorden": ["yours", "the", "is", "last", "cookie"],
+          "antwoord": "The last cookie is yours.",
+          "waarom": "Eerst wie of wat: *the last cookie*. Dan *is*. Dan de rest: *yours*."
+        },
+        {
           "vertaling": "De grote kamer is van hen.",
           "woorden": ["big", "is", "theirs", "the", "room"],
           "antwoord": "The big room is theirs.",
           "waarom": "Eerst wie of wat: *the big room*. Dan *is*. Dan de rest: *theirs*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De witte fiets is van haar.",
+          "woorden": ["white", "her", "bike", "the", "hers", "is"],
+          "over": "her",
+          "antwoord": "The white bike is hers.",
+          "waarom": "Eerst wie of wat: *the white bike*. Dan *is*. Dan de rest: *hers*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Dit is ons lokaal.",
+          "woorden": ["is", "classroom", "ours", "our", "this"],
+          "over": "ours",
+          "antwoord": "This is our classroom.",
+          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *our classroom*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Die boeken zijn van mij.",
+          "woorden": ["books", "my", "mine", "those", "are"],
+          "over": "my",
+          "antwoord": "Those books are mine.",
+          "waarom": "Eerst wie of wat: *those books*. Dan *are*. Dan de rest: *mine*."
+        },
+        {
           "vertaling": "Deze taart is van ons.",
           "woorden": ["is", "cake", "ours", "this"],
           "antwoord": "This cake is ours.",
           "waarom": "Eerst wie of wat: *this cake*. Dan *is*. Dan de rest: *ours*."
+        },
+        {
+          "vertaling": "Deze sleutels zijn van hen.",
+          "woorden": ["theirs", "these", "are", "keys"],
+          "antwoord": "These keys are theirs.",
+          "waarom": "Eerst wie of wat: *these keys*. Dan *are*. Dan de rest: *theirs*."
         },
         {
           "vertaling": "De groene jas is van haar.",
@@ -233,6 +350,36 @@
           "waarom": "Eerst wie of wat: *those gloves*. Dan *are*. Dan *not*. Dan de rest: *mine*."
         },
         {
+          "opdracht": "Zeg het anders. Zet een woord zoals *mine* of *hers* achteraan.",
+          "van": "This is my bag.",
+          "vertaling": "Deze tas is van mij.",
+          "woorden": ["mine", "this", "bag", "is"],
+          "antwoord": "This bag is mine.",
+          "waarom": "Het ding staat nu voor *is* of *are*. Daarachter komt een woord dat alleen staat, zoals *mine*."
+        },
+        {
+          "opdracht": "Zeg het anders. Zet een woord zoals *mine* of *hers* achteraan.",
+          "van": "That is our house.",
+          "vertaling": "Dat huis is van ons.",
+          "woorden": ["ours", "house", "is", "that"],
+          "antwoord": "That house is ours.",
+          "waarom": "Het ding staat nu voor *is* of *are*. Daarachter komt een woord dat alleen staat, zoals *mine*."
+        },
+        {
+          "opdracht": "Zeg het anders. Zet een woord zoals *mine* of *hers* achteraan.",
+          "van": "These are her shoes.",
+          "vertaling": "Deze schoenen zijn van haar.",
+          "woorden": ["shoes", "hers", "are", "these"],
+          "antwoord": "These shoes are hers.",
+          "waarom": "Het ding staat nu voor *is* of *are*. Daarachter komt een woord dat alleen staat, zoals *mine*."
+        },
+        {
+          "vertaling": "De oude telefoon is van haar.",
+          "woorden": ["old", "hers", "the", "phone", "is"],
+          "antwoord": "The old phone is hers.",
+          "waarom": "Eerst wie of wat: *the old phone*. Dan *is*. Dan de rest: *hers*."
+        },
+        {
           "vertaling": "De zwarte kat is van jou.",
           "woorden": ["yours", "is", "the", "black", "cat"],
           "antwoord": "The black cat is yours.",
@@ -243,6 +390,12 @@
           "woorden": ["ours", "first", "prize", "the", "is"],
           "antwoord": "The first prize is ours.",
           "waarom": "Eerst wie of wat: *the first prize*. Dan *is*. Dan de rest: *ours*."
+        },
+        {
+          "vertaling": "Deze plek is niet van mij.",
+          "woorden": ["seat", "mine", "this", "is", "not"],
+          "antwoord": "This seat is not mine.",
+          "waarom": "Eerst wie of wat: *this seat*. Dan *is*. Dan *not*. Dan de rest: *mine*."
         }
       ]
     },
@@ -310,9 +463,87 @@
           }
         },
         {
+          "zin": "Is this Omar's coat? Yes, it is ___.",
+          "antwoord": "his",
+          "vertaling": "Is dit de jas van Omar? Ja, hij is van hem.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *his*: van hem.",
+          "fout": {
+            "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
+            "yours": "*yours* betekent: van jou of van jullie. Lees de eerste zin nog een keer.",
+            "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
+            "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
           "zin": "This is your cup. It is ___.",
           "antwoord": "yours",
           "vertaling": "Dit is jouw kopje. Het is van jou.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *yours*: van jou of van jullie.",
+          "fout": {
+            "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
+            "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
+            "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
+            "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "my",
+          "zin": "That is my dog. It is ___.",
+          "antwoord": "mine",
+          "vertaling": "Dat is mijn hond. Hij is van mij.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *mine*: van mij.",
+          "fout": {
+            "yours": "*yours* betekent: van jou of van jullie. Lees de eerste zin nog een keer.",
+            "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
+            "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
+            "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "her",
+          "zin": "This is her desk. It is ___.",
+          "antwoord": "hers",
+          "vertaling": "Dit is haar bureau. Het is van haar.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *hers*: van haar.",
+          "fout": {
+            "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
+            "yours": "*yours* betekent: van jou of van jullie. Lees de eerste zin nog een keer.",
+            "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
+            "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
+            "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "your",
+          "zin": "These are your socks. They are ___.",
+          "antwoord": "yours",
+          "vertaling": "Dit zijn jouw sokken. Zij zijn van jou.",
           "waarom": "Er komt geen ding achter. Dan gebruik je *yours*: van jou of van jullie.",
           "fout": {
             "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
@@ -338,6 +569,24 @@
             "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
             "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
             "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
+          "zin": "This is our tent. It is ___.",
+          "antwoord": "ours",
+          "vertaling": "Dit is onze tent. Hij is van ons.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *ours*: van ons.",
+          "fout": {
+            "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
+            "yours": "*yours* betekent: van jou of van jullie. Lees de eerste zin nog een keer.",
+            "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
+            "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
             "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
             "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
             "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
@@ -400,6 +649,48 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het anders. Zet een woord zoals *mine* of *hers* achteraan. Typ de hele zin.",
+          "van": "This is my pencil.",
+          "vertaling": "Dit potlood is van mij.",
+          "antwoord": "This pencil is mine.",
+          "waarom": "Het ding staat nu voor *is* of *are*. Daarachter komt een woord dat alleen staat, zoals *mine*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het anders. Zet een woord zoals *mine* of *hers* achteraan. Typ de hele zin.",
+          "van": "That is your chair.",
+          "vertaling": "Die stoel is van jou.",
+          "antwoord": "That chair is yours.",
+          "waarom": "Het ding staat nu voor *is* of *are*. Daarachter komt een woord dat alleen staat, zoals *mine*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het anders. Zet een woord zoals *mine* of *hers* achteraan. Typ de hele zin.",
+          "van": "These are their books.",
+          "vertaling": "Deze boeken zijn van hen.",
+          "antwoord": "These books are theirs.",
+          "waarom": "Het ding staat nu voor *is* of *are*. Daarachter komt een woord dat alleen staat, zoals *mine*."
+        },
+        {
+          "zin": "Those are their bikes. They are ___.",
+          "antwoord": "theirs",
+          "vertaling": "Dat zijn hun fietsen. Zij zijn van hen.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *theirs*: van hen.",
+          "fout": {
+            "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
+            "yours": "*yours* betekent: van jou of van jullie. Lees de eerste zin nog een keer.",
+            "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
+            "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
           "zin": "Emma, is this your pen? No, it is not ___.",
           "antwoord": "mine",
           "vertaling": "Emma, is dit jouw pen? Nee, hij is niet van mij.",
@@ -427,6 +718,24 @@
             "yours": "*yours* betekent: van jou of van jullie. Lees de eerste zin nog een keer.",
             "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
             "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
+            "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "her": "Na *her* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "our": "Na *our* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
+            "their": "Na *their* komt altijd een ding of een persoon. Hier komt er niets meer achter."
+          }
+        },
+        {
+          "zin": "This is your ticket. It is ___.",
+          "antwoord": "yours",
+          "vertaling": "Dit is jouw kaartje. Het is van jou.",
+          "waarom": "Er komt geen ding achter. Dan gebruik je *yours*: van jou of van jullie.",
+          "fout": {
+            "mine": "*mine* betekent: van mij. Lees de eerste zin nog een keer.",
+            "his": "*his* betekent: van hem. Lees de eerste zin nog een keer.",
+            "hers": "*hers* betekent: van haar. Lees de eerste zin nog een keer.",
+            "ours": "*ours* betekent: van ons. Lees de eerste zin nog een keer.",
             "theirs": "*theirs* betekent: van hen. Lees de eerste zin nog een keer.",
             "my": "Na *my* komt altijd een ding of een persoon. Hier komt er niets meer achter.",
             "your": "Na *your* komt altijd een ding of een persoon. Hier komt er niets meer achter.",

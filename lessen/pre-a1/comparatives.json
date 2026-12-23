@@ -2,7 +2,7 @@
   "id": "comparatives",
   "niveau": "pre-a1",
   "titel": "Comparatives",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je twee dingen of personen vergelijken.",
   "uitleg": [
     {
@@ -55,7 +55,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Vergelijk je er twee? Kies de goede vorm.",
       "vragen": [
         {
@@ -79,23 +79,23 @@
           }
         },
         {
-          "zin": "Lisa is taller ___ Emma.",
-          "opties": ["then", "than"],
-          "antwoord": "than",
-          "vertaling": "Lisa is langer dan Emma.",
-          "waarom": "Je vergelijkt er twee. Dan gebruik je *than*.",
-          "fout": {
-            "then": "*then* betekent: daarna. Past dat hier?"
-          }
-        },
-        {
           "zin": "The book is ___ than the film.",
-          "opties": ["more interesting", "interesting"],
+          "opties": ["interesting", "more interesting"],
           "antwoord": "more interesting",
           "vertaling": "Het boek is interessanter dan de film.",
           "waarom": "Er staat *than*: je vergelijkt er twee. *interesting* is een lang woord. Dan zet je *more* ervoor.",
           "fout": {
             "interesting": "Er staat *than* in de zin. Je vergelijkt er twee. Dan verandert het woord."
+          }
+        },
+        {
+          "zin": "Lisa is taller ___ Emma.",
+          "opties": ["than", "then"],
+          "antwoord": "than",
+          "vertaling": "Lisa is langer dan Emma.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *than*.",
+          "fout": {
+            "then": "*then* betekent: daarna. Past dat hier?"
           }
         },
         {
@@ -109,8 +109,40 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My sister is older than me.", "My sister is old than me.", "My sister is more older than me."],
+          "antwoord": "My sister is older than me.",
+          "vertaling": "Mijn zus is ouder dan ik.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Achter *old* komt *er*: *older*.",
+          "fout": {
+            "My sister is old than me.": "Er staat *than* in de zin. Je vergelijkt er twee. Dan verandert het woord.",
+            "My sister is more older than me.": "Kies één manier: *er* erachter, of *more* ervoor. Niet allebei."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This film is more exciting than that film.", "This film is exciting than that film."],
+          "antwoord": "This film is more exciting than that film.",
+          "vertaling": "Deze film is spannender dan die film.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. *exciting* is een lang woord. Dan zet je *more* ervoor.",
+          "fout": {
+            "This film is exciting than that film.": "Er staat *than* in de zin. Je vergelijkt er twee. Dan verandert het woord."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The red bag is cheap than the blue bag.", "The red bag is cheaper than the blue bag.", "The red bag is more cheaper than the blue bag."],
+          "antwoord": "The red bag is cheaper than the blue bag.",
+          "vertaling": "De rode tas is goedkoper dan de blauwe tas.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Achter *cheap* komt *er*: *cheaper*.",
+          "fout": {
+            "The red bag is cheap than the blue bag.": "Er staat *than* in de zin. Je vergelijkt er twee. Dan verandert het woord.",
+            "The red bag is more cheaper than the blue bag.": "Kies één manier: *er* erachter, of *more* ervoor. Niet allebei."
+          }
+        },
+        {
           "zin": "This street is very ___.",
-          "opties": ["long", "longer"],
+          "opties": ["longer", "long"],
           "antwoord": "long",
           "vertaling": "Deze straat is heel lang.",
           "waarom": "Je vergelijkt hier niet. Dan verandert het woord niet: *long*.",
@@ -119,8 +151,18 @@
           }
         },
         {
+          "zin": "A lion is ___ than a dog.",
+          "opties": ["stronger", "strong"],
+          "antwoord": "stronger",
+          "vertaling": "Een leeuw is sterker dan een hond.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Achter *strong* komt *er*: *stronger*.",
+          "fout": {
+            "strong": "Er staat *than* in de zin. Je vergelijkt er twee. Dan verandert het woord."
+          }
+        },
+        {
           "zin": "Your idea is ___ than my idea.",
-          "opties": ["good", "better"],
+          "opties": ["better", "good"],
           "antwoord": "better",
           "vertaling": "Jouw idee is beter dan mijn idee.",
           "waarom": "Er staat *than*: je vergelijkt er twee. *good* is onregelmatig. Het wordt *better*.",
@@ -149,8 +191,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Today is ___ than Monday.",
+          "foutWoord": "warm",
+          "antwoord": "warmer",
+          "vertaling": "Vandaag is het warmer dan maandag.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Achter *warm* komt *er*: *warmer*.",
+          "tip": "Worden er twee dingen vergeleken? Kijk goed naar het woord dat zegt hoe het is, en naar het woord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This exercise is very ___.",
+          "foutWoord": "easier",
+          "antwoord": "easy",
+          "vertaling": "Deze oefening is erg makkelijk.",
+          "waarom": "Je vergelijkt hier niet. Dan verandert het woord niet: *easy*.",
+          "tip": "Worden er twee dingen vergeleken? Kijk goed naar het woord dat zegt hoe het is, en naar het woord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Rome is older ___ Amsterdam.",
+          "foutWoord": "then",
+          "antwoord": "than",
+          "vertaling": "Rome is ouder dan Amsterdam.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *than*.",
+          "tip": "Worden er twee dingen vergeleken? Kijk goed naar het woord dat zegt hoe het is, en naar het woord erachter."
+        },
+        {
           "zin": "My brother is two years older ___ me.",
-          "opties": ["then", "than"],
+          "opties": ["than", "then"],
           "antwoord": "than",
           "vertaling": "Mijn broer is twee jaar ouder dan ik.",
           "waarom": "Je vergelijkt er twee. Dan gebruik je *than*.",
@@ -160,12 +232,22 @@
         },
         {
           "zin": "The weather is ___ than yesterday.",
-          "opties": ["worse", "bad"],
+          "opties": ["bad", "worse"],
           "antwoord": "worse",
           "vertaling": "Het weer is slechter dan gisteren.",
           "waarom": "Er staat *than*: je vergelijkt er twee. *bad* is onregelmatig. Het wordt *worse*.",
           "fout": {
             "bad": "Er staat *than* in de zin. Je vergelijkt er twee. Dan verandert het woord."
+          }
+        },
+        {
+          "zin": "English is more difficult ___ Dutch.",
+          "opties": ["then", "than"],
+          "antwoord": "than",
+          "vertaling": "Engels is moeilijker dan Nederlands.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *than*.",
+          "fout": {
+            "then": "*then* betekent: daarna. Past dat hier?"
           }
         },
         {
@@ -212,16 +294,64 @@
           "waarom": "Eerst *I*. Dan *am*. Dan *faster*. Dan *than my brother*."
         },
         {
+          "vertaling": "Mijn kamer is schoner dan jouw kamer.",
+          "woorden": ["cleaner", "room", "than", "my", "is", "room", "your"],
+          "antwoord": "My room is cleaner than your room.",
+          "waarom": "Eerst *my room*. Dan *is*. Dan *cleaner*. Dan *than your room*.",
+          "fout": {
+            "Your room is cleaner than my room.": "Kijk goed naar de Nederlandse zin. Welke kamer is schoner?"
+          }
+        },
+        {
           "vertaling": "Wij zijn beter dan zij.",
           "woorden": ["than", "better", "are", "them", "we"],
           "antwoord": "We are better than them.",
           "waarom": "Eerst *we*. Dan *are*. Dan *better*. Dan *than them*."
         },
         {
+          "opdracht": "Vergelijk. Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Mijn fiets is sneller dan jouw fiets.",
+          "woorden": ["is", "my", "your", "bike", "faster", "bike", "than", "then"],
+          "over": "then",
+          "antwoord": "My bike is faster than your bike.",
+          "waarom": "Eerst *my bike*. Dan *is*. Dan *faster*. Dan *than your bike*.",
+          "fout": {
+            "Your bike is faster than my bike.": "Kijk goed naar de Nederlandse zin. Welke fiets is sneller?"
+          }
+        },
+        {
+          "opdracht": "Vergelijk. Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Vliegtuigen zijn duurder dan treinen.",
+          "woorden": ["most", "more", "expensive", "planes", "than", "trains", "are"],
+          "over": "most",
+          "antwoord": "Planes are more expensive than trains.",
+          "waarom": "Eerst *planes*. Dan *are*. Dan *more expensive*. Dan *than trains*.",
+          "fout": {
+            "Trains are more expensive than planes.": "Kijk goed naar de Nederlandse zin. Wat is duurder?"
+          }
+        },
+        {
+          "opdracht": "Vergelijk. Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik ben jonger dan jij.",
+          "woorden": ["you", "young", "am", "I", "younger", "than"],
+          "over": "young",
+          "antwoord": "I am younger than you.",
+          "waarom": "Eerst *I*. Dan *am*. Dan *younger*. Dan *than you*."
+        },
+        {
           "vertaling": "Bussen zijn goedkoper dan een taxi.",
           "woorden": ["a", "taxi", "buses", "than", "are", "cheaper"],
           "antwoord": "Buses are cheaper than a taxi.",
           "waarom": "Eerst *buses*. Dan *are*. Dan *cheaper*. Dan *than a taxi*."
+        },
+        {
+          "vertaling": "Deze weg is korter dan die weg.",
+          "woorden": ["that", "this", "than", "is", "road", "shorter", "road"],
+          "antwoord": "This road is shorter than that road.",
+          "waarom": "Eerst *this road*. Dan *is*. Dan *shorter*. Dan *than that road*.",
+          "fout": {
+            "That road is shorter than this road.": "Kijk goed naar de Nederlandse zin. Welke weg is korter?"
+          }
         },
         {
           "vertaling": "Deze schoenen zijn duurder dan die jas.",
@@ -242,6 +372,48 @@
           "waarom": "Eerst *you*. Dan *are*. Dan *nicer*. Dan *than your sister*."
         },
         {
+          "opdracht": "Vergelijk ze met elkaar.",
+          "van": "Tom is fourteen. Adam is twelve.",
+          "vertaling": "Tom is ouder dan Adam.",
+          "woorden": ["Adam", "Tom", "older", "than", "is"],
+          "antwoord": "Tom is older than Adam.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *er* of *more*. Daarna komt *than*.",
+          "fout": {
+            "Adam is older than Tom.": "Kijk goed naar de leeftijd. Wie is ouder?"
+          }
+        },
+        {
+          "opdracht": "Vergelijk ze met elkaar.",
+          "van": "The train takes one hour. The bus takes two hours.",
+          "vertaling": "De trein is sneller dan de bus.",
+          "woorden": ["bus", "the", "than", "the", "train", "is", "faster"],
+          "antwoord": "The train is faster than the bus.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *er* of *more*. Daarna komt *than*.",
+          "fout": {
+            "The bus is faster than the train.": "Kijk goed naar de tijd. Wat is sneller?"
+          }
+        },
+        {
+          "opdracht": "Vergelijk ze met elkaar.",
+          "van": "The book is five euros. The game is ten euros.",
+          "vertaling": "Het boek is goedkoper dan het spel.",
+          "woorden": ["game", "is", "the", "than", "book", "the", "cheaper"],
+          "antwoord": "The book is cheaper than the game.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *er* of *more*. Daarna komt *than*.",
+          "fout": {
+            "The game is cheaper than the book.": "Kijk goed naar de prijs. Wat is goedkoper?"
+          }
+        },
+        {
+          "vertaling": "De winter is kouder dan de herfst.",
+          "woorden": ["colder", "is", "autumn", "than", "winter"],
+          "antwoord": "Winter is colder than autumn.",
+          "waarom": "Eerst *winter*. Dan *is*. Dan *colder*. Dan *than autumn*.",
+          "fout": {
+            "Autumn is colder than winter.": "Kijk goed naar de Nederlandse zin. Wat is kouder?"
+          }
+        },
+        {
           "vertaling": "Zij zijn beroemder dan wij.",
           "woorden": ["famous", "more", "us", "they", "than", "are"],
           "antwoord": "They are more famous than us.",
@@ -252,6 +424,12 @@
           "woorden": ["my", "am", "I", "taller", "than", "mother"],
           "antwoord": "I am taller than my mother.",
           "waarom": "Eerst *I*. Dan *am*. Dan *taller*. Dan *than my mother*."
+        },
+        {
+          "vertaling": "Hij is aardiger dan zijn zus.",
+          "woorden": ["is", "his", "nicer", "than", "sister", "he"],
+          "antwoord": "He is nicer than his sister.",
+          "waarom": "Eerst *he*. Dan *is*. Dan *nicer*. Dan *than his sister*."
         }
       ]
     },
@@ -309,6 +487,21 @@
           }
         },
         {
+          "woord": "large",
+          "zin": "The new school is ___ than the old school.",
+          "antwoord": "larger",
+          "vertaling": "De nieuwe school is groter dan de oude school.",
+          "waarom": "*large* eindigt al op e. Dan komt er alleen een *r* achter: *larger*.",
+          "fout": {
+            "large": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "largest": "*largest* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "more large": "Dit is een kort woord. Dan gebruik je geen *more*. Er komt iets achter het woord.",
+            "more larger": "Bijna goed. Hier komt geen *more* voor.",
+            "largeer": "Bijna goed. Er staat één e te veel.",
+            "larger than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
           "woord": "nice",
           "zin": "This cake is ___ than that cake.",
           "antwoord": "nicer",
@@ -324,6 +517,54 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "hot",
+          "zin": "Summer is ___ than spring.",
+          "antwoord": "hotter",
+          "vertaling": "De zomer is heter dan de lente.",
+          "waarom": "Bij *hot* schrijf je de laatste letter twee keer: *hotter*.",
+          "fout": {
+            "hot": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "hottest": "*hottest* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "more hot": "Dit is een kort woord. Dan gebruik je geen *more*. Er komt iets achter het woord.",
+            "more hotter": "Bijna goed. Hier komt geen *more* voor.",
+            "hoter": "Bijna goed. Schrijf de laatste letter van het woord twee keer.",
+            "hotter than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "comfortable",
+          "zin": "This chair is ___ than that chair.",
+          "antwoord": "more comfortable",
+          "vertaling": "Deze stoel zit lekkerder dan die stoel.",
+          "waarom": "*comfortable* is een lang woord. Dan zet je *more* ervoor.",
+          "fout": {
+            "comfortable": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "most comfortable": "*most comfortable* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "comfortableer": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
+            "comfortabler": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
+            "more comfortabler": "Bijna goed. Er staat al een woord voor. Dan komt er niets achter.",
+            "more comfortable than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "funny",
+          "zin": "Your story is ___ than my story.",
+          "antwoord": "funnier",
+          "vertaling": "Jouw verhaal is grappiger dan mijn verhaal.",
+          "waarom": "Bij *funny* wordt de y een i: *funnier*.",
+          "fout": {
+            "funny": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "funniest": "*funniest* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "more funny": "Dit is een kort woord. Dan gebruik je geen *more*. Er komt iets achter het woord.",
+            "more funnier": "Bijna goed. Hier komt geen *more* voor.",
+            "funnyer": "Bijna goed. De y verandert.",
+            "funnier than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
           "woord": "hot",
           "zin": "It is ___ in Spain than in England.",
           "antwoord": "hotter",
@@ -336,6 +577,21 @@
             "more hotter": "Bijna goed. Hier komt geen *more* voor.",
             "hoter": "Bijna goed. Schrijf de laatste letter van het woord twee keer.",
             "hotter than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "woord": "heavy",
+          "zin": "Your suitcase is ___ than my suitcase.",
+          "antwoord": "heavier",
+          "vertaling": "Jouw koffer is zwaarder dan mijn koffer.",
+          "waarom": "Bij *heavy* wordt de y een i: *heavier*.",
+          "fout": {
+            "heavy": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "heaviest": "*heaviest* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "more heavy": "Dit is een kort woord. Dan gebruik je geen *more*. Er komt iets achter het woord.",
+            "more heavier": "Bijna goed. Hier komt geen *more* voor.",
+            "heavyer": "Bijna goed. De y verandert.",
+            "heavier than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
           }
         },
         {
@@ -385,6 +641,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Vergelijk ze. Begin met *Lisa*. Gebruik *old*. Typ de hele zin.",
+          "van": "Lisa is fifteen. Noor is thirteen.",
+          "vertaling": "Lisa is ouder dan Noor.",
+          "antwoord": "Lisa is older than Noor.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *er* of *more*. Daarna komt *than*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vergelijk ze. Begin met *the sea*. Gebruik *cold*. Typ de hele zin.",
+          "van": "The pool is 25 degrees. The sea is 15 degrees.",
+          "vertaling": "De zee is kouder dan het zwembad.",
+          "antwoord": "The sea is colder than the pool.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *er* of *more*. Daarna komt *than*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vergelijk ze. Begin met *the jacket*. Gebruik *expensive*. Typ de hele zin.",
+          "van": "The shirt is ten euros. The jacket is eighty euros.",
+          "vertaling": "De jas is duurder dan het shirt.",
+          "antwoord": "The jacket is more expensive than the shirt.",
+          "waarom": "Je vergelijkt er twee. Dan gebruik je *er* of *more*. Daarna komt *than*."
+        },
+        {
+          "woord": "popular",
+          "zin": "Football is ___ than tennis.",
+          "antwoord": "more popular",
+          "vertaling": "Voetbal is populairder dan tennis.",
+          "waarom": "*popular* is een lang woord. Dan zet je *more* ervoor.",
+          "fout": {
+            "popular": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "most popular": "*most popular* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "popularer": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
+            "more popularer": "Bijna goed. Er staat al een woord voor. Dan komt er niets achter.",
+            "more popular than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
           "woord": "short",
           "zin": "Your hair is ___ than my hair.",
           "antwoord": "shorter",
@@ -410,6 +704,22 @@
             "beautifuler": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
             "more beautifuler": "Bijna goed. Er staat al een woord voor. Dan komt er niets achter.",
             "more beautiful than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "woord": "bad",
+          "zin": "My new phone is ___ than my old phone.",
+          "antwoord": "worse",
+          "vertaling": "Mijn nieuwe telefoon is slechter dan mijn oude telefoon.",
+          "waarom": "*bad* is onregelmatig. Het wordt *worse*.",
+          "fout": {
+            "bad": "Er staat *than* in de zin. Je vergelijkt. Dan verandert het woord.",
+            "worst": "*worst* gebruik je voor het meest van allemaal. Hier vergelijk je er twee.",
+            "bader": "*bad* is een onregelmatig woord. Kijk in de uitleg hoe het verandert.",
+            "badder": "*bad* is een onregelmatig woord. Kijk in de uitleg hoe het verandert.",
+            "more bad": "*bad* is een onregelmatig woord. Kijk in de uitleg hoe het verandert.",
+            "more worse": "Bijna goed. Hier komt geen *more* voor.",
+            "worse than": "Bijna goed. *than* staat al in de zin. Typ alleen wat er mist."
           }
         }
       ]

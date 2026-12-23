@@ -2,7 +2,7 @@
   "id": "shall",
   "niveau": "a2",
   "titel": "Modal verbs: shall",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen wat je samen wilt doen, en hulp aanbieden.",
   "uitleg": [
     {
@@ -52,7 +52,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees de Nederlandse zin. Welk woord mist er in het Engels?",
       "vertalingVooraf": true,
       "vragen": [
@@ -69,7 +69,7 @@
         },
         {
           "zin": "___ order a pizza.",
-          "opties": ["shall", "what", "let's"],
+          "opties": ["shall", "let's", "what"],
           "antwoord": "let's",
           "vertaling": "Laten we een pizza bestellen.",
           "waarom": "*Let's* betekent: laten we. Daarna komt het hele werkwoord.",
@@ -90,14 +90,58 @@
           }
         },
         {
+          "zin": "___ we listen to some music?",
+          "opties": ["do", "are", "shall"],
+          "antwoord": "shall",
+          "vertaling": "Zullen we wat muziek luisteren?",
+          "waarom": "Wil je iets samen doen? Dan vraag je *Shall we …?*",
+          "fout": {
+            "do": "Met *do* klopt de zin niet. Kijk nog eens naar de Nederlandse zin.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "Why ___ we ask your sister?",
-          "opties": ["aren't", "not", "don't"],
+          "opties": ["aren't", "don't", "not"],
           "antwoord": "don't",
           "vertaling": "Waarom vragen we jouw zus niet?",
           "waarom": "*Why don't we* is een voorstel. Daarna komt het hele werkwoord.",
           "fout": {
             "aren't": "Met *aren't* klopt de zin niet. Kijk nog eens naar de Nederlandse zin.",
             "not": "Met *not* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Am I help you?", "Do I help you?", "Shall I help you?"],
+          "antwoord": "Shall I help you?",
+          "vertaling": "Zal ik je helpen?",
+          "waarom": "Wil je iemand helpen? Dan vraag je *Shall I …?*",
+          "fout": {
+            "Am I help you?": "Met *am* klopt de zin niet. Kijk nog eens naar de Nederlandse zin.",
+            "Do I help you?": "Met *do* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Let's start.", "Let's starting.", "Let's to start."],
+          "antwoord": "Let's start.",
+          "vertaling": "Laten we beginnen.",
+          "waarom": "Na *shall* en *let's* komt altijd het hele werkwoord: *start*.",
+          "fout": {
+            "Let's starting.": "Kijk naar *shall* of *Let's*. Daarna komt altijd het hele werkwoord.",
+            "Let's to start.": "Kijk naar *shall* of *Let's*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["What about ask your brother?", "What about asking your brother?", "What about to ask your brother?"],
+          "antwoord": "What about asking your brother?",
+          "vertaling": "Wat dacht je ervan om je broer te vragen?",
+          "waarom": "Na *What about* komt het werkwoord met *ing*.",
+          "fout": {
+            "What about ask your brother?": "Kijk naar *What about*. Welke vorm komt daarna?",
+            "What about to ask your brother?": "Kijk naar *What about*. Welke vorm komt daarna?"
           }
         },
         {
@@ -112,8 +156,19 @@
           }
         },
         {
+          "zin": "Let's ___ outside.",
+          "opties": ["go", "going", "to go"],
+          "antwoord": "go",
+          "vertaling": "Laten we naar buiten gaan.",
+          "waarom": "Na *shall* en *let's* komt altijd het hele werkwoord: *go*.",
+          "fout": {
+            "going": "Kijk naar *shall* of *Let's*. Daarna komt altijd het hele werkwoord.",
+            "to go": "Kijk naar *shall* of *Let's*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
           "zin": "What about ___ a barbecue?",
-          "opties": ["have", "having", "has"],
+          "opties": ["have", "has", "having"],
           "antwoord": "having",
           "vertaling": "Wat dacht je van een barbecue?",
           "waarom": "Na *What about* komt het werkwoord met *ing*.",
@@ -124,7 +179,7 @@
         },
         {
           "zin": "Let's ___ the stairs.",
-          "opties": ["taking", "take", "to take"],
+          "opties": ["take", "taking", "to take"],
           "antwoord": "take",
           "vertaling": "Laten we de trap nemen.",
           "waarom": "Na *shall* en *let's* komt altijd het hele werkwoord: *take*.",
@@ -135,7 +190,7 @@
         },
         {
           "zin": "___ I clean the kitchen?",
-          "opties": ["shall", "am", "let's"],
+          "opties": ["am", "shall", "let's"],
           "antwoord": "shall",
           "vertaling": "Zal ik de keuken schoonmaken?",
           "waarom": "Wil je iemand helpen? Dan vraag je *Shall I …?*",
@@ -145,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Let's ___ a plan.",
+          "foutWoord": "making",
+          "antwoord": "make",
+          "vertaling": "Laten we een plan maken.",
+          "waarom": "Na *shall* en *let's* komt altijd het hele werkwoord: *make*.",
+          "tip": "Kijk hoe het voorstel begint. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ we dance?",
+          "foutWoord": "are",
+          "antwoord": "shall",
+          "vertaling": "Zullen we dansen?",
+          "waarom": "Wil je iets samen doen? Dan vraag je *Shall we …?*",
+          "tip": "Kijk hoe het voorstel begint. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "What about ___ outside?",
+          "foutWoord": "eat",
+          "antwoord": "eating",
+          "vertaling": "Wat dacht je van buiten eten?",
+          "waarom": "Na *What about* komt het werkwoord met *ing*.",
+          "tip": "Kijk hoe het voorstel begint. Welk woord past daar niet bij?"
+        },
+        {
+          "zin": "What about ___ cards?",
+          "opties": ["play", "plays", "playing"],
+          "antwoord": "playing",
+          "vertaling": "Wat dacht je van kaarten?",
+          "waarom": "Na *What about* komt het werkwoord met *ing*.",
+          "fout": {
+            "play": "Kijk naar *What about*. Welke vorm komt daarna?",
+            "plays": "Kijk naar *What about*. Welke vorm komt daarna?"
+          }
+        },
+        {
           "zin": "Let's ___ tell anyone.",
-          "opties": ["don't", "not", "no"],
+          "opties": ["not", "don't", "no"],
           "antwoord": "not",
           "vertaling": "Laten we het aan niemand vertellen.",
           "waarom": "Laten we iets niet doen: dan zeg je *Let's not*.",
@@ -157,13 +253,24 @@
         },
         {
           "zin": "What time shall we ___?",
-          "opties": ["meet", "meeting", "met"],
+          "opties": ["meeting", "meet", "met"],
           "antwoord": "meet",
           "vertaling": "Hoe laat zullen we afspreken?",
           "waarom": "Na *shall* en *let's* komt altijd het hele werkwoord: *meet*.",
           "fout": {
             "meeting": "Kijk naar *shall* of *Let's*. Daarna komt altijd het hele werkwoord.",
             "met": "Kijk naar *shall* of *Let's*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
+          "zin": "Why ___ we take the train?",
+          "opties": ["aren't", "don't", "not"],
+          "antwoord": "don't",
+          "vertaling": "Waarom gaan we niet met de trein?",
+          "waarom": "*Why don't we* is een voorstel. Daarna komt het hele werkwoord.",
+          "fout": {
+            "aren't": "Met *aren't* klopt de zin niet. Kijk nog eens naar de Nederlandse zin.",
+            "not": "Met *not* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
           }
         }
       ]
@@ -184,6 +291,12 @@
           "waarom": "Eerst *shall we*. Dan het hele werkwoord: *play*."
         },
         {
+          "vertaling": "Laten we bloemen kopen.",
+          "woorden": ["flowers", "let's", "some", "buy"],
+          "antwoord": "Let's buy some flowers.",
+          "waarom": "Eerst *Let's*. Dan het hele werkwoord: *buy*."
+        },
+        {
           "vertaling": "Laten we het aan de docent vragen.",
           "woorden": ["teacher", "ask", "let's", "the"],
           "antwoord": "Let's ask the teacher.",
@@ -196,10 +309,46 @@
           "waarom": "Eerst *shall I*. Dan het hele werkwoord: *make*."
         },
         {
+          "vertaling": "Zal ik de dokter bellen?",
+          "woorden": ["doctor", "shall", "I", "call", "the"],
+          "antwoord": "Shall I call the doctor?",
+          "waarom": "Eerst *shall I*. Dan het hele werkwoord: *call*."
+        },
+        {
+          "opdracht": "Maak een voorstel. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Zullen we naar school lopen?",
+          "woorden": ["we", "school", "shall", "to", "do", "walk"],
+          "over": "do",
+          "antwoord": "Shall we walk to school?",
+          "waarom": "Eerst *shall we*. Dan het hele werkwoord: *walk*."
+        },
+        {
+          "opdracht": "Maak een voorstel. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Laten we thee drinken.",
+          "woorden": ["some", "having", "let's", "tea", "have"],
+          "over": "having",
+          "antwoord": "Let's have some tea.",
+          "waarom": "Eerst *Let's*. Dan het hele werkwoord: *have*."
+        },
+        {
+          "opdracht": "Maak een voorstel. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Wat dacht je ervan om een boek voor haar te kopen?",
+          "woorden": ["her", "buying", "about", "a", "what", "buy", "book"],
+          "over": "buy",
+          "antwoord": "What about buying her a book?",
+          "waarom": "Eerst *What about*. Dan het werkwoord met *ing*: *buying*."
+        },
+        {
           "vertaling": "Wat dacht je van naar de dierentuin gaan?",
           "woorden": ["zoo", "the", "to", "going", "what", "about"],
           "antwoord": "What about going to the zoo?",
           "waarom": "Eerst *What about*. Dan het werkwoord met *ing*: *going*."
+        },
+        {
+          "vertaling": "Wat dacht je van afspreken op het station?",
+          "woorden": ["at", "station", "about", "the", "what", "meeting"],
+          "antwoord": "What about meeting at the station?",
+          "waarom": "Eerst *What about*. Dan het werkwoord met *ing*: *meeting*."
         },
         {
           "vertaling": "Waarom gaan we niet buiten spelen?",
@@ -208,10 +357,40 @@
           "waarom": "Eerst *Why don't we*. Dan het hele werkwoord: *play*."
         },
         {
+          "vertaling": "Hoe laat zullen we vertrekken?",
+          "woorden": ["shall", "what", "time", "leave", "we"],
+          "antwoord": "What time shall we leave?",
+          "waarom": "Eerst *what time shall we*. Dan het hele werkwoord: *leave*."
+        },
+        {
           "vertaling": "Laten we de baby niet wakker maken.",
           "woorden": ["the", "baby", "not", "wake", "let's"],
           "antwoord": "Let's not wake the baby.",
           "waarom": "Eerst *Let's not*. Dan het hele werkwoord: *wake*."
+        },
+        {
+          "opdracht": "Maak er een voorstel van met *Let's*.",
+          "van": "Shall we stay here?",
+          "vertaling": "Laten we hier blijven.",
+          "woorden": ["here", "let's", "stay"],
+          "antwoord": "Let's stay here.",
+          "waarom": "Na *Let's* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Maak er een voorstel van met *Let's*.",
+          "van": "Shall we tell her the truth?",
+          "vertaling": "Laten we haar de waarheid vertellen.",
+          "woorden": ["truth", "the", "tell", "her", "let's"],
+          "antwoord": "Let's tell her the truth.",
+          "waarom": "Na *Let's* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Maak er een voorstel van met *Shall we*.",
+          "van": "Let's sit outside.",
+          "vertaling": "Zullen we buiten zitten?",
+          "woorden": ["outside", "sit", "shall", "we"],
+          "antwoord": "Shall we sit outside?",
+          "waarom": "Na *Shall we* komt altijd het hele werkwoord."
         },
         {
           "vertaling": "Waar zullen we lunchen?",
@@ -220,10 +399,22 @@
           "waarom": "Eerst *where shall we*. Dan het hele werkwoord: *have*."
         },
         {
+          "vertaling": "Waarom vragen we het niet aan de buren?",
+          "woorden": ["we", "ask", "neighbours", "don't", "why", "the"],
+          "antwoord": "Why don't we ask the neighbours?",
+          "waarom": "Eerst *Why don't we*. Dan het hele werkwoord: *ask*."
+        },
+        {
           "vertaling": "Zullen we jouw neven uitnodigen?",
           "woorden": ["cousins", "your", "shall", "invite", "we"],
           "antwoord": "Shall we invite your cousins?",
           "waarom": "Eerst *shall we*. Dan het hele werkwoord: *invite*."
+        },
+        {
+          "vertaling": "Laten we niet te laat komen.",
+          "woorden": ["be", "let's", "not", "late"],
+          "antwoord": "Let's not be late.",
+          "waarom": "Eerst *Let's not*. Dan het hele werkwoord: *be*."
         }
       ]
     },
@@ -286,6 +477,23 @@
           }
         },
         {
+          "zin": "___ we go by bike?",
+          "antwoord": "shall",
+          "ookGoed": {
+            "should": "*should* kan ook. Dat hoor je vooral in Amerika. In deze les oefen je *shall*."
+          },
+          "vertaling": "Zullen we met de fiets gaan?",
+          "waarom": "Wil je iets samen doen? Dan vraag je *Shall we …?*",
+          "fout": {
+            "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
+            "about": "*about* hoort bij *What*, en daarna komt *ing*.",
+            "don't": "*don't* hoort bij *Why*, en dan *we*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "___ I turn on the light?",
           "antwoord": "shall",
           "ookGoed": {
@@ -303,6 +511,59 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "do",
+          "zin": "___ I make breakfast?",
+          "antwoord": "shall",
+          "ookGoed": {
+            "should": "*should* kan ook. Dat hoor je vooral in Amerika. In deze les oefen je *shall*."
+          },
+          "vertaling": "Zal ik ontbijt maken?",
+          "waarom": "Wil je iemand helpen? Dan vraag je *Shall I …?*",
+          "fout": {
+            "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
+            "about": "*about* hoort bij *What*, en daarna komt *ing*.",
+            "don't": "*don't* hoort bij *Why*, en dan *we*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "for",
+          "zin": "What ___ visiting Grandma?",
+          "antwoord": "about",
+          "vertaling": "Wat dacht je ervan om oma te bezoeken?",
+          "waarom": "*What about* betekent: wat dacht je van. Daarna komt het werkwoord met *ing*.",
+          "fout": {
+            "shall": "*shall* betekent hier: zullen of zal. Dat past niet in deze zin.",
+            "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
+            "don't": "*don't* hoort bij *Why*, en dan *we*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin.",
+            "for": "Dat is het foute woord. Wat moet het zijn?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "aren't",
+          "zin": "Why ___ we wait here?",
+          "antwoord": "don't",
+          "vertaling": "Waarom wachten we hier niet?",
+          "waarom": "*Why don't we* is een voorstel. Daarna komt het hele werkwoord.",
+          "fout": {
+            "shall": "*shall* betekent hier: zullen of zal. Dat past niet in deze zin.",
+            "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
+            "about": "*about* hoort bij *What*, en daarna komt *ing*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin.",
+            "aren't": "Dat is het foute woord. Wat moet het zijn?"
+          }
+        },
+        {
           "zin": "Why ___ we ask Adam?",
           "antwoord": "don't",
           "vertaling": "Waarom vragen we Adam niet?",
@@ -311,6 +572,23 @@
             "shall": "*shall* betekent hier: zullen of zal. Dat past niet in deze zin.",
             "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
             "about": "*about* hoort bij *What*, en daarna komt *ing*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "___ sit in the sun.",
+          "antwoord": "let's",
+          "ookGoed": {
+            "let us": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Laten we in de zon gaan zitten.",
+          "waarom": "*Let's* betekent: laten we. Daarna komt het hele werkwoord.",
+          "fout": {
+            "shall": "*shall* betekent hier: zullen of zal. Dat past niet in deze zin.",
+            "about": "*about* hoort bij *What*, en daarna komt *ing*.",
+            "don't": "*don't* hoort bij *Why*, en dan *we*.",
             "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
             "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
             "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
@@ -365,6 +643,46 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een voorstel van met *Let's*. Typ de hele zin.",
+          "van": "Shall we play cards?",
+          "vertaling": "Laten we kaarten.",
+          "antwoord": "Let's play cards.",
+          "ookGoed": ["Let us play cards."],
+          "waarom": "Na *Let's* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een voorstel van met *Let's*. Typ de hele zin.",
+          "van": "Shall we take a taxi?",
+          "vertaling": "Laten we een taxi nemen.",
+          "antwoord": "Let's take a taxi.",
+          "ookGoed": ["Let us take a taxi."],
+          "waarom": "Na *Let's* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een voorstel van met *Shall we*. Typ de hele zin.",
+          "van": "Let's eat now.",
+          "vertaling": "Zullen we nu eten?",
+          "antwoord": "Shall we eat now?",
+          "waarom": "Na *Shall we* komt altijd het hele werkwoord."
+        },
+        {
+          "zin": "What ___ doing a puzzle?",
+          "antwoord": "about",
+          "vertaling": "Wat dacht je van een puzzel maken?",
+          "waarom": "*What about* betekent: wat dacht je van. Daarna komt het werkwoord met *ing*.",
+          "fout": {
+            "shall": "*shall* betekent hier: zullen of zal. Dat past niet in deze zin.",
+            "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
+            "don't": "*don't* hoort bij *Why*, en dan *we*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "___ I help you with your homework?",
           "antwoord": "shall",
           "ookGoed": {
@@ -394,6 +712,20 @@
             "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
             "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
           }
+        },
+        {
+          "zin": "Why ___ we buy some chips?",
+          "antwoord": "don't",
+          "vertaling": "Waarom kopen we niet wat friet?",
+          "waarom": "*Why don't we* is een voorstel. Daarna komt het hele werkwoord.",
+          "fout": {
+            "shall": "*shall* betekent hier: zullen of zal. Dat past niet in deze zin.",
+            "let's": "*Let's* staat alleen vooraan, zonder *we* of *I* erachter.",
+            "about": "*about* hoort bij *What*, en daarna komt *ing*.",
+            "will": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "are": "Met *are* klopt de zin niet. Kijk nog eens naar de Nederlandse zin."
+          }
         }
       ]
     },
@@ -401,8 +733,7 @@
       "type": "typen",
       "moeilijk": 3,
       "titel": "Maak het gesprek af",
-      "opdracht": "Nina en Leo bedenken een plan. Gebruik de woorden die erbij staan. Kijk naar de Nederlandse zin.",
-      "verhaal": "What shall we do?",
+      "opdracht": "Gebruik de woorden die erbij staan. Kijk naar de Nederlandse zin.",
       "vertalingVooraf": true,
       "woordUitleg": "Gebruik",
       "fout": {
@@ -410,6 +741,7 @@
       },
       "vragen": [
         {
+          "tekst": "What shall we do?",
           "woord": "we + do",
           "zin": "Nina: I am bored. What ___ today?",
           "antwoord": "shall we do",
@@ -534,6 +866,202 @@
             "order": "Bijna goed. Na *What about* komt er iets achter het werkwoord.",
             "to order": "Na *What about* komt geen *to*. Er komt wel iets achter het werkwoord.",
             "we order": "Na *What about* heb je geen *we* nodig. Er komt wel iets achter het werkwoord."
+          }
+        },
+        {
+          "tekst": "A present for Miss Smith",
+          "woord": "we + buy",
+          "zin": "Ali: It's our teacher's birthday tomorrow. What ___ her?",
+          "antwoord": "shall we buy",
+          "ookGoed": {
+            "should we buy": "*should* kan ook. Dat hoor je vooral in Amerika. In deze les oefen je *shall*."
+          },
+          "vertaling": "Ali: Onze docent is morgen jarig. Wat zullen we voor haar kopen?",
+          "waarom": "Zullen we: dat is *shall we*. Dan het hele werkwoord: *buy*.",
+          "fout": {
+            "shall we buying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "shall we to buy": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "we shall buy": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "will we buy": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do we buy": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "we buy": "Bijna goed. Er mist nog een woord."
+          }
+        },
+        {
+          "woord": "give",
+          "zin": "Eva: What about ___ her a plant?",
+          "antwoord": "giving",
+          "vertaling": "Eva: Wat dacht je ervan om haar een plant te geven?",
+          "waarom": "Na *What about* komt het werkwoord met *ing*: *giving*.",
+          "fout": {
+            "give": "Bijna goed. Na *What about* komt er iets achter het werkwoord.",
+            "to give": "Na *What about* komt geen *to*. Er komt wel iets achter het werkwoord.",
+            "we give": "Na *What about* heb je geen *we* nodig. Er komt wel iets achter het werkwoord."
+          }
+        },
+        {
+          "woord": "write",
+          "zin": "Ali: She has ten plants! ___ a song for her.",
+          "antwoord": "let's write",
+          "ookGoed": {
+            "let us write": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Ali: Zij heeft tien planten! Laten we een lied voor haar schrijven.",
+          "waarom": "Laten we: dat is *Let's*. Dan het hele werkwoord: *write*.",
+          "fout": {
+            "let's writing": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "let's to write": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "shall we write": "Dan is het een vraag. Hier is het geen vraag. Hoe zeg je: laten we?",
+            "let's don't write": "Bijna goed. Bij *let's* gebruik je voor niet maar één klein woord."
+          }
+        },
+        {
+          "woord": "we + ask",
+          "zin": "Eva: Good idea! Why ___ Ben? He sings in a band.",
+          "antwoord": "don't we ask",
+          "ookGoed": {
+            "do we not ask": "Dat kan, maar je hoort het bijna nooit."
+          },
+          "vertaling": "Eva: Goed idee! Waarom vragen we Ben niet? Hij zingt in een band.",
+          "waarom": "Een voorstel met *Why*: dan komt *don't we* en het hele werkwoord: *ask*.",
+          "fout": {
+            "don't we asking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't we to ask": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "we don't ask": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "we ask": "Bijna goed. Er mist nog een woord."
+          }
+        },
+        {
+          "woord": "I + call",
+          "zin": "Ali: Great! ___ him now?",
+          "antwoord": "shall I call",
+          "ookGoed": {
+            "should i call": "*should* kan ook. Dat hoor je vooral in Amerika. In deze les oefen je *shall*."
+          },
+          "vertaling": "Ali: Mooi! Zal ik hem nu bellen?",
+          "waarom": "Zal ik: dat is *Shall I*. Dan het hele werkwoord: *call*.",
+          "fout": {
+            "shall i calling": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "shall i to call": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "i shall call": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "will i call": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do i call": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "i call": "Bijna goed. Er mist nog een woord."
+          }
+        },
+        {
+          "woord": "not tell",
+          "zin": "Eva: Yes. And ___ the others!",
+          "antwoord": "let's not tell",
+          "ookGoed": {
+            "let us not tell": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Eva: Ja. En laten we het niet aan de anderen vertellen!",
+          "waarom": "Laten we niet: dat is *Let's not*. Dan het hele werkwoord: *tell*.",
+          "fout": {
+            "let's not telling": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "let's not to tell": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "shall we tell": "Dan is het een vraag. Hier is het geen vraag. Hoe zeg je: laten we?",
+            "let's don't tell": "Bijna goed. Bij *let's* gebruik je voor niet maar één klein woord.",
+            "let's tell": "Bijna goed. Er staat ook *not* bij."
+          }
+        },
+        {
+          "tekst": "A rainy Sunday",
+          "woord": "we + play",
+          "zin": "Dad: It's raining. ___ a game?",
+          "antwoord": "shall we play",
+          "ookGoed": {
+            "should we play": "*should* kan ook. Dat hoor je vooral in Amerika. In deze les oefen je *shall*."
+          },
+          "vertaling": "Papa: Het regent. Zullen we een spel spelen?",
+          "waarom": "Zullen we: dat is *shall we*. Dan het hele werkwoord: *play*.",
+          "fout": {
+            "shall we playing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "shall we to play": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "we shall play": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "will we play": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do we play": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "we play": "Bijna goed. Er mist nog een woord."
+          }
+        },
+        {
+          "woord": "bake",
+          "zin": "Mia: No, thanks. What about ___ bread?",
+          "antwoord": "baking",
+          "vertaling": "Mia: Nee, bedankt. Wat dacht je van brood bakken?",
+          "waarom": "Na *What about* komt het werkwoord met *ing*: *baking*.",
+          "fout": {
+            "bake": "Bijna goed. Na *What about* komt er iets achter het werkwoord.",
+            "to bake": "Na *What about* komt geen *to*. Er komt wel iets achter het werkwoord.",
+            "we bake": "Na *What about* heb je geen *we* nodig. Er komt wel iets achter het werkwoord."
+          }
+        },
+        {
+          "woord": "look",
+          "zin": "Dad: Nice! ___ for a recipe.",
+          "antwoord": "let's look",
+          "ookGoed": {
+            "let us look": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Papa: Leuk! Laten we een recept zoeken.",
+          "waarom": "Laten we: dat is *Let's*. Dan het hele werkwoord: *look*.",
+          "fout": {
+            "let's looking": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "let's to look": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "shall we look": "Dan is het een vraag. Hier is het geen vraag. Hoe zeg je: laten we?",
+            "let's don't look": "Bijna goed. Bij *let's* gebruik je voor niet maar één klein woord."
+          }
+        },
+        {
+          "woord": "I + go",
+          "zin": "Mia: We don't have any flour. ___ to the shop?",
+          "antwoord": "shall I go",
+          "ookGoed": {
+            "should i go": "*should* kan ook. Dat hoor je vooral in Amerika. In deze les oefen je *shall*."
+          },
+          "vertaling": "Mia: We hebben geen meel. Zal ik naar de winkel gaan?",
+          "waarom": "Zal ik: dat is *Shall I*. Dan het hele werkwoord: *go*.",
+          "fout": {
+            "shall i going": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "shall i to go": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "i shall go": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "will i go": "Zal of zullen is hier niet *will*. Je stelt iets voor, of je wilt helpen.",
+            "do i go": "Met *do* vraag je naar iets wat vaak gebeurt. Hier stel je iets voor.",
+            "i go": "Bijna goed. Er mist nog een woord."
+          }
+        },
+        {
+          "woord": "we + visit",
+          "zin": "Dad: The shop is closed on Sunday. Why ___ Grandpa? He always has flour.",
+          "antwoord": "don't we visit",
+          "ookGoed": {
+            "do we not visit": "Dat kan, maar je hoort het bijna nooit."
+          },
+          "vertaling": "Papa: De winkel is op zondag dicht. Waarom gaan we niet bij opa langs? Hij heeft altijd meel.",
+          "waarom": "Een voorstel met *Why*: dan komt *don't we* en het hele werkwoord: *visit*.",
+          "fout": {
+            "don't we visiting": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "don't we to visit": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "we don't visit": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "we visit": "Bijna goed. Er mist nog een woord."
+          }
+        },
+        {
+          "woord": "not forget",
+          "zin": "Mia: OK! But ___ our umbrellas!",
+          "antwoord": "let's not forget",
+          "ookGoed": {
+            "let us not forget": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Mia: Oké! Maar laten we onze paraplu's niet vergeten!",
+          "waarom": "Laten we niet: dat is *Let's not*. Dan het hele werkwoord: *forget*.",
+          "fout": {
+            "let's not forgetting": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "let's not to forget": "Bijna goed. Na *let's* komt het hele werkwoord.",
+            "shall we forget": "Dan is het een vraag. Hier is het geen vraag. Hoe zeg je: laten we?",
+            "let's don't forget": "Bijna goed. Bij *let's* gebruik je voor niet maar één klein woord.",
+            "let's forget": "Bijna goed. Er staat ook *not* bij."
           }
         }
       ]

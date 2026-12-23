@@ -2,7 +2,7 @@
   "id": "polite-requests",
   "niveau": "a2",
   "titel": "Modal verbs: polite requests",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je netjes iets vragen of aanbieden.",
   "uitleg": [
     {
@@ -52,12 +52,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Vraag het netjes. Maak de zin af.",
       "vragen": [
         {
           "zin": "___ you carry this bag, please?",
-          "opties": ["could", "may", "are"],
+          "opties": ["may", "are", "could"],
           "antwoord": "could",
           "vertaling": "Zou je deze tas kunnen dragen, alsjeblieft?",
           "waarom": "Je vraagt netjes iets. *Could* is netter dan *Can*.",
@@ -68,7 +68,7 @@
         },
         {
           "zin": "___ I go to the toilet, please?",
-          "opties": ["would", "may", "am"],
+          "opties": ["may", "would", "am"],
           "antwoord": "may",
           "vertaling": "Mag ik naar de wc, alsjeblieft?",
           "waarom": "Je vraagt of iets mag. *May I* is heel netjes.",
@@ -89,6 +89,17 @@
           }
         },
         {
+          "zin": "___ you close the door, please?",
+          "opties": ["may", "could", "are"],
+          "antwoord": "could",
+          "vertaling": "Zou u de deur dicht willen doen?",
+          "waarom": "Je vraagt netjes iets. *Could* is netter dan *Can*.",
+          "fout": {
+            "may": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "are": "*are* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
           "zin": "Could you ___ me the salt, please?",
           "opties": ["pass", "passing", "to pass"],
           "antwoord": "pass",
@@ -97,6 +108,39 @@
           "fout": {
             "passing": "Kijk naar *can* of *could*. Daarna komt altijd het hele werkwoord.",
             "to pass": "Kijk naar *can* of *could*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["May you open the window, please?", "Could you open the window, please?", "Are you open the window, please?"],
+          "antwoord": "Could you open the window, please?",
+          "vertaling": "Zou je het raam open willen doen?",
+          "waarom": "Je vraagt netjes iets. *Could* is netter dan *Can*.",
+          "fout": {
+            "May you open the window, please?": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "Are you open the window, please?": "*are* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Could you like some cheese?", "Are you like some cheese?", "Would you like some cheese?"],
+          "antwoord": "Would you like some cheese?",
+          "vertaling": "Wil je wat kaas?",
+          "waarom": "Bij *like* hoort hier *would*. Zo vraag of zeg je netjes wat iemand wil.",
+          "fout": {
+            "Could you like some cheese?": "Bij *like* past *could* hier niet.",
+            "Are you like some cheese?": "Bij *like* past *are* hier niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Could I use your phone?", "Could I using your phone?", "Could I to use your phone?"],
+          "antwoord": "Could I use your phone?",
+          "vertaling": "Mag ik jouw telefoon gebruiken?",
+          "waarom": "Na *can* en *could* komt altijd het hele werkwoord: *use*.",
+          "fout": {
+            "Could I using your phone?": "Kijk naar *can* of *could*. Daarna komt altijd het hele werkwoord.",
+            "Could I to use your phone?": "Kijk naar *can* of *could*. Daarna komt altijd het hele werkwoord."
           }
         },
         {
@@ -111,8 +155,19 @@
           }
         },
         {
+          "zin": "___ you like another biscuit?",
+          "opties": ["could", "are", "would"],
+          "antwoord": "would",
+          "vertaling": "Wilt u nog een koekje?",
+          "waarom": "Bij *like* hoort hier *would*. Zo vraag of zeg je netjes wat iemand wil.",
+          "fout": {
+            "could": "Bij *like* past *could* hier niet.",
+            "are": "Bij *like* past *are* hier niet."
+          }
+        },
+        {
           "zin": "Would you like ___ my new room?",
-          "opties": ["see", "to see", "seeing"],
+          "opties": ["to see", "see", "seeing"],
           "antwoord": "to see",
           "vertaling": "Wil je mijn nieuwe kamer zien?",
           "waarom": "Na *Would you like* komt *to* met het hele werkwoord.",
@@ -134,7 +189,7 @@
         },
         {
           "zin": "Can you ___ more slowly, please?",
-          "opties": ["speaks", "to speak", "speak"],
+          "opties": ["speaks", "speak", "to speak"],
           "antwoord": "speak",
           "vertaling": "Kun je langzamer praten, alsjeblieft?",
           "waarom": "Na *can* en *could* komt altijd het hele werkwoord: *speak*.",
@@ -144,8 +199,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Could you ___ your name here, please?",
+          "foutWoord": "writes",
+          "antwoord": "write",
+          "vertaling": "Zou u hier uw naam willen opschrijven?",
+          "waarom": "Na *can* en *could* komt altijd het hele werkwoord: *write*.",
+          "tip": "Het is een nette vraag. Kijk naar het eerste woord, en naar het werkwoord. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ I come in?",
+          "foutWoord": "would",
+          "antwoord": "may",
+          "vertaling": "Mag ik binnenkomen?",
+          "waarom": "Je vraagt of iets mag. *May I* is heel netjes.",
+          "tip": "Het is een nette vraag. Kijk naar het eerste woord, en naar het werkwoord. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Would you like ___ go with us?",
+          "foutWoord": "for",
+          "antwoord": "to",
+          "vertaling": "Wil je met ons meegaan?",
+          "waarom": "Na *Would you like* komt *to* met het hele werkwoord: *to go*.",
+          "tip": "Het is een nette vraag. Kijk naar het eerste woord, en naar het werkwoord. Wat klopt er niet?"
+        },
+        {
+          "zin": "May I ___ this book?",
+          "opties": ["borrows", "borrow", "to borrow"],
+          "antwoord": "borrow",
+          "vertaling": "Mag ik dit boek lenen?",
+          "waarom": "Na *may* komt altijd het hele werkwoord: *borrow*.",
+          "fout": {
+            "borrows": "Kijk naar *May I*. Daarna komt altijd het hele werkwoord.",
+            "to borrow": "Kijk naar *May I*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
           "zin": "What ___ you like to drink?",
-          "opties": ["may", "would", "are"],
+          "opties": ["would", "may", "are"],
           "antwoord": "would",
           "vertaling": "Wat wil je drinken?",
           "waarom": "Bij *like* hoort hier *would*. Zo vraag of zeg je netjes wat iemand wil.",
@@ -156,13 +252,24 @@
         },
         {
           "zin": "___ you help me with this box?",
-          "opties": ["can", "may", "are"],
+          "opties": ["may", "can", "are"],
           "antwoord": "can",
           "vertaling": "Kun je mij helpen met deze doos?",
           "waarom": "Je vraagt iemand om iets te doen. Dan begin je met *Can you* of *Could you*.",
           "fout": {
             "may": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
             "are": "*are* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "zin": "I would like ___, please.",
+          "opties": ["order", "to order", "ordering"],
+          "antwoord": "to order",
+          "vertaling": "Ik wil graag bestellen.",
+          "waarom": "Na *would like* komt *to* met het hele werkwoord: *to order*.",
+          "fout": {
+            "order": "Kijk naar *would like*. Wat hoort er voor het werkwoord?",
+            "ordering": "Kijk naar *would like*. Wat hoort er voor het werkwoord?"
           }
         }
       ]
@@ -184,6 +291,13 @@
           "waarom": "Bij een vraag staat *could* voor wie: *you*. Dan het werkwoord: *repeat*."
         },
         {
+          "vertaling": "Zou u uw naam willen spellen?",
+          "woorden": ["your", "name", "you", "please", "spell", "could"],
+          "antwoord": "Could you spell your name, please?",
+          "ookGoed": ["Could you please spell your name?", "Please could you spell your name?"],
+          "waarom": "Bij een vraag staat *could* voor wie: *you*. Dan het werkwoord: *spell*."
+        },
+        {
           "vertaling": "Mag ik een vraag stellen?",
           "woorden": ["I", "ask", "a", "may", "question"],
           "antwoord": "May I ask a question?",
@@ -196,10 +310,47 @@
           "waarom": "Bij een vraag staat *would* voor wie: *you*. Dan het werkwoord: *like*."
         },
         {
+          "vertaling": "Mogen wij hier zitten?",
+          "woorden": ["here", "sit", "may", "we"],
+          "antwoord": "May we sit here?",
+          "waarom": "Bij een vraag staat *may* voor wie: *we*. Dan het werkwoord: *sit*."
+        },
+        {
+          "opdracht": "Maak een nette vraag of een nette zin. Eén woord blijft over.",
+          "vertaling": "Zou u buiten willen wachten?",
+          "woorden": ["wait", "outside", "you", "could", "please", "waiting"],
+          "over": "waiting",
+          "antwoord": "Could you wait outside, please?",
+          "ookGoed": ["Could you please wait outside?", "Please could you wait outside?"],
+          "waarom": "Bij een vraag staat *could* voor wie: *you*. Dan het werkwoord: *wait*."
+        },
+        {
+          "opdracht": "Maak een nette vraag of een nette zin. Eén woord blijft over.",
+          "vertaling": "Wilt u een plaats bij het raam?",
+          "woorden": ["you", "like", "seat", "a", "do", "would", "window"],
+          "over": "do",
+          "antwoord": "Would you like a window seat?",
+          "waarom": "Bij een vraag staat *would* voor wie: *you*. Dan het werkwoord: *like*."
+        },
+        {
+          "opdracht": "Maak een nette vraag of een nette zin. Eén woord blijft over.",
+          "vertaling": "Mag ik uw adres?",
+          "woorden": ["have", "may", "I", "your", "would", "address"],
+          "over": "would",
+          "antwoord": "May I have your address?",
+          "waarom": "Bij een vraag staat *may* voor wie: *I*. Dan het werkwoord: *have*."
+        },
+        {
           "vertaling": "Ik wil graag een kamer voor twee nachten.",
           "woorden": ["a", "two", "like", "would", "I", "room", "nights", "for"],
           "antwoord": "I would like a room for two nights.",
           "waarom": "Eerst wie: *I*. Dan *would like*. Dan wat je wilt."
+        },
+        {
+          "vertaling": "Wilt u de menukaart zien?",
+          "woorden": ["to", "you", "menu", "would", "see", "like", "the"],
+          "antwoord": "Would you like to see the menu?",
+          "waarom": "Bij een vraag staat *would* voor wie: *you*. Dan het werkwoord: *like*."
         },
         {
           "vertaling": "Zou ik jouw pen mogen lenen?",
@@ -208,10 +359,41 @@
           "waarom": "Bij een vraag staat *could* voor wie: *I*. Dan het werkwoord: *borrow*."
         },
         {
+          "vertaling": "Ik wil graag wat informatie.",
+          "woorden": ["like", "information", "some", "would", "I"],
+          "antwoord": "I would like some information.",
+          "waarom": "Eerst wie: *I*. Dan *would like*. Dan wat je wilt."
+        },
+        {
           "vertaling": "Wil je met mij dansen?",
           "woorden": ["you", "like", "with", "to", "would", "dance", "me"],
           "antwoord": "Would you like to dance with me?",
           "waarom": "Bij een vraag staat *would* voor wie: *you*. Dan het werkwoord: *like*."
+        },
+        {
+          "opdracht": "Vraag het netjes. Begin met *Could you*.",
+          "van": "Give me that pen.",
+          "vertaling": "Zou je mij die pen willen geven?",
+          "woorden": ["that", "pen", "me", "give", "could", "you"],
+          "antwoord": "Could you give me that pen?",
+          "waarom": "Na *Could you* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Vraag het netjes. Begin met *Could you*.",
+          "van": "Turn off the TV.",
+          "vertaling": "Zou je de tv uit willen zetten?",
+          "woorden": ["you", "off", "the", "TV", "could", "turn"],
+          "antwoord": "Could you turn off the TV?",
+          "ookGoed": ["Could you turn the TV off?"],
+          "waarom": "Na *Could you* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg het netjes. Gebruik *would like*.",
+          "van": "I want a glass of milk.",
+          "vertaling": "Ik wil graag een glas melk.",
+          "woorden": ["like", "a", "I", "of", "would", "milk", "glass"],
+          "antwoord": "I would like a glass of milk.",
+          "waarom": "Met *would like* zeg je netjes wat je wilt."
         },
         {
           "vertaling": "Kun je mij je nieuwe telefoon laten zien?",
@@ -220,10 +402,22 @@
           "waarom": "Bij een vraag staat *can* voor wie: *you*. Dan het werkwoord: *show*."
         },
         {
+          "vertaling": "Mag ik jouw ijsje proeven?",
+          "woorden": ["try", "I", "your", "can", "ice", "cream"],
+          "antwoord": "Can I try your ice cream?",
+          "waarom": "Bij een vraag staat *can* voor wie: *I*. Dan het werkwoord: *try*."
+        },
+        {
           "vertaling": "Wat wil je eten?",
           "woorden": ["you", "what", "eat", "to", "like", "would"],
           "antwoord": "What would you like to eat?",
           "waarom": "Bij een vraag staat *would* voor wie: *you*. Dan het werkwoord: *like*."
+        },
+        {
+          "vertaling": "Kun je mij de foto's sturen?",
+          "woorden": ["photos", "the", "me", "could", "you", "send"],
+          "antwoord": "Could you send me the photos?",
+          "waarom": "Bij een vraag staat *could* voor wie: *you*. Dan het werkwoord: *send*."
         }
       ]
     },
@@ -339,6 +533,48 @@
           }
         },
         {
+          "woord": "you + take",
+          "zin": "Excuse me, ___ a photo of us?",
+          "antwoord": "could you take",
+          "ookGoed": {
+            "can you take": "*Can* is ook goed. *Could* is iets netter.",
+            "would you take": "*Would* kan hier ook. In deze les oefen je *Could*.",
+            "will you take": "*Will* kan hier ook. In deze les oefen je *Could*."
+          },
+          "vertaling": "Pardon, zou u een foto van ons willen maken?",
+          "waarom": "Je vraagt het netjes: *Could you take*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could you takes": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you taking": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you took": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you taken": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you to take": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "you could take": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you could take": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does you could take": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do you take": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does you take": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "you take": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "take": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "takes": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to take": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can you takes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you taking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you to take": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you takes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you taking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you to take": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you takes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you taking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you to take": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you takes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you taking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you to take": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you take": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "must you take": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
           "woord": "like",
           "zin": "Good morning. I ___ a hamburger, please.",
           "antwoord": "would like",
@@ -353,6 +589,87 @@
             "will like": "Bijna goed. *will* gaat over straks. Welk woord maakt het netjes?",
             "could like": "Bij *like* past *could* niet.",
             "would want": "Gebruik *like*. Dat is netter dan *want*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "could you speaking",
+          "zin": "___ a bit louder, please?",
+          "antwoord": "could you speak",
+          "ookGoed": {
+            "can you speak": "*Can* is ook goed. *Could* is iets netter.",
+            "would you speak": "*Would* kan hier ook. In deze les oefen je *Could*.",
+            "will you speak": "*Will* kan hier ook. In deze les oefen je *Could*."
+          },
+          "vertaling": "Zou u iets harder willen praten?",
+          "waarom": "Je vraagt het netjes: *Could you speak*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could you speaks": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you speaking": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you spoke": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you spoken": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you to speak": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "you could speak": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you could speak": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does you could speak": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do you speak": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does you speak": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "you speak": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "speak": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "speaks": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to speak": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can you speaks": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you speaking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you to speak": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you speaks": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you speaking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you to speak": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you speaks": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you speaking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you to speak": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you speaks": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you speaking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you to speak": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you speak": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "must you speak": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "could you like",
+          "zin": "What ___ on your pizza?",
+          "antwoord": "would you like",
+          "vertaling": "Wat wil je op je pizza?",
+          "waarom": "Je vraagt netjes wat iemand wil: *would you like*.",
+          "fout": {
+            "do you like": "*Do you like* betekent: vind je dat leuk of lekker? Hier vraag je wat iemand nu wil.",
+            "could you like": "Bij *like* past *could* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "can you like": "Bij *like* past *can* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "may you like": "Bij *like* past *may* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "will you like": "Bij *like* past *will* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "you would like": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "would you want": "Gebruik *like*. Dat is netter dan *want*.",
+            "do you want": "*want* is niet zo netjes. Gebruik *like*.",
+            "would you likes": "Bijna goed. Achter *like* komt niets."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "would likes",
+          "zin": "I ___ a ticket to Leiden, please.",
+          "antwoord": "would like",
+          "ookGoed": {
+            "'d like": "*'d like* is de korte vorm van *would like*. Dat is ook goed."
+          },
+          "vertaling": "Ik wil graag een kaartje naar Leiden.",
+          "waarom": "Je zegt netjes wat je wilt: *would like*.",
+          "fout": {
+            "like": "*I like* betekent: ik vind het lekker. Hier zeg je netjes wat je wilt. Welk woord mist er nog?",
+            "want": "*want* is niet zo netjes. Gebruik *like*, met een woord ervoor.",
+            "will like": "Bijna goed. *will* gaat over straks. Welk woord maakt het netjes?",
+            "could like": "Bij *like* past *could* niet.",
+            "would want": "Gebruik *like*. Dat is netter dan *want*.",
+            "would likes": "Dat is het foute stukje. Wat moet het zijn?"
           }
         },
         {
@@ -394,6 +711,24 @@
             "will you to say": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
             "may you say": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
             "must you say": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "you + like",
+          "zin": "___ a lift to the station?",
+          "antwoord": "would you like",
+          "vertaling": "Wilt u een lift naar het station?",
+          "waarom": "Je vraagt netjes wat iemand wil: *would you like*.",
+          "fout": {
+            "do you like": "*Do you like* betekent: vind je dat leuk of lekker? Hier vraag je wat iemand nu wil.",
+            "could you like": "Bij *like* past *could* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "can you like": "Bij *like* past *can* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "may you like": "Bij *like* past *may* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "will you like": "Bij *like* past *will* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "you would like": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "would you want": "Gebruik *like*. Dat is netter dan *want*.",
+            "do you want": "*want* is niet zo netjes. Gebruik *like*.",
+            "would you likes": "Bijna goed. Achter *like* komt niets."
           }
         },
         {
@@ -498,6 +833,75 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Vraag het netjes. Begin met *Could you*. Typ de hele zin.",
+          "van": "Open the door.",
+          "vertaling": "Zou je de deur open willen doen?",
+          "antwoord": "Could you open the door?",
+          "ookGoed": ["Could you open the door, please?", "Could you please open the door?"],
+          "waarom": "Na *Could you* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vraag het netjes. Begin met *Could you*. Typ de hele zin.",
+          "van": "Call me tomorrow.",
+          "vertaling": "Zou je mij morgen willen bellen?",
+          "antwoord": "Could you call me tomorrow?",
+          "ookGoed": ["Could you call me tomorrow, please?", "Could you please call me tomorrow?"],
+          "waarom": "Na *Could you* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het netjes. Gebruik *would like*. Typ de hele zin.",
+          "van": "We want a room with a view.",
+          "vertaling": "Wij willen graag een kamer met uitzicht.",
+          "antwoord": "We would like a room with a view.",
+          "ookGoed": ["We would like a room with a view, please."],
+          "waarom": "Met *would like* zeg je netjes wat je wilt."
+        },
+        {
+          "woord": "I + have",
+          "zin": "___ a straw, please?",
+          "antwoord": "could I have",
+          "ookGoed": {
+            "can i have": "*Can* is ook goed. *Could* is iets netter.",
+            "may i have": "*May* is ook goed. Dat is heel netjes.",
+            "might i have": "*Might* kan ook, maar dat hoor je bijna nooit."
+          },
+          "vertaling": "Mag ik een rietje?",
+          "waarom": "Je vraagt het netjes: *Could I have*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could i has": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i having": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i had": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i to have": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "i could have": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i could have": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does i could have": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do i have": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does i have": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "i have": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "have": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "has": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to have": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can i has": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i having": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i to have": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i has": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i having": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i to have": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i has": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i having": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i to have": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i has": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i having": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i to have": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i have": "*would* past hier niet. Je vraagt of iets mag.",
+            "will i have": "*will* past hier niet. Je vraagt of iets mag.",
+            "must i have": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
           "woord": "like",
           "zin": "We ___ a table for four, please.",
           "antwoord": "would like",
@@ -555,6 +959,23 @@
             "will i try": "*will* past hier niet. Je vraagt of iets mag.",
             "must i try": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
           }
+        },
+        {
+          "woord": "like",
+          "zin": "My parents ___ the table near the door, please.",
+          "antwoord": "would like",
+          "ookGoed": {
+            "'d like": "*'d like* is de korte vorm van *would like*. Dat is ook goed."
+          },
+          "vertaling": "Mijn ouders willen graag de tafel bij de deur.",
+          "waarom": "Je zegt netjes wat je wilt: *would like*.",
+          "fout": {
+            "like": "*I like* betekent: ik vind het lekker. Hier zeg je netjes wat je wilt. Welk woord mist er nog?",
+            "want": "*want* is niet zo netjes. Gebruik *like*, met een woord ervoor.",
+            "will like": "Bijna goed. *will* gaat over straks. Welk woord maakt het netjes?",
+            "could like": "Bij *like* past *could* niet.",
+            "would want": "Gebruik *like*. Dat is netter dan *want*."
+          }
         }
       ]
     },
@@ -562,14 +983,14 @@
       "type": "typen",
       "moeilijk": 3,
       "titel": "Maak het gesprek af",
-      "opdracht": "Emma en Omar zijn in een restaurant. Gebruik *could* of *would* en de woorden die erbij staan.",
-      "verhaal": "A fly in the soup",
+      "opdracht": "Gebruik *could* of *would* en de woorden die erbij staan.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Gebruik *could* met het hele werkwoord. Bij *like* gebruik je *would*. Bij een vraag staat dat woord voor wie."
       },
       "vragen": [
         {
+          "tekst": "A fly in the soup",
           "woord": "you + like",
           "zin": "Waiter: Good evening! ___ a table by the window?",
           "antwoord": "would you like",
@@ -781,6 +1202,412 @@
             "will like": "Bijna goed. *will* gaat over straks. Welk woord maakt het netjes?",
             "could like": "Bij *like* past *could* niet.",
             "would want": "Gebruik *like*. Dat is netter dan *want*."
+          }
+        },
+        {
+          "tekst": "At the hotel",
+          "woord": "like",
+          "zin": "Man: Good evening. I ___ a room for one night, please.",
+          "antwoord": "would like",
+          "ookGoed": {
+            "'d like": "*'d like* is de korte vorm van *would like*. Dat is ook goed."
+          },
+          "vertaling": "Man: Goedenavond. Ik wil graag een kamer voor één nacht.",
+          "waarom": "Je zegt netjes wat je wilt: *would like*.",
+          "fout": {
+            "like": "*I like* betekent: ik vind het lekker. Hier zeg je netjes wat je wilt. Welk woord mist er nog?",
+            "want": "*want* is niet zo netjes. Gebruik *like*, met een woord ervoor.",
+            "will like": "Bijna goed. *will* gaat over straks. Welk woord maakt het netjes?",
+            "could like": "Bij *like* past *could* niet.",
+            "would want": "Gebruik *like*. Dat is netter dan *want*."
+          }
+        },
+        {
+          "woord": "I + see",
+          "zin": "Woman: Of course. ___ your passport?",
+          "antwoord": "could I see",
+          "ookGoed": {
+            "can i see": "*Can* is ook goed. *Could* is iets netter.",
+            "may i see": "*May* is ook goed. Dat is heel netjes.",
+            "might i see": "*Might* kan ook, maar dat hoor je bijna nooit."
+          },
+          "vertaling": "Vrouw: Natuurlijk. Mag ik uw paspoort zien?",
+          "waarom": "Je vraagt het netjes: *Could I see*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could i sees": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i seeing": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i saw": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i seen": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i to see": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "i could see": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i could see": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does i could see": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do i see": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does i see": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "i see": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "see": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "sees": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to see": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can i sees": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i seeing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i to see": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i sees": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i seeing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i to see": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i sees": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i seeing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i to see": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i sees": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i seeing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i to see": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i see": "*would* past hier niet. Je vraagt of iets mag.",
+            "will i see": "*will* past hier niet. Je vraagt of iets mag.",
+            "must i see": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "you + wake",
+          "zin": "Man: Here it is. And ___ me at six, please?",
+          "antwoord": "could you wake",
+          "ookGoed": {
+            "can you wake": "*Can* is ook goed. *Could* is iets netter.",
+            "would you wake": "*Would* kan hier ook. In deze les oefen je *Could*.",
+            "will you wake": "*Will* kan hier ook. In deze les oefen je *Could*."
+          },
+          "vertaling": "Man: Alstublieft. En zou u mij om zes uur willen wekken?",
+          "waarom": "Je vraagt het netjes: *Could you wake*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could you wakes": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you waking": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you woke": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you woken": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you to wake": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "you could wake": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you could wake": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does you could wake": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do you wake": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does you wake": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "you wake": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "wake": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "wakes": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to wake": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can you wakes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you waking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you to wake": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you wakes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you waking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you to wake": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you wakes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you waking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you to wake": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you wakes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you waking": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you to wake": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you wake": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "must you wake": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "you + like",
+          "zin": "Woman: No problem. ___ breakfast in your room?",
+          "antwoord": "would you like",
+          "vertaling": "Vrouw: Geen probleem. Wilt u ontbijt op uw kamer?",
+          "waarom": "Je vraagt netjes wat iemand wil: *would you like*.",
+          "fout": {
+            "do you like": "*Do you like* betekent: vind je dat leuk of lekker? Hier vraag je wat iemand nu wil.",
+            "could you like": "Bij *like* past *could* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "can you like": "Bij *like* past *can* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "may you like": "Bij *like* past *may* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "will you like": "Bij *like* past *will* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "you would like": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "would you want": "Gebruik *like*. Dat is netter dan *want*.",
+            "do you want": "*want* is niet zo netjes. Gebruik *like*.",
+            "would you likes": "Bijna goed. Achter *like* komt niets."
+          }
+        },
+        {
+          "woord": "you + bring",
+          "zin": "Man: Yes, please. ___ two boiled eggs?",
+          "antwoord": "could you bring",
+          "ookGoed": {
+            "can you bring": "*Can* is ook goed. *Could* is iets netter.",
+            "would you bring": "*Would* kan hier ook. In deze les oefen je *Could*.",
+            "will you bring": "*Will* kan hier ook. In deze les oefen je *Could*."
+          },
+          "vertaling": "Man: Ja, graag. Zou u twee gekookte eieren willen brengen?",
+          "waarom": "Je vraagt het netjes: *Could you bring*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could you brings": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you bringing": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you brought": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you to bring": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "you could bring": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you could bring": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does you could bring": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do you bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does you bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "you bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "brings": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can you brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you bring": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "must you bring": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "I + carry",
+          "zin": "Woman: Yes, sir. And ___ your suitcase for you?",
+          "antwoord": "could I carry",
+          "ookGoed": {
+            "can i carry": "*Can* is ook goed. *Could* is iets netter.",
+            "may i carry": "*May* is ook goed. Dat is heel netjes.",
+            "might i carry": "*Might* kan ook, maar dat hoor je bijna nooit."
+          },
+          "vertaling": "Vrouw: Ja, meneer. En mag ik uw koffer voor u dragen?",
+          "waarom": "Je vraagt het netjes: *Could I carry*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could i carries": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i carrying": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i carried": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i to carry": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "i could carry": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i could carry": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does i could carry": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do i carry": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does i carry": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "i carry": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "carry": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "carries": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to carry": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can i carries": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i carrying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i to carry": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i carries": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i carrying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i to carry": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i carries": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i carrying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i to carry": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i carries": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i carrying": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i to carry": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i carry": "*would* past hier niet. Je vraagt of iets mag.",
+            "will i carry": "*will* past hier niet. Je vraagt of iets mag.",
+            "must i carry": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "tekst": "A call to the doctor",
+          "woord": "like",
+          "zin": "Woman: Good morning. How can I help you?\nBen: I ___ to see the doctor.",
+          "antwoord": "would like",
+          "ookGoed": {
+            "'d like": "*'d like* is de korte vorm van *would like*. Dat is ook goed."
+          },
+          "vertaling": "Vrouw: Goedemorgen. Hoe kan ik u helpen?\nBen: Ik wil graag naar de dokter.",
+          "waarom": "Je zegt netjes wat je wilt: *would like*.",
+          "fout": {
+            "like": "*I like* betekent: ik vind het lekker. Hier zeg je netjes wat je wilt. Welk woord mist er nog?",
+            "want": "*want* is niet zo netjes. Gebruik *like*, met een woord ervoor.",
+            "will like": "Bijna goed. *will* gaat over straks. Welk woord maakt het netjes?",
+            "could like": "Bij *like* past *could* niet.",
+            "would want": "Gebruik *like*. Dat is netter dan *want*."
+          }
+        },
+        {
+          "woord": "you + tell",
+          "zin": "Woman: ___ me your name, please?",
+          "antwoord": "could you tell",
+          "ookGoed": {
+            "can you tell": "*Can* is ook goed. *Could* is iets netter.",
+            "would you tell": "*Would* kan hier ook. In deze les oefen je *Could*.",
+            "will you tell": "*Will* kan hier ook. In deze les oefen je *Could*."
+          },
+          "vertaling": "Vrouw: Zou u mij uw naam willen vertellen?",
+          "waarom": "Je vraagt het netjes: *Could you tell*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could you tells": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you telling": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you told": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you to tell": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "you could tell": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you could tell": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does you could tell": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do you tell": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does you tell": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "you tell": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "tell": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "tells": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to tell": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can you tells": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you telling": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you to tell": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you tells": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you telling": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you to tell": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you tells": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you telling": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you to tell": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you tells": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you telling": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you to tell": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you tell": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "must you tell": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "you + repeat",
+          "zin": "Ben: Ben Brown.\nWoman: Sorry, ___ that?",
+          "antwoord": "could you repeat",
+          "ookGoed": {
+            "can you repeat": "*Can* is ook goed. *Could* is iets netter.",
+            "would you repeat": "*Would* kan hier ook. In deze les oefen je *Could*.",
+            "will you repeat": "*Will* kan hier ook. In deze les oefen je *Could*."
+          },
+          "vertaling": "Ben: Ben Brown.\nVrouw: Sorry, zou u dat willen herhalen?",
+          "waarom": "Je vraagt het netjes: *Could you repeat*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could you repeats": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you repeating": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you repeated": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could you to repeat": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "you could repeat": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you could repeat": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does you could repeat": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do you repeat": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does you repeat": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "you repeat": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "repeat": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "repeats": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to repeat": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can you repeats": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you repeating": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can you to repeat": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you repeats": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you repeating": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you to repeat": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you repeats": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you repeating": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would you to repeat": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you repeats": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you repeating": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will you to repeat": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may you repeat": "*may* gebruik je alleen met *I* of *we*: je vraagt dan of iets mag.",
+            "must you repeat": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "I + come",
+          "zin": "Ben: Brown. B-R-O-W-N. ___ this afternoon?",
+          "antwoord": "could I come",
+          "ookGoed": {
+            "can i come": "*Can* is ook goed. *Could* is iets netter.",
+            "may i come": "*May* is ook goed. Dat is heel netjes.",
+            "might i come": "*Might* kan ook, maar dat hoor je bijna nooit."
+          },
+          "vertaling": "Ben: Brown. B-R-O-W-N. Kan ik vanmiddag komen?",
+          "waarom": "Je vraagt het netjes: *Could I come*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could i comes": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i coming": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i came": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i to come": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "i could come": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i could come": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does i could come": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do i come": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does i come": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "i come": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "come": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "comes": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to come": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can i comes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i coming": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i to come": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i comes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i coming": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i to come": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i comes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i coming": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i to come": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i comes": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i coming": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i to come": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i come": "*would* past hier niet. Je vraagt of iets mag.",
+            "will i come": "*will* past hier niet. Je vraagt of iets mag.",
+            "must i come": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
+          }
+        },
+        {
+          "woord": "you + like",
+          "zin": "Woman: Yes. ___ to come at two or at three?",
+          "antwoord": "would you like",
+          "vertaling": "Vrouw: Ja. Wilt u om twee uur of om drie uur komen?",
+          "waarom": "Je vraagt netjes wat iemand wil: *would you like*.",
+          "fout": {
+            "do you like": "*Do you like* betekent: vind je dat leuk of lekker? Hier vraag je wat iemand nu wil.",
+            "could you like": "Bij *like* past *could* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "can you like": "Bij *like* past *can* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "may you like": "Bij *like* past *may* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "will you like": "Bij *like* past *will* niet. Welk woord hoort bij *like* als je netjes bent?",
+            "you would like": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "would you want": "Gebruik *like*. Dat is netter dan *want*.",
+            "do you want": "*want* is niet zo netjes. Gebruik *like*.",
+            "would you likes": "Bijna goed. Achter *like* komt niets."
+          }
+        },
+        {
+          "woord": "I + bring",
+          "zin": "Ben: At two, please. And ___ my dog? He has a cold too!",
+          "antwoord": "could I bring",
+          "ookGoed": {
+            "can i bring": "*Can* is ook goed. *Could* is iets netter.",
+            "may i bring": "*May* is ook goed. Dat is heel netjes.",
+            "might i bring": "*Might* kan ook, maar dat hoor je bijna nooit."
+          },
+          "vertaling": "Ben: Om twee uur, graag. En mag ik mijn hond meenemen? Hij is ook verkouden!",
+          "waarom": "Je vraagt het netjes: *Could I bring*. *Could* staat voor wie, en dan komt het hele werkwoord.",
+          "fout": {
+            "could i brings": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i bringing": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i brought": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "could i to bring": "Bijna goed. Na *could* komt altijd het hele werkwoord.",
+            "i could bring": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i could bring": "Bij *could* heb je geen *do* of *does* nodig.",
+            "does i could bring": "Bij *could* heb je geen *do* of *does* nodig.",
+            "do i bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "does i bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "i bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "brings": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "to bring": "Zo is het geen nette vraag. Welk woord zet je vooraan?",
+            "can i brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "can i to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "may i to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i brings": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i bringing": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "will i to bring": "Bijna goed. Hier komt het hele werkwoord, zonder iets erbij.",
+            "would i bring": "*would* past hier niet. Je vraagt of iets mag.",
+            "will i bring": "*will* past hier niet. Je vraagt of iets mag.",
+            "must i bring": "*must* gebruik je als iets moet. Hier vraag je netjes iets."
           }
         }
       ]

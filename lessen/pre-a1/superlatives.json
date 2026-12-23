@@ -2,7 +2,7 @@
   "id": "superlatives",
   "niveau": "pre-a1",
   "titel": "Superlatives",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wie of wat de grootste, de snelste of de beste is.",
   "uitleg": [
     {
@@ -56,12 +56,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Vergelijk je er twee? Of is het het meest van allemaal?",
       "vragen": [
         {
           "zin": "This is the ___ house in the street.",
-          "opties": ["oldest", "older"],
+          "opties": ["older", "oldest"],
           "antwoord": "oldest",
           "vertaling": "Dit is het oudste huis van de straat.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *oldest*.",
@@ -81,7 +81,7 @@
         },
         {
           "zin": "My room is ___ than your room.",
-          "opties": ["smaller", "smallest"],
+          "opties": ["smallest", "smaller"],
           "antwoord": "smaller",
           "vertaling": "Mijn kamer is kleiner dan jouw kamer.",
           "waarom": "Er staat *than*: je vergelijkt er twee. Dan gebruik je *smaller*.",
@@ -91,7 +91,7 @@
         },
         {
           "zin": "It is the ___ shop in town.",
-          "opties": ["most expensive", "more expensive"],
+          "opties": ["more expensive", "most expensive"],
           "antwoord": "most expensive",
           "vertaling": "Het is de duurste winkel van de stad.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *most expensive*.",
@@ -101,7 +101,7 @@
         },
         {
           "zin": "Adam is the ___ player in the team.",
-          "opties": ["best", "better"],
+          "opties": ["better", "best"],
           "antwoord": "best",
           "vertaling": "Adam is de beste speler van het team.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *best*.",
@@ -110,8 +110,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["It is the coldest day of the winter.", "It is the colder day of the winter.", "It is the most coldest day of the winter."],
+          "antwoord": "It is the coldest day of the winter.",
+          "vertaling": "Het is de koudste dag van de winter.",
+          "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *coldest*.",
+          "fout": {
+            "It is the colder day of the winter.": "*colder* gebruik je als je er twee vergelijkt. Staat er *than* in de zin?",
+            "It is the most coldest day of the winter.": "Kies één manier: *est* erachter, of *most* ervoor. Niet allebei."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["A horse is biggest than a dog.", "A horse is bigger than a dog."],
+          "antwoord": "A horse is bigger than a dog.",
+          "vertaling": "Een paard is groter dan een hond.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Dan gebruik je *bigger*.",
+          "fout": {
+            "A horse is biggest than a dog.": "*biggest* gebruik je voor het meest van allemaal. Hier staat *than* in de zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This is the most famous song of the year.", "This is the more famous song of the year."],
+          "antwoord": "This is the most famous song of the year.",
+          "vertaling": "Dit is het bekendste lied van het jaar.",
+          "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *most famous*.",
+          "fout": {
+            "This is the more famous song of the year.": "*more famous* gebruik je als je er twee vergelijkt. Staat er *than* in de zin?"
+          }
+        },
+        {
           "zin": "Today is ___ than yesterday.",
-          "opties": ["warmest", "warmer"],
+          "opties": ["warmer", "warmest"],
           "antwoord": "warmer",
           "vertaling": "Vandaag is het warmer dan gisteren.",
           "waarom": "Er staat *than*: je vergelijkt er twee. Dan gebruik je *warmer*.",
@@ -120,8 +151,18 @@
           }
         },
         {
+          "zin": "This is the ___ mountain in Scotland.",
+          "opties": ["higher", "highest"],
+          "antwoord": "highest",
+          "vertaling": "Dit is de hoogste berg van Schotland.",
+          "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *highest*.",
+          "fout": {
+            "higher": "*higher* gebruik je als je er twee vergelijkt. Staat er *than* in de zin?"
+          }
+        },
+        {
           "zin": "This is the ___ question of the test.",
-          "opties": ["easier", "easiest"],
+          "opties": ["easiest", "easier"],
           "antwoord": "easiest",
           "vertaling": "Dit is de makkelijkste vraag van de toets.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *easiest*.",
@@ -131,7 +172,7 @@
         },
         {
           "zin": "That is the ___ film of the year.",
-          "opties": ["worse", "worst"],
+          "opties": ["worst", "worse"],
           "antwoord": "worst",
           "vertaling": "Dat is de slechtste film van het jaar.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *worst*.",
@@ -141,7 +182,7 @@
         },
         {
           "zin": "He has the ___ hair in our family.",
-          "opties": ["longer", "longest"],
+          "opties": ["longest", "longer"],
           "antwoord": "longest",
           "vertaling": "Hij heeft het langste haar van onze familie.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *longest*.",
@@ -150,8 +191,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Max is the ___ boy in the school.",
+          "foutWoord": "stronger",
+          "antwoord": "strongest",
+          "vertaling": "Max is de sterkste jongen van de school.",
+          "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *strongest*.",
+          "tip": "Kijk of er *the* of *than* in de zin staat. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She is ___ than her brother.",
+          "foutWoord": "oldest",
+          "antwoord": "older",
+          "vertaling": "Zij is ouder dan haar broer.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Dan gebruik je *older*.",
+          "tip": "Kijk of er *the* of *than* in de zin staat. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "That is the ___ idea of the day.",
+          "foutWoord": "worse",
+          "antwoord": "worst",
+          "vertaling": "Dat is het slechtste idee van de dag.",
+          "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *worst*.",
+          "tip": "Kijk of er *the* of *than* in de zin staat. Welk woord past daar niet bij?"
+        },
+        {
           "zin": "This book is ___ than that book.",
-          "opties": ["more interesting", "most interesting"],
+          "opties": ["most interesting", "more interesting"],
           "antwoord": "more interesting",
           "vertaling": "Dit boek is interessanter dan dat boek.",
           "waarom": "Er staat *than*: je vergelijkt er twee. Dan gebruik je *more interesting*.",
@@ -171,12 +242,22 @@
         },
         {
           "zin": "Noor is the ___ girl in class 2.",
-          "opties": ["more popular", "most popular"],
+          "opties": ["most popular", "more popular"],
           "antwoord": "most popular",
           "vertaling": "Noor is het populairste meisje van klas 2.",
           "waarom": "Er staat *the*. Het gaat om het meest van allemaal: *most popular*.",
           "fout": {
             "more popular": "*more popular* gebruik je als je er twee vergelijkt. Staat er *than* in de zin?"
+          }
+        },
+        {
+          "zin": "The old bus is ___ than the new bus.",
+          "opties": ["slower", "slowest"],
+          "antwoord": "slower",
+          "vertaling": "De oude bus is langzamer dan de nieuwe bus.",
+          "waarom": "Er staat *than*: je vergelijkt er twee. Dan gebruik je *slower*.",
+          "fout": {
+            "slowest": "*slowest* gebruik je voor het meest van allemaal. Hier staat *than* in de zin."
           }
         }
       ]
@@ -215,6 +296,13 @@
           "waarom": "Eerst wie of wat: *she*. Dan *has*. Dan de rest: *the smallest room*."
         },
         {
+          "vertaling": "Anna is de snelste zwemmer van onze club.",
+          "woorden": ["the", "is", "fastest", "in", "Anna", "swimmer", "our", "club"],
+          "antwoord": "Anna is the fastest swimmer in our club.",
+          "ookGoed": ["In our club Anna is the fastest swimmer."],
+          "waarom": "Eerst wie of wat: *Anna*. Dan *is*. Dan *the fastest swimmer*. Dan *in our club*."
+        },
+        {
           "vertaling": "Het is de langste rivier van de wereld.",
           "woorden": ["the", "world", "is", "river", "longest", "in", "the", "it"],
           "antwoord": "It is the longest river in the world.",
@@ -222,11 +310,42 @@
           "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan *the longest river*. Dan *in the world*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Dit is de makkelijkste vraag.",
+          "woorden": ["easier", "question", "easiest", "this", "is", "the"],
+          "over": "easier",
+          "antwoord": "This is the easiest question.",
+          "ookGoed": ["This question is the easiest."],
+          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *the easiest question*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Het is de duurste auto.",
+          "woorden": ["most", "is", "car", "it", "the", "expensive", "more"],
+          "over": "more",
+          "antwoord": "It is the most expensive car.",
+          "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan de rest: *the most expensive car*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij is de beste zangeres.",
+          "woorden": ["is", "best", "better", "she", "singer", "the"],
+          "over": "better",
+          "antwoord": "She is the best singer.",
+          "waarom": "Eerst wie of wat: *she*. Dan *is*. Dan de rest: *the best singer*."
+        },
+        {
           "vertaling": "Maandag is de slechtste dag van de week.",
           "woorden": ["the", "worst", "of", "the", "Monday", "week", "day", "is"],
           "antwoord": "Monday is the worst day of the week.",
           "ookGoed": ["The worst day of the week is Monday."],
           "waarom": "Eerst wie of wat: *Monday*. Dan *is*. Dan de rest: *the worst day of the week*."
+        },
+        {
+          "vertaling": "Hij heeft de hardste stem.",
+          "woorden": ["has", "the", "voice", "he", "loudest"],
+          "antwoord": "He has the loudest voice.",
+          "waarom": "Eerst wie of wat: *he*. Dan *has*. Dan de rest: *the loudest voice*."
         },
         {
           "vertaling": "Zij verkopen de goedkoopste fietsen.",
@@ -248,6 +367,40 @@
           "waarom": "Eerst wie of wat: *our dog*. Dan *is*. Dan de rest: *the sweetest dog in the street*."
         },
         {
+          "opdracht": "Zeg hetzelfde op een andere manier.",
+          "van": "No tree in the park is taller.",
+          "vertaling": "Dit is de hoogste boom van het park.",
+          "woorden": ["is", "park", "the", "the", "tallest", "in", "this", "tree"],
+          "antwoord": "This is the tallest tree in the park.",
+          "ookGoed": ["In the park this is the tallest tree.", "This tree is the tallest in the park."],
+          "waarom": "Het gaat om het meest van allemaal. Dan gebruik je *the* met *est* of *most*."
+        },
+        {
+          "opdracht": "Zeg hetzelfde op een andere manier.",
+          "van": "No boy in my class is smarter than Omar.",
+          "vertaling": "Omar is de slimste jongen van mijn klas.",
+          "woorden": ["boy", "the", "in", "my", "Omar", "class", "is", "smartest"],
+          "antwoord": "Omar is the smartest boy in my class.",
+          "ookGoed": ["In my class Omar is the smartest boy.", "The smartest boy in my class is Omar."],
+          "waarom": "Het gaat om het meest van allemaal. Dan gebruik je *the* met *est* of *most*."
+        },
+        {
+          "opdracht": "Zeg hetzelfde op een andere manier.",
+          "van": "No bag in the shop is cheaper.",
+          "vertaling": "Het is de goedkoopste tas van de winkel.",
+          "woorden": ["cheapest", "it", "is", "in", "the", "bag", "shop", "the"],
+          "antwoord": "It is the cheapest bag in the shop.",
+          "ookGoed": ["In the shop it is the cheapest bag."],
+          "waarom": "Het gaat om het meest van allemaal. Dan gebruik je *the* met *est* of *most*."
+        },
+        {
+          "vertaling": "Dit is de oudste brug van de stad.",
+          "woorden": ["bridge", "this", "is", "oldest", "the", "the", "in", "city"],
+          "antwoord": "This is the oldest bridge in the city.",
+          "ookGoed": ["In the city this is the oldest bridge."],
+          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan *the oldest bridge*. Dan *in the city*."
+        },
+        {
           "vertaling": "Ik ben thuis de jongste.",
           "woorden": ["at", "I", "home", "the", "youngest", "am"],
           "antwoord": "I am the youngest at home.",
@@ -260,6 +413,13 @@
           "antwoord": "That is the most boring book.",
           "ookGoed": ["That book is the most boring."],
           "waarom": "Eerst wie of wat: *that*. Dan *is*. Dan de rest: *the most boring book*."
+        },
+        {
+          "vertaling": "Mijn oma is de oudste vrouw van het dorp.",
+          "woorden": ["the", "oldest", "in", "is", "village", "my", "grandmother", "woman", "the"],
+          "antwoord": "My grandmother is the oldest woman in the village.",
+          "ookGoed": ["In the village my grandmother is the oldest woman."],
+          "waarom": "Eerst wie of wat: *my grandmother*. Dan *is*. Dan *the oldest woman*. Dan *in the village*."
         }
       ]
     },
@@ -317,6 +477,20 @@
           }
         },
         {
+          "woord": "long",
+          "zin": "Today is the ___ day of the year.",
+          "antwoord": "longest",
+          "vertaling": "Vandaag is de langste dag van het jaar.",
+          "waarom": "Achter *long* komt *est*: *longest*.",
+          "fout": {
+            "long": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "longer": "*longer* gebruik je als je er twee vergelijkt, met *than*.",
+            "most long": "Dit is een kort woord. Dan gebruik je geen *most*. Er komt iets achter het woord.",
+            "most longest": "Bijna goed. Hier komt geen *most* voor.",
+            "the longest": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
           "woord": "nice",
           "zin": "You are the ___ person I know.",
           "antwoord": "nicest",
@@ -332,6 +506,53 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "happier",
+          "zin": "He is the ___ man in the world.",
+          "antwoord": "happiest",
+          "vertaling": "Hij is de gelukkigste man van de wereld.",
+          "waarom": "Bij *happy* wordt de y een i: *happiest*.",
+          "fout": {
+            "happy": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "happier": "*happier* gebruik je als je er twee vergelijkt, met *than*.",
+            "most happy": "Dit is een kort woord. Dan gebruik je geen *most*. Er komt iets achter het woord.",
+            "most happiest": "Bijna goed. Hier komt geen *most* voor.",
+            "happyest": "Bijna goed. De y verandert.",
+            "the happiest": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "large",
+          "zin": "That is the ___ shop in Leiden.",
+          "antwoord": "largest",
+          "vertaling": "Dat is de grootste winkel van Leiden.",
+          "waarom": "*large* eindigt al op e. Dan komt er alleen *st* achter: *largest*.",
+          "fout": {
+            "large": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "larger": "*larger* gebruik je als je er twee vergelijkt, met *than*.",
+            "most large": "Dit is een kort woord. Dan gebruik je geen *most*. Er komt iets achter het woord.",
+            "most largest": "Bijna goed. Hier komt geen *most* voor.",
+            "largeest": "Bijna goed. Er staat één e te veel.",
+            "the largest": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "more boring",
+          "zin": "It is the ___ game I know.",
+          "antwoord": "most boring",
+          "vertaling": "Het is het saaiste spel dat ik ken.",
+          "waarom": "*boring* is een lang woord. Dan zet je *most* ervoor.",
+          "fout": {
+            "boring": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "more boring": "*more boring* gebruik je als je er twee vergelijkt, met *than*.",
+            "boringest": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
+            "most boringest": "Bijna goed. Er staat al een woord voor. Dan komt er niets achter.",
+            "the most boring": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
           "woord": "cold",
           "zin": "January is the ___ month here.",
           "antwoord": "coldest",
@@ -343,6 +564,21 @@
             "most cold": "Dit is een kort woord. Dan gebruik je geen *most*. Er komt iets achter het woord.",
             "most coldest": "Bijna goed. Hier komt geen *most* voor.",
             "the coldest": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "woord": "hot",
+          "zin": "This is the ___ room in the school.",
+          "antwoord": "hottest",
+          "vertaling": "Dit is de heetste kamer van de school.",
+          "waarom": "Bij *hot* schrijf je de laatste letter twee keer: *hottest*.",
+          "fout": {
+            "hot": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "hotter": "*hotter* gebruik je als je er twee vergelijkt, met *than*.",
+            "most hot": "Dit is een kort woord. Dan gebruik je geen *most*. Er komt iets achter het woord.",
+            "most hottest": "Bijna goed. Hier komt geen *most* voor.",
+            "hotest": "Bijna goed. Schrijf de laatste letter van het woord twee keer.",
+            "the hottest": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
           }
         },
         {
@@ -391,6 +627,46 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg hetzelfde. Begin met *it is*. Typ de hele zin.",
+          "van": "No room is bigger.",
+          "vertaling": "Het is de grootste kamer.",
+          "antwoord": "It is the biggest room.",
+          "waarom": "Het gaat om het meest van allemaal. Dan gebruik je *the* met *est* of *most*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg hetzelfde. Begin met *she is*. Typ de hele zin.",
+          "van": "No girl is faster.",
+          "vertaling": "Zij is het snelste meisje.",
+          "antwoord": "She is the fastest girl.",
+          "waarom": "Het gaat om het meest van allemaal. Dan gebruik je *the* met *est* of *most*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg hetzelfde. Begin met *this is*. Typ de hele zin.",
+          "van": "No phone is more expensive.",
+          "vertaling": "Dit is de duurste telefoon.",
+          "antwoord": "This is the most expensive phone.",
+          "waarom": "Het gaat om het meest van allemaal. Dan gebruik je *the* met *est* of *most*."
+        },
+        {
+          "woord": "bad",
+          "zin": "It is the ___ hotel in town.",
+          "antwoord": "worst",
+          "vertaling": "Het is het slechtste hotel van de stad.",
+          "waarom": "*bad* is onregelmatig. Het wordt *worst*.",
+          "fout": {
+            "bad": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "worse": "*worse* gebruik je als je er twee vergelijkt, met *than*.",
+            "badest": "*bad* is een onregelmatig woord. Kijk in de uitleg hoe het verandert.",
+            "baddest": "*bad* is een onregelmatig woord. Kijk in de uitleg hoe het verandert.",
+            "most bad": "*bad* is een onregelmatig woord. Kijk in de uitleg hoe het verandert.",
+            "most worst": "Bijna goed. Hier komt geen *most* voor.",
+            "the worst": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
           "woord": "dark",
           "zin": "This is the ___ room in the house.",
           "antwoord": "darkest",
@@ -416,6 +692,20 @@
             "difficultest": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
             "most difficultest": "Bijna goed. Er staat al een woord voor. Dan komt er niets achter.",
             "the most difficult": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
+          }
+        },
+        {
+          "woord": "important",
+          "zin": "She is the ___ person in the film.",
+          "antwoord": "most important",
+          "vertaling": "Zij is de belangrijkste persoon van de film.",
+          "waarom": "*important* is een lang woord. Dan zet je *most* ervoor.",
+          "fout": {
+            "important": "Er staat *the*. Het gaat om het meest van allemaal. Dan verandert het woord.",
+            "more important": "*more important* gebruik je als je er twee vergelijkt, met *than*.",
+            "importantest": "Dit is een lang woord. Dan komt er niets achter. Er komt een woord voor.",
+            "most importantest": "Bijna goed. Er staat al een woord voor. Dan komt er niets achter.",
+            "the most important": "Bijna goed. *the* staat al in de zin. Typ alleen wat er mist."
           }
         }
       ]

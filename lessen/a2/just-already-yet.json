@@ -2,7 +2,7 @@
   "id": "just-already-yet",
   "niveau": "a2",
   "titel": "Present perfect: just, already, yet",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen dat iets net, al of nog niet gebeurd is.",
   "uitleg": [
     {
@@ -50,7 +50,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees de Nederlandse zin. Kies wat past.",
       "vertalingVooraf": true,
       "vragen": [
@@ -88,6 +88,61 @@
           }
         },
         {
+          "zin": "She has ___ left the house. You can still see her!",
+          "opties": ["just", "already", "yet"],
+          "antwoord": "just",
+          "vertaling": "Zij is net de deur uit gegaan. Je kunt haar nog zien!",
+          "waarom": "*just* betekent: net.",
+          "fout": {
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
+            "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Your mum has ___ called.",
+          "opties": ["just", "already", "yet"],
+          "antwoord": "just",
+          "vertaling": "Jouw moeder heeft net gebeld.",
+          "waarom": "*just* betekent: net.",
+          "fout": {
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
+            "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I have ever washed my hands.", "I have just washed my hands.", "I have yet washed my hands."],
+          "antwoord": "I have just washed my hands.",
+          "vertaling": "Ik heb net mijn handen gewassen.",
+          "waarom": "*just* betekent: net.",
+          "fout": {
+            "I have ever washed my hands.": "*ever* betekent: ooit. Past dat hier?",
+            "I have yet washed my hands.": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["They haven't sold the house yet.", "They haven't sold the house already.", "They haven't sold the house just."],
+          "antwoord": "They haven't sold the house yet.",
+          "vertaling": "Zij hebben het huis nog niet verkocht.",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "fout": {
+            "They haven't sold the house already.": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
+            "They haven't sold the house just.": "*just* betekent: net. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He has yet had three cups of tea.", "He has just had three cups of tea.", "He has already had three cups of tea."],
+          "antwoord": "He has already had three cups of tea.",
+          "vertaling": "Hij heeft al drie koppen thee op.",
+          "waarom": "*already* betekent: al.",
+          "fout": {
+            "He has yet had three cups of tea.": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?",
+            "He has just had three cups of tea.": "*just* betekent: net. Past dat hier?"
+          }
+        },
+        {
           "zin": "Have you done your homework ___?",
           "opties": ["just", "yet", "never"],
           "antwoord": "yet",
@@ -99,13 +154,13 @@
           }
         },
         {
-          "zin": "Your mum has ___ called.",
+          "zin": "I don't need a ticket. I have ___ paid.",
           "opties": ["just", "already", "yet"],
-          "antwoord": "just",
-          "vertaling": "Jouw moeder heeft net gebeld.",
-          "waarom": "*just* betekent: net.",
+          "antwoord": "already",
+          "vertaling": "Ik heb geen kaartje nodig. Ik heb al betaald.",
+          "waarom": "*already* betekent: al.",
           "fout": {
-            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
+            "just": "*just* betekent: net. Past dat hier?",
             "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
           }
         },
@@ -143,6 +198,47 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We haven't had lunch ___.",
+          "foutWoord": "already",
+          "antwoord": "yet",
+          "vertaling": "Wij hebben nog niet geluncht.",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "tip": "Kijk naar *just*, *already* of *yet*, en naar het werkwoord. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My dad has ___ washed the car.",
+          "foutWoord": "yet",
+          "antwoord": "already",
+          "vertaling": "Mijn vader heeft de auto al gewassen.",
+          "waarom": "*already* betekent: al.",
+          "tip": "Kijk naar *just*, *already* of *yet*, en naar het werkwoord. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I have just ___ you a photo.",
+          "foutWoord": "send",
+          "antwoord": "sent",
+          "vertaling": "Ik heb jou net een foto gestuurd.",
+          "waarom": "Na *have* komt het voltooid deelwoord: *sent*.",
+          "tip": "Kijk naar *just*, *already* of *yet*, en naar het werkwoord. Wat klopt er niet?"
+        },
+        {
+          "zin": "The teacher hasn't checked our tests ___.",
+          "opties": ["just", "already", "yet"],
+          "antwoord": "yet",
+          "vertaling": "De docent heeft onze toetsen nog niet nagekeken.",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?",
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?"
+          }
+        },
+        {
           "zin": "You have ___ told me that three times!",
           "opties": ["just", "already", "yet"],
           "antwoord": "already",
@@ -155,13 +251,24 @@
         },
         {
           "zin": "Has the postman been ___?",
-          "opties": ["yet", "just", "ever"],
+          "opties": ["just", "ever", "yet"],
           "antwoord": "yet",
           "vertaling": "Is de postbode al geweest?",
           "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
           "fout": {
             "just": "*just* betekent: net. Past dat hier?",
             "ever": "*ever* betekent: ooit. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Has your sister found a job ___?",
+          "opties": ["yet", "just", "never"],
+          "antwoord": "yet",
+          "vertaling": "Heeft jouw zus al een baan gevonden?",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?",
+            "never": "*never* betekent: nog nooit. Past dat hier?"
           }
         }
       ]
@@ -182,6 +289,12 @@
           "waarom": "*just* staat voor het werkwoord: *made*."
         },
         {
+          "vertaling": "Zij heeft net de dokter gebeld.",
+          "woorden": ["just", "the", "has", "she", "doctor", "called"],
+          "antwoord": "She has just called the doctor.",
+          "waarom": "*just* staat voor het werkwoord: *called*."
+        },
+        {
           "vertaling": "Mijn docent heeft nog geen antwoord gegeven.",
           "woorden": ["teacher", "answered", "hasn't", "yet", "my"],
           "antwoord": "My teacher hasn't answered yet.",
@@ -196,9 +309,49 @@
           "waarom": "*already* staat voor het werkwoord: *had*."
         },
         {
+          "vertaling": "Ik heb mijn toetje al opgegeten.",
+          "woorden": ["have", "I", "eaten", "my", "already", "dessert"],
+          "antwoord": "I have already eaten my dessert.",
+          "ookGoed": ["I have eaten my dessert already."],
+          "waarom": "*already* staat voor het werkwoord: *eaten*."
+        },
+        {
+          "opdracht": "Maak een goede zin of een goede vraag. Let op de plek van *just*, *already* en *yet*. Eén woord blijft over.",
+          "vertaling": "Ik heb die bladzijde al gelezen.",
+          "woorden": ["read", "already", "yet", "that", "page", "have", "I"],
+          "over": "yet",
+          "antwoord": "I have already read that page.",
+          "ookGoed": ["I have read that page already."],
+          "waarom": "*already* staat voor het werkwoord: *read*."
+        },
+        {
+          "opdracht": "Maak een goede zin of een goede vraag. Let op de plek van *just*, *already* en *yet*. Eén woord blijft over.",
+          "vertaling": "Wij zijn nog niet begonnen.",
+          "woorden": ["started", "yet", "we", "aren't", "haven't"],
+          "over": "aren't",
+          "antwoord": "We haven't started yet.",
+          "ookGoed": ["We haven't yet started."],
+          "waarom": "*yet* staat aan het eind van de zin."
+        },
+        {
+          "opdracht": "Maak een goede zin of een goede vraag. Let op de plek van *just*, *already* en *yet*. Eén woord blijft over.",
+          "vertaling": "De kat is net thuisgekomen.",
+          "woorden": ["cat", "is", "the", "has", "just", "come", "home"],
+          "over": "is",
+          "antwoord": "The cat has just come home.",
+          "waarom": "*just* staat voor het werkwoord: *come*."
+        },
+        {
           "vertaling": "Heb jij mijn berichtje al gelezen?",
           "woorden": ["my", "message", "read", "you", "yet", "have"],
           "antwoord": "Have you read my message yet?",
+          "waarom": "*yet* staat aan het eind van de zin."
+        },
+        {
+          "vertaling": "Zij hebben nog niet betaald.",
+          "woorden": ["paid", "yet", "haven't", "they"],
+          "antwoord": "They haven't paid yet.",
+          "ookGoed": ["They haven't yet paid."],
           "waarom": "*yet* staat aan het eind van de zin."
         },
         {
@@ -208,11 +361,43 @@
           "waarom": "*just* staat voor het werkwoord: *started*."
         },
         {
+          "vertaling": "Heeft zij haar tas al ingepakt?",
+          "woorden": ["bag", "she", "packed", "has", "yet", "her"],
+          "antwoord": "Has she packed her bag yet?",
+          "waarom": "*yet* staat aan het eind van de zin."
+        },
+        {
           "vertaling": "Zij heeft al een cadeau gekocht.",
           "woorden": ["already", "has", "a", "bought", "present", "she"],
           "antwoord": "She has already bought a present.",
           "ookGoed": ["She has bought a present already."],
           "waarom": "*already* staat voor het werkwoord: *bought*."
+        },
+        {
+          "opdracht": "Zet *just* in de zin.",
+          "van": "She has bought a new phone.",
+          "vertaling": "Zij heeft net een nieuwe telefoon gekocht.",
+          "woorden": ["new", "just", "she", "a", "bought", "phone", "has"],
+          "antwoord": "She has just bought a new phone.",
+          "waarom": "*just* staat tussen *have* of *has* en het voltooid deelwoord."
+        },
+        {
+          "opdracht": "Zet *already* in de zin.",
+          "van": "He has done the shopping.",
+          "vertaling": "Hij heeft de boodschappen al gedaan.",
+          "woorden": ["has", "already", "shopping", "he", "the", "done"],
+          "antwoord": "He has already done the shopping.",
+          "ookGoed": ["He has done the shopping already."],
+          "waarom": "*already* staat voor het voltooid deelwoord. Achteraan mag ook."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *yet*.",
+          "van": "They have arrived.",
+          "vertaling": "Zij zijn nog niet aangekomen.",
+          "woorden": ["haven't", "arrived", "they", "yet"],
+          "antwoord": "They haven't arrived yet.",
+          "ookGoed": ["They haven't yet arrived."],
+          "waarom": "In een zin met niet staat *yet* aan het eind."
         },
         {
           "vertaling": "Onze pizza's zijn er nog niet.",
@@ -222,9 +407,21 @@
           "waarom": "*yet* staat aan het eind van de zin."
         },
         {
+          "vertaling": "De film is net afgelopen.",
+          "woorden": ["has", "the", "just", "film", "finished"],
+          "antwoord": "The film has just finished.",
+          "waarom": "*just* staat voor het werkwoord: *finished*."
+        },
+        {
           "vertaling": "Heeft hij zijn portemonnee al gevonden?",
           "woorden": ["yet", "has", "found", "his", "wallet", "he"],
           "antwoord": "Has he found his wallet yet?",
+          "waarom": "*yet* staat aan het eind van de zin."
+        },
+        {
+          "vertaling": "Hebben jouw ouders je rapport al gezien?",
+          "woorden": ["report", "your", "seen", "have", "parents", "your", "yet"],
+          "antwoord": "Have your parents seen your report yet?",
           "waarom": "*yet* staat aan het eind van de zin."
         }
       ]
@@ -270,6 +467,18 @@
           }
         },
         {
+          "zin": "Have you finished your drink ___?",
+          "antwoord": "yet",
+          "ookGoed": {
+            "already": "*already* kan ook, als je verbaasd bent dat het zo snel gaat. Meestal staat in een vraag *yet*."
+          },
+          "vertaling": "Heb jij je drankje al op?",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?"
+          }
+        },
+        {
           "zin": "Have they arrived ___?",
           "antwoord": "yet",
           "ookGoed": {
@@ -282,9 +491,55 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "already",
+          "zin": "The train hasn't left ___.",
+          "antwoord": "yet",
+          "vertaling": "De trein is nog niet vertrokken.",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?",
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "yet",
+          "zin": "She has ___ seen the photos.",
+          "antwoord": "already",
+          "vertaling": "Zij heeft de foto's al gezien.",
+          "waarom": "*already* betekent: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?",
+            "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "yet",
+          "zin": "I have ___ heard the news.",
+          "antwoord": "just",
+          "vertaling": "Ik heb net het nieuws gehoord.",
+          "waarom": "*just* betekent: net.",
+          "fout": {
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
+            "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
           "zin": "The baby has ___ fallen asleep. Be quiet!",
           "antwoord": "just",
           "vertaling": "De baby is net in slaap gevallen. Wees stil!",
+          "waarom": "*just* betekent: net.",
+          "fout": {
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
+            "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
+          "zin": "He has ___ washed the floor, so take off your shoes!",
+          "antwoord": "just",
+          "vertaling": "Hij heeft net de vloer gedweild, dus trek je schoenen uit!",
           "waarom": "*just* betekent: net.",
           "fout": {
             "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?",
@@ -322,6 +577,41 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zet *just* in de zin. Typ de hele zin.",
+          "van": "He has fallen off his bike.",
+          "vertaling": "Hij is net van zijn fiets gevallen.",
+          "antwoord": "He has just fallen off his bike.",
+          "waarom": "*just* staat tussen *have* of *has* en het voltooid deelwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet *already* in de zin. Typ de hele zin.",
+          "van": "We have paid the bill.",
+          "vertaling": "Wij hebben de rekening al betaald.",
+          "antwoord": "We have already paid the bill.",
+          "ookGoed": ["We have paid the bill already."],
+          "waarom": "*already* staat voor het voltooid deelwoord. Achteraan mag ook."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Gebruik *yet*. Typ de hele zin.",
+          "van": "You have met the new neighbours.",
+          "vertaling": "Heb jij de nieuwe buren al ontmoet?",
+          "antwoord": "Have you met the new neighbours yet?",
+          "waarom": "In een vraag staat *yet* aan het eind."
+        },
+        {
+          "zin": "I don't want any more cake. I have ___ eaten two pieces.",
+          "antwoord": "already",
+          "vertaling": "Ik wil geen taart meer. Ik heb al twee stukken op.",
+          "waarom": "*already* betekent: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?",
+            "yet": "*yet* staat achteraan, bij een vraag of een zin met niet. Past dat hier?"
+          }
+        },
+        {
           "zin": "Don't buy any bread. I have ___ bought some.",
           "antwoord": "already",
           "vertaling": "Koop geen brood. Ik heb het al gekocht.",
@@ -342,21 +632,31 @@
           "fout": {
             "just": "*just* betekent: net. Past dat hier?"
           }
+        },
+        {
+          "zin": "The new shop hasn't opened ___.",
+          "antwoord": "yet",
+          "vertaling": "De nieuwe winkel is nog niet open.",
+          "waarom": "*yet* staat achteraan. Met niet betekent het: nog niet. In een vraag betekent het: al.",
+          "fout": {
+            "just": "*just* betekent: net. Past dat hier?",
+            "already": "*already* betekent: al, eerder dan je dacht. Past dat hier?"
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Typ de woorden die erbij staan in de goede vorm, met *have* of *has*. Denk ook aan de volgorde.",
-      "verhaal": "Our holiday starts tomorrow",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt twee dingen nodig: *have* of *has*, en de goede vorm van het werkwoord. Kijk in de uitleg."
       },
       "vragen": [
         {
+          "tekst": "Our holiday starts tomorrow",
           "woord": "already + pack",
           "zin": "We are going on holiday tomorrow. Mum ___ her suitcase.",
           "antwoord": "has already packed",
@@ -527,6 +827,262 @@
             "has climbed": "Bijna goed. *just* mist nog.",
             "has climbed just": "Bijna goed. *just* staat voor het werkwoord.",
             "just has climbed": "Bijna goed. *just* staat achter *has*."
+          }
+        },
+        {
+          "tekst": "Moving house",
+          "woord": "just + move",
+          "zin": "Hi, Grandma! We ___ to our new flat.",
+          "antwoord": "have just moved",
+          "vertaling": "Hoi oma! Wij zijn net naar onze nieuwe flat verhuisd.",
+          "waarom": "Bij *we* hoort *have*. Dan *just*. Achter *move* komt alleen nog een *d*: *moved*.",
+          "fout": {
+            "has just moved": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "have just move": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have just moving": "Na *have* en *has* komt geen *ing*.",
+            "am just moved": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is just moved": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are just moved": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "just moved": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have moved": "Bijna goed. *just* mist nog.",
+            "have moved just": "Bijna goed. *just* staat voor het werkwoord.",
+            "just have moved": "Bijna goed. *just* staat achter *have*."
+          }
+        },
+        {
+          "woord": "already + break",
+          "zin": "Dad ___ a lamp!",
+          "antwoord": "has already broken",
+          "vertaling": "Papa heeft al een lamp kapotgemaakt!",
+          "waarom": "*Dad* is net als *he*. Daar hoort *has* bij. Dan *already*. De vorm van *break* is *broken*.",
+          "fout": {
+            "have already broken": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *Dad*.",
+            "has already break": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has already broke": "Bijna goed. *broke* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has already breaked": "Bijna goed. *break* krijgt geen *ed*.",
+            "has already breaking": "Na *have* en *has* komt geen *ing*.",
+            "am already broken": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is already broken": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are already broken": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "already broken": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "already broke": "Die vorm gebruik je als je zegt wanneer het was. Welk woord hoort er nog bij?",
+            "has broken": "Bijna goed. *already* mist nog.",
+            "has broken already": "Bijna goed. *already* staat voor het werkwoord.",
+            "already has broken": "Bijna goed. *already* staat achter *has*."
+          }
+        },
+        {
+          "woord": "not find",
+          "zin": "I ___ my phone charger yet.",
+          "antwoord": "haven't found",
+          "ookGoed": {
+            "have not found": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Ik heb mijn oplader nog niet gevonden.",
+          "waarom": "Bij *I* hoort *haven't*. De vorm van *find* is *found*.",
+          "fout": {
+            "hasn't found": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "has not found": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "haven't find": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't finded": "Bijna goed. *find* krijgt geen *ed*.",
+            "haven't finding": "Na *have* en *has* komt geen *ing*.",
+            "amn't found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't found": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "found": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have found": "Bijna goed. Er staat ook *not* bij.",
+            "didn't find": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't find": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't find": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "just + make",
+          "zin": "Mum ___ tea, but we can't find the cups.",
+          "antwoord": "has just made",
+          "vertaling": "Mama heeft net thee gezet, maar we kunnen de kopjes niet vinden.",
+          "waarom": "*Mum* is net als *she*. Daar hoort *has* bij. Dan *just*. De vorm van *make* is *made*.",
+          "fout": {
+            "have just made": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *Mum*.",
+            "has just make": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has just maked": "Bijna goed. *make* krijgt geen *ed*.",
+            "has just making": "Na *have* en *has* komt geen *ing*.",
+            "am just made": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is just made": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are just made": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "just made": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has made": "Bijna goed. *just* mist nog.",
+            "has made just": "Bijna goed. *just* staat voor het werkwoord.",
+            "just has made": "Bijna goed. *just* staat achter *has*."
+          }
+        },
+        {
+          "woord": "not come",
+          "zin": "The cat ___ out of its box yet.",
+          "antwoord": "hasn't come",
+          "ookGoed": {
+            "has not come": "*has not* is de lange vorm van *hasn't*. Dat is ook goed."
+          },
+          "vertaling": "De kat is nog niet uit haar doos gekomen.",
+          "waarom": "*The cat*: dat is er één, net als *it*. Daar hoort *hasn't* bij. De vorm van *come* is *come*.",
+          "fout": {
+            "haven't come": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the cat*.",
+            "have not come": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the cat*.",
+            "hasn't came": "Bijna goed. *came* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "hasn't comed": "Bijna goed. *come* krijgt geen *ed*.",
+            "hasn't coming": "Na *have* en *has* komt geen *ing*.",
+            "amn't come": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't come": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't come": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "come": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has come": "Bijna goed. Er staat ook *not* bij.",
+            "didn't come": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't come": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't come": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "already + call",
+          "zin": "And you ___ three times today!",
+          "antwoord": "have already called",
+          "vertaling": "En jij hebt vandaag al drie keer gebeld!",
+          "waarom": "Bij *you* hoort *have*. Dan *already*. Achter *call* komt *ed*: *called*.",
+          "fout": {
+            "has already called": "*has* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+            "have already call": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have already calling": "Na *have* en *has* komt geen *ing*.",
+            "am already called": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is already called": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are already called": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "already called": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have called": "Bijna goed. *already* mist nog.",
+            "have called already": "Bijna goed. *already* staat voor het werkwoord.",
+            "already have called": "Bijna goed. *already* staat achter *have*."
+          }
+        },
+        {
+          "tekst": "Ready for school?",
+          "woord": "you + brush",
+          "zin": "Mum: Sam! ___ your teeth yet?",
+          "antwoord": "have you brushed",
+          "vertaling": "Mama: Sam! Heb je je tanden al gepoetst?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Achter *brush* komt *ed*: *brushed*.",
+          "fout": {
+            "has you brushed": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you brush": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you brushing": "Na *have* en *has* komt geen *ing*.",
+            "am you brushed": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you brushed": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you brushed": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have brushed": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you brush": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*."
+          }
+        },
+        {
+          "woord": "already + pack",
+          "zin": "Sam: Yes! And I ___ my bag.",
+          "antwoord": "have already packed",
+          "vertaling": "Sam: Ja! En ik heb mijn tas al ingepakt.",
+          "waarom": "Bij *I* hoort *have*. Dan *already*. Achter *pack* komt *ed*: *packed*.",
+          "fout": {
+            "has already packed": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have already pack": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have already packing": "Na *have* en *has* komt geen *ing*.",
+            "am already packed": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is already packed": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are already packed": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "already packed": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have packed": "Bijna goed. *already* mist nog.",
+            "have packed already": "Bijna goed. *already* staat voor het werkwoord.",
+            "already have packed": "Bijna goed. *already* staat achter *have*."
+          }
+        },
+        {
+          "woord": "not eat",
+          "zin": "Mum: Good. But you ___ your breakfast yet.",
+          "antwoord": "haven't eaten",
+          "ookGoed": {
+            "have not eaten": "*have not* is de lange vorm van *haven't*. Dat is ook goed."
+          },
+          "vertaling": "Mama: Goed. Maar je hebt je ontbijt nog niet opgegeten.",
+          "waarom": "Bij *you* hoort *haven't*. De vorm van *eat* is *eaten*.",
+          "fout": {
+            "hasn't eaten": "*has* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+            "has not eaten": "*has* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+            "haven't eat": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "haven't ate": "Bijna goed. *ate* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "haven't eated": "Bijna goed. *eat* krijgt geen *ed*.",
+            "haven't eating": "Na *have* en *has* komt geen *ing*.",
+            "amn't eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "isn't eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "aren't eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "eaten": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have eaten": "Bijna goed. Er staat ook *not* bij.",
+            "didn't eat": "Hier gebruik je *haven't* of *hasn't*.",
+            "don't eat": "Hier gebruik je *haven't* of *hasn't*.",
+            "doesn't eat": "Hier gebruik je *haven't* of *hasn't*."
+          }
+        },
+        {
+          "woord": "just + eat",
+          "zin": "Sam: That's right. The dog ___ it!",
+          "antwoord": "has just eaten",
+          "vertaling": "Sam: Dat klopt. De hond heeft het net opgegeten!",
+          "waarom": "*The dog*: dat is er één, net als *it*. Daar hoort *has* bij. Dan *just*. De vorm van *eat* is *eaten*.",
+          "fout": {
+            "have just eaten": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the dog*.",
+            "has just eat": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has just ate": "Bijna goed. *ate* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has just eated": "Bijna goed. *eat* krijgt geen *ed*.",
+            "has just eating": "Na *have* en *has* komt geen *ing*.",
+            "am just eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is just eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are just eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "just eaten": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "just ate": "Die vorm gebruik je als je zegt wanneer het was. Welk woord hoort er nog bij?",
+            "has eaten": "Bijna goed. *just* mist nog.",
+            "has eaten just": "Bijna goed. *just* staat voor het werkwoord.",
+            "just has eaten": "Bijna goed. *just* staat achter *has*."
+          }
+        },
+        {
+          "woord": "just + stop",
+          "zin": "Mum: Oh no! Hurry up! The bus ___ at the corner.",
+          "antwoord": "has just stopped",
+          "vertaling": "Mama: O nee! Schiet op! De bus is net op de hoek gestopt.",
+          "waarom": "*The bus*: dat is er één, net als *it*. Daar hoort *has* bij. Dan *just*. Bij *stop* schrijf je de laatste letter twee keer: *stopped*.",
+          "fout": {
+            "have just stopped": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the bus*.",
+            "has just stop": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has just stopping": "Na *have* en *has* komt geen *ing*.",
+            "am just stopped": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is just stopped": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are just stopped": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "just stopped": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has stopped": "Bijna goed. *just* mist nog.",
+            "has stopped just": "Bijna goed. *just* staat voor het werkwoord.",
+            "just has stopped": "Bijna goed. *just* staat achter *has*."
+          }
+        },
+        {
+          "woord": "already + start",
+          "zin": "Sam: It's Saturday, Mum! The weekend ___!",
+          "antwoord": "has already started",
+          "ookGoed": {
+            "has started already": "Dat kan ook. Meestal staat *already* voor het voltooid deelwoord."
+          },
+          "vertaling": "Sam: Het is zaterdag, mam! Het weekend is al begonnen!",
+          "waarom": "*The weekend*: dat is er één, net als *it*. Daar hoort *has* bij. Dan *already*. Achter *start* komt *ed*: *started*.",
+          "fout": {
+            "have already started": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *the weekend*.",
+            "has already start": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has already starting": "Na *have* en *has* komt geen *ing*.",
+            "am already started": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is already started": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are already started": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "already started": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has started": "Bijna goed. *already* mist nog.",
+            "already has started": "Bijna goed. *already* staat achter *has*."
           }
         }
       ]

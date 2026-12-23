@@ -2,7 +2,7 @@
   "id": "there-was",
   "niveau": "a2",
   "titel": "There was, there were",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vertellen wat er vroeger was.",
   "uitleg": [
     {
@@ -56,7 +56,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Eén of meer? Kies wat past.",
       "vragen": [
         {
@@ -83,7 +83,7 @@
         },
         {
           "zin": "There ___ a lot of rain last winter.",
-          "opties": ["were", "is", "was"],
+          "opties": ["was", "were", "is"],
           "antwoord": "was",
           "vertaling": "Er viel vorige winter veel regen.",
           "waarom": "*A lot of rain* kun je niet tellen. Dan gebruik je *was*.",
@@ -93,14 +93,61 @@
           }
         },
         {
+          "zin": "There ___ three rabbits in the snow this morning.",
+          "opties": ["was", "are", "were"],
+          "antwoord": "were",
+          "vertaling": "Er zaten vanochtend drie konijnen in de sneeuw.",
+          "waarom": "*Three rabbits*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Three rabbits*: dat zijn er meer.",
+            "are": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
           "zin": "There ___ any buses yesterday, so I walked.",
-          "opties": ["weren't", "wasn't", "aren't"],
+          "opties": ["wasn't", "aren't", "weren't"],
           "antwoord": "weren't",
           "vertaling": "Er reden gisteren geen bussen, dus ik ging lopen.",
           "waarom": "*Buses*: dat zeg je bij meer dan één. Dan gebruik je *weren't*.",
           "fout": {
             "wasn't": "Bij één gebruik je *wasn't*. *Buses*: dat zeg je bij meer dan één.",
             "aren't": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Yesterday we had to wait for an hour.",
+          "opties": ["There were an accident on the road.", "There was an accident on the road.", "There is an accident on the road."],
+          "antwoord": "There was an accident on the road.",
+          "vertaling": "Gisteren moesten we een uur wachten.\nEr was een ongeluk op de weg.",
+          "waarom": "*An accident*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "There were an accident on the road.": "Bij meer dan één gebruik je *were*. *An accident*: dat is er één.",
+            "There is an accident on the road.": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "The museum was almost empty.",
+          "opties": ["There was only four visitors.", "There are only four visitors.", "There were only four visitors."],
+          "antwoord": "There were only four visitors.",
+          "vertaling": "Het museum was bijna leeg.\nEr waren maar vier bezoekers.",
+          "waarom": "*Four visitors*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "There was only four visitors.": "Bij één gebruik je *was*. *Four visitors*: dat zijn er meer.",
+            "There are only four visitors.": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "It was so cold in our tent!",
+          "opties": ["There was ice on my sleeping bag.", "There were ice on my sleeping bag.", "There is ice on my sleeping bag."],
+          "antwoord": "There was ice on my sleeping bag.",
+          "vertaling": "Het was zo koud in onze tent!\nEr zat ijs op mijn slaapzak.",
+          "waarom": "*Ice* kun je niet tellen. Dan gebruik je *was*.",
+          "fout": {
+            "There were ice on my sleeping bag.": "Bij meer dan één gebruik je *were*. *Ice* kun je niet tellen.",
+            "There is ice on my sleeping bag.": "Dat gebruik je voor nu. Hier is het al voorbij."
           }
         },
         {
@@ -115,8 +162,19 @@
           }
         },
         {
+          "zin": "There ___ a loud bang in the middle of the night.",
+          "opties": ["was", "were", "is"],
+          "antwoord": "was",
+          "vertaling": "Er was midden in de nacht een harde knal.",
+          "waarom": "*A loud bang*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *A loud bang*: dat is er één.",
+            "is": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
           "zin": "There ___ any milk, so I drank water.",
-          "opties": ["weren't", "wasn't", "isn't"],
+          "opties": ["wasn't", "weren't", "isn't"],
           "antwoord": "wasn't",
           "vertaling": "Er was geen melk, dus ik dronk water.",
           "waarom": "*Milk* kun je niet tellen. Dan gebruik je *wasn't*.",
@@ -138,7 +196,7 @@
         },
         {
           "zin": "Was there a test yesterday? No, there ___.",
-          "opties": ["wasn't", "weren't", "didn't"],
+          "opties": ["weren't", "wasn't", "didn't"],
           "antwoord": "wasn't",
           "vertaling": "Was er gisteren een toets? Nee.",
           "waarom": "Een kort antwoord heeft hetzelfde woord als de vraag: *was*. Bij *no* wordt dat *wasn't*.",
@@ -148,8 +206,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There ___ a hundred people at the wedding.",
+          "foutWoord": "was",
+          "antwoord": "were",
+          "vertaling": "Er waren honderd mensen op de bruiloft.",
+          "waarom": "*A hundred people*: dat zijn er meer. Dan gebruik je *were*.",
+          "tip": "Kijk naar *was* en *were*. Hoeveel zijn het er?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There ___ a lot of water on the floor.",
+          "foutWoord": "were",
+          "antwoord": "was",
+          "vertaling": "Er lag veel water op de vloer.",
+          "waarom": "*A lot of water* kun je niet tellen. Dan gebruik je *was*.",
+          "tip": "Kijk naar *was* en *were*. Hoeveel zijn het er?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ there any boys in your dance class?",
+          "foutWoord": "Was",
+          "antwoord": "were",
+          "vertaling": "Zaten er jongens in jouw dansgroep?",
+          "waarom": "*Boys*: dat zeg je bij meer dan één. Dan gebruik je *were*.",
+          "tip": "Kijk naar *was* en *were*. Hoeveel zijn het er?"
+        },
+        {
+          "zin": "___ there any food at the meeting last night?",
+          "opties": ["were", "is", "was"],
+          "antwoord": "was",
+          "vertaling": "Was er gisteravond eten bij de vergadering?",
+          "waarom": "*Food* kun je niet tellen. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *Food* kun je niet tellen.",
+            "is": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
           "zin": "A hundred years ago there ___ no mobile phones.",
-          "opties": ["was", "are", "were"],
+          "opties": ["was", "were", "are"],
           "antwoord": "were",
           "vertaling": "Honderd jaar geleden waren er geen mobiele telefoons.",
           "waarom": "*Mobile phones*: dat zeg je bij meer dan één. Dan gebruik je *were*.",
@@ -167,6 +266,17 @@
           "fout": {
             "were": "Bij meer dan één gebruik je *were*. *One apple*: dat is er één.",
             "is": "Dat gebruik je voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "zin": "There ___ any tickets left, so we went home.",
+          "opties": ["wasn't", "weren't", "aren't"],
+          "antwoord": "weren't",
+          "vertaling": "Er waren geen kaartjes meer, dus wij gingen naar huis.",
+          "waarom": "*Tickets*: dat zeg je bij meer dan één. Dan gebruik je *weren't*.",
+          "fout": {
+            "wasn't": "Bij één gebruik je *wasn't*. *Tickets*: dat zeg je bij meer dan één.",
+            "aren't": "Dat gebruik je voor nu. Hier is het al voorbij."
           }
         }
       ]
@@ -188,6 +298,13 @@
           "waarom": "Eerst *there*, dan *was*. Daarna komt wat er was: *a big storm*."
         },
         {
+          "vertaling": "Er stonden veel auto's voor de school.",
+          "woorden": ["cars", "lot", "school", "front", "a", "of", "of", "were", "there", "in", "the"],
+          "antwoord": "There were a lot of cars in front of the school.",
+          "ookGoed": ["In front of the school there were a lot of cars."],
+          "waarom": "Eerst *there*, dan *were*. Daarna komt wat er was: *a lot of cars*."
+        },
+        {
           "vertaling": "Er lagen vijf eieren in de koelkast.",
           "woorden": ["the", "five", "there", "fridge", "eggs", "were", "in"],
           "antwoord": "There were five eggs in the fridge.",
@@ -202,11 +319,50 @@
           "waarom": "Eerst *there*, dan *wasn't*. Daarna komt wat er was: *a lift*."
         },
         {
+          "vertaling": "Er hing een rare geur in het lokaal.",
+          "woorden": ["in", "classroom", "a", "funny", "smell", "there", "was", "the"],
+          "antwoord": "There was a funny smell in the classroom.",
+          "ookGoed": ["In the classroom there was a funny smell."],
+          "waarom": "Eerst *there*, dan *was*. Daarna komt wat er was: *a funny smell*."
+        },
+        {
+          "opdracht": "Vertel of vraag wat er was. Eén woord blijft over.",
+          "vertaling": "Er stonden zes stoelen om de tafel.",
+          "woorden": ["chairs", "the", "were", "there", "six", "table", "around", "was"],
+          "over": "was",
+          "antwoord": "There were six chairs around the table.",
+          "ookGoed": ["Around the table there were six chairs."],
+          "waarom": "Eerst *there*, dan *were*. Daarna komt wat er was: *six chairs*."
+        },
+        {
+          "opdracht": "Vertel of vraag wat er was. Eén woord blijft over.",
+          "vertaling": "Zaten er fouten in mijn mail?",
+          "woorden": ["there", "in", "email", "was", "were", "any", "my", "mistakes"],
+          "over": "was",
+          "antwoord": "Were there any mistakes in my email?",
+          "waarom": "Een vraag begint met *were*. Dan *there*, en dan wat er was: *any mistakes*."
+        },
+        {
+          "opdracht": "Vertel of vraag wat er was. Eén woord blijft over.",
+          "vertaling": "Er lag geen sleutel onder de mat.",
+          "woorden": ["weren't", "mat", "wasn't", "a", "the", "key", "there", "under"],
+          "over": "weren't",
+          "antwoord": "There wasn't a key under the mat.",
+          "ookGoed": ["Under the mat there wasn't a key."],
+          "waarom": "Eerst *there*, dan *wasn't*. Daarna komt wat er was: *a key*."
+        },
+        {
           "vertaling": "Er waren geen winkels bij het strand.",
           "woorden": ["the", "there", "any", "weren't", "shops", "beach", "near"],
           "antwoord": "There weren't any shops near the beach.",
           "ookGoed": ["Near the beach there weren't any shops."],
           "waarom": "Eerst *there*, dan *weren't*. Daarna komt wat er was: *any shops*."
+        },
+        {
+          "vertaling": "Was er een probleem met de computer?",
+          "woorden": ["with", "a", "problem", "computer", "the", "was", "there"],
+          "antwoord": "Was there a problem with the computer?",
+          "waarom": "Een vraag begint met *was*. Dan *there*, en dan wat er was: *a problem*."
         },
         {
           "vertaling": "Was er een zwembad bij het hotel?",
@@ -215,10 +371,42 @@
           "waarom": "Een vraag begint met *was*. Dan *there*, en dan wat er was: *a swimming pool*."
         },
         {
+          "vertaling": "Er waren gisteren geen wolken.",
+          "woorden": ["any", "weren't", "there", "clouds", "yesterday"],
+          "antwoord": "There weren't any clouds yesterday.",
+          "ookGoed": ["Yesterday there weren't any clouds."],
+          "waarom": "Eerst *there*, dan *weren't*. Daarna komt wat er was: *any clouds*."
+        },
+        {
           "vertaling": "Waren er dieren op de boerderij?",
           "woorden": ["any", "were", "animals", "there", "farm", "on", "the"],
           "antwoord": "Were there any animals on the farm?",
           "waarom": "Een vraag begint met *were*. Dan *there*, en dan wat er was: *any animals*."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "There was a garden behind the house.",
+          "vertaling": "Was er een tuin achter het huis?",
+          "woorden": ["there", "the", "was", "a", "behind", "house", "garden"],
+          "antwoord": "Was there a garden behind the house?",
+          "waarom": "Bij een vraag staat *was* of *were* vooraan. Daarna komt *there*."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "There were two beds in the room.",
+          "vertaling": "Stonden er twee bedden in de kamer?",
+          "woorden": ["two", "beds", "there", "were", "room", "in", "the"],
+          "antwoord": "Were there two beds in the room?",
+          "waarom": "Bij een vraag staat *was* of *were* vooraan. Daarna komt *there*."
+        },
+        {
+          "opdracht": "Maak de zin met niet.",
+          "van": "There was a doctor on the plane.",
+          "vertaling": "Er was geen dokter in het vliegtuig.",
+          "woorden": ["a", "the", "doctor", "plane", "there", "on", "wasn't"],
+          "antwoord": "There wasn't a doctor on the plane.",
+          "ookGoed": ["On the plane there wasn't a doctor."],
+          "waarom": "Er was één dokter: *was*. Bij niet wordt dat *wasn't*."
         },
         {
           "vertaling": "Er was vanochtend een brief voor jou.",
@@ -228,10 +416,23 @@
           "waarom": "Eerst *there*, dan *was*. Daarna komt wat er was: *a letter*."
         },
         {
+          "vertaling": "Hoeveel vragen zaten er in de quiz?",
+          "woorden": ["quiz", "questions", "how", "were", "the", "there", "many", "in"],
+          "antwoord": "How many questions were there in the quiz?",
+          "waarom": "Eerst wat je wilt weten: *how many questions*. Dan *were*, en dan *there*."
+        },
+        {
           "vertaling": "Hoeveel mensen waren er op het feest?",
           "woorden": ["people", "how", "the", "were", "at", "party", "many", "there"],
           "antwoord": "How many people were there at the party?",
           "waarom": "Eerst wat je wilt weten: *how many people*. Dan *were*, en dan *there*."
+        },
+        {
+          "vertaling": "Er stond een bericht op mijn telefoon.",
+          "woorden": ["on", "there", "my", "a", "was", "phone", "message"],
+          "antwoord": "There was a message on my phone.",
+          "ookGoed": ["On my phone there was a message."],
+          "waarom": "Eerst *there*, dan *was*. Daarna komt wat er was: *a message*."
         }
       ]
     },
@@ -290,6 +491,18 @@
           }
         },
         {
+          "zin": "There ___ four cups on the table a minute ago.",
+          "antwoord": "were",
+          "vertaling": "Er stonden net nog vier kopjes op de tafel.",
+          "waarom": "*Four cups*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Four cups*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Four cups*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
           "woord": "not",
           "zin": "There ___ any chairs, so we sat on the floor.",
           "antwoord": "weren't",
@@ -305,6 +518,50 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "was",
+          "zin": "There ___ sixteen candles on the cake.",
+          "antwoord": "were",
+          "vertaling": "Er stonden zestien kaarsjes op de taart.",
+          "waarom": "*Sixteen candles*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Sixteen candles*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Sixteen candles*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "weren't",
+          "zin": "There ___ a toilet on the bus.",
+          "antwoord": "wasn't",
+          "ookGoed": {
+            "was not": "*was not* is de lange vorm van *wasn't*. Dat is ook goed."
+          },
+          "vertaling": "Er was geen wc in de bus.",
+          "waarom": "*A toilet*: dat is er één. Dan gebruik je *wasn't*.",
+          "fout": {
+            "was": "Bijna goed. Er hoort ook *not* bij.",
+            "were": "Bij meer dan één gebruik je *were*. *A toilet*: dat is er één. Er hoort ook *not* bij.",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A toilet*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "Was",
+          "zin": "___ there any dolphins near the boat?",
+          "antwoord": "were",
+          "vertaling": "Zwommen er dolfijnen bij de boot?",
+          "waarom": "*Dolphins*: dat zeg je bij meer dan één. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Dolphins*: dat zeg je bij meer dan één.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Dolphins*: dat zeg je bij meer dan één. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
           "zin": "___ there any letters for me yesterday?",
           "antwoord": "were",
           "vertaling": "Waren er gisteren brieven voor mij?",
@@ -313,6 +570,18 @@
             "was": "Bij één gebruik je *was*. *Letters*: dat zeg je bij meer dan één.",
             "wasn't": "Bij één gebruik je *wasn't*. *Letters*: dat zeg je bij meer dan één. Er staat geen *not* bij.",
             "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "___ there a good programme on TV last night?",
+          "antwoord": "was",
+          "vertaling": "Was er gisteravond een leuk programma op tv?",
+          "waarom": "*A good programme*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *A good programme*: dat is er één.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A good programme*: dat is er één. Er staat geen *not* bij.",
             "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
           }
         },
@@ -353,6 +622,47 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "There was a train at midnight.",
+          "vertaling": "Reed er om middernacht een trein?",
+          "antwoord": "Was there a train at midnight?",
+          "waarom": "Bij een vraag staat *was* of *were* vooraan. Daarna komt *there*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin met niet. Typ de hele zin.",
+          "van": "There were lions in the zoo.",
+          "vertaling": "Er waren geen leeuwen in de dierentuin.",
+          "antwoord": "There weren't any lions in the zoo.",
+          "ookGoed": ["In the zoo there weren't any lions.", "There weren't lions in the zoo.", "There were no lions in the zoo."],
+          "waarom": "*Lions*: dat zijn er meer. Bij niet wordt dat *weren't*, met *any*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Dit was vroeger zo. Maak de zin opnieuw. Typ de hele zin.",
+          "van": "There are two shops in our street.",
+          "vertaling": "Er waren twee winkels in onze straat.",
+          "antwoord": "There were two shops in our street.",
+          "ookGoed": ["In our street there were two shops."],
+          "waarom": "*Two shops*: dat zijn er meer. Nu is het *are*. Vroeger wordt dat *were*."
+        },
+        {
+          "woord": "not",
+          "zin": "It was a very small school. There ___ many pupils.",
+          "antwoord": "weren't",
+          "ookGoed": {
+            "were not": "*were not* is de lange vorm van *weren't*. Dat is ook goed."
+          },
+          "vertaling": "Het was een heel kleine school. Er waren niet veel leerlingen.",
+          "waarom": "*Pupils*: dat zijn er meer. Dan gebruik je *weren't*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Pupils*: dat zijn er meer. Er hoort ook *not* bij.",
+            "were": "Bijna goed. Er hoort ook *not* bij.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Pupils*: dat zijn er meer."
+          }
+        },
+        {
           "woord": "not",
           "zin": "There ___ any bread in the kitchen.",
           "antwoord": "wasn't",
@@ -378,15 +688,26 @@
             "weren't": "Bij meer dan één gebruik je *weren't*. *Snow* kun je niet tellen. Er staat geen *not* bij.",
             "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
           }
+        },
+        {
+          "zin": "There ___ some orange juice in the fridge, but Max drank it.",
+          "antwoord": "was",
+          "vertaling": "Er stond sinaasappelsap in de koelkast, maar Max dronk het op.",
+          "waarom": "*Orange juice* kun je niet tellen. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *Orange juice* kun je niet tellen.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *Orange juice* kun je niet tellen. Er staat geen *not* bij.",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Typ *was* of *were*. Staat er *not* bij? Typ dan *wasn't* of *weren't*.",
-      "verhaal": "The strange hotel",
       "woordUitleg": "Gebruik",
       "fout": {
         "is": "Dat gebruik je voor nu. Hier is het al voorbij.",
@@ -398,6 +719,7 @@
       },
       "vragen": [
         {
+          "tekst": "The strange hotel",
           "zin": "Last summer we stayed at a strange hotel. There ___ a sheep at the front door.",
           "antwoord": "was",
           "vertaling": "Vorige zomer sliepen wij in een raar hotel. Er stond een schaap bij de voordeur.",
@@ -495,6 +817,158 @@
           "fout": {
             "was": "Bij één gebruik je *was*. *Twelve sheep*: dat zijn er meer.",
             "wasn't": "Bij één gebruik je *wasn't*. *Twelve sheep*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "tekst": "The school trip",
+          "zin": "Yesterday we went on a school trip. There ___ fifty children on the bus.",
+          "antwoord": "were",
+          "vertaling": "Gisteren gingen wij op schoolreis. Er zaten vijftig kinderen in de bus.",
+          "waarom": "*Fifty children*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Fifty children*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Fifty children*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "woord": "not",
+          "zin": "But there ___ a driver! Where was he?",
+          "antwoord": "wasn't",
+          "ookGoed": {
+            "was not": "*was not* is de lange vorm van *wasn't*. Dat is ook goed."
+          },
+          "vertaling": "Maar er was geen chauffeur! Waar was hij?",
+          "waarom": "*A driver*: dat is er één. Dan gebruik je *wasn't*.",
+          "fout": {
+            "was": "Bijna goed. Er hoort ook *not* bij.",
+            "were": "Bij meer dan één gebruik je *were*. *A driver*: dat is er één. Er hoort ook *not* bij.",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A driver*: dat is er één."
+          }
+        },
+        {
+          "zin": "There ___ a little café next to the bus. We looked through the window.",
+          "antwoord": "was",
+          "vertaling": "Er was een klein café naast de bus. Wij keken door het raam.",
+          "waarom": "*A little café*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *A little café*: dat is er één.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A little café*: dat is er één. Er staat geen *not* bij.",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "There ___ only two people in the café: our teacher and the driver!",
+          "antwoord": "were",
+          "vertaling": "Er zaten maar twee mensen in het café: onze docent en de chauffeur!",
+          "waarom": "*Two people*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Two people*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Two people*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "\"___ there a problem with the bus?\" we asked.",
+          "antwoord": "was",
+          "vertaling": "\"Was er een probleem met de bus?\" vroegen wij.",
+          "waarom": "*A problem*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *A problem*: dat is er één.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A problem*: dat is er één. Er staat geen *not* bij.",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "\"No,\" said our teacher. \"But there ___ apple cake!\"",
+          "antwoord": "was",
+          "vertaling": "\"Nee,\" zei onze docent. \"Maar er was appeltaart!\"",
+          "waarom": "*Apple cake* kun je niet tellen. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *Apple cake* kun je niet tellen.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *Apple cake* kun je niet tellen. Er staat geen *not* bij.",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "tekst": "The old castle",
+          "woord": "not",
+          "zin": "Mum: How was the castle?\nTim: Very cold! There ___ a heater.",
+          "antwoord": "wasn't",
+          "ookGoed": {
+            "was not": "*was not* is de lange vorm van *wasn't*. Dat is ook goed."
+          },
+          "vertaling": "Mama: Hoe was het kasteel?\nTim: Heel koud! Er was geen verwarming.",
+          "waarom": "*A heater*: dat is er één. Dan gebruik je *wasn't*.",
+          "fout": {
+            "was": "Bijna goed. Er hoort ook *not* bij.",
+            "were": "Bij meer dan één gebruik je *were*. *A heater*: dat is er één. Er hoort ook *not* bij.",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A heater*: dat is er één."
+          }
+        },
+        {
+          "zin": "Mum: ___ there a lot of rooms?\nTim: Yes! Sixty!",
+          "antwoord": "were",
+          "vertaling": "Mama: Waren er veel kamers?\nTim: Ja! Zestig!",
+          "waarom": "*A lot of rooms*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *A lot of rooms*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *A lot of rooms*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "Mum: And what did you see in the tower?\nTim: There ___ a very old clock.",
+          "antwoord": "was",
+          "vertaling": "Mama: En wat zag je in de toren?\nTim: Er hing een heel oude klok.",
+          "waarom": "*A very old clock*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *A very old clock*: dat is er één.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A very old clock*: dat is er één. Er staat geen *not* bij.",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "Mum: ___ there a ghost?\nTim: Dad thinks so!",
+          "antwoord": "was",
+          "vertaling": "Mama: Was er een spook?\nTim: Papa denkt van wel!",
+          "waarom": "*A ghost*: dat is er één. Dan gebruik je *was*.",
+          "fout": {
+            "were": "Bij meer dan één gebruik je *were*. *A ghost*: dat is er één.",
+            "wasn't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "weren't": "Bij meer dan één gebruik je *weren't*. *A ghost*: dat is er één. Er staat geen *not* bij.",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "Mum: Really? Why?\nTim: There ___ strange noises under the stairs.",
+          "antwoord": "were",
+          "vertaling": "Mama: Echt? Waarom?\nTim: Er waren rare geluiden onder de trap.",
+          "waarom": "*Strange noises*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Strange noises*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Strange noises*: dat zijn er meer. Er staat geen *not* bij.",
+            "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
+            "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
+          }
+        },
+        {
+          "zin": "Mum: And what was it?\nTim: There ___ five hungry kittens in a box!",
+          "antwoord": "were",
+          "vertaling": "Mama: En wat was het?\nTim: Er zaten vijf hongerige katjes in een doos!",
+          "waarom": "*Five hungry kittens*: dat zijn er meer. Dan gebruik je *were*.",
+          "fout": {
+            "was": "Bij één gebruik je *was*. *Five hungry kittens*: dat zijn er meer.",
+            "wasn't": "Bij één gebruik je *wasn't*. *Five hungry kittens*: dat zijn er meer. Er staat geen *not* bij.",
             "weren't": "Er staat geen *not* bij. Heb je *n't* dan nodig?",
             "not": "Er staat geen *not* bij deze zin. Kijk nog eens naar de opdracht."
           }

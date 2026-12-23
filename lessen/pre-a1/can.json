@@ -2,7 +2,7 @@
   "id": "can",
   "niveau": "pre-a1",
   "titel": "Modal verbs: can, can't",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand kan of mag, met *can* en *can't*.",
   "uitleg": [
     {
@@ -50,7 +50,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees de hele tekst. Welk woord past?",
       "vragen": [
         {
@@ -94,8 +94,51 @@
           }
         },
         {
+          "zin": "The baby is two months old. He ___ talk.",
+          "opties": ["can", "can't"],
+          "antwoord": "can't",
+          "vertaling": "De baby is twee maanden oud. Hij kan niet praten.",
+          "waarom": "De baby is nog te klein. Het lukt dus niet: *can't*.",
+          "fout": {
+            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She can swims very fast.", "She can to swim very fast.", "She can swim very fast."],
+          "antwoord": "She can swim very fast.",
+          "vertaling": "Zij kan heel snel zwemmen.",
+          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *swim*.",
+          "fout": {
+            "She can swims very fast.": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *swims*.",
+            "She can to swim very fast.": "Na *can* komt nooit *to*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["You can close the window?", "Can you close the window?", "Do you can close the window?"],
+          "antwoord": "Can you close the window?",
+          "vertaling": "Kun jij het raam dichtdoen?",
+          "waarom": "In een vraag staat *can* vooraan.",
+          "fout": {
+            "You can close the window?": "Zo begint een gewone zin. Dit moet een vraag zijn.",
+            "Do you can close the window?": "Bij *can* heb je geen *do* nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I can't find my phone.", "I don't can find my phone.", "I not can find my phone."],
+          "antwoord": "I can't find my phone.",
+          "vertaling": "Ik kan mijn telefoon niet vinden.",
+          "waarom": "Bij *can* plak je *not* eraan vast: *can't*.",
+          "fout": {
+            "I don't can find my phone.": "Bij *can* heb je geen *don't* nodig.",
+            "I not can find my phone.": "*not* komt achter *can*, niet ervoor."
+          }
+        },
+        {
           "zin": "Tim can ___ the guitar.",
-          "opties": ["play", "plays", "playing"],
+          "opties": ["plays", "play", "playing"],
           "antwoord": "play",
           "vertaling": "Tim kan gitaar spelen.",
           "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *play*.",
@@ -105,11 +148,11 @@
           }
         },
         {
-          "zin": "The baby is two months old. He ___ talk.",
+          "zin": "Max is five. He ___ drive a car.",
           "opties": ["can", "can't"],
           "antwoord": "can't",
-          "vertaling": "De baby is twee maanden oud. Hij kan niet praten.",
-          "waarom": "De baby is nog te klein. Het lukt dus niet: *can't*.",
+          "vertaling": "Max is vijf. Hij kan geen auto rijden.",
+          "waarom": "Als je vijf bent, lukt autorijden niet. Dan gebruik je *can't*.",
           "fout": {
             "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
           }
@@ -126,7 +169,7 @@
         },
         {
           "zin": "My mother can ___ Spanish.",
-          "opties": ["speaks", "speak", "speaking"],
+          "opties": ["speak", "speaks", "speaking"],
           "antwoord": "speak",
           "vertaling": "Mijn moeder kan Spaans spreken.",
           "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *speak*.",
@@ -145,6 +188,36 @@
             "has": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *has*.",
             "having": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *having*."
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My sister can ___ the drums.",
+          "foutWoord": "plays",
+          "antwoord": "play",
+          "vertaling": "Mijn zus kan drummen.",
+          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *play*.",
+          "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He ___ ride a bike.",
+          "foutWoord": "cans",
+          "antwoord": "can",
+          "vertaling": "Hij kan fietsen.",
+          "waarom": "*can* verandert nooit. Er komt geen *s* achter.",
+          "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They can't ___ tonight.",
+          "foutWoord": "coming",
+          "antwoord": "come",
+          "vertaling": "Zij kunnen vanavond niet komen.",
+          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *come*.",
+          "tip": "Kijk naar *can* en naar het werkwoord erachter. Daar verandert niets aan."
         },
         {
           "zin": "The door is open. You ___ come in.",
@@ -175,6 +248,17 @@
           "fout": {
             "runs": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *runs*.",
             "running": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *running*."
+          }
+        },
+        {
+          "zin": "My father can ___ very well.",
+          "opties": ["cooks", "cook", "cooking"],
+          "antwoord": "cook",
+          "vertaling": "Mijn vader kan heel goed koken.",
+          "waarom": "Na *can*, *can't* en een vraag met *can* komt het hele werkwoord. Er komt niets achter: *cook*.",
+          "fout": {
+            "cooks": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cooks*.",
+            "cooking": "Er staat *can* in de zin. Dan komt er niets achter het werkwoord. Dus geen *cooking*."
           }
         }
       ]
@@ -212,16 +296,53 @@
           "waarom": "Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *walk*. Dan de rest: *to school*."
         },
         {
+          "vertaling": "Hij kan heel goed koken.",
+          "woorden": ["well", "very", "can", "he", "cook"],
+          "antwoord": "He can cook very well.",
+          "waarom": "Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *cook*. Dan de rest: *very well*."
+        },
+        {
           "vertaling": "Hij kan drie talen spreken.",
           "woorden": ["three", "can", "he", "languages", "speak"],
           "antwoord": "He can speak three languages.",
           "waarom": "Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *speak*. Dan de rest: *three languages*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij kan heel goed zwemmen.",
+          "woorden": ["swims", "well", "he", "swim", "very", "can"],
+          "over": "swims",
+          "antwoord": "He can swim very well.",
+          "waarom": "Eerst wie of wat: *he*. Dan *can*. Dan het werkwoord: *swim*. Dan de rest: *very well*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik kan het raam niet opendoen.",
+          "woorden": ["open", "window", "I", "the", "not", "can't"],
+          "over": "not",
+          "antwoord": "I can't open the window.",
+          "waarom": "Eerst wie of wat: *I*. Dan *can't*. Dan het werkwoord: *open*. Dan de rest: *the window*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij kunnen vanavond blijven.",
+          "woorden": ["to", "can", "stay", "tonight", "they"],
+          "over": "to",
+          "antwoord": "They can stay tonight.",
+          "ookGoed": ["Tonight they can stay."],
+          "waarom": "Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *stay*. Dan de rest: *tonight*."
+        },
+        {
           "vertaling": "Jij mag niet eten in de klas.",
           "woorden": ["eat", "class", "can't", "in", "you"],
           "antwoord": "You can't eat in class.",
           "waarom": "Eerst wie of wat: *you*. Dan *can't*. Dan het werkwoord: *eat*. Dan de rest: *in class*."
+        },
+        {
+          "vertaling": "Je kunt hier zitten.",
+          "woorden": ["sit", "you", "here", "can"],
+          "antwoord": "You can sit here.",
+          "waarom": "Eerst wie of wat: *you*. Dan *can*. Dan het werkwoord: *sit*. Dan de rest: *here*."
         },
         {
           "vertaling": "Mijn zus kan dit boek lezen.",
@@ -242,6 +363,36 @@
           "waarom": "Eerst wie of wat: *they*. Dan *can*. Dan het werkwoord: *play*. Dan de rest: *the piano*."
         },
         {
+          "opdracht": "Zeg dat het niet kan of niet mag.",
+          "van": "I can drive a car.",
+          "vertaling": "Ik kan geen auto rijden.",
+          "woorden": ["a", "drive", "I", "car", "can't"],
+          "antwoord": "I can't drive a car.",
+          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
+        },
+        {
+          "opdracht": "Zeg dat het niet kan of niet mag.",
+          "van": "She can speak German.",
+          "vertaling": "Zij kan geen Duits spreken.",
+          "woorden": ["speak", "can't", "she", "German"],
+          "antwoord": "She can't speak German.",
+          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
+        },
+        {
+          "opdracht": "Zeg dat het niet kan of niet mag.",
+          "van": "We can play outside.",
+          "vertaling": "Wij kunnen niet buiten spelen.",
+          "woorden": ["outside", "we", "can't", "play"],
+          "antwoord": "We can't play outside.",
+          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
+        },
+        {
+          "vertaling": "Wij kunnen de zee niet zien.",
+          "woorden": ["the", "sea", "can't", "we", "see"],
+          "antwoord": "We can't see the sea.",
+          "waarom": "Eerst wie of wat: *we*. Dan *can't*. Dan het werkwoord: *see*. Dan de rest: *the sea*."
+        },
+        {
           "vertaling": "Honden kunnen niet in bomen klimmen.",
           "woorden": ["climb", "trees", "can't", "dogs"],
           "antwoord": "Dogs can't climb trees.",
@@ -253,6 +404,12 @@
           "antwoord": "We can eat outside tonight.",
           "ookGoed": ["Tonight we can eat outside."],
           "waarom": "Eerst wie of wat: *we*. Dan *can*. Dan het werkwoord: *eat*. Dan de rest: *outside*. Dan wanneer: *tonight*."
+        },
+        {
+          "vertaling": "Katten kunnen heel hoog springen.",
+          "woorden": ["can", "very", "high", "jump", "cats"],
+          "antwoord": "Cats can jump very high.",
+          "waarom": "Eerst wie of wat: *cats*. Dan *can*. Dan het werkwoord: *jump*. Dan de rest: *very high*."
         }
       ]
     },
@@ -300,6 +457,18 @@
           }
         },
         {
+          "zin": "It is very dark. I ___ read the sign.",
+          "antwoord": "can't",
+          "ookGoed": {
+            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
+          },
+          "vertaling": "Het is heel donker. Ik kan het bord niet lezen.",
+          "waarom": "Het lukt niet, want het is donker. Dan gebruik je *can't*.",
+          "fout": {
+            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
+          }
+        },
+        {
           "zin": "She is a singer. She ___ sing very well.",
           "antwoord": "can",
           "vertaling": "Zij is zangeres. Zij kan heel goed zingen.",
@@ -309,10 +478,55 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "can't",
+          "zin": "Noor is a cook. She ___ make great food.",
+          "antwoord": "can",
+          "vertaling": "Noor is kok. Zij kan heerlijk eten maken.",
+          "waarom": "Zij is kok, dus het lukt. Dan gebruik je *can*.",
+          "fout": {
+            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "can",
+          "zin": "The game is too expensive. I ___ buy it.",
+          "antwoord": "can't",
+          "ookGoed": {
+            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
+          },
+          "vertaling": "Het spel is te duur. Ik kan het niet kopen.",
+          "waarom": "Het lukt niet, want het is te duur. Dan gebruik je *can't*.",
+          "fout": {
+            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "cans",
+          "zin": "Ben is strong. He ___ lift the table.",
+          "antwoord": "can",
+          "vertaling": "Ben is sterk. Hij kan de tafel optillen.",
+          "waarom": "*can* verandert nooit. Er komt geen *s* achter.",
+          "fout": {
+            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
+          }
+        },
+        {
           "zin": "___ I go to the toilet, please?",
           "antwoord": "can",
           "vertaling": "Mag ik naar het toilet, alsjeblieft?",
           "waarom": "Je vraagt of het mag: *can*.",
+          "fout": {
+            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Lisa is in a band. She ___ play the guitar.",
+          "antwoord": "can",
+          "vertaling": "Lisa zit in een band. Zij kan gitaar spelen.",
+          "waarom": "Zij zit in een band, dus het lukt. Dan gebruik je *can*.",
           "fout": {
             "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
           }
@@ -351,6 +565,39 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.",
+          "van": "He can cook.",
+          "vertaling": "Hij kan niet koken.",
+          "antwoord": "He can't cook.",
+          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.",
+          "van": "You can swim here.",
+          "vertaling": "Je mag hier niet zwemmen.",
+          "antwoord": "You can't swim here.",
+          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet kan of niet mag. Typ de hele zin.",
+          "van": "I can read this.",
+          "vertaling": "Ik kan dit niet lezen.",
+          "antwoord": "I can't read this.",
+          "waarom": "*can* wordt *can't*. Het werkwoord erachter verandert niet."
+        },
+        {
+          "zin": "___ I open the window, please?",
+          "antwoord": "can",
+          "vertaling": "Mag ik het raam opendoen, alstublieft?",
+          "waarom": "Je vraagt of iets mag. Dan gebruik je *can*.",
+          "fout": {
+            "can't": "*can't* betekent: het lukt niet, of het mag niet. Past dat hier?"
+          }
+        },
+        {
           "zin": "Cats are smart. They ___ see in the dark.",
           "antwoord": "can",
           "vertaling": "Katten zijn slim. Zij kunnen in het donker zien.",
@@ -367,6 +614,18 @@
           },
           "vertaling": "Op het bord staat: niet parkeren. Jij mag hier niet parkeren.",
           "waarom": "Het bord zegt nee. Het mag dus niet: *can't*.",
+          "fout": {
+            "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
+          }
+        },
+        {
+          "zin": "The water is too cold. We ___ swim today.",
+          "antwoord": "can't",
+          "ookGoed": {
+            "cannot": "*cannot* is de lange vorm van *can't*. Dat is ook goed."
+          },
+          "vertaling": "Het water is te koud. Wij kunnen vandaag niet zwemmen.",
+          "waarom": "Het gaat niet, want het water is te koud. Dan gebruik je *can't*.",
           "fout": {
             "can": "*can* betekent: het lukt, of het mag. Past dat hier?"
           }

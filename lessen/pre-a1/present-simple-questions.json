@@ -2,7 +2,7 @@
   "id": "present-simple-questions",
   "niveau": "pre-a1",
   "titel": "Present simple: questions",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je vragen maken met *do* en *does*.",
   "uitleg": [
     {
@@ -53,7 +53,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Maak de vraag of het antwoord af.",
       "vragen": [
         {
@@ -107,6 +107,38 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Does you want some water?", "Do you want some water?", "Are you want some water?"],
+          "antwoord": "Do you want some water?",
+          "vertaling": "Wil jij wat water?",
+          "waarom": "Bij *you* hoort *do*, net als bij *I*, *we* en *they*.",
+          "fout": {
+            "Does you want some water?": "*does* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+            "Are you want some water?": "*are* is van het werkwoord *to be*. Hier staat een ander werkwoord: *want*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Does she live near you?", "Lives she near you?", "Does she lives near you?"],
+          "antwoord": "Does she live near you?",
+          "vertaling": "Woont zij bij jou in de buurt?",
+          "waarom": "Een vraag begint met *does*. Daarna komt het hele werkwoord, zonder *s*.",
+          "fout": {
+            "Lives she near you?": "Zo maak je een vraag in het Nederlands. In het Engels heb je nog een woord nodig.",
+            "Does she lives near you?": "De s zit al in *does*. Er is geen tweede s nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Where do they work?", "Where does they work?"],
+          "antwoord": "Where do they work?",
+          "vertaling": "Waar werken zij?",
+          "waarom": "Bij *they* hoort *do*, net als bij *I*, *you* en *we*.",
+          "fout": {
+            "Where does they work?": "*does* hoort bij *he*, *she* en *it*. Hier staat *they*."
+          }
+        },
+        {
           "zin": "___ your brother like school?",
           "opties": ["do", "does"],
           "antwoord": "does",
@@ -117,8 +149,18 @@
           }
         },
         {
+          "zin": "___ your sister play football?",
+          "opties": ["do", "does"],
+          "antwoord": "does",
+          "vertaling": "Speelt jouw zus voetbal?",
+          "waarom": "*Your sister*: dat is er één. Dan gebruik je *does*.",
+          "fout": {
+            "do": "Bij meer dan één gebruik je *do*. *Your sister*: dat is er één."
+          }
+        },
+        {
           "zin": "Does she ___ Dutch?",
-          "opties": ["speaks", "speak"],
+          "opties": ["speak", "speaks"],
           "antwoord": "speak",
           "vertaling": "Spreekt zij Nederlands?",
           "waarom": "Er staat *does*. Dan komt er niets achter het werkwoord: *speak*.",
@@ -147,6 +189,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ he speak English?",
+          "foutWoord": "do",
+          "antwoord": "does",
+          "vertaling": "Spreekt hij Engels?",
+          "waarom": "Bij *he* hoort *does*, net als bij *she* en *it*.",
+          "tip": "Kijk naar *do* of *does* en naar het werkwoord. Past dat bij wie het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Does your mother ___ on Monday?",
+          "foutWoord": "works",
+          "antwoord": "work",
+          "vertaling": "Werkt jouw moeder op maandag?",
+          "waarom": "Er staat *does*. Dan komt er niets achter het werkwoord: *work*.",
+          "tip": "Kijk naar *do* of *does* en naar het werkwoord. Past dat bij wie het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ you have a ruler?",
+          "foutWoord": "does",
+          "antwoord": "do",
+          "vertaling": "Heb jij een liniaal?",
+          "waarom": "Bij *you* hoort *do*, net als bij *I*, *we* en *they*.",
+          "tip": "Kijk naar *do* of *does* en naar het werkwoord. Past dat bij wie het is?"
+        },
+        {
           "zin": "Do you walk to school? Yes, I ___.",
           "opties": ["do", "does"],
           "antwoord": "do",
@@ -158,7 +230,7 @@
         },
         {
           "zin": "Does Lisa like fish? No, she ___.",
-          "opties": ["doesn't", "don't"],
+          "opties": ["don't", "doesn't"],
           "antwoord": "doesn't",
           "vertaling": "Houdt Lisa van vis? Nee.",
           "waarom": "Bij *she* hoort *doesn't*, net als bij *he* en *it*.",
@@ -174,6 +246,16 @@
           "waarom": "Bij *I* hoort *do*, net als bij *you*, *we* en *they*.",
           "fout": {
             "does": "*does* hoort bij *he*, *she* en *it*. Hier staat *I*."
+          }
+        },
+        {
+          "zin": "Does he ___ his new job?",
+          "opties": ["likes", "like"],
+          "antwoord": "like",
+          "vertaling": "Vindt hij zijn nieuwe baan leuk?",
+          "waarom": "Er staat *does*. Dan komt er niets achter het werkwoord: *like*.",
+          "fout": {
+            "likes": "De s zit al in *does*. Er is geen tweede s nodig."
           }
         }
       ]
@@ -210,16 +292,52 @@
           "waarom": "Eerst *do*. Dan wie of wat: *they*. Dan het werkwoord: *play*. Dan de rest: *tennis*."
         },
         {
+          "vertaling": "Doet jouw telefoon het?",
+          "woorden": ["phone", "your", "work", "does"],
+          "antwoord": "Does your phone work?",
+          "waarom": "Eerst *does*. Dan wie of wat: *your phone*. Dan het werkwoord: *work*."
+        },
+        {
           "vertaling": "Slaapt jouw hond buiten?",
           "woorden": ["sleep", "your", "outside", "dog", "does"],
           "antwoord": "Does your dog sleep outside?",
           "waarom": "Eerst *does*. Dan wie of wat: *your dog*. Dan het werkwoord: *sleep*. Dan de rest: *outside*."
         },
         {
+          "opdracht": "Maak een vraag met *do* of *does*. Eén woord blijft over.",
+          "vertaling": "Houdt zij van koffie?",
+          "woorden": ["likes", "does", "coffee", "she", "like"],
+          "over": "likes",
+          "antwoord": "Does she like coffee?",
+          "waarom": "Eerst *does*. Dan wie of wat: *she*. Dan het werkwoord: *like*. Dan de rest: *coffee*."
+        },
+        {
+          "opdracht": "Maak een vraag met *do* of *does*. Eén woord blijft over.",
+          "vertaling": "Ken jij dat meisje?",
+          "woorden": ["girl", "you", "do", "know", "are", "that"],
+          "over": "are",
+          "antwoord": "Do you know that girl?",
+          "waarom": "Eerst *do*. Dan wie of wat: *you*. Dan het werkwoord: *know*. Dan de rest: *that girl*."
+        },
+        {
+          "opdracht": "Maak een vraag met *do* of *does*. Eén woord blijft over.",
+          "vertaling": "Is het museum op zondag open?",
+          "woorden": ["museum", "open", "on", "does", "Sunday", "do", "the"],
+          "over": "do",
+          "antwoord": "Does the museum open on Sunday?",
+          "waarom": "Eerst *does*. Dan wie of wat: *the museum*. Dan het werkwoord: *open*. Dan de rest: *on Sunday*."
+        },
+        {
           "vertaling": "Hebben wij vandaag wiskunde?",
           "woorden": ["today", "have", "do", "we", "maths"],
           "antwoord": "Do we have maths today?",
           "waarom": "Eerst *do*. Dan wie of wat: *we*. Dan het werkwoord: *have*. Dan de rest: *maths today*."
+        },
+        {
+          "vertaling": "Vind jij je nieuwe school leuk?",
+          "woorden": ["school", "new", "do", "like", "your", "you"],
+          "antwoord": "Do you like your new school?",
+          "waarom": "Eerst *do*. Dan wie of wat: *you*. Dan het werkwoord: *like*. Dan de rest: *your new school*."
         },
         {
           "vertaling": "Wil zij iets drinken?",
@@ -240,6 +358,36 @@
           "waarom": "Eerst *does*. Dan wie of wat: *the shop*. Dan het werkwoord: *open*. Dan de rest: *at eight*."
         },
         {
+          "opdracht": "Maak er een vraag van.",
+          "van": "You like football.",
+          "vertaling": "Houd jij van voetbal?",
+          "woorden": ["you", "do", "football", "like"],
+          "antwoord": "Do you like football?",
+          "waarom": "Een vraag begint met *do* of *does*. Bij *he*, *she*, *it* en bij één gebruik je *does*. Het werkwoord krijgt dan geen *s*."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "He has a brother.",
+          "vertaling": "Heeft hij een broer?",
+          "woorden": ["a", "does", "he", "brother", "have"],
+          "antwoord": "Does he have a brother?",
+          "waarom": "Een vraag begint met *do* of *does*. Bij *he*, *she*, *it* en bij één gebruik je *does*. Het werkwoord krijgt dan geen *s*."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "The bus stops here.",
+          "vertaling": "Stopt de bus hier?",
+          "woorden": ["bus", "the", "stop", "does", "here"],
+          "antwoord": "Does the bus stop here?",
+          "waarom": "Een vraag begint met *do* of *does*. Bij *he*, *she*, *it* en bij één gebruik je *does*. Het werkwoord krijgt dan geen *s*."
+        },
+        {
+          "vertaling": "Drumt hij?",
+          "woorden": ["he", "drums", "does", "the", "play"],
+          "antwoord": "Does he play the drums?",
+          "waarom": "Eerst *does*. Dan wie of wat: *he*. Dan het werkwoord: *play*. Dan de rest: *the drums*."
+        },
+        {
           "vertaling": "Heb jij een handdoek nodig?",
           "woorden": ["need", "you", "towel", "a", "do"],
           "antwoord": "Do you need a towel?",
@@ -250,6 +398,12 @@
           "woorden": ["Utrecht", "train", "this", "does", "to", "go"],
           "antwoord": "Does this train go to Utrecht?",
           "waarom": "Eerst *does*. Dan wie of wat: *this train*. Dan het werkwoord: *go*. Dan de rest: *to Utrecht*."
+        },
+        {
+          "vertaling": "Kennen zij de regels?",
+          "woorden": ["rules", "they", "the", "do", "know"],
+          "antwoord": "Do they know the rules?",
+          "waarom": "Eerst *do*. Dan wie of wat: *they*. Dan het werkwoord: *know*. Dan de rest: *the rules*."
         }
       ]
     },
@@ -293,6 +447,15 @@
           }
         },
         {
+          "zin": "___ the students need a pen?",
+          "antwoord": "do",
+          "vertaling": "Hebben de leerlingen een pen nodig?",
+          "waarom": "*The students*: dat zijn er meer. Dan gebruik je *do*.",
+          "fout": {
+            "does": "Bij één gebruik je *does*. *The students*: dat zijn er meer."
+          }
+        },
+        {
           "zin": "___ your mother drive a car?",
           "antwoord": "does",
           "vertaling": "Rijdt jouw moeder auto?",
@@ -302,12 +465,54 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "do",
+          "zin": "___ Eva live in this street?",
+          "antwoord": "does",
+          "vertaling": "Woont Eva in deze straat?",
+          "waarom": "*Eva*: dat is er één. Dan gebruik je *does*.",
+          "fout": {
+            "do": "Bij meer dan één gebruik je *do*. *Eva*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "are",
+          "zin": "___ you like your teacher?",
+          "antwoord": "do",
+          "vertaling": "Vind jij je docent aardig?",
+          "waarom": "Bij *you* hoort *do*, net als bij *I*, *we* en *they*.",
+          "fout": {
+            "does": "*does* hoort bij *he*, *she* en *it*. Hier staat *you*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "does",
+          "zin": "___ your friends speak German?",
+          "antwoord": "do",
+          "vertaling": "Spreken jouw vrienden Duits?",
+          "waarom": "*Your friends*: dat zijn er meer. Dan gebruik je *do*.",
+          "fout": {
+            "does": "Bij één gebruik je *does*. *Your friends*: dat zijn er meer."
+          }
+        },
+        {
           "zin": "___ the bus go to the centre?",
           "antwoord": "does",
           "vertaling": "Gaat de bus naar het centrum?",
           "waarom": "*The bus*: dat is er één. Dan gebruik je *does*.",
           "fout": {
             "do": "Bij meer dan één gebruik je *do*. *The bus*: dat is er één."
+          }
+        },
+        {
+          "zin": "___ your father cook well?",
+          "antwoord": "does",
+          "vertaling": "Kan jouw vader goed koken?",
+          "waarom": "*Your father*: dat is er één. Dan gebruik je *does*.",
+          "fout": {
+            "do": "Bij meer dan één gebruik je *do*. *Your father*: dat is er één."
           }
         },
         {
@@ -338,6 +543,39 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "They live in Rome.",
+          "vertaling": "Wonen zij in Rome?",
+          "antwoord": "Do they live in Rome?",
+          "waarom": "Een vraag begint met *do* of *does*. Bij *he*, *she*, *it* en bij één gebruik je *does*. Het werkwoord krijgt dan geen *s*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "She works at the zoo.",
+          "vertaling": "Werkt zij in de dierentuin?",
+          "antwoord": "Does she work at the zoo?",
+          "waarom": "Een vraag begint met *do* of *does*. Bij *he*, *she*, *it* en bij één gebruik je *does*. Het werkwoord krijgt dan geen *s*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "You play chess.",
+          "vertaling": "Speel jij schaak?",
+          "antwoord": "Do you play chess?",
+          "waarom": "Een vraag begint met *do* of *does*. Bij *he*, *she*, *it* en bij één gebruik je *does*. Het werkwoord krijgt dan geen *s*."
+        },
+        {
+          "zin": "___ this bus go to the beach?",
+          "antwoord": "does",
+          "vertaling": "Gaat deze bus naar het strand?",
+          "waarom": "*This bus*: dat is er één. Dan gebruik je *does*.",
+          "fout": {
+            "do": "Bij meer dan één gebruik je *do*. *This bus*: dat is er één."
+          }
+        },
+        {
           "zin": "Do you like this song? Yes, we ___.",
           "antwoord": "do",
           "vertaling": "Vinden jullie dit liedje leuk? Ja.",
@@ -353,6 +591,15 @@
           "waarom": "*Amir*: dat is er één. Dan gebruik je *does*.",
           "fout": {
             "do": "Bij meer dan één gebruik je *do*. *Amir*: dat is er één."
+          }
+        },
+        {
+          "zin": "Does he like music? Yes, he ___.",
+          "antwoord": "does",
+          "vertaling": "Houdt hij van muziek? Ja, dat doet hij.",
+          "waarom": "Bij *he* hoort *does*, net als bij *she* en *it*.",
+          "fout": {
+            "do": "*do* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*."
           }
         }
       ]

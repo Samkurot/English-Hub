@@ -2,7 +2,7 @@
   "id": "something-nothing",
   "niveau": "a2",
   "titel": "Indefinite pronouns",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je praten over iets, iemand, ergens en niets.",
   "uitleg": [
     {
@@ -54,13 +54,13 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees de Nederlandse zin. Welk woord mist er in het Engels?",
       "vertalingVooraf": true,
       "vragen": [
         {
           "zin": "There is ___ in my shoe!",
-          "opties": ["someone", "nothing", "something"],
+          "opties": ["someone", "something", "nothing"],
           "antwoord": "something",
           "vertaling": "Er zit iets in mijn schoen!",
           "waarom": "*Something* betekent: iets.",
@@ -71,7 +71,7 @@
         },
         {
           "zin": "I don't know ___ here.",
-          "opties": ["anyone", "no one", "someone"],
+          "opties": ["no one", "someone", "anyone"],
           "antwoord": "anyone",
           "vertaling": "Ik ken hier niemand.",
           "waarom": "Er staat al niet in de zin. Dan gebruik je *anyone*.",
@@ -82,12 +82,23 @@
         },
         {
           "zin": "Is there ___ in the fridge?",
-          "opties": ["anyone", "anywhere", "anything"],
+          "opties": ["anything", "anyone", "anywhere"],
           "antwoord": "anything",
           "vertaling": "Ligt er iets in de koelkast?",
           "waarom": "Het is een vraag. Dan gebruik je *anything*.",
           "fout": {
             "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "Can ___ help me?",
+          "opties": ["anyone", "anything", "anywhere"],
+          "antwoord": "anyone",
+          "vertaling": "Kan iemand mij helpen?",
+          "waarom": "Het is een vraag. Dan gebruik je *anyone*.",
+          "fout": {
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
             "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin."
           }
         },
@@ -103,6 +114,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I didn't say anything.", "I didn't say nothing.", "I didn't say something."],
+          "antwoord": "I didn't say anything.",
+          "vertaling": "Ik heb niets gezegd.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anything*.",
+          "fout": {
+            "I didn't say nothing.": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "I didn't say something.": "*something* past niet in een zin met niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Everything knows her.", "Everyone knows her.", "No one knows her."],
+          "antwoord": "Everyone knows her.",
+          "vertaling": "Iedereen kent haar.",
+          "waarom": "*Everyone* betekent: iedereen.",
+          "fout": {
+            "Everything knows her.": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "No one knows her.": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["There is something at the door.", "There is anyone at the door.", "There is someone at the door."],
+          "antwoord": "There is someone at the door.",
+          "vertaling": "Er staat iemand voor de deur.",
+          "waarom": "*Someone* betekent: iemand.",
+          "fout": {
+            "There is something at the door.": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "There is anyone at the door.": "*anyone* gebruik je vooral bij vragen en bij niet."
+          }
+        },
+        {
           "zin": "The box is empty. There is ___ in it.",
           "opties": ["anything", "no one", "nothing"],
           "antwoord": "nothing",
@@ -114,8 +158,19 @@
           }
         },
         {
+          "zin": "I have ___ to do today.",
+          "opties": ["nothing", "anything", "nowhere"],
+          "antwoord": "nothing",
+          "vertaling": "Ik heb vandaag niets te doen.",
+          "waarom": "*Nothing* betekent: niets. Er staat geen *not* bij.",
+          "fout": {
+            "anything": "*anything* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "I can't find my keys ___.",
-          "opties": ["anywhere", "nowhere", "anyone"],
+          "opties": ["nowhere", "anyone", "anywhere"],
           "antwoord": "anywhere",
           "vertaling": "Ik kan mijn sleutels nergens vinden.",
           "waarom": "Er staat al niet in de zin. Dan gebruik je *anywhere*.",
@@ -126,7 +181,7 @@
         },
         {
           "zin": "___ is singing in the shower.",
-          "opties": ["something", "someone", "everyone"],
+          "opties": ["something", "everyone", "someone"],
           "antwoord": "someone",
           "vertaling": "Er zingt iemand onder de douche.",
           "waarom": "*Someone* betekent: iemand.",
@@ -137,13 +192,54 @@
         },
         {
           "zin": "We looked ___ for the cat.",
-          "opties": ["everywhere", "everything", "nowhere"],
+          "opties": ["everything", "everywhere", "nowhere"],
           "antwoord": "everywhere",
           "vertaling": "Wij hebben overal naar de kat gezocht.",
           "waarom": "*Everywhere* betekent: overal.",
           "fout": {
             "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
             "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We didn't meet ___ on the beach.",
+          "foutWoord": "nobody",
+          "antwoord": "anyone",
+          "vertaling": "Wij kwamen niemand tegen op het strand.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anyone*.",
+          "tip": "Staat er al *not* in de zin? En past het werkwoord bij wie of wat het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There is ___ under the chair.",
+          "foutWoord": "anything",
+          "antwoord": "nothing",
+          "vertaling": "Er ligt niets onder de stoel.",
+          "waarom": "*Nothing* betekent: niets. Er staat geen *not* bij.",
+          "tip": "Staat er al *not* in de zin? En past het werkwoord bij wie of wat het is?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Everyone ___ pizza.",
+          "foutWoord": "like",
+          "antwoord": "likes",
+          "vertaling": "Iedereen vindt pizza lekker.",
+          "waarom": "Bij *everyone* hoort het werkwoord van één persoon: *likes*.",
+          "tip": "Staat er al *not* in de zin? En past het werkwoord bij wie of wat het is?"
+        },
+        {
+          "zin": "Let's go ___ quiet.",
+          "opties": ["somewhere", "something", "someone"],
+          "antwoord": "somewhere",
+          "vertaling": "Laten we ergens heen gaan waar het rustig is.",
+          "waarom": "*Somewhere* betekent: ergens.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin."
           }
         },
         {
@@ -167,6 +263,17 @@
             "are": "*are* gebruik je bij meer personen. *Everyone* telt als één.",
             "be": "*be* verandert nog. *Everyone* telt als één persoon."
           }
+        },
+        {
+          "zin": "___ in this shop is blue.",
+          "opties": ["everyone", "everything", "everywhere"],
+          "antwoord": "everything",
+          "vertaling": "Alles in deze winkel is blauw.",
+          "waarom": "*Everything* betekent: alles.",
+          "fout": {
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin."
+          }
         }
       ]
     },
@@ -187,6 +294,12 @@
           "waarom": "Eerst *someone*. Dan *took*. Dan *my bike*. Dan *yesterday*."
         },
         {
+          "vertaling": "Er is iets mis met mijn telefoon.",
+          "woorden": ["with", "something", "is", "my", "phone", "wrong"],
+          "antwoord": "Something is wrong with my phone.",
+          "waarom": "Eerst *something*. Dan *is*. Dan *wrong*. Dan *with my phone*."
+        },
+        {
           "vertaling": "Ik heb niemand gezien op het station.",
           "woorden": ["at", "anyone", "see", "station", "didn't", "I", "the"],
           "antwoord": "I didn't see anyone at the station.",
@@ -200,10 +313,48 @@
           "waarom": "Eerst *there is*. Dan *nothing*. Dan *to do*. Dan *here*."
         },
         {
+          "vertaling": "Zij heeft gisteren niets gegeten.",
+          "woorden": ["anything", "didn't", "eat", "she", "yesterday"],
+          "antwoord": "She didn't eat anything yesterday.",
+          "ookGoed": ["Yesterday she didn't eat anything."],
+          "waarom": "Eerst *she*. Dan *didn't eat*. Dan *anything*. Dan *yesterday*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Er is gisteravond niets gebeurd.",
+          "woorden": ["last", "night", "happened", "nothing", "anything"],
+          "over": "anything",
+          "antwoord": "Nothing happened last night.",
+          "ookGoed": ["Last night nothing happened."],
+          "waarom": "Eerst *nothing*. Dan *happened*. Dan *last night*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Hij wil niets drinken.",
+          "woorden": ["want", "nothing", "drink", "to", "anything", "doesn't", "he"],
+          "over": "nothing",
+          "antwoord": "He doesn't want anything to drink.",
+          "waarom": "Eerst *he*. Dan *doesn't want*. Dan *anything*. Dan *to drink*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Iedereen heeft een kaartje.",
+          "woorden": ["a", "has", "ticket", "everyone", "have"],
+          "over": "have",
+          "antwoord": "Everyone has a ticket.",
+          "waarom": "Eerst *everyone*. Dan *has*. Dan *a ticket*."
+        },
+        {
           "vertaling": "Wil je iets uit de winkel?",
           "woorden": ["the", "from", "want", "shop", "anything", "you", "do"],
           "antwoord": "Do you want anything from the shop?",
           "waarom": "Eerst *do*. Dan *you*. Dan *want*. Dan *anything*. Dan *from the shop*."
+        },
+        {
+          "vertaling": "Is er iemand in het huis?",
+          "woorden": ["in", "there", "is", "house", "the", "anyone"],
+          "antwoord": "Is there anyone in the house?",
+          "waarom": "Eerst *is*. Dan *there*. Dan *anyone*. Dan *in the house*."
         },
         {
           "vertaling": "Alles is hier heel duur.",
@@ -213,11 +364,41 @@
           "waarom": "Eerst *everything*. Dan *is*. Dan *very expensive*. Dan *here*."
         },
         {
+          "vertaling": "Niemand wil naar huis.",
+          "woorden": ["wants", "go", "one", "no", "to", "home"],
+          "antwoord": "No one wants to go home.",
+          "waarom": "Eerst *no one*. Dan *wants*. Dan *to go*. Dan *home*."
+        },
+        {
           "vertaling": "Wij kunnen nergens heen zonder auto.",
           "woorden": ["anywhere", "without", "a", "can't", "go", "car", "we"],
           "antwoord": "We can't go anywhere without a car.",
           "ookGoed": ["Without a car we can't go anywhere."],
           "waarom": "Eerst *we*. Dan *can't go*. Dan *anywhere*. Dan *without a car*."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *anyone*, *anything* of *anywhere*.",
+          "van": "I saw someone.",
+          "vertaling": "Ik heb niemand gezien.",
+          "woorden": ["didn't", "I", "anyone", "see"],
+          "antwoord": "I didn't see anyone.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je een woord met *any*."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *anyone*, *anything* of *anywhere*.",
+          "van": "She bought something.",
+          "vertaling": "Zij heeft niets gekocht.",
+          "woorden": ["anything", "she", "didn't", "buy"],
+          "antwoord": "She didn't buy anything.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je een woord met *any*."
+        },
+        {
+          "opdracht": "Maak er een zin met niet van. Gebruik *anyone*, *anything* of *anywhere*.",
+          "van": "We went somewhere.",
+          "vertaling": "Wij zijn nergens naartoe gegaan.",
+          "woorden": ["go", "didn't", "we", "anywhere"],
+          "antwoord": "We didn't go anywhere.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je een woord met *any*."
         },
         {
           "vertaling": "Niemand heeft mij over het feest verteld.",
@@ -226,10 +407,22 @@
           "waarom": "Eerst *no one*. Dan *told*. Dan *me*. Dan *about the party*."
         },
         {
+          "vertaling": "Ik kan mijn schoenen nergens vinden.",
+          "woorden": ["find", "I", "anywhere", "shoes", "can't", "my"],
+          "antwoord": "I can't find my shoes anywhere.",
+          "waarom": "Eerst *I*. Dan *can't find*. Dan *my shoes*. Dan *anywhere*."
+        },
+        {
           "vertaling": "Iedereen in mijn klas heeft een telefoon.",
           "woorden": ["class", "has", "phone", "my", "in", "everyone", "a"],
           "antwoord": "Everyone in my class has a phone.",
           "waarom": "Eerst *everyone in my class*. Dan *has*. Dan *a phone*."
+        },
+        {
+          "vertaling": "Iedereen was heel aardig voor mij.",
+          "woorden": ["to", "everyone", "me", "was", "kind", "very"],
+          "antwoord": "Everyone was very kind to me.",
+          "waarom": "Eerst *everyone*. Dan *was*. Dan *very kind*. Dan *to me*."
         }
       ]
     },
@@ -318,9 +511,115 @@
           }
         },
         {
+          "zin": "Do you know ___ about cars?",
+          "antwoord": "anything",
+          "ookGoed": {
+            "something": "Bij een vraag hoor je soms ook *something*. In deze les oefen je *anything*."
+          },
+          "vertaling": "Weet jij iets van auto's?",
+          "waarom": "Het is een vraag. Dan gebruik je *anything*.",
+          "fout": {
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Hier is het een vraag.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "any thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
           "zin": "I looked ___ for my phone.",
           "antwoord": "everywhere",
           "vertaling": "Ik heb overal naar mijn telefoon gezocht.",
+          "waarom": "*Everywhere* betekent: overal.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* gebruik je vooral bij vragen en bij niet.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "every where": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "nothing",
+          "zin": "I don't understand ___!",
+          "antwoord": "anything",
+          "vertaling": "Ik begrijp er niets van!",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anything*.",
+          "fout": {
+            "something": "*something* past niet in een zin met niet.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "any thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "something",
+          "zin": "___ left this umbrella here.",
+          "antwoord": "someone",
+          "ookGoed": {
+            "somebody": "*somebody* betekent hetzelfde als *someone*. Dat is ook goed."
+          },
+          "vertaling": "Iemand heeft deze paraplu hier laten liggen.",
+          "waarom": "*Someone* betekent: iemand.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* gebruik je vooral bij vragen en bij niet.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* gebruik je vooral bij vragen en bij niet.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "some one": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "everything",
+          "zin": "There were flowers ___.",
+          "antwoord": "everywhere",
+          "vertaling": "Er waren overal bloemen.",
           "waarom": "*Everywhere* betekent: overal.",
           "fout": {
             "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
@@ -365,6 +664,30 @@
             "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
             "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
             "some one": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "___ is free in this hotel.",
+          "antwoord": "nothing",
+          "vertaling": "Niets is gratis in dit hotel.",
+          "waarom": "*Nothing* betekent: niets. Er staat geen *not* bij.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "no thing": "Bijna goed. Schrijf het als één woord."
           }
         },
         {
@@ -442,6 +765,54 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Gebruik *anyone*, *anything* of *anywhere*. Typ de hele zin.",
+          "van": "He told someone.",
+          "vertaling": "Hij heeft het aan niemand verteld.",
+          "antwoord": "He didn't tell anyone.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je een woord met *any*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Gebruik *anyone*, *anything* of *anywhere*. Typ de hele zin.",
+          "van": "They know something.",
+          "vertaling": "Zij weten niets.",
+          "antwoord": "They don't know anything.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je een woord met *any*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Gebruik *anyone*, *anything* of *anywhere*. Typ de hele zin.",
+          "van": "I want to go somewhere.",
+          "vertaling": "Ik wil nergens heen.",
+          "antwoord": "I don't want to go anywhere.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je een woord met *any*."
+        },
+        {
+          "zin": "We can't sit ___. The train is full.",
+          "antwoord": "anywhere",
+          "vertaling": "We kunnen nergens zitten. De trein is vol.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anywhere*.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* past niet in een zin met niet.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "any where": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
           "zin": "___ lives in that old house.",
           "antwoord": "no one",
           "ookGoed": {
@@ -491,21 +862,47 @@
             "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
             "every thing": "Bijna goed. Schrijf het als één woord."
           }
+        },
+        {
+          "zin": "She gave ___ a present.",
+          "antwoord": "everyone",
+          "ookGoed": {
+            "everybody": "*everybody* betekent hetzelfde als *everyone*. Dat is ook goed."
+          },
+          "vertaling": "Zij gaf iedereen een cadeau.",
+          "waarom": "*Everyone* betekent: iedereen.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* gebruik je vooral bij vragen en bij niet.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* gebruik je vooral bij vragen en bij niet.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "every one": "Bijna goed. Schrijf het als één woord."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Mila is alleen thuis en hoort een geluid. Kijk naar de Nederlandse zin. Welk woord mist er in het Engels?",
-      "verhaal": "A noise upstairs",
+      "titel": "Maak de teksten af",
+      "opdracht": "Kijk naar de Nederlandse zin. Welk woord mist er in het Engels?",
       "vertalingVooraf": true,
       "fout": {
         "anders": "Kijk in het Nederlands: is het iets, iemand, ergens, niets, alles of overal? En is het een vraag, of staat er niet in de zin?"
       },
       "vragen": [
         {
+          "tekst": "A noise upstairs",
           "zin": "I am home alone. Suddenly I hear ___ upstairs.",
           "antwoord": "something",
           "vertaling": "Ik ben alleen thuis. Opeens hoor ik boven iets.",
@@ -702,6 +1099,306 @@
             "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
             "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
             "every thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "tekst": "The empty classroom",
+          "zin": "I walk into our classroom, but there isn't ___ there.",
+          "antwoord": "anyone",
+          "ookGoed": {
+            "anybody": "*anybody* betekent hetzelfde als *anyone*. Dat is ook goed."
+          },
+          "vertaling": "Ik loop ons klaslokaal in, maar er is niemand.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anyone*.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* past niet in een zin met niet.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* past niet in een zin met niet.",
+            "nobody": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "any one": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "There is ___ on the board.",
+          "antwoord": "nothing",
+          "vertaling": "Er staat niets op het bord.",
+          "waarom": "*Nothing* betekent: niets. Er staat geen *not* bij.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "no thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Where is ___? I look at my watch. It is already ten o'clock!",
+          "antwoord": "everyone",
+          "ookGoed": {
+            "everybody": "*everybody* betekent hetzelfde als *everyone*. Dat is ook goed."
+          },
+          "vertaling": "Waar is iedereen? Ik kijk op mijn horloge. Het is al tien uur!",
+          "waarom": "*Everyone* betekent: iedereen.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* gebruik je vooral bij vragen en bij niet.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* gebruik je vooral bij vragen en bij niet.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "every one": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "I look ___: in the gym, in the library and in the canteen.",
+          "antwoord": "everywhere",
+          "vertaling": "Ik kijk overal: in de gymzaal, in de bibliotheek en in de kantine.",
+          "waarom": "*Everywhere* betekent: overal.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* gebruik je vooral bij vragen en bij niet.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "every where": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Then I hear ___. The school cat is eating a sandwich.",
+          "antwoord": "something",
+          "vertaling": "Dan hoor ik iets. De schoolkat eet een broodje.",
+          "waarom": "*Something* betekent: iets.",
+          "fout": {
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* gebruik je vooral bij vragen en bij niet.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "some thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "I call my friend. \"___ is at school today,\" he says. \"It's Saturday!\"",
+          "antwoord": "no one",
+          "ookGoed": {
+            "nobody": "*nobody* betekent hetzelfde als *no one*. Dat is ook goed.",
+            "no-one": "Met een streepje kan ook. Meestal zie je *no one*."
+          },
+          "vertaling": "Ik bel mijn vriend. \"Er is vandaag niemand op school,\" zegt hij. \"Het is zaterdag!\"",
+          "waarom": "*No one* betekent: niemand. Er staat geen *not* bij.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "noone": "Bijna goed. Het zijn twee woorden."
+          }
+        },
+        {
+          "tekst": "Packing for the holiday",
+          "zin": "Dad: Have you got ___?",
+          "antwoord": "everything",
+          "vertaling": "Papa: Heb je alles?",
+          "waarom": "*Everything* betekent: alles.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* gebruik je vooral bij vragen en bij niet.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "every thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Lisa: I can't find my swimsuit ___!",
+          "antwoord": "anywhere",
+          "vertaling": "Lisa: Ik kan mijn badpak nergens vinden!",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anywhere*.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* past niet in een zin met niet.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "any where": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Dad: It must be ___. Look under your bed!",
+          "antwoord": "somewhere",
+          "vertaling": "Papa: Het moet ergens zijn. Kijk onder je bed!",
+          "waarom": "*Somewhere* betekent: ergens.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* gebruik je vooral bij vragen en bij niet.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "some where": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Lisa: There is ___ under my bed, but it isn't my swimsuit.",
+          "antwoord": "something",
+          "vertaling": "Lisa: Er ligt iets onder mijn bed, maar het is niet mijn badpak.",
+          "waarom": "*Something* betekent: iets.",
+          "fout": {
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* gebruik je vooral bij vragen en bij niet.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "some thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Dad: What is it?\nLisa: I can't see ___. It's too dark.",
+          "antwoord": "anything",
+          "vertaling": "Papa: Wat is het?\nLisa: Ik zie niets. Het is te donker.",
+          "waarom": "Er staat al niet in de zin. Dan gebruik je *anything*.",
+          "fout": {
+            "something": "*something* past niet in een zin met niet.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "Er staat al niet in de zin. Twee keer niet kan niet in het Engels.",
+            "no one": "*no one* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "nobody": "*nobody* betekent: niemand. Kijk nog eens naar de Nederlandse zin.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "any thing": "Bijna goed. Schrijf het als één woord."
+          }
+        },
+        {
+          "zin": "Dad: Oh! It's your brother!\nLisa: So that's why ___ could find him!",
+          "antwoord": "no one",
+          "ookGoed": {
+            "nobody": "*nobody* betekent hetzelfde als *no one*. Dat is ook goed.",
+            "no-one": "Met een streepje kan ook. Meestal zie je *no one*."
+          },
+          "vertaling": "Papa: O! Het is je broer!\nLisa: Dus daarom kon niemand hem vinden!",
+          "waarom": "*No one* betekent: niemand. Er staat geen *not* bij.",
+          "fout": {
+            "something": "*something* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "someone": "*someone* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "somewhere": "*somewhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "anything": "*anything* betekent: iets. Kijk nog eens naar de Nederlandse zin.",
+            "anyone": "*anyone* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "anywhere": "*anywhere* betekent: ergens. Kijk nog eens naar de Nederlandse zin.",
+            "nothing": "*nothing* betekent: niets. Kijk nog eens naar de Nederlandse zin.",
+            "nowhere": "*nowhere* betekent: nergens. Kijk nog eens naar de Nederlandse zin.",
+            "everything": "*everything* betekent: alles. Kijk nog eens naar de Nederlandse zin.",
+            "everyone": "*everyone* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "everywhere": "*everywhere* betekent: overal. Kijk nog eens naar de Nederlandse zin.",
+            "somebody": "*somebody* betekent: iemand. Kijk nog eens naar de Nederlandse zin.",
+            "anybody": "*anybody* heeft er nog *not* of *n't* bij nodig. Dat staat hier niet.",
+            "everybody": "*everybody* betekent: iedereen. Kijk nog eens naar de Nederlandse zin.",
+            "noone": "Bijna goed. Het zijn twee woorden."
           }
         }
       ]

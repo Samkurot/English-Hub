@@ -2,7 +2,7 @@
   "id": "present-simple",
   "niveau": "pre-a1",
   "titel": "Present simple",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je vertellen wat iemand vaak doet, of wat altijd zo is.",
   "uitleg": [
     {
@@ -54,12 +54,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Komt er een *s* achter het werkwoord of niet?",
       "vragen": [
         {
           "zin": "I ___ music.",
-          "opties": ["like", "likes"],
+          "opties": ["likes", "like"],
           "antwoord": "like",
           "vertaling": "Ik houd van muziek.",
           "waarom": "Bij *I* komt er niets achter het werkwoord: *like*.",
@@ -69,7 +69,7 @@
         },
         {
           "zin": "He ___ in a hospital.",
-          "opties": ["work", "works"],
+          "opties": ["works", "work"],
           "antwoord": "works",
           "vertaling": "Hij werkt in een ziekenhuis.",
           "waarom": "Bij *he* komt er een s achter het werkwoord: *works*.",
@@ -89,7 +89,7 @@
         },
         {
           "zin": "She ___ tea every morning.",
-          "opties": ["drink", "drinks"],
+          "opties": ["drinks", "drink"],
           "antwoord": "drinks",
           "vertaling": "Zij drinkt elke ochtend thee.",
           "waarom": "Bij *she* komt er een s achter het werkwoord: *drinks*.",
@@ -108,8 +108,49 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He plays the guitar.", "He play the guitar.", "He playing the guitar."],
+          "antwoord": "He plays the guitar.",
+          "vertaling": "Hij speelt gitaar.",
+          "waarom": "Bij *he* komt er een s achter het werkwoord: *plays*.",
+          "fout": {
+            "He play the guitar.": "*play* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*.",
+            "He playing the guitar.": "Bij *ing* heb je ook *am*, *is* of *are* nodig. Dat staat er niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My friends lives in Amsterdam.", "My friends live in Amsterdam."],
+          "antwoord": "My friends live in Amsterdam.",
+          "vertaling": "Mijn vrienden wonen in Amsterdam.",
+          "waarom": "*My friends*: dat zijn er meer. Dan komt er niets achter het werkwoord: *live*.",
+          "fout": {
+            "My friends lives in Amsterdam.": "*lives* gebruik je bij één. *My friends*: dat zijn er meer."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She goes to bed at ten.", "She go to bed at ten."],
+          "antwoord": "She goes to bed at ten.",
+          "vertaling": "Zij gaat om tien uur naar bed.",
+          "waarom": "Bij *she* komt er een s achter het werkwoord: *goes*.",
+          "fout": {
+            "She go to bed at ten.": "*go* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*."
+          }
+        },
+        {
+          "zin": "We ___ our aunt on Sunday.",
+          "opties": ["visits", "visit"],
+          "antwoord": "visit",
+          "vertaling": "Wij gaan op zondag naar onze tante.",
+          "waarom": "Bij *we* komt er niets achter het werkwoord: *visit*.",
+          "fout": {
+            "visits": "*visits* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
           "zin": "The shop ___ at nine.",
-          "opties": ["open", "opens"],
+          "opties": ["opens", "open"],
           "antwoord": "opens",
           "vertaling": "De winkel gaat om negen uur open.",
           "waarom": "*The shop*: dat is er één. Dan komt er een s achter het werkwoord: *opens*.",
@@ -119,7 +160,7 @@
         },
         {
           "zin": "My friends ___ games online.",
-          "opties": ["plays", "play"],
+          "opties": ["play", "plays"],
           "antwoord": "play",
           "vertaling": "Mijn vrienden gamen online.",
           "waarom": "*My friends*: dat zijn er meer. Dan komt er niets achter het werkwoord: *play*.",
@@ -129,7 +170,7 @@
         },
         {
           "zin": "You ___ the answer.",
-          "opties": ["knows", "know"],
+          "opties": ["know", "knows"],
           "antwoord": "know",
           "vertaling": "Jij weet het antwoord.",
           "waarom": "Bij *you* komt er niets achter het werkwoord: *know*.",
@@ -148,8 +189,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My mother ___ in a school.",
+          "foutWoord": "work",
+          "antwoord": "works",
+          "vertaling": "Mijn moeder werkt op een school.",
+          "waarom": "*My mother*: dat is er één. Dan komt er een s achter het werkwoord: *works*.",
+          "tip": "Wie of wat doet het? Kijk of het werkwoord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They ___ to the park.",
+          "foutWoord": "walks",
+          "antwoord": "walk",
+          "vertaling": "Zij lopen naar het park.",
+          "waarom": "Bij *they* komt er niets achter het werkwoord: *walk*.",
+          "tip": "Wie of wat doet het? Kijk of het werkwoord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The cat ___ on my bed.",
+          "foutWoord": "sleep",
+          "antwoord": "sleeps",
+          "vertaling": "De kat slaapt op mijn bed.",
+          "waarom": "*The cat*: dat is er één. Dan komt er een s achter het werkwoord: *sleeps*.",
+          "tip": "Wie of wat doet het? Kijk of het werkwoord daarbij past."
+        },
+        {
           "zin": "It ___ a lot in autumn.",
-          "opties": ["rains", "rain"],
+          "opties": ["rain", "rains"],
           "antwoord": "rains",
           "vertaling": "Het regent veel in de herfst.",
           "waarom": "Bij *it* komt er een s achter het werkwoord: *rains*.",
@@ -159,7 +230,7 @@
         },
         {
           "zin": "Tom and Adam ___ to school.",
-          "opties": ["walk", "walks"],
+          "opties": ["walks", "walk"],
           "antwoord": "walk",
           "vertaling": "Tom en Adam lopen naar school.",
           "waarom": "*Tom and Adam*: dat zijn er meer. Dan komt er niets achter het werkwoord: *walk*.",
@@ -169,12 +240,22 @@
         },
         {
           "zin": "My father ___ good soup.",
-          "opties": ["makes", "make"],
+          "opties": ["make", "makes"],
           "antwoord": "makes",
           "vertaling": "Mijn vader maakt lekkere soep.",
           "waarom": "*My father*: dat is er één. Dan komt er een s achter het werkwoord: *makes*.",
           "fout": {
             "make": "*make* gebruik je bij meer dan één. *My father*: dat is er één."
+          }
+        },
+        {
+          "zin": "The bus ___ at ten.",
+          "opties": ["leave", "leaves"],
+          "antwoord": "leaves",
+          "vertaling": "De bus vertrekt om tien uur.",
+          "waarom": "*The bus*: dat is er één. Dan komt er een s achter het werkwoord: *leaves*.",
+          "fout": {
+            "leave": "*leave* gebruik je bij meer dan één. *The bus*: dat is er één."
           }
         }
       ]
@@ -213,6 +294,13 @@
           "waarom": "Eerst wie of wat: *my uncle*. Dan het werkwoord: *works*. Dan de rest: *in a restaurant*."
         },
         {
+          "vertaling": "Ik drink 's ochtends melk.",
+          "woorden": ["the", "drink", "morning", "in", "I", "milk"],
+          "antwoord": "I drink milk in the morning.",
+          "ookGoed": ["In the morning I drink milk."],
+          "waarom": "Eerst wie of wat: *I*. Dan het werkwoord: *drink*. Dan de rest: *milk*. Dan wanneer: *in the morning*."
+        },
+        {
           "vertaling": "Zij kijken 's avonds tv.",
           "woorden": ["evening", "watch", "in", "TV", "they", "the"],
           "antwoord": "They watch TV in the evening.",
@@ -220,10 +308,41 @@
           "waarom": "Eerst wie of wat: *they*. Dan het werkwoord: *watch*. Dan de rest: *TV*. Dan wanneer: *in the evening*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij houdt van kaas.",
+          "woorden": ["cheese", "likes", "like", "she"],
+          "over": "like",
+          "antwoord": "She likes cheese.",
+          "waarom": "Eerst wie of wat: *she*. Dan het werkwoord: *likes*. Dan de rest: *cheese*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Wij eten op vrijdag pasta.",
+          "woorden": ["on", "we", "eats", "pasta", "Friday", "eat"],
+          "over": "eats",
+          "antwoord": "We eat pasta on Friday.",
+          "ookGoed": ["On Friday we eat pasta."],
+          "waarom": "Eerst wie of wat: *we*. Dan het werkwoord: *eat*. Dan de rest: *pasta*. Dan wanneer: *on Friday*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Mijn oom woont in Spanje.",
+          "woorden": ["Spain", "live", "uncle", "lives", "in", "my"],
+          "over": "live",
+          "antwoord": "My uncle lives in Spain.",
+          "waarom": "Eerst wie of wat: *my uncle*. Dan het werkwoord: *lives*. Dan de rest: *in Spain*."
+        },
+        {
           "vertaling": "Hij houdt van warme chocolademelk.",
           "woorden": ["chocolate", "likes", "he", "hot"],
           "antwoord": "He likes hot chocolate.",
           "waarom": "Eerst wie of wat: *he*. Dan het werkwoord: *likes*. Dan de rest: *hot chocolate*."
+        },
+        {
+          "vertaling": "Onze docent komt uit Engeland.",
+          "woorden": ["teacher", "England", "from", "our", "comes"],
+          "antwoord": "Our teacher comes from England.",
+          "waarom": "Eerst wie of wat: *our teacher*. Dan het werkwoord: *comes*. Dan de rest: *from England*."
         },
         {
           "vertaling": "Ik maak elke zaterdag mijn kamer schoon.",
@@ -245,6 +364,37 @@
           "waarom": "Eerst wie of wat: *our neighbours*. Dan het werkwoord: *have*. Dan de rest: *a noisy dog*."
         },
         {
+          "opdracht": "Maak de zin opnieuw. Begin met *he*.",
+          "van": "I play tennis on Friday.",
+          "vertaling": "Hij tennist op vrijdag.",
+          "woorden": ["plays", "Friday", "on", "tennis", "he"],
+          "antwoord": "He plays tennis on Friday.",
+          "waarom": "Bij *he*, *she*, *it* en bij één komt er een *s* achter het werkwoord. Bij de rest niet."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *my parents*.",
+          "van": "She works in a bank.",
+          "vertaling": "Mijn ouders werken bij een bank.",
+          "woorden": ["work", "bank", "my", "parents", "a", "in"],
+          "antwoord": "My parents work in a bank.",
+          "waarom": "Bij *he*, *she*, *it* en bij één komt er een *s* achter het werkwoord. Bij de rest niet."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *the museum*.",
+          "van": "We open at ten.",
+          "vertaling": "Het museum gaat om tien uur open.",
+          "woorden": ["ten", "the", "museum", "at", "opens"],
+          "antwoord": "The museum opens at ten.",
+          "waarom": "Bij *he*, *she*, *it* en bij één komt er een *s* achter het werkwoord. Bij de rest niet."
+        },
+        {
+          "vertaling": "De kinderen spelen na school buiten.",
+          "woorden": ["children", "outside", "play", "after", "the", "school"],
+          "antwoord": "The children play outside after school.",
+          "ookGoed": ["After school the children play outside."],
+          "waarom": "Eerst wie of wat: *the children*. Dan het werkwoord: *play*. Dan de rest: *outside*. Dan wanneer: *after school*."
+        },
+        {
           "vertaling": "Jij zingt heel goed.",
           "woorden": ["sing", "very", "well", "you"],
           "antwoord": "You sing very well.",
@@ -255,6 +405,12 @@
           "woorden": ["birds", "very", "the", "wake", "early", "up"],
           "antwoord": "The birds wake up very early.",
           "waarom": "Eerst wie of wat: *the birds*. Dan het werkwoord: *wake up*. Dan de rest: *very early*."
+        },
+        {
+          "vertaling": "Mijn zus wil een nieuwe telefoon.",
+          "woorden": ["sister", "my", "phone", "new", "wants", "a"],
+          "antwoord": "My sister wants a new phone.",
+          "waarom": "Eerst wie of wat: *my sister*. Dan het werkwoord: *wants*. Dan de rest: *a new phone*."
         }
       ]
     },
@@ -300,6 +456,17 @@
           }
         },
         {
+          "woord": "wash",
+          "zin": "He ___ his car on Sunday.",
+          "antwoord": "washes",
+          "vertaling": "Hij wast op zondag zijn auto.",
+          "waarom": "Bij *he* verandert het werkwoord. Achter *wash* komt dan *es*.",
+          "fout": {
+            "wash": "*wash* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*.",
+            "washs": "Bijna goed. Kijk naar het einde van *wash*. Alleen een s is niet genoeg."
+          }
+        },
+        {
           "woord": "help",
           "zin": "They ___ their parents.",
           "antwoord": "help",
@@ -307,6 +474,41 @@
           "waarom": "Bij *they* komt er niets achter het werkwoord: *help*.",
           "fout": {
             "helps": "*helps* hoort bij *he*, *she* en *it*. Hier staat *they*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "go",
+          "zin": "Tom ___ to school by bike.",
+          "antwoord": "goes",
+          "vertaling": "Tom gaat met de fiets naar school.",
+          "waarom": "*Tom*: dat is er één. Achter *go* komt dan *es*.",
+          "fout": {
+            "go": "*go* gebruik je bij meer dan één. *Tom*: dat is er één.",
+            "gos": "Bijna goed. Kijk naar het einde van *go*. Alleen een s is niet genoeg."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "finish",
+          "zin": "She ___ work at five.",
+          "antwoord": "finishes",
+          "vertaling": "Zij is om vijf uur klaar met werken.",
+          "waarom": "Bij *she* verandert het werkwoord. Achter *finish* komt dan *es*.",
+          "fout": {
+            "finish": "*finish* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "finishs": "Bijna goed. Kijk naar het einde van *finish*. Alleen een s is niet genoeg."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "plays",
+          "zin": "My friends ___ in a band.",
+          "antwoord": "play",
+          "vertaling": "Mijn vrienden spelen in een band.",
+          "waarom": "*My friends*: dat zijn er meer. Dan komt er niets achter het werkwoord: *play*.",
+          "fout": {
+            "plays": "*plays* gebruik je bij één. *My friends*: dat zijn er meer."
           }
         },
         {
@@ -318,6 +520,16 @@
           "fout": {
             "study": "*study* gebruik je bij meer dan één. *My brother*: dat is er één.",
             "studys": "Bijna goed. Kijk naar het einde van *study*. Alleen een s is niet genoeg."
+          }
+        },
+        {
+          "woord": "read",
+          "zin": "I ___ a lot of comics.",
+          "antwoord": "read",
+          "vertaling": "Ik lees veel strips.",
+          "waarom": "Bij *I* komt er niets achter het werkwoord: *read*.",
+          "fout": {
+            "reads": "*reads* hoort bij *he*, *she* en *it*. Hier staat *I*."
           }
         },
         {
@@ -352,6 +564,41 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *she*. Typ de hele zin.",
+          "van": "I eat an apple every day.",
+          "vertaling": "Zij eet elke dag een appel.",
+          "antwoord": "She eats an apple every day.",
+          "waarom": "Bij *he*, *she*, *it* en bij één komt er een *s* achter het werkwoord. Bij de rest niet."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *we*. Typ de hele zin.",
+          "van": "He goes to the beach.",
+          "vertaling": "Wij gaan naar het strand.",
+          "antwoord": "We go to the beach.",
+          "waarom": "Bij *he*, *she*, *it* en bij één komt er een *s* achter het werkwoord. Bij de rest niet."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *my dog*. Typ de hele zin.",
+          "van": "The cats sleep in the garden.",
+          "vertaling": "Mijn hond slaapt in de tuin.",
+          "antwoord": "My dog sleeps in the garden.",
+          "waarom": "Bij *he*, *she*, *it* en bij één komt er een *s* achter het werkwoord. Bij de rest niet."
+        },
+        {
+          "woord": "cry",
+          "zin": "The baby ___ every night.",
+          "antwoord": "cries",
+          "vertaling": "De baby huilt elke nacht.",
+          "waarom": "*The baby*: dat is er één. Van *cry* wordt de y: *ies*.",
+          "fout": {
+            "cry": "*cry* gebruik je bij meer dan één. *The baby*: dat is er één.",
+            "crys": "Bijna goed. Kijk naar het einde van *cry*. Alleen een s is niet genoeg."
+          }
+        },
+        {
           "woord": "love",
           "zin": "My parents ___ old films.",
           "antwoord": "love",
@@ -369,6 +616,16 @@
           "waarom": "*The lesson*: dat is er één. Dan komt er een s achter het werkwoord: *starts*.",
           "fout": {
             "start": "*start* gebruik je bij meer dan één. *The lesson*: dat is er één."
+          }
+        },
+        {
+          "woord": "buy",
+          "zin": "We ___ bread on Saturday.",
+          "antwoord": "buy",
+          "vertaling": "Wij kopen op zaterdag brood.",
+          "waarom": "Bij *we* komt er niets achter het werkwoord: *buy*.",
+          "fout": {
+            "buys": "*buys* hoort bij *he*, *she* en *it*. Hier staat *we*."
           }
         }
       ]

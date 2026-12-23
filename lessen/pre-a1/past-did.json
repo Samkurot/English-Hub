@@ -2,7 +2,7 @@
   "id": "past-did",
   "niveau": "pre-a1",
   "titel": "Past simple: negative and questions",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat er niet gebeurde. Je kunt er ook een vraag over maken.",
   "uitleg": [
     {
@@ -61,7 +61,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Het gaat over vroeger. Maak de zin of de vraag af.",
       "vragen": [
         {
@@ -86,7 +86,7 @@
         },
         {
           "zin": "___ you see the match yesterday?",
-          "opties": ["do", "did"],
+          "opties": ["did", "do"],
           "antwoord": "did",
           "vertaling": "Zag jij gisteren de wedstrijd?",
           "waarom": "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *did*.",
@@ -105,8 +105,48 @@
           }
         },
         {
+          "zin": "Did he ___ the game?",
+          "opties": ["won", "win"],
+          "antwoord": "win",
+          "vertaling": "Won hij het spel?",
+          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *win*.",
+          "fout": {
+            "won": "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Does he go to school yesterday?", "Did he go to school yesterday?"],
+          "antwoord": "Did he go to school yesterday?",
+          "vertaling": "Ging hij gisteren naar school?",
+          "waarom": "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+          "fout": {
+            "Does he go to school yesterday?": "*does* gebruik je voor nu of voor elke dag. Kijk naar *yesterday*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I didn't see the car.", "I didn't saw the car."],
+          "antwoord": "I didn't see the car.",
+          "vertaling": "Ik zag de auto niet.",
+          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *see*.",
+          "fout": {
+            "I didn't saw the car.": "*didn't* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We didn't play last Saturday.", "We don't play last Saturday."],
+          "antwoord": "We didn't play last Saturday.",
+          "vertaling": "Wij speelden vorige zaterdag niet.",
+          "waarom": "*Last Saturday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
+          "fout": {
+            "We don't play last Saturday.": "*don't* gebruik je voor nu of voor elke dag. Kijk naar *last Saturday*."
+          }
+        },
+        {
           "zin": "We ___ go out yesterday.",
-          "opties": ["didn't", "don't"],
+          "opties": ["don't", "didn't"],
           "antwoord": "didn't",
           "vertaling": "Wij gingen gisteren niet uit.",
           "waarom": "*Yesterday* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
@@ -115,13 +155,13 @@
           }
         },
         {
-          "zin": "Did he ___ the game?",
-          "opties": ["won", "win"],
-          "antwoord": "win",
-          "vertaling": "Won hij het spel?",
-          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *win*.",
+          "zin": "They ___ have a car in 1950.",
+          "opties": ["don't", "didn't"],
+          "antwoord": "didn't",
+          "vertaling": "Zij hadden in 1950 geen auto.",
+          "waarom": "*In 1950* laat zien: het is al gebeurd. Dan gebruik je *didn't*.",
           "fout": {
-            "won": "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
+            "don't": "*don't* gebruik je voor nu of voor elke dag. Kijk naar *in 1950*."
           }
         },
         {
@@ -155,8 +195,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She didn't ___ to the party.",
+          "foutWoord": "went",
+          "antwoord": "go",
+          "vertaling": "Zij ging niet naar het feest.",
+          "waarom": "Er staat *didn't* in de zin. Dan komt het hele werkwoord: *go*.",
+          "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ you phone me last night?",
+          "foutWoord": "do",
+          "antwoord": "did",
+          "vertaling": "Heb jij mij gisteravond gebeld?",
+          "waarom": "*Last night* laat zien: het is al gebeurd. Dan gebruik je *did*.",
+          "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Did they ___ the key?",
+          "foutWoord": "found",
+          "antwoord": "find",
+          "vertaling": "Hebben zij de sleutel gevonden?",
+          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *find*.",
+          "tip": "Het gaat over vroeger. Alleen *did* of *didn't* laat dat zien. Het andere werkwoord verandert niet."
+        },
+        {
           "zin": "Did it rain? No, it ___.",
-          "opties": ["doesn't", "didn't"],
+          "opties": ["didn't", "doesn't"],
           "antwoord": "didn't",
           "vertaling": "Regende het? Nee.",
           "waarom": "De vraag begint met *did*, en het antwoord is nee. Dan gebruik je *didn't*.",
@@ -166,7 +236,7 @@
         },
         {
           "zin": "___ they buy a new house last year?",
-          "opties": ["did", "do"],
+          "opties": ["do", "did"],
           "antwoord": "did",
           "vertaling": "Kochten zij vorig jaar een nieuw huis?",
           "waarom": "*Last year* laat zien: het is al gebeurd. Dan gebruik je *did*.",
@@ -182,6 +252,16 @@
           "waarom": "De vraag begint met *did*, en het antwoord is ja. Dan gebruik je *did*.",
           "fout": {
             "do": "*do* gaat over nu. Kijk hoe de vraag begint."
+          }
+        },
+        {
+          "zin": "Did she ___ the dress?",
+          "opties": ["buy", "bought"],
+          "antwoord": "buy",
+          "vertaling": "Heeft zij de jurk gekocht?",
+          "waarom": "Er staat *did* in de zin. Dan komt het hele werkwoord: *buy*.",
+          "fout": {
+            "bought": "*did* laat al zien dat het vroeger is. Het werkwoord verandert dan niet."
           }
         }
       ]
@@ -218,16 +298,52 @@
           "waarom": "Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *play*. Dan de rest: *outside*."
         },
         {
+          "vertaling": "Heb jij de regenboog gezien?",
+          "woorden": ["the", "see", "you", "rainbow", "did"],
+          "antwoord": "Did you see the rainbow?",
+          "waarom": "Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *see*. Dan de rest: *the rainbow*."
+        },
+        {
           "vertaling": "Won jouw team?",
           "woorden": ["team", "did", "win", "your"],
           "antwoord": "Did your team win?",
           "waarom": "Eerst *did*. Dan wie of wat: *your team*. Dan het werkwoord: *win*."
         },
         {
+          "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.",
+          "vertaling": "Heeft zij de taart opgegeten?",
+          "woorden": ["eat", "does", "did", "cake", "she", "the"],
+          "over": "does",
+          "antwoord": "Did she eat the cake?",
+          "waarom": "Eerst *did*. Dan wie of wat: *she*. Dan het werkwoord: *eat*. Dan de rest: *the cake*."
+        },
+        {
+          "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.",
+          "vertaling": "Heb jij goed geslapen?",
+          "woorden": ["slept", "sleep", "well", "did", "you"],
+          "over": "slept",
+          "antwoord": "Did you sleep well?",
+          "waarom": "Eerst *did*. Dan wie of wat: *you*. Dan het werkwoord: *sleep*. Dan de rest: *well*."
+        },
+        {
+          "opdracht": "Maak een vraag over vroeger. Begin met *did*. Eén woord blijft over.",
+          "vertaling": "Regende het gisteravond?",
+          "woorden": ["it", "did", "night", "do", "rain", "last"],
+          "over": "do",
+          "antwoord": "Did it rain last night?",
+          "waarom": "Eerst *did*. Dan wie of wat: *it*. Dan het werkwoord: *rain*. Dan de rest: *last night*."
+        },
+        {
           "vertaling": "Gaf hij jou een cadeau?",
           "woorden": ["a", "you", "give", "did", "present", "he"],
           "antwoord": "Did he give you a present?",
           "waarom": "Eerst *did*. Dan wie of wat: *he*. Dan het werkwoord: *give*. Dan de rest: *you a present*."
+        },
+        {
+          "vertaling": "Kwamen zij met de trein?",
+          "woorden": ["train", "come", "did", "by", "they"],
+          "antwoord": "Did they come by train?",
+          "waarom": "Eerst *did*. Dan wie of wat: *they*. Dan het werkwoord: *come*. Dan de rest: *by train*."
         },
         {
           "vertaling": "Stopte de bus hier?",
@@ -248,6 +364,36 @@
           "waarom": "Eerst *did*. Dan wie of wat: *Lisa*. Dan het werkwoord: *make*. Dan de rest: *this cake*."
         },
         {
+          "opdracht": "Maak er een vraag van. Begin met *did*.",
+          "van": "You saw my dog.",
+          "vertaling": "Heb jij mijn hond gezien?",
+          "woorden": ["my", "dog", "you", "did", "see"],
+          "antwoord": "Did you see my dog?",
+          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
+        },
+        {
+          "opdracht": "Maak er een vraag van. Begin met *did*.",
+          "van": "He liked the food.",
+          "vertaling": "Vond hij het eten lekker?",
+          "woorden": ["like", "food", "did", "he", "the"],
+          "antwoord": "Did he like the food?",
+          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
+        },
+        {
+          "opdracht": "Maak er een vraag van. Begin met *did*.",
+          "van": "They went home.",
+          "vertaling": "Zijn zij naar huis gegaan?",
+          "woorden": ["go", "home", "did", "they"],
+          "antwoord": "Did they go home?",
+          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
+        },
+        {
+          "vertaling": "Gaf de docent huiswerk op?",
+          "woorden": ["homework", "teacher", "give", "did", "the"],
+          "antwoord": "Did the teacher give homework?",
+          "waarom": "Eerst *did*. Dan wie of wat: *the teacher*. Dan het werkwoord: *give*. Dan de rest: *homework*."
+        },
+        {
           "vertaling": "Sneeuwde het vorige winter?",
           "woorden": ["winter", "snow", "did", "last", "it"],
           "antwoord": "Did it snow last winter?",
@@ -258,6 +404,12 @@
           "woorden": ["your", "meet", "did", "school", "at", "parents"],
           "antwoord": "Did your parents meet at school?",
           "waarom": "Eerst *did*. Dan wie of wat: *your parents*. Dan het werkwoord: *meet*. Dan de rest: *at school*."
+        },
+        {
+          "vertaling": "Heeft jouw zus haar ring gevonden?",
+          "woorden": ["your", "find", "ring", "her", "did", "sister"],
+          "antwoord": "Did your sister find her ring?",
+          "waarom": "Eerst *did*. Dan wie of wat: *your sister*. Dan het werkwoord: *find*. Dan de rest: *her ring*."
         }
       ]
     },
@@ -298,6 +450,24 @@
           }
         },
         {
+          "zin": "___ Tim find his phone?",
+          "antwoord": "did",
+          "vertaling": "Vond Tim zijn telefoon?",
+          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
+          "fout": {
+            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
+          "zin": "Why ___ you laugh?",
+          "antwoord": "did",
+          "vertaling": "Waarom lachte jij?",
+          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
+          "fout": {
+            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
           "zin": "The shop was closed. We ___ buy bread.",
           "antwoord": "didn't",
           "ookGoed": {
@@ -310,9 +480,36 @@
           }
         },
         {
-          "zin": "___ Tim find his phone?",
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "do",
+          "zin": "___ you hear the news yesterday?",
           "antwoord": "did",
-          "vertaling": "Vond Tim zijn telefoon?",
+          "vertaling": "Heb jij gisteren het nieuws gehoord?",
+          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
+          "fout": {
+            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "don't",
+          "zin": "We ___ win the match last week.",
+          "antwoord": "didn't",
+          "ookGoed": {
+            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Wij wonnen vorige week de wedstrijd niet.",
+          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
+          "fout": {
+            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "does",
+          "zin": "When ___ he leave?",
+          "antwoord": "did",
+          "vertaling": "Wanneer vertrok hij?",
           "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
           "fout": {
             "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
@@ -325,6 +522,18 @@
           "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
           "fout": {
             "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
+          "zin": "She was tired. She ___ come.",
+          "antwoord": "didn't",
+          "ookGoed": {
+            "did not": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Zij was moe. Zij kwam niet.",
+          "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
+          "fout": {
+            "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
           }
         },
         {
@@ -358,6 +567,39 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Begin met *did*. Typ de hele zin.",
+          "van": "She made this.",
+          "vertaling": "Heeft zij dit gemaakt?",
+          "antwoord": "Did she make this?",
+          "waarom": "Een vraag over vroeger begint met *did*. Daarna verandert het werkwoord niet."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet zo was. Gebruik *didn't*. Typ de hele zin.",
+          "van": "I had breakfast.",
+          "vertaling": "Ik heb niet ontbeten.",
+          "antwoord": "I didn't have breakfast.",
+          "waarom": "Er gebeurde iets niet. Dan gebruik je *didn't*. Het werkwoord verandert niet."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet zo was. Gebruik *didn't*. Typ de hele zin.",
+          "van": "We watched TV.",
+          "vertaling": "Wij keken geen tv.",
+          "antwoord": "We didn't watch TV.",
+          "waarom": "Er gebeurde iets niet. Dan gebruik je *didn't*. Het werkwoord verandert niet."
+        },
+        {
+          "zin": "___ you close the door?",
+          "antwoord": "did",
+          "vertaling": "Heb jij de deur dichtgedaan?",
+          "waarom": "Het is een vraag over vroeger. Dan gebruik je *did*.",
+          "fout": {
+            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
           "zin": "Did he pay? No, he ___.",
           "antwoord": "didn't",
           "ookGoed": {
@@ -379,6 +621,15 @@
           "waarom": "Het gebeurde niet. Dan gebruik je *didn't*.",
           "fout": {
             "did": "*did* gebruik je in een vraag, of bij: ja. Lees de Nederlandse zin nog een keer."
+          }
+        },
+        {
+          "zin": "Did Adam help you? Yes, he ___.",
+          "antwoord": "did",
+          "vertaling": "Heeft Adam jou geholpen? Ja.",
+          "waarom": "Het antwoord is ja. Dan gebruik je *did*.",
+          "fout": {
+            "didn't": "*didn't* gebruik je bij: niet, geen of nee. Lees de Nederlandse zin nog een keer."
           }
         }
       ]

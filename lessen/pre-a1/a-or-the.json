@@ -2,7 +2,7 @@
   "id": "a-or-the",
   "niveau": "pre-a1",
   "titel": "Articles: a, an, the",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les weet je wanneer je *a* of *an* gebruikt, en wanneer *the*.",
   "uitleg": [
     {
@@ -49,7 +49,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kies *a* of *the*.",
       "opties": ["a", "the"],
       "vragen": [
@@ -99,12 +99,52 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The moon is very big tonight.", "A moon is very big tonight."],
+          "antwoord": "The moon is very big tonight.",
+          "vertaling": "De maan is heel groot vanavond.",
+          "waarom": "Er is er maar één. Dan gebruik je *the*.",
+          "fout": {
+            "A moon is very big tonight.": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Emma is the good swimmer.", "Emma is a good swimmer."],
+          "antwoord": "Emma is a good swimmer.",
+          "vertaling": "Emma is een goede zwemmer.",
+          "waarom": "Er zijn veel goede zwemmers. Emma is er één van. Dan gebruik je *a*.",
+          "fout": {
+            "Emma is the good swimmer.": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I have a book and a pen.",
+          "opties": ["The book is for you.", "A book is for you."],
+          "antwoord": "The book is for you.",
+          "vertaling": "Ik heb een boek en een pen.\nHet boek is voor jou.",
+          "waarom": "Je weet al over welk boek het gaat. Dan gebruik je *the*.",
+          "fout": {
+            "A book is for you.": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
+          }
+        },
+        {
           "zin": "Today is ___ first day of the week.",
           "antwoord": "the",
           "vertaling": "Vandaag is de eerste dag van de week.",
           "waarom": "Er is maar één eerste dag. Dan gebruik je *the*.",
           "fout": {
             "a": "*a* betekent: een. Kijk naar *first*. Hoeveel eerste dagen zijn er?"
+          }
+        },
+        {
+          "zin": "Close ___ door, please.",
+          "antwoord": "the",
+          "vertaling": "Doe de deur dicht, alsjeblieft.",
+          "waarom": "Je weet welke deur het is: de deur hier. Dan gebruik je *the*.",
+          "fout": {
+            "a": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
           }
         },
         {
@@ -135,6 +175,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There is ___ mouse in our kitchen.",
+          "foutWoord": "the",
+          "antwoord": "a",
+          "vertaling": "Er zit een muis in onze keuken.",
+          "waarom": "Je hoort het voor het eerst. Dan gebruik je *a*.",
+          "tip": "Kijk naar *a* en *the*. Weet je al over welke het gaat?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We have a cat. ___ cat is white.",
+          "foutWoord": "a",
+          "antwoord": "the",
+          "vertaling": "Wij hebben een kat. De kat is wit.",
+          "waarom": "Je weet al over welke kat het gaat. Dan gebruik je *the*.",
+          "tip": "Kijk naar *a* en *the*. Weet je al over welke het gaat?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My father is ___ cook in a hotel.",
+          "foutWoord": "the",
+          "antwoord": "a",
+          "vertaling": "Mijn vader is kok in een hotel.",
+          "waarom": "Bij een beroep gebruik je *a* of *an*.",
+          "tip": "Kijk naar *a* en *the*. Weet je al over welke het gaat?"
+        },
+        {
           "zin": "It is ___ beautiful day.",
           "antwoord": "a",
           "vertaling": "Het is een mooie dag.",
@@ -159,6 +229,15 @@
           "waarom": "De school heeft veel leerlingen. Jij bent er één van. Dan gebruik je *a*.",
           "fout": {
             "the": "*the* gebruik je als er maar één is. De school heeft veel leerlingen."
+          }
+        },
+        {
+          "zin": "She has ___ brother and two sisters.",
+          "antwoord": "a",
+          "vertaling": "Zij heeft een broer en twee zussen.",
+          "waarom": "Je hoort het voor het eerst. Dan gebruik je *a*.",
+          "fout": {
+            "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
           }
         }
       ]
@@ -195,16 +274,52 @@
           "waarom": "Eerst wie of wat: *the bikes*. Dan *are*. Dan de rest: *in the garden*."
         },
         {
+          "vertaling": "De zon is heel fel.",
+          "woorden": ["very", "sun", "bright", "is", "the"],
+          "antwoord": "The sun is very bright.",
+          "waarom": "Eerst wie of wat: *the sun*. Dan *is*. Dan de rest: *very bright*."
+        },
+        {
           "vertaling": "Hij is een goede kok.",
           "woorden": ["good", "he", "cook", "a", "is"],
           "antwoord": "He is a good cook.",
           "waarom": "Eerst wie of wat: *he*. Dan *is*. Dan de rest: *a good cook*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Dit is de laatste vraag.",
+          "woorden": ["question", "last", "this", "is", "a", "the"],
+          "over": "a",
+          "antwoord": "This is the last question.",
+          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *the last question*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij heeft een jongere zus.",
+          "woorden": ["sister", "he", "younger", "a", "an", "has"],
+          "over": "an",
+          "antwoord": "He has a younger sister.",
+          "waarom": "Eerst wie of wat: *he*. Dan *has*. Dan de rest: *a younger sister*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De film gaat over een paard.",
+          "woorden": ["film", "horse", "about", "a", "an", "is", "the"],
+          "over": "an",
+          "antwoord": "The film is about a horse.",
+          "waarom": "Eerst wie of wat: *the film*. Dan *is*. Dan de rest: *about a horse*."
+        },
+        {
           "vertaling": "De kinderen zijn in de dierentuin.",
           "woorden": ["zoo", "are", "children", "the", "at", "the"],
           "antwoord": "The children are at the zoo.",
           "waarom": "Eerst wie of wat: *the children*. Dan *are*. Dan de rest: *at the zoo*."
+        },
+        {
+          "vertaling": "Zij heeft een nieuwe baan.",
+          "woorden": ["has", "a", "new", "job", "she"],
+          "antwoord": "She has a new job.",
+          "waarom": "Eerst wie of wat: *she*. Dan *has*. Dan de rest: *a new job*."
         },
         {
           "vertaling": "Zij heeft vandaag een examen.",
@@ -226,6 +341,36 @@
           "waarom": "Eerst wie of wat: *we*. Dan *have*. Dan de rest: *a problem*."
         },
         {
+          "opdracht": "Zeg het op een andere manier. Begin met *it*.",
+          "van": "The dog is big.",
+          "vertaling": "Het is een grote hond.",
+          "woorden": ["is", "big", "dog", "it", "a"],
+          "antwoord": "It is a big dog.",
+          "waarom": "Je zegt nu wat voor ding het is. Er zijn er meer van. Dan gebruik je *a* of *an*."
+        },
+        {
+          "opdracht": "Zeg het op een andere manier. Begin met *it*.",
+          "van": "The film is old.",
+          "vertaling": "Het is een oude film.",
+          "woorden": ["an", "old", "it", "is", "film"],
+          "antwoord": "It is an old film.",
+          "waarom": "Je zegt nu wat voor ding het is. Er zijn er meer van. Dan gebruik je *a* of *an*."
+        },
+        {
+          "opdracht": "Zeg het op een andere manier. Begin met *it*.",
+          "van": "The song is new.",
+          "vertaling": "Het is een nieuw lied.",
+          "woorden": ["a", "song", "it", "is", "new"],
+          "antwoord": "It is a new song.",
+          "waarom": "Je zegt nu wat voor ding het is. Er zijn er meer van. Dan gebruik je *a* of *an*."
+        },
+        {
+          "vertaling": "De kat ligt op de bank.",
+          "woorden": ["is", "on", "cat", "the", "sofa", "the"],
+          "antwoord": "The cat is on the sofa.",
+          "waarom": "Eerst wie of wat: *the cat*. Dan *is*. Dan de rest: *on the sofa*."
+        },
+        {
           "vertaling": "Het eten staat op tafel.",
           "woorden": ["on", "is", "the", "the", "table", "food"],
           "antwoord": "The food is on the table.",
@@ -236,6 +381,12 @@
           "woorden": ["like", "I", "the", "shoes", "red"],
           "antwoord": "I like the red shoes.",
           "waarom": "Eerst wie of wat: *I*. Dan *like*. Dan de rest: *the red shoes*."
+        },
+        {
+          "vertaling": "Ik heb een groene tas.",
+          "woorden": ["have", "green", "I", "a", "bag"],
+          "antwoord": "I have a green bag.",
+          "waarom": "Eerst wie of wat: *I*. Dan *have*. Dan de rest: *a green bag*."
         }
       ]
     },
@@ -280,12 +431,58 @@
           }
         },
         {
+          "zin": "Who is ___ tall boy in this photo?",
+          "antwoord": "the",
+          "vertaling": "Wie is de lange jongen op deze foto?",
+          "waarom": "Je weet welke jongen: de lange jongen op deze foto. Dan gebruik je *the*.",
+          "fout": {
+            "a": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke.",
+            "an": "*an* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
+          }
+        },
+        {
           "zin": "There is ___ mouse in the kitchen!",
           "antwoord": "a",
           "vertaling": "Er zit een muis in de keuken!",
           "waarom": "Je noemt de muis voor het eerst. Dan gebruik je *a*.",
           "fout": {
             "an": "Bijna goed. Hoe begint *mouse*? Met een klinker of een medeklinker?",
+            "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "a",
+          "zin": "___ sky is blue today.",
+          "antwoord": "the",
+          "vertaling": "De lucht is blauw vandaag.",
+          "waarom": "Er is er maar één. Dan gebruik je *the*.",
+          "fout": {
+            "a": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke.",
+            "an": "*an* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "the",
+          "zin": "I need ___ new bike.",
+          "antwoord": "a",
+          "vertaling": "Ik heb een nieuwe fiets nodig.",
+          "waarom": "Het maakt niet uit welke fiets. Dan gebruik je *a*.",
+          "fout": {
+            "an": "Bijna goed. Hoe begint *new*? Met een klinker of een medeklinker?",
+            "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "a",
+          "zin": "He is ___ actor.",
+          "antwoord": "an",
+          "vertaling": "Hij is acteur.",
+          "waarom": "Bij een beroep gebruik je *a* of *an*. Het woord *actor* begint met een klinker.",
+          "fout": {
+            "a": "Bijna goed. Hoe begint *actor*? Met een klinker of een medeklinker?",
             "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
           }
         },
@@ -297,6 +494,16 @@
           "fout": {
             "a": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke.",
             "an": "*an* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
+          }
+        },
+        {
+          "zin": "Yara is ___ only child.",
+          "antwoord": "an",
+          "vertaling": "Yara is enig kind.",
+          "waarom": "Er zijn meer kinderen zonder broers en zussen. Yara is er één van. Het woord *only* begint met een klinker. Dan gebruik je *an*.",
+          "fout": {
+            "a": "Bijna goed. Hoe begint *only*? Met een klinker of een medeklinker?",
+            "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
           }
         },
         {
@@ -330,6 +537,40 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het op een andere manier. Begin met *it*. Typ de hele zin.",
+          "van": "The test is easy.",
+          "vertaling": "Het is een makkelijke toets.",
+          "antwoord": "It is an easy test.",
+          "waarom": "Je zegt nu wat voor ding het is. Er zijn er meer van. Dan gebruik je *a* of *an*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het op een andere manier. Begin met *it*. Typ de hele zin.",
+          "van": "The room is cold.",
+          "vertaling": "Het is een koude kamer.",
+          "antwoord": "It is a cold room.",
+          "waarom": "Je zegt nu wat voor ding het is. Er zijn er meer van. Dan gebruik je *a* of *an*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het op een andere manier. Begin met *it*. Typ de hele zin.",
+          "van": "The jacket is expensive.",
+          "vertaling": "Het is een dure jas.",
+          "antwoord": "It is an expensive jacket.",
+          "waarom": "Je zegt nu wat voor ding het is. Er zijn er meer van. Dan gebruik je *a* of *an*."
+        },
+        {
+          "zin": "Can you open ___ window?",
+          "antwoord": "the",
+          "vertaling": "Kun jij het raam opendoen?",
+          "waarom": "Je weet welk raam het is: het raam hier. Dan gebruik je *the*.",
+          "fout": {
+            "a": "*a* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke.",
+            "an": "*an* gebruik je als je iets voor het eerst noemt, of als het niet uitmaakt welke."
+          }
+        },
+        {
           "zin": "December is ___ last month of the year.",
           "antwoord": "the",
           "vertaling": "December is de laatste maand van het jaar.",
@@ -346,6 +587,16 @@
           "waarom": "Je noemt het ei voor het eerst. En *egg* begint met een klinker. Dan gebruik je *an*.",
           "fout": {
             "a": "Bijna goed. Hoe begint *egg*? Met een klinker of een medeklinker?",
+            "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
+          }
+        },
+        {
+          "zin": "It is ___ small village.",
+          "antwoord": "a",
+          "vertaling": "Het is een klein dorp.",
+          "waarom": "Er zijn veel kleine dorpen. Dit is er één van. Dan gebruik je *a*.",
+          "fout": {
+            "an": "Bijna goed. Hoe begint *small*? Met een klinker of een medeklinker?",
             "the": "*the* gebruik je als je weet welke. Dat weet je hier nog niet."
           }
         }

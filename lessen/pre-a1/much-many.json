@@ -2,7 +2,7 @@
   "id": "much-many",
   "niveau": "pre-a1",
   "titel": "Quantifiers: much, many",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je vragen hoeveel er is, met *how much* en *how many*.",
   "uitleg": [
     {
@@ -53,7 +53,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kun je het tellen of niet?",
       "vragen": [
         {
@@ -107,6 +107,36 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["How much chairs are in the room?", "How many chairs are in the room?"],
+          "antwoord": "How many chairs are in the room?",
+          "vertaling": "Hoeveel stoelen staan er in de kamer?",
+          "waarom": "*Chairs* kun je tellen. Dan gebruik je *how many*.",
+          "fout": {
+            "How much chairs are in the room?": "*how much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *chairs*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["How much is a ticket?", "How many is a ticket?"],
+          "antwoord": "How much is a ticket?",
+          "vertaling": "Hoeveel kost een kaartje?",
+          "waarom": "Je vraagt naar een prijs. Dan gebruik je *how much*.",
+          "fout": {
+            "How many is a ticket?": "*how many* gebruik je bij dingen die je kunt tellen. Hier vraag je naar een prijs."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I don't drink much coffee.", "I don't drink many coffee."],
+          "antwoord": "I don't drink much coffee.",
+          "vertaling": "Ik drink niet veel koffie.",
+          "waarom": "*Coffee* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "I don't drink many coffee.": "*many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *coffee*."
+          }
+        },
+        {
           "zin": "___ sugar do you want?",
           "opties": ["how much", "how many"],
           "antwoord": "how much",
@@ -117,6 +147,16 @@
           }
         },
         {
+          "zin": "___ rice do we need?",
+          "opties": ["how much", "how many"],
+          "antwoord": "how much",
+          "vertaling": "Hoeveel rijst hebben we nodig?",
+          "waarom": "*Rice* kun je niet tellen. Dan gebruik je *how much*.",
+          "fout": {
+            "how many": "*how many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *rice*."
+          }
+        },
+        {
           "zin": "___ people are there?",
           "opties": ["how much", "how many"],
           "antwoord": "how many",
@@ -124,16 +164,6 @@
           "waarom": "*People* kun je tellen. Dan gebruik je *how many*.",
           "fout": {
             "how much": "*how much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *people*."
-          }
-        },
-        {
-          "zin": "There aren't ___ shops here.",
-          "opties": ["much", "many"],
-          "antwoord": "many",
-          "vertaling": "Er zijn hier niet veel winkels.",
-          "waarom": "*Shops* kun je tellen. Dan gebruik je *many*.",
-          "fout": {
-            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *shops*."
           }
         },
         {
@@ -157,6 +187,46 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "How ___ friends are coming?",
+          "foutWoord": "much",
+          "antwoord": "many",
+          "vertaling": "Hoeveel vrienden komen er?",
+          "waarom": "*Friends* kun je tellen. Dan gebruik je *many*.",
+          "tip": "Kun je het tellen of niet? Past *much* of *many* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "How ___ water is in the glass?",
+          "foutWoord": "many",
+          "antwoord": "much",
+          "vertaling": "Hoeveel water zit er in het glas?",
+          "waarom": "*Water* kun je niet tellen. Dan gebruik je *much*.",
+          "tip": "Kun je het tellen of niet? Past *much* of *many* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "There isn't ___ time.",
+          "foutWoord": "many",
+          "antwoord": "much",
+          "vertaling": "Er is niet veel tijd.",
+          "waarom": "*Time* kun je niet tellen. Dan gebruik je *much*.",
+          "tip": "Kun je het tellen of niet? Past *much* of *many* daarbij?"
+        },
+        {
+          "zin": "There aren't ___ shops here.",
+          "opties": ["much", "many"],
+          "antwoord": "many",
+          "vertaling": "Er zijn hier niet veel winkels.",
+          "waarom": "*Shops* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *shops*."
+          }
+        },
+        {
           "zin": "___ hours do you sleep?",
           "opties": ["how much", "how many"],
           "antwoord": "how many",
@@ -174,6 +244,16 @@
           "waarom": "*Milk* kun je niet tellen. Dan gebruik je *much*.",
           "fout": {
             "many": "*many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *milk*."
+          }
+        },
+        {
+          "zin": "There aren't ___ cars on the road.",
+          "opties": ["much", "many"],
+          "antwoord": "many",
+          "vertaling": "Er zijn niet veel auto's op de weg.",
+          "waarom": "*Cars* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *cars*."
           }
         }
       ]
@@ -210,16 +290,52 @@
           "waarom": "Eerst *how many*. Dan *sisters*. Dan *does*. Dan *she*. Dan *have*."
         },
         {
+          "vertaling": "Hoeveel ramen heeft jouw huis?",
+          "woorden": ["have", "windows", "does", "many", "house", "how", "your"],
+          "antwoord": "How many windows does your house have?",
+          "waarom": "Eerst *how many*. Dan *windows*. Dan *does*. Dan *your house*. Dan *have*."
+        },
+        {
           "vertaling": "Hoeveel geld heb jij nodig?",
           "woorden": ["much", "money", "need", "do", "how", "you"],
           "antwoord": "How much money do you need?",
           "waarom": "Eerst *how much*. Dan *money*. Dan *do*. Dan *you*. Dan *need*."
         },
         {
+          "opdracht": "Maak een vraag. Begin met *how*. Eén woord blijft over.",
+          "vertaling": "Hoeveel eieren wil je?",
+          "woorden": ["want", "do", "many", "much", "you", "how", "eggs"],
+          "over": "much",
+          "antwoord": "How many eggs do you want?",
+          "waarom": "Eerst *how many*. Dan *eggs*. Dan *do*. Dan *you*. Dan *want*."
+        },
+        {
+          "opdracht": "Maak een vraag. Begin met *how*. Eén woord blijft over.",
+          "vertaling": "Hoeveel kost de pizza?",
+          "woorden": ["much", "pizza", "is", "how", "the", "many"],
+          "over": "many",
+          "antwoord": "How much is the pizza?",
+          "waarom": "Eerst *how much*. Dan *is*. Dan *the pizza*."
+        },
+        {
+          "opdracht": "Maak een vraag. Begin met *how*. Eén woord blijft over.",
+          "vertaling": "Hoeveel suiker zit er in deze taart?",
+          "woorden": ["are", "this", "much", "is", "how", "sugar", "in", "cake"],
+          "over": "are",
+          "antwoord": "How much sugar is in this cake?",
+          "waarom": "Eerst *how much*. Dan *sugar*. Dan *is*. Dan *in this cake*."
+        },
+        {
           "vertaling": "Hoeveel poten heeft een spin?",
           "woorden": ["legs", "does", "many", "how", "a", "have", "spider"],
           "antwoord": "How many legs does a spider have?",
           "waarom": "Eerst *how many*. Dan *legs*. Dan *does*. Dan *a spider*. Dan *have*."
+        },
+        {
+          "vertaling": "Hoeveel kost deze jas?",
+          "woorden": ["jacket", "this", "is", "how", "much"],
+          "antwoord": "How much is this jacket?",
+          "waarom": "Eerst *how much*. Dan *is*. Dan *this jacket*."
         },
         {
           "vertaling": "Hoeveel boeken zitten er in jouw tas?",
@@ -240,6 +356,36 @@
           "waarom": "Eerst *how many*. Dan *hours*. Dan *do*. Dan *they*. Dan *work*."
         },
         {
+          "opdracht": "Maak een vraag met *how many*.",
+          "van": "I have three pets.",
+          "vertaling": "Hoeveel huisdieren heb jij?",
+          "woorden": ["have", "how", "you", "pets", "many", "do"],
+          "antwoord": "How many pets do you have?",
+          "waarom": "Kun je het tellen? Dan *how many*. Gaat het om een prijs? Dan *how much*."
+        },
+        {
+          "opdracht": "Maak een vraag met *how much*.",
+          "van": "The bag is ten pounds.",
+          "vertaling": "Hoeveel kost de tas?",
+          "woorden": ["the", "how", "bag", "much", "is"],
+          "antwoord": "How much is the bag?",
+          "waarom": "Kun je het tellen? Dan *how many*. Gaat het om een prijs? Dan *how much*."
+        },
+        {
+          "opdracht": "Maak een vraag met *how many*.",
+          "van": "There are five eggs.",
+          "vertaling": "Hoeveel eieren zijn er?",
+          "woorden": ["many", "eggs", "are", "there", "how"],
+          "antwoord": "How many eggs are there?",
+          "waarom": "Kun je het tellen? Dan *how many*. Gaat het om een prijs? Dan *how much*."
+        },
+        {
+          "vertaling": "Hoeveel melk staat er in de koelkast?",
+          "woorden": ["much", "the", "how", "milk", "in", "fridge", "is"],
+          "antwoord": "How much milk is in the fridge?",
+          "waarom": "Eerst *how much*. Dan *milk*. Dan *is*. Dan *in the fridge*."
+        },
+        {
           "vertaling": "Hoeveel koffie drinkt hij?",
           "woorden": ["coffee", "how", "he", "does", "drink", "much"],
           "antwoord": "How much coffee does he drink?",
@@ -250,6 +396,12 @@
           "woorden": ["have", "book", "many", "how", "pages", "does", "the"],
           "antwoord": "How many pages does the book have?",
           "waarom": "Eerst *how many*. Dan *pages*. Dan *does*. Dan *the book*. Dan *have*."
+        },
+        {
+          "vertaling": "Hoeveel mensen wonen hier?",
+          "woorden": ["live", "here", "many", "how", "people"],
+          "antwoord": "How many people live here?",
+          "waarom": "Eerst *how many*. Dan *people*. Dan *live*. Dan *here*."
         }
       ]
     },
@@ -290,12 +442,54 @@
           }
         },
         {
+          "zin": "How ___ teachers work at your school?",
+          "antwoord": "many",
+          "vertaling": "Hoeveel docenten werken er op jouw school?",
+          "waarom": "*Teachers* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *teachers*."
+          }
+        },
+        {
           "zin": "How ___ homework do you have?",
           "antwoord": "much",
           "vertaling": "Hoeveel huiswerk heb jij?",
           "waarom": "*Homework* kun je niet tellen. Dan gebruik je *much*.",
           "fout": {
             "many": "*many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *homework*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "much",
+          "zin": "How ___ cookies are left?",
+          "antwoord": "many",
+          "vertaling": "Hoeveel koekjes zijn er over?",
+          "waarom": "*Cookies* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *cookies*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "many",
+          "zin": "How ___ paper do you need?",
+          "antwoord": "much",
+          "vertaling": "Hoeveel papier heb je nodig?",
+          "waarom": "*Paper* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *paper*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "much",
+          "zin": "There aren't ___ seats in this bus.",
+          "antwoord": "many",
+          "vertaling": "Er zijn niet veel zitplaatsen in deze bus.",
+          "waarom": "*Seats* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *seats*."
           }
         },
         {
@@ -308,12 +502,30 @@
           }
         },
         {
+          "zin": "How ___ cheese do you want?",
+          "antwoord": "much",
+          "vertaling": "Hoeveel kaas wil je?",
+          "waarom": "*Cheese* kun je niet tellen. Dan gebruik je *much*.",
+          "fout": {
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *cheese*."
+          }
+        },
+        {
           "zin": "How ___ children do they have?",
           "antwoord": "many",
           "vertaling": "Hoeveel kinderen hebben zij?",
           "waarom": "*Children* kun je tellen. Dan gebruik je *many*.",
           "fout": {
             "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *children*."
+          }
+        },
+        {
+          "zin": "I don't know ___ people here.",
+          "antwoord": "many",
+          "vertaling": "Ik ken hier niet veel mensen.",
+          "waarom": "*People* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *people*."
           }
         },
         {
@@ -326,12 +538,36 @@
           }
         },
         {
-          "zin": "I don't know ___ people here.",
-          "antwoord": "many",
-          "vertaling": "Ik ken hier niet veel mensen.",
-          "waarom": "*People* kun je tellen. Dan gebruik je *many*.",
+          "soort": "zin-typen",
+          "opdracht": "Maak een vraag met *how much*. Typ de hele zin.",
+          "van": "The book is five pounds.",
+          "vertaling": "Hoeveel kost het boek?",
+          "antwoord": "How much is the book?",
+          "waarom": "Kun je het tellen? Dan *how many*. Gaat het om een prijs? Dan *how much*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak een vraag met *how many*. Typ de hele zin.",
+          "van": "She has two cats.",
+          "vertaling": "Hoeveel katten heeft zij?",
+          "antwoord": "How many cats does she have?",
+          "waarom": "Kun je het tellen? Dan *how many*. Gaat het om een prijs? Dan *how much*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak een vraag met *how many*. Typ de hele zin.",
+          "van": "There are ten chairs.",
+          "vertaling": "Hoeveel stoelen zijn er?",
+          "antwoord": "How many chairs are there?",
+          "waarom": "Kun je het tellen? Dan *how many*. Gaat het om een prijs? Dan *how much*."
+        },
+        {
+          "zin": "How ___ is that laptop?",
+          "antwoord": "much",
+          "vertaling": "Hoeveel kost die laptop?",
+          "waarom": "Je vraagt naar een prijs. Dan gebruik je *how much*.",
           "fout": {
-            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *people*."
+            "many": "*many* gebruik je bij dingen die je kunt tellen. Hier vraag je naar een prijs."
           }
         },
         {
@@ -350,6 +586,15 @@
           "waarom": "*Juice* kun je niet tellen. Dan gebruik je *much*.",
           "fout": {
             "many": "*many* gebruik je bij dingen die je kunt tellen. Hier gaat het om *juice*."
+          }
+        },
+        {
+          "zin": "We don't have ___ lessons today.",
+          "antwoord": "many",
+          "vertaling": "Wij hebben vandaag niet veel lessen.",
+          "waarom": "*Lessons* kun je tellen. Dan gebruik je *many*.",
+          "fout": {
+            "much": "*much* gebruik je bij dingen die je niet kunt tellen. Hier gaat het om *lessons*."
           }
         }
       ]

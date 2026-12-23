@@ -2,7 +2,7 @@
   "id": "really-quite",
   "niveau": "a2",
   "titel": "Adverbs of degree: really, quite",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen hoe sterk iets is.",
   "uitleg": [
     {
@@ -58,7 +58,7 @@
       "vragen": [
         {
           "zin": "This soup is ___ good!",
-          "opties": ["a bit", "really", "quite"],
+          "opties": ["a bit", "quite", "really"],
           "antwoord": "really",
           "vertaling": "Deze soep is heel lekker!",
           "waarom": "Heel: dat is *really* of *very*.",
@@ -69,7 +69,7 @@
         },
         {
           "zin": "I am ___ tired today.",
-          "opties": ["very", "so", "a bit"],
+          "opties": ["a bit", "very", "so"],
           "antwoord": "a bit",
           "vertaling": "Ik ben vandaag een beetje moe.",
           "waarom": "Een beetje: dat is *a bit*.",
@@ -80,9 +80,20 @@
         },
         {
           "zin": "The water is ___ cold.",
-          "opties": ["quite", "quiet", "quick"],
+          "opties": ["quiet", "quick", "quite"],
           "antwoord": "quite",
           "vertaling": "Het water is best wel koud.",
+          "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
+          "fout": {
+            "quiet": "*quiet* betekent: stil. Je bedoelt: best wel.",
+            "quick": "*quick* betekent: snel. Je bedoelt: best wel."
+          }
+        },
+        {
+          "zin": "This game is ___ easy.",
+          "opties": ["quiet", "quite", "quick"],
+          "antwoord": "quite",
+          "vertaling": "Dit spel is best wel makkelijk.",
           "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
           "fout": {
             "quiet": "*quiet* betekent: stil. Je bedoelt: best wel.",
@@ -101,6 +112,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I'm a few hungry.", "I'm a bit hungry.", "I'm a lot hungry."],
+          "antwoord": "I'm a bit hungry.",
+          "vertaling": "Ik heb een beetje honger.",
+          "waarom": "Een beetje: dat is *a bit*.",
+          "fout": {
+            "I'm a few hungry.": "*a few* betekent: een paar. Je bedoelt: een beetje.",
+            "I'm a lot hungry.": "*a lot* betekent: veel. Je bedoelt: een beetje."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["You really need a new phone.", "You need really a new phone.", "You very need a new phone."],
+          "antwoord": "You really need a new phone.",
+          "vertaling": "Je hebt echt een nieuwe telefoon nodig.",
+          "waarom": "Echt: dat is *really*. Het staat voor het werkwoord: *need*.",
+          "fout": {
+            "You need really a new phone.": "Bijna goed. Let op de volgorde van de twee woorden.",
+            "You very need a new phone.": "*very* zet je voor een woord als *good*. Hier komt een werkwoord: *need*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["What strange man!", "What an strange man!", "What a strange man!"],
+          "antwoord": "What a strange man!",
+          "vertaling": "Wat een vreemde man!",
+          "waarom": "Wat een: dat is *what a*. Het gaat om één man.",
+          "fout": {
+            "What strange man!": "Bijna goed. Het gaat om één man. Wat mist er dan nog?",
+            "What an strange man!": "Bijna goed. Begint *strange* met een klinker?"
+          }
+        },
+        {
           "zin": "You are ___ funny!",
           "opties": ["too", "so", "as"],
           "antwoord": "so",
@@ -112,8 +156,19 @@
           }
         },
         {
+          "zin": "I'm ___ glad that you are here!",
+          "opties": ["too", "so", "a bit"],
+          "antwoord": "so",
+          "vertaling": "Ik ben zo blij dat je er bent!",
+          "waarom": "Zo: dat is *so*.",
+          "fout": {
+            "too": "*too* betekent: te. In de Nederlandse zin staat: zo.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo."
+          }
+        },
+        {
           "zin": "___ beautiful day!",
-          "opties": ["what", "what a", "how"],
+          "opties": ["what a", "what", "how"],
           "antwoord": "what a",
           "vertaling": "Wat een mooie dag!",
           "waarom": "Wat een: dat is *what a*. Het gaat om één dag.",
@@ -124,7 +179,7 @@
         },
         {
           "zin": "___ cute puppies!",
-          "opties": ["what", "what a", "how a"],
+          "opties": ["what a", "how a", "what"],
           "antwoord": "what",
           "vertaling": "Wat een schattige puppy's!",
           "waarom": "*Puppies*: dat zijn er meer. Dan zeg je alleen *what*.",
@@ -145,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The library is always ___.",
+          "foutWoord": "quite",
+          "antwoord": "quiet",
+          "vertaling": "Het is altijd stil in de bibliotheek.",
+          "waarom": "Stil: dat is *quiet*. De *e* staat voor de *t*.",
+          "tip": "Kijk naar de Nederlandse zin. Welk Engels woord betekent iets anders, of staat op de verkeerde plaats?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He ___ loves his job.",
+          "foutWoord": "very",
+          "antwoord": "really",
+          "vertaling": "Hij houdt echt van zijn werk.",
+          "waarom": "Echt: dat is *really*. Het staat voor het werkwoord: *loves*.",
+          "tip": "Kijk naar de Nederlandse zin. Welk Engels woord betekent iets anders, of staat op de verkeerde plaats?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "It was ___ dark outside.",
+          "foutWoord": "much",
+          "antwoord": "very",
+          "vertaling": "Het was buiten heel donker.",
+          "waarom": "Heel: dat is *very* of *really*.",
+          "tip": "Kijk naar de Nederlandse zin. Welk Engels woord betekent iets anders, of staat op de verkeerde plaats?"
+        },
+        {
+          "zin": "___ interesting story!",
+          "opties": ["what a", "what an", "what"],
+          "antwoord": "what an",
+          "vertaling": "Wat een interessant verhaal!",
+          "waarom": "Wat een: dat is *what a*. Maar *interesting* begint met een klinker. Dan wordt het *what an*.",
+          "fout": {
+            "what a": "Bijna goed. Kijk naar de eerste letter van *interesting*.",
+            "what": "Bijna goed. Het gaat om één verhaal. Wat mist er dan nog?"
+          }
+        },
+        {
           "zin": "My little brother is never ___.",
-          "opties": ["quite", "quick", "quiet"],
+          "opties": ["quite", "quiet", "quick"],
           "antwoord": "quiet",
           "vertaling": "Mijn broertje is nooit stil.",
           "waarom": "Stil: dat is *quiet*. De *e* staat voor de *t*.",
@@ -164,6 +260,17 @@
           "fout": {
             "a few": "*a few* betekent: een paar. Je bedoelt: een beetje.",
             "a lot": "*a lot* betekent: veel. Je bedoelt: een beetje."
+          }
+        },
+        {
+          "zin": "She ___ wants a dog.",
+          "opties": ["really", "very", "much"],
+          "antwoord": "really",
+          "vertaling": "Zij wil echt een hond.",
+          "waarom": "Echt: dat is *really*. Het staat voor het werkwoord: *wants*.",
+          "fout": {
+            "very": "*very* zet je voor een woord als *good*. Hier komt een werkwoord: *wants*.",
+            "much": "*much* betekent: veel. Je bedoelt: echt."
           }
         }
       ]
@@ -185,6 +292,12 @@
           "waarom": "*really* staat voor het woord dat erbij hoort: *nice*."
         },
         {
+          "vertaling": "Deze tas is een beetje zwaar.",
+          "woorden": ["heavy", "bit", "this", "bag", "is", "a"],
+          "antwoord": "This bag is a bit heavy.",
+          "waarom": "*a bit* staat voor het woord dat erbij hoort: *heavy*."
+        },
+        {
           "vertaling": "De bus is vandaag best wel laat.",
           "woorden": ["bus", "the", "today", "late", "quite", "is"],
           "antwoord": "The bus is quite late today.",
@@ -198,10 +311,47 @@
           "waarom": "*really* staat voor het woord dat erbij hoort: *want*."
         },
         {
+          "vertaling": "Ik vind jouw schoenen echt leuk.",
+          "woorden": ["really", "shoes", "like", "I", "your"],
+          "antwoord": "I really like your shoes.",
+          "waarom": "*really* staat voor het woord dat erbij hoort: *like*."
+        },
+        {
+          "opdracht": "Let op de plaats van *really*, *quite*, *so* en *a bit*. Eén woord blijft over.",
+          "vertaling": "Het is vandaag best wel warm.",
+          "woorden": ["warm", "today", "quite", "quiet", "is", "it"],
+          "over": "quiet",
+          "antwoord": "It is quite warm today.",
+          "ookGoed": ["Today it is quite warm."],
+          "waarom": "*quite* staat voor het woord dat erbij hoort: *warm*."
+        },
+        {
+          "opdracht": "Let op de plaats van *really*, *quite*, *so* en *a bit*. Eén woord blijft over.",
+          "vertaling": "Ik heb echt een hekel aan regen.",
+          "woorden": ["very", "I", "hate", "really", "rain"],
+          "over": "very",
+          "antwoord": "I really hate rain.",
+          "waarom": "*really* staat voor het woord dat erbij hoort: *hate*."
+        },
+        {
+          "opdracht": "Let op de plaats van *really*, *quite*, *so* en *a bit*. Eén woord blijft over.",
+          "vertaling": "Wat een vreselijk lawaai!",
+          "woorden": ["an", "a", "terrible", "noise", "what"],
+          "over": "an",
+          "antwoord": "What a terrible noise!",
+          "waarom": "Eerst *what a*. Dan hoe het is, en dan wat het is."
+        },
+        {
           "vertaling": "Hij is een beetje zenuwachtig.",
           "woorden": ["nervous", "a", "is", "he", "bit"],
           "antwoord": "He is a bit nervous.",
           "waarom": "*a bit* staat voor het woord dat erbij hoort: *nervous*."
+        },
+        {
+          "vertaling": "De film was best wel saai.",
+          "woorden": ["film", "boring", "quite", "the", "was"],
+          "antwoord": "The film was quite boring.",
+          "waarom": "*quite* staat voor het woord dat erbij hoort: *boring*."
         },
         {
           "vertaling": "Wat een groot huis!",
@@ -210,10 +360,41 @@
           "waarom": "Eerst *what a*. Dan hoe het is, en dan wat het is."
         },
         {
+          "vertaling": "Waarom ben je zo blij?",
+          "woorden": ["happy", "you", "so", "why", "are"],
+          "antwoord": "Why are you so happy?",
+          "waarom": "*so* staat voor het woord dat erbij hoort: *happy*."
+        },
+        {
           "vertaling": "Wij zijn zo blij voor jou!",
           "woorden": ["so", "we", "for", "you", "are", "happy"],
           "antwoord": "We are so happy for you!",
           "waarom": "*so* staat voor het woord dat erbij hoort: *happy*."
+        },
+        {
+          "opdracht": "Zet het woord *really* in de zin.",
+          "van": "I miss my friends.",
+          "vertaling": "Ik mis mijn vrienden echt.",
+          "woorden": ["my", "friends", "miss", "I", "really"],
+          "antwoord": "I really miss my friends.",
+          "waarom": "Zet *really* voor het werkwoord, of voor een woord als *good*."
+        },
+        {
+          "opdracht": "Zet het woord *really* in de zin.",
+          "van": "The food was good.",
+          "vertaling": "Het eten was heel lekker.",
+          "woorden": ["food", "the", "really", "was", "good"],
+          "antwoord": "The food was really good.",
+          "ookGoed": ["The food really was good."],
+          "waarom": "Zet *really* voor het werkwoord, of voor een woord als *good*."
+        },
+        {
+          "opdracht": "Maak er een uitroep van met *what a*.",
+          "van": "That is a big dog.",
+          "vertaling": "Wat een grote hond!",
+          "woorden": ["dog", "big", "what", "a"],
+          "antwoord": "What a big dog!",
+          "waarom": "Begin met *what a*. Dan komt hoe het is, en dan wat het is."
         },
         {
           "vertaling": "Wat heb jij mooie ogen!",
@@ -222,11 +403,23 @@
           "waarom": "Eerst *what*, met wat je mooi vindt: *beautiful eyes*. Dan wie, en dan *have*."
         },
         {
+          "vertaling": "Wat een slimme jongen!",
+          "woorden": ["boy", "what", "clever", "a"],
+          "antwoord": "What a clever boy!",
+          "waarom": "Eerst *what a*. Dan hoe het is, en dan wat het is."
+        },
+        {
           "vertaling": "Het is hier heel warm.",
           "woorden": ["hot", "here", "really", "is", "it", "in"],
           "antwoord": "It is really hot in here.",
           "ookGoed": ["In here it is really hot.", "It really is hot in here."],
           "waarom": "*really* staat voor het woord dat erbij hoort: *hot*."
+        },
+        {
+          "vertaling": "Wat heb jij lang haar!",
+          "woorden": ["long", "what", "you", "have", "hair"],
+          "antwoord": "What long hair you have!",
+          "waarom": "Eerst *what*, met wat je mooi vindt: *long hair*. Dan wie, en dan *have*."
         }
       ]
     },
@@ -333,6 +526,35 @@
           }
         },
         {
+          "zin": "My new neighbours are ___ nice.",
+          "antwoord": "quite",
+          "ookGoed": {
+            "pretty": "*pretty* betekent hier ook: best wel. Dat is ook goed.",
+            "rather": "*rather* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Mijn nieuwe buren zijn best wel aardig.",
+          "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: best wel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: best wel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: best wel.",
+            "quiet": "Bijna goed. *quiet* betekent: stil. Waar moet de *e* staan?",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel."
+          }
+        },
+        {
           "zin": "I ___ need a holiday.",
           "antwoord": "really",
           "vertaling": "Ik heb echt vakantie nodig.",
@@ -350,6 +572,88 @@
             "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
             "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
             "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: echt."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "quiet",
+          "zin": "It's ___ dark in here.",
+          "antwoord": "quite",
+          "ookGoed": {
+            "pretty": "*pretty* betekent hier ook: best wel. Dat is ook goed.",
+            "rather": "*rather* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Het is hier best wel donker.",
+          "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: best wel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: best wel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: best wel.",
+            "quiet": "Bijna goed. *quiet* betekent: stil. Waar moet de *e* staan?",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "very",
+          "zin": "We ___ want to help you.",
+          "antwoord": "really",
+          "vertaling": "Wij willen je echt helpen.",
+          "waarom": "Echt: dat is *really*. Het staat voor het werkwoord: *want*.",
+          "fout": {
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: echt.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: echt.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "very": "*very* zet je voor een woord als *good*. Hier komt een werkwoord: *want*.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: echt.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: echt.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: echt.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: echt.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: echt.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: echt."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "as",
+          "zin": "This jacket is ___ expensive!",
+          "antwoord": "so",
+          "vertaling": "Deze jas is zo duur!",
+          "waarom": "Zo: dat is *so*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: zo.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: zo.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: zo.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: zo.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: zo.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: zo.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: zo.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: zo.",
+            "as": "Dat is het foute woord. Wat moet het zijn?"
           }
         },
         {
@@ -372,6 +676,26 @@
             "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
             "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
             "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: heel."
+          }
+        },
+        {
+          "zin": "I ___ hope you can come.",
+          "antwoord": "really",
+          "vertaling": "Ik hoop echt dat je kunt komen.",
+          "waarom": "Echt: dat is *really*. Het staat voor het werkwoord: *hope*.",
+          "fout": {
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: echt.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: echt.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "very": "*very* zet je voor een woord als *good*. Hier komt een werkwoord: *hope*.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: echt.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: echt.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: echt.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: echt.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: echt.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: echt."
           }
         },
         {
@@ -458,6 +782,57 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zet het woord *really* in de zin. Typ de hele zin.",
+          "van": "She plays well.",
+          "vertaling": "Zij speelt heel goed.",
+          "antwoord": "She plays really well.",
+          "ookGoed": ["She really plays well."],
+          "waarom": "Zet *really* voor het werkwoord, of voor een woord als *good*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet *a bit* in de zin. Typ de hele zin.",
+          "van": "I am late.",
+          "vertaling": "Ik ben een beetje te laat.",
+          "antwoord": "I am a bit late.",
+          "waarom": "*a bit* staat voor het woord dat erbij hoort: *late*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een uitroep van met *what a*. Typ de hele zin.",
+          "van": "It is a beautiful beach.",
+          "vertaling": "Wat een mooi strand!",
+          "antwoord": "What a beautiful beach!",
+          "waarom": "Begin met *what a*. Dan komt hoe het is, en dan wat het is."
+        },
+        {
+          "zin": "Why are you ___ sad today?",
+          "antwoord": "so",
+          "vertaling": "Waarom ben je vandaag zo verdrietig?",
+          "waarom": "Zo: dat is *so*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: zo.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: zo.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: zo.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: zo.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: zo.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: zo.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: zo.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: zo."
+          }
+        },
+        {
           "zin": "She ___ likes you.",
           "antwoord": "really",
           "vertaling": "Zij vindt jou echt leuk.",
@@ -502,15 +877,42 @@
             "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
             "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: zo."
           }
+        },
+        {
+          "zin": "These trousers are ___ long.",
+          "antwoord": "a bit",
+          "ookGoed": {
+            "a little": "*a little* betekent hetzelfde. Dat is ook goed.",
+            "a little bit": "*a little bit* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Deze broek is een beetje lang.",
+          "waarom": "Een beetje: dat is *a bit*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: een beetje.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: een beetje.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: een beetje.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: een beetje.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Kijk naar de Nederlandse zin. Typ *really*, *quite*, *so* of *a bit*.",
-      "verhaal": "Aunt Mia's hat",
       "vertalingVooraf": true,
       "fout": {
         "realy": "Bijna goed. Kijk naar de spelling. Hoeveel keer schrijf je de *l*?",
@@ -526,6 +928,7 @@
       },
       "vragen": [
         {
+          "tekst": "Aunt Mia's hat",
           "zin": "Aunt Mia has a new hat. It is ___ big!",
           "antwoord": "really",
           "ookGoed": {
@@ -727,6 +1130,315 @@
             "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
             "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
             "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje."
+          }
+        },
+        {
+          "tekst": "The school play",
+          "zin": "Tonight I'm in the school play. I am ___ nervous.",
+          "antwoord": "a bit",
+          "ookGoed": {
+            "a little": "*a little* betekent hetzelfde. Dat is ook goed.",
+            "a little bit": "*a little bit* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Vanavond speel ik mee in het toneelstuk van school. Ik ben een beetje zenuwachtig.",
+          "waarom": "Een beetje: dat is *a bit*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: een beetje.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: een beetje.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: een beetje.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: een beetje.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje."
+          }
+        },
+        {
+          "zin": "The hall is ___ full. I can see my whole family!",
+          "antwoord": "really",
+          "ookGoed": {
+            "very": "*very* is ook goed. Het betekent ook: heel."
+          },
+          "vertaling": "De zaal is heel vol. Ik zie mijn hele familie!",
+          "waarom": "Heel: dat is *really* of *very*.",
+          "fout": {
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: heel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: heel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: heel.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: heel.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: heel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: heel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: heel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: heel."
+          }
+        },
+        {
+          "zin": "My costume is ___ warm, because I am a bear.",
+          "antwoord": "quite",
+          "ookGoed": {
+            "pretty": "*pretty* betekent hier ook: best wel. Dat is ook goed.",
+            "rather": "*rather* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Mijn kostuum is best wel warm, want ik ben een beer.",
+          "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: best wel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: best wel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: best wel.",
+            "quiet": "Bijna goed. *quiet* betekent: stil. Waar moet de *e* staan?",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel."
+          }
+        },
+        {
+          "zin": "After ten minutes I am ___ thirsty! There is a glass on the table.",
+          "antwoord": "so",
+          "vertaling": "Na tien minuten heb ik zo veel dorst! Er staat een glas op de tafel.",
+          "waarom": "Zo: dat is *so*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: zo.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: zo.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: zo.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: zo.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: zo.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: zo.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: zo.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: zo."
+          }
+        },
+        {
+          "zin": "I drink from the glass. It is ___ salty! I make a terrible noise.",
+          "antwoord": "really",
+          "ookGoed": {
+            "very": "*very* is ook goed. Het betekent ook: heel."
+          },
+          "vertaling": "Ik drink uit het glas. Het is heel zout! Ik maak een vreselijk geluid.",
+          "waarom": "Heel: dat is *really* of *very*.",
+          "fout": {
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: heel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: heel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: heel.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: heel.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: heel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: heel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: heel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: heel."
+          }
+        },
+        {
+          "zin": "Everybody laughs. \"You were ___ good!\" says Dad. \"Just like a real bear!\"",
+          "antwoord": "so",
+          "vertaling": "Iedereen lacht. \"Jij was zo goed!\" zegt papa. \"Net een echte beer!\"",
+          "waarom": "Zo: dat is *so*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: zo.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: zo.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: zo.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: zo.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: zo.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: zo.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: zo.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: zo."
+          }
+        },
+        {
+          "tekst": "A new sofa",
+          "zin": "Dad: This sofa looks nice.\nMum: Yes, but it is ___ big.",
+          "antwoord": "quite",
+          "ookGoed": {
+            "pretty": "*pretty* betekent hier ook: best wel. Dat is ook goed.",
+            "rather": "*rather* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Papa: Deze bank ziet er leuk uit.\nMama: Ja, maar hij is best wel groot.",
+          "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: best wel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: best wel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: best wel.",
+            "quiet": "Bijna goed. *quiet* betekent: stil. Waar moet de *e* staan?",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel."
+          }
+        },
+        {
+          "zin": "Dad: Sit down! What do you think?\nMum: It is ___ hard.",
+          "antwoord": "a bit",
+          "ookGoed": {
+            "a little": "*a little* betekent hetzelfde. Dat is ook goed.",
+            "a little bit": "*a little bit* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Papa: Ga eens zitten! Wat vind je?\nMama: Hij is een beetje hard.",
+          "waarom": "Een beetje: dat is *a bit*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: een beetje.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: een beetje.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: een beetje.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: een beetje.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: een beetje.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: een beetje.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: een beetje."
+          }
+        },
+        {
+          "zin": "Dad: And the red one?\nMum: Oh, I ___ love that colour!",
+          "antwoord": "really",
+          "vertaling": "Papa: En de rode?\nMama: O, ik vind die kleur echt prachtig!",
+          "waarom": "Echt: dat is *really*. Het staat voor het werkwoord: *love*.",
+          "fout": {
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: echt.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: echt.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "very": "*very* zet je voor een woord als *good*. Hier komt een werkwoord: *love*.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: echt.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: echt.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: echt.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: echt.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: echt.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: echt.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: echt."
+          }
+        },
+        {
+          "zin": "Dad: Look at the price! Why is it ___ high?\nMum: Because it's the best one. Try it!",
+          "antwoord": "so",
+          "vertaling": "Papa: Kijk eens naar de prijs! Waarom is die zo hoog?\nMama: Omdat het de beste is. Probeer hem maar!",
+          "waarom": "Zo: dat is *so*.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: zo.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: zo.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: zo.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: zo.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: zo.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: zo.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: zo.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: zo.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: zo.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: zo."
+          }
+        },
+        {
+          "zin": "Dad: You are right. It is ___ soft …\nMum: Peter? Peter?!",
+          "antwoord": "really",
+          "ookGoed": {
+            "very": "*very* is ook goed. Het betekent ook: heel."
+          },
+          "vertaling": "Papa: Je hebt gelijk. Hij is heel zacht …\nMama: Peter? Peter?!",
+          "waarom": "Heel: dat is *really* of *very*.",
+          "fout": {
+            "quite": "*quite* betekent: best wel. In de Nederlandse zin staat: heel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: heel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: heel.",
+            "quiet": "*quiet* betekent: stil. In de Nederlandse zin staat: heel.",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: heel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: heel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: heel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: heel.",
+            "quit": "*quite* betekent: best wel. In de Nederlandse zin staat: heel."
+          }
+        },
+        {
+          "zin": "Dad is asleep.\nMum: Excuse me! We want this one. My husband is ___ happy with it!",
+          "antwoord": "quite",
+          "ookGoed": {
+            "pretty": "*pretty* betekent hier ook: best wel. Dat is ook goed.",
+            "rather": "*rather* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Papa slaapt.\nMama: Pardon! Wij willen deze. Mijn man is er best wel blij mee!",
+          "waarom": "Best wel: dat is *quite*. De *e* staat helemaal achteraan.",
+          "fout": {
+            "really": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "so": "*so* betekent: zo. In de Nederlandse zin staat: best wel.",
+            "a bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "very": "*very* betekent: heel. In de Nederlandse zin staat: best wel.",
+            "too": "*too* betekent: te. In de Nederlandse zin staat: best wel.",
+            "quiet": "Bijna goed. *quiet* betekent: stil. Waar moet de *e* staan?",
+            "much": "*much* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "a lot": "*a lot* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "many": "*many* betekent: veel. In de Nederlandse zin staat: best wel.",
+            "realy": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "relly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reely": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallly": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "realley": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "reallie": "*really* betekent: heel of echt. In de Nederlandse zin staat: best wel.",
+            "abit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel.",
+            "bit": "*a bit* betekent: een beetje. In de Nederlandse zin staat: best wel."
           }
         }
       ]

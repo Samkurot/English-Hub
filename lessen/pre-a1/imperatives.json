@@ -2,7 +2,7 @@
   "id": "imperatives",
   "niveau": "pre-a1",
   "titel": "Imperatives",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand moet doen, of juist niet moet doen.",
   "uitleg": [
     {
@@ -50,12 +50,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat moet iemand doen, of juist niet doen?",
       "vragen": [
         {
           "zin": "___ the door, please.",
-          "opties": ["closes", "closing", "close"],
+          "opties": ["close", "closes", "closing"],
           "antwoord": "close",
           "vertaling": "Doe de deur dicht, alsjeblieft.",
           "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *close*.",
@@ -66,7 +66,7 @@
         },
         {
           "zin": "The pan is hot. ___ touch it!",
-          "opties": ["don't", "doesn't", "isn't"],
+          "opties": ["doesn't", "don't", "isn't"],
           "antwoord": "don't",
           "vertaling": "De pan is heet. Raak hem niet aan!",
           "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
@@ -88,7 +88,7 @@
         },
         {
           "zin": "I am bored. ___ go outside.",
-          "opties": ["don't", "doesn't", "let's"],
+          "opties": ["don't", "let's", "doesn't"],
           "antwoord": "let's",
           "vertaling": "Ik verveel me. Laten we naar buiten gaan.",
           "waarom": "Je wilt samen iets doen. Dan begin je met *let's*.",
@@ -109,6 +109,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Stays in your seat, please.", "Stay in your seat, please.", "Staying in your seat, please."],
+          "antwoord": "Stay in your seat, please.",
+          "vertaling": "Blijf op je plek zitten, alsjeblieft.",
+          "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *stay*.",
+          "fout": {
+            "Stays in your seat, please.": "Je zegt wat iemand moet doen. Dan komt er geen s achter het werkwoord.",
+            "Staying in your seat, please.": "Met *ing* vertel je wat er nu gebeurt. Hier zeg je wat iemand moet doen."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Don't feed the birds!", "Doesn't feed the birds!", "Isn't feed the birds!"],
+          "antwoord": "Don't feed the birds!",
+          "vertaling": "Voer de vogels niet!",
+          "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
+          "fout": {
+            "Doesn't feed the birds!": "*doesn't* hoort bij *he*, *she* en *it*. Hier praat je tegen iemand.",
+            "Isn't feed the birds!": "*isn't* betekent: is niet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "We are hungry.",
+          "opties": ["Let's order a pizza.", "Don't order a pizza."],
+          "antwoord": "Let's order a pizza.",
+          "vertaling": "Wij hebben honger.\nLaten we een pizza bestellen.",
+          "waarom": "Je wilt samen iets doen. Dan begin je met *let's*.",
+          "fout": {
+            "Don't order a pizza.": "*don't* betekent: niet doen. Past dat hier?"
+          }
+        },
+        {
           "zin": "___ your name here.",
           "opties": ["writes", "write", "writing"],
           "antwoord": "write",
@@ -120,8 +153,19 @@
           }
         },
         {
+          "zin": "___ the text first.",
+          "opties": ["reads", "reading", "read"],
+          "antwoord": "read",
+          "vertaling": "Lees eerst de tekst.",
+          "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *read*.",
+          "fout": {
+            "reads": "Je zegt wat iemand moet doen. Dan komt er geen s achter het werkwoord.",
+            "reading": "Met *ing* vertel je wat er nu gebeurt. Hier zeg je wat iemand moet doen."
+          }
+        },
+        {
           "zin": "You are tired. ___ to bed!",
-          "opties": ["goes", "going", "go"],
+          "opties": ["go", "goes", "going"],
           "antwoord": "go",
           "vertaling": "Jij bent moe. Ga naar bed!",
           "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *go*.",
@@ -132,7 +176,7 @@
         },
         {
           "zin": "We are late. ___ run!",
-          "opties": ["let's", "don't", "doesn't"],
+          "opties": ["don't", "doesn't", "let's"],
           "antwoord": "let's",
           "vertaling": "Wij zijn te laat. Laten we rennen!",
           "waarom": "Je wilt samen iets doen. Dan begin je met *let's*.",
@@ -153,6 +197,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ your bag, please.",
+          "foutWoord": "opens",
+          "antwoord": "open",
+          "vertaling": "Doe je tas open, alsjeblieft.",
+          "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *open*.",
+          "tip": "Je zegt wat iemand moet doen, of juist niet. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Don't ___ the wall!",
+          "foutWoord": "touching",
+          "antwoord": "touch",
+          "vertaling": "Raak de muur niet aan!",
+          "waarom": "Achter *don't* komt het hele werkwoord: *touch*.",
+          "tip": "Je zegt wat iemand moet doen, of juist niet. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Please ___ nice to your sister.",
+          "foutWoord": "is",
+          "antwoord": "be",
+          "vertaling": "Wees alsjeblieft aardig tegen je zus.",
+          "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *be*.",
+          "tip": "Je zegt wat iemand moet doen, of juist niet. Welk woord past daar niet bij?"
+        },
+        {
           "zin": "The water is dirty. ___ drink it.",
           "opties": ["doesn't", "don't", "let's"],
           "antwoord": "don't",
@@ -165,7 +239,7 @@
         },
         {
           "zin": "___ left at the school.",
-          "opties": ["turns", "turn", "turning"],
+          "opties": ["turns", "turning", "turn"],
           "antwoord": "turn",
           "vertaling": "Ga linksaf bij de school.",
           "waarom": "Je zegt wat iemand moet doen. Dan gebruik je het hele werkwoord: *turn*.",
@@ -183,6 +257,17 @@
           "fout": {
             "is": "*is* gebruik je als je over iemand vertelt. Hier zeg je hoe iemand moet zijn.",
             "are": "*are* gebruik je als je over iemand vertelt. Hier zeg je hoe iemand moet zijn."
+          }
+        },
+        {
+          "zin": "It is cold. ___ open the window!",
+          "opties": ["don't", "doesn't", "let's"],
+          "antwoord": "don't",
+          "vertaling": "Het is koud. Doe het raam niet open!",
+          "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
+          "fout": {
+            "doesn't": "*doesn't* hoort bij *he*, *she* en *it*. Hier praat je tegen iemand.",
+            "let's": "*let's* betekent: laten we. Past dat hier?"
           }
         }
       ]
@@ -215,6 +300,12 @@
           "waarom": "Eerst *let's*. Dan *watch*. Dan *a film*."
         },
         {
+          "vertaling": "Neem de eerste straat links.",
+          "woorden": ["the", "first", "the", "on", "take", "left", "street"],
+          "antwoord": "Take the first street on the left.",
+          "waarom": "Eerst *take*. Dan *the first street*. Dan *on the left*."
+        },
+        {
           "vertaling": "Kom hier, alsjeblieft.",
           "woorden": ["here", "come", "please"],
           "antwoord": "Please come here.",
@@ -222,11 +313,42 @@
           "waarom": "Eerst *please*. Dan *come*. Dan *here*."
         },
         {
+          "opdracht": "Zeg wat iemand moet doen, of niet moet doen. Eén woord blijft over.",
+          "vertaling": "Ga bij de bank rechtsaf.",
+          "woorden": ["right", "the", "at", "bank", "turns", "turn"],
+          "over": "turns",
+          "antwoord": "Turn right at the bank.",
+          "ookGoed": ["At the bank turn right."],
+          "waarom": "Eerst *turn*. Dan *right*. Dan *at the bank*."
+        },
+        {
+          "opdracht": "Zeg wat iemand moet doen, of niet moet doen. Eén woord blijft over.",
+          "vertaling": "Vergeet je jas niet.",
+          "woorden": ["coat", "don't", "forget", "doesn't", "your"],
+          "over": "doesn't",
+          "antwoord": "Don't forget your coat.",
+          "waarom": "Eerst *don't*. Dan *forget*. Dan *your coat*."
+        },
+        {
+          "opdracht": "Zeg wat iemand moet doen, of niet moet doen. Eén woord blijft over.",
+          "vertaling": "Laten we een taart maken.",
+          "woorden": ["cake", "make", "a", "let's", "don't"],
+          "over": "don't",
+          "antwoord": "Let's make a cake.",
+          "waarom": "Eerst *let's*. Dan *make*. Dan *a cake*."
+        },
+        {
           "vertaling": "Was je handen voor het avondeten.",
           "woorden": ["your", "dinner", "hands", "wash", "before"],
           "antwoord": "Wash your hands before dinner.",
           "ookGoed": ["Before dinner wash your hands."],
           "waarom": "Eerst *wash*. Dan *your hands*. Dan *before dinner*."
+        },
+        {
+          "vertaling": "Doe de oven niet open.",
+          "woorden": ["open", "don't", "oven", "the"],
+          "antwoord": "Don't open the oven.",
+          "waarom": "Eerst *don't*. Dan *open*. Dan *the oven*."
         },
         {
           "vertaling": "Eet mijn koekjes niet op!",
@@ -247,6 +369,36 @@
           "waarom": "Eerst *let's*. Dan *go*. Dan *to the castle*."
         },
         {
+          "opdracht": "Zeg dat het niet mag. Begin met *don't*.",
+          "van": "Talk to the driver.",
+          "vertaling": "Praat niet tegen de chauffeur.",
+          "woorden": ["the", "to", "don't", "driver", "talk"],
+          "antwoord": "Don't talk to the driver.",
+          "waarom": "Iemand mag iets niet doen. Dan zet je *don't* voor het werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat het niet mag. Begin met *don't*.",
+          "van": "Stand on the chair.",
+          "vertaling": "Ga niet op de stoel staan.",
+          "woorden": ["on", "the", "chair", "don't", "stand"],
+          "antwoord": "Don't stand on the chair.",
+          "waarom": "Iemand mag iets niet doen. Dan zet je *don't* voor het werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat je het samen wilt doen. Begin met *let's*.",
+          "van": "Go to the park.",
+          "vertaling": "Laten we naar het park gaan.",
+          "woorden": ["to", "the", "go", "park", "let's"],
+          "antwoord": "Let's go to the park.",
+          "waarom": "Je wilt het samen doen. Dan zet je *let's* voor het werkwoord."
+        },
+        {
+          "vertaling": "Laten we een ijsje kopen.",
+          "woorden": ["cream", "ice", "buy", "let's", "an"],
+          "antwoord": "Let's buy an ice cream.",
+          "waarom": "Eerst *let's*. Dan *buy*. Dan *an ice cream*."
+        },
+        {
           "vertaling": "Laat mij je kaartje zien.",
           "woorden": ["your", "ticket", "show", "me"],
           "antwoord": "Show me your ticket.",
@@ -257,6 +409,13 @@
           "woorden": ["for", "wait", "me", "don't"],
           "antwoord": "Don't wait for me.",
           "waarom": "Eerst *don't*. Dan *wait*. Dan *for me*."
+        },
+        {
+          "vertaling": "Kom alsjeblieft naast mij zitten.",
+          "woorden": ["to", "next", "me", "please", "sit"],
+          "antwoord": "Please sit next to me.",
+          "ookGoed": ["Sit next to me please."],
+          "waarom": "Eerst *please*. Dan *sit*. Dan *next to me*."
         }
       ]
     },
@@ -299,6 +458,32 @@
           }
         },
         {
+          "zin": "That dog is dangerous. ___ go in.",
+          "antwoord": "don't",
+          "ookGoed": {
+            "do not": "*do not* is de lange vorm van *don't*. Dat is ook goed."
+          },
+          "vertaling": "Die hond is gevaarlijk. Ga niet naar binnen.",
+          "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
+          "fout": {
+            "let's": "*let's* betekent: laten we. Past dat hier?",
+            "let": "*let's* betekent: laten we. Past dat hier?"
+          }
+        },
+        {
+          "zin": "This glass is old. ___ drop it!",
+          "antwoord": "don't",
+          "ookGoed": {
+            "do not": "*do not* is de lange vorm van *don't*. Dat is ook goed."
+          },
+          "vertaling": "Dit glas is oud. Laat het niet vallen!",
+          "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
+          "fout": {
+            "let's": "*let's* betekent: laten we. Past dat hier?",
+            "let": "*let's* betekent: laten we. Past dat hier?"
+          }
+        },
+        {
           "zin": "I am hungry. ___ make a pizza.",
           "antwoord": "let's",
           "ookGoed": {
@@ -311,12 +496,43 @@
           }
         },
         {
-          "zin": "That dog is dangerous. ___ go in.",
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "doesn't",
+          "zin": "___ run near the pool!",
           "antwoord": "don't",
           "ookGoed": {
             "do not": "*do not* is de lange vorm van *don't*. Dat is ook goed."
           },
-          "vertaling": "Die hond is gevaarlijk. Ga niet naar binnen.",
+          "vertaling": "Ren niet bij het zwembad!",
+          "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
+          "fout": {
+            "let's": "*let's* betekent: laten we. Past dat hier?",
+            "let": "*let's* betekent: laten we. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "let",
+          "zin": "I am thirsty. ___ drink something.",
+          "antwoord": "let's",
+          "ookGoed": {
+            "let us": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Ik heb dorst. Laten we iets drinken.",
+          "waarom": "Je wilt samen iets doen. Dan begin je met *let's*.",
+          "fout": {
+            "don't": "*don't* betekent: niet doen. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "not",
+          "zin": "___ be angry!",
+          "antwoord": "don't",
+          "ookGoed": {
+            "do not": "*do not* is de lange vorm van *don't*. Dat is ook goed."
+          },
+          "vertaling": "Wees niet boos!",
           "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
           "fout": {
             "let's": "*let's* betekent: laten we. Past dat hier?",
@@ -334,6 +550,18 @@
           "fout": {
             "let's": "*let's* betekent: laten we. Past dat hier?",
             "let": "*let's* betekent: laten we. Past dat hier?"
+          }
+        },
+        {
+          "zin": "We are free today. ___ go to the zoo.",
+          "antwoord": "let's",
+          "ookGoed": {
+            "let us": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Wij zijn vandaag vrij. Laten we naar de dierentuin gaan.",
+          "waarom": "Je wilt samen iets doen. Dan begin je met *let's*.",
+          "fout": {
+            "don't": "*don't* betekent: niet doen. Past dat hier?"
           }
         },
         {
@@ -375,6 +603,42 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet mag. Begin met *don't*. Typ de hele zin.",
+          "van": "Sit on the table.",
+          "vertaling": "Ga niet op de tafel zitten.",
+          "antwoord": "Don't sit on the table.",
+          "waarom": "Iemand mag iets niet doen. Dan zet je *don't* voor het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet mag. Begin met *don't*. Typ de hele zin.",
+          "van": "Use a pencil.",
+          "vertaling": "Gebruik geen potlood.",
+          "antwoord": "Don't use a pencil.",
+          "waarom": "Iemand mag iets niet doen. Dan zet je *don't* voor het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het niet mag. Begin met *don't*. Typ de hele zin.",
+          "van": "Look at the answers.",
+          "vertaling": "Kijk niet naar de antwoorden.",
+          "antwoord": "Don't look at the answers.",
+          "waarom": "Iemand mag iets niet doen. Dan zet je *don't* voor het werkwoord."
+        },
+        {
+          "zin": "I know a good café. ___ have lunch there.",
+          "antwoord": "let's",
+          "ookGoed": {
+            "let us": "*let us* is de lange vorm van *let's*. Dat is ook goed."
+          },
+          "vertaling": "Ik ken een goed café. Laten we daar lunchen.",
+          "waarom": "Je wilt samen iets doen. Dan begin je met *let's*.",
+          "fout": {
+            "don't": "*don't* betekent: niet doen. Past dat hier?"
+          }
+        },
+        {
           "zin": "The film starts now. ___ sit down.",
           "antwoord": "let's",
           "ookGoed": {
@@ -393,6 +657,19 @@
             "do not": "*do not* is de lange vorm van *don't*. Dat is ook goed."
           },
           "vertaling": "Dat is mijn boterham! Eet hem niet op!",
+          "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
+          "fout": {
+            "let's": "*let's* betekent: laten we. Past dat hier?",
+            "let": "*let's* betekent: laten we. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Your grandmother is asleep. ___ wake her.",
+          "antwoord": "don't",
+          "ookGoed": {
+            "do not": "*do not* is de lange vorm van *don't*. Dat is ook goed."
+          },
+          "vertaling": "Je oma slaapt. Maak haar niet wakker.",
           "waarom": "Iemand moet het niet doen. Dan begin je met *don't*.",
           "fout": {
             "let's": "*let's* betekent: laten we. Past dat hier?",

@@ -2,7 +2,7 @@
   "id": "will",
   "niveau": "a2",
   "titel": "Future: will",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen wat er straks zal gebeuren.",
   "uitleg": [
     {
@@ -51,7 +51,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Het gaat over straks. Maak de zin af.",
       "vragen": [
         {
@@ -67,7 +67,7 @@
         },
         {
           "zin": "Your team will ___ the next match.",
-          "opties": ["wins", "win", "winning"],
+          "opties": ["win", "wins", "winning"],
           "antwoord": "win",
           "vertaling": "Jouw team gaat de volgende wedstrijd winnen.",
           "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *win*.",
@@ -78,7 +78,7 @@
         },
         {
           "zin": "Don't worry, it ___ hurt.",
-          "opties": ["won't", "will", "isn't"],
+          "opties": ["will", "isn't", "won't"],
           "antwoord": "won't",
           "vertaling": "Maak je geen zorgen, het doet geen pijn.",
           "waarom": "Het gebeurt straks niet. Dan gebruik je *won't* met het hele werkwoord.",
@@ -88,8 +88,19 @@
           }
         },
         {
+          "zin": "The shop ___ close at six tonight.",
+          "opties": ["is", "does", "will"],
+          "antwoord": "will",
+          "vertaling": "De winkel gaat vanavond om zes uur dicht.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* met het hele werkwoord.",
+          "fout": {
+            "is": "Het gaat over straks. *is* past hier niet bij het werkwoord.",
+            "does": "Het gaat over straks. *does* past hier niet bij het werkwoord."
+          }
+        },
+        {
           "zin": "___ you be at the party on Saturday?",
-          "opties": ["will", "do", "are"],
+          "opties": ["do", "will", "are"],
           "antwoord": "will",
           "vertaling": "Ben jij zaterdag op het feest?",
           "waarom": "Het gaat over straks. Dan gebruik je *will* met het hele werkwoord.",
@@ -99,8 +110,42 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["It will snow tomorrow.", "It will snows tomorrow.", "It will snowing tomorrow."],
+          "antwoord": "It will snow tomorrow.",
+          "vertaling": "Morgen gaat het sneeuwen.",
+          "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *snow*.",
+          "fout": {
+            "It will snows tomorrow.": "Na *will* komt altijd het hele werkwoord. Er komt niets achter.",
+            "It will snowing tomorrow.": "Na *will* komt altijd het hele werkwoord. Er komt niets achter."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["What you will do next year?", "What will you do next year?", "What do you will next year?"],
+          "antwoord": "What will you do next year?",
+          "vertaling": "Wat ga jij volgend jaar doen?",
+          "waarom": "In een vraag staat *will* voor wie: *will you*. Daarna komt het hele werkwoord.",
+          "fout": {
+            "What you will do next year?": "Dit is een vraag. Wat staat er dan voor wie?",
+            "What do you will next year?": "In een vraag over straks heb je geen *do* nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "She is ill today.",
+          "opties": ["She will come to school.", "She isn't come to school.", "She won't come to school."],
+          "antwoord": "She won't come to school.",
+          "vertaling": "Zij is vandaag ziek.\nZij komt niet naar school.",
+          "waarom": "Het gebeurt straks niet. Dan gebruik je *won't* met het hele werkwoord.",
+          "fout": {
+            "She will come to school.": "*will* betekent dat het wel gebeurt. Past dat hier?",
+            "She isn't come to school.": "Het gaat over straks. *isn't* past hier niet bij het werkwoord."
+          }
+        },
+        {
           "zin": "I think he will ___ our names.",
-          "opties": ["forgets", "forgot", "forget"],
+          "opties": ["forget", "forgets", "forgot"],
           "antwoord": "forget",
           "vertaling": "Ik denk dat hij onze namen vergeet.",
           "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *forget*.",
@@ -110,8 +155,19 @@
           }
         },
         {
+          "zin": "I'm sure she will ___ the test.",
+          "opties": ["passes", "pass", "passed"],
+          "antwoord": "pass",
+          "vertaling": "Ik weet zeker dat zij de toets haalt.",
+          "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *pass*.",
+          "fout": {
+            "passes": "Na *will* komt altijd het hele werkwoord. Er komt niets achter.",
+            "passed": "Na *will* komt altijd het hele werkwoord. Er komt niets achter."
+          }
+        },
+        {
           "zin": "We have a lot of time. We ___ be late.",
-          "opties": ["won't", "will", "didn't"],
+          "opties": ["will", "won't", "didn't"],
           "antwoord": "won't",
           "vertaling": "Wij hebben veel tijd. Wij komen niet te laat.",
           "waarom": "Het gebeurt straks niet. Dan gebruik je *won't* met het hele werkwoord.",
@@ -122,7 +178,7 @@
         },
         {
           "zin": "In 2060 there ___ a robot in every kitchen.",
-          "opties": ["were", "will be", "was"],
+          "opties": ["will be", "were", "was"],
           "antwoord": "will be",
           "vertaling": "In 2060 is er in elke keuken een robot.",
           "waarom": "Het gaat over straks: 2060. Dan gebruik je *will* met het hele werkwoord *be*.",
@@ -133,13 +189,54 @@
         },
         {
           "zin": "What time will the show ___?",
-          "opties": ["starts", "start", "started"],
+          "opties": ["start", "starts", "started"],
           "antwoord": "start",
           "vertaling": "Hoe laat begint de show?",
           "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *start*.",
           "fout": {
             "starts": "Na *will* komt altijd het hele werkwoord. Er komt niets achter.",
             "started": "Na *will* komt altijd het hele werkwoord. Er komt niets achter."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They will ___ at ten.",
+          "foutWoord": "arrives",
+          "antwoord": "arrive",
+          "vertaling": "Zij komen om tien uur aan.",
+          "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *arrive*.",
+          "tip": "Het gaat over straks. Kijk naar *will* of *won't*, en naar het werkwoord dat erbij hoort."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ he help us tomorrow?",
+          "foutWoord": "is",
+          "antwoord": "will",
+          "vertaling": "Helpt hij ons morgen?",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* met het hele werkwoord.",
+          "tip": "Het gaat over straks. Kijk naar *will* of *won't*, en naar het werkwoord dat erbij hoort."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I won't ___ you.",
+          "foutWoord": "forgot",
+          "antwoord": "forget",
+          "vertaling": "Ik zal jou niet vergeten.",
+          "waarom": "Na *will* en *won't* komt altijd het hele werkwoord: *forget*.",
+          "tip": "Het gaat over straks. Kijk naar *will* of *won't*, en naar het werkwoord dat erbij hoort."
+        },
+        {
+          "zin": "___ it be warm tomorrow?",
+          "opties": ["is", "will", "does"],
+          "antwoord": "will",
+          "vertaling": "Wordt het morgen warm?",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* met het hele werkwoord.",
+          "fout": {
+            "is": "Het gaat over straks. *is* past hier niet bij het werkwoord.",
+            "does": "Het gaat over straks. *does* past hier niet bij het werkwoord."
           }
         },
         {
@@ -163,6 +260,17 @@
             "is": "Het gaat over straks. *is* past hier niet bij het werkwoord.",
             "was": "Na *will* komt altijd het hele werkwoord. Er komt niets achter."
           }
+        },
+        {
+          "zin": "Start without me. I ___ be home for dinner.",
+          "opties": ["will", "won't", "don't"],
+          "antwoord": "won't",
+          "vertaling": "Begin maar zonder mij. Ik ben niet thuis met het eten.",
+          "waarom": "Het gebeurt straks niet. Dan gebruik je *won't* met het hele werkwoord.",
+          "fout": {
+            "will": "*will* betekent dat het wel gebeurt. Past dat hier?",
+            "don't": "Het gaat over straks. *don't* past hier niet bij het werkwoord."
+          }
         }
       ]
     },
@@ -183,6 +291,13 @@
           "waarom": "Eerst wie: *we*. Dan *will*. Dan het werkwoord: *send*. Dan de rest: *the photos*. Dan wanneer: *tonight*."
         },
         {
+          "vertaling": "Ik app je vanavond.",
+          "woorden": ["will", "I", "tonight", "you", "text"],
+          "antwoord": "I will text you tonight.",
+          "ookGoed": ["Tonight I will text you."],
+          "waarom": "Eerst wie: *I*. Dan *will*. Dan het werkwoord: *text*. Dan de rest: *you*. Dan wanneer: *tonight*."
+        },
+        {
           "vertaling": "Zij zal deze film niet leuk vinden.",
           "woorden": ["film", "she", "like", "this", "won't"],
           "antwoord": "She won't like this film.",
@@ -195,10 +310,47 @@
           "waarom": "Bij een vraag staat *will* voor wie: *you*. Dan het hele werkwoord: *help*."
         },
         {
+          "vertaling": "Gaan zij de wedstrijd winnen?",
+          "woorden": ["game", "they", "will", "the", "win"],
+          "antwoord": "Will they win the game?",
+          "waarom": "Bij een vraag staat *will* voor wie: *they*. Dan het hele werkwoord: *win*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag over straks. Eén woord blijft over.",
+          "vertaling": "Zij maakt vanavond haar cadeaus open.",
+          "woorden": ["her", "she", "opens", "presents", "open", "tonight", "will"],
+          "over": "opens",
+          "antwoord": "She will open her presents tonight.",
+          "ookGoed": ["Tonight she will open her presents."],
+          "waarom": "Eerst wie: *she*. Dan *will*. Dan het werkwoord: *open*. Dan de rest: *her presents*. Dan wanneer: *tonight*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag over straks. Eén woord blijft over.",
+          "vertaling": "Ben jij morgen op school?",
+          "woorden": ["tomorrow", "at", "you", "be", "are", "school", "will"],
+          "over": "are",
+          "antwoord": "Will you be at school tomorrow?",
+          "waarom": "Bij een vraag staat *will* voor wie: *you*. Dan het hele werkwoord: *be*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag over straks. Eén woord blijft over.",
+          "vertaling": "Wij zullen deze dag niet vergeten.",
+          "woorden": ["forgets", "won't", "we", "this", "forget", "day"],
+          "over": "forgets",
+          "antwoord": "We won't forget this day.",
+          "waarom": "Eerst wie: *we*. Dan *won't*. Dan het werkwoord: *forget*. Dan de rest: *this day*."
+        },
+        {
           "vertaling": "Zij komen niet met de auto.",
           "woorden": ["car", "by", "won't", "come", "they"],
           "antwoord": "They won't come by car.",
           "waarom": "Eerst wie: *they*. Dan *won't*. Dan het werkwoord: *come*. Dan de rest: *by car*."
+        },
+        {
+          "vertaling": "Je hebt geen paraplu nodig.",
+          "woorden": ["umbrella", "need", "won't", "you", "an"],
+          "antwoord": "You won't need an umbrella.",
+          "waarom": "Eerst wie: *you*. Dan *won't*. Dan het werkwoord: *need*. Dan de rest: *an umbrella*."
         },
         {
           "vertaling": "Waar ben jij om zes uur?",
@@ -207,10 +359,42 @@
           "waarom": "Bij een vraag staat *will* voor wie: *you*. Dan het hele werkwoord: *be*."
         },
         {
+          "vertaling": "Wanneer is de dokter hier?",
+          "woorden": ["here", "will", "be", "doctor", "when", "the"],
+          "antwoord": "When will the doctor be here?",
+          "waarom": "Bij een vraag staat *will* voor wie: *the doctor*. Dan het hele werkwoord: *be*."
+        },
+        {
           "vertaling": "Hij gaat het examen halen.",
           "woorden": ["the", "will", "pass", "exam", "he"],
           "antwoord": "He will pass the exam.",
           "waarom": "Eerst wie: *he*. Dan *will*. Dan het werkwoord: *pass*. Dan de rest: *the exam*."
+        },
+        {
+          "opdracht": "Zeg dat het morgen gebeurt. Gebruik *will* en *tomorrow*.",
+          "van": "It is cold today.",
+          "vertaling": "Morgen is het koud.",
+          "woorden": ["will", "cold", "tomorrow", "it", "be"],
+          "antwoord": "It will be cold tomorrow.",
+          "ookGoed": ["Tomorrow it will be cold."],
+          "waarom": "Na *will* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg dat het morgen gebeurt. Gebruik *will* en *tomorrow*.",
+          "van": "She plays today.",
+          "vertaling": "Zij speelt morgen.",
+          "woorden": ["play", "she", "tomorrow", "will"],
+          "antwoord": "She will play tomorrow.",
+          "ookGoed": ["Tomorrow she will play."],
+          "waarom": "Na *will* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "You will help me.",
+          "vertaling": "Help jij mij straks?",
+          "woorden": ["you", "help", "me", "will"],
+          "antwoord": "Will you help me?",
+          "waarom": "In een vraag staat *will* voor wie."
         },
         {
           "vertaling": "Ooit zullen er mensen op Mars wonen.",
@@ -220,10 +404,23 @@
           "waarom": "Eerst wie: *people*. Dan *will*. Dan het werkwoord: *live*. Dan de rest: *on Mars*. Dan wanneer: *one day*."
         },
         {
+          "vertaling": "Mijn ouders zijn morgen thuis.",
+          "woorden": ["at", "be", "home", "tomorrow", "will", "parents", "my"],
+          "antwoord": "My parents will be at home tomorrow.",
+          "ookGoed": ["Tomorrow my parents will be at home."],
+          "waarom": "Eerst wie: *my parents*. Dan *will*. Dan het werkwoord: *be*. Dan de rest: *at home*. Dan wanneer: *tomorrow*."
+        },
+        {
           "vertaling": "Wat gaan zij met het geld doen?",
           "woorden": ["they", "do", "the", "money", "with", "what", "will"],
           "antwoord": "What will they do with the money?",
           "waarom": "Bij een vraag staat *will* voor wie: *they*. Dan het hele werkwoord: *do*."
+        },
+        {
+          "vertaling": "Dit medicijn maakt jou beter.",
+          "woorden": ["medicine", "will", "you", "better", "this", "make"],
+          "antwoord": "This medicine will make you better.",
+          "waarom": "Eerst wie: *this medicine*. Dan *will*. Dan het werkwoord: *make*. Dan de rest: *you better*."
         }
       ]
     },
@@ -299,6 +496,23 @@
           }
         },
         {
+          "woord": "help",
+          "zin": "Don't worry! The doctor ___ you.",
+          "antwoord": "will help",
+          "vertaling": "Maak je geen zorgen! De dokter helpt jou.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *help*.",
+          "fout": {
+            "will helps": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will helping": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will helped": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to help": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to help": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to help": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to help": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "help": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
           "woord": "win",
           "zin": "She runs so fast! She ___ easily.",
           "antwoord": "will win",
@@ -313,6 +527,71 @@
             "is going to win": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
             "are going to win": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
             "win": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "will is",
+          "zin": "She ___ sixteen next month.",
+          "antwoord": "will be",
+          "vertaling": "Zij wordt volgende maand zestien.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *be*.",
+          "fout": {
+            "will bes": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will being": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will was": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to be": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "be": "Bijna goed. Er mist nog een woord. Het gaat over straks.",
+            "will is": "Dat is het foute stukje. Wat moet het zijn?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "won't telling",
+          "zin": "I ___ anybody.",
+          "antwoord": "won't tell",
+          "ookGoed": {
+            "will not tell": "*will not* is de lange vorm van *won't*. Dat is ook goed."
+          },
+          "vertaling": "Ik vertel het aan niemand.",
+          "waarom": "Het gaat over straks. Dan gebruik je *won't* en het hele werkwoord: *tell*.",
+          "fout": {
+            "won't tells": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't telling": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't told": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't to tell": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "am not going to tell": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is not going to tell": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are not going to tell": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "tell": "Er mist nog iets. Hoe zeg je dat iets straks niet gebeurt?",
+            "will tell": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "don't tell": "*don't* gebruik je voor nu. Hier gaat het over straks.",
+            "not tell": "Er mist nog een woord voor straks.",
+            "willn't tell": "Bijna goed. De korte vorm van *will not* ziet er anders uit. Kijk in de uitleg."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "you will eat",
+          "zin": "What ___ tonight?",
+          "antwoord": "will you eat",
+          "vertaling": "Wat eet jij vanavond?",
+          "waarom": "Bij een vraag staat *will* voor wie: *you*. Dan het hele werkwoord: *eat*.",
+          "fout": {
+            "will you eats": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will you eating": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will you ate": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will you to eat": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am you going to eat": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is you going to eat": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are you going to eat": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "eat": "Bijna goed. Er missen nog twee woorden. Het gaat over straks.",
+            "you will eat": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you eat": "Dat is een vraag over nu. Hier gaat het over straks.",
+            "you eat": "Er mist nog een woord. Het gaat over straks."
           }
         },
         {
@@ -337,6 +616,30 @@
             "don't leave": "*don't* gebruik je voor nu. Hier gaat het over straks.",
             "not leave": "Er mist nog een woord voor straks.",
             "willn't leave": "Bijna goed. De korte vorm van *will not* ziet er anders uit. Kijk in de uitleg."
+          }
+        },
+        {
+          "woord": "not be",
+          "zin": "Eat something now. There ___ any food on the train.",
+          "antwoord": "won't be",
+          "ookGoed": {
+            "will not be": "*will not* is de lange vorm van *won't*. Dat is ook goed."
+          },
+          "vertaling": "Eet nu iets. Er is geen eten in de trein.",
+          "waarom": "Het gaat over straks. Dan gebruik je *won't* en het hele werkwoord: *be*.",
+          "fout": {
+            "won't bes": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't being": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't was": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't to be": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "am not going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is not going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are not going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "be": "Er mist nog iets. Hoe zeg je dat iets straks niet gebeurt?",
+            "will be": "Bijna goed. Er staat ook *not* bij.",
+            "don't be": "*don't* gebruik je voor nu. Hier gaat het over straks.",
+            "not be": "Er mist nog een woord voor straks.",
+            "willn't be": "Bijna goed. De korte vorm van *will not* ziet er anders uit. Kijk in de uitleg."
           }
         },
         {
@@ -398,6 +701,51 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het morgen gebeurt. Gebruik *will* en *tomorrow*. Typ de hele zin.",
+          "van": "We are busy today.",
+          "vertaling": "Wij hebben het morgen druk.",
+          "antwoord": "We will be busy tomorrow.",
+          "ookGoed": ["Tomorrow we will be busy."],
+          "waarom": "Na *will* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een zin met niet van. Typ de hele zin.",
+          "van": "He will come back.",
+          "vertaling": "Hij komt niet terug.",
+          "antwoord": "He won't come back.",
+          "waarom": "*won't* is de korte vorm van *will not*. Daarna komt het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "She will like the present.",
+          "vertaling": "Vindt zij het cadeau leuk?",
+          "antwoord": "Will she like the present?",
+          "waarom": "In een vraag staat *will* voor wie."
+        },
+        {
+          "woord": "they + stay",
+          "zin": "___ in a hotel next week?",
+          "antwoord": "will they stay",
+          "vertaling": "Logeren zij volgende week in een hotel?",
+          "waarom": "Bij een vraag staat *will* voor wie: *they*. Dan het hele werkwoord: *stay*.",
+          "fout": {
+            "will they stays": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will they staying": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will they stayed": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will they to stay": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am they going to stay": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is they going to stay": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are they going to stay": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "stay": "Bijna goed. Er missen nog twee woorden. Het gaat over straks.",
+            "they will stay": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do they stay": "Dat is een vraag over nu. Hier gaat het over straks.",
+            "they stay": "Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
           "woord": "he + say",
           "zin": "What ___ tomorrow?",
           "antwoord": "will he say",
@@ -433,21 +781,38 @@
             "are going to fly": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
             "fly": "Bijna goed. Er mist nog een woord. Het gaat over straks."
           }
+        },
+        {
+          "woord": "travel",
+          "zin": "One day I ___ around the world.",
+          "antwoord": "will travel",
+          "vertaling": "Op een dag reis ik de wereld rond.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *travel*.",
+          "fout": {
+            "will travels": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will travelling": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will travelled": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to travel": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to travel": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to travel": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to travel": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "travel": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Typ wat er straks gebeurt. Gebruik *will* of *won't*. Staat er iemand bij? Maak dan een vraag.",
-      "verhaal": "A box for 2060",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt *will* of *won't* nodig, en dan het hele werkwoord."
       },
       "vragen": [
         {
+          "tekst": "A box for 2060",
           "woord": "open",
           "zin": "Our class is making a box for the future. We ___ it in 2060!",
           "antwoord": "will open",
@@ -598,6 +963,239 @@
             "is going to meet": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
             "are going to meet": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
             "meet": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "tekst": "A holiday on the moon",
+          "woord": "go",
+          "zin": "One day, people ___ to the moon on holiday.",
+          "antwoord": "will go",
+          "vertaling": "Op een dag gaan mensen op vakantie naar de maan.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *go*.",
+          "fout": {
+            "will goes": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will going": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will went": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to go": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to go": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to go": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to go": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "go": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "take",
+          "zin": "The trip ___ three days.",
+          "antwoord": "will take",
+          "vertaling": "De reis duurt drie dagen.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *take*.",
+          "fout": {
+            "will takes": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will taking": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will took": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to take": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to take": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to take": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to take": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "take": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "not be",
+          "zin": "There ___ any rain, so you don't need an umbrella.",
+          "antwoord": "won't be",
+          "ookGoed": {
+            "will not be": "*will not* is de lange vorm van *won't*. Dat is ook goed."
+          },
+          "vertaling": "Er is geen regen, dus je hebt geen paraplu nodig.",
+          "waarom": "Het gaat over straks. Dan gebruik je *won't* en het hele werkwoord: *be*.",
+          "fout": {
+            "won't bes": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't being": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't was": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't to be": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "am not going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is not going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are not going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "be": "Er mist nog iets. Hoe zeg je dat iets straks niet gebeurt?",
+            "will be": "Bijna goed. Er staat ook *not* bij.",
+            "don't be": "*don't* gebruik je voor nu. Hier gaat het over straks.",
+            "not be": "Er mist nog een woord voor straks.",
+            "willn't be": "Bijna goed. De korte vorm van *will not* ziet er anders uit. Kijk in de uitleg."
+          }
+        },
+        {
+          "woord": "see",
+          "zin": "You ___ the Earth from your hotel room.",
+          "antwoord": "will see",
+          "vertaling": "Je ziet de aarde vanuit je hotelkamer.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *see*.",
+          "fout": {
+            "will sees": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will seeing": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will saw": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to see": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to see": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to see": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to see": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "see": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "we + eat",
+          "zin": "But what ___ there?",
+          "antwoord": "will we eat",
+          "vertaling": "Maar wat eten we daar dan?",
+          "waarom": "Bij een vraag staat *will* voor wie: *we*. Dan het hele werkwoord: *eat*.",
+          "fout": {
+            "will we eats": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will we eating": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will we ate": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will we to eat": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am we going to eat": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is we going to eat": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are we going to eat": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "eat": "Bijna goed. Er missen nog twee woorden. Het gaat over straks.",
+            "we will eat": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do we eat": "Dat is een vraag over nu. Hier gaat het over straks.",
+            "we eat": "Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "stay",
+          "zin": "I think I ___ here. I like my own bed!",
+          "antwoord": "will stay",
+          "vertaling": "Ik denk dat ik hier blijf. Ik hou van mijn eigen bed!",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *stay*.",
+          "fout": {
+            "will stays": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will staying": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will stayed": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to stay": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to stay": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to stay": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to stay": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "stay": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "tekst": "The weather tomorrow",
+          "woord": "be",
+          "zin": "Good evening! Tomorrow ___ a cold day.",
+          "antwoord": "will be",
+          "vertaling": "Goedenavond! Morgen wordt een koude dag.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *be*.",
+          "fout": {
+            "will bes": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will being": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will was": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to be": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "be": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "rain",
+          "zin": "In the morning it ___ in the north.",
+          "antwoord": "will rain",
+          "vertaling": "In de ochtend regent het in het noorden.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *rain*.",
+          "fout": {
+            "will rains": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will raining": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will rained": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to rain": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to rain": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to rain": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to rain": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "rain": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "not shine",
+          "zin": "The sun ___ before two o'clock.",
+          "antwoord": "won't shine",
+          "ookGoed": {
+            "will not shine": "*will not* is de lange vorm van *won't*. Dat is ook goed."
+          },
+          "vertaling": "De zon schijnt niet voor twee uur.",
+          "waarom": "Het gaat over straks. Dan gebruik je *won't* en het hele werkwoord: *shine*.",
+          "fout": {
+            "won't shines": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't shining": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't shone": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't to shine": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "am not going to shine": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is not going to shine": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are not going to shine": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "shine": "Er mist nog iets. Hoe zeg je dat iets straks niet gebeurt?",
+            "will shine": "Bijna goed. Er staat ook *not* bij.",
+            "don't shine": "*don't* gebruik je voor nu. Hier gaat het over straks.",
+            "not shine": "Er mist nog een woord voor straks.",
+            "willn't shine": "Bijna goed. De korte vorm van *will not* ziet er anders uit. Kijk in de uitleg."
+          }
+        },
+        {
+          "woord": "it + snow",
+          "zin": "___? Maybe, in the mountains.",
+          "antwoord": "will it snow",
+          "vertaling": "Gaat het sneeuwen? Misschien, in de bergen.",
+          "waarom": "Bij een vraag staat *will* voor wie: *it*. Dan het hele werkwoord: *snow*.",
+          "fout": {
+            "will it snows": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will it snowing": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will it snowed": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will it to snow": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am it going to snow": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is it going to snow": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are it going to snow": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "snow": "Bijna goed. Er missen nog twee woorden. Het gaat over straks.",
+            "it will snow": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do it snow": "Dat is een vraag over nu. Hier gaat het over straks.",
+            "it snow": "Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "In the evening there ___ a strong wind.",
+          "antwoord": "will be",
+          "vertaling": "In de avond staat er een harde wind.",
+          "waarom": "Het gaat over straks. Dan gebruik je *will* en het hele werkwoord: *be*.",
+          "fout": {
+            "will bes": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will being": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will was": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "will to be": "Bijna goed. Na *will* komt altijd het hele werkwoord.",
+            "am going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are going to be": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "be": "Bijna goed. Er mist nog een woord. Het gaat over straks."
+          }
+        },
+        {
+          "woord": "not miss",
+          "zin": "So stay inside! You ___ anything.",
+          "antwoord": "won't miss",
+          "ookGoed": {
+            "will not miss": "*will not* is de lange vorm van *won't*. Dat is ook goed."
+          },
+          "vertaling": "Dus blijf binnen! Je mist niets.",
+          "waarom": "Het gaat over straks. Dan gebruik je *won't* en het hele werkwoord: *miss*.",
+          "fout": {
+            "won't misses": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't missing": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't missed": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "won't to miss": "Bijna goed. Na *won't* komt altijd het hele werkwoord.",
+            "am not going to miss": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "is not going to miss": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "are not going to miss": "*going to* kan ook vaak. Maar in deze les oefen je *will*.",
+            "miss": "Er mist nog iets. Hoe zeg je dat iets straks niet gebeurt?",
+            "will miss": "Bijna goed. Er staat ook *not* bij.",
+            "don't miss": "*don't* gebruik je voor nu. Hier gaat het over straks.",
+            "not miss": "Er mist nog een woord voor straks.",
+            "willn't miss": "Bijna goed. De korte vorm van *will not* ziet er anders uit. Kijk in de uitleg."
           }
         }
       ]

@@ -22,7 +22,7 @@ const uitAdres = (naam) => new URLSearchParams(location.search).get(naam);
 
 // ==================== TEACHER HUB ====================
 
-const NIVEAUNAAM = { a1: 'Pre-A1 en A1', a2: 'A2' };
+const NIVEAUNAAM = { a1: 'Pre-A1 en A1', a2: 'A2', b1: 'B1' };
 const EERST_ZICHTBAAR = 6;   // zoveel lessen staan er in de lijst, tot je op "Toon alle" klikt
 
 // Welke lessen horen bij welk stuk grammatica? Dit gebruiken we twee keer:
@@ -32,30 +32,32 @@ const EERST_ZICHTBAAR = 6;   // zoveel lessen staan er in de lijst, tot je op "T
 //   zoek   andere woorden waarop een docent kan zoeken
 const GRAMMATICA = [
   { naam: 'Present tenses', nl: 'tegenwoordige tijd', zoek: 'present simple, present continuous', lessen: ['present-simple', 'present-simple-not', 'present-simple-questions', 'present-continuous', 'present-continuous-questions', 'simple-or-continuous', 'state-verbs', 'how-often'] },
-  { naam: 'Past tenses', nl: 'verleden tijd', zoek: 'past simple, past continuous, vroeger', lessen: ['was-were', 'past-regular', 'past-irregular', 'past-did', 'past-irregular-2', 'past-questions', 'there-was', 'past-continuous', 'past-simple-or-continuous', 'used-to'] },
-  { naam: 'Present perfect', nl: 'voltooide tijd', zoek: 'voltooid tegenwoordige tijd', lessen: ['present-perfect', 'present-perfect-not', 'ever-never', 'just-already-yet', 'for-since', 'perfect-or-past'] },
-  { naam: 'Future', nl: 'toekomende tijd', zoek: 'toekomst', lessen: ['going-to', 'will', 'present-continuous-future', 'will-or-going-to', 'shall'] },
+  { naam: 'Past tenses', nl: 'verleden tijd', zoek: 'past simple, past continuous, vroeger', lessen: ['was-were', 'past-regular', 'past-irregular', 'past-did', 'past-irregular-2', 'past-questions', 'there-was', 'past-continuous', 'past-simple-or-continuous', 'used-to', 'past-perfect', 'past-perfect-or-past', 'past-tenses', 'used-to-would', 'was-going-to'] },
+  { naam: 'Present perfect', nl: 'voltooide tijd', zoek: 'voltooid tegenwoordige tijd', lessen: ['present-perfect', 'present-perfect-not', 'ever-never', 'just-already-yet', 'for-since', 'perfect-or-past', 'present-perfect-continuous', 'perfect-simple-or-continuous', 'so-far-recently'] },
+  { naam: 'Future', nl: 'toekomende tijd', zoek: 'toekomst', lessen: ['going-to', 'will', 'present-continuous-future', 'will-or-going-to', 'shall', 'present-simple-future', 'future-continuous', 'as-soon-as-until', 'was-going-to'] },
   { naam: 'To be', nl: 'zijn', zoek: 'verb to be', lessen: ['to-be', 'to-be-not', 'to-be-questions', 'short-forms', 'there-is', 'was-were', 'there-was'] },
-  { naam: 'Questions', nl: 'vragen', zoek: 'vragen stellen, vraagwoorden, wh-questions', lessen: ['to-be-questions', 'present-simple-questions', 'question-words', 'present-continuous-questions', 'much-many', 'past-did', 'past-questions', 'present-perfect-not', 'polite-requests', 'who-questions', 'how-long-which', 'tag-questions'] },
-  { naam: 'Negatives', nl: 'ontkenningen', zoek: 'negative, ontkennend', lessen: ['to-be-not', 'present-simple-not', 'present-continuous-questions', 'past-did', 'present-perfect-not', 'dont-have-to', 'something-nothing'] },
-  { naam: 'Modal verbs', nl: 'hulpwerkwoorden', zoek: 'modals', lessen: ['can', 'must-have-to', 'could', 'should', 'dont-have-to', 'may-might', 'polite-requests', 'shall'] },
-  { naam: 'Gerund and infinitive', nl: 'werkwoord met ing of to', zoek: 'ing-vorm, hele werkwoord, verb patterns', lessen: ['like-ing', 'want-would-like', 'verb-to', 'verb-ing', 'go-swimming', 'to-for-purpose', 'want-someone-to'] },
-  { naam: 'Irregular verbs', nl: 'onregelmatige werkwoorden', zoek: '', lessen: ['past-irregular', 'past-irregular-2'] },
-  { naam: 'Articles', nl: 'lidwoorden', zoek: '', lessen: ['a-an', 'a-or-the', 'the-or-nothing'] },
-  { naam: 'Plural nouns', nl: 'meervoud', zoek: 'plurals, zelfstandige naamwoorden', lessen: ['plurals', 'plurals-irregular'] },
-  { naam: 'Pronouns', nl: 'voornaamwoorden', zoek: '', lessen: ['pronouns', 'this-that', 'mine-yours', 'me-him-her', 'one-ones', 'myself-yourself', 'something-nothing'] },
-  { naam: 'Possessives', nl: 'bezit', zoek: 'van wie iets is', lessen: ['my-your', 'possessive-s', 'mine-yours', 'possessive-of'] },
-  { naam: 'Quantifiers', nl: 'hoeveelheden', zoek: 'telbaar, ontelbaar, countable, uncountable', lessen: ['some-any', 'much-many', 'a-few-a-little', 'too-enough', 'too-much-too-many', 'all-every-both'] },
-  { naam: 'Adjectives', nl: 'bijvoeglijke naamwoorden', zoek: '', lessen: ['adjectives', 'bored-boring', 'adjective-order', 'look-like'] },
-  { naam: 'Adverbs', nl: 'bijwoorden', zoek: '', lessen: ['always-never', 'adverbs', 'how-often', 'maybe-probably', 'too-enough', 'more-slowly', 'really-quite'] },
-  { naam: 'Comparison', nl: 'trappen van vergelijking', zoek: 'vergelijken, comparatives, superlatives', lessen: ['comparatives', 'superlatives', 'as-as', 'much-bigger', 'more-slowly'] },
-  { naam: 'Prepositions', nl: 'voorzetsels', zoek: '', lessen: ['prepositions-place', 'prepositions-time', 'prepositions-movement', 'in-bed-by-bus', 'good-at'] },
-  { naam: 'Conjunctions and linking words', nl: 'voegwoorden en signaalwoorden', zoek: 'verbindingswoorden', lessen: ['and-but-because', 'when-before-after', 'think-hope-say', 'first-then-finally'] },
-  { naam: 'Conditionals', nl: 'zinnen met if', zoek: 'voorwaarde', lessen: ['zero-conditional', 'first-conditional'] },
-  { naam: 'Passive', nl: 'lijdende vorm', zoek: 'passive voice, passief', lessen: ['passive-present', 'passive-past'] },
-  { naam: 'Relative clauses', nl: 'betrekkelijke bijzinnen', zoek: '', lessen: ['who-which-where'] },
+  { naam: 'Questions', nl: 'vragen', zoek: 'vragen stellen, vraagwoorden, wh-questions', lessen: ['to-be-questions', 'present-simple-questions', 'question-words', 'present-continuous-questions', 'much-many', 'past-did', 'past-questions', 'present-perfect-not', 'polite-requests', 'who-questions', 'how-long-which', 'tag-questions', 'indirect-questions', 'who-for', 'reported-questions'] },
+  { naam: 'Negatives', nl: 'ontkenningen', zoek: 'negative, ontkennend', lessen: ['to-be-not', 'present-simple-not', 'present-continuous-questions', 'past-did', 'present-perfect-not', 'dont-have-to', 'something-nothing', 'either-neither-both', 'most-of-none-of'] },
+  { naam: 'Modal verbs', nl: 'hulpwerkwoorden', zoek: 'modals', lessen: ['can', 'must-have-to', 'could', 'should', 'dont-have-to', 'may-might', 'polite-requests', 'shall', 'able-to', 'must-be-cant-be', 'allowed-to', 'had-better-ought-to', 'would-rather-prefer', 'passive-modals'] },
+  { naam: 'Gerund and infinitive', nl: 'werkwoord met ing of to', zoek: 'ing-vorm, hele werkwoord, verb patterns', lessen: ['like-ing', 'want-would-like', 'verb-to', 'verb-ing', 'go-swimming', 'to-for-purpose', 'want-someone-to', 'gerund-or-infinitive', 'stop-remember-try', 'gerund-as-subject', 'easy-to', 'make-let', 'what-to-do'] },
+  { naam: 'Irregular verbs', nl: 'onregelmatige werkwoorden', zoek: '', lessen: ['past-irregular', 'past-irregular-2', 'irregular-verbs-3'] },
+  { naam: 'Articles', nl: 'lidwoorden', zoek: '', lessen: ['a-an', 'a-or-the', 'the-or-nothing', 'articles-places'] },
+  { naam: 'Nouns', nl: 'zelfstandige naamwoorden', zoek: 'plurals, plural nouns, meervoud', lessen: ['plurals', 'plurals-irregular', 'uncountable-nouns', 'compound-nouns'] },
+  { naam: 'Pronouns', nl: 'voornaamwoorden', zoek: '', lessen: ['pronouns', 'this-that', 'mine-yours', 'me-him-her', 'one-ones', 'myself-yourself', 'something-nothing', 'each-other', 'another-other'] },
+  { naam: 'Possessives', nl: 'bezit', zoek: 'van wie iets is', lessen: ['my-your', 'possessive-s', 'mine-yours', 'possessive-of', 'friend-of-mine', 'whose-when'] },
+  { naam: 'Quantifiers', nl: 'hoeveelheden', zoek: 'telbaar, ontelbaar, countable, uncountable', lessen: ['some-any', 'much-many', 'a-few-a-little', 'too-enough', 'too-much-too-many', 'all-every-both', 'uncountable-nouns', 'most-of-none-of', 'either-neither-both'] },
+  { naam: 'Adjectives', nl: 'bijvoeglijke naamwoorden', zoek: '', lessen: ['adjectives', 'bored-boring', 'adjective-order', 'look-like', 'strong-adjectives', 'two-hour-film'] },
+  { naam: 'Adverbs', nl: 'bijwoorden', zoek: '', lessen: ['always-never', 'adverbs', 'how-often', 'maybe-probably', 'too-enough', 'more-slowly', 'really-quite', 'actually-fortunately', 'still-any-more', 'only-even-also'] },
+  { naam: 'Comparison', nl: 'trappen van vergelijking', zoek: 'vergelijken, comparatives, superlatives', lessen: ['comparatives', 'superlatives', 'as-as', 'much-bigger', 'more-slowly', 'the-more-the-better', 'as-like'] },
+  { naam: 'Prepositions', nl: 'voorzetsels', zoek: '', lessen: ['prepositions-place', 'prepositions-time', 'prepositions-movement', 'in-bed-by-bus', 'good-at', 'during-until-by', 'depend-on', 'by-without-instead', 'who-for'] },
+  { naam: 'Conjunctions and linking words', nl: 'voegwoorden en signaalwoorden', zoek: 'verbindingswoorden', lessen: ['and-but-because', 'when-before-after', 'think-hope-say', 'first-then-finally', 'although-however', 'because-of', 'as-since-whereas', 'so-that', 'so-such', 'either-neither-both', 'as-soon-as-until'] },
+  { naam: 'Conditionals', nl: 'zinnen met if', zoek: 'voorwaarde', lessen: ['zero-conditional', 'first-conditional', 'second-conditional', 'first-or-second-conditional', 'unless-in-case', 'wish'] },
+  { naam: 'Passive', nl: 'lijdende vorm', zoek: 'passive voice, passief', lessen: ['passive-present', 'passive-past', 'passive-modals', 'passive-perfect', 'passive-continuous', 'have-something-done'] },
+  { naam: 'Relative clauses', nl: 'betrekkelijke bijzinnen', zoek: 'bijvoeglijke bijzinnen', lessen: ['who-which-where', 'whose-when', 'relative-without-who', 'non-defining'] },
+  { naam: 'Reported speech', nl: 'indirecte rede', zoek: 'indirect speech', lessen: ['reported-statements', 'reported-questions', 'reported-orders', 'reporting-verbs'] },
+  { naam: 'Phrasal verbs', nl: 'werkwoorden van twee of drie woorden', zoek: '', lessen: ['phrasal-verbs', 'phrasal-verbs-2'] },
   { naam: 'Imperatives', nl: 'gebiedende wijs', zoek: '', lessen: ['imperatives'] },
-  { naam: 'Word order', nl: 'woordvolgorde', zoek: 'zinsbouw, sentence structure', lessen: ['always-never', 'place-before-time', 'adjective-order'] },
+  { naam: 'Word order', nl: 'woordvolgorde', zoek: 'zinsbouw, sentence structure', lessen: ['always-never', 'place-before-time', 'adjective-order', 'give-it-to-me', 'indirect-questions'] },
   { naam: 'Ordinal numbers', nl: 'rangtelwoorden', zoek: '', lessen: ['first-second-third'] },
 ];
 
@@ -118,12 +120,15 @@ function startLesKiezen(overzicht, lessen) {
 function startOnderwerpen(lessen) {
   const zoekLessen = (onderwerp, niveau) => lessen.filter((l) => l.niveau.id === niveau && onderwerp.lessen.includes(l.id));
 
-  // Alleen onderwerpen die op allebei de niveaus bestaan
-  const keuzes = GRAMMATICA.filter((onderwerp) => zoekLessen(onderwerp, 'a1').length && zoekLessen(onderwerp, 'a2').length);
+  // Alleen onderwerpen die op twee of drie niveaus bestaan
+  const niveaus = Object.keys(NIVEAUNAAM);
+  const keuzes = GRAMMATICA.filter((onderwerp) => niveaus.filter((niveau) => zoekLessen(onderwerp, niveau).length).length > 1);
 
   function toon(onderwerp) {
-    for (const niveau of ['a1', 'a2']) {
-      pak(`lessen-${niveau}`).replaceChildren(...zoekLessen(onderwerp, niveau).map((les) => maak('li', {}, maak('a', { href: les.adres, lang: 'en' }, les.titel, icoon('pijl')))));
+    for (const niveau of niveaus) {
+      const rijen = zoekLessen(onderwerp, niveau).map((les) => maak('li', {}, maak('a', { href: les.adres, lang: 'en' }, les.titel, icoon('pijl'))));
+      if (rijen.length === 0) rijen.push(maak('li', { class: 'geen' }, 'Geen les op dit niveau'));
+      pak(`lessen-${niveau}`).replaceChildren(...rijen);
     }
   }
 
@@ -219,7 +224,7 @@ async function kopieerLink(les) {
 // ==================== STUDENT HUB ====================
 
 // De foto in het grote vak
-const HOOFDFOTO = { a1: 'londen', a2: 'universiteit' };
+const HOOFDFOTO = { a1: 'londen', a2: 'universiteit', b1: 'vuurtoren' };
 
 async function startStudent(overzicht) {
   const niveau = overzicht.find((n) => n.id === uitAdres('niveau')) ?? overzicht[0];

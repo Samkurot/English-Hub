@@ -2,7 +2,7 @@
   "id": "how-long-which",
   "niveau": "a2",
   "titel": "Question words: how long, which",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vragen hoelang, hoe ver, hoe vaak en welke.",
   "uitleg": [
     {
@@ -58,12 +58,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees eerst het antwoord. Welke vraag hoort erbij?",
       "vragen": [
         {
           "zin": "___ is it to the station? About two kilometres.",
-          "opties": ["how long", "how often", "how far"],
+          "opties": ["how long", "how far", "how often"],
           "antwoord": "how far",
           "vertaling": "Hoe ver is het naar het station? Ongeveer twee kilometer.",
           "waarom": "*how far* betekent: hoe ver.",
@@ -74,7 +74,7 @@
         },
         {
           "zin": "___ do you feed the fish? Twice a day.",
-          "opties": ["how far", "how often", "how fast"],
+          "opties": ["how far", "how fast", "how often"],
           "antwoord": "how often",
           "vertaling": "Hoe vaak geef je de vissen eten? Twee keer per dag.",
           "waarom": "*how often* betekent: hoe vaak.",
@@ -85,7 +85,7 @@
         },
         {
           "zin": "___ shirt do you like, the red one or the blue one?",
-          "opties": ["which", "whose", "how"],
+          "opties": ["whose", "how", "which"],
           "antwoord": "which",
           "vertaling": "Welk shirt vind je mooi, het rode of het blauwe?",
           "waarom": "*which* betekent: welke. Je kiest hier uit twee dingen.",
@@ -95,8 +95,19 @@
           }
         },
         {
+          "zin": "___ can this train go? 300 kilometres an hour.",
+          "opties": ["how far", "how fast", "how long"],
+          "antwoord": "how fast",
+          "vertaling": "Hoe snel kan deze trein rijden? 300 kilometer per uur.",
+          "waarom": "*how fast* betekent: hoe snel.",
+          "fout": {
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?"
+          }
+        },
+        {
           "zin": "___ pencil is this? It's Adam's pencil.",
-          "opties": ["which", "whose", "who"],
+          "opties": ["whose", "which", "who"],
           "antwoord": "whose",
           "vertaling": "Van wie is dit potlood? Het is het potlood van Adam.",
           "waarom": "*whose* betekent: van wie.",
@@ -106,8 +117,44 @@
           }
         },
         {
+          "opdracht": "Dit is het antwoord. Welke vraag hoort erbij?",
+          "van": "It is Adam's scooter.",
+          "opties": ["Who scooter is that?", "Whose scooter is that?", "Who's scooter is that?"],
+          "antwoord": "Whose scooter is that?",
+          "vertaling": "Het is de scooter van Adam.\nVan wie is die scooter?",
+          "waarom": "*whose* betekent: van wie.",
+          "fout": {
+            "Who scooter is that?": "*who* betekent: wie. Past dat bij het antwoord?",
+            "Who's scooter is that?": "Zo klinkt het wel. Maar *who's* betekent: wie is. Je zoekt: van wie."
+          }
+        },
+        {
+          "opdracht": "Dit is het antwoord. Welke vraag hoort erbij?",
+          "van": "Every two weeks.",
+          "opties": ["How often do you visit your grandparents?", "How long do you visit your grandparents?", "How far do you visit your grandparents?"],
+          "antwoord": "How often do you visit your grandparents?",
+          "vertaling": "Elke twee weken.\nHoe vaak ga je bij je opa en oma op bezoek?",
+          "waarom": "*how often* betekent: hoe vaak.",
+          "fout": {
+            "How long do you visit your grandparents?": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "How far do you visit your grandparents?": "*how far* betekent: hoe ver. Past dat bij het antwoord?"
+          }
+        },
+        {
+          "opdracht": "Dit is het antwoord. Welke vraag hoort erbij?",
+          "van": "The small one, please.",
+          "opties": ["Whose one would you like?", "How one would you like?", "Which one would you like?"],
+          "antwoord": "Which one would you like?",
+          "vertaling": "De kleine, alstublieft.\nWelke wilt u?",
+          "waarom": "*which* betekent: welke. Je kiest er één uit een paar dingen.",
+          "fout": {
+            "Whose one would you like?": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "How one would you like?": "*how* betekent: hoe. Past dat bij het antwoord?"
+          }
+        },
+        {
           "zin": "___ is the lunch break? Thirty minutes.",
-          "opties": ["how long", "how far", "how often"],
+          "opties": ["how far", "how often", "how long"],
           "antwoord": "how long",
           "vertaling": "Hoelang duurt de lunchpauze? Dertig minuten.",
           "waarom": "*how long* betekent: hoelang.",
@@ -117,8 +164,19 @@
           }
         },
         {
+          "zin": "___ turn is it? It's Lisa's turn.",
+          "opties": ["whose", "who", "which"],
+          "antwoord": "whose",
+          "vertaling": "Wie is er aan de beurt? Lisa is aan de beurt.",
+          "waarom": "*whose* betekent: van wie. Het is de beurt van Lisa.",
+          "fout": {
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?"
+          }
+        },
+        {
           "zin": "What ___ did you see? Only a few birds.",
-          "opties": ["more", "other", "else"],
+          "opties": ["else", "more", "other"],
           "antwoord": "else",
           "vertaling": "Wat heb je nog meer gezien? Alleen een paar vogels.",
           "waarom": "*what else* betekent: wat nog meer.",
@@ -129,7 +187,7 @@
         },
         {
           "zin": "___ is your brother? One metre eighty.",
-          "opties": ["how tall", "how long", "how far"],
+          "opties": ["how long", "how far", "how tall"],
           "antwoord": "how tall",
           "vertaling": "Hoe lang is jouw broer? Een meter tachtig.",
           "waarom": "*how tall* betekent: hoe lang, bij een persoon.",
@@ -140,13 +198,54 @@
         },
         {
           "zin": "___ does the bus leave? At half past three.",
-          "opties": ["how late", "how often", "what time"],
+          "opties": ["how late", "what time", "how often"],
           "antwoord": "what time",
           "vertaling": "Hoe laat vertrekt de bus? Om half vier.",
           "waarom": "*what time* betekent: hoe laat.",
           "fout": {
             "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders.",
             "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?"
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "How ___ is your sister? One metre fifty.",
+          "foutWoord": "long",
+          "antwoord": "tall",
+          "vertaling": "Hoe lang is jouw zus? Een meter vijftig.",
+          "waarom": "Bij een persoon zeg je *how tall*.",
+          "tip": "Lees het antwoord. Past het vraagwoord daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "How ___ do you brush your teeth? Twice a day.",
+          "foutWoord": "far",
+          "antwoord": "often",
+          "vertaling": "Hoe vaak poets je je tanden? Twee keer per dag.",
+          "waarom": "*Twice a day* betekent: twee keer per dag. Je vraagt dus hoe vaak: *how often*.",
+          "tip": "Lees het antwoord. Past het vraagwoord daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ keys are these? They are my mum's keys.",
+          "foutWoord": "Who",
+          "antwoord": "whose",
+          "vertaling": "Van wie zijn deze sleutels? Het zijn de sleutels van mijn moeder.",
+          "waarom": "*whose* betekent: van wie.",
+          "tip": "Lees het antwoord. Past het vraagwoord daarbij?"
+        },
+        {
+          "zin": "___ is your suitcase? Eighteen kilos.",
+          "opties": ["how heavy", "how tall", "how big"],
+          "antwoord": "how heavy",
+          "vertaling": "Hoe zwaar is jouw koffer? Achttien kilo.",
+          "waarom": "*how heavy* betekent: hoe zwaar.",
+          "fout": {
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?"
           }
         },
         {
@@ -162,13 +261,24 @@
         },
         {
           "zin": "___ is this church? 500 years old.",
-          "opties": ["how old", "how long", "how tall"],
+          "opties": ["how long", "how old", "how tall"],
           "antwoord": "how old",
           "vertaling": "Hoe oud is deze kerk? 500 jaar oud.",
           "waarom": "*how old* betekent: hoe oud.",
           "fout": {
             "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
             "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?"
+          }
+        },
+        {
+          "zin": "Who ___ was at the party? Only Omar and Zoe.",
+          "opties": ["else", "other", "more"],
+          "antwoord": "else",
+          "vertaling": "Wie was er nog meer op het feest? Alleen Omar en Zoe.",
+          "waarom": "*who else* betekent: wie nog meer.",
+          "fout": {
+            "other": "*other* past hier niet. Kijk in de uitleg.",
+            "more": "In het Nederlands zeg je: nog meer. In het Engels gebruik je hier een ander woord."
           }
         }
       ]
@@ -189,6 +299,12 @@
           "waarom": "Eerst *how far*. Dan *is*. Dan *your school*. Dan *from here*."
         },
         {
+          "vertaling": "Hoe lang is jouw docent?",
+          "woorden": ["your", "teacher", "is", "tall", "how"],
+          "antwoord": "How tall is your teacher?",
+          "waarom": "Eerst *how tall*. Dan *is*. Dan *your teacher*."
+        },
+        {
           "vertaling": "Hoelang duurt de les?",
           "woorden": ["the", "does", "lesson", "take", "how", "long"],
           "antwoord": "How long does the lesson take?",
@@ -201,10 +317,46 @@
           "waarom": "Eerst *which*. Dan *bus*. Dan *goes*. Dan *to the beach*."
         },
         {
+          "vertaling": "Welke schoenen vind je mooi?",
+          "woorden": ["do", "you", "shoes", "like", "which"],
+          "antwoord": "Which shoes do you like?",
+          "waarom": "Eerst *which*. Dan *shoes*. Dan *do*. Dan *you*. Dan *like*."
+        },
+        {
+          "opdracht": "Maak een goede vraag. Eén woord blijft over.",
+          "vertaling": "Hoe ver is de dichtstbijzijnde supermarkt?",
+          "woorden": ["nearest", "the", "long", "far", "supermarket", "is", "how"],
+          "over": "long",
+          "antwoord": "How far is the nearest supermarket?",
+          "waarom": "Eerst *how far*. Dan *is*. Dan *the nearest*. Dan *supermarket*."
+        },
+        {
+          "opdracht": "Maak een goede vraag. Eén woord blijft over.",
+          "vertaling": "Wat voor pizza wil je?",
+          "woorden": ["do", "pizza", "kind", "of", "what", "want", "you", "who"],
+          "over": "who",
+          "antwoord": "What kind of pizza do you want?",
+          "waarom": "Eerst *what kind of*. Dan *pizza*. Dan *do*. Dan *you*. Dan *want*."
+        },
+        {
+          "opdracht": "Maak een goede vraag. Eén woord blijft over.",
+          "vertaling": "Hoe vaak ruim je je kamer op?",
+          "woorden": ["you", "do", "clean", "often", "much", "how", "room", "your"],
+          "over": "much",
+          "antwoord": "How often do you clean your room?",
+          "waarom": "Eerst *how often*. Dan *do*. Dan *you*. Dan *clean*. Dan *your room*."
+        },
+        {
           "vertaling": "Van wie zijn deze schoenen?",
           "woorden": ["are", "whose", "shoes", "these"],
           "antwoord": "Whose shoes are these?",
           "waarom": "Eerst *whose*. Dan *shoes*. Dan *are*. Dan *these*."
+        },
+        {
+          "vertaling": "Hoe laat begint de film?",
+          "woorden": ["does", "what", "the", "film", "start", "time"],
+          "antwoord": "What time does the film start?",
+          "waarom": "Eerst *what time*. Dan *does*. Dan *the film*. Dan *start*."
         },
         {
           "vertaling": "Wie komt er nog meer naar het feest?",
@@ -213,10 +365,40 @@
           "waarom": "Eerst *who*. Dan *else*. Dan *is coming*. Dan *to the party*."
         },
         {
+          "vertaling": "Hoelang bleef je in Spanje?",
+          "woorden": ["stay", "long", "Spain", "in", "how", "did", "you"],
+          "antwoord": "How long did you stay in Spain?",
+          "waarom": "Eerst *how long*. Dan *did*. Dan *you*. Dan *stay*. Dan *in Spain*."
+        },
+        {
           "vertaling": "Hoe vaak eet je vis?",
           "woorden": ["eat", "you", "fish", "do", "often", "how"],
           "antwoord": "How often do you eat fish?",
           "waarom": "Eerst *how often*. Dan *do*. Dan *you*. Dan *eat*. Dan *fish*."
+        },
+        {
+          "opdracht": "Dit is het antwoord. Maak de vraag die erbij hoort.",
+          "van": "The bridge is 100 years old.",
+          "vertaling": "Hoe oud is de brug?",
+          "woorden": ["old", "bridge", "is", "how", "the"],
+          "antwoord": "How old is the bridge?",
+          "waarom": "*100 years old* betekent: 100 jaar oud. Je vraagt dus: *how old*."
+        },
+        {
+          "opdracht": "Dit is het antwoord. Maak de vraag die erbij hoort.",
+          "van": "It's my dad's car.",
+          "vertaling": "Van wie is de auto?",
+          "woorden": ["is", "car", "it", "whose"],
+          "antwoord": "Whose car is it?",
+          "waarom": "Het is de auto van papa. Je vraagt dus van wie: *whose*."
+        },
+        {
+          "opdracht": "Dit is het antwoord. Maak de vraag die erbij hoort.",
+          "van": "The journey takes two hours.",
+          "vertaling": "Hoelang duurt de reis?",
+          "woorden": ["take", "journey", "does", "long", "the", "how"],
+          "antwoord": "How long does the journey take?",
+          "waarom": "*Two hours* betekent: twee uur. Je vraagt dus hoelang: *how long*."
         },
         {
           "vertaling": "Van wat voor boeken houdt hij?",
@@ -225,10 +407,22 @@
           "waarom": "Eerst *what kind of*. Dan *books*. Dan *does*. Dan *he*. Dan *like*."
         },
         {
+          "vertaling": "Van wie was dit idee?",
+          "woorden": ["idea", "whose", "this", "was"],
+          "antwoord": "Whose idea was this?",
+          "waarom": "Eerst *whose*. Dan *idea*. Dan *was*. Dan *this*."
+        },
+        {
           "vertaling": "Hoe snel kun jij rennen?",
           "woorden": ["you", "how", "fast", "run", "can"],
           "antwoord": "How fast can you run?",
           "waarom": "Eerst *how fast*. Dan *can*. Dan *you*. Dan *run*."
+        },
+        {
+          "vertaling": "Waar kunnen we nog meer zoeken?",
+          "woorden": ["look", "else", "can", "we", "where"],
+          "antwoord": "Where else can we look?",
+          "waarom": "Eerst *where else*. Dan *can*. Dan *we*. Dan *look*."
         }
       ]
     },
@@ -332,6 +526,35 @@
           }
         },
         {
+          "zin": "___ is your new room? It is four by three metres.",
+          "antwoord": "how big",
+          "vertaling": "Hoe groot is jouw nieuwe kamer? Hij is vier bij drie meter.",
+          "waarom": "*how big* betekent: hoe groot.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "big": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
           "zin": "___ is it to Rome? It is 1,700 kilometres.",
           "antwoord": "how far",
           "vertaling": "Hoe ver is het naar Rome? Het is 1700 kilometer.",
@@ -361,6 +584,102 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "How long",
+          "zin": "___ is that basketball player? He is two metres ten.",
+          "antwoord": "how tall",
+          "vertaling": "Hoe lang is die basketballer? Hij is twee meter tien.",
+          "waarom": "*how tall* betekent: hoe lang, bij een persoon.",
+          "fout": {
+            "how long": "Bij een persoon gebruik je een ander woord dan *long*.",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "tall": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "How late",
+          "zin": "___ do you get up? At seven o'clock.",
+          "antwoord": "what time",
+          "ookGoed": {
+            "when": "*when* kan ook. Dan vraag je: wanneer."
+          },
+          "vertaling": "Hoe laat sta je op? Om zeven uur.",
+          "waarom": "*what time* betekent: hoe laat.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "time": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "more",
+          "zin": "What ___ can we do? We can also play a game.",
+          "antwoord": "else",
+          "vertaling": "Wat kunnen we nog meer doen? We kunnen ook een spel doen.",
+          "waarom": "*what else* betekent: wat nog meer.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat hier?",
+            "how far": "*how far* betekent: hoe ver. Past dat hier?",
+            "how often": "*how often* betekent: hoe vaak. Past dat hier?",
+            "how old": "*how old* betekent: hoe oud. Past dat hier?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat hier?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat hier?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat hier?",
+            "how big": "*how big* betekent: hoe groot. Past dat hier?",
+            "which": "*which* betekent: welke. Past dat hier?",
+            "whose": "*whose* betekent: van wie. Past dat hier?",
+            "what time": "*what time* betekent: hoe laat. Past dat hier?",
+            "who": "*who* betekent: wie. Past dat hier?",
+            "what": "*what* betekent: wat. Past dat hier?",
+            "when": "*when* betekent: wanneer. Past dat hier?",
+            "where": "*where* betekent: waar. Past dat hier?",
+            "how": "*how* betekent: hoe. Past dat hier?",
+            "how much": "*how much* betekent: hoeveel. Past dat hier?",
+            "how many": "*how many* betekent: hoeveel. Past dat hier?",
+            "kind": "*kind* betekent: soort. Past dat hier?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "more": "In het Nederlands zeg je: nog meer. In het Engels gebruik je hier een ander woord.",
+            "other": "*other* past hier niet. Je bedoelt: nog meer."
+          }
+        },
+        {
           "zin": "___ is it? It is ten to four.",
           "antwoord": "what time",
           "vertaling": "Hoe laat is het? Het is tien voor vier.",
@@ -387,6 +706,35 @@
             "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
             "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
             "time": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "___ does it rain here? Almost every day!",
+          "antwoord": "how often",
+          "vertaling": "Hoe vaak regent het hier? Bijna elke dag!",
+          "waarom": "*how often* betekent: hoe vaak.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "often": "Bijna goed. Er mist nog een woord vooraan."
           }
         },
         {
@@ -477,6 +825,65 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Dit is het antwoord. Vraag hoe oud. Typ de hele zin.",
+          "van": "Our horse is ten years old.",
+          "vertaling": "Hoe oud is jullie paard?",
+          "antwoord": "How old is your horse?",
+          "ookGoed": ["How old is our horse?", "How old is the horse?", "How old is he?", "How old is she?", "How old is it?"],
+          "waarom": "Je vraagt hoe oud: *how old*. Dan *is*, en dan wie."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Dit is het antwoord. Vraag hoe vaak. Typ de hele zin.",
+          "van": "She runs three times a week.",
+          "vertaling": "Hoe vaak loopt zij hard?",
+          "antwoord": "How often does she run?",
+          "ookGoed": ["How often does she go running?"],
+          "waarom": "Je vraagt hoe vaak: *how often*. Dan *does*, wie, en het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Dit is het antwoord. Vraag hoe laat. Typ de hele zin.",
+          "van": "The shop opens at nine.",
+          "vertaling": "Hoe laat gaat de winkel open?",
+          "antwoord": "What time does the shop open?",
+          "ookGoed": ["When does the shop open?", "At what time does the shop open?", "What time does it open?", "When does it open?"],
+          "waarom": "Je vraagt hoe laat: *what time*. Dan *does*, waar het om gaat, en het hele werkwoord."
+        },
+        {
+          "zin": "What ___ of books do you read? Mostly funny ones.",
+          "antwoord": "kind",
+          "ookGoed": {
+            "sort": "*sort* betekent hetzelfde. Dat is ook goed.",
+            "type": "*type* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Wat voor boeken lees jij? Vooral grappige.",
+          "waarom": "*what kind of* betekent: wat voor.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat hier?",
+            "how far": "*how far* betekent: hoe ver. Past dat hier?",
+            "how often": "*how often* betekent: hoe vaak. Past dat hier?",
+            "how old": "*how old* betekent: hoe oud. Past dat hier?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat hier?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat hier?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat hier?",
+            "how big": "*how big* betekent: hoe groot. Past dat hier?",
+            "which": "*which* betekent: welke. Past dat hier?",
+            "whose": "*whose* betekent: van wie. Past dat hier?",
+            "what time": "*what time* betekent: hoe laat. Past dat hier?",
+            "who": "*who* betekent: wie. Past dat hier?",
+            "what": "*what* betekent: wat. Past dat hier?",
+            "when": "*when* betekent: wanneer. Past dat hier?",
+            "where": "*where* betekent: waar. Past dat hier?",
+            "how": "*how* betekent: hoe. Past dat hier?",
+            "how much": "*how much* betekent: hoeveel. Past dat hier?",
+            "how many": "*how many* betekent: hoeveel. Past dat hier?",
+            "else": "*else* betekent: nog meer. Past dat hier?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg."
+          }
+        },
+        {
           "zin": "___ is she? One metre sixty.",
           "antwoord": "how tall",
           "vertaling": "Hoe lang is zij? Een meter zestig.",
@@ -533,20 +940,52 @@
             "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
             "heavy": "Bijna goed. Er mist nog een woord vooraan."
           }
+        },
+        {
+          "zin": "___ glasses are on the table? They are Grandpa's glasses.",
+          "antwoord": "whose",
+          "vertaling": "Van wie is de bril op de tafel? Het is de bril van opa.",
+          "waarom": "*whose* betekent: van wie.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "who's": "Zo klinkt het wel. Maar *who's* betekent: wie is.",
+            "who is": "*who is* betekent: wie is. Je zoekt: van wie.",
+            "of who": "In het Engels heb je hier één woord voor.",
+            "from who": "In het Engels heb je hier één woord voor."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Meneer Smith is zijn huisdier kwijt. Wat vraagt de agent? Lees ook steeds het antwoord.",
-      "verhaal": "The lost pet",
+      "titel": "Maak de teksten af",
+      "opdracht": "Maak de vraag af. Lees ook steeds het antwoord.",
       "fout": {
         "anders": "Kijk goed naar het antwoord. Gaat het over tijd, ver, vaak, zwaar of van wie? In de uitleg staan alle vraagwoorden."
       },
       "vragen": [
         {
+          "tekst": "The lost pet",
           "zin": "\"I have lost my pet!\" says Mr Smith.\n\"What ___ of pet is it?\"\n\"A snake.\"",
           "antwoord": "kind",
           "ookGoed": {
@@ -787,6 +1226,367 @@
             "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
             "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
             "far": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "tekst": "The new pupil",
+          "zin": "Nina: Welcome! ___ are you?\nAmir: I'm thirteen.",
+          "antwoord": "how old",
+          "vertaling": "Nina: Welkom! Hoe oud ben je?\nAmir: Ik ben dertien.",
+          "waarom": "*how old* betekent: hoe oud.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "old": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "Nina: ___ is your house from school?\nAmir: Three kilometres. I came by bike.",
+          "antwoord": "how far",
+          "vertaling": "Nina: Hoe ver is jouw huis van school?\nAmir: Drie kilometer. Ik kwam met de fiets.",
+          "waarom": "*how far* betekent: hoe ver.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "far": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "Nina: ___ bike is yours, the red one or the black one?\nAmir: The black one.",
+          "antwoord": "which",
+          "vertaling": "Nina: Welke fiets is van jou, de rode of de zwarte?\nAmir: De zwarte.",
+          "waarom": "*which* betekent: welke. Je kiest hier uit twee dingen.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg."
+          }
+        },
+        {
+          "zin": "Nina: What ___ of sports do you like?\nAmir: Football and judo.",
+          "antwoord": "kind",
+          "ookGoed": {
+            "sort": "*sort* betekent hetzelfde. Dat is ook goed.",
+            "type": "*type* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Nina: Van wat voor sporten hou je?\nAmir: Voetbal en judo.",
+          "waarom": "*what kind of* betekent: wat voor.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat hier?",
+            "how far": "*how far* betekent: hoe ver. Past dat hier?",
+            "how often": "*how often* betekent: hoe vaak. Past dat hier?",
+            "how old": "*how old* betekent: hoe oud. Past dat hier?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat hier?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat hier?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat hier?",
+            "how big": "*how big* betekent: hoe groot. Past dat hier?",
+            "which": "*which* betekent: welke. Past dat hier?",
+            "whose": "*whose* betekent: van wie. Past dat hier?",
+            "what time": "*what time* betekent: hoe laat. Past dat hier?",
+            "who": "*who* betekent: wie. Past dat hier?",
+            "what": "*what* betekent: wat. Past dat hier?",
+            "when": "*when* betekent: wanneer. Past dat hier?",
+            "where": "*where* betekent: waar. Past dat hier?",
+            "how": "*how* betekent: hoe. Past dat hier?",
+            "how much": "*how much* betekent: hoeveel. Past dat hier?",
+            "how many": "*how many* betekent: hoeveel. Past dat hier?",
+            "else": "*else* betekent: nog meer. Past dat hier?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg."
+          }
+        },
+        {
+          "zin": "Nina: ___ did you get up this morning?\nAmir: At six! I was a bit nervous.",
+          "antwoord": "what time",
+          "ookGoed": {
+            "when": "*when* kan ook. Dan vraag je: wanneer."
+          },
+          "vertaling": "Nina: Hoe laat ben je vanochtend opgestaan?\nAmir: Om zes uur! Ik was een beetje zenuwachtig.",
+          "waarom": "*what time* betekent: hoe laat.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "time": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "Nina: What ___ do you want to know about our school?\nAmir: Where are the toilets?!",
+          "antwoord": "else",
+          "vertaling": "Nina: Wat wil je nog meer over onze school weten?\nAmir: Waar zijn de wc's?!",
+          "waarom": "*what else* betekent: wat nog meer.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat hier?",
+            "how far": "*how far* betekent: hoe ver. Past dat hier?",
+            "how often": "*how often* betekent: hoe vaak. Past dat hier?",
+            "how old": "*how old* betekent: hoe oud. Past dat hier?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat hier?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat hier?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat hier?",
+            "how big": "*how big* betekent: hoe groot. Past dat hier?",
+            "which": "*which* betekent: welke. Past dat hier?",
+            "whose": "*whose* betekent: van wie. Past dat hier?",
+            "what time": "*what time* betekent: hoe laat. Past dat hier?",
+            "who": "*who* betekent: wie. Past dat hier?",
+            "what": "*what* betekent: wat. Past dat hier?",
+            "when": "*when* betekent: wanneer. Past dat hier?",
+            "where": "*where* betekent: waar. Past dat hier?",
+            "how": "*how* betekent: hoe. Past dat hier?",
+            "how much": "*how much* betekent: hoeveel. Past dat hier?",
+            "how many": "*how many* betekent: hoeveel. Past dat hier?",
+            "kind": "*kind* betekent: soort. Past dat hier?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "more": "In het Nederlands zeg je: nog meer. In het Engels gebruik je hier een ander woord.",
+            "other": "*other* past hier niet. Je bedoelt: nog meer."
+          }
+        },
+        {
+          "tekst": "A strange suitcase",
+          "zin": "Man: ___ suitcase is this?\nMrs Brown: It's my suitcase.",
+          "antwoord": "whose",
+          "vertaling": "Man: Van wie is deze koffer?\nMevrouw Brown: Het is mijn koffer.",
+          "waarom": "*whose* betekent: van wie.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "who's": "Zo klinkt het wel. Maar *who's* betekent: wie is.",
+            "who is": "*who is* betekent: wie is. Je zoekt: van wie.",
+            "of who": "In het Engels heb je hier één woord voor.",
+            "from who": "In het Engels heb je hier één woord voor."
+          }
+        },
+        {
+          "zin": "Man: ___ is it?\nMrs Brown: Twenty-five kilos.",
+          "antwoord": "how heavy",
+          "vertaling": "Man: Hoe zwaar is hij?\nMevrouw Brown: Vijfentwintig kilo.",
+          "waarom": "*how heavy* betekent: hoe zwaar.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "heavy": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "Man: That's a lot! ___ is your trip?\nMrs Brown: Only two days.",
+          "antwoord": "how long",
+          "vertaling": "Man: Dat is veel! Hoelang duurt uw reis?\nMevrouw Brown: Maar twee dagen.",
+          "waarom": "*how long* betekent: hoelang.",
+          "fout": {
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "long": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "Man: What ___ of things are in the suitcase?\nMrs Brown: Clothes, shoes and a few plants.",
+          "antwoord": "kind",
+          "ookGoed": {
+            "sort": "*sort* betekent hetzelfde. Dat is ook goed.",
+            "type": "*type* betekent bijna hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Man: Wat voor dingen zitten er in de koffer?\nMevrouw Brown: Kleren, schoenen en een paar planten.",
+          "waarom": "*what kind of* betekent: wat voor.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat hier?",
+            "how far": "*how far* betekent: hoe ver. Past dat hier?",
+            "how often": "*how often* betekent: hoe vaak. Past dat hier?",
+            "how old": "*how old* betekent: hoe oud. Past dat hier?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat hier?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat hier?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat hier?",
+            "how big": "*how big* betekent: hoe groot. Past dat hier?",
+            "which": "*which* betekent: welke. Past dat hier?",
+            "whose": "*whose* betekent: van wie. Past dat hier?",
+            "what time": "*what time* betekent: hoe laat. Past dat hier?",
+            "who": "*who* betekent: wie. Past dat hier?",
+            "what": "*what* betekent: wat. Past dat hier?",
+            "when": "*when* betekent: wanneer. Past dat hier?",
+            "where": "*where* betekent: waar. Past dat hier?",
+            "how": "*how* betekent: hoe. Past dat hier?",
+            "how much": "*how much* betekent: hoeveel. Past dat hier?",
+            "how many": "*how many* betekent: hoeveel. Past dat hier?",
+            "else": "*else* betekent: nog meer. Past dat hier?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg."
+          }
+        },
+        {
+          "zin": "Man: Plants? ___ are they?\nMrs Brown: Very big. And they are hungry.",
+          "antwoord": "how big",
+          "vertaling": "Man: Planten? Hoe groot zijn ze?\nMevrouw Brown: Heel groot. En ze hebben honger.",
+          "waarom": "*how big* betekent: hoe groot.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how often": "*how often* betekent: hoe vaak. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "big": "Bijna goed. Er mist nog een woord vooraan."
+          }
+        },
+        {
+          "zin": "Man: Hungry?! ___ do they eat?\nMrs Brown: Every two hours. Be careful with your fingers!",
+          "antwoord": "how often",
+          "vertaling": "Man: Honger?! Hoe vaak eten ze?\nMevrouw Brown: Elke twee uur. Pas op voor uw vingers!",
+          "waarom": "*how often* betekent: hoe vaak.",
+          "fout": {
+            "how long": "*how long* betekent: hoelang. Past dat bij het antwoord?",
+            "how far": "*how far* betekent: hoe ver. Past dat bij het antwoord?",
+            "how old": "*how old* betekent: hoe oud. Past dat bij het antwoord?",
+            "how tall": "*how tall* betekent: hoe lang, bij een persoon. Past dat bij het antwoord?",
+            "how heavy": "*how heavy* betekent: hoe zwaar. Past dat bij het antwoord?",
+            "how fast": "*how fast* betekent: hoe snel. Past dat bij het antwoord?",
+            "how big": "*how big* betekent: hoe groot. Past dat bij het antwoord?",
+            "which": "*which* betekent: welke. Past dat bij het antwoord?",
+            "whose": "*whose* betekent: van wie. Past dat bij het antwoord?",
+            "what time": "*what time* betekent: hoe laat. Past dat bij het antwoord?",
+            "who": "*who* betekent: wie. Past dat bij het antwoord?",
+            "what": "*what* betekent: wat. Past dat bij het antwoord?",
+            "when": "*when* betekent: wanneer. Past dat bij het antwoord?",
+            "where": "*where* betekent: waar. Past dat bij het antwoord?",
+            "how": "*how* betekent: hoe. Past dat bij het antwoord?",
+            "how much": "*how much* betekent: hoeveel. Past dat bij het antwoord?",
+            "how many": "*how many* betekent: hoeveel. Past dat bij het antwoord?",
+            "else": "*else* betekent: nog meer. Past dat bij het antwoord?",
+            "kind": "*kind* betekent: soort. Past dat bij het antwoord?",
+            "how late": "In het Nederlands zeg je: hoe laat. In het Engels is het anders. Kijk in de uitleg.",
+            "often": "Bijna goed. Er mist nog een woord vooraan."
           }
         }
       ]

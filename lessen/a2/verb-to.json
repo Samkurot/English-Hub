@@ -2,7 +2,7 @@
   "id": "verb-to",
   "niveau": "a2",
   "titel": "Infinitive: verb + to",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen wat je wilt doen, hoopt te doen of besluit te doen.",
   "uitleg": [
     {
@@ -50,12 +50,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Met *to* of zonder *to*? Maak de zin af.",
       "vragen": [
         {
           "zin": "I want ___ a new bike.",
-          "opties": ["to buy", "buy", "buying"],
+          "opties": ["buy", "to buy", "buying"],
           "antwoord": "to buy",
           "vertaling": "Ik wil een nieuwe fiets kopen.",
           "waarom": "Na *want* komt *to*, en dan het hele werkwoord: *to buy*.",
@@ -66,18 +66,18 @@
         },
         {
           "zin": "Don't forget ___ your book!",
-          "opties": ["bring", "bringing", "to bring"],
+          "opties": ["bring", "to bring", "bringing"],
           "antwoord": "to bring",
           "vertaling": "Vergeet niet om je boek mee te nemen!",
           "waarom": "Na *forget* komt *to*, en dan het hele werkwoord: *to bring*.",
           "fout": {
-            "bring": "Na *forget* komt geen *ing*. Kijk in de uitleg.",
+            "bring": "Er mist nog een klein woord voor het werkwoord.",
             "bringing": "Na *forget* komt geen *ing*. Kijk in de uitleg."
           }
         },
         {
           "zin": "He needs to ___ new shoes.",
-          "opties": ["buys", "buy", "buying"],
+          "opties": ["buys", "buying", "buy"],
           "antwoord": "buy",
           "vertaling": "Hij moet nieuwe schoenen kopen.",
           "waarom": "Na *to* komt het hele werkwoord: *buy*.",
@@ -87,14 +87,59 @@
           }
         },
         {
+          "zin": "I need ___ my keys.",
+          "opties": ["find", "to find", "finding"],
+          "antwoord": "to find",
+          "vertaling": "Ik moet mijn sleutels vinden.",
+          "waarom": "Na *need* komt *to*, en dan het hele werkwoord: *to find*.",
+          "fout": {
+            "find": "Er mist nog een klein woord voor het werkwoord.",
+            "finding": "Na *need* komt geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
           "zin": "This word is difficult ___.",
-          "opties": ["spell", "spelling", "to spell"],
+          "opties": ["to spell", "spell", "spelling"],
           "antwoord": "to spell",
           "vertaling": "Dit woord is moeilijk te spellen.",
           "waarom": "Na *difficult* komt *to*, en dan het hele werkwoord: *to spell*.",
           "fout": {
             "spell": "Er mist nog een klein woord voor het werkwoord.",
             "spelling": "Na *difficult* komt geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She can to see a doctor.", "She wants to see a doctor.", "She must to see a doctor."],
+          "antwoord": "She wants to see a doctor.",
+          "vertaling": "Zij wil naar een dokter.",
+          "waarom": "Er staat *to* achter. Dan past alleen *wants*.",
+          "fout": {
+            "She can to see a doctor.": "Na *can* komt geen *to*. Hier staat het er wel.",
+            "She must to see a doctor.": "Na *must* komt geen *to*. Hier staat het er wel."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Your room is dirty.",
+          "opties": ["You need clean it.", "You need cleaning it.", "You need to clean it."],
+          "antwoord": "You need to clean it.",
+          "vertaling": "Jouw kamer is vies.\nJe moet hem schoonmaken.",
+          "waarom": "Na *need* komt *to*, en dan het hele werkwoord: *to clean*.",
+          "fout": {
+            "You need clean it.": "Er mist nog een klein woord voor het werkwoord.",
+            "You need cleaning it.": "Na *need* komt geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I forgot to call my mum.", "I forgot call my mum.", "I forgot calling my mum."],
+          "antwoord": "I forgot to call my mum.",
+          "vertaling": "Ik ben vergeten mijn moeder te bellen.",
+          "waarom": "Na *forgot* komt *to*, en dan het hele werkwoord: *to call*.",
+          "fout": {
+            "I forgot call my mum.": "Er mist nog een klein woord voor het werkwoord.",
+            "I forgot calling my mum.": "Na *forgot* komt geen *ing*. Kijk in de uitleg."
           }
         },
         {
@@ -109,8 +154,19 @@
           }
         },
         {
+          "zin": "They decided ___ at home.",
+          "opties": ["to stay", "stay", "staying"],
+          "antwoord": "to stay",
+          "vertaling": "Zij besloten thuis te blijven.",
+          "waarom": "Na *decided* komt *to*, en dan het hele werkwoord: *to stay*.",
+          "fout": {
+            "stay": "Er mist nog een klein woord voor het werkwoord.",
+            "staying": "Na *decided* komt geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
           "zin": "She hopes ___ the race.",
-          "opties": ["to win", "win", "winning"],
+          "opties": ["win", "winning", "to win"],
           "antwoord": "to win",
           "vertaling": "Zij hoopt de wedstrijd te winnen.",
           "waarom": "Na *hopes* komt *to*, en dan het hele werkwoord: *to win*.",
@@ -142,8 +198,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He wants to ___ a cook.",
+          "foutWoord": "is",
+          "antwoord": "be",
+          "vertaling": "Hij wil kok worden.",
+          "waarom": "Na *to* komt het hele werkwoord: *be*.",
+          "tip": "Staat er *to*? Kijk dan goed naar de vorm van het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You ___ go now.",
+          "foutWoord": "want",
+          "antwoord": "can",
+          "vertaling": "Jullie mogen nu gaan.",
+          "waarom": "Na *want* hoort *to* te staan. Dat staat hier niet. *can* past wel.",
+          "tip": "Staat er *to*? Kijk dan goed naar de vorm van het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I'm happy to ___ you.",
+          "foutWoord": "seeing",
+          "antwoord": "see",
+          "vertaling": "Ik ben blij dat ik je zie.",
+          "waarom": "Na *to* komt het hele werkwoord: *see*.",
+          "tip": "Staat er *to*? Kijk dan goed naar de vorm van het werkwoord erachter."
+        },
+        {
+          "zin": "He is learning to ___.",
+          "opties": ["cooks", "cooking", "cook"],
+          "antwoord": "cook",
+          "vertaling": "Hij leert koken.",
+          "waarom": "Na *to* komt het hele werkwoord: *cook*.",
+          "fout": {
+            "cooks": "Na *to* verandert het werkwoord niet meer.",
+            "cooking": "Na *to* verandert het werkwoord niet meer."
+          }
+        },
+        {
           "zin": "It is nice ___ you again!",
-          "opties": ["see", "to see", "for see"],
+          "opties": ["to see", "see", "for see"],
           "antwoord": "to see",
           "vertaling": "Het is leuk om je weer te zien!",
           "waarom": "Na *nice* komt *to*, en dan het hele werkwoord: *to see*.",
@@ -161,6 +258,17 @@
           "fout": {
             "drive": "Er mist nog een klein woord voor het werkwoord.",
             "driving": "Na *learning* komt geen *ing*. Kijk in de uitleg."
+          }
+        },
+        {
+          "zin": "It was easy ___ this table.",
+          "opties": ["make", "to make", "for make"],
+          "antwoord": "to make",
+          "vertaling": "Het was makkelijk om deze tafel te maken.",
+          "waarom": "Na *easy* komt *to*, en dan het hele werkwoord: *to make*.",
+          "fout": {
+            "make": "Er mist nog een klein woord voor het werkwoord.",
+            "for make": "In het Nederlands zeg je: om te. In het Engels heb je maar één klein woord nodig."
           }
         }
       ]
@@ -181,6 +289,12 @@
           "waarom": "Eerst *I*. Dan *want*. Dan *to be*. Dan *a nurse*."
         },
         {
+          "vertaling": "Zij hoopt een nieuwe baan te vinden.",
+          "woorden": ["hopes", "to", "job", "new", "find", "a", "she"],
+          "antwoord": "She hopes to find a new job.",
+          "waarom": "Eerst *she*. Dan *hopes*. Dan *to find*. Dan *a new job*."
+        },
+        {
           "vertaling": "Wij besloten om met de bus te gaan.",
           "woorden": ["bus", "decided", "by", "we", "go", "to"],
           "antwoord": "We decided to go by bus.",
@@ -193,10 +307,46 @@
           "waarom": "Eerst *don't forget*. Dan *to lock*. Dan *the door*."
         },
         {
+          "vertaling": "Vergeet niet de kat te voeren!",
+          "woorden": ["to", "don't", "the", "cat", "feed", "forget"],
+          "antwoord": "Don't forget to feed the cat!",
+          "waarom": "Eerst *don't forget*. Dan *to feed*. Dan *the cat*."
+        },
+        {
+          "opdracht": "Zet *to* op de goede plaats. Eén woord blijft over.",
+          "vertaling": "Hij leert zwemmen.",
+          "woorden": ["is", "to", "swimming", "learning", "he", "swim"],
+          "over": "swimming",
+          "antwoord": "He is learning to swim.",
+          "waarom": "Eerst *he*. Dan *is learning*. Dan *to swim*."
+        },
+        {
+          "opdracht": "Zet *to* op de goede plaats. Eén woord blijft over.",
+          "vertaling": "Wij besloten buiten te eten.",
+          "woorden": ["eating", "decided", "to", "outside", "we", "eat"],
+          "over": "eating",
+          "antwoord": "We decided to eat outside.",
+          "waarom": "Eerst *we*. Dan *decided*. Dan *to eat*. Dan *outside*."
+        },
+        {
+          "opdracht": "Zet *to* op de goede plaats. Eén woord blijft over.",
+          "vertaling": "Ik moet mijn kamer opruimen.",
+          "woorden": ["my", "to", "clean", "must", "room", "I"],
+          "over": "to",
+          "antwoord": "I must clean my room.",
+          "waarom": "Eerst *I*. Dan *must*. Dan *clean*. Dan *my room*."
+        },
+        {
           "vertaling": "Zij leert gitaar spelen.",
           "woorden": ["play", "is", "the", "learning", "to", "guitar", "she"],
           "antwoord": "She is learning to play the guitar.",
           "waarom": "Eerst *she*. Dan *is learning*. Dan *to play*. Dan *the guitar*."
+        },
+        {
+          "vertaling": "Moeten wij onze boeken meenemen?",
+          "woorden": ["bring", "do", "books", "need", "we", "our", "to"],
+          "antwoord": "Do we need to bring our books?",
+          "waarom": "Eerst *do*. Dan *we*. Dan *need*. Dan *to bring*. Dan *our books*."
         },
         {
           "vertaling": "Wil je met mij dansen?",
@@ -205,10 +355,40 @@
           "waarom": "Eerst *do*. Dan *you*. Dan *want*. Dan *to dance*. Dan *with me*."
         },
         {
+          "vertaling": "Ik probeer te lezen.",
+          "woorden": ["trying", "am", "to", "read", "I"],
+          "antwoord": "I am trying to read.",
+          "waarom": "Eerst *I*. Dan *am trying*. Dan *to read*."
+        },
+        {
           "vertaling": "Het is makkelijk om deze taart te maken.",
           "woorden": ["make", "is", "easy", "to", "it", "this", "cake"],
           "antwoord": "It is easy to make this cake.",
           "waarom": "Eerst *it*. Dan *is easy*. Dan *to make*. Dan *this cake*."
+        },
+        {
+          "opdracht": "Zeg wat iemand wil. Gebruik *want to* of *wants to*.",
+          "van": "She will buy a car.",
+          "vertaling": "Zij wil een auto kopen.",
+          "woorden": ["a", "car", "she", "to", "wants", "buy"],
+          "antwoord": "She wants to buy a car.",
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg wat iemand wil. Gebruik *want to* of *wants to*.",
+          "van": "They are going to the zoo.",
+          "vertaling": "Zij willen naar de dierentuin.",
+          "woorden": ["to", "want", "they", "go", "the", "to", "zoo"],
+          "antwoord": "They want to go to the zoo.",
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord."
+        },
+        {
+          "opdracht": "Zeg wat iemand wil. Gebruik *want to* of *wants to*.",
+          "van": "He is a singer.",
+          "vertaling": "Hij wil zanger worden.",
+          "woorden": ["singer", "wants", "a", "be", "to", "he"],
+          "antwoord": "He wants to be a singer.",
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord."
         },
         {
           "vertaling": "Hij hoeft geen stropdas te dragen.",
@@ -217,10 +397,22 @@
           "waarom": "Eerst *he*. Dan *doesn't need*. Dan *to wear*. Dan *a tie*."
         },
         {
+          "vertaling": "Zij willen de wereld rondreizen.",
+          "woorden": ["travel", "around", "world", "they", "the", "want", "to"],
+          "antwoord": "They want to travel around the world.",
+          "waarom": "Eerst *they*. Dan *want*. Dan *to travel*. Dan *around the world*."
+        },
+        {
           "vertaling": "Ik help je graag.",
           "woorden": ["to", "I", "am", "help", "you", "happy"],
           "antwoord": "I am happy to help you.",
           "waarom": "Eerst *I*. Dan *am happy*. Dan *to help*. Dan *you*."
+        },
+        {
+          "vertaling": "Het was leuk om je te ontmoeten.",
+          "woorden": ["to", "you", "it", "was", "meet", "nice"],
+          "antwoord": "It was nice to meet you.",
+          "waarom": "Eerst *it*. Dan *was nice*. Dan *to meet*. Dan *you*."
         }
       ]
     },
@@ -290,6 +482,24 @@
           }
         },
         {
+          "woord": "lock",
+          "zin": "She forgot ___ her bike.",
+          "antwoord": "to lock",
+          "vertaling": "Zij is vergeten haar fiets op slot te zetten.",
+          "waarom": "Na *forgot* komt *to*, en dan het hele werkwoord: *to lock*.",
+          "fout": {
+            "lock": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "locking": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to locking": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to locks": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to locked": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to lock": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for lock": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for locking": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too lock": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
+        },
+        {
           "woord": "take",
           "zin": "We decided ___ the train.",
           "antwoord": "to take",
@@ -305,6 +515,63 @@
             "for take": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
             "for taking": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
             "too take": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "win",
+          "zin": "We hope ___ the cup.",
+          "antwoord": "to win",
+          "vertaling": "Wij hopen de beker te winnen.",
+          "waarom": "Na *hope* komt *to*, en dan het hele werkwoord: *to win*.",
+          "fout": {
+            "win": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "winning": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to winning": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to wins": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to won": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to win": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for win": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for winning": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too win": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "to opened",
+          "zin": "He tried ___ the box.",
+          "antwoord": "to open",
+          "vertaling": "Hij probeerde de doos open te maken.",
+          "waarom": "Na *tried* komt *to*, en dan het hele werkwoord: *to open*.",
+          "fout": {
+            "open": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "opening": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to opening": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to opens": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to opened": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to open": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for open": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for opening": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too open": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "moving",
+          "zin": "They want ___ to Scotland.",
+          "antwoord": "to move",
+          "vertaling": "Zij willen naar Schotland verhuizen.",
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord: *to move*.",
+          "fout": {
+            "move": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "moving": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to moving": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to moves": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to moved": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to move": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for move": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for moving": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too move": "Bijna goed. Je schrijft *to* hier met één *o*."
           }
         },
         {
@@ -326,6 +593,24 @@
             "for ride": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
             "for riding": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
             "too ride": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
+        },
+        {
+          "woord": "sell",
+          "zin": "Are you planning ___ your car?",
+          "antwoord": "to sell",
+          "vertaling": "Ben je van plan je auto te verkopen?",
+          "waarom": "Na *planning* komt *to*, en dan het hele werkwoord: *to sell*.",
+          "fout": {
+            "sell": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "selling": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to selling": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to sells": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to sold": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to sell": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for sell": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for selling": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too sell": "Bijna goed. Je schrijft *to* hier met één *o*."
           }
         },
         {
@@ -382,6 +667,49 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg wat iemand wil. Gebruik *want to* of *wants to*. Typ de hele zin.",
+          "van": "I learn Italian.",
+          "vertaling": "Ik wil Italiaans leren.",
+          "antwoord": "I want to learn Italian.",
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg wat iemand wil. Gebruik *want to* of *wants to*. Typ de hele zin.",
+          "van": "We see the castle.",
+          "vertaling": "Wij willen het kasteel zien.",
+          "antwoord": "We want to see the castle.",
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg wat iemand wil. Gebruik *want to* of *wants to*. Typ de hele zin.",
+          "van": "Emma is a nurse.",
+          "vertaling": "Emma wil verpleegkundige worden.",
+          "antwoord": "Emma wants to be a nurse.",
+          "ookGoed": ["Emma wants to become a nurse."],
+          "waarom": "Na *want* komt *to*, en dan het hele werkwoord."
+        },
+        {
+          "woord": "understand",
+          "zin": "It is difficult ___ him.",
+          "antwoord": "to understand",
+          "vertaling": "Het is moeilijk om hem te begrijpen.",
+          "waarom": "Na *difficult* komt *to*, en dan het hele werkwoord: *to understand*.",
+          "fout": {
+            "understand": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "understanding": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to understanding": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to understands": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to understood": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to understand": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for understand": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for understanding": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too understand": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
+        },
+        {
           "woord": "visit",
           "zin": "We are planning ___ Scotland in May.",
           "antwoord": "to visit",
@@ -416,21 +744,39 @@
             "for hearing": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
             "too hear": "Bijna goed. Je schrijft *to* hier met één *o*."
           }
+        },
+        {
+          "woord": "study",
+          "zin": "I need ___ tonight.",
+          "antwoord": "to study",
+          "vertaling": "Ik moet vanavond leren.",
+          "waarom": "Na *need* komt *to*, en dan het hele werkwoord: *to study*.",
+          "fout": {
+            "study": "Bijna goed. Er mist nog een klein woord voor het werkwoord.",
+            "studying": "Hier komt geen *ing*. Welk klein woord zet je voor het werkwoord?",
+            "to studying": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "to studies": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "to studied": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "for to study": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for study": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "for studying": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "too study": "Bijna goed. Je schrijft *to* hier met één *o*."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Gebruik de twee werkwoorden, met *to* ertussen. Verandert het eerste werkwoord?",
-      "verhaal": "Dad and the tent",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Typ het eerste werkwoord, dan *to*, en dan het hele tweede werkwoord. Denk aan de *s*."
       },
       "vragen": [
         {
+          "tekst": "Dad and the tent",
           "woord": "want + go",
           "zin": "Dad ___ camping this weekend.",
           "antwoord": "wants to go",
@@ -653,6 +999,346 @@
             "wanting to do": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
             "will want to do": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
             "wanted to do": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "tekst": "The school garden",
+          "woord": "want + make",
+          "zin": "There is no garden at our school. We ___ one.",
+          "antwoord": "want to make",
+          "vertaling": "Er is geen tuin bij onze school. Wij willen er een maken.",
+          "waarom": "Bij *we* komt er niets achter het werkwoord: *want*. Daarna komt *to* en het hele werkwoord: *to make*.",
+          "fout": {
+            "want make": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "wants to make": "Bijna goed. Kijk goed wie het is: *we*. Komt er dan een *s* achter het eerste werkwoord?",
+            "wants make": "Kijk naar twee dingen: komt er bij *we* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "want to makes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "want makes": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "want making": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "want to making": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "want for to make": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "wants to makes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "wants makes": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "wants making": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "wants to making": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "wants for to make": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am wanting to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is wanting to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are wanting to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "wanting to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will want to make": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "wanted to make": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "offer + help",
+          "zin": "Our teacher ___ us.",
+          "antwoord": "offers to help",
+          "vertaling": "Onze docent biedt aan om ons te helpen.",
+          "waarom": "*Our teacher*: dat is er één. Dan komt er een *s* achter het werkwoord: *offers*. Daarna komt *to* en het hele werkwoord: *to help*.",
+          "fout": {
+            "offers help": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "offer to help": "Bijna goed. Kijk goed wie het is: *our teacher*. Komt er dan een *s* achter het eerste werkwoord?",
+            "offer help": "Kijk naar twee dingen: komt er bij *our teacher* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "offers to helps": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "offers helps": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "offers helping": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "offers to helping": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "offers for to help": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "offer to helps": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "offer helps": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "offer helping": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "offer to helping": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "offer for to help": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am offering to help": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is offering to help": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are offering to help": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "offering to help": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will offer to help": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "offered to help": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "forget + bring",
+          "zin": "Tim ___ the seeds, so we go to the shop first.",
+          "antwoord": "forgets to bring",
+          "vertaling": "Tim vergeet de zaadjes mee te nemen, dus we gaan eerst naar de winkel.",
+          "waarom": "*Tim* is net als *he*. Dan komt er een *s* achter het werkwoord: *forgets*. Daarna komt *to* en het hele werkwoord: *to bring*.",
+          "fout": {
+            "forgets bring": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "forget to bring": "Bijna goed. Kijk goed wie het is: *Tim*. Komt er dan een *s* achter het eerste werkwoord?",
+            "forget bring": "Kijk naar twee dingen: komt er bij *Tim* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "forgets to brings": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "forgets brings": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "forgets bringing": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "forgets to bringing": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "forgets for to bring": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "forget to brings": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "forget brings": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "forget bringing": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "forget to bringing": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "forget for to bring": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am forgetting to bring": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is forgetting to bring": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are forgetting to bring": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "forgetting to bring": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will forget to bring": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "forgot to bring": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "need + get",
+          "zin": "The plants ___ water every day.",
+          "antwoord": "need to get",
+          "vertaling": "De planten moeten elke dag water krijgen.",
+          "waarom": "*The plants*: dat zijn er meer. Dan komt er niets achter het werkwoord: *need*. Daarna komt *to* en het hele werkwoord: *to get*.",
+          "fout": {
+            "need get": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "needs to get": "Bijna goed. Kijk goed wie het is: *the plants*. Komt er dan een *s* achter het eerste werkwoord?",
+            "needs get": "Kijk naar twee dingen: komt er bij *the plants* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "need to gets": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "need gets": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "need getting": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "need to getting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "need for to get": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "needs to gets": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "needs gets": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "needs getting": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "needs to getting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "needs for to get": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am needing to get": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is needing to get": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are needing to get": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "needing to get": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will need to get": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "needed to get": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "try + eat",
+          "zin": "In June there is a rabbit. It ___ everything!",
+          "antwoord": "tries to eat",
+          "vertaling": "In juni is er een konijn. Het probeert alles op te eten!",
+          "waarom": "Bij *it* komt er een *s* achter het werkwoord: *tries*. Daarna komt *to* en het hele werkwoord: *to eat*.",
+          "fout": {
+            "tries eat": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "try to eat": "Bijna goed. Kijk goed wie het is: *it*. Komt er dan een *s* achter het eerste werkwoord?",
+            "try eat": "Kijk naar twee dingen: komt er bij *it* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "trys to eat": "Bijna goed. Kijk naar het eind van het eerste werkwoord. Hoe schrijf je dat met een *s* erachter?",
+            "tries to eats": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "tries eats": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "tries eating": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "tries to eating": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "tries for to eat": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "try to eats": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "try eats": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "try eating": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "try to eating": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "try for to eat": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am trying to eat": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is trying to eat": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are trying to eat": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "trying to eat": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will try to eat": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "tried to eat": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "need + find",
+          "zin": "Now we ___ a new plan: the rabbit loves our garden too!",
+          "antwoord": "need to find",
+          "vertaling": "Nu moeten wij een nieuw plan bedenken: het konijn is ook dol op onze tuin!",
+          "waarom": "Bij *we* komt er niets achter het werkwoord: *need*. Daarna komt *to* en het hele werkwoord: *to find*.",
+          "fout": {
+            "need find": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "needs to find": "Bijna goed. Kijk goed wie het is: *we*. Komt er dan een *s* achter het eerste werkwoord?",
+            "needs find": "Kijk naar twee dingen: komt er bij *we* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "need to finds": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "need finds": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "need finding": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "need to finding": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "need for to find": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "needs to finds": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "needs finds": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "needs finding": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "needs to finding": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "needs for to find": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am needing to find": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is needing to find": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are needing to find": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "needing to find": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will need to find": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "needed to find": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "tekst": "The first day at work",
+          "woord": "hope + learn",
+          "zin": "Today is Noor's first day at the bakery. She ___ a lot.",
+          "antwoord": "hopes to learn",
+          "vertaling": "Vandaag is de eerste dag van Noor bij de bakkerij. Zij hoopt veel te leren.",
+          "waarom": "Bij *she* komt er een *s* achter het werkwoord: *hopes*. Daarna komt *to* en het hele werkwoord: *to learn*.",
+          "fout": {
+            "hopes learn": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "hope to learn": "Bijna goed. Kijk goed wie het is: *she*. Komt er dan een *s* achter het eerste werkwoord?",
+            "hope learn": "Kijk naar twee dingen: komt er bij *she* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "hopes to learns": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "hopes learns": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "hopes learning": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "hopes to learning": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "hopes for to learn": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "hope to learns": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "hope learns": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "hope learning": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "hope to learning": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "hope for to learn": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am hoping to learn": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is hoping to learn": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are hoping to learn": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "hoping to learn": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will hope to learn": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "hoped to learn": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "want + start",
+          "zin": "The baker ___ at four in the morning!",
+          "antwoord": "wants to start",
+          "vertaling": "De bakker wil om vier uur in de ochtend beginnen!",
+          "waarom": "*The baker*: dat is er één. Dan komt er een *s* achter het werkwoord: *wants*. Daarna komt *to* en het hele werkwoord: *to start*.",
+          "fout": {
+            "wants start": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "want to start": "Bijna goed. Kijk goed wie het is: *the baker*. Komt er dan een *s* achter het eerste werkwoord?",
+            "want start": "Kijk naar twee dingen: komt er bij *the baker* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "wants to starts": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "wants starts": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "wants starting": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "wants to starting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "wants for to start": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "want to starts": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "want starts": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "want starting": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "want to starting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "want for to start": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am wanting to start": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is wanting to start": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are wanting to start": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "wanting to start": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will want to start": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "wanted to start": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "try + make",
+          "zin": "Noor ___ a big bread, but it looks like a shoe.",
+          "antwoord": "tries to make",
+          "vertaling": "Noor probeert een groot brood te maken, maar het lijkt op een schoen.",
+          "waarom": "*Noor* is net als *she*. Dan komt er een *s* achter het werkwoord: *tries*. Daarna komt *to* en het hele werkwoord: *to make*.",
+          "fout": {
+            "tries make": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "try to make": "Bijna goed. Kijk goed wie het is: *Noor*. Komt er dan een *s* achter het eerste werkwoord?",
+            "try make": "Kijk naar twee dingen: komt er bij *Noor* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "trys to make": "Bijna goed. Kijk naar het eind van het eerste werkwoord. Hoe schrijf je dat met een *s* erachter?",
+            "tries to makes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "tries makes": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "tries making": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "tries to making": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "tries for to make": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "try to makes": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "try makes": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "try making": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "try to making": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "try for to make": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am trying to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is trying to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are trying to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "trying to make": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will try to make": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "tried to make": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "need + wait",
+          "zin": "\"You ___ an hour before it goes in the oven,\" says the baker.",
+          "antwoord": "need to wait",
+          "vertaling": "\"Je moet een uur wachten voor het de oven in gaat,\" zegt de bakker.",
+          "waarom": "Bij *you* komt er niets achter het werkwoord: *need*. Daarna komt *to* en het hele werkwoord: *to wait*.",
+          "fout": {
+            "need wait": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "needs to wait": "Bijna goed. Kijk goed wie het is: *you*. Komt er dan een *s* achter het eerste werkwoord?",
+            "needs wait": "Kijk naar twee dingen: komt er bij *you* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "need to waits": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "need waits": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "need waiting": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "need to waiting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "need for to wait": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "needs to waits": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "needs waits": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "needs waiting": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "needs to waiting": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "needs for to wait": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am needing to wait": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is needing to wait": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are needing to wait": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "needing to wait": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will need to wait": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "needed to wait": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "forget + look",
+          "zin": "\"Oh! I always ___ at the clock!\" says Noor.",
+          "antwoord": "forget to look",
+          "vertaling": "\"O! Ik vergeet altijd op de klok te kijken!\" zegt Noor.",
+          "waarom": "Bij *I* komt er niets achter het werkwoord: *forget*. Daarna komt *to* en het hele werkwoord: *to look*.",
+          "fout": {
+            "forget look": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "forgets to look": "Bijna goed. Kijk goed wie het is: *I*. Komt er dan een *s* achter het eerste werkwoord?",
+            "forgets look": "Kijk naar twee dingen: komt er bij *I* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "forget to looks": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "forget looks": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "forget looking": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "forget to looking": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "forget for to look": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "forgets to looks": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "forgets looks": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "forgets looking": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "forgets to looking": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "forgets for to look": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am forgetting to look": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is forgetting to look": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are forgetting to look": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "forgetting to look": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will forget to look": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "forgot to look": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
+          }
+        },
+        {
+          "woord": "want + buy",
+          "zin": "But people love her shoe bread. Now they ___ it every day!",
+          "antwoord": "want to buy",
+          "vertaling": "Maar de mensen zijn dol op haar schoenbrood. Nu willen zij het elke dag kopen!",
+          "waarom": "Bij *they* komt er niets achter het werkwoord: *want*. Daarna komt *to* en het hele werkwoord: *to buy*.",
+          "fout": {
+            "want buy": "Bijna goed. Er mist een klein woord tussen de twee werkwoorden.",
+            "wants to buy": "Bijna goed. Kijk goed wie het is: *they*. Komt er dan een *s* achter het eerste werkwoord?",
+            "wants buy": "Kijk naar twee dingen: komt er bij *they* een *s* achter het eerste werkwoord? En welk klein woord mist er?",
+            "want to buys": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "want buys": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "want buying": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "want to buying": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "want for to buy": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "wants to buys": "Bijna goed. Na *to* komt het hele werkwoord.",
+            "wants buys": "Bijna goed. Er mist een klein woord, en het tweede werkwoord verandert niet.",
+            "wants buying": "Hier komt geen *ing*. Welk klein woord zet je tussen de werkwoorden?",
+            "wants to buying": "Bijna goed. Na *to* komt het hele werkwoord, zonder *ing*.",
+            "wants for to buy": "In het Nederlands zeg je: om te. In het Engels is *to* genoeg.",
+            "am wanting to buy": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is wanting to buy": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are wanting to buy": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "wanting to buy": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "will want to buy": "Je hebt hier geen *will* nodig. Gebruik de *present simple*.",
+            "wanted to buy": "Dat is de *past simple*. Maar dit verhaal gebeurt nu."
           }
         }
       ]

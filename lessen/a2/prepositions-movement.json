@@ -2,7 +2,7 @@
   "id": "prepositions-movement",
   "niveau": "a2",
   "titel": "Prepositions of movement",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen waar iemand of iets naartoe gaat.",
   "uitleg": [
     {
@@ -62,12 +62,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Waar gaat het naartoe? Maak de zin af.",
       "vragen": [
         {
           "zin": "It started to rain, so we ran ___ the house.",
-          "opties": ["into", "out of", "over"],
+          "opties": ["out of", "over", "into"],
           "antwoord": "into",
           "vertaling": "Het begon te regenen, dus we renden het huis in.",
           "waarom": "*into* betekent: erin, naar binnen.",
@@ -78,7 +78,7 @@
         },
         {
           "zin": "The train goes ___ a long tunnel.",
-          "opties": ["over", "through", "along"],
+          "opties": ["over", "along", "through"],
           "antwoord": "through",
           "vertaling": "De trein gaat door een lange tunnel.",
           "waarom": "*through* betekent: erdoorheen.",
@@ -89,13 +89,24 @@
         },
         {
           "zin": "The horse jumped ___ the fence.",
-          "opties": ["through", "into", "over"],
+          "opties": ["over", "through", "into"],
           "antwoord": "over",
           "vertaling": "Het paard sprong over het hek.",
           "waarom": "*over* betekent: eroverheen.",
           "fout": {
             "through": "*through* betekent: erdoorheen. Past dat hier?",
             "into": "*into* betekent: erin, naar binnen. Past dat hier?"
+          }
+        },
+        {
+          "zin": "The cat jumped ___ the box and ran away.",
+          "opties": ["into", "out of", "along"],
+          "antwoord": "out of",
+          "vertaling": "De kat sprong uit de doos en rende weg.",
+          "waarom": "*out of* betekent: eruit, naar buiten.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?"
           }
         },
         {
@@ -110,14 +121,61 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "There was a forest between the two villages.",
+          "opties": ["We drove through it.", "We drove over it.", "We drove down it."],
+          "antwoord": "We drove through it.",
+          "vertaling": "Er lag een bos tussen de twee dorpen.\nWij reden erdoorheen.",
+          "waarom": "*through* betekent: erdoorheen.",
+          "fout": {
+            "We drove over it.": "*over* betekent: eroverheen. Past dat hier?",
+            "We drove down it.": "*down* betekent: omlaag. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Our ball is in the neighbour's garden.",
+          "opties": ["It went along the wall.", "It went over the wall.", "It went up the wall."],
+          "antwoord": "It went over the wall.",
+          "vertaling": "Onze bal ligt in de tuin van de buren.\nHij ging over de muur.",
+          "waarom": "*over* betekent: eroverheen.",
+          "fout": {
+            "It went along the wall.": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "It went up the wall.": "*up* betekent: omhoog. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "The bus didn't stop.",
+          "opties": ["It drove up me.", "It drove out of me.", "It drove past me."],
+          "antwoord": "It drove past me.",
+          "vertaling": "De bus stopte niet.\nHij reed langs mij.",
+          "waarom": "*past* betekent: voorbij.",
+          "fout": {
+            "It drove up me.": "*up* betekent: omhoog. Past dat hier?",
+            "It drove out of me.": "*out of* betekent: eruit, naar buiten. Past dat hier?"
+          }
+        },
+        {
           "zin": "I cycle ___ the library every morning, but I never stop there.",
-          "opties": ["past", "into", "out of"],
+          "opties": ["into", "past", "out of"],
           "antwoord": "past",
           "vertaling": "Ik fiets elke ochtend langs de bibliotheek, maar ik stop er nooit.",
           "waarom": "*past* betekent: voorbij.",
           "fout": {
             "into": "*into* betekent: erin, naar binnen. Past dat hier?",
             "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Walk ___ these stairs. The library is at the top.",
+          "opties": ["down", "up", "through"],
+          "antwoord": "up",
+          "vertaling": "Loop deze trap op. De bibliotheek is boven.",
+          "waarom": "*up* betekent: omhoog.",
+          "fout": {
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?"
           }
         },
         {
@@ -133,7 +191,7 @@
         },
         {
           "zin": "The ball rolled ___ the hill, faster and faster.",
-          "opties": ["up", "down", "around"],
+          "opties": ["down", "up", "around"],
           "antwoord": "down",
           "vertaling": "De bal rolde de heuvel af, steeds sneller.",
           "waarom": "*down* betekent: omlaag.",
@@ -144,7 +202,7 @@
         },
         {
           "zin": "We walked ___ the canal for two hours.",
-          "opties": ["into", "through", "along"],
+          "opties": ["along", "into", "through"],
           "antwoord": "along",
           "vertaling": "Wij liepen twee uur langs het kanaal.",
           "waarom": "*along* betekent: erlangs, de hele weg.",
@@ -154,8 +212,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She walked ___ the street to the shop.",
+          "foutWoord": "into",
+          "antwoord": "across",
+          "vertaling": "Zij liep de straat over naar de winkel.",
+          "waarom": "*across* betekent: naar de overkant.",
+          "tip": "Zie het voor je: waar gaat het naartoe? Welk woord kan dan niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The train went ___ the tunnel.",
+          "foutWoord": "over",
+          "antwoord": "through",
+          "vertaling": "De trein ging door de tunnel.",
+          "waarom": "*through* betekent: erdoorheen.",
+          "tip": "Zie het voor je: waar gaat het naartoe? Welk woord kan dan niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The water runs ___ the mountain.",
+          "foutWoord": "up",
+          "antwoord": "down",
+          "vertaling": "Het water loopt de berg af.",
+          "waarom": "*down* betekent: omlaag.",
+          "tip": "Zie het voor je: waar gaat het naartoe? Welk woord kan dan niet?"
+        },
+        {
+          "zin": "We ran three times ___ the lake.",
+          "opties": ["into", "up", "around"],
+          "antwoord": "around",
+          "vertaling": "Wij renden drie keer om het meer heen.",
+          "waarom": "*around* betekent: eromheen.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?"
+          }
+        },
+        {
           "zin": "He climbed ___ the tree to get his kite.",
-          "opties": ["up", "through", "past"],
+          "opties": ["through", "up", "past"],
           "antwoord": "up",
           "vertaling": "Hij klom de boom in om zijn vlieger te pakken.",
           "waarom": "*up* betekent: omhoog.",
@@ -173,6 +272,17 @@
           "fout": {
             "through": "*through* betekent: erdoorheen. Past dat hier?",
             "into": "*into* betekent: erin, naar binnen. Past dat hier?"
+          }
+        },
+        {
+          "zin": "He put his hand ___ his bag and found the keys.",
+          "opties": ["into", "out of", "past"],
+          "antwoord": "into",
+          "vertaling": "Hij stak zijn hand in zijn tas en vond de sleutels.",
+          "waarom": "*into* betekent: erin, naar binnen.",
+          "fout": {
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?"
           }
         }
       ]
@@ -193,6 +303,12 @@
           "waarom": "Eerst *she*. Dan *walked*. Dan *into*. Dan *the wrong classroom*."
         },
         {
+          "vertaling": "Wij liepen om het oude kasteel heen.",
+          "woorden": ["old", "the", "castle", "we", "around", "walked"],
+          "antwoord": "We walked around the old castle.",
+          "waarom": "Eerst *we*. Dan *walked*. Dan *around*. Dan *the old castle*."
+        },
+        {
           "vertaling": "De vogel vloog het raam uit.",
           "woorden": ["out", "the", "of", "window", "flew", "bird", "the"],
           "antwoord": "The bird flew out of the window.",
@@ -205,10 +321,46 @@
           "waarom": "Eerst *we*. Dan *drove*. Dan *through*. Dan *the city centre*."
         },
         {
+          "vertaling": "De muis rende een klein gat in.",
+          "woorden": ["a", "ran", "hole", "mouse", "small", "the", "into"],
+          "antwoord": "The mouse ran into a small hole.",
+          "waarom": "Eerst *the mouse*. Dan *ran*. Dan *into*. Dan *a small hole*."
+        },
+        {
+          "opdracht": "Zeg waar iemand naartoe gaat. Eén woord blijft over.",
+          "vertaling": "De kinderen renden de heuvel af.",
+          "woorden": ["down", "children", "the", "hill", "up", "the", "ran"],
+          "over": "up",
+          "antwoord": "The children ran down the hill.",
+          "waarom": "Eerst *the children*. Dan *ran*. Dan *down*. Dan *the hill*."
+        },
+        {
+          "opdracht": "Zeg waar iemand naartoe gaat. Eén woord blijft over.",
+          "vertaling": "Wij zwommen naar de overkant van het meer.",
+          "woorden": ["lake", "swam", "we", "through", "the", "across"],
+          "over": "through",
+          "antwoord": "We swam across the lake.",
+          "waarom": "Eerst *we*. Dan *swam*. Dan *across*. Dan *the lake*."
+        },
+        {
+          "opdracht": "Zeg waar iemand naartoe gaat. Eén woord blijft over.",
+          "vertaling": "Zij stapten in de taxi.",
+          "woorden": ["taxi", "over", "the", "they", "into", "got"],
+          "over": "over",
+          "antwoord": "They got into the taxi.",
+          "waarom": "Eerst *they*. Dan *got*. Dan *into*. Dan *the taxi*."
+        },
+        {
           "vertaling": "Ren niet de weg over!",
           "woorden": ["the", "road", "don't", "across", "run"],
           "antwoord": "Don't run across the road!",
           "waarom": "Eerst *don't*. Dan *run*. Dan *across*. Dan *the road*."
+        },
+        {
+          "vertaling": "Hij klimt over het hek!",
+          "woorden": ["the", "climbing", "is", "over", "he", "gate"],
+          "antwoord": "He is climbing over the gate!",
+          "waarom": "Eerst *he*. Dan *is climbing*. Dan *over*. Dan *the gate*."
         },
         {
           "vertaling": "Ga langs het station en sla links af.",
@@ -220,10 +372,41 @@
           }
         },
         {
+          "vertaling": "Zij fietst elke dag langs mijn huis.",
+          "woorden": ["my", "she", "cycles", "day", "house", "past", "every"],
+          "antwoord": "She cycles past my house every day.",
+          "ookGoed": ["Every day she cycles past my house."],
+          "waarom": "Eerst *she*. Dan *cycles*. Dan *past*. Dan *my house*. Dan *every day*."
+        },
+        {
           "vertaling": "De hond rent om de tafel heen.",
           "woorden": ["around", "the", "running", "is", "the", "table", "dog"],
           "antwoord": "The dog is running around the table.",
           "waarom": "Eerst *the dog*. Dan *is running*. Dan *around*. Dan *the table*."
+        },
+        {
+          "opdracht": "Zeg het omgekeerde.",
+          "van": "He walked into the room.",
+          "vertaling": "Hij liep de kamer uit.",
+          "woorden": ["the", "room", "out", "he", "walked", "of"],
+          "antwoord": "He walked out of the room.",
+          "waarom": "*into* en *out of* zijn elkaars tegenovergestelde. Dat geldt ook voor *up* en *down*."
+        },
+        {
+          "opdracht": "Zeg het omgekeerde.",
+          "van": "The girl ran up the stairs.",
+          "vertaling": "Het meisje rende de trap af.",
+          "woorden": ["ran", "stairs", "the", "girl", "the", "down"],
+          "antwoord": "The girl ran down the stairs.",
+          "waarom": "*into* en *out of* zijn elkaars tegenovergestelde. Dat geldt ook voor *up* en *down*."
+        },
+        {
+          "opdracht": "Zeg het omgekeerde.",
+          "van": "We got out of the car.",
+          "vertaling": "Wij stapten in de auto.",
+          "woorden": ["car", "we", "into", "the", "got"],
+          "antwoord": "We got into the car.",
+          "waarom": "*into* en *out of* zijn elkaars tegenovergestelde. Dat geldt ook voor *up* en *down*."
         },
         {
           "vertaling": "Zij fietsten zondag langs de rivier.",
@@ -233,10 +416,22 @@
           "waarom": "Eerst *they*. Dan *cycled*. Dan *along*. Dan *the river*. Dan *on Sunday*."
         },
         {
+          "vertaling": "De rivier gaat door de stad.",
+          "woorden": ["goes", "through", "the", "the", "city", "river"],
+          "antwoord": "The river goes through the city.",
+          "waarom": "Eerst *the river*. Dan *goes*. Dan *through*. Dan *the city*."
+        },
+        {
           "vertaling": "Hij viel van de trap.",
           "woorden": ["down", "stairs", "the", "he", "fell"],
           "antwoord": "He fell down the stairs.",
           "waarom": "Eerst *he*. Dan *fell*. Dan *down*. Dan *the stairs*."
+        },
+        {
+          "vertaling": "Haal het boek uit de tas.",
+          "woorden": ["book", "the", "bag", "the", "out", "of", "take"],
+          "antwoord": "Take the book out of the bag.",
+          "waarom": "Eerst *take*. Dan *the book*. Dan *out of*. Dan *the bag*."
         }
       ]
     },
@@ -313,6 +508,27 @@
           }
         },
         {
+          "woord": "naar de overkant",
+          "zin": "The dog swam ___ the river.",
+          "antwoord": "across",
+          "vertaling": "De hond zwom naar de overkant van de rivier.",
+          "waarom": "*across* betekent: naar de overkant.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "cross": "Bijna goed. Er mist een letter vooraan.",
+            "acros": "Bijna goed. Kijk goed naar de spelling.",
+            "a cross": "Bijna goed. Je schrijft het als één woord."
+          }
+        },
+        {
           "woord": "omhoog",
           "zin": "They ran ___ the stairs to the top floor.",
           "antwoord": "up",
@@ -332,10 +548,99 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "through",
+          "zin": "The car went ___ the park.",
+          "antwoord": "around",
+          "ookGoed": {
+            "round": "*round* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "De auto reed om het park heen.",
+          "waarom": "*around* betekent: eromheen.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "about": "Bijna goed. Je hebt een ander woord nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "into",
+          "zin": "Take your hands ___ your pockets!",
+          "antwoord": "out of",
+          "vertaling": "Haal je handen uit je zakken!",
+          "waarom": "*out of* betekent: eruit, naar buiten.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "out": "Bijna goed. Er hoort nog een klein woord achter.",
+            "from": "*from* betekent: van of vanaf. Je bedoelt: naar buiten.",
+            "off": "*off* betekent: eraf. Je bedoelt: eruit."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "into",
+          "zin": "She ran ___ the beach with her dog.",
+          "antwoord": "along",
+          "vertaling": "Zij rende met haar hond langs het strand.",
+          "waarom": "*along* betekent: erlangs, de hele weg.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "long": "Bijna goed. Er mist een letter vooraan.",
+            "a long": "Bijna goed. Je schrijft het als één woord.",
+            "by": "*by* zegt alleen dat iets dichtbij is. Hier volg je de hele weg."
+          }
+        },
+        {
           "woord": "erin, naar binnen",
           "zin": "The mouse ran ___ its hole.",
           "antwoord": "into",
           "vertaling": "De muis rende zijn hol in.",
+          "waarom": "*into* betekent: erin, naar binnen.",
+          "fout": {
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "in": "*in* zegt waar iets is. Hier gaat iemand of iets naar binnen.",
+            "to": "Bijna goed. Je bedoelt: naar binnen. Dan heb je een langer woord nodig.",
+            "in to": "Bijna goed. Je schrijft het als één woord.",
+            "inside": "Bijna goed. Kijk in de uitleg hoe je dit zegt met een korter woord."
+          }
+        },
+        {
+          "woord": "erin, naar binnen",
+          "zin": "A man walked ___ the café and sat down.",
+          "antwoord": "into",
+          "vertaling": "Een man liep het café in en ging zitten.",
           "waarom": "*into* betekent: erin, naar binnen.",
           "fout": {
             "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
@@ -419,6 +724,53 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het omgekeerde. Typ de hele zin.",
+          "van": "The cat jumped into the bath.",
+          "vertaling": "De kat sprong uit het bad.",
+          "antwoord": "The cat jumped out of the bath.",
+          "waarom": "*into* en *out of* zijn elkaars tegenovergestelde. Dat geldt ook voor *up* en *down*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het omgekeerde. Typ de hele zin.",
+          "van": "They cycled down the mountain.",
+          "vertaling": "Zij fietsten de berg op.",
+          "antwoord": "They cycled up the mountain.",
+          "waarom": "*into* en *out of* zijn elkaars tegenovergestelde. Dat geldt ook voor *up* en *down*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het omgekeerde. Typ de hele zin.",
+          "van": "I climbed up the tree.",
+          "vertaling": "Ik klom uit de boom.",
+          "antwoord": "I climbed down the tree.",
+          "waarom": "*into* en *out of* zijn elkaars tegenovergestelde. Dat geldt ook voor *up* en *down*."
+        },
+        {
+          "woord": "voorbij",
+          "zin": "We walked ___ a big church.",
+          "antwoord": "past",
+          "ookGoed": {
+            "by": "*by* kan hier ook. Met *past* is het duidelijker."
+          },
+          "vertaling": "Wij liepen langs een grote kerk.",
+          "waarom": "*past* betekent: voorbij.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "passed": "Bijna goed. Zo klinkt het wel, maar je schrijft het anders.",
+            "pass": "Bijna goed. Kijk goed naar het eind van het woord."
+          }
+        },
+        {
           "woord": "eromheen",
           "zin": "The children ran ___ the tree.",
           "antwoord": "around",
@@ -458,21 +810,40 @@
             "around": "*around* betekent: eromheen. Past dat hier?",
             "off": "*off* betekent: eraf. Je bedoelt: omlaag."
           }
+        },
+        {
+          "woord": "eroverheen",
+          "zin": "The plane flew ___ our school.",
+          "antwoord": "over",
+          "vertaling": "Het vliegtuig vloog over onze school.",
+          "waarom": "*over* betekent: eroverheen.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "above": "*above* zegt waar iets is: erboven. Hier gaat iets eroverheen."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Lees eerst de Nederlandse zin. Typ dan het woord dat past.",
-      "verhaal": "The hamster",
       "vertalingVooraf": true,
       "fout": {
         "anders": "Dit woord past hier niet. In de uitleg staat bij elk woord wat het betekent."
       },
       "vragen": [
         {
+          "tekst": "The hamster",
           "zin": "Nina opens the cage. The hamster jumps ___ it!",
           "antwoord": "out of",
           "vertaling": "Nina doet de kooi open. De hamster springt eruit!",
@@ -630,6 +1001,247 @@
             "trough": "Bijna goed. Kijk goed naar de spelling.",
             "thru": "Bijna goed. Schrijf het hele woord.",
             "threw": "Bijna goed. Zo klinkt het wel, maar je schrijft het anders."
+          }
+        },
+        {
+          "tekst": "The paper plane",
+          "zin": "Ben makes a paper plane. It flies ___ the window.",
+          "antwoord": "out of",
+          "vertaling": "Ben maakt een papieren vliegtuig. Het vliegt het raam uit.",
+          "waarom": "*out of* betekent: eruit, naar buiten.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "out": "Bijna goed. Er hoort nog een klein woord achter.",
+            "from": "*from* betekent: van of vanaf. Je bedoelt: naar buiten.",
+            "off": "*off* betekent: eraf. Je bedoelt: eruit."
+          }
+        },
+        {
+          "zin": "It goes ___ the tree in the garden.",
+          "antwoord": "over",
+          "vertaling": "Het gaat over de boom in de tuin heen.",
+          "waarom": "*over* betekent: eroverheen.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "above": "*above* zegt waar iets is: erboven. Hier gaat iets eroverheen."
+          }
+        },
+        {
+          "zin": "Then it flies ___ the open door of a shop.",
+          "antwoord": "through",
+          "vertaling": "Dan vliegt het door de open deur van een winkel.",
+          "waarom": "*through* betekent: erdoorheen.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "trough": "Bijna goed. Kijk goed naar de spelling.",
+            "thru": "Bijna goed. Schrijf het hele woord.",
+            "threw": "Bijna goed. Zo klinkt het wel, maar je schrijft het anders."
+          }
+        },
+        {
+          "zin": "Ben runs ___ the stairs and leaves the house.",
+          "antwoord": "down",
+          "vertaling": "Ben rent de trap af en gaat het huis uit.",
+          "waarom": "*down* betekent: omlaag.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "off": "*off* betekent: eraf. Je bedoelt: omlaag."
+          }
+        },
+        {
+          "zin": "He goes ___ the street, to the other side.",
+          "antwoord": "across",
+          "vertaling": "Hij steekt de straat over, naar de overkant.",
+          "waarom": "*across* betekent: naar de overkant.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "cross": "Bijna goed. Er mist een letter vooraan.",
+            "acros": "Bijna goed. Kijk goed naar de spelling.",
+            "a cross": "Bijna goed. Je schrijft het als één woord."
+          }
+        },
+        {
+          "zin": "The plane is in the baker's bread! \"Come ___ my shop,\" he says. \"And eat it!\"",
+          "antwoord": "into",
+          "vertaling": "Het vliegtuig zit in het brood van de bakker! \"Kom mijn winkel binnen,\" zegt hij. \"En eet het op!\"",
+          "waarom": "*into* betekent: erin, naar binnen.",
+          "fout": {
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "in": "*in* zegt waar iets is. Hier gaat iemand of iets naar binnen.",
+            "to": "Bijna goed. Je bedoelt: naar binnen. Dan heb je een langer woord nodig.",
+            "in to": "Bijna goed. Je schrijft het als één woord.",
+            "inside": "Bijna goed. Kijk in de uitleg hoe je dit zegt met een korter woord."
+          }
+        },
+        {
+          "tekst": "A run with Grandma",
+          "zin": "Every Sunday I run with Grandma. We start at her house and run ___ the canal for an hour.",
+          "antwoord": "along",
+          "vertaling": "Elke zondag ren ik met oma. Wij beginnen bij haar huis en rennen een uur langs het kanaal.",
+          "waarom": "*along* betekent: erlangs, de hele weg.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "long": "Bijna goed. Er mist een letter vooraan.",
+            "a long": "Bijna goed. Je schrijft het als één woord.",
+            "by": "*by* zegt alleen dat iets dichtbij is. Hier volg je de hele weg."
+          }
+        },
+        {
+          "zin": "We go ___ the bakery, but we don't stop.",
+          "antwoord": "past",
+          "ookGoed": {
+            "by": "*by* kan hier ook. Met *past* is het duidelijker."
+          },
+          "vertaling": "We gaan de bakkerij voorbij, maar we stoppen niet.",
+          "waarom": "*past* betekent: voorbij.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "passed": "Bijna goed. Zo klinkt het wel, maar je schrijft het anders.",
+            "pass": "Bijna goed. Kijk goed naar het eind van het woord."
+          }
+        },
+        {
+          "zin": "Then we run ___ a hill. My legs hurt!",
+          "antwoord": "up",
+          "vertaling": "Dan rennen we een heuvel op. Mijn benen doen pijn!",
+          "waarom": "*up* betekent: omhoog.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "on": "*on* zegt waar iets is. Je bedoelt: omhoog."
+          }
+        },
+        {
+          "zin": "Grandma runs ___ me three times. \"Come on!\" she says.",
+          "antwoord": "around",
+          "ookGoed": {
+            "round": "*round* betekent hetzelfde. Dat is ook goed."
+          },
+          "vertaling": "Oma rent drie keer om mij heen. \"Kom op!\" zegt zij.",
+          "waarom": "*around* betekent: eromheen.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "about": "Bijna goed. Je hebt een ander woord nodig."
+          }
+        },
+        {
+          "zin": "On the way back a dog jumps ___ the water. Splash!",
+          "antwoord": "into",
+          "vertaling": "Op de terugweg springt een hond het water in. Plons!",
+          "waarom": "*into* betekent: erin, naar binnen.",
+          "fout": {
+            "out of": "*out of* betekent: eruit, naar buiten. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "in": "*in* zegt waar iets is. Hier gaat iemand of iets naar binnen.",
+            "to": "Bijna goed. Je bedoelt: naar binnen. Dan heb je een langer woord nodig.",
+            "in to": "Bijna goed. Je schrijft het als één woord.",
+            "inside": "Bijna goed. Kijk in de uitleg hoe je dit zegt met een korter woord."
+          }
+        },
+        {
+          "zin": "He comes ___ the water and stands next to me. Now I need a shower!",
+          "antwoord": "out of",
+          "vertaling": "Hij komt het water uit en gaat naast mij staan. Nu heb ik een douche nodig!",
+          "waarom": "*out of* betekent: eruit, naar buiten.",
+          "fout": {
+            "into": "*into* betekent: erin, naar binnen. Past dat hier?",
+            "through": "*through* betekent: erdoorheen. Past dat hier?",
+            "across": "*across* betekent: naar de overkant. Past dat hier?",
+            "over": "*over* betekent: eroverheen. Past dat hier?",
+            "along": "*along* betekent: erlangs, de hele weg. Past dat hier?",
+            "past": "*past* betekent: voorbij. Past dat hier?",
+            "up": "*up* betekent: omhoog. Past dat hier?",
+            "down": "*down* betekent: omlaag. Past dat hier?",
+            "around": "*around* betekent: eromheen. Past dat hier?",
+            "out": "Bijna goed. Er hoort nog een klein woord achter.",
+            "from": "*from* betekent: van of vanaf. Je bedoelt: naar buiten.",
+            "off": "*off* betekent: eraf. Je bedoelt: eruit."
           }
         }
       ]

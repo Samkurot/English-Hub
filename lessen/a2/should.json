@@ -2,7 +2,7 @@
   "id": "should",
   "niveau": "a2",
   "titel": "Modal verbs: should",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je iemand goede raad geven.",
   "uitleg": [
     {
@@ -51,7 +51,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Geef goede raad. Maak de zin af.",
       "vragen": [
         {
@@ -78,13 +78,24 @@
         },
         {
           "zin": "That isn't nice. You ___ shout at your sister.",
-          "opties": ["should", "aren't", "shouldn't"],
+          "opties": ["should", "shouldn't", "aren't"],
           "antwoord": "shouldn't",
           "vertaling": "Dat is niet aardig. Je zou niet tegen je zus moeten schreeuwen.",
           "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't*.",
           "fout": {
             "should": "*should* betekent dat het een goed idee is. Klopt dat hier?",
             "aren't": "*aren't* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "zin": "You look tired. You ___ go to bed early.",
+          "opties": ["should", "shouldn't", "are"],
+          "antwoord": "should",
+          "vertaling": "Je ziet er moe uit. Je zou vroeg naar bed moeten gaan.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should*.",
+          "fout": {
+            "shouldn't": "*shouldn't* betekent dat het geen goed idee is. Klopt dat hier?",
+            "are": "*are* past niet bij het werkwoord dat erna komt."
           }
         },
         {
@@ -99,14 +110,60 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "His shoes are too small.",
+          "opties": ["He should buy new ones.", "He shouldn't buy new ones.", "He is buy new ones."],
+          "antwoord": "He should buy new ones.",
+          "vertaling": "Zijn schoenen zijn te klein.\nHij zou nieuwe moeten kopen.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should*.",
+          "fout": {
+            "He shouldn't buy new ones.": "*shouldn't* betekent dat het geen goed idee is. Klopt dat hier?",
+            "He is buy new ones.": "*is* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "This soup is very hot.",
+          "opties": ["You should eat it yet.", "You shouldn't eat it yet.", "You aren't eat it yet."],
+          "antwoord": "You shouldn't eat it yet.",
+          "vertaling": "Deze soep is heel heet.\nJe kunt hem beter nog niet opeten.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't*.",
+          "fout": {
+            "You should eat it yet.": "*should* betekent dat het een goed idee is. Klopt dat hier?",
+            "You aren't eat it yet.": "*aren't* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["They should listens to you.", "They should listening to you.", "They should listen to you."],
+          "antwoord": "They should listen to you.",
+          "vertaling": "Zij zouden naar jou moeten luisteren.",
+          "waarom": "Na *should* en *shouldn't* komt altijd het hele werkwoord: *listen*.",
+          "fout": {
+            "They should listens to you.": "Kijk naar *should*. Daarna komt altijd het hele werkwoord.",
+            "They should listening to you.": "Kijk naar *should*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
           "zin": "Tom: My tooth hurts!\nLisa: You ___ see a dentist.",
-          "opties": ["should", "shouldn't", "have"],
+          "opties": ["shouldn't", "have", "should"],
           "antwoord": "should",
           "vertaling": "Tom: Mijn kies doet pijn!\nLisa: Je zou naar de tandarts moeten gaan.",
           "waarom": "Het is een goed idee. Dan gebruik je *should*.",
           "fout": {
             "shouldn't": "*shouldn't* betekent dat het geen goed idee is. Klopt dat hier?",
             "have": "*have* past niet bij het werkwoord dat erna komt."
+          }
+        },
+        {
+          "zin": "Children ___ drink coffee.",
+          "opties": ["shouldn't", "should", "aren't"],
+          "antwoord": "shouldn't",
+          "vertaling": "Kinderen kunnen beter geen koffie drinken.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't*.",
+          "fout": {
+            "should": "*should* betekent dat het een goed idee is. Klopt dat hier?",
+            "aren't": "*aren't* past niet bij het werkwoord dat erna komt."
           }
         },
         {
@@ -122,7 +179,7 @@
         },
         {
           "zin": "It is after midnight. You ___ phone Grandma now.",
-          "opties": ["shouldn't", "should", "isn't"],
+          "opties": ["should", "shouldn't", "isn't"],
           "antwoord": "shouldn't",
           "vertaling": "Het is na middernacht. Je kunt oma nu beter niet bellen.",
           "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't*.",
@@ -140,6 +197,47 @@
           "fout": {
             "asks": "Kijk naar *should*. Daarna komt altijd het hele werkwoord.",
             "asked": "Kijk naar *should*. Daarna komt altijd het hele werkwoord."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She should ___ more fruit.",
+          "foutWoord": "eats",
+          "antwoord": "eat",
+          "vertaling": "Zij zou meer fruit moeten eten.",
+          "waarom": "Na *should* en *shouldn't* komt altijd het hele werkwoord: *eat*.",
+          "tip": "Raad geef je met *should* en het hele werkwoord. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Who ___ I call?",
+          "foutWoord": "am",
+          "antwoord": "should",
+          "vertaling": "Wie moet ik bellen?",
+          "waarom": "Je vraagt wat een goed idee is. Dan zet je *should* voor wie: *should I*.",
+          "tip": "Raad geef je met *should* en het hele werkwoord. Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "You shouldn't ___ so fast.",
+          "foutWoord": "driving",
+          "antwoord": "drive",
+          "vertaling": "Je zou niet zo hard moeten rijden.",
+          "waarom": "Na *should* en *shouldn't* komt altijd het hele werkwoord: *drive*.",
+          "tip": "Raad geef je met *should* en het hele werkwoord. Welk woord past daar niet bij?"
+        },
+        {
+          "zin": "You should ___ a helmet on that bike.",
+          "opties": ["wear", "wears", "wearing"],
+          "antwoord": "wear",
+          "vertaling": "Je zou op die fiets een helm moeten dragen.",
+          "waarom": "Na *should* en *shouldn't* komt altijd het hele werkwoord: *wear*.",
+          "fout": {
+            "wears": "Kijk naar *should*. Daarna komt altijd het hele werkwoord.",
+            "wearing": "Kijk naar *should*. Daarna komt altijd het hele werkwoord."
           }
         },
         {
@@ -163,6 +261,17 @@
             "throwing": "Kijk naar *should*. Daarna komt altijd het hele werkwoord.",
             "thrown": "Kijk naar *should*. Daarna komt altijd het hele werkwoord."
           }
+        },
+        {
+          "zin": "___ we ask the teacher first?",
+          "opties": ["are", "does", "should"],
+          "antwoord": "should",
+          "vertaling": "Moeten we het eerst aan de docent vragen?",
+          "waarom": "Je vraagt of iets een goed idee is. Dan zet je *should* voor wie.",
+          "fout": {
+            "are": "*are* past niet bij het werkwoord dat erna komt.",
+            "does": "*does* past niet bij het werkwoord dat erna komt."
+          }
         }
       ]
     },
@@ -182,6 +291,12 @@
           "waarom": "Eerst wie: *you*. Dan *should*. Dan het werkwoord: *drink*. Dan de rest: *more water*."
         },
         {
+          "vertaling": "Je zou je moeder moeten bellen.",
+          "woorden": ["call", "your", "should", "you", "mum"],
+          "antwoord": "You should call your mum.",
+          "waarom": "Eerst wie: *you*. Dan *should*. Dan het werkwoord: *call*. Dan de rest: *your mum*."
+        },
+        {
           "vertaling": "Hij zou niet zoveel suiker moeten eten.",
           "woorden": ["eat", "sugar", "so", "shouldn't", "much", "he"],
           "antwoord": "He shouldn't eat so much sugar.",
@@ -194,11 +309,47 @@
           "waarom": "Bij een vraag staat *should* voor wie: *I*. Dan het hele werkwoord: *tell*."
         },
         {
+          "vertaling": "Hij zou niet zo hard moeten werken.",
+          "woorden": ["so", "hard", "work", "shouldn't", "he"],
+          "antwoord": "He shouldn't work so hard.",
+          "waarom": "Eerst wie: *he*. Dan *shouldn't*. Dan het werkwoord: *work*. Dan de rest: *so hard*."
+        },
+        {
+          "opdracht": "Geef raad, of vraag om raad. Eén woord blijft over.",
+          "vertaling": "We zouden wat geld moeten sparen.",
+          "woorden": ["some", "money", "saving", "we", "save", "should"],
+          "over": "saving",
+          "antwoord": "We should save some money.",
+          "waarom": "Eerst wie: *we*. Dan *should*. Dan het werkwoord: *save*. Dan de rest: *some money*."
+        },
+        {
+          "opdracht": "Geef raad, of vraag om raad. Eén woord blijft over.",
+          "vertaling": "Zal ik een jurk aandoen?",
+          "woorden": ["wear", "dress", "should", "am", "a", "I"],
+          "over": "am",
+          "antwoord": "Should I wear a dress?",
+          "waarom": "Bij een vraag staat *should* voor wie: *I*. Dan het hele werkwoord: *wear*."
+        },
+        {
+          "opdracht": "Geef raad, of vraag om raad. Eén woord blijft over.",
+          "vertaling": "Zij zouden hier niet moeten spelen.",
+          "woorden": ["aren't", "play", "shouldn't", "here", "they"],
+          "over": "aren't",
+          "antwoord": "They shouldn't play here.",
+          "waarom": "Eerst wie: *they*. Dan *shouldn't*. Dan het werkwoord: *play*. Dan de rest: *here*."
+        },
+        {
           "vertaling": "Wij zouden moeten gaan voordat het donker wordt.",
           "woorden": ["before", "we", "gets", "dark", "it", "leave", "should"],
           "antwoord": "We should leave before it gets dark.",
           "ookGoed": ["Before it gets dark, we should leave."],
           "waarom": "Eerst wie: *we*. Dan *should*. Dan het werkwoord: *leave*. Dan de rest: *before it gets dark*."
+        },
+        {
+          "vertaling": "Hoe laat moeten we er zijn?",
+          "woorden": ["we", "what", "should", "time", "there", "be"],
+          "antwoord": "What time should we be there?",
+          "waarom": "Bij een vraag staat *should* voor wie: *we*. Dan het hele werkwoord: *be*."
         },
         {
           "vertaling": "Wat moet ik op deze kaart schrijven?",
@@ -207,10 +358,41 @@
           "waarom": "Bij een vraag staat *should* voor wie: *I*. Dan het hele werkwoord: *write*."
         },
         {
+          "vertaling": "Mensen zouden aardig moeten zijn.",
+          "woorden": ["be", "should", "people", "kind"],
+          "antwoord": "People should be kind.",
+          "waarom": "Eerst wie: *people*. Dan *should*. Dan het werkwoord: *be*. Dan de rest: *kind*."
+        },
+        {
           "vertaling": "Je zou niet alles moeten geloven.",
           "woorden": ["everything", "you", "believe", "shouldn't"],
           "antwoord": "You shouldn't believe everything.",
           "waarom": "Eerst wie: *you*. Dan *shouldn't*. Dan het werkwoord: *believe*. Dan de rest: *everything*."
+        },
+        {
+          "opdracht": "Geef raad. Gebruik *You should*.",
+          "van": "Learn these words.",
+          "vertaling": "Je zou deze woorden moeten leren.",
+          "woorden": ["words", "learn", "you", "should", "these"],
+          "antwoord": "You should learn these words.",
+          "waarom": "Na *should* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Geef raad. Gebruik *You should*.",
+          "van": "Put on a coat.",
+          "vertaling": "Je zou een jas aan moeten doen.",
+          "woorden": ["on", "put", "should", "a", "coat", "you"],
+          "antwoord": "You should put on a coat.",
+          "ookGoed": ["You should put a coat on."],
+          "waarom": "Na *should* komt altijd het hele werkwoord."
+        },
+        {
+          "opdracht": "Geef raad. Gebruik *You shouldn't*.",
+          "van": "Don't eat that fish.",
+          "vertaling": "Je kunt die vis beter niet eten.",
+          "woorden": ["fish", "that", "you", "shouldn't", "eat"],
+          "antwoord": "You shouldn't eat that fish.",
+          "waarom": "Na *shouldn't* komt altijd het hele werkwoord."
         },
         {
           "vertaling": "Zij zouden sorry moeten zeggen.",
@@ -219,10 +401,22 @@
           "waarom": "Eerst wie: *they*. Dan *should*. Dan het werkwoord: *say*. Dan de rest: *sorry*."
         },
         {
+          "vertaling": "Zou zij naar het ziekenhuis moeten gaan?",
+          "woorden": ["the", "go", "should", "hospital", "she", "to"],
+          "antwoord": "Should she go to the hospital?",
+          "waarom": "Bij een vraag staat *should* voor wie: *she*. Dan het hele werkwoord: *go*."
+        },
+        {
           "vertaling": "Waar moeten wij op jou wachten?",
           "woorden": ["for", "where", "we", "you", "wait", "should"],
           "antwoord": "Where should we wait for you?",
           "waarom": "Bij een vraag staat *should* voor wie: *we*. Dan het hele werkwoord: *wait*."
+        },
+        {
+          "vertaling": "Je zou die brief niet moeten openmaken.",
+          "woorden": ["letter", "shouldn't", "that", "open", "you"],
+          "antwoord": "You shouldn't open that letter.",
+          "waarom": "Eerst wie: *you*. Dan *shouldn't*. Dan het werkwoord: *open*. Dan de rest: *that letter*."
         }
       ]
     },
@@ -310,6 +504,27 @@
           }
         },
         {
+          "woord": "take",
+          "zin": "Your bike is broken. You ___ the bus.",
+          "antwoord": "should take",
+          "ookGoed": {
+            "ought to take": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Jouw fiets is kapot. Je zou de bus moeten nemen.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *take*.",
+          "fout": {
+            "should takes": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should taking": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should took": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should taken": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to take": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "takes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must take": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
           "woord": "get",
           "zin": "He is always late. He ___ up earlier.",
           "antwoord": "should get",
@@ -327,6 +542,80 @@
             "gets": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "to get": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "must get": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "should to try",
+          "zin": "You ___ this cake!",
+          "antwoord": "should try",
+          "ookGoed": {
+            "ought to try": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Je zou deze taart moeten proeven!",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *try*.",
+          "fout": {
+            "should tries": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should trying": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should tried": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to try": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "try": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "tries": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to try": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must try": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "doesn't should worry",
+          "zin": "She ___ so much.",
+          "antwoord": "shouldn't worry",
+          "ookGoed": {
+            "should not worry": "*should not* is de lange vorm van *shouldn't*. Dat is ook goed."
+          },
+          "vertaling": "Zij zou zich niet zo druk moeten maken.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't* en het hele werkwoord: *worry*.",
+          "fout": {
+            "shouldn't worries": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't worrying": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't worried": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't to worry": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "should worry": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "don't should worry": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "doesn't should worry": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "not should worry": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "should worry not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "don't worry": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't worry": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not worry": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "worry": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "worries": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to worry": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "mustn't worry": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "I should sit",
+          "zin": "Where ___?",
+          "antwoord": "should I sit",
+          "vertaling": "Waar moet ik zitten?",
+          "waarom": "Bij een vraag staat *should* voor wie: *I*. Dan het hele werkwoord: *sit*.",
+          "fout": {
+            "should i sits": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i sitting": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i sat": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i to sit": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "i should sit": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i should sit": "Bij *should* heb je geen *do* of *does* nodig.",
+            "does i should sit": "Bij *should* heb je geen *do* of *does* nodig.",
+            "do i sit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "does i sit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "i sit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "sit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "sits": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to sit": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must i sit": "*must* is een regel. Hier gaat het over een goed idee."
           }
         },
         {
@@ -355,6 +644,35 @@
             "tells": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "to tell": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "mustn't tell": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "not go",
+          "zin": "It's very cold outside. You ___ out without a coat.",
+          "antwoord": "shouldn't go",
+          "ookGoed": {
+            "should not go": "*should not* is de lange vorm van *shouldn't*. Dat is ook goed."
+          },
+          "vertaling": "Het is heel koud buiten. Je kunt beter niet zonder jas naar buiten gaan.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't* en het hele werkwoord: *go*.",
+          "fout": {
+            "shouldn't goes": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't going": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't went": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't gone": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't to go": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "should go": "Bijna goed. Er staat ook *not* bij.",
+            "don't should go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "doesn't should go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "not should go": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "should go not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "don't go": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't go": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "goes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "mustn't go": "*must* is een regel. Hier gaat het over een goed idee."
           }
         },
         {
@@ -421,6 +739,54 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Geef raad. Gebruik *You should*. Typ de hele zin.",
+          "van": "Go home now.",
+          "vertaling": "Je zou nu naar huis moeten gaan.",
+          "antwoord": "You should go home now.",
+          "ookGoed": ["Now you should go home.", "You should now go home."],
+          "waarom": "Na *should* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Geef raad. Gebruik *You should*. Typ de hele zin.",
+          "van": "Say thank you.",
+          "vertaling": "Je zou dank je wel moeten zeggen.",
+          "antwoord": "You should say thank you.",
+          "waarom": "Na *should* komt altijd het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Geef raad. Gebruik *You shouldn't*. Typ de hele zin.",
+          "van": "Don't sit in the sun.",
+          "vertaling": "Je kunt beter niet in de zon zitten.",
+          "antwoord": "You shouldn't sit in the sun.",
+          "waarom": "Na *shouldn't* komt altijd het hele werkwoord."
+        },
+        {
+          "woord": "we + bring",
+          "zin": "What ___ to the picnic?",
+          "antwoord": "should we bring",
+          "vertaling": "Wat moeten we meenemen naar de picknick?",
+          "waarom": "Bij een vraag staat *should* voor wie: *we*. Dan het hele werkwoord: *bring*.",
+          "fout": {
+            "should we brings": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should we bringing": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should we brought": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should we to bring": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "we should bring": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do we should bring": "Bij *should* heb je geen *do* of *does* nodig.",
+            "does we should bring": "Bij *should* heb je geen *do* of *does* nodig.",
+            "do we bring": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "does we bring": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "we bring": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "bring": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "brings": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to bring": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must we bring": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
           "woord": "not play",
           "zin": "Young children ___ near the road.",
           "antwoord": "shouldn't play",
@@ -471,21 +837,41 @@
             "to take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "must she take": "*must* is een regel. Hier gaat het over een goed idee."
           }
+        },
+        {
+          "woord": "help",
+          "zin": "That man is lost. We ___ him.",
+          "antwoord": "should help",
+          "ookGoed": {
+            "ought to help": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Die man is verdwaald. We zouden hem moeten helpen.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *help*.",
+          "fout": {
+            "should helps": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should helping": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should helped": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to help": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "help": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "helps": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to help": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must help": "*must* is een regel. Hier gaat het over een goed idee."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Finn heeft een probleem. Tante Rose geeft hem raad. Typ *should* of *shouldn't* met het werkwoord.",
-      "verhaal": "Dear Aunt Rose",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ *should* of *shouldn't* met het werkwoord.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt *should* of *shouldn't* nodig, en dan het hele werkwoord."
       },
       "vragen": [
         {
+          "tekst": "Dear Aunt Rose",
           "woord": "I + do",
           "zin": "Dear Aunt Rose, my best friend is angry with me. What ___?",
           "antwoord": "should I do",
@@ -675,6 +1061,296 @@
             "eats": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "to eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
             "mustn't eat": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "tekst": "Your first day at work",
+          "woord": "go",
+          "zin": "Tomorrow is your first day at work. You ___ to bed early tonight.",
+          "antwoord": "should go",
+          "ookGoed": {
+            "ought to go": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Morgen is je eerste werkdag. Je zou vanavond vroeg naar bed moeten gaan.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *go*.",
+          "fout": {
+            "should goes": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should going": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should went": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should gone": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to go": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "goes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to go": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must go": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "not be",
+          "zin": "You ___ late, so set your alarm.",
+          "antwoord": "shouldn't be",
+          "ookGoed": {
+            "should not be": "*should not* is de lange vorm van *shouldn't*. Dat is ook goed."
+          },
+          "vertaling": "Je zou niet te laat moeten komen, dus zet je wekker.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't* en het hele werkwoord: *be*.",
+          "fout": {
+            "shouldn't bes": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't being": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't was": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't been": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't to be": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't is": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't are": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't am": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "should be": "Bijna goed. Er staat ook *not* bij.",
+            "don't should be": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "doesn't should be": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "not should be": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "should be not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "don't be": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't be": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "bes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to be": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "mustn't be": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "you + wear",
+          "zin": "What ___? Clean clothes and good shoes!",
+          "antwoord": "should you wear",
+          "vertaling": "Wat moet je aantrekken? Schone kleren en goede schoenen!",
+          "waarom": "Bij een vraag staat *should* voor wie: *you*. Dan het hele werkwoord: *wear*.",
+          "fout": {
+            "should you wears": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should you wearing": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should you wore": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should you worn": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should you to wear": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "you should wear": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do you should wear": "Bij *should* heb je geen *do* of *does* nodig.",
+            "does you should wear": "Bij *should* heb je geen *do* of *does* nodig.",
+            "do you wear": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "does you wear": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "you wear": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "wear": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "wears": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to wear": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must you wear": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "say",
+          "zin": "You ___ hello to everyone.",
+          "antwoord": "should say",
+          "ookGoed": {
+            "ought to say": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Je zou iedereen gedag moeten zeggen.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *say*.",
+          "fout": {
+            "should says": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should saying": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should said": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to say": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "say": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "says": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to say": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must say": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "not look",
+          "zin": "You ___ at your phone all the time.",
+          "antwoord": "shouldn't look",
+          "ookGoed": {
+            "should not look": "*should not* is de lange vorm van *shouldn't*. Dat is ook goed."
+          },
+          "vertaling": "Je zou niet de hele tijd op je telefoon moeten kijken.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't* en het hele werkwoord: *look*.",
+          "fout": {
+            "shouldn't looks": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't looking": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't looked": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't to look": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "should look": "Bijna goed. Er staat ook *not* bij.",
+            "don't should look": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "doesn't should look": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "not should look": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "should look not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "don't look": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't look": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not look": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "look": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "looks": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to look": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "mustn't look": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "smile",
+          "zin": "And you ___. It helps!",
+          "antwoord": "should smile",
+          "ookGoed": {
+            "ought to smile": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "En je zou moeten glimlachen. Dat helpt!",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *smile*.",
+          "fout": {
+            "should smiles": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should smiling": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should smiled": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to smile": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "smile": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "smiles": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to smile": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must smile": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "tekst": "A sick goldfish",
+          "woord": "I + take",
+          "zin": "Nina: My goldfish is ill. ___ him to a vet?",
+          "antwoord": "should I take",
+          "vertaling": "Nina: Mijn goudvis is ziek. Moet ik met hem naar een dierenarts?",
+          "waarom": "Bij een vraag staat *should* voor wie: *I*. Dan het hele werkwoord: *take*.",
+          "fout": {
+            "should i takes": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i taking": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i took": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i taken": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should i to take": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "i should take": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do i should take": "Bij *should* heb je geen *do* of *does* nodig.",
+            "does i should take": "Bij *should* heb je geen *do* of *does* nodig.",
+            "do i take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "does i take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "i take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "takes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to take": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must i take": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "change",
+          "zin": "Tom: No, you ___ the water first.",
+          "antwoord": "should change",
+          "ookGoed": {
+            "ought to change": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Tom: Nee, je zou eerst het water moeten verversen.",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *change*.",
+          "fout": {
+            "should changes": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should changing": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should changed": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to change": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "change": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "changes": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to change": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must change": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "he + eat",
+          "zin": "Nina: OK. And what ___?",
+          "antwoord": "should he eat",
+          "vertaling": "Nina: Oké. En wat moet hij eten?",
+          "waarom": "Bij een vraag staat *should* voor wie: *he*. Dan het hele werkwoord: *eat*.",
+          "fout": {
+            "should he eats": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should he eating": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should he ate": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should he eaten": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should he to eat": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "he should eat": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "do he should eat": "Bij *should* heb je geen *do* of *does* nodig.",
+            "does he should eat": "Bij *should* heb je geen *do* of *does* nodig.",
+            "do he eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "does he eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "he eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "eats": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to eat": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must he eat": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "not give",
+          "zin": "Tom: Fish food! You ___ him pizza.",
+          "antwoord": "shouldn't give",
+          "ookGoed": {
+            "should not give": "*should not* is de lange vorm van *shouldn't*. Dat is ook goed."
+          },
+          "vertaling": "Tom: Visvoer! Je zou hem geen pizza moeten geven.",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't* en het hele werkwoord: *give*.",
+          "fout": {
+            "shouldn't gives": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't giving": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't gave": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't given": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't to give": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "should give": "Bijna goed. Er staat ook *not* bij.",
+            "don't should give": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "doesn't should give": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "not should give": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "should give not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "don't give": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't give": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not give": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "give": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "gives": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to give": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "mustn't give": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "read",
+          "zin": "Nina: Pizza? My brother ___ this!",
+          "antwoord": "should read",
+          "ookGoed": {
+            "ought to read": "*ought to* betekent hetzelfde als *should*. Dat is ook goed."
+          },
+          "vertaling": "Nina: Pizza? Dit zou mijn broer moeten lezen!",
+          "waarom": "Het is een goed idee. Dan gebruik je *should* en het hele werkwoord: *read*.",
+          "fout": {
+            "should reads": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should reading": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "should to read": "Bijna goed. Na *should* komt altijd het hele werkwoord.",
+            "read": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "reads": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to read": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "must read": "*must* is een regel. Hier gaat het over een goed idee."
+          }
+        },
+        {
+          "woord": "not put",
+          "zin": "Tom: And your brother ___ cola in the water!",
+          "antwoord": "shouldn't put",
+          "ookGoed": {
+            "should not put": "*should not* is de lange vorm van *shouldn't*. Dat is ook goed."
+          },
+          "vertaling": "Tom: En jouw broer zou geen cola in het water moeten doen!",
+          "waarom": "Het is geen goed idee. Dan gebruik je *shouldn't* en het hele werkwoord: *put*.",
+          "fout": {
+            "shouldn't puts": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't putting": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "shouldn't to put": "Bijna goed. Na *shouldn't* komt altijd het hele werkwoord.",
+            "should put": "Bijna goed. Er staat ook *not* bij.",
+            "don't should put": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "doesn't should put": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "not should put": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "should put not": "Je hebt hier geen *don't* nodig. *not* staat vlak achter *should*.",
+            "don't put": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "doesn't put": "Je hebt hier geen *don't* of *doesn't* nodig. Kijk nog eens naar de opdracht.",
+            "not put": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "put": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "puts": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "to put": "Bijna goed. Er mist nog een woord voor het werkwoord.",
+            "mustn't put": "*must* is een regel. Hier gaat het over een goed idee."
           }
         }
       ]

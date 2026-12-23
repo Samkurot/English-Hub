@@ -2,7 +2,7 @@
   "id": "and-but-because",
   "niveau": "pre-a1",
   "titel": "Conjunctions",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je van twee delen één zin maken.",
   "uitleg": [
     {
@@ -52,12 +52,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Welk woord past tussen de twee delen?",
       "vragen": [
         {
           "zin": "I like apples ___ bananas.",
-          "opties": ["but", "and", "because"],
+          "opties": ["and", "but", "because"],
           "antwoord": "and",
           "vertaling": "Ik houd van appels en bananen.",
           "waarom": "Je doet er iets bij: *and*.",
@@ -68,7 +68,7 @@
         },
         {
           "zin": "He is small, ___ he is very strong.",
-          "opties": ["but", "or", "because"],
+          "opties": ["or", "but", "because"],
           "antwoord": "but",
           "vertaling": "Hij is klein, maar hij is heel sterk.",
           "waarom": "Het tweede deel is anders dan je denkt: *but*.",
@@ -79,7 +79,7 @@
         },
         {
           "zin": "Do you want milk ___ juice?",
-          "opties": ["but", "because", "or"],
+          "opties": ["but", "or", "because"],
           "antwoord": "or",
           "vertaling": "Wil je melk of sap?",
           "waarom": "Je kunt kiezen: *or*.",
@@ -90,7 +90,7 @@
         },
         {
           "zin": "She is happy ___ it is her birthday.",
-          "opties": ["but", "because", "or"],
+          "opties": ["but", "or", "because"],
           "antwoord": "because",
           "vertaling": "Zij is blij, omdat het haar verjaardag is.",
           "waarom": "Het tweede deel zegt waarom: *because*.",
@@ -101,13 +101,46 @@
         },
         {
           "zin": "My phone is old, ___ it works well.",
-          "opties": ["or", "because", "but"],
+          "opties": ["or", "but", "because"],
           "antwoord": "but",
           "vertaling": "Mijn telefoon is oud, maar hij werkt goed.",
           "waarom": "Het tweede deel is anders dan je denkt: *but*.",
           "fout": {
             "or": "*or* betekent: of. Past dat hier?",
             "because": "*because* betekent: omdat. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I am late or the bus is late.", "I am late but the bus is late.", "I am late because the bus is late."],
+          "antwoord": "I am late because the bus is late.",
+          "vertaling": "Ik ben te laat, omdat de bus te laat is.",
+          "waarom": "Het tweede deel zegt waarom: *because*.",
+          "fout": {
+            "I am late or the bus is late.": "*or* betekent: of. Past dat hier?",
+            "I am late but the bus is late.": "*but* betekent: maar. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She has a cat because a dog.", "She has a cat and a dog.", "She has a cat so a dog."],
+          "antwoord": "She has a cat and a dog.",
+          "vertaling": "Zij heeft een kat en een hond.",
+          "waarom": "Je doet er iets bij: *and*.",
+          "fout": {
+            "She has a cat because a dog.": "*because* betekent: omdat. Past dat hier?",
+            "She has a cat so a dog.": "*so* betekent: dus. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The soup is hot, but it is very nice.", "The soup is hot, or it is very nice.", "The soup is hot, because it is very nice."],
+          "antwoord": "The soup is hot, but it is very nice.",
+          "vertaling": "De soep is heet, maar hij is erg lekker.",
+          "waarom": "Het tweede deel is anders dan je denkt: *but*.",
+          "fout": {
+            "The soup is hot, or it is very nice.": "*or* betekent: of. Past dat hier?",
+            "The soup is hot, because it is very nice.": "*because* betekent: omdat. Past dat hier?"
           }
         },
         {
@@ -122,8 +155,19 @@
           }
         },
         {
+          "zin": "You can have tea ___ coffee.",
+          "opties": ["or", "but", "because"],
+          "antwoord": "or",
+          "vertaling": "Je kunt thee of koffie krijgen.",
+          "waarom": "Je kunt kiezen: *or*.",
+          "fout": {
+            "but": "*but* betekent: maar. Past dat hier?",
+            "because": "*because* betekent: omdat. Past dat hier?"
+          }
+        },
+        {
           "zin": "Sam ___ Adam are brothers.",
-          "opties": ["but", "and", "or"],
+          "opties": ["but", "or", "and"],
           "antwoord": "and",
           "vertaling": "Sam en Adam zijn broers.",
           "waarom": "Je doet er iets bij: *and*.",
@@ -134,7 +178,7 @@
         },
         {
           "zin": "I can't sleep ___ it is too hot.",
-          "opties": ["because", "but", "or"],
+          "opties": ["but", "because", "or"],
           "antwoord": "because",
           "vertaling": "Ik kan niet slapen, omdat het te warm is.",
           "waarom": "Het tweede deel zegt waarom: *because*.",
@@ -145,7 +189,7 @@
         },
         {
           "zin": "I want to go, ___ I don't have time.",
-          "opties": ["or", "because", "but"],
+          "opties": ["but", "or", "because"],
           "antwoord": "but",
           "vertaling": "Ik wil gaan, maar ik heb geen tijd.",
           "waarom": "Het tweede deel is anders dan je denkt: *but*.",
@@ -153,6 +197,36 @@
             "or": "*or* betekent: of. Past dat hier?",
             "because": "*because* betekent: omdat. Past dat hier?"
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Sam and Adam are tired ___ it is late.",
+          "foutWoord": "or",
+          "antwoord": "because",
+          "vertaling": "Sam en Adam zijn moe, omdat het laat is.",
+          "waarom": "Het tweede deel zegt waarom: *because*.",
+          "tip": "Er staan twee kleine woorden in de zin die iets aan elkaar vastmaken. Welk van de twee past niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The bag is old and small, ___ I like it.",
+          "foutWoord": "because",
+          "antwoord": "but",
+          "vertaling": "De tas is oud en klein, maar ik vind hem leuk.",
+          "waarom": "Het tweede deel is anders dan je denkt: *but*.",
+          "tip": "Er staan twee kleine woorden in de zin die iets aan elkaar vastmaken. Welk van de twee past niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Do you want tea ___ coffee with milk and sugar?",
+          "foutWoord": "so",
+          "antwoord": "or",
+          "vertaling": "Wil je thee of koffie met melk en suiker?",
+          "waarom": "Je kunt kiezen: *or*.",
+          "tip": "Er staan twee kleine woorden in de zin die iets aan elkaar vastmaken. Welk van de twee past niet?"
         },
         {
           "zin": "It is raining, ___ we stay inside.",
@@ -185,6 +259,17 @@
           "fout": {
             "or": "*or* betekent: of. Past dat hier?",
             "so": "*so* betekent: dus. Past dat hier?"
+          }
+        },
+        {
+          "zin": "It is cold, ___ I wear a coat.",
+          "opties": ["or", "because", "so"],
+          "antwoord": "so",
+          "vertaling": "Het is koud, dus ik draag een jas.",
+          "waarom": "Het tweede deel zegt wat je dan doet: *so*.",
+          "fout": {
+            "or": "*or* betekent: of. Past dat hier?",
+            "because": "*because* betekent: omdat. Past dat hier?"
           }
         }
       ]
@@ -219,6 +304,13 @@
           "waarom": "Eerst *do you want rice*. Dan *or*. Dan *pasta*."
         },
         {
+          "vertaling": "De zon schijnt en de vogels zingen.",
+          "woorden": ["and", "the", "the", "sing", "sun", "birds", "shines"],
+          "antwoord": "The sun shines and the birds sing.",
+          "ookGoed": ["The birds sing and the sun shines."],
+          "waarom": "Eerst *the sun shines*. Dan *and*. Dan *the birds sing*."
+        },
+        {
           "vertaling": "Mijn broer speelt voetbal en tennis.",
           "woorden": ["brother", "tennis", "football", "my", "and", "plays"],
           "antwoord": "My brother plays football and tennis.",
@@ -226,10 +318,44 @@
           "waarom": "Eerst *my brother plays football*. Dan *and*. Dan *tennis*."
         },
         {
+          "opdracht": "Maak van de twee delen één zin. Eén woord blijft over.",
+          "vertaling": "Zij is ziek, maar zij gaat naar school.",
+          "woorden": ["school", "she", "ill", "goes", "she", "but", "is", "because", "to"],
+          "over": "because",
+          "antwoord": "She is ill but she goes to school.",
+          "ookGoed": ["She goes to school but she is ill."],
+          "waarom": "Eerst *she is ill*. Dan *but*. Dan *she goes to school*."
+        },
+        {
+          "opdracht": "Maak van de twee delen één zin. Eén woord blijft over.",
+          "vertaling": "Is het zwart of wit?",
+          "woorden": ["white", "it", "is", "black", "so", "or"],
+          "over": "so",
+          "antwoord": "Is it black or white?",
+          "ookGoed": ["Is it white or black?"],
+          "waarom": "Eerst *is it black*. Dan *or*. Dan *white*."
+        },
+        {
+          "opdracht": "Maak van de twee delen één zin. Eén woord blijft over.",
+          "vertaling": "Ik loop, omdat de bus vol is.",
+          "woorden": ["full", "bus", "is", "I", "the", "walk", "or", "because"],
+          "over": "or",
+          "antwoord": "I walk because the bus is full.",
+          "ookGoed": ["Because the bus is full, I walk."],
+          "waarom": "Eerst *I walk*. Dan *because*. Dan *the bus is full*."
+        },
+        {
           "vertaling": "Wij kunnen niet zwemmen, omdat het te koud is.",
           "woorden": ["is", "cold", "we", "swim", "it", "too", "because", "can't"],
           "antwoord": "We can't swim because it is too cold.",
           "waarom": "Eerst *we can't swim*. Dan *because*. Dan *it is too cold*."
+        },
+        {
+          "vertaling": "Ik vind dit spel leuk, omdat het makkelijk is.",
+          "woorden": ["it", "game", "easy", "is", "this", "I", "like", "because"],
+          "antwoord": "I like this game because it is easy.",
+          "ookGoed": ["Because it is easy, I like this game."],
+          "waarom": "Eerst *I like this game*. Dan *because*. Dan *it is easy*."
         },
         {
           "vertaling": "De tas is goedkoop, maar heel goed.",
@@ -252,6 +378,39 @@
           "waarom": "Eerst *I have two cats*. Dan *and*. Dan *a rabbit*."
         },
         {
+          "opdracht": "Maak er één zin van. Gebruik *because*.",
+          "van": "We stay inside. It is cold.",
+          "vertaling": "Wij blijven binnen, omdat het koud is.",
+          "woorden": ["it", "cold", "stay", "because", "we", "inside", "is"],
+          "antwoord": "We stay inside because it is cold.",
+          "ookGoed": ["Because it is cold, we stay inside."],
+          "waarom": "Het tweede deel zegt waarom: *because*."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *but*.",
+          "van": "The car is old. It is fast.",
+          "vertaling": "De auto is oud, maar hij is snel.",
+          "woorden": ["old", "is", "it", "but", "is", "car", "fast", "the"],
+          "antwoord": "The car is old but it is fast.",
+          "ookGoed": ["The car is fast but it is old."],
+          "waarom": "Het tweede deel is anders dan je denkt: *but*."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *so*.",
+          "van": "I am tired. I go to bed.",
+          "vertaling": "Ik ben moe, dus ik ga naar bed.",
+          "woorden": ["am", "to", "so", "tired", "I", "I", "bed", "go"],
+          "antwoord": "I am tired so I go to bed.",
+          "waarom": "Het tweede deel zegt wat je dan doet: *so*."
+        },
+        {
+          "vertaling": "Mijn kamer is klein, maar erg mooi.",
+          "woorden": ["very", "but", "nice", "my", "is", "room", "small"],
+          "antwoord": "My room is small but very nice.",
+          "ookGoed": ["My room is very nice but small."],
+          "waarom": "Eerst *my room is small*. Dan *but*. Dan *very nice*."
+        },
+        {
           "vertaling": "Zij is moe, maar zij kan niet slapen.",
           "woorden": ["is", "but", "she", "sleep", "can't", "she", "tired"],
           "antwoord": "She is tired but she can't sleep.",
@@ -264,6 +423,12 @@
           "antwoord": "Is he your friend or your brother?",
           "ookGoed": ["Is he your brother or your friend?"],
           "waarom": "Eerst *is he your friend*. Dan *or*. Dan *your brother*."
+        },
+        {
+          "vertaling": "Ik heb honger, dus ik eet een appel.",
+          "woorden": ["am", "apple", "hungry", "I", "eat", "so", "I", "an"],
+          "antwoord": "I am hungry so I eat an apple.",
+          "waarom": "Eerst *I am hungry*. Dan *so*. Dan *I eat an apple*."
         }
       ]
     },
@@ -335,6 +500,25 @@
           }
         },
         {
+          "zin": "It is Sunday, ___ the shops are closed.",
+          "antwoord": "so",
+          "vertaling": "Het is zondag, dus de winkels zijn dicht.",
+          "waarom": "Het tweede deel zegt wat je dan doet: *so*.",
+          "fout": {
+            "and": "*and* betekent: en. Kijk naar de Nederlandse zin.",
+            "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
+            "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
+            "because": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becouse": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becuase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becaus": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becose": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "beacause": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becausse": "*because* betekent: omdat. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "Is the test on Monday ___ Tuesday?",
           "antwoord": "or",
           "vertaling": "Is de toets op maandag of dinsdag?",
@@ -354,6 +538,62 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "but",
+          "zin": "I like summer ___ it is warm.",
+          "antwoord": "because",
+          "vertaling": "Ik houd van de zomer, omdat het warm is.",
+          "waarom": "Het tweede deel zegt waarom: *because*.",
+          "fout": {
+            "and": "*and* betekent: en. Kijk naar de Nederlandse zin.",
+            "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
+            "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
+            "so": "*so* betekent: dus. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "and",
+          "zin": "Do you want to walk ___ take the bus?",
+          "antwoord": "or",
+          "vertaling": "Wil je lopen of de bus nemen?",
+          "waarom": "Je kunt kiezen: *or*.",
+          "fout": {
+            "and": "*and* betekent: en. Kijk naar de Nederlandse zin.",
+            "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
+            "because": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "so": "*so* betekent: dus. Kijk naar de Nederlandse zin.",
+            "becouse": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becuase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becaus": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becose": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "beacause": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becausse": "*because* betekent: omdat. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "because",
+          "zin": "We are ready, ___ we can go.",
+          "antwoord": "so",
+          "vertaling": "Wij zijn klaar, dus wij kunnen gaan.",
+          "waarom": "Het tweede deel zegt wat je dan doet: *so*.",
+          "fout": {
+            "and": "*and* betekent: en. Kijk naar de Nederlandse zin.",
+            "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
+            "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
+            "because": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becouse": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becuase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becaus": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becose": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "beacause": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becausse": "*because* betekent: omdat. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "I am hungry, ___ I make a sandwich.",
           "antwoord": "so",
           "vertaling": "Ik heb honger, dus ik maak een boterham.",
@@ -363,6 +603,25 @@
             "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
             "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
             "because": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becouse": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becuase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becaus": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becose": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "beacause": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becausse": "*because* betekent: omdat. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "I have a brother ___ a sister.",
+          "antwoord": "and",
+          "vertaling": "Ik heb een broer en een zus.",
+          "waarom": "Je doet er iets bij: *and*.",
+          "fout": {
+            "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
+            "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
+            "because": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "so": "*so* betekent: dus. Kijk naar de Nederlandse zin.",
             "becouse": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
             "becuase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
             "becaus": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
@@ -423,6 +682,52 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *because*. Typ de hele zin.",
+          "van": "She is sad. Her cat is ill.",
+          "vertaling": "Zij is verdrietig, omdat haar kat ziek is.",
+          "antwoord": "She is sad because her cat is ill.",
+          "ookGoed": ["Because her cat is ill, she is sad."],
+          "waarom": "Het tweede deel zegt waarom: *because*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *and*. Typ de hele zin.",
+          "van": "I have a bike. I have a skateboard.",
+          "vertaling": "Ik heb een fiets en een skateboard.",
+          "antwoord": "I have a bike and a skateboard.",
+          "ookGoed": ["I have a skateboard and a bike.", "I have a bike and I have a skateboard.", "I have a skateboard and I have a bike."],
+          "waarom": "Je doet er iets bij: *and*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *but*. Typ de hele zin.",
+          "van": "The test is long. It is easy.",
+          "vertaling": "De toets is lang, maar hij is makkelijk.",
+          "antwoord": "The test is long but it is easy.",
+          "ookGoed": ["The test is long but easy.", "The test is easy but it is long.", "The test is easy but long."],
+          "waarom": "Het tweede deel is anders dan je denkt: *but*."
+        },
+        {
+          "zin": "He is old, ___ he runs every day.",
+          "antwoord": "but",
+          "vertaling": "Hij is oud, maar hij rent elke dag.",
+          "waarom": "Het tweede deel is anders dan je denkt: *but*.",
+          "fout": {
+            "and": "*and* betekent: en. Kijk naar de Nederlandse zin.",
+            "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
+            "because": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "so": "*so* betekent: dus. Kijk naar de Nederlandse zin.",
+            "becouse": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becuase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becaus": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becose": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "beacause": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
+            "becausse": "*because* betekent: omdat. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "She opens the door ___ goes outside.",
           "antwoord": "and",
           "vertaling": "Zij doet de deur open en gaat naar buiten.",
@@ -458,6 +763,18 @@
             "becase": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
             "beacause": "*because* betekent: omdat. Kijk naar de Nederlandse zin.",
             "becausse": "*because* betekent: omdat. Kijk naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "I wear a hat ___ it is sunny.",
+          "antwoord": "because",
+          "vertaling": "Ik draag een hoed, omdat de zon schijnt.",
+          "waarom": "Het tweede deel zegt waarom: *because*.",
+          "fout": {
+            "and": "*and* betekent: en. Kijk naar de Nederlandse zin.",
+            "but": "*but* betekent: maar. Kijk naar de Nederlandse zin.",
+            "or": "*or* betekent: of. Kijk naar de Nederlandse zin.",
+            "so": "*so* betekent: dus. Kijk naar de Nederlandse zin."
           }
         }
       ]

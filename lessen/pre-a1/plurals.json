@@ -2,7 +2,7 @@
   "id": "plurals",
   "niveau": "pre-a1",
   "titel": "Plural nouns",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen dat er meer dan één is.",
   "uitleg": [
     {
@@ -42,7 +42,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Is het er één, of zijn het er meer? Kies het goede woord.",
       "vragen": [
         {
@@ -57,7 +57,7 @@
         },
         {
           "zin": "She has one ___.",
-          "opties": ["sisters", "sister"],
+          "opties": ["sister", "sisters"],
           "antwoord": "sister",
           "vertaling": "Zij heeft één zus.",
           "waarom": "*One*: dat is er één. Dan gebruik je *sister*.",
@@ -86,8 +86,48 @@
           }
         },
         {
+          "zin": "My ___ are dirty.",
+          "opties": ["shoe", "shoes"],
+          "antwoord": "shoes",
+          "vertaling": "Mijn schoenen zijn vies.",
+          "waarom": "*Are*: dat zijn er meer. Dan gebruik je *shoes*.",
+          "fout": {
+            "shoe": "*shoe*: dat is er één. Kijk nog eens naar *are*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She has two watch.", "She has two watches."],
+          "antwoord": "She has two watches.",
+          "vertaling": "Zij heeft twee horloges.",
+          "waarom": "*Two*: dat zijn er meer. Dan gebruik je *watches*.",
+          "fout": {
+            "She has two watch.": "*watch*: dat is er één. Kijk nog eens naar *two*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The babies are very sweet.", "The baby are very sweet."],
+          "antwoord": "The babies are very sweet.",
+          "vertaling": "De baby's zijn heel lief.",
+          "waarom": "*Are*: dat zijn er meer. Dan gebruik je *babies*.",
+          "fout": {
+            "The baby are very sweet.": "*baby*: dat is er één. Kijk nog eens naar *are*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I eat one tomato a day.", "I eat one tomatoes a day."],
+          "antwoord": "I eat one tomato a day.",
+          "vertaling": "Ik eet één tomaat per dag.",
+          "waarom": "*One*: dat is er één. Dan gebruik je *tomato*.",
+          "fout": {
+            "I eat one tomatoes a day.": "*tomatoes*: dat zijn er meer. Kijk nog eens naar *one*."
+          }
+        },
+        {
           "zin": "We need three ___.",
-          "opties": ["bus", "buses"],
+          "opties": ["buses", "bus"],
           "antwoord": "buses",
           "vertaling": "Wij hebben drie bussen nodig.",
           "waarom": "*Three*: dat zijn er meer. Dan gebruik je *buses*.",
@@ -96,13 +136,13 @@
           }
         },
         {
-          "zin": "My ___ are dirty.",
-          "opties": ["shoes", "shoe"],
-          "antwoord": "shoes",
-          "vertaling": "Mijn schoenen zijn vies.",
-          "waarom": "*Are*: dat zijn er meer. Dan gebruik je *shoes*.",
+          "zin": "There is one ___ in the room.",
+          "opties": ["window", "windows"],
+          "antwoord": "window",
+          "vertaling": "Er is één raam in de kamer.",
+          "waarom": "*One*: dat is er één. Dan gebruik je *window*.",
           "fout": {
-            "shoe": "*shoe*: dat is er één. Kijk nog eens naar *are*."
+            "windows": "*windows*: dat zijn er meer. Kijk nog eens naar *one*."
           }
         },
         {
@@ -117,7 +157,7 @@
         },
         {
           "zin": "Many ___ have a dog.",
-          "opties": ["families", "family"],
+          "opties": ["family", "families"],
           "antwoord": "families",
           "vertaling": "Veel gezinnen hebben een hond.",
           "waarom": "*Many*: dat zijn er meer. Dan gebruik je *families*.",
@@ -136,8 +176,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I have three ___.",
+          "foutWoord": "pen",
+          "antwoord": "pens",
+          "vertaling": "Ik heb drie pennen.",
+          "waarom": "*Three*: dat zijn er meer. Dan gebruik je *pens*.",
+          "tip": "Hoeveel zijn het er? Eén, of meer? Kijk of het woord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "All the ___ are green.",
+          "foutWoord": "tree",
+          "antwoord": "trees",
+          "vertaling": "Alle bomen zijn groen.",
+          "waarom": "*All*: dat zijn er meer. Dan gebruik je *trees*.",
+          "tip": "Hoeveel zijn het er? Eén, of meer? Kijk of het woord daarbij past."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "This ___ is old.",
+          "foutWoord": "cities",
+          "antwoord": "city",
+          "vertaling": "Deze stad is oud.",
+          "waarom": "*This*: dat is er één. Dan gebruik je *city*.",
+          "tip": "Hoeveel zijn het er? Eén, of meer? Kijk of het woord daarbij past."
+        },
+        {
           "zin": "I have a lot of ___.",
-          "opties": ["photo", "photos"],
+          "opties": ["photos", "photo"],
           "antwoord": "photos",
           "vertaling": "Ik heb veel foto's.",
           "waarom": "*A lot of*: dat zijn er meer. Dan gebruik je *photos*.",
@@ -157,12 +227,22 @@
         },
         {
           "zin": "Can I have a ___?",
-          "opties": ["sandwich", "sandwiches"],
+          "opties": ["sandwiches", "sandwich"],
           "antwoord": "sandwich",
           "vertaling": "Mag ik een boterham?",
           "waarom": "*A*: dat is er één. Dan gebruik je *sandwich*.",
           "fout": {
             "sandwiches": "*sandwiches*: dat zijn er meer. Kijk nog eens naar *a*."
+          }
+        },
+        {
+          "zin": "He has four ___.",
+          "opties": ["cousin", "cousins"],
+          "antwoord": "cousins",
+          "vertaling": "Hij heeft vier neven en nichten.",
+          "waarom": "*Four*: dat zijn er meer. Dan gebruik je *cousins*.",
+          "fout": {
+            "cousin": "*cousin*: dat is er één. Kijk nog eens naar *four*."
           }
         }
       ]
@@ -199,16 +279,52 @@
           "waarom": "Eerst wie of wat: *we*. Dan *need*. Dan de rest: *ten eggs*."
         },
         {
+          "vertaling": "De bomen zijn heel hoog.",
+          "woorden": ["tall", "the", "very", "trees", "are"],
+          "antwoord": "The trees are very tall.",
+          "waarom": "Eerst wie of wat: *the trees*. Dan *are*. Dan de rest: *very tall*."
+        },
+        {
           "vertaling": "Mijn broers zijn op school.",
           "woorden": ["school", "are", "brothers", "my", "at"],
           "antwoord": "My brothers are at school.",
           "waarom": "Eerst wie of wat: *my brothers*. Dan *are*. Dan de rest: *at school*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De bloemen zijn geel.",
+          "woorden": ["yellow", "flower", "flowers", "are", "the"],
+          "over": "flower",
+          "antwoord": "The flowers are yellow.",
+          "waarom": "Eerst wie of wat: *the flowers*. Dan *are*. Dan de rest: *yellow*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij heeft twee zussen.",
+          "woorden": ["has", "sisters", "sister", "two", "he"],
+          "over": "sister",
+          "antwoord": "He has two sisters.",
+          "waarom": "Eerst wie of wat: *he*. Dan *has*. Dan de rest: *two sisters*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De borden zijn in de keuken.",
+          "woorden": ["kitchen", "dishes", "the", "are", "dish", "the", "in"],
+          "over": "dish",
+          "antwoord": "The dishes are in the kitchen.",
+          "waarom": "Eerst wie of wat: *the dishes*. Dan *are*. Dan de rest: *in the kitchen*."
+        },
+        {
           "vertaling": "Zij heeft drie konijnen.",
           "woorden": ["has", "she", "rabbits", "three"],
           "antwoord": "She has three rabbits.",
           "waarom": "Eerst wie of wat: *she*. Dan *has*. Dan de rest: *three rabbits*."
+        },
+        {
+          "vertaling": "Mijn handen zijn koud.",
+          "woorden": ["cold", "hands", "are", "my"],
+          "antwoord": "My hands are cold.",
+          "waarom": "Eerst wie of wat: *my hands*. Dan *are*. Dan de rest: *cold*."
         },
         {
           "vertaling": "De verhalen zijn heel kort.",
@@ -229,6 +345,36 @@
           "waarom": "Eerst wie of wat: *the boxes*. Dan *are*. Dan de rest: *empty*."
         },
         {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "The class is noisy.",
+          "vertaling": "De klassen zijn luidruchtig.",
+          "woorden": ["classes", "noisy", "are", "the"],
+          "antwoord": "The classes are noisy.",
+          "waarom": "Bij meer dan één krijgt het woord *s*, *es* of *ies*. En *is* wordt *are*."
+        },
+        {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "My friend is here.",
+          "vertaling": "Mijn vrienden zijn hier.",
+          "woorden": ["here", "are", "friends", "my"],
+          "antwoord": "My friends are here.",
+          "waarom": "Bij meer dan één krijgt het woord *s*, *es* of *ies*. En *is* wordt *are*."
+        },
+        {
+          "opdracht": "Maak er meer dan één van.",
+          "van": "The bus is red.",
+          "vertaling": "De bussen zijn rood.",
+          "woorden": ["red", "the", "buses", "are"],
+          "antwoord": "The buses are red.",
+          "waarom": "Bij meer dan één krijgt het woord *s*, *es* of *ies*. En *is* wordt *are*."
+        },
+        {
+          "vertaling": "De bussen stoppen hier.",
+          "woorden": ["buses", "here", "the", "stop"],
+          "antwoord": "The buses stop here.",
+          "waarom": "Eerst wie of wat: *the buses*. Dan *stop*. Dan de rest: *here*."
+        },
+        {
           "vertaling": "Jij hebt lange benen.",
           "woorden": ["have", "legs", "you", "long"],
           "antwoord": "You have long legs.",
@@ -239,6 +385,12 @@
           "woorden": ["small", "classes", "are", "the"],
           "antwoord": "The classes are small.",
           "waarom": "Eerst wie of wat: *the classes*. Dan *are*. Dan de rest: *small*."
+        },
+        {
+          "vertaling": "Zij heeft twee jassen.",
+          "woorden": ["two", "has", "she", "jackets"],
+          "antwoord": "She has two jackets.",
+          "waarom": "Eerst wie of wat: *she*. Dan *has*. Dan de rest: *two jackets*."
         }
       ]
     },
@@ -286,6 +438,17 @@
           }
         },
         {
+          "woord": "bus",
+          "zin": "The ___ are late today.",
+          "antwoord": "buses",
+          "vertaling": "De bussen zijn vandaag te laat.",
+          "waarom": "*bus* eindigt op *s*. Dan komt er *es* achter.",
+          "fout": {
+            "bus": "Dat is er één. Er moet nog iets achter het woord.",
+            "buss": "Bijna goed. Kijk naar het einde van *bus*. Alleen een *s* is niet genoeg."
+          }
+        },
+        {
           "woord": "chair",
           "zin": "We have six ___.",
           "antwoord": "chairs",
@@ -297,6 +460,42 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "friend",
+          "zin": "I have five ___.",
+          "antwoord": "friends",
+          "vertaling": "Ik heb vijf vrienden.",
+          "waarom": "Bij *friend* komt er gewoon een *s* achter.",
+          "fout": {
+            "friend": "Dat is er één. Er moet nog iets achter het woord.",
+            "friendes": "Bijna goed. Hier is alleen een *s* genoeg."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "box",
+          "zin": "There are six ___ in the car.",
+          "antwoord": "boxes",
+          "vertaling": "Er staan zes dozen in de auto.",
+          "waarom": "*box* eindigt op *x*. Dan komt er *es* achter.",
+          "fout": {
+            "box": "Dat is er één. Er moet nog iets achter het woord.",
+            "boxs": "Bijna goed. Kijk naar het einde van *box*. Alleen een *s* is niet genoeg."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "job",
+          "zin": "My mother has two ___.",
+          "antwoord": "jobs",
+          "vertaling": "Mijn moeder heeft twee banen.",
+          "waarom": "Bij *job* komt er gewoon een *s* achter.",
+          "fout": {
+            "job": "Dat is er één. Er moet nog iets achter het woord.",
+            "jobes": "Bijna goed. Hier is alleen een *s* genoeg."
+          }
+        },
+        {
           "woord": "dress",
           "zin": "She has two red ___.",
           "antwoord": "dresses",
@@ -305,6 +504,17 @@
           "fout": {
             "dress": "Dat is er één. Er moet nog iets achter het woord.",
             "dresss": "Bijna goed. Kijk naar het einde van *dress*. Alleen een *s* is niet genoeg."
+          }
+        },
+        {
+          "woord": "story",
+          "zin": "He tells funny ___.",
+          "antwoord": "stories",
+          "vertaling": "Hij vertelt grappige verhalen.",
+          "waarom": "Voor de y van *story* staat een medeklinker. Dan wordt de y: *ies*.",
+          "fout": {
+            "story": "Dat is er één. Er moet nog iets achter het woord.",
+            "storys": "Bijna goed. Kijk naar het einde van *story*. Alleen een *s* is niet genoeg."
           }
         },
         {
@@ -343,6 +553,41 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "The baby is happy.",
+          "vertaling": "De baby's zijn blij.",
+          "antwoord": "The babies are happy.",
+          "waarom": "Bij meer dan één krijgt het woord *s*, *es* of *ies*. En *is* wordt *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "The car is old.",
+          "vertaling": "De auto's zijn oud.",
+          "antwoord": "The cars are old.",
+          "waarom": "Bij meer dan één krijgt het woord *s*, *es* of *ies*. En *is* wordt *are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er meer dan één van. Typ de hele zin.",
+          "van": "The city is busy.",
+          "vertaling": "De steden zijn druk.",
+          "antwoord": "The cities are busy.",
+          "waarom": "Bij meer dan één krijgt het woord *s*, *es* of *ies*. En *is* wordt *are*."
+        },
+        {
+          "woord": "glass",
+          "zin": "I need two clean ___.",
+          "antwoord": "glasses",
+          "vertaling": "Ik heb twee schone glazen nodig.",
+          "waarom": "*glass* eindigt op *s*. Dan komt er *es* achter.",
+          "fout": {
+            "glass": "Dat is er één. Er moet nog iets achter het woord.",
+            "glasss": "Bijna goed. Kijk naar het einde van *glass*. Alleen een *s* is niet genoeg."
+          }
+        },
+        {
           "woord": "dish",
           "zin": "The ___ are clean.",
           "antwoord": "dishes",
@@ -362,6 +607,18 @@
           "fout": {
             "country": "Dat is er één. Er moet nog iets achter het woord.",
             "countrys": "Bijna goed. Kijk naar het einde van *country*. Alleen een *s* is niet genoeg."
+          }
+        },
+        {
+          "woord": "day",
+          "zin": "We are in London for five ___.",
+          "antwoord": "days",
+          "vertaling": "Wij zijn vijf dagen in Londen.",
+          "waarom": "Voor de y van *day* staat een klinker. Dan komt er gewoon een *s* achter.",
+          "fout": {
+            "day": "Dat is er één. Er moet nog iets achter het woord.",
+            "dayes": "Bijna goed. Hier is alleen een *s* genoeg.",
+            "daies": "Bijna goed. Kijk naar de letter voor de y. Is dat een klinker?"
           }
         }
       ]

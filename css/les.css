@@ -114,7 +114,6 @@ p { margin-block: 0.5rem; }
 /* ---------- Een oefening ---------- */
 
 .oefenkop h1 { font-size: 1.6rem; }
-.oefenkop > p:last-child { margin-top: 0.35rem; }
 .oefenkop .waar { margin-block: 0; color: var(--zacht); font-size: 1.0625rem; line-height: 1.75rem; }
 .oefenkop .waar .niveau { margin-right: 0.35rem; }
 .oefenkop .label { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-block: 0.6rem 0.25rem; font-size: 1.0625rem; font-weight: 700; }
@@ -130,8 +129,13 @@ p { margin-block: 0.5rem; }
 /* Een gesprek: elke spreker op een nieuwe regel */
 .zin, .opgave, .feedback p { white-space: pre-line; }
 
-.opgave { margin: 1rem 0 0.75rem; }
+/* Wat moet je doen? Is dat anders dan bij de vraag hiervoor? Dan staat er een kaartje voor. */
+.opdracht { margin: 1rem 0 0; font-weight: 700; }
+.let-op { display: inline-block; margin-right: 0.35rem; padding: 0.05rem 0.7rem; border-radius: 1rem; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; }
+.opgave { margin: 0.6rem 0 0.75rem; }
 .opgave + .opgave { margin-top: 0; }
+/* De zin waar je iets mee moet doen */
+.van { margin: 0.75rem 0 1rem; padding: 0.35rem 1rem; border-left: 0.3rem solid var(--blauw); border-radius: 4px 14px 14px 4px; background: var(--mist); }
 .klein { margin: 0.6rem 0; color: var(--zacht); font-size: 1.0625rem; }
 
 /* Het verhaal groeit: de zinnen die al klaar zijn, blijven staan */
@@ -154,7 +158,7 @@ p { margin-block: 0.5rem; }
 
 .invoer {
   width: 7em;
-  min-height: 0;
+  min-height: 2.75rem;
   margin-inline: 0.15em;
   padding: 0.05em 0.4em;
   border: 2px solid var(--rand);
@@ -162,12 +166,24 @@ p { margin-block: 0.5rem; }
   text-align: center;
 }
 
-.invoer.lang { width: 11.5em; max-width: calc(100% - 1.2em); padding-inline: 0.2em; }
+/* js/les.js zet in --letters hoe lang het langste antwoord van de oefening is.
+   Past dat niet op een telefoon? Dan worden de letters in het vak iets kleiner. */
+.invoer.lang {
+  width: max(8em, var(--letters) * 0.52em + 1.5em);
+  max-width: calc(100% - 1.2em);
+  padding-inline: 0.2em;
+  font-size: clamp(1.0625rem, (100vw - 4.25rem) / (var(--letters) * 0.52), 1em);
+}
+/* Een vak voor een hele zin */
+.invoer.heel { display: block; width: 100%; margin: 1rem 0 0; padding: 0.35em 0.6em; border-radius: 14px; font-size: 1.5rem; line-height: 1.5; text-align: left; resize: none; }
 .invoer[aria-invalid] { border-color: var(--fout); background: var(--fout-licht); }
 
 .keuzes { display: grid; grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr)); gap: 0.75rem; max-width: 30rem; }
 .keuzes.breed { grid-template-columns: 1fr; gap: 0.6rem; max-width: none; }
 .keuzes.vier { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+/* De keuzes zijn hele zinnen. Ze staan altijd onder elkaar. */
+.keuzes.zinnen { grid-template-columns: 1fr; gap: 0.6rem; max-width: none; margin-top: 1rem; }
+.keuzes.zinnen .woord { justify-content: flex-start; padding-block: 0.6rem; line-height: 1.4; text-align: left; }
 
 .woord {
   display: inline-flex;
@@ -191,6 +207,14 @@ p { margin-block: 0.5rem; }
 
 .woorden { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
 .bank .is-weg { border: 2px dashed var(--lijn); background: transparent; color: transparent; cursor: default; }
+
+/* Zoek het foute woord: elk woord is een knop */
+.zoekzin { display: grid; gap: 0.6rem; margin-top: 1rem; }
+.zoekzin .woorden { gap: 0.6rem 0.45rem; }
+.zoekzin .woord { padding-inline: 0.7rem; }
+/* Verbeter het foute woord: dit woord staat voor het vak waarin je typt */
+.foutwoord { padding: 0.08em 0.4em; border-radius: 8px; background: var(--fout-licht); color: var(--fout); font-weight: 700; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.foutwoord::before { content: "\2717"; content: "\2717" / ""; margin-right: 0.35em; }
 
 .zinvak { display: grid; margin-top: 1rem; padding: 0.6rem; border: 2px dashed var(--rand); border-radius: 14px; background: var(--mist); }
 .zinvak > * { grid-area: 1 / 1; align-content: flex-start; }
@@ -267,6 +291,7 @@ button.woord:not([aria-disabled]):active { background: var(--goed-licht); }
   .oefenkop h1 { font-size: 2rem; }
   .vraag { margin-inline: 0; padding: 1.25rem 1.75rem 1.75rem; border: 1px solid var(--lijn); border-radius: var(--hoek); box-shadow: var(--schaduw); }
   .zin { font-size: 1.85rem; }
+  .invoer.heel { font-size: 1.7rem; }
   .keuzes.breed { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.75rem; }
   .lesvoet > div { padding-inline: 1.5rem; }
 }

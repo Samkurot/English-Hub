@@ -2,7 +2,7 @@
   "id": "adjectives",
   "niveau": "pre-a1",
   "titel": "Adjectives",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen hoe iets is, zoals *a red car*.",
   "uitleg": [
     {
@@ -98,12 +98,43 @@
         },
         {
           "zin": "He is a ___ player.",
-          "opties": ["really good", "good really"],
+          "opties": ["good really", "really good"],
           "antwoord": "really good",
           "vertaling": "Hij is een heel goede speler.",
           "waarom": "Eerst *really*. Dan hoe het is: *good*.",
           "fout": {
             "good really": "Kijk naar *really*: dat betekent heel. Zeg de zin eens in het Nederlands."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["They are good students.", "They are students good.", "They are goods students."],
+          "antwoord": "They are good students.",
+          "vertaling": "Het zijn goede leerlingen.",
+          "waarom": "Eerst hoe het is: *good*. Dan wie of wat het is: *students*. Er komt niets achter *good*.",
+          "fout": {
+            "They are students good.": "De volgorde is net als in het Nederlands. Wat komt eerst: hoe het is, of wat het is?",
+            "They are goods students.": "Achter *good* komt nooit een *s*. Ook niet als het er meer zijn."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I want a black small bag.", "I want a small black bag."],
+          "antwoord": "I want a small black bag.",
+          "vertaling": "Ik wil een kleine zwarte tas.",
+          "waarom": "Eerst hoe groot of hoe lang het is: *small*. Dan de kleur: *black*.",
+          "fout": {
+            "I want a black small bag.": "Wat komt eerst: hoe groot of lang het is, of de kleur?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She has a friendly dog.", "She has a dog friendly."],
+          "antwoord": "She has a friendly dog.",
+          "vertaling": "Zij heeft een vriendelijke hond.",
+          "waarom": "Eerst hoe het is: *friendly*. Dan wie of wat het is: *dog*. Er komt niets achter *friendly*.",
+          "fout": {
+            "She has a dog friendly.": "De volgorde is net als in het Nederlands. Wat komt eerst: hoe het is, of wat het is?"
           }
         },
         {
@@ -117,8 +148,18 @@
           }
         },
         {
+          "zin": "We live in a ___.",
+          "opties": ["street quiet", "quiet street"],
+          "antwoord": "quiet street",
+          "vertaling": "Wij wonen in een rustige straat.",
+          "waarom": "Eerst hoe het is: *quiet*. Dan wie of wat het is: *street*. Er komt niets achter *quiet*.",
+          "fout": {
+            "street quiet": "De volgorde is net als in het Nederlands. Wat komt eerst: hoe het is, of wat het is?"
+          }
+        },
+        {
           "zin": "They are ___.",
-          "opties": ["children happy", "happy children"],
+          "opties": ["happy children", "children happy"],
           "antwoord": "happy children",
           "vertaling": "Het zijn blije kinderen.",
           "waarom": "Eerst hoe het is: *happy*. Dan wie of wat het is: *children*. Er komt niets achter *happy*.",
@@ -128,7 +169,7 @@
         },
         {
           "zin": "Your hair is ___.",
-          "opties": ["long very", "very long"],
+          "opties": ["very long", "long very"],
           "antwoord": "very long",
           "vertaling": "Jouw haar is heel lang.",
           "waarom": "Eerst *very*. Dan hoe het is: *long*.",
@@ -138,13 +179,43 @@
         },
         {
           "zin": "This is a ___.",
-          "opties": ["difficult question", "question difficult"],
+          "opties": ["question difficult", "difficult question"],
           "antwoord": "difficult question",
           "vertaling": "Dit is een moeilijke vraag.",
           "waarom": "Eerst hoe het is: *difficult*. Dan wie of wat het is: *question*. Er komt niets achter *difficult*.",
           "fout": {
             "question difficult": "De volgorde is net als in het Nederlands. Wat komt eerst: hoe het is, of wat het is?"
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "It is a ___ day at the beach.",
+          "foutWoord": "beauty",
+          "antwoord": "beautiful",
+          "vertaling": "Het is een mooie dag op het strand.",
+          "waarom": "Hier zeg je hoe de dag is: *beautiful*. Het woord *beauty* betekent: schoonheid.",
+          "tip": "Zoek het woord dat zegt hoe iets is. Staat daar de goede vorm?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "That is a very ___ road.",
+          "foutWoord": "danger",
+          "antwoord": "dangerous",
+          "vertaling": "Dat is een heel gevaarlijke weg.",
+          "waarom": "Hier zeg je hoe de weg is: *dangerous*. Het woord *danger* betekent: gevaar.",
+          "tip": "Zoek het woord dat zegt hoe iets is. Staat daar de goede vorm?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The cat is very ___.",
+          "foutWoord": "hunger",
+          "antwoord": "hungry",
+          "vertaling": "De kat heeft heel veel honger.",
+          "waarom": "Hier zeg je hoe de kat is: *hungry*. Het woord *hunger* betekent: honger.",
+          "tip": "Zoek het woord dat zegt hoe iets is. Staat daar de goede vorm?"
         },
         {
           "zin": "She wears a ___ coat.",
@@ -174,6 +245,16 @@
           "waarom": "Eerst hoe het is: *cold*. Dan wie of wat het is: *drink*. Er komt niets achter *cold*.",
           "fout": {
             "drink cold": "De volgorde is net als in het Nederlands. Wat komt eerst: hoe het is, of wat het is?"
+          }
+        },
+        {
+          "zin": "The test is ___.",
+          "opties": ["really easy", "easy really"],
+          "antwoord": "really easy",
+          "vertaling": "De toets is echt makkelijk.",
+          "waarom": "Eerst *really*. Dan hoe het is: *easy*.",
+          "fout": {
+            "easy really": "Kijk naar *really*: dat betekent heel. Zeg de zin eens in het Nederlands."
           }
         }
       ]
@@ -210,16 +291,52 @@
           "waarom": "Eerst wie of wat: *I*. Dan *have*. Dan de rest: *a very nice teacher*."
         },
         {
+          "vertaling": "Hij heeft een grappige broer.",
+          "woorden": ["a", "brother", "he", "funny", "has"],
+          "antwoord": "He has a funny brother.",
+          "waarom": "Eerst wie of wat: *he*. Dan *has*. Dan de rest: *a funny brother*."
+        },
+        {
           "vertaling": "Zij hebben een groot wit huis.",
           "woorden": ["white", "big", "have", "a", "they", "house"],
           "antwoord": "They have a big white house.",
           "waarom": "Eerst wie of wat: *they*. Dan *have*. Dan de rest: *a big white house*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij is een oude man.",
+          "woorden": ["an", "is", "he", "man", "a", "old"],
+          "over": "a",
+          "antwoord": "He is an old man.",
+          "waarom": "Eerst wie of wat: *he*. Dan *is*. Dan de rest: *an old man*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Het is een klein wit huis.",
+          "woorden": ["an", "white", "a", "small", "house", "is", "it"],
+          "over": "an",
+          "antwoord": "It is a small white house.",
+          "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan de rest: *a small white house*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Wij hebben aardige buren.",
+          "woorden": ["a", "nice", "we", "have", "neighbours"],
+          "over": "a",
+          "antwoord": "We have nice neighbours.",
+          "waarom": "Eerst wie of wat: *we*. Dan *have*. Dan de rest: *nice neighbours*."
+        },
+        {
           "vertaling": "Wij zijn goede vrienden.",
           "woorden": ["good", "we", "friends", "are"],
           "antwoord": "We are good friends.",
           "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan de rest: *good friends*."
+        },
+        {
+          "vertaling": "Het is een lange rode bus.",
+          "woorden": ["is", "bus", "red", "a", "long", "it"],
+          "antwoord": "It is a long red bus.",
+          "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan de rest: *a long red bus*."
         },
         {
           "vertaling": "De nieuwe jongen zit in mijn klas.",
@@ -240,6 +357,36 @@
           "waarom": "Eerst wie of wat: *my old phone*. Dan *is*. Dan de rest: *in the box*."
         },
         {
+          "opdracht": "Zeg het anders. Begin met *it is* of *they are*.",
+          "van": "The car is red.",
+          "vertaling": "Het is een rode auto.",
+          "woorden": ["red", "is", "it", "car", "a"],
+          "antwoord": "It is a red car.",
+          "waarom": "Hoe iets is, komt voor het ding. Bij één ding hoort *it is a*. Bij meer dan één hoort *they are*."
+        },
+        {
+          "opdracht": "Zeg het anders. Begin met *it is* of *they are*.",
+          "van": "The books are old.",
+          "vertaling": "Het zijn oude boeken.",
+          "woorden": ["are", "books", "they", "old"],
+          "antwoord": "They are old books.",
+          "waarom": "Hoe iets is, komt voor het ding. Bij één ding hoort *it is a*. Bij meer dan één hoort *they are*."
+        },
+        {
+          "opdracht": "Zeg het anders. Begin met *it is* of *they are*.",
+          "van": "The film is funny.",
+          "vertaling": "Het is een grappige film.",
+          "woorden": ["a", "funny", "film", "it", "is"],
+          "antwoord": "It is a funny film.",
+          "waarom": "Hoe iets is, komt voor het ding. Bij één ding hoort *it is a*. Bij meer dan één hoort *they are*."
+        },
+        {
+          "vertaling": "Het lange meisje is mijn zus.",
+          "woorden": ["sister", "girl", "tall", "is", "my", "the"],
+          "antwoord": "The tall girl is my sister.",
+          "waarom": "Eerst wie of wat: *the tall girl*. Dan *is*. Dan de rest: *my sister*."
+        },
+        {
           "vertaling": "Het is een heel kleine stad.",
           "woorden": ["small", "it", "very", "is", "town", "a"],
           "antwoord": "It is a very small town.",
@@ -250,6 +397,12 @@
           "woorden": ["have", "eyes", "beautiful", "you"],
           "antwoord": "You have beautiful eyes.",
           "waarom": "Eerst wie of wat: *you*. Dan *have*. Dan de rest: *beautiful eyes*."
+        },
+        {
+          "vertaling": "Deze soep is echt lekker.",
+          "woorden": ["really", "good", "this", "soup", "is"],
+          "antwoord": "This soup is really good.",
+          "waarom": "Eerst wie of wat: *this soup*. Dan *is*. Dan de rest: *really good*."
         }
       ]
     },
@@ -300,6 +453,18 @@
           }
         },
         {
+          "woord": "car, fast",
+          "zin": "He drives a ___.",
+          "antwoord": "fast car",
+          "vertaling": "Hij rijdt in een snelle auto.",
+          "waarom": "Eerst hoe het is: *fast*. Dan wie of wat het is: *car*. Er komt niets achter *fast*.",
+          "fout": {
+            "car fast": "Bijna goed. De twee woorden staan verkeerd om.",
+            "fast": "Je hebt één woord. Typ de twee woorden.",
+            "car": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
           "woord": "hot, very",
           "zin": "The soup is ___.",
           "antwoord": "very hot",
@@ -312,6 +477,45 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "teacher new",
+          "zin": "I have a ___.",
+          "antwoord": "new teacher",
+          "vertaling": "Ik heb een nieuwe docent.",
+          "waarom": "Eerst hoe het is: *new*. Dan wie of wat het is: *teacher*. Er komt niets achter *new*.",
+          "fout": {
+            "teacher new": "Bijna goed. De twee woorden staan verkeerd om.",
+            "new": "Je hebt één woord. Typ de twee woorden.",
+            "teacher": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "friend best",
+          "zin": "He is my ___.",
+          "antwoord": "best friend",
+          "vertaling": "Hij is mijn beste vriend.",
+          "waarom": "Eerst hoe het is: *best*. Dan wie of wat het is: *friend*. Er komt niets achter *best*.",
+          "fout": {
+            "friend best": "Bijna goed. De twee woorden staan verkeerd om.",
+            "best": "Je hebt één woord. Typ de twee woorden.",
+            "friend": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "city big",
+          "zin": "We live in a ___.",
+          "antwoord": "big city",
+          "vertaling": "Wij wonen in een grote stad.",
+          "waarom": "Eerst hoe het is: *big*. Dan wie of wat het is: *city*. Er komt niets achter *big*.",
+          "fout": {
+            "city big": "Bijna goed. De twee woorden staan verkeerd om.",
+            "big": "Je hebt één woord. Typ de twee woorden.",
+            "city": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
           "woord": "house, old",
           "zin": "We live in an ___.",
           "antwoord": "old house",
@@ -321,6 +525,18 @@
             "house old": "Bijna goed. De twee woorden staan verkeerd om.",
             "old": "Je hebt één woord. Typ de twee woorden.",
             "house": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
+          "woord": "morning, cold",
+          "zin": "It is a ___.",
+          "antwoord": "cold morning",
+          "vertaling": "Het is een koude ochtend.",
+          "waarom": "Eerst hoe het is: *cold*. Dan wie of wat het is: *morning*. Er komt niets achter *cold*.",
+          "fout": {
+            "morning cold": "Bijna goed. De twee woorden staan verkeerd om.",
+            "cold": "Je hebt één woord. Typ de twee woorden.",
+            "morning": "Je hebt één woord. Typ de twee woorden."
           }
         },
         {
@@ -360,6 +576,42 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het anders. Begin met *it is* of *they are*. Typ de hele zin.",
+          "van": "The coat is long.",
+          "vertaling": "Het is een lange jas.",
+          "antwoord": "It is a long coat.",
+          "waarom": "Hoe iets is, komt voor het ding. Bij één ding hoort *it is a*. Bij meer dan één hoort *they are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het anders. Begin met *it is* of *they are*. Typ de hele zin.",
+          "van": "The shoes are new.",
+          "vertaling": "Het zijn nieuwe schoenen.",
+          "antwoord": "They are new shoes.",
+          "waarom": "Hoe iets is, komt voor het ding. Bij één ding hoort *it is a*. Bij meer dan één hoort *they are*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het anders. Begin met *it is* of *they are*. Typ de hele zin.",
+          "van": "The question is difficult.",
+          "vertaling": "Het is een moeilijke vraag.",
+          "antwoord": "It is a difficult question.",
+          "waarom": "Hoe iets is, komt voor het ding. Bij één ding hoort *it is a*. Bij meer dan één hoort *they are*."
+        },
+        {
+          "woord": "story, sad",
+          "zin": "She tells a ___.",
+          "antwoord": "sad story",
+          "vertaling": "Zij vertelt een verdrietig verhaal.",
+          "waarom": "Eerst hoe het is: *sad*. Dan wie of wat het is: *story*. Er komt niets achter *sad*.",
+          "fout": {
+            "story sad": "Bijna goed. De twee woorden staan verkeerd om.",
+            "sad": "Je hebt één woord. Typ de twee woorden.",
+            "story": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
           "woord": "boat, small",
           "zin": "They have a ___.",
           "antwoord": "small boat",
@@ -381,6 +633,18 @@
             "gloves warm": "Bijna goed. De twee woorden staan verkeerd om.",
             "warm": "Je hebt één woord. Typ de twee woorden.",
             "gloves": "Je hebt één woord. Typ de twee woorden."
+          }
+        },
+        {
+          "woord": "cold, really",
+          "zin": "The water is ___.",
+          "antwoord": "really cold",
+          "vertaling": "Het water is echt koud.",
+          "waarom": "Eerst *really*. Dan hoe het is: *cold*.",
+          "fout": {
+            "cold really": "Bijna goed. De twee woorden staan verkeerd om.",
+            "really": "Je hebt één woord. Typ de twee woorden.",
+            "cold": "Je hebt één woord. Typ de twee woorden."
           }
         }
       ]

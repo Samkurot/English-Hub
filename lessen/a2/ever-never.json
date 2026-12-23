@@ -2,7 +2,7 @@
   "id": "ever-never",
   "niveau": "a2",
   "titel": "Present perfect: ever, never",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vragen en vertellen wat iemand ooit of nog nooit gedaan heeft.",
   "uitleg": [
     {
@@ -57,7 +57,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees de Nederlandse zin. Welk woord mist er in het Engels?",
       "vertalingVooraf": true,
       "vragen": [
@@ -84,6 +84,17 @@
           }
         },
         {
+          "zin": "I have ___ played golf.",
+          "opties": ["ever", "never", "not"],
+          "antwoord": "never",
+          "vertaling": "Ik heb nog nooit gegolft.",
+          "waarom": "*never* betekent: nog nooit.",
+          "fout": {
+            "ever": "*ever* betekent: ooit. Past dat hier?",
+            "not": "*not* betekent: niet. Past dat hier?"
+          }
+        },
+        {
           "zin": "Has she ever ___ to London?",
           "opties": ["been", "gone", "go"],
           "antwoord": "been",
@@ -96,13 +107,46 @@
         },
         {
           "zin": "We have never ___ in a plane.",
-          "opties": ["fly", "flew", "flown"],
+          "opties": ["flown", "fly", "flew"],
           "antwoord": "flown",
           "vertaling": "Wij hebben nog nooit in een vliegtuig gevlogen.",
           "waarom": "Na *have* en *has* komt een andere vorm van *fly*: *flown*.",
           "fout": {
             "fly": "Na *have* en *has* verandert het werkwoord. *fly* is dan niet goed.",
             "flew": "*flew* gebruik je zonder *have* of *has*. Hier staat wel *have* of *has*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He has never wear a tie.", "He has never wore a tie.", "He has never worn a tie."],
+          "antwoord": "He has never worn a tie.",
+          "vertaling": "Hij heeft nog nooit een stropdas gedragen.",
+          "waarom": "Na *have* en *has* komt een andere vorm van *wear*: *worn*.",
+          "fout": {
+            "He has never wear a tie.": "Na *have* en *has* verandert het werkwoord. *wear* is dan niet goed.",
+            "He has never wore a tie.": "*wore* gebruik je zonder *have* of *has*. Hier staat wel *have* of *has*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Have you ever seen snow?", "Have you never seen snow?", "Have you not seen snow?"],
+          "antwoord": "Have you ever seen snow?",
+          "vertaling": "Heb jij ooit sneeuw gezien?",
+          "waarom": "*ever* betekent: ooit.",
+          "fout": {
+            "Have you never seen snow?": "*never* betekent: nog nooit. Past dat hier?",
+            "Have you not seen snow?": "*not* betekent: niet. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["She have never sung on TV.", "She has never sung on TV.", "She is never sung on TV."],
+          "antwoord": "She has never sung on TV.",
+          "vertaling": "Zij heeft nog nooit op tv gezongen.",
+          "waarom": "Bij *she* hoort *has*.",
+          "fout": {
+            "She have never sung on TV.": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "She is never sung on TV.": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*."
           }
         },
         {
@@ -114,6 +158,17 @@
           "fout": {
             "ever": "*ever* betekent: ooit. Past dat hier?",
             "twice": "*twice* betekent: twee keer. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Have they ever ___ a bus?",
+          "opties": ["driven", "drive", "drove"],
+          "antwoord": "driven",
+          "vertaling": "Hebben zij ooit een bus gereden?",
+          "waarom": "Na *have* en *has* komt een andere vorm van *drive*: *driven*.",
+          "fout": {
+            "drive": "Na *have* en *has* verandert het werkwoord. *drive* is dan niet goed.",
+            "drove": "*drove* gebruik je zonder *have* of *has*. Hier staat wel *have* of *has*."
           }
         },
         {
@@ -129,7 +184,7 @@
         },
         {
           "zin": "My grandma ___ never used a computer.",
-          "opties": ["has", "have", "is"],
+          "opties": ["have", "is", "has"],
           "antwoord": "has",
           "vertaling": "Mijn oma heeft nog nooit een computer gebruikt.",
           "waarom": "*My grandma* is net als *she*. Daar hoort *has* bij.",
@@ -140,13 +195,54 @@
         },
         {
           "zin": "___ they ever won a prize?",
-          "opties": ["has", "have", "did"],
+          "opties": ["has", "did", "have"],
           "antwoord": "have",
           "vertaling": "Hebben zij ooit een prijs gewonnen?",
           "waarom": "Bij *they* hoort *have*.",
           "fout": {
             "has": "*has* hoort bij *he*, *she* en *it*. Hier staat *they*.",
             "did": "Na *did* komt het hele werkwoord. Hier staat een andere vorm."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I have never ___ to Spain.",
+          "foutWoord": "gone",
+          "antwoord": "been",
+          "vertaling": "Ik ben nog nooit in Spanje geweest.",
+          "waarom": "*been to* betekent: ergens geweest en weer terug. *gone* betekent: ernaartoe, en nog niet terug.",
+          "tip": "Kijk naar *ever* of *never*, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Have you ever ___ an elephant?",
+          "foutWoord": "rode",
+          "antwoord": "ridden",
+          "vertaling": "Heb jij ooit op een olifant gereden?",
+          "waarom": "Na *have* en *has* komt een andere vorm van *ride*: *ridden*.",
+          "tip": "Kijk naar *ever* of *never*, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We have ___ met your parents.",
+          "foutWoord": "ever",
+          "antwoord": "never",
+          "vertaling": "Wij hebben jouw ouders nog nooit ontmoet.",
+          "waarom": "*never* betekent: nog nooit.",
+          "tip": "Kijk naar *ever* of *never*, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "zin": "Has your cat ___ run away?",
+          "opties": ["ever", "never", "not"],
+          "antwoord": "ever",
+          "vertaling": "Is jouw kat ooit weggelopen?",
+          "waarom": "*ever* betekent: ooit.",
+          "fout": {
+            "never": "*never* betekent: nog nooit. Past dat hier?",
+            "not": "*not* betekent: niet. Past dat hier?"
           }
         },
         {
@@ -169,6 +265,17 @@
           "fout": {
             "never": "*never* betekent: nog nooit. Past dat hier?",
             "not": "*not* betekent: niet. Past dat hier?"
+          }
+        },
+        {
+          "zin": "We ___ never been late.",
+          "opties": ["has", "have", "are"],
+          "antwoord": "have",
+          "vertaling": "Wij zijn nog nooit te laat geweest.",
+          "waarom": "Bij *we* hoort *have*.",
+          "fout": {
+            "has": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "are": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*."
           }
         }
       ]
@@ -193,6 +300,12 @@
           "waarom": "Eerst *have you*. Dan *ever*, en dan pas het werkwoord: *eaten*."
         },
         {
+          "vertaling": "Ben jij ooit je telefoon kwijtgeraakt?",
+          "woorden": ["you", "ever", "your", "lost", "phone", "have"],
+          "antwoord": "Have you ever lost your phone?",
+          "waarom": "Eerst *have you*. Dan *ever*, en dan pas het werkwoord: *lost*."
+        },
+        {
           "vertaling": "Ik heb de zee nog nooit gezien.",
           "woorden": ["seen", "never", "have", "the", "sea", "I"],
           "antwoord": "I have never seen the sea.",
@@ -205,10 +318,46 @@
           "waarom": "Eerst wie: *she*. Dan *has never*, en dan pas het werkwoord: *been*."
         },
         {
+          "vertaling": "Hij heeft nog nooit in een helikopter gevlogen.",
+          "woorden": ["never", "helicopter", "flown", "he", "in", "has", "a"],
+          "antwoord": "He has never flown in a helicopter.",
+          "waarom": "Eerst wie: *he*. Dan *has never*, en dan pas het werkwoord: *flown*."
+        },
+        {
+          "opdracht": "Maak een vraag met *ever*, of een zin met *never*. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Ik heb nog nooit autogereden.",
+          "woorden": ["have", "I", "never", "a", "car", "ever", "driven"],
+          "over": "ever",
+          "antwoord": "I have never driven a car.",
+          "waarom": "Eerst wie: *I*. Dan *have never*, en dan pas het werkwoord: *driven*."
+        },
+        {
+          "opdracht": "Maak een vraag met *ever*, of een zin met *never*. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Zijn zij ooit in Rome geweest?",
+          "woorden": ["they", "Rome", "gone", "ever", "to", "been", "have"],
+          "over": "gone",
+          "antwoord": "Have they ever been to Rome?",
+          "waarom": "Eerst *have they*. Dan *ever*, en dan pas het werkwoord: *been*."
+        },
+        {
+          "opdracht": "Maak een vraag met *ever*, of een zin met *never*. Kijk naar de Nederlandse zin. Eén woord blijft over.",
+          "vertaling": "Zij heeft nog nooit een belofte gebroken.",
+          "woorden": ["has", "broken", "not", "promise", "a", "she", "never"],
+          "over": "not",
+          "antwoord": "She has never broken a promise.",
+          "waarom": "Eerst wie: *she*. Dan *has never*, en dan pas het werkwoord: *broken*."
+        },
+        {
           "vertaling": "Heeft jouw vader ooit het avondeten gekookt?",
           "woorden": ["dinner", "dad", "cooked", "ever", "has", "your"],
           "antwoord": "Has your dad ever cooked dinner?",
           "waarom": "Eerst *has your dad*. Dan *ever*, en dan pas het werkwoord: *cooked*."
+        },
+        {
+          "vertaling": "Heeft zij ooit een spel gewonnen?",
+          "woorden": ["she", "game", "won", "a", "ever", "has"],
+          "antwoord": "Has she ever won a game?",
+          "waarom": "Eerst *has she*. Dan *ever*, en dan pas het werkwoord: *won*."
         },
         {
           "vertaling": "Wij zijn twee keer in Parijs geweest.",
@@ -218,10 +367,40 @@
           "waarom": "Eerst wie: *we*. Dan *have been*. Hoe vaak staat achteraan: *twice*."
         },
         {
+          "vertaling": "Zij hebben nog nooit een bekende zanger ontmoet.",
+          "woorden": ["singer", "they", "have", "a", "famous", "never", "met"],
+          "antwoord": "They have never met a famous singer.",
+          "waarom": "Eerst wie: *they*. Dan *have never*, en dan pas het werkwoord: *met*."
+        },
+        {
           "vertaling": "Hebben zij ooit een berg beklommen?",
           "woorden": ["climbed", "a", "have", "ever", "mountain", "they"],
           "antwoord": "Have they ever climbed a mountain?",
           "waarom": "Eerst *have they*. Dan *ever*, en dan pas het werkwoord: *climbed*."
+        },
+        {
+          "opdracht": "Vraag of het ooit gebeurd is. Gebruik *ever*.",
+          "van": "She has swum in a lake.",
+          "vertaling": "Heeft zij ooit in een meer gezwommen?",
+          "woorden": ["ever", "she", "lake", "a", "swum", "has", "in"],
+          "antwoord": "Has she ever swum in a lake?",
+          "waarom": "In een vraag staat *ever* voor het voltooid deelwoord."
+        },
+        {
+          "opdracht": "Vraag of het ooit gebeurd is. Gebruik *ever*.",
+          "van": "They have caught a fish.",
+          "vertaling": "Hebben zij ooit een vis gevangen?",
+          "woorden": ["caught", "they", "have", "a", "fish", "ever"],
+          "antwoord": "Have they ever caught a fish?",
+          "waarom": "In een vraag staat *ever* voor het voltooid deelwoord."
+        },
+        {
+          "opdracht": "Zeg dat het nog nooit gebeurd is. Gebruik *never*.",
+          "van": "I have eaten oysters.",
+          "vertaling": "Ik heb nog nooit oesters gegeten.",
+          "woorden": ["eaten", "oysters", "I", "have", "never"],
+          "antwoord": "I have never eaten oysters.",
+          "waarom": "*never* staat tussen *have* of *has* en het voltooid deelwoord."
         },
         {
           "vertaling": "Hij heeft nog nooit gelogen.",
@@ -230,11 +409,24 @@
           "waarom": "Eerst wie: *he*. Dan *has never*, en dan pas het werkwoord: *told*."
         },
         {
+          "vertaling": "Ik heb dat boek twee keer gelezen.",
+          "woorden": ["that", "I", "read", "book", "twice", "have"],
+          "antwoord": "I have read that book twice.",
+          "ookGoed": ["I have twice read that book."],
+          "waarom": "Eerst wie: *I*. Dan *have read*. Hoe vaak staat achteraan: *twice*."
+        },
+        {
           "vertaling": "Ik heb één keer mijn arm gebroken.",
           "woorden": ["have", "I", "broken", "my", "arm", "once"],
           "antwoord": "I have broken my arm once.",
           "ookGoed": ["I have once broken my arm."],
           "waarom": "Eerst wie: *I*. Dan *have broken*. Hoe vaak staat achteraan: *once*."
+        },
+        {
+          "vertaling": "Heeft jouw broer ooit een pak gedragen?",
+          "woorden": ["brother", "your", "a", "ever", "worn", "suit", "has"],
+          "antwoord": "Has your brother ever worn a suit?",
+          "waarom": "Eerst *has your brother*. Dan *ever*, en dan pas het werkwoord: *worn*."
         }
       ]
     },
@@ -290,6 +482,19 @@
           }
         },
         {
+          "woord": "lose",
+          "zin": "We have never ___ a game.",
+          "antwoord": "lost",
+          "vertaling": "Wij hebben nog nooit een spel verloren.",
+          "waarom": "De vorm van *lose* is *lost*.",
+          "fout": {
+            "lose": "Na *have* en *has* verandert het werkwoord.",
+            "losed": "*lose* krijgt geen *ed*.",
+            "losing": "Na *have* en *has* komt geen *ing*.",
+            "loses": "Na *have* en *has* komt geen vorm met een s."
+          }
+        },
+        {
           "woord": "fly",
           "zin": "I have never ___ to America.",
           "antwoord": "flown",
@@ -304,6 +509,52 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "meet",
+          "zin": "Have they ever ___ the queen?",
+          "antwoord": "met",
+          "vertaling": "Hebben zij ooit de koningin ontmoet?",
+          "waarom": "De vorm van *meet* is *met*.",
+          "fout": {
+            "meet": "Na *have* en *has* verandert het werkwoord.",
+            "meeted": "*meet* krijgt geen *ed*.",
+            "meeting": "Na *have* en *has* komt geen *ing*.",
+            "meets": "Na *have* en *has* komt geen vorm met een s."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "drove",
+          "zin": "He has never ___ at night.",
+          "antwoord": "driven",
+          "vertaling": "Hij heeft nog nooit 's nachts gereden.",
+          "waarom": "De vorm van *drive* is *driven*.",
+          "fout": {
+            "drive": "Na *have* en *has* verandert het werkwoord.",
+            "drove": "Bijna goed. *drove* gebruik je zonder *have* of *has*.",
+            "drived": "*drive* krijgt geen *ed*.",
+            "driving": "Na *have* en *has* komt geen *ing*.",
+            "drives": "Na *have* en *has* komt geen vorm met een s."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "was",
+          "zin": "I have never ___ to a wedding.",
+          "antwoord": "been",
+          "vertaling": "Ik ben nog nooit op een bruiloft geweest.",
+          "waarom": "De vorm van *be* is *been*.",
+          "fout": {
+            "be": "Na *have* en *has* verandert het werkwoord.",
+            "was": "Bijna goed. *was* gebruik je zonder *have* of *has*.",
+            "bed": "*be* krijgt geen *ed*.",
+            "being": "Na *have* en *has* komt geen *ing*.",
+            "bes": "Na *have* en *has* komt geen vorm met een s.",
+            "gone": "*gone* betekent: ernaartoe, en nog niet terug.",
+            "were": "*were* gebruik je zonder *have* of *has*."
+          }
+        },
+        {
           "woord": "sing",
           "zin": "Has he ever ___ on a stage?",
           "antwoord": "sung",
@@ -315,6 +566,19 @@
             "singed": "*sing* krijgt geen *ed*.",
             "singing": "Na *have* en *has* komt geen *ing*.",
             "sings": "Na *have* en *has* komt geen vorm met een s."
+          }
+        },
+        {
+          "woord": "leave",
+          "zin": "Has she ever ___ the country?",
+          "antwoord": "left",
+          "vertaling": "Is zij ooit het land uit geweest?",
+          "waarom": "De vorm van *leave* is *left*.",
+          "fout": {
+            "leave": "Na *have* en *has* verandert het werkwoord.",
+            "leaved": "*leave* krijgt geen *ed*.",
+            "leaving": "Na *have* en *has* komt geen *ing*.",
+            "leaves": "Na *have* en *has* komt geen vorm met een s."
           }
         },
         {
@@ -360,6 +624,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Vraag of het ooit gebeurd is. Gebruik *ever*. Typ de hele zin.",
+          "van": "You have slept in a tent.",
+          "vertaling": "Heb jij ooit in een tent geslapen?",
+          "antwoord": "Have you ever slept in a tent?",
+          "waarom": "In een vraag staat *ever* voor het voltooid deelwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vraag of het ooit gebeurd is. Gebruik *ever*. Typ de hele zin.",
+          "van": "She has written a song.",
+          "vertaling": "Heeft zij ooit een lied geschreven?",
+          "antwoord": "Has she ever written a song?",
+          "waarom": "In een vraag staat *ever* voor het voltooid deelwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het nog nooit gebeurd is. Gebruik *never*. Typ de hele zin.",
+          "van": "We have been to Greece.",
+          "vertaling": "Wij zijn nog nooit in Griekenland geweest.",
+          "antwoord": "We have never been to Greece.",
+          "waarom": "*never* staat tussen *have* of *has* en het voltooid deelwoord."
+        },
+        {
+          "woord": "wear",
+          "zin": "I have never ___ these shoes.",
+          "antwoord": "worn",
+          "vertaling": "Ik heb deze schoenen nog nooit gedragen.",
+          "waarom": "De vorm van *wear* is *worn*.",
+          "fout": {
+            "wear": "Na *have* en *has* verandert het werkwoord.",
+            "wore": "Bijna goed. *wore* gebruik je zonder *have* of *has*.",
+            "weared": "*wear* krijgt geen *ed*.",
+            "wearing": "Na *have* en *has* komt geen *ing*.",
+            "wears": "Na *have* en *has* komt geen vorm met een s."
+          }
+        },
+        {
           "woord": "wear",
           "zin": "Adam has never ___ a suit.",
           "antwoord": "worn",
@@ -386,6 +688,20 @@
             "falling": "Na *have* en *has* komt geen *ing*.",
             "falls": "Na *have* en *has* komt geen vorm met een s."
           }
+        },
+        {
+          "woord": "eat",
+          "zin": "Have you ever ___ insects?",
+          "antwoord": "eaten",
+          "vertaling": "Heb jij ooit insecten gegeten?",
+          "waarom": "De vorm van *eat* is *eaten*.",
+          "fout": {
+            "eat": "Na *have* en *has* verandert het werkwoord.",
+            "ate": "Bijna goed. *ate* gebruik je zonder *have* of *has*.",
+            "eated": "*eat* krijgt geen *ed*.",
+            "eating": "Na *have* en *has* komt geen *ing*.",
+            "eats": "Na *have* en *has* komt geen vorm met een s."
+          }
         }
       ]
     },
@@ -393,14 +709,14 @@
       "type": "typen",
       "moeilijk": 3,
       "titel": "Maak het gesprek af",
-      "opdracht": "Tim praat met Zoe. Typ alle woorden die erbij staan in de goede vorm, met *have* of *has*.",
-      "verhaal": "Zoe travels the world",
+      "opdracht": "Typ alle woorden die erbij staan in de goede vorm, met *have* of *has*.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Je hebt twee dingen nodig: *have* of *has*, en de goede vorm van het werkwoord. Kijk in de uitleg."
       },
       "vragen": [
         {
+          "tekst": "Zoe travels the world",
           "woord": "you + ever + be",
           "zin": "Tim: ___ to Africa?",
           "antwoord": "have you ever been",
@@ -569,6 +885,255 @@
             "has left never": "Bijna goed. *never* staat voor het werkwoord.",
             "never has left": "Bijna goed. *never* staat achter *has*.",
             "hasn't never left": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "tekst": "Questions for Grandpa",
+          "woord": "you + ever + fly",
+          "zin": "Ella: Grandpa, ___ in a plane?",
+          "antwoord": "have you ever flown",
+          "vertaling": "Ella: Opa, heb jij ooit in een vliegtuig gevlogen?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Dan *ever*. De vorm van *fly* is *flown*.",
+          "fout": {
+            "has you ever flown": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you ever fly": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you ever flew": "Bijna goed. *flew* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have you ever flied": "Bijna goed. *fly* krijgt geen *ed*.",
+            "have you ever flying": "Na *have* en *has* komt geen *ing*.",
+            "am you ever flown": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you ever flown": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you ever flown": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have ever flown": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you ever fly": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*.",
+            "have you flown": "Bijna goed. *ever* mist nog."
+          }
+        },
+        {
+          "woord": "never + drive",
+          "zin": "Grandpa: Yes, once. But I ___ a car.",
+          "antwoord": "have never driven",
+          "vertaling": "Opa: Ja, één keer. Maar ik heb nog nooit autogereden.",
+          "waarom": "Bij *I* hoort *have*. Dan *never*. De vorm van *drive* is *driven*.",
+          "fout": {
+            "has never driven": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have never drive": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have never drove": "Bijna goed. *drove* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have never drived": "Bijna goed. *drive* krijgt geen *ed*.",
+            "have never driving": "Na *have* en *has* komt geen *ing*.",
+            "am never driven": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never driven": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never driven": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never driven": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "never drove": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "have driven": "Bijna goed. *never* mist nog.",
+            "have driven never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never have driven": "Bijna goed. *never* staat achter *have*.",
+            "haven't never driven": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "woord": "you + ever + win",
+          "zin": "Ella: ___ a prize?",
+          "antwoord": "have you ever won",
+          "vertaling": "Ella: Heb je ooit een prijs gewonnen?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Dan *ever*. De vorm van *win* is *won*.",
+          "fout": {
+            "has you ever won": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you ever win": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you ever winned": "Bijna goed. *win* krijgt geen *ed*.",
+            "have you ever winning": "Na *have* en *has* komt geen *ing*.",
+            "am you ever won": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you ever won": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you ever won": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have ever won": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you ever win": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*.",
+            "have you won": "Bijna goed. *ever* mist nog."
+          }
+        },
+        {
+          "woord": "never + eat",
+          "zin": "Grandpa: Yes, for my tomatoes! But your grandma ___ them.",
+          "antwoord": "has never eaten",
+          "vertaling": "Opa: Ja, voor mijn tomaten! Maar je oma heeft ze nog nooit gegeten.",
+          "waarom": "*Your grandma* is net als *she*. Daar hoort *has* bij. Dan *never*. De vorm van *eat* is *eaten*.",
+          "fout": {
+            "have never eaten": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *your grandma*.",
+            "has never eat": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has never ate": "Bijna goed. *ate* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has never eated": "Bijna goed. *eat* krijgt geen *ed*.",
+            "has never eating": "Na *have* en *has* komt geen *ing*.",
+            "am never eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never eaten": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never eaten": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "never ate": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "has eaten": "Bijna goed. *never* mist nog.",
+            "has eaten never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never has eaten": "Bijna goed. *never* staat achter *has*.",
+            "hasn't never eaten": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "woord": "she + ever + tell",
+          "zin": "Ella: Really? ___ you why?",
+          "antwoord": "has she ever told",
+          "vertaling": "Ella: Echt? Heeft zij jou ooit verteld waarom?",
+          "waarom": "Bij een vraag staat *has* vooraan, en dan wie: *she*. Dan *ever*. De vorm van *tell* is *told*.",
+          "fout": {
+            "have she ever told": "Kijk goed wie het is: *she*. Is het dan *have* of *has*?",
+            "has she ever tell": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has she ever telled": "Bijna goed. *tell* krijgt geen *ed*.",
+            "has she ever telling": "Na *have* en *has* komt geen *ing*.",
+            "am she ever told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is she ever told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are she ever told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "she has ever told": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did she ever tell": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*.",
+            "has she told": "Bijna goed. *ever* mist nog."
+          }
+        },
+        {
+          "woord": "never + like",
+          "zin": "Grandpa: Of course. She ___ the colour red!",
+          "antwoord": "has never liked",
+          "vertaling": "Opa: Natuurlijk. Zij heeft de kleur rood nog nooit mooi gevonden!",
+          "waarom": "Bij *she* hoort *has*. Dan *never*. Achter *like* komt alleen nog een *d*: *liked*.",
+          "fout": {
+            "have never liked": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "has never like": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has never liking": "Na *have* en *has* komt geen *ing*.",
+            "am never liked": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never liked": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never liked": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never liked": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "has liked": "Bijna goed. *never* mist nog.",
+            "has liked never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never has liked": "Bijna goed. *never* staat achter *has*.",
+            "hasn't never liked": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "tekst": "A new player",
+          "woord": "you + ever + play",
+          "zin": "Coach: Hi, Amir! ___ in a team?",
+          "antwoord": "have you ever played",
+          "vertaling": "Trainer: Hoi Amir! Heb je ooit in een team gespeeld?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Dan *ever*. Achter *play* komt *ed*: *played*.",
+          "fout": {
+            "has you ever played": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you ever play": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you ever playing": "Na *have* en *has* komt geen *ing*.",
+            "am you ever played": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you ever played": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you ever played": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have ever played": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you ever play": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*.",
+            "have you played": "Bijna goed. *ever* mist nog."
+          }
+        },
+        {
+          "woord": "never + be",
+          "zin": "Amir: No, I ___ in a team.",
+          "antwoord": "have never been",
+          "vertaling": "Amir: Nee, ik heb nog nooit in een team gezeten.",
+          "waarom": "Bij *I* hoort *have*. Dan *never*. De vorm van *be* is *been*.",
+          "fout": {
+            "has never been": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have never be": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have never was": "Bijna goed. *was* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "have never bed": "Bijna goed. *be* krijgt geen *ed*.",
+            "have never being": "Na *have* en *has* komt geen *ing*.",
+            "am never been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never been": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never been": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "never was": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "never were": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "have been": "Bijna goed. *never* mist nog.",
+            "have been never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never have been": "Bijna goed. *never* staat achter *have*.",
+            "haven't never been": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "woord": "you + ever + catch",
+          "zin": "Coach: ___ a ball with one hand?",
+          "antwoord": "have you ever caught",
+          "vertaling": "Trainer: Heb je ooit met één hand een bal gevangen?",
+          "waarom": "Bij een vraag staat *have* vooraan, en dan wie: *you*. Dan *ever*. De vorm van *catch* is *caught*.",
+          "fout": {
+            "has you ever caught": "Kijk goed wie het is: *you*. Is het dan *have* of *has*?",
+            "have you ever catch": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have you ever catched": "Bijna goed. *catch* krijgt geen *ed*.",
+            "have you ever catching": "Na *have* en *has* komt geen *ing*.",
+            "am you ever caught": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is you ever caught": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are you ever caught": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "you have ever caught": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did you ever catch": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*.",
+            "have you caught": "Bijna goed. *ever* mist nog."
+          }
+        },
+        {
+          "woord": "never + drop",
+          "zin": "Amir: Yes, and I ___ one.",
+          "antwoord": "have never dropped",
+          "vertaling": "Amir: Ja, en ik heb er nog nooit een laten vallen.",
+          "waarom": "Bij *I* hoort *have*. Dan *never*. Bij *drop* schrijf je de laatste letter twee keer: *dropped*.",
+          "fout": {
+            "has never dropped": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "have never drop": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "have never dropping": "Na *have* en *has* komt geen *ing*.",
+            "am never dropped": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never dropped": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never dropped": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never dropped": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "have dropped": "Bijna goed. *never* mist nog.",
+            "have dropped never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never have dropped": "Bijna goed. *never* staat achter *have*.",
+            "haven't never dropped": "*never* is al met niet. Je hebt geen *not* meer nodig."
+          }
+        },
+        {
+          "woord": "anyone + ever + tell",
+          "zin": "Coach: Wow! ___ you that you are good?",
+          "antwoord": "has anyone ever told",
+          "vertaling": "Trainer: Wauw! Heeft iemand jou ooit verteld dat je goed bent?",
+          "waarom": "Bij een vraag staat *has* vooraan, en dan wie: *anyone*. Dan *ever*. De vorm van *tell* is *told*.",
+          "fout": {
+            "have anyone ever told": "Kijk goed wie het is: *anyone*. Is het dan *have* of *has*?",
+            "has anyone ever tell": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has anyone ever telled": "Bijna goed. *tell* krijgt geen *ed*.",
+            "has anyone ever telling": "Na *have* en *has* komt geen *ing*.",
+            "am anyone ever told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is anyone ever told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are anyone ever told": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "anyone has ever told": "Bijna goed. Bij een vraag staan de eerste twee woorden andersom.",
+            "did anyone ever tell": "Dit is een vraag met *did*. Hier gebruik je *have* of *has*.",
+            "has anyone told": "Bijna goed. *ever* mist nog."
+          }
+        },
+        {
+          "woord": "never + see",
+          "zin": "Amir: My mum. But she ___ a match!",
+          "antwoord": "has never seen",
+          "vertaling": "Amir: Mijn moeder. Maar zij heeft nog nooit een wedstrijd gezien!",
+          "waarom": "Bij *she* hoort *has*. Dan *never*. De vorm van *see* is *seen*.",
+          "fout": {
+            "have never seen": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *she*.",
+            "has never see": "Bijna goed. Na *have* en *has* verandert het werkwoord.",
+            "has never saw": "Bijna goed. *saw* gebruik je zonder *have*. Na *have* en *has* komt een andere vorm.",
+            "has never seed": "Bijna goed. *see* krijgt geen *ed*.",
+            "has never seeing": "Na *have* en *has* komt geen *ing*.",
+            "am never seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "is never seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "are never seen": "In het Nederlands zeg je soms: is of zijn. In het Engels gebruik je hier *have* of *has*.",
+            "never seen": "Bijna goed. Er hoort nog *have* of *has* bij.",
+            "never saw": "Die vorm gebruik je als je zegt wanneer het was. Hier gaat het over je hele leven, tot nu.",
+            "has seen": "Bijna goed. *never* mist nog.",
+            "has seen never": "Bijna goed. *never* staat voor het werkwoord.",
+            "never has seen": "Bijna goed. *never* staat achter *has*.",
+            "hasn't never seen": "*never* is al met niet. Je hebt geen *not* meer nodig."
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "me-too",
   "niveau": "a2",
   "titel": "So and neither",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen: ik ook, en: ik ook niet.",
   "uitleg": [
     {
@@ -60,7 +60,7 @@
       "vragen": [
         {
           "zin": "Tom: I love chips!\nLisa: ___!",
-          "opties": ["me too", "me neither", "I am too"],
+          "opties": ["me neither", "I am too", "me too"],
           "antwoord": "me too",
           "vertaling": "Tom: Ik ben dol op friet!\nLisa: Ik ook!",
           "waarom": "Ik ook: dat is *me too*.",
@@ -71,7 +71,7 @@
         },
         {
           "zin": "Omar: I don't like maths.\nEva: ___.",
-          "opties": ["me too", "me neither", "so do I"],
+          "opties": ["me neither", "me too", "so do I"],
           "antwoord": "me neither",
           "vertaling": "Omar: Ik vind wiskunde niet leuk.\nEva: Ik ook niet.",
           "waarom": "Omar zegt *don't*. Ik ook niet: dat is *me neither*.",
@@ -82,7 +82,7 @@
         },
         {
           "zin": "Adam: I am hungry.\nMila: So ___ I.",
-          "opties": ["do", "am", "have"],
+          "opties": ["am", "do", "have"],
           "antwoord": "am",
           "vertaling": "Adam: Ik heb honger.\nMila: Ik ook.",
           "waarom": "Adam zegt *I am*. Dan zeg jij ook *am*.",
@@ -92,8 +92,19 @@
           }
         },
         {
+          "zin": "Lisa: I was late this morning.\nAli: So ___ I.",
+          "opties": ["was", "did", "am"],
+          "antwoord": "was",
+          "vertaling": "Lisa: Ik was vanochtend te laat.\nAli: Ik ook.",
+          "waarom": "Lisa zegt *I was*. Dan zeg jij ook *was*.",
+          "fout": {
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Lisa zegt *I was*.",
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Lisa zegt *I was*."
+          }
+        },
+        {
           "zin": "Noor: I live near the school.\nTim: So ___ I.",
-          "opties": ["do", "am", "live"],
+          "opties": ["am", "do", "live"],
           "antwoord": "do",
           "vertaling": "Noor: Ik woon vlak bij de school.\nTim: Ik ook.",
           "waarom": "Noor zegt *I live*. Dat is een gewoon werkwoord. Dan gebruik je *do*.",
@@ -103,8 +114,44 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Nina: I can't find my coat.",
+          "opties": ["Daan: Neither can't I.", "Daan: Neither can I.", "Daan: Neither do I."],
+          "antwoord": "Daan: Neither can I.",
+          "vertaling": "Nina: Ik kan mijn jas niet vinden.\nDaan: Ik ook niet.",
+          "waarom": "Nina zegt *I can't*. In *neither* zit al: niet. Dan zeg je alleen *can*.",
+          "fout": {
+            "Daan: Neither can't I.": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "Daan: Neither do I.": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Nina zegt *I can't*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Max: I have lost my ticket.",
+          "opties": ["Zoe: So do I.", "Zoe: So am I.", "Zoe: So have I."],
+          "antwoord": "Zoe: So have I.",
+          "vertaling": "Max: Ik ben mijn kaartje kwijt.\nZoe: Ik ook.",
+          "waarom": "Max zegt *I have*. Dan zeg jij ook *have*.",
+          "fout": {
+            "Zoe: So do I.": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Max zegt *I have*.",
+            "Zoe: So am I.": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Max zegt *I have*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Adam: I like this lesson.",
+          "opties": ["Noor: So do I.", "Noor: So am I.", "Noor: So like I."],
+          "antwoord": "Noor: So do I.",
+          "vertaling": "Adam: Ik vind deze les leuk.\nNoor: Ik ook.",
+          "waarom": "Adam zegt *I like*. Dat is een gewoon werkwoord. Dan gebruik je *do*.",
+          "fout": {
+            "Noor: So am I.": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Adam zegt *I like*.",
+            "Noor: So like I.": "Je zegt *like* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg."
+          }
+        },
+        {
           "zin": "Leo: I can speak French.\nZoe: So ___ I.",
-          "opties": ["can", "do", "speak"],
+          "opties": ["do", "speak", "can"],
           "antwoord": "can",
           "vertaling": "Leo: Ik kan Frans spreken.\nZoe: Ik ook.",
           "waarom": "Leo zegt *I can*. Dan zeg jij ook *can*.",
@@ -114,8 +161,19 @@
           }
         },
         {
+          "zin": "Jack: I don't want to go home.\nMila: Neither ___ I.",
+          "opties": ["don't", "am", "do"],
+          "antwoord": "do",
+          "vertaling": "Jack: Ik wil niet naar huis.\nMila: Ik ook niet.",
+          "waarom": "Jack zegt *I don't*. In *neither* zit al: niet. Dan zeg je alleen *do*.",
+          "fout": {
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Jack zegt *I don't*."
+          }
+        },
+        {
           "zin": "Sara: I went to bed late.\nBen: So ___ I.",
-          "opties": ["do", "went", "did"],
+          "opties": ["do", "did", "went"],
           "antwoord": "did",
           "vertaling": "Sara: Ik ging laat naar bed.\nBen: Ik ook.",
           "waarom": "Sara zegt *I went*. Dat is een gewoon werkwoord in de *past simple*. Dan gebruik je *did*.",
@@ -126,7 +184,7 @@
         },
         {
           "zin": "Max: I can't dance.\nNina: Neither ___ I.",
-          "opties": ["can", "can't", "do"],
+          "opties": ["can't", "can", "do"],
           "antwoord": "can",
           "vertaling": "Max: Ik kan niet dansen.\nNina: Ik ook niet.",
           "waarom": "Max zegt *I can't*. In *neither* zit al: niet. Dan zeg je alleen *can*.",
@@ -137,7 +195,7 @@
         },
         {
           "zin": "I like swimming. My sister likes swimming ___.",
-          "opties": ["either", "neither", "too"],
+          "opties": ["too", "either", "neither"],
           "antwoord": "too",
           "vertaling": "Ik hou van zwemmen. Mijn zus houdt ook van zwemmen.",
           "waarom": "Er staat geen niet in de zin. Dan zet je *too* achteraan.",
@@ -147,8 +205,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Tim: I am really tired.\nEva: So ___ I.",
+          "foutWoord": "do",
+          "antwoord": "am",
+          "vertaling": "Tim: Ik ben heel moe.\nEva: Ik ook.",
+          "waarom": "Tim zegt *I am*. Dan zeg jij ook *am*.",
+          "tip": "Kijk goed naar de eerste zin. Welk werkwoord staat daar? En staat er *not* of *don't* bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Mia: I didn't sleep well.\nFinn: Neither ___ I.",
+          "foutWoord": "do",
+          "antwoord": "did",
+          "vertaling": "Mia: Ik heb niet goed geslapen.\nFinn: Ik ook niet.",
+          "waarom": "Mia zegt *I didn't*. In *neither* zit al: niet. Dan zeg je alleen *did*.",
+          "tip": "Kijk goed naar de eerste zin. Welk werkwoord staat daar? En staat er *not* of *don't* bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I don't cook. My brother doesn't cook ___.",
+          "foutWoord": "too",
+          "antwoord": "either",
+          "vertaling": "Ik kook niet. Mijn broer kookt ook niet.",
+          "waarom": "Er staat *doesn't* in de zin. Dan zet je *either* achteraan.",
+          "tip": "Kijk goed naar de eerste zin. Welk werkwoord staat daar? En staat er *not* of *don't* bij?"
+        },
+        {
+          "zin": "Ella: I've never been to Rome.\nSam: ___.",
+          "opties": ["me too", "me neither", "so have I"],
+          "antwoord": "me neither",
+          "vertaling": "Ella: Ik ben nog nooit in Rome geweest.\nSam: Ik ook niet.",
+          "waarom": "*never* betekent: nooit. Ik ook niet: dat is *me neither*.",
+          "fout": {
+            "me too": "*me too* betekent: ik ook. Maar Ella zegt *never*.",
+            "so have I": "*so have I* betekent: ik ook. Maar Ella zegt *never*."
+          }
+        },
+        {
           "zin": "Dad doesn't eat meat. Mum doesn't eat meat ___.",
-          "opties": ["too", "either", "neither"],
+          "opties": ["either", "too", "neither"],
           "antwoord": "either",
           "vertaling": "Papa eet geen vlees. Mama eet ook geen vlees.",
           "waarom": "Er staat *doesn't* in de zin. Dan zet je *either* achteraan.",
@@ -166,6 +265,17 @@
           "fout": {
             "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Emma zegt *I have*.",
             "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Emma zegt *I have*."
+          }
+        },
+        {
+          "zin": "We can't come to the party. Our cousins can't come ___.",
+          "opties": ["too", "either", "neither"],
+          "antwoord": "either",
+          "vertaling": "Wij kunnen niet naar het feest komen. Onze neven kunnen ook niet komen.",
+          "waarom": "Er staat *can't* in de zin. Dan zet je *either* achteraan.",
+          "fout": {
+            "too": "*too* gebruik je in een zin zonder niet. Hier staat *can't*.",
+            "neither": "Er staat al *can't* in de zin. Dan past *neither* niet meer."
           }
         }
       ]
@@ -186,6 +296,12 @@
           "waarom": "Eerst *my best friend*. Dan *lives*. Dan *here*. Dan *too*."
         },
         {
+          "vertaling": "Mijn ouders vinden dit liedje ook leuk.",
+          "woorden": ["parents", "this", "like", "too", "song", "my"],
+          "antwoord": "My parents like this song too.",
+          "waarom": "Eerst *my parents*. Dan *like*. Dan *this song*. Dan *too*."
+        },
+        {
           "vertaling": "Ik hou ook niet van koffie.",
           "woorden": ["don't", "either", "coffee", "I", "like"],
           "antwoord": "I don't like coffee either.",
@@ -198,10 +314,46 @@
           "waarom": "Eerst *she*. Dan *can*. Dan *play*. Dan *chess*. Dan *too*."
         },
         {
+          "vertaling": "Hij is ook niet thuis.",
+          "woorden": ["at", "home", "isn't", "either", "he"],
+          "antwoord": "He isn't at home either.",
+          "waarom": "Eerst *he*. Dan *isn't*. Dan *at home*. Dan *either*."
+        },
+        {
+          "opdracht": "Zet *too* of *either* op de goede plaats. Eén woord blijft over.",
+          "vertaling": "Zij eet ook geen vlees.",
+          "woorden": ["meat", "too", "eat", "either", "she", "doesn't"],
+          "over": "too",
+          "antwoord": "She doesn't eat meat either.",
+          "waarom": "Eerst *she*. Dan *doesn't*. Dan *eat*. Dan *meat*. Dan *either*."
+        },
+        {
+          "opdracht": "Zet *too* of *either* op de goede plaats. Eén woord blijft over.",
+          "vertaling": "Ik ben ook dol op de zomer.",
+          "woorden": ["summer", "I", "the", "either", "too", "love"],
+          "over": "either",
+          "antwoord": "I love the summer too.",
+          "waarom": "Eerst *I*. Dan *love*. Dan *the summer*. Dan *too*."
+        },
+        {
+          "opdracht": "Zet *too* of *either* op de goede plaats. Eén woord blijft over.",
+          "vertaling": "De winkel is ook niet open.",
+          "woorden": ["open", "either", "neither", "isn't", "shop", "the"],
+          "over": "neither",
+          "antwoord": "The shop isn't open either.",
+          "waarom": "Eerst *the shop*. Dan *isn't*. Dan *open*. Dan *either*."
+        },
+        {
           "vertaling": "Wij hebben ook niet gewonnen.",
           "woorden": ["didn't", "either", "win", "we"],
           "antwoord": "We didn't win either.",
           "waarom": "Eerst *we*. Dan *didn't*. Dan *win*. Dan *either*."
+        },
+        {
+          "vertaling": "Ik kan ook niet zwemmen.",
+          "woorden": ["swim", "can't", "I", "either"],
+          "antwoord": "I can't swim either.",
+          "waarom": "Eerst *I*. Dan *can't*. Dan *swim*. Dan *either*."
         },
         {
           "vertaling": "Ben jij ook moe?",
@@ -210,10 +362,40 @@
           "waarom": "Eerst *are*. Dan *you*. Dan *tired*. Dan *too*."
         },
         {
+          "vertaling": "Zijn jouw vrienden hier ook?",
+          "woorden": ["friends", "are", "your", "here", "too"],
+          "antwoord": "Are your friends here too?",
+          "waarom": "Eerst *are*. Dan *your friends*. Dan *here*. Dan *too*."
+        },
+        {
           "vertaling": "Wil jij ook een boterham?",
           "woorden": ["a", "do", "too", "you", "sandwich", "want"],
           "antwoord": "Do you want a sandwich too?",
           "waarom": "Eerst *do*. Dan *you*. Dan *want*. Dan *a sandwich*. Dan *too*."
+        },
+        {
+          "opdracht": "Jij ook! Geef antwoord met *so*.",
+          "van": "I'm from Belgium.",
+          "vertaling": "Ik ook.",
+          "woorden": ["I", "so", "am"],
+          "antwoord": "So am I.",
+          "waarom": "Zet *so* vooraan. Dan het korte werkwoord, en dan *I*."
+        },
+        {
+          "opdracht": "Jij ook niet! Geef antwoord met *neither*.",
+          "van": "I don't like tea.",
+          "vertaling": "Ik ook niet.",
+          "woorden": ["do", "I", "neither"],
+          "antwoord": "Neither do I.",
+          "waarom": "In *neither* zit al: niet. Dan zeg je alleen *do*, en dan *I*."
+        },
+        {
+          "opdracht": "Zet *too* in de zin.",
+          "van": "My dad plays the piano.",
+          "vertaling": "Mijn vader speelt ook piano.",
+          "woorden": ["dad", "the", "piano", "my", "too", "plays"],
+          "antwoord": "My dad plays the piano too.",
+          "waarom": "*too* staat helemaal achteraan."
         },
         {
           "vertaling": "Ik ben ook niet klaar.",
@@ -222,10 +404,22 @@
           "waarom": "Eerst *I*. Dan *am*. Dan *not*. Dan *ready*. Dan *either*."
         },
         {
+          "vertaling": "Wij gingen ook naar Spanje.",
+          "woorden": ["too", "we", "went", "Spain", "to"],
+          "antwoord": "We went to Spain too.",
+          "waarom": "Eerst *we*. Dan *went*. Dan *to Spain*. Dan *too*."
+        },
+        {
           "vertaling": "Ik wil ook mee!",
           "woorden": ["come", "I", "want", "to", "too"],
           "antwoord": "I want to come too!",
           "waarom": "Eerst *I*. Dan *want*. Dan *to come*. Dan *too*."
+        },
+        {
+          "vertaling": "Spreken zij ook Nederlands?",
+          "woorden": ["they", "do", "Dutch", "too", "speak"],
+          "antwoord": "Do they speak Dutch too?",
+          "waarom": "Eerst *do*. Dan *they*. Dan *speak*. Dan *Dutch*. Dan *too*."
         }
       ]
     },
@@ -316,6 +510,31 @@
           }
         },
         {
+          "zin": "Daan: I am from Rotterdam.\nElla: So ___ I.",
+          "antwoord": "am",
+          "vertaling": "Daan: Ik kom uit Rotterdam.\nElla: Ik ook.",
+          "waarom": "Daan zegt *I am*. Dan zeg jij ook *am*.",
+          "fout": {
+            "was": "*was* gebruik je als de ander *I was* zegt. Daan zegt *I am*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Daan zegt *I am*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Daan zegt *I am*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Daan zegt *I am*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Daan zegt *I am*.",
+            "don't": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Daan zegt *I am*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "Bijna goed. Het gaat over jou: *I*. Hoort *is* daarbij?",
+            "are": "Bijna goed. Het gaat over jou: *I*. Hoort *are* daarbij?",
+            "were": "*were* past hier niet. Daan zegt *I am*.",
+            "has": "*has* past hier niet. Daan zegt *I am*.",
+            "does": "*does* past hier niet. Daan zegt *I am*."
+          }
+        },
+        {
           "zin": "Kim: I saw that film.\nJack: So ___ I.",
           "antwoord": "did",
           "vertaling": "Kim: Ik heb die film gezien.\nJack: Ik ook.",
@@ -342,6 +561,89 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "want",
+          "zin": "Ben: I want to win.\nKim: So ___ I.",
+          "antwoord": "do",
+          "vertaling": "Ben: Ik wil winnen.\nKim: Ik ook.",
+          "waarom": "Ben zegt *I want*. Dat is een gewoon werkwoord. Dan gebruik je *do*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Ben zegt *I want*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Ben zegt *I want*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Ben zegt *I want*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Ben zegt *I want*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Ben zegt *I want*.",
+            "want": "Je zegt *want* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Ben zegt *I want*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Ben zegt *I want*.",
+            "are": "*are* past hier niet. Ben zegt *I want*.",
+            "were": "*were* past hier niet. Ben zegt *I want*.",
+            "has": "*has* past hier niet. Ben zegt *I want*.",
+            "does": "Bijna goed. Het gaat over jou: *I*. Hoort *does* daarbij?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "wasn't",
+          "zin": "Nina: I wasn't at school on Friday.\nLeo: Neither ___ I.",
+          "antwoord": "was",
+          "vertaling": "Nina: Ik was vrijdag niet op school.\nLeo: Ik ook niet.",
+          "waarom": "Nina zegt *I wasn't*. In *neither* zit al: niet. Dan zeg je alleen *was*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Nina zegt *I wasn't*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Nina zegt *I wasn't*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Nina zegt *I wasn't*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Nina zegt *I wasn't*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Nina zegt *I wasn't*.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Nina zegt *I wasn't*.",
+            "are": "*are* past hier niet. Nina zegt *I wasn't*.",
+            "were": "Bijna goed. Het gaat over jou: *I*. Hoort *were* daarbij?",
+            "has": "*has* past hier niet. Nina zegt *I wasn't*.",
+            "does": "*does* past hier niet. Nina zegt *I wasn't*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "do",
+          "zin": "Sara: I met your cousin.\nTom: So ___ I.",
+          "antwoord": "did",
+          "vertaling": "Sara: Ik heb jouw nicht ontmoet.\nTom: Ik ook.",
+          "waarom": "Sara zegt *I met*. Dat is een gewoon werkwoord in de *past simple*. Dan gebruik je *did*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Sara zegt *I met*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Sara zegt *I met*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Sara zegt *I met*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Sara zegt *I met*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Sara zegt *I met*.",
+            "met": "Je zegt *met* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Sara zegt *I met*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Sara zegt *I met*.",
+            "are": "*are* past hier niet. Sara zegt *I met*.",
+            "were": "*were* past hier niet. Sara zegt *I met*.",
+            "has": "*has* past hier niet. Sara zegt *I met*.",
+            "does": "*does* past hier niet. Sara zegt *I met*."
+          }
+        },
+        {
           "zin": "Eva: I don't like spiders.\nOmar: Neither ___ I.",
           "antwoord": "do",
           "vertaling": "Eva: Ik hou niet van spinnen.\nOmar: Ik ook niet.",
@@ -365,6 +667,32 @@
             "were": "*were* past hier niet. Eva zegt *I don't*.",
             "has": "*has* past hier niet. Eva zegt *I don't*.",
             "does": "Bijna goed. Het gaat over jou: *I*. Hoort *does* daarbij?"
+          }
+        },
+        {
+          "zin": "Zoe: I bought a new bike.\nAdam: So ___ I.",
+          "antwoord": "did",
+          "vertaling": "Zoe: Ik heb een nieuwe fiets gekocht.\nAdam: Ik ook.",
+          "waarom": "Zoe zegt *I bought*. Dat is een gewoon werkwoord in de *past simple*. Dan gebruik je *did*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Zoe zegt *I bought*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Zoe zegt *I bought*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Zoe zegt *I bought*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Zoe zegt *I bought*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Zoe zegt *I bought*.",
+            "bought": "Je zegt *bought* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Zoe zegt *I bought*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Zoe zegt *I bought*.",
+            "are": "*are* past hier niet. Zoe zegt *I bought*.",
+            "were": "*were* past hier niet. Zoe zegt *I bought*.",
+            "has": "*has* past hier niet. Zoe zegt *I bought*.",
+            "does": "*does* past hier niet. Zoe zegt *I bought*."
           }
         },
         {
@@ -445,6 +773,57 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Jij ook! Geef antwoord met *so*. Typ de hele zin.",
+          "van": "I saw a snake!",
+          "vertaling": "Ik ook.",
+          "antwoord": "So did I.",
+          "waarom": "*saw* is een gewoon werkwoord in de *past simple*. Dan gebruik je *did*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Jij ook niet! Geef antwoord met *neither*. Typ de hele zin.",
+          "van": "I haven't finished.",
+          "vertaling": "Ik ook niet.",
+          "antwoord": "Neither have I.",
+          "ookGoed": ["Nor have I."],
+          "waarom": "In *neither* zit al: niet. Dan zeg je alleen *have*, en dan *I*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet *either* in de zin. Typ de hele zin.",
+          "van": "She doesn't drink milk.",
+          "vertaling": "Zij drinkt ook geen melk.",
+          "antwoord": "She doesn't drink milk either.",
+          "waarom": "*either* gebruik je bij niet. Het staat helemaal achteraan."
+        },
+        {
+          "zin": "Mila: I haven't got any money.\nSam: Neither ___ I.",
+          "antwoord": "have",
+          "vertaling": "Mila: Ik heb geen geld.\nSam: Ik ook niet.",
+          "waarom": "Mila zegt *I haven't*. In *neither* zit al: niet. Dan zeg je alleen *have*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Mila zegt *I haven't*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Mila zegt *I haven't*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Mila zegt *I haven't*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Mila zegt *I haven't*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Mila zegt *I haven't*.",
+            "got": "Je zegt *got* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Mila zegt *I haven't*.",
+            "are": "*are* past hier niet. Mila zegt *I haven't*.",
+            "were": "*were* past hier niet. Mila zegt *I haven't*.",
+            "has": "Bijna goed. Het gaat over jou: *I*. Hoort *has* daarbij?",
+            "does": "*does* past hier niet. Mila zegt *I haven't*."
+          }
+        },
+        {
           "zin": "Leo: I didn't hear the phone.\nSara: Neither ___ I.",
           "antwoord": "did",
           "vertaling": "Leo: Ik hoorde de telefoon niet.\nSara: Ik ook niet.",
@@ -494,6 +873,32 @@
             "has": "*has* past hier niet. Nina zegt *I'm not*.",
             "does": "*does* past hier niet. Nina zegt *I'm not*."
           }
+        },
+        {
+          "zin": "Omar: I can hear music.\nLisa: So ___ I.",
+          "antwoord": "can",
+          "vertaling": "Omar: Ik hoor muziek.\nLisa: Ik ook.",
+          "waarom": "Omar zegt *I can*. Dan zeg jij ook *can*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Omar zegt *I can*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Omar zegt *I can*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Omar zegt *I can*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Omar zegt *I can*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Omar zegt *I can*.",
+            "hear": "Je zegt *hear* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Omar zegt *I can*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Omar zegt *I can*.",
+            "are": "*are* past hier niet. Omar zegt *I can*.",
+            "were": "*were* past hier niet. Omar zegt *I can*.",
+            "has": "*has* past hier niet. Omar zegt *I can*.",
+            "does": "*does* past hier niet. Omar zegt *I can*."
+          }
         }
       ]
     },
@@ -501,13 +906,13 @@
       "type": "typen",
       "moeilijk": 3,
       "titel": "Maak het gesprek af",
-      "opdracht": "Leo en Ella zitten naast elkaar. Typ het korte woord dat mist.",
-      "verhaal": "Two new friends",
+      "opdracht": "Typ het korte woord dat mist.",
       "fout": {
         "anders": "Typ één kort woord: *am*, *was*, *can*, *have*, *do* of *did*. Kijk wat de ander zegt."
       },
       "vragen": [
         {
+          "tekst": "Two new friends",
           "zin": "Leo: I am new here.\nElla: Really? So ___ I!",
           "antwoord": "am",
           "vertaling": "Leo: Ik ben nieuw hier.\nElla: Echt? Ik ook!",
@@ -711,6 +1116,316 @@
             "were": "*were* past hier niet. Leo zegt *I didn't*.",
             "has": "*has* past hier niet. Leo zegt *I didn't*.",
             "does": "*does* past hier niet. Leo zegt *I didn't*."
+          }
+        },
+        {
+          "tekst": "A rainy day",
+          "zin": "Amir: Hi, Yara! I am so bored.\nYara: So ___ I.",
+          "antwoord": "am",
+          "vertaling": "Amir: Hoi, Yara! Ik verveel me zo.\nYara: Ik ook.",
+          "waarom": "Amir zegt *I am*. Dan zeg jij ook *am*.",
+          "fout": {
+            "was": "*was* gebruik je als de ander *I was* zegt. Amir zegt *I am*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Amir zegt *I am*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Amir zegt *I am*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Amir zegt *I am*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Amir zegt *I am*.",
+            "don't": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Amir zegt *I am*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "Bijna goed. Het gaat over jou: *I*. Hoort *is* daarbij?",
+            "are": "Bijna goed. Het gaat over jou: *I*. Hoort *are* daarbij?",
+            "were": "*were* past hier niet. Amir zegt *I am*.",
+            "has": "*has* past hier niet. Amir zegt *I am*.",
+            "does": "*does* past hier niet. Amir zegt *I am*."
+          }
+        },
+        {
+          "zin": "Amir: I can't go out. It's raining.\nYara: Neither ___ I.",
+          "antwoord": "can",
+          "vertaling": "Amir: Ik kan niet naar buiten. Het regent.\nYara: Ik ook niet.",
+          "waarom": "Amir zegt *I can't*. In *neither* zit al: niet. Dan zeg je alleen *can*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Amir zegt *I can't*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Amir zegt *I can't*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Amir zegt *I can't*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Amir zegt *I can't*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Amir zegt *I can't*.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Amir zegt *I can't*.",
+            "are": "*are* past hier niet. Amir zegt *I can't*.",
+            "were": "*were* past hier niet. Amir zegt *I can't*.",
+            "has": "*has* past hier niet. Amir zegt *I can't*.",
+            "does": "*does* past hier niet. Amir zegt *I can't*."
+          }
+        },
+        {
+          "zin": "Amir: I have finished my book.\nYara: So ___ I.",
+          "antwoord": "have",
+          "vertaling": "Amir: Ik heb mijn boek uit.\nYara: Ik ook.",
+          "waarom": "Amir zegt *I have*. Dan zeg jij ook *have*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Amir zegt *I have*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Amir zegt *I have*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Amir zegt *I have*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Amir zegt *I have*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Amir zegt *I have*.",
+            "finished": "Je zegt *finished* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Amir zegt *I have*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Amir zegt *I have*.",
+            "are": "*are* past hier niet. Amir zegt *I have*.",
+            "were": "*were* past hier niet. Amir zegt *I have*.",
+            "has": "Bijna goed. Het gaat over jou: *I*. Hoort *has* daarbij?",
+            "does": "*does* past hier niet. Amir zegt *I have*."
+          }
+        },
+        {
+          "zin": "Amir: I want to watch a film.\nYara: So ___ I!",
+          "antwoord": "do",
+          "vertaling": "Amir: Ik wil een film kijken.\nYara: Ik ook!",
+          "waarom": "Amir zegt *I want*. Dat is een gewoon werkwoord. Dan gebruik je *do*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Amir zegt *I want*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Amir zegt *I want*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Amir zegt *I want*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Amir zegt *I want*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Amir zegt *I want*.",
+            "want": "Je zegt *want* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "watch": "Je zegt *watch* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Amir zegt *I want*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Amir zegt *I want*.",
+            "are": "*are* past hier niet. Amir zegt *I want*.",
+            "were": "*were* past hier niet. Amir zegt *I want*.",
+            "has": "*has* past hier niet. Amir zegt *I want*.",
+            "does": "Bijna goed. Het gaat over jou: *I*. Hoort *does* daarbij?"
+          }
+        },
+        {
+          "zin": "Amir: I haven't seen the new film about the flying dog.\nYara: Neither ___ I!",
+          "antwoord": "have",
+          "vertaling": "Amir: Ik heb de nieuwe film over de vliegende hond nog niet gezien.\nYara: Ik ook niet!",
+          "waarom": "Amir zegt *I haven't*. In *neither* zit al: niet. Dan zeg je alleen *have*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Amir zegt *I haven't*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Amir zegt *I haven't*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Amir zegt *I haven't*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Amir zegt *I haven't*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Amir zegt *I haven't*.",
+            "seen": "Je zegt *seen* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Amir zegt *I haven't*.",
+            "are": "*are* past hier niet. Amir zegt *I haven't*.",
+            "were": "*were* past hier niet. Amir zegt *I haven't*.",
+            "has": "Bijna goed. Het gaat over jou: *I*. Hoort *has* daarbij?",
+            "does": "*does* past hier niet. Amir zegt *I haven't*."
+          }
+        },
+        {
+          "zin": "Amir: Great! I was alone all day.\nYara: So ___ I! See you in ten minutes.",
+          "antwoord": "was",
+          "vertaling": "Amir: Leuk! Ik was de hele dag alleen.\nYara: Ik ook! Tot over tien minuten.",
+          "waarom": "Amir zegt *I was*. Dan zeg jij ook *was*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Amir zegt *I was*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Amir zegt *I was*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Amir zegt *I was*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Amir zegt *I was*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Amir zegt *I was*.",
+            "don't": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Amir zegt *I was*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Amir zegt *I was*.",
+            "are": "*are* past hier niet. Amir zegt *I was*.",
+            "were": "Bijna goed. Het gaat over jou: *I*. Hoort *were* daarbij?",
+            "has": "*has* past hier niet. Amir zegt *I was*.",
+            "does": "*does* past hier niet. Amir zegt *I was*."
+          }
+        },
+        {
+          "tekst": "The same jumper",
+          "zin": "Noor: Hey, we have the same jumper! I bought it on Monday.\nMax: So ___ I!",
+          "antwoord": "did",
+          "vertaling": "Noor: Hé, wij hebben dezelfde trui! Ik heb hem maandag gekocht.\nMax: Ik ook!",
+          "waarom": "Noor zegt *I bought*. Dat is een gewoon werkwoord in de *past simple*. Dan gebruik je *did*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Noor zegt *I bought*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Noor zegt *I bought*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Noor zegt *I bought*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Noor zegt *I bought*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Noor zegt *I bought*.",
+            "bought": "Je zegt *bought* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Noor zegt *I bought*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Noor zegt *I bought*.",
+            "are": "*are* past hier niet. Noor zegt *I bought*.",
+            "were": "*were* past hier niet. Noor zegt *I bought*.",
+            "has": "*has* past hier niet. Noor zegt *I bought*.",
+            "does": "*does* past hier niet. Noor zegt *I bought*."
+          }
+        },
+        {
+          "zin": "Noor: I don't like shopping, you know.\nMax: Neither ___ I.",
+          "antwoord": "do",
+          "vertaling": "Noor: Ik hou niet van winkelen, weet je.\nMax: Ik ook niet.",
+          "waarom": "Noor zegt *I don't*. In *neither* zit al: niet. Dan zeg je alleen *do*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Noor zegt *I don't*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Noor zegt *I don't*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Noor zegt *I don't*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Noor zegt *I don't*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Noor zegt *I don't*.",
+            "like": "Je zegt *like* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Noor zegt *I don't*.",
+            "are": "*are* past hier niet. Noor zegt *I don't*.",
+            "were": "*were* past hier niet. Noor zegt *I don't*.",
+            "has": "*has* past hier niet. Noor zegt *I don't*.",
+            "does": "Bijna goed. Het gaat over jou: *I*. Hoort *does* daarbij?"
+          }
+        },
+        {
+          "zin": "Noor: I was in the shop for five minutes.\nMax: So ___ I!",
+          "antwoord": "was",
+          "vertaling": "Noor: Ik was vijf minuten in de winkel.\nMax: Ik ook!",
+          "waarom": "Noor zegt *I was*. Dan zeg jij ook *was*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Noor zegt *I was*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Noor zegt *I was*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Noor zegt *I was*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Noor zegt *I was*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Noor zegt *I was*.",
+            "don't": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Noor zegt *I was*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "*is* past hier niet. Noor zegt *I was*.",
+            "are": "*are* past hier niet. Noor zegt *I was*.",
+            "were": "Bijna goed. Het gaat over jou: *I*. Hoort *were* daarbij?",
+            "has": "*has* past hier niet. Noor zegt *I was*.",
+            "does": "*does* past hier niet. Noor zegt *I was*."
+          }
+        },
+        {
+          "zin": "Noor: I didn't look at the size.\nMax: Neither ___ I.",
+          "antwoord": "did",
+          "vertaling": "Noor: Ik heb niet naar de maat gekeken.\nMax: Ik ook niet.",
+          "waarom": "Noor zegt *I didn't*. In *neither* zit al: niet. Dan zeg je alleen *did*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Noor zegt *I didn't*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Noor zegt *I didn't*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Noor zegt *I didn't*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Noor zegt *I didn't*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Noor zegt *I didn't*.",
+            "look": "Je zegt *look* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Noor zegt *I didn't*.",
+            "are": "*are* past hier niet. Noor zegt *I didn't*.",
+            "were": "*were* past hier niet. Noor zegt *I didn't*.",
+            "has": "*has* past hier niet. Noor zegt *I didn't*.",
+            "does": "*does* past hier niet. Noor zegt *I didn't*."
+          }
+        },
+        {
+          "zin": "Noor: Now I am very hot.\nMax: So ___ I!",
+          "antwoord": "am",
+          "vertaling": "Noor: Nu heb ik het heel warm.\nMax: Ik ook!",
+          "waarom": "Noor zegt *I am*. Dan zeg jij ook *am*.",
+          "fout": {
+            "was": "*was* gebruik je als de ander *I was* zegt. Noor zegt *I am*.",
+            "can": "*can* gebruik je als de ander *I can* of *I can't* zegt. Noor zegt *I am*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Noor zegt *I am*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Noor zegt *I am*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Noor zegt *I am*.",
+            "don't": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "can't": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "didn't": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "haven't": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "wasn't": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *n't* dan nodig?",
+            "am not": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "not": "Noor zegt *I am*. Daar staat geen niet bij. Heb je *not* dan nodig?",
+            "is": "Bijna goed. Het gaat over jou: *I*. Hoort *is* daarbij?",
+            "are": "Bijna goed. Het gaat over jou: *I*. Hoort *are* daarbij?",
+            "were": "*were* past hier niet. Noor zegt *I am*.",
+            "has": "*has* past hier niet. Noor zegt *I am*.",
+            "does": "*does* past hier niet. Noor zegt *I am*."
+          }
+        },
+        {
+          "zin": "Noor: And I can't take it off!\nMax: Neither ___ I! Help!",
+          "antwoord": "can",
+          "vertaling": "Noor: En ik krijg hem niet uit!\nMax: Ik ook niet! Help!",
+          "waarom": "Noor zegt *I can't*. In *neither* zit al: niet. Dan zeg je alleen *can*.",
+          "fout": {
+            "am": "*am* gebruik je als de ander *I am* of *I'm not* zegt. Noor zegt *I can't*.",
+            "was": "*was* gebruik je als de ander *I was* zegt. Noor zegt *I can't*.",
+            "have": "*have* gebruik je als de ander *I have* zegt. Noor zegt *I can't*.",
+            "do": "*do* gebruik je bij een gewoon werkwoord voor nu, zoals *I like*. Noor zegt *I can't*.",
+            "did": "*did* gebruik je bij een gewoon werkwoord voor vroeger, zoals *I went*. Noor zegt *I can't*.",
+            "take": "Je zegt *take* niet nog een keer. Je gebruikt hier een kort woord. Kijk in de uitleg.",
+            "don't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "can't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "didn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "haven't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "wasn't": "In *neither* zit al: niet. Heb je *n't* dan nog nodig?",
+            "am not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "not": "In *neither* zit al: niet. Heb je *not* dan nog nodig?",
+            "is": "*is* past hier niet. Noor zegt *I can't*.",
+            "are": "*are* past hier niet. Noor zegt *I can't*.",
+            "were": "*were* past hier niet. Noor zegt *I can't*.",
+            "has": "*has* past hier niet. Noor zegt *I can't*.",
+            "does": "*does* past hier niet. Noor zegt *I can't*."
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "when-before-after",
   "niveau": "a2",
   "titel": "Time clauses: when, before, after",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen wat eerst komt en wat daarna.",
   "uitleg": [
     {
@@ -52,7 +52,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Lees de Nederlandse zin. Kies wat past.",
       "vertalingVooraf": true,
       "vragen": [
@@ -69,7 +69,7 @@
         },
         {
           "zin": "Stay in the car ___ I call you.",
-          "opties": ["after", "during", "until"],
+          "opties": ["after", "until", "during"],
           "antwoord": "until",
           "vertaling": "Blijf in de auto totdat ik je bel.",
           "waarom": "*Until* betekent: tot of totdat.",
@@ -90,8 +90,19 @@
           }
         },
         {
+          "zin": "Wash your hands ___ you touch the food.",
+          "opties": ["until", "before", "during"],
+          "antwoord": "before",
+          "vertaling": "Was je handen voordat je het eten aanraakt.",
+          "waarom": "*Before* betekent: voordat.",
+          "fout": {
+            "until": "*until* betekent: tot of totdat. Dat past hier niet.",
+            "during": "*during* betekent: tijdens. Daarna komt een ding. Hier komt een hele zin."
+          }
+        },
+        {
           "zin": "We will leave when the rain ___.",
-          "opties": ["stop", "stops", "will stop"],
+          "opties": ["stops", "stop", "will stop"],
           "antwoord": "stops",
           "vertaling": "Wij gaan weg als de regen stopt.",
           "waarom": "Na *when* en *until* gebruik je de *present simple*. *The rain*: dat is er één. Dan komt er een *s* achter het werkwoord: *stops*.",
@@ -101,14 +112,58 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We can go home before the lesson.", "We can go home after the lesson.", "We can go home until the lesson."],
+          "antwoord": "We can go home after the lesson.",
+          "vertaling": "Wij mogen na de les naar huis.",
+          "waarom": "*After* betekent: na of nadat.",
+          "fout": {
+            "We can go home before the lesson.": "*before* betekent: voordat. Dat past hier niet.",
+            "We can go home until the lesson.": "*until* betekent: tot of totdat. Dat past hier niet."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I will call you when I arrive.", "I will call you when I arrives.", "I will call you when I will arrive."],
+          "antwoord": "I will call you when I arrive.",
+          "vertaling": "Ik bel je als ik aankom.",
+          "waarom": "Na *when* en *until* gebruik je de *present simple*. Bij *I* komt er niets achter het werkwoord: *arrive*.",
+          "fout": {
+            "I will call you when I arrives.": "Kijk goed wie of wat het is: *I*. Komt er dan een *s* achter het werkwoord?",
+            "I will call you when I will arrive.": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Don't open your eyes after I say so.", "Don't open your eyes during I say so.", "Don't open your eyes until I say so."],
+          "antwoord": "Don't open your eyes until I say so.",
+          "vertaling": "Doe je ogen niet open tot ik het zeg.",
+          "waarom": "*Until* betekent: tot of totdat.",
+          "fout": {
+            "Don't open your eyes after I say so.": "*after* betekent: na of nadat. Dat past hier niet.",
+            "Don't open your eyes during I say so.": "*during* betekent: tijdens. Daarna komt een ding. Hier komt een hele zin."
+          }
+        },
+        {
           "zin": "___ we have lunch, we can play a game.",
-          "opties": ["before", "during", "after"],
+          "opties": ["after", "before", "during"],
           "antwoord": "after",
           "vertaling": "Nadat we geluncht hebben, kunnen we een spel doen.",
           "waarom": "*After* betekent: na of nadat.",
           "fout": {
             "before": "*before* betekent: voordat. Dat past hier niet.",
             "during": "*during* betekent: tijdens. Dat past hier niet."
+          }
+        },
+        {
+          "zin": "She listened to music ___ the flight.",
+          "opties": ["when", "until", "during"],
+          "antwoord": "during",
+          "vertaling": "Zij luisterde tijdens de vlucht naar muziek.",
+          "waarom": "*During* betekent: tijdens. Daarna komt een ding.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "until": "*until* betekent: tot of totdat. Dat past hier niet."
           }
         },
         {
@@ -124,7 +179,7 @@
         },
         {
           "zin": "I was so tired that I slept ___ the film.",
-          "opties": ["while", "during", "until"],
+          "opties": ["during", "while", "until"],
           "antwoord": "during",
           "vertaling": "Ik was zo moe dat ik sliep tijdens de film.",
           "waarom": "*During* betekent: tijdens. Daarna komt een ding.",
@@ -135,7 +190,7 @@
         },
         {
           "zin": "___ you see Tom, give him this book.",
-          "opties": ["when", "until", "before"],
+          "opties": ["until", "before", "when"],
           "antwoord": "when",
           "vertaling": "Als je Tom ziet, geef hem dan dit boek.",
           "waarom": "*When* betekent: als, op het moment dat.",
@@ -145,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I always have a shower ___ breakfast.",
+          "foutWoord": "until",
+          "antwoord": "before",
+          "vertaling": "Ik ga altijd voor het ontbijt onder de douche.",
+          "waarom": "*Before* betekent: voordat.",
+          "tip": "Kijk naar het woord dat zegt wanneer, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My phone rang ___ the film.",
+          "foutWoord": "while",
+          "antwoord": "during",
+          "vertaling": "Mijn telefoon ging tijdens de film.",
+          "waarom": "*During* betekent: tijdens. Daarna komt een ding.",
+          "tip": "Kijk naar het woord dat zegt wanneer, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We will eat when Dad ___ home.",
+          "foutWoord": "come",
+          "antwoord": "comes",
+          "vertaling": "Wij eten als papa thuiskomt.",
+          "waarom": "Na *when* en *until* gebruik je de *present simple*. *Dad* is net als *he*. Dan komt er een *s* achter het werkwoord: *comes*.",
+          "tip": "Kijk naar het woord dat zegt wanneer, en naar het werkwoord erachter. Wat klopt er niet?"
+        },
+        {
+          "zin": "I'll wait here until you ___ ready.",
+          "opties": ["is", "are", "will be"],
+          "antwoord": "are",
+          "vertaling": "Ik wacht hier tot jij klaar bent.",
+          "waarom": "Na *when* en *until* gebruik je de *present simple*. Bij *you* hoort *are*.",
+          "fout": {
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *you*.",
+            "will be": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat."
+          }
+        },
+        {
           "zin": "Look left and right ___ you cross the street.",
-          "opties": ["before", "after", "during"],
+          "opties": ["after", "before", "during"],
           "antwoord": "before",
           "vertaling": "Kijk naar links en rechts voordat je oversteekt.",
           "waarom": "*Before* betekent: voordat.",
@@ -164,6 +260,17 @@
           "fout": {
             "find": "Kijk goed wie of wat het is: *he*. Komt er dan een *s* achter het werkwoord?",
             "will find": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat."
+          }
+        },
+        {
+          "zin": "___ I grow up, I want to be a pilot.",
+          "opties": ["until", "before", "when"],
+          "antwoord": "when",
+          "vertaling": "Als ik groot ben, wil ik piloot worden.",
+          "waarom": "*When* betekent: als, op het moment dat.",
+          "fout": {
+            "until": "*until* betekent: tot of totdat. Dat past hier niet.",
+            "before": "*before* betekent: voordat. Dat past hier niet."
           }
         }
       ]
@@ -185,6 +292,13 @@
           "waarom": "Dit hoort bij elkaar: *when I get home*. Het andere stuk is: *I will call you*."
         },
         {
+          "vertaling": "Ik poets mijn tanden nadat ik gegeten heb.",
+          "woorden": ["brush", "I", "after", "teeth", "I", "eat", "my"],
+          "antwoord": "I brush my teeth after I eat.",
+          "ookGoed": ["After I eat, I brush my teeth."],
+          "waarom": "Dit hoort bij elkaar: *after I eat*. Het andere stuk is: *I brush my teeth*."
+        },
+        {
           "vertaling": "Wij hebben een ijsje gegeten na de wedstrijd.",
           "woorden": ["the", "an", "ice", "match", "we", "cream", "after", "had"],
           "antwoord": "We had an ice cream after the match.",
@@ -199,11 +313,52 @@
           "waarom": "Dit hoort bij elkaar: *before you leave*. Het andere stuk is: *close the windows*."
         },
         {
+          "vertaling": "Wij zongen liedjes tot het donker was.",
+          "woorden": ["it", "dark", "we", "was", "until", "sang", "songs"],
+          "antwoord": "We sang songs until it was dark.",
+          "ookGoed": ["Until it was dark, we sang songs."],
+          "waarom": "Dit hoort bij elkaar: *until it was dark*. Het andere stuk is: *we sang songs*."
+        },
+        {
+          "opdracht": "Zeg wat eerst komt en wat daarna. Eén woord blijft over.",
+          "vertaling": "Doe de lampen uit voordat je gaat.",
+          "woorden": ["lights", "the", "during", "off", "you", "before", "go", "turn"],
+          "over": "during",
+          "antwoord": "Turn off the lights before you go.",
+          "ookGoed": ["Before you go, turn off the lights.", "Turn the lights off before you go.", "Before you go, turn the lights off."],
+          "waarom": "Dit hoort bij elkaar: *before you go*. Het andere stuk is: *turn off the lights*."
+        },
+        {
+          "opdracht": "Zeg wat eerst komt en wat daarna. Eén woord blijft over.",
+          "vertaling": "Ik app je als de film afloopt.",
+          "woorden": ["film", "ends", "I", "when", "until", "the", "you", "will", "text"],
+          "over": "until",
+          "antwoord": "I will text you when the film ends.",
+          "ookGoed": ["When the film ends, I will text you."],
+          "waarom": "Dit hoort bij elkaar: *when the film ends*. Het andere stuk is: *I will text you*."
+        },
+        {
+          "opdracht": "Zeg wat eerst komt en wat daarna. Eén woord blijft over.",
+          "vertaling": "Hij sliep tijdens de hele vlucht.",
+          "woorden": ["whole", "slept", "the", "during", "he", "flight", "while"],
+          "over": "while",
+          "antwoord": "He slept during the whole flight.",
+          "ookGoed": ["During the whole flight, he slept."],
+          "waarom": "Dit hoort bij elkaar: *during the whole flight*. Het andere stuk is: *he slept*."
+        },
+        {
           "vertaling": "Maak de doos niet open totdat ik ja zeg.",
           "woorden": ["open", "I", "don't", "box", "until", "say", "the", "yes"],
           "antwoord": "Don't open the box until I say yes.",
           "ookGoed": ["Until I say yes, don't open the box."],
           "waarom": "Dit hoort bij elkaar: *until I say yes*. Het andere stuk is: *don't open the box*."
+        },
+        {
+          "vertaling": "Voordat ik naar school ga, geef ik de kat eten.",
+          "woorden": ["the", "go", "school", "before", "I", "to", "cat", "I", "feed"],
+          "antwoord": "Before I go to school, I feed the cat.",
+          "ookGoed": ["I feed the cat before I go to school."],
+          "waarom": "Dit hoort bij elkaar: *before I go to school*. Het andere stuk is: *I feed the cat*."
         },
         {
           "vertaling": "Hij viel in slaap tijdens de les.",
@@ -213,11 +368,45 @@
           "waarom": "Dit hoort bij elkaar: *during the lesson*. Het andere stuk is: *he fell asleep*."
         },
         {
+          "vertaling": "Zij was zenuwachtig tijdens het examen.",
+          "woorden": ["nervous", "she", "the", "during", "exam", "was"],
+          "antwoord": "She was nervous during the exam.",
+          "ookGoed": ["During the exam, she was nervous."],
+          "waarom": "Dit hoort bij elkaar: *during the exam*. Het andere stuk is: *she was nervous*."
+        },
+        {
           "vertaling": "Als wij daar aankomen, hebben wij honger.",
           "woorden": ["be", "we", "will", "hungry", "there", "when", "we", "get"],
           "antwoord": "When we get there, we will be hungry.",
           "ookGoed": ["We will be hungry when we get there."],
           "waarom": "Dit hoort bij elkaar: *when we get there*. Het andere stuk is: *we will be hungry*."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *before*.",
+          "van": "First I read. Then I sleep.",
+          "vertaling": "Ik lees voordat ik slaap.",
+          "woorden": ["sleep", "I", "read", "I", "before"],
+          "antwoord": "I read before I sleep.",
+          "ookGoed": ["Before I sleep, I read."],
+          "waarom": "Achter *before* staat wat daarna komt."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *before*.",
+          "van": "First we wash the car. Then we go shopping.",
+          "vertaling": "Wij wassen de auto voordat we gaan winkelen.",
+          "woorden": ["car", "the", "we", "we", "before", "wash", "shopping", "go"],
+          "antwoord": "We wash the car before we go shopping.",
+          "ookGoed": ["Before we go shopping, we wash the car."],
+          "waarom": "Achter *before* staat wat daarna komt."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *after*.",
+          "van": "First she has lunch. Then she takes a nap.",
+          "vertaling": "Zij doet een dutje nadat zij heeft geluncht.",
+          "woorden": ["after", "takes", "has", "a", "she", "she", "lunch", "nap"],
+          "antwoord": "She takes a nap after she has lunch.",
+          "ookGoed": ["After she has lunch, she takes a nap."],
+          "waarom": "Achter *after* staat wat eerst komt."
         },
         {
           "vertaling": "Zij leest altijd voordat zij gaat slapen.",
@@ -227,11 +416,25 @@
           "waarom": "Dit hoort bij elkaar: *before she goes to sleep*. Het andere stuk is: *she always reads*."
         },
         {
+          "vertaling": "Als hij een spin ziet, gilt hij.",
+          "woorden": ["a", "when", "he", "screams", "sees", "spider", "he"],
+          "antwoord": "When he sees a spider, he screams.",
+          "ookGoed": ["He screams when he sees a spider."],
+          "waarom": "Dit hoort bij elkaar: *when he sees a spider*. Het andere stuk is: *he screams*."
+        },
+        {
           "vertaling": "Nadat ik mijn huiswerk heb gemaakt, ga ik gamen.",
           "woorden": ["my", "after", "games", "play", "I", "homework", "I", "do"],
           "antwoord": "After I do my homework, I play games.",
           "ookGoed": ["I play games after I do my homework."],
           "waarom": "Dit hoort bij elkaar: *after I do my homework*. Het andere stuk is: *I play games*."
+        },
+        {
+          "vertaling": "Wacht hier tot het licht groen is.",
+          "woorden": ["green", "light", "wait", "until", "the", "here", "is"],
+          "antwoord": "Wait here until the light is green.",
+          "ookGoed": ["Until the light is green, wait here."],
+          "waarom": "Dit hoort bij elkaar: *until the light is green*. Het andere stuk is: *wait here*."
         }
       ]
     },
@@ -287,6 +490,18 @@
           }
         },
         {
+          "zin": "Say goodbye ___ you go.",
+          "antwoord": "before",
+          "vertaling": "Zeg gedag voordat je gaat.",
+          "waarom": "*Before* betekent: voordat.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "after": "*after* betekent: na of nadat. Dat past hier niet.",
+            "until": "*until* betekent: tot of totdat. Dat past hier niet.",
+            "during": "*during* betekent: tijdens. Daarna komt een ding. Hier komt een hele zin."
+          }
+        },
+        {
           "zin": "Turn off your phone ___ the concert.",
           "antwoord": "during",
           "vertaling": "Zet je telefoon uit tijdens het concert.",
@@ -299,6 +514,51 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "while",
+          "zin": "Don't eat ___ the lesson.",
+          "antwoord": "during",
+          "vertaling": "Eet niet tijdens de les.",
+          "waarom": "*During* betekent: tijdens. Daarna komt een ding.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "before": "*before* betekent: voordat. Dat past hier niet.",
+            "after": "*after* betekent: na of nadat. Dat past hier niet.",
+            "until": "*until* betekent: tot of totdat. Dat past hier niet."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "after",
+          "zin": "Knock on the door ___ you come in.",
+          "antwoord": "before",
+          "vertaling": "Klop op de deur voordat je binnenkomt.",
+          "waarom": "*Before* betekent: voordat.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "after": "*after* betekent: na of nadat. Dat past hier niet.",
+            "until": "*until* betekent: tot of totdat. Dat past hier niet.",
+            "during": "*during* betekent: tijdens. Daarna komt een ding. Hier komt een hele zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "when",
+          "zin": "I'll stay with you ___ your mum is here.",
+          "antwoord": "until",
+          "ookGoed": {
+            "till": "*till* is een korte vorm van *until*. Dat is ook goed."
+          },
+          "vertaling": "Ik blijf bij je tot je moeder er is.",
+          "waarom": "*Until* betekent: tot of totdat.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "before": "*before* betekent: voordat. Dat past hier niet.",
+            "after": "*after* betekent: na of nadat. Dat past hier niet.",
+            "during": "*during* betekent: tijdens. Daarna komt een ding. Hier komt een hele zin."
+          }
+        },
+        {
           "zin": "Tell me ___ you are ready.",
           "antwoord": "when",
           "vertaling": "Zeg het als je klaar bent.",
@@ -308,6 +568,18 @@
             "after": "*after* betekent: na of nadat. Dat past hier niet.",
             "until": "*until* betekent: tot of totdat. Dat past hier niet.",
             "during": "*during* betekent: tijdens. Daarna komt een ding. Hier komt een hele zin."
+          }
+        },
+        {
+          "zin": "___ the break we played football.",
+          "antwoord": "during",
+          "vertaling": "Tijdens de pauze hebben we gevoetbald.",
+          "waarom": "*During* betekent: tijdens. Daarna komt een ding.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "before": "*before* betekent: voordat. Dat past hier niet.",
+            "after": "*after* betekent: na of nadat. Dat past hier niet.",
+            "until": "*until* betekent: tot of totdat. Dat past hier niet."
           }
         },
         {
@@ -350,6 +622,48 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *before*. Typ de hele zin.",
+          "van": "First I lock the door. Then I go to bed.",
+          "vertaling": "Ik doe de deur op slot voordat ik naar bed ga.",
+          "antwoord": "I lock the door before I go to bed.",
+          "ookGoed": ["Before I go to bed, I lock the door."],
+          "waarom": "Achter *before* staat wat daarna komt."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *before*. Typ de hele zin.",
+          "van": "First they eat. Then they play.",
+          "vertaling": "Zij eten voordat ze spelen.",
+          "antwoord": "They eat before they play.",
+          "ookGoed": ["Before they play, they eat."],
+          "waarom": "Achter *before* staat wat daarna komt."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *after*. Typ de hele zin.",
+          "van": "First I work. Then I rest.",
+          "vertaling": "Ik rust uit nadat ik heb gewerkt.",
+          "antwoord": "I rest after I work.",
+          "ookGoed": ["After I work, I rest."],
+          "waarom": "Achter *after* staat wat eerst komt."
+        },
+        {
+          "zin": "He waited ___ the rain stopped.",
+          "antwoord": "until",
+          "ookGoed": {
+            "till": "*till* is een korte vorm van *until*. Dat is ook goed."
+          },
+          "vertaling": "Hij wachtte tot de regen stopte.",
+          "waarom": "*Until* betekent: tot of totdat.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "before": "*before* betekent: voordat. Dat past hier niet.",
+            "after": "*after* betekent: na of nadat. Dat past hier niet.",
+            "during": "*during* betekent: tijdens. Dat past hier niet."
+          }
+        },
+        {
           "zin": "My dad cried ___ the wedding.",
           "antwoord": "during",
           "vertaling": "Mijn vader huilde tijdens de bruiloft.",
@@ -372,20 +686,32 @@
             "until": "*until* betekent: tot of totdat. Dat past hier niet.",
             "during": "*during* betekent: tijdens. Dat past hier niet."
           }
+        },
+        {
+          "zin": "___ dinner I do my homework.",
+          "antwoord": "after",
+          "vertaling": "Na het avondeten maak ik mijn huiswerk.",
+          "waarom": "*After* betekent: na of nadat.",
+          "fout": {
+            "when": "*when* betekent: als, op het moment dat. Dat past hier niet.",
+            "before": "*before* betekent: voordat. Dat past hier niet.",
+            "until": "*until* betekent: tot of totdat. Dat past hier niet.",
+            "during": "*during* betekent: tijdens. Dat past hier niet."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Anna past op Sam en Kim. Mevrouw Smith zegt wat er moet gebeuren. Typ het werkwoord in de *present simple*.",
-      "verhaal": "Anna the babysitter",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ het werkwoord in de *present simple*.",
       "fout": {
         "anders": "Na *when*, *before*, *after* en *until* gebruik je de *present simple*."
       },
       "vragen": [
         {
+          "tekst": "Anna the babysitter",
           "woord": "end",
           "zin": "Mrs Smith says: \"Hi, Anna! We will be back when the film ___.\"",
           "antwoord": "ends",
@@ -548,6 +874,227 @@
             "coming": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
             "does come": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
             "to come": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "tekst": "A note for Dad",
+          "woord": "get",
+          "zin": "Dear Dad, please feed the cat when you ___ home.",
+          "antwoord": "get",
+          "vertaling": "Lieve papa, geef de kat eten als je thuiskomt.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. Bij *you* komt er niets achter het werkwoord: *get*.",
+          "fout": {
+            "will get": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "gets": "Bijna goed. Kijk goed wie of wat het is: *you*. Komt er dan een *s* achter het werkwoord?",
+            "got": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "getted": "Zet er geen *ed* achter. Hier heb je de *present simple* nodig.",
+            "am getting": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is getting": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are getting": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "getting": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "do get": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to get": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "burn",
+          "zin": "Take the pizza out of the oven before it ___!",
+          "antwoord": "burns",
+          "vertaling": "Haal de pizza uit de oven voordat hij aanbrandt!",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. Bij *it* komt er een *s* achter het werkwoord: *burns*.",
+          "fout": {
+            "will burn": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "burn": "Bijna goed. Kijk goed wie of wat het is: *it*. Komt er dan een *s* achter het werkwoord?",
+            "burned": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "am burning": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is burning": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are burning": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "burning": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "does burn": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to burn": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "Don't start the film until Mum ___ back.",
+          "antwoord": "is",
+          "vertaling": "Begin niet met de film tot mama terug is.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. *Mum* is net als *she*. Daar hoort *is* bij.",
+          "fout": {
+            "will be": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "am": "*am* hoort alleen bij *I*. Hier staat *Mum*.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *Mum*.",
+            "be": "Bijna goed. *be* verandert nog. Wie is het?",
+            "was": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "were": "Dat is de *past simple*. Maar het is nog niet gebeurd."
+          }
+        },
+        {
+          "woord": "finish",
+          "zin": "I'll call you after my lesson ___.",
+          "antwoord": "finishes",
+          "vertaling": "Ik bel je nadat mijn les is afgelopen.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. *My lesson*: dat is er één. Dan komt er een *s* achter het werkwoord: *finishes*.",
+          "fout": {
+            "will finish": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "finish": "Bijna goed. Kijk goed wie of wat het is: *my lesson*. Komt er dan een *s* achter het werkwoord?",
+            "finishs": "Bijna goed. Kijk naar het eind van het woord. Hoe schrijf je dat met een *s* erachter?",
+            "finished": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "am finishing": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is finishing": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are finishing": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "finishing": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "does finish": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to finish": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "come",
+          "zin": "Wait in the car until I ___ out.",
+          "antwoord": "come",
+          "vertaling": "Wacht in de auto tot ik naar buiten kom.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. Bij *I* komt er niets achter het werkwoord: *come*.",
+          "fout": {
+            "will come": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "comes": "Bijna goed. Kijk goed wie of wat het is: *I*. Komt er dan een *s* achter het werkwoord?",
+            "came": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "comed": "Zet er geen *ed* achter. Hier heb je de *present simple* nodig.",
+            "am coming": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is coming": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are coming": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "coming": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "do come": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to come": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "eat",
+          "zin": "And save some pizza for me before you ___ it all!",
+          "antwoord": "eat",
+          "vertaling": "En bewaar wat pizza voor mij voordat je alles opeet!",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. Bij *you* komt er niets achter het werkwoord: *eat*.",
+          "fout": {
+            "will eat": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "eats": "Bijna goed. Kijk goed wie of wat het is: *you*. Komt er dan een *s* achter het werkwoord?",
+            "ate": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "eated": "Zet er geen *ed* achter. Hier heb je de *present simple* nodig.",
+            "am eating": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is eating": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are eating": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "eating": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "do eat": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to eat": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "tekst": "The hotel robot",
+          "woord": "arrive",
+          "zin": "Welcome to our hotel! When you ___, a robot will open the door.",
+          "antwoord": "arrive",
+          "vertaling": "Welkom in ons hotel! Als je aankomt, doet een robot de deur open.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. Bij *you* komt er niets achter het werkwoord: *arrive*.",
+          "fout": {
+            "will arrive": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "arrives": "Bijna goed. Kijk goed wie of wat het is: *you*. Komt er dan een *s* achter het werkwoord?",
+            "arrived": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "am arriving": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is arriving": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are arriving": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "arriving": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "do arrive": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to arrive": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "say",
+          "zin": "It will take your bags before you ___ hello.",
+          "antwoord": "say",
+          "vertaling": "Hij pakt je tassen voordat je hallo zegt.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. Bij *you* komt er niets achter het werkwoord: *say*.",
+          "fout": {
+            "will say": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "says": "Bijna goed. Kijk goed wie of wat het is: *you*. Komt er dan een *s* achter het werkwoord?",
+            "said": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "sayed": "Zet er geen *ed* achter. Hier heb je de *present simple* nodig.",
+            "am saying": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is saying": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are saying": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "saying": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "do say": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to say": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "ask",
+          "zin": "When a guest ___ for coffee, the robot brings it in one minute.",
+          "antwoord": "asks",
+          "vertaling": "Als een gast om koffie vraagt, brengt de robot die binnen één minuut.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. *A guest*: dat is er één. Dan komt er een *s* achter het werkwoord: *asks*.",
+          "fout": {
+            "will ask": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "ask": "Bijna goed. Kijk goed wie of wat het is: *a guest*. Komt er dan een *s* achter het werkwoord?",
+            "asked": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "am asking": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is asking": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are asking": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "asking": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "does ask": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to ask": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "have",
+          "zin": "It waits at the table until everyone ___ a drink.",
+          "antwoord": "has",
+          "vertaling": "Hij wacht bij de tafel tot iedereen drinken heeft.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. *Everyone*: dat is er één, net als *he* of *she*. Daar hoort *has* bij.",
+          "fout": {
+            "will have": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "have": "Bijna goed. Kijk goed wie of wat het is: *everyone*. Komt er dan een *s* achter het werkwoord?",
+            "haves": "Bijna goed. Kijk naar het eind van het woord. Hoe schrijf je dat met een *s* erachter?",
+            "had": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "haved": "Zet er geen *ed* achter. Hier heb je de *present simple* nodig.",
+            "am having": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is having": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are having": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "having": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "does have": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to have": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "go",
+          "zin": "It never stops before the last guest ___ to bed.",
+          "antwoord": "goes",
+          "vertaling": "Hij stopt nooit voordat de laatste gast naar bed gaat.",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. *The last guest*: dat is er één. Dan komt er een *s* achter het werkwoord: *goes*.",
+          "fout": {
+            "will go": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "go": "Bijna goed. Kijk goed wie of wat het is: *the last guest*. Komt er dan een *s* achter het werkwoord?",
+            "gos": "Bijna goed. Kijk naar het eind van het woord. Hoe schrijf je dat met een *s* erachter?",
+            "went": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "goed": "Zet er geen *ed* achter. Hier heb je de *present simple* nodig.",
+            "am going": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "is going": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "are going": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "going": "Met *ing* zeg je wat er nu bezig is. Hier heb je de *present simple* nodig.",
+            "does go": "Je hebt hier geen *do* of *does* nodig. Het is geen vraag en er staat geen niet.",
+            "to go": "Bijna goed. Hier hoort geen *to*."
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "And when its battery ___ empty, the robot sleeps too!",
+          "antwoord": "is",
+          "vertaling": "En als zijn batterij leeg is, slaapt de robot ook!",
+          "waarom": "Hier heb je de *present simple* nodig, zonder *will*. *Its battery*: dat is er één, net als *it*. Daar hoort *is* bij.",
+          "fout": {
+            "will be": "Na *when*, *before*, *after* en *until* gebruik je geen *will*, ook niet als het over straks gaat.",
+            "am": "*am* hoort alleen bij *I*. Hier staat *its battery*.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *its battery*.",
+            "be": "Bijna goed. *be* verandert nog. Wie is het?",
+            "was": "Dat is de *past simple*. Maar het is nog niet gebeurd.",
+            "were": "Dat is de *past simple*. Maar het is nog niet gebeurd."
           }
         }
       ]

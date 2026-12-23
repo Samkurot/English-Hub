@@ -2,7 +2,7 @@
   "id": "past-questions",
   "niveau": "a2",
   "titel": "Past simple: questions",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vragen stellen in de *past simple*.",
   "uitleg": [
     {
@@ -42,12 +42,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Maak de vraag of het antwoord af.",
       "vragen": [
         {
           "zin": "What ___ you eat last night?",
-          "opties": ["do", "were", "did"],
+          "opties": ["did", "do", "were"],
           "antwoord": "did",
           "vertaling": "Wat heb jij gisteravond gegeten?",
           "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
@@ -79,8 +79,19 @@
           }
         },
         {
+          "zin": "How ___ he break his phone?",
+          "opties": ["did", "was", "were"],
+          "antwoord": "did",
+          "vertaling": "Hoe heeft hij zijn telefoon kapotgemaakt?",
+          "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
+          "fout": {
+            "was": "Er staat al een werkwoord: *break*. Dan heb je *was* niet nodig.",
+            "were": "Er staat al een werkwoord: *break*. Dan heb je *were* niet nodig."
+          }
+        },
+        {
           "zin": "When did the film ___?",
-          "opties": ["starts", "start", "started"],
+          "opties": ["starts", "started", "start"],
           "antwoord": "start",
           "vertaling": "Wanneer begon de film?",
           "waarom": "Na *did* komt het hele werkwoord: *start*.",
@@ -90,14 +101,59 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Where did she found it?", "Where did she find it?", "Where did she finds it?"],
+          "antwoord": "Where did she find it?",
+          "vertaling": "Waar heeft zij het gevonden?",
+          "waarom": "Na *did* komt het hele werkwoord: *find*.",
+          "fout": {
+            "Where did she found it?": "*did* laat al zien dat het voorbij is. Het werkwoord erachter verandert dan niet meer.",
+            "Where did she finds it?": "*did* laat al zien dat het voorbij is. Het werkwoord erachter verandert dan niet meer."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Were they at home last night?", "Did they at home last night?", "Was they at home last night?"],
+          "antwoord": "Were they at home last night?",
+          "vertaling": "Waren zij gisteravond thuis?",
+          "waarom": "Er staat geen ander werkwoord. Dan gebruik je geen *did*. Bij *they* hoort *were*.",
+          "fout": {
+            "Did they at home last night?": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
+            "Was they at home last night?": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *they*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "We were on the beach.",
+          "opties": ["When were you on Sunday?", "Who were you on Sunday?", "Where were you on Sunday?"],
+          "antwoord": "Where were you on Sunday?",
+          "vertaling": "Wij waren op het strand.\nWaar waren jullie zondag?",
+          "waarom": "Het antwoord is een plek: op het strand. Dan vraag je met *Where*.",
+          "fout": {
+            "When were you on Sunday?": "*When* betekent: wanneer. Past dat bij het antwoord?",
+            "Who were you on Sunday?": "*Who* betekent: wie. Past dat bij het antwoord?"
+          }
+        },
+        {
           "zin": "___ did you run? Because I was late.",
-          "opties": ["when", "who", "why"],
+          "opties": ["when", "why", "who"],
           "antwoord": "why",
           "vertaling": "Waarom rende jij? Omdat ik te laat was.",
           "waarom": "Het antwoord begint met *because*: omdat. Dan is de vraag: waarom?",
           "fout": {
             "when": "*when* betekent: wanneer. Het antwoord is hier geen tijd.",
             "who": "*who* betekent: wie. Het antwoord is hier geen persoon."
+          }
+        },
+        {
+          "zin": "What ___ the answer?",
+          "opties": ["did", "was", "were"],
+          "antwoord": "was",
+          "vertaling": "Wat was het antwoord?",
+          "waarom": "Er staat geen ander werkwoord. Dan gebruik je geen *did*. *The answer*: dat is er één, net als *it*. Daar hoort *was* bij.",
+          "fout": {
+            "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
+            "were": "*were* hoort bij *you*, *we* en *they*. Hier staat *the answer*."
           }
         },
         {
@@ -113,7 +169,7 @@
         },
         {
           "zin": "Who did you ___ at the party?",
-          "opties": ["meet", "met", "meeting"],
+          "opties": ["met", "meet", "meeting"],
           "antwoord": "meet",
           "vertaling": "Wie heb jij ontmoet op het feest?",
           "waarom": "Na *did* komt het hele werkwoord: *meet*.",
@@ -124,7 +180,7 @@
         },
         {
           "zin": "Where did they ___ that dog?",
-          "opties": ["buy", "bought", "buys"],
+          "opties": ["bought", "buy", "buys"],
           "antwoord": "buy",
           "vertaling": "Waar hebben zij die hond gekocht?",
           "waarom": "Na *did* komt het hele werkwoord: *buy*.",
@@ -134,8 +190,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "What did the doctor ___?",
+          "foutWoord": "said",
+          "antwoord": "say",
+          "vertaling": "Wat zei de dokter?",
+          "waarom": "Na *did* komt het hele werkwoord: *say*.",
+          "tip": "Het gaat over vroeger. Kijk naar het woord na het vraagwoord, en naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Where ___ you at lunch?",
+          "foutWoord": "was",
+          "antwoord": "were",
+          "vertaling": "Waar was jij tijdens de lunch?",
+          "waarom": "Er staat geen ander werkwoord. Dan gebruik je geen *did*. Bij *you* hoort *were*.",
+          "tip": "Het gaat over vroeger. Kijk naar het woord na het vraagwoord, en naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "When ___ they arrive?",
+          "foutWoord": "do",
+          "antwoord": "did",
+          "vertaling": "Wanneer kwamen zij aan?",
+          "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
+          "tip": "Het gaat over vroeger. Kijk naar het woord na het vraagwoord, en naar het werkwoord erachter."
+        },
+        {
+          "zin": "What time did you ___?",
+          "opties": ["leave", "left", "leaving"],
+          "antwoord": "leave",
+          "vertaling": "Hoe laat ging jij weg?",
+          "waarom": "Na *did* komt het hele werkwoord: *leave*.",
+          "fout": {
+            "left": "*did* laat al zien dat het voorbij is. Het werkwoord erachter verandert dan niet meer.",
+            "leaving": "Na *did* komt geen *ing*."
+          }
+        },
+        {
           "zin": "Was the water cold? No, it ___.",
-          "opties": ["didn't", "wasn't", "weren't"],
+          "opties": ["didn't", "weren't", "wasn't"],
           "antwoord": "wasn't",
           "vertaling": "Was het water koud? Nee.",
           "waarom": "Een kort antwoord heeft hetzelfde woord als de vraag: *was*. Bij *no* wordt dat *wasn't*.",
@@ -153,6 +250,17 @@
           "fout": {
             "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
             "was": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *your friends*."
+          }
+        },
+        {
+          "zin": "Did they win? No, they ___.",
+          "opties": ["weren't", "won", "didn't"],
+          "antwoord": "didn't",
+          "vertaling": "Hebben zij gewonnen? Nee.",
+          "waarom": "De vraag begint met *Did*. Dan is het korte antwoord *didn't*.",
+          "fout": {
+            "weren't": "Kijk hoe de vraag begint. Welk woord komt dan terug?",
+            "won": "Kijk hoe de vraag begint. Welk woord komt dan terug?"
           }
         }
       ]
@@ -177,6 +285,12 @@
           "waarom": "Eerst het vraagwoord: *what*. Dan *did* met wie: *you*. Dan het hele werkwoord: *buy*."
         },
         {
+          "vertaling": "Wat aten zij in het restaurant?",
+          "woorden": ["at", "eat", "restaurant", "did", "what", "the", "they"],
+          "antwoord": "What did they eat at the restaurant?",
+          "waarom": "Eerst het vraagwoord: *what*. Dan *did* met wie: *they*. Dan het hele werkwoord: *eat*."
+        },
+        {
           "vertaling": "Waar ging zij heen op vakantie?",
           "woorden": ["she", "holiday", "did", "go", "on", "where"],
           "antwoord": "Where did she go on holiday?",
@@ -189,10 +303,46 @@
           "waarom": "Eerst het vraagwoord: *who*. Dan *did* met wie: *she*. Dan het hele werkwoord: *phone*."
         },
         {
+          "vertaling": "Waar was het station?",
+          "woorden": ["station", "the", "was", "where"],
+          "antwoord": "Where was the station?",
+          "waarom": "Eerst het vraagwoord: *where*. Dan *was*, en dan wie of wat: *the station*."
+        },
+        {
+          "opdracht": "Maak een vraag over vroeger. Begin met het vraagwoord. Eén woord blijft over.",
+          "vertaling": "Wat schreef zij op de muur?",
+          "woorden": ["the", "write", "what", "wrote", "she", "on", "did", "wall"],
+          "over": "wrote",
+          "antwoord": "What did she write on the wall?",
+          "waarom": "Eerst het vraagwoord: *what*. Dan *did* met wie: *she*. Dan het hele werkwoord: *write*."
+        },
+        {
+          "opdracht": "Maak een vraag over vroeger. Begin met het vraagwoord. Eén woord blijft over.",
+          "vertaling": "Waar was jij gistermorgen?",
+          "woorden": ["were", "where", "yesterday", "morning", "did", "you"],
+          "over": "did",
+          "antwoord": "Where were you yesterday morning?",
+          "waarom": "Eerst het vraagwoord: *where*. Dan *were*, en dan wie of wat: *you*."
+        },
+        {
+          "opdracht": "Maak een vraag over vroeger. Begin met het vraagwoord. Eén woord blijft over.",
+          "vertaling": "Hoe heeft hij de deur geopend?",
+          "woorden": ["the", "door", "does", "did", "he", "open", "how"],
+          "over": "does",
+          "antwoord": "How did he open the door?",
+          "waarom": "Eerst het vraagwoord: *how*. Dan *did* met wie: *he*. Dan het hele werkwoord: *open*."
+        },
+        {
           "vertaling": "Wanneer was jij in Parijs?",
           "woorden": ["were", "you", "in", "Paris", "when"],
           "antwoord": "When were you in Paris?",
           "waarom": "Eerst het vraagwoord: *when*. Dan *were*, en dan wie of wat: *you*."
+        },
+        {
+          "vertaling": "Waarom heb jij je fiets verkocht?",
+          "woorden": ["you", "bike", "your", "did", "sell", "why"],
+          "antwoord": "Why did you sell your bike?",
+          "waarom": "Eerst het vraagwoord: *why*. Dan *did* met wie: *you*. Dan het hele werkwoord: *sell*."
         },
         {
           "vertaling": "Hoe kwamen zij op school?",
@@ -201,10 +351,40 @@
           "waarom": "Eerst het vraagwoord: *how*. Dan *did* met wie: *they*. Dan het hele werkwoord: *get*."
         },
         {
+          "vertaling": "Wanneer heeft jouw broer jou gebeld?",
+          "woorden": ["brother", "you", "call", "did", "when", "your"],
+          "antwoord": "When did your brother call you?",
+          "waarom": "Eerst het vraagwoord: *when*. Dan *did* met wie: *your brother*. Dan het hele werkwoord: *call*."
+        },
+        {
           "vertaling": "Waarom ging hij zo vroeg weg?",
           "woorden": ["did", "early", "leave", "why", "he", "so"],
           "antwoord": "Why did he leave so early?",
           "waarom": "Eerst het vraagwoord: *why*. Dan *did* met wie: *he*. Dan het hele werkwoord: *leave*."
+        },
+        {
+          "opdracht": "Vraag naar de plek. Begin met *Where*.",
+          "van": "They went to Italy.",
+          "vertaling": "Waar gingen zij naartoe?",
+          "woorden": ["go", "did", "they", "where"],
+          "antwoord": "Where did they go?",
+          "waarom": "Eerst het vraagwoord. Dan *did*, wie, en het hele werkwoord."
+        },
+        {
+          "opdracht": "Vraag naar de tijd. Begin met *When*.",
+          "van": "She came home at six.",
+          "vertaling": "Wanneer kwam zij thuis?",
+          "woorden": ["home", "come", "when", "did", "she"],
+          "antwoord": "When did she come home?",
+          "waarom": "Eerst het vraagwoord. Dan *did*, wie, en het hele werkwoord."
+        },
+        {
+          "opdracht": "Vraag wat hij kocht. Begin met *What*.",
+          "van": "He bought a guitar.",
+          "vertaling": "Wat heeft hij gekocht?",
+          "woorden": ["he", "what", "did", "buy"],
+          "antwoord": "What did he buy?",
+          "waarom": "Eerst het vraagwoord. Dan *did*, wie, en het hele werkwoord."
         },
         {
           "vertaling": "Wat was de naam van de film?",
@@ -213,10 +393,22 @@
           "waarom": "Eerst het vraagwoord: *what*. Dan *was*, en dan wie of wat: *the name*."
         },
         {
+          "vertaling": "Waarom waren de kaartjes zo goedkoop?",
+          "woorden": ["the", "tickets", "so", "were", "cheap", "why"],
+          "antwoord": "Why were the tickets so cheap?",
+          "waarom": "Eerst het vraagwoord: *why*. Dan *were*, en dan wie of wat: *the tickets*."
+        },
+        {
           "vertaling": "Hoe laat begon de wedstrijd?",
           "woorden": ["start", "did", "the", "time", "match", "what"],
           "antwoord": "What time did the match start?",
           "waarom": "Eerst het vraagwoord: *what time*. Dan *did* met wie: *the match*. Dan het hele werkwoord: *start*."
+        },
+        {
+          "vertaling": "Wie zag hij op het feest?",
+          "woorden": ["at", "he", "who", "the", "see", "did", "party"],
+          "antwoord": "Who did he see at the party?",
+          "waarom": "Eerst het vraagwoord: *who*. Dan *did* met wie: *he*. Dan het hele werkwoord: *see*."
         }
       ]
     },
@@ -264,6 +456,16 @@
           }
         },
         {
+          "zin": "Why ___ she laugh?",
+          "antwoord": "did",
+          "vertaling": "Waarom lachte zij?",
+          "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
+          "fout": {
+            "was": "Er staat al een werkwoord: *laugh*. Dan heb je *was* niet nodig.",
+            "were": "Er staat al een werkwoord: *laugh*. Dan heb je *were* niet nodig."
+          }
+        },
+        {
           "zin": "How ___ the exams?",
           "antwoord": "were",
           "vertaling": "Hoe waren de examens?",
@@ -274,6 +476,42 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "were",
+          "zin": "Where ___ you park the car?",
+          "antwoord": "did",
+          "vertaling": "Waar heb jij de auto geparkeerd?",
+          "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
+          "fout": {
+            "was": "Er staat al een werkwoord: *park*. Dan heb je *was* niet nodig.",
+            "were": "Er staat al een werkwoord: *park*. Dan heb je *were* niet nodig."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "were",
+          "zin": "Who ___ that man in the garden?",
+          "antwoord": "was",
+          "vertaling": "Wie was die man in de tuin?",
+          "waarom": "Er staat geen ander werkwoord. Dan gebruik je geen *did*. *That man*: dat is er één, net als *it*. Daar hoort *was* bij.",
+          "fout": {
+            "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
+            "were": "*were* hoort bij *you*, *we* en *they*. Hier staat *that man*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "was",
+          "zin": "What ___ Sam draw?",
+          "antwoord": "did",
+          "vertaling": "Wat heeft Sam getekend?",
+          "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
+          "fout": {
+            "was": "Er staat al een werkwoord: *draw*. Dan heb je *was* niet nodig.",
+            "were": "Er staat al een werkwoord: *draw*. Dan heb je *were* niet nodig."
+          }
+        },
+        {
           "zin": "Why ___ they so angry?",
           "antwoord": "were",
           "vertaling": "Waarom waren zij zo boos?",
@@ -281,6 +519,16 @@
           "fout": {
             "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
             "was": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *they*."
+          }
+        },
+        {
+          "zin": "How old ___ your dog?",
+          "antwoord": "was",
+          "vertaling": "Hoe oud was jouw hond?",
+          "waarom": "Er staat geen ander werkwoord. Dan gebruik je geen *did*. *Your dog*: dat is er één, net als *it*. Daar hoort *was* bij.",
+          "fout": {
+            "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
+            "were": "*were* hoort bij *you*, *we* en *they*. Hier staat *your dog*."
           }
         },
         {
@@ -314,6 +562,40 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Vraag naar de plek. Begin met *Where*. Typ de hele zin.",
+          "van": "She lost her keys in the park.",
+          "vertaling": "Waar is zij haar sleutels kwijtgeraakt?",
+          "antwoord": "Where did she lose her keys?",
+          "waarom": "Eerst het vraagwoord. Dan *did*, wie, en het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vraag naar de tijd. Begin met *When*. Typ de hele zin.",
+          "van": "The concert started at nine.",
+          "vertaling": "Wanneer begon het concert?",
+          "antwoord": "When did the concert start?",
+          "waarom": "Eerst het vraagwoord. Dan *did*, wie, en het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "They were angry.",
+          "vertaling": "Waren zij boos?",
+          "antwoord": "Were they angry?",
+          "waarom": "Er staat geen ander werkwoord. Dan zet je *were* vooraan."
+        },
+        {
+          "zin": "___ the shops open on Sunday?",
+          "antwoord": "were",
+          "vertaling": "Waren de winkels zondag open?",
+          "waarom": "Er staat geen ander werkwoord. Dan gebruik je geen *did*. *The shops*: dat zijn er meer, net als *they*. Daar hoort *were* bij.",
+          "fout": {
+            "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
+            "was": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *the shops*."
+          }
+        },
+        {
           "zin": "Where ___ Emma lose her bag?",
           "antwoord": "did",
           "vertaling": "Waar raakte Emma haar tas kwijt?",
@@ -332,6 +614,16 @@
             "did": "Met *did* moet er nog een werkwoord volgen, zoals *go* of *eat*. Dat staat hier niet.",
             "was": "*was* hoort bij *I*, *he*, *she* en *it*. Hier staat *those boys*."
           }
+        },
+        {
+          "zin": "How ___ they find us?",
+          "antwoord": "did",
+          "vertaling": "Hoe hebben zij ons gevonden?",
+          "waarom": "Je vraagt wat iemand deed. Dan gebruik je *did*, met het hele werkwoord erachter.",
+          "fout": {
+            "was": "Er staat al een werkwoord: *find*. Dan heb je *was* niet nodig.",
+            "were": "Er staat al een werkwoord: *find*. Dan heb je *were* niet nodig."
+          }
         }
       ]
     },
@@ -339,14 +631,14 @@
       "type": "typen",
       "moeilijk": 3,
       "titel": "Maak het gesprek af",
-      "opdracht": "Maak de vragen van papa af. Gebruik de woorden die erbij staan. Alles is al voorbij.",
-      "verhaal": "Where were you last night?",
+      "opdracht": "Maak de vragen af. Gebruik de woorden die erbij staan. Alles is al voorbij.",
       "woordUitleg": "Gebruik deze woorden",
       "fout": {
         "anders": "De volgorde is: *did*, wie, het hele werkwoord. Staat er *be*? Dan gebruik je *was* of *were*, en dan wie."
       },
       "vragen": [
         {
+          "tekst": "Where were you last night?",
           "woord": "you + go",
           "zin": "Dad: Hi, Sam! Where ___ last night?",
           "antwoord": "did you go",
@@ -478,6 +770,207 @@
             "you left": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
             "don't you leave": "*do* is voor nu. Hier is het al voorbij.",
             "do you leave": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "tekst": "Back from holiday",
+          "woord": "you + stay",
+          "zin": "Eva: Welcome back! Where ___?",
+          "antwoord": "did you stay",
+          "vertaling": "Eva: Welkom terug! Waar heb je gelogeerd?",
+          "waarom": "Eerst *did*, dan wie: *you*. Dan het hele werkwoord: *stay*.",
+          "fout": {
+            "didn't you stayed": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did you stayed": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "you didn't stay": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you did stay": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you stay": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "you stayed": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't you stay": "*do* is voor nu. Hier is het al voorbij.",
+            "do you stay": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "it + be",
+          "zin": "Leo: In a small hotel.\nEva: ___ nice?",
+          "antwoord": "was it",
+          "vertaling": "Leo: In een klein hotel.\nEva: Was het leuk?",
+          "waarom": "*be* wordt vroeger *was* of *were*. In een vraag staat dat voor wie: *was it*.",
+          "fout": {
+            "were it": "Bijna goed. *were* hoort niet bij *it*.",
+            "it was": "Bijna goed. Bij een vraag draai je de woorden om.",
+            "did it be": "Bij *be* gebruik je geen *did*.",
+            "is it": "Dat is voor nu. Hier is het al voorbij.",
+            "are it": "Dat is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "you + do",
+          "zin": "Leo: Yes!\nEva: What ___ all day?",
+          "antwoord": "did you do",
+          "vertaling": "Leo: Ja!\nEva: Wat deed je de hele dag?",
+          "waarom": "Eerst *did*, dan wie: *you*. Dan het hele werkwoord: *do*.",
+          "fout": {
+            "didn't you did": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did you did": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "you didn't do": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you did do": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you do": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "you did": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't you do": "*do* is voor nu. Hier is het al voorbij.",
+            "do you do": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "you + be",
+          "zin": "Leo: I learned to surf.\nEva: ___ scared?",
+          "antwoord": "were you",
+          "vertaling": "Leo: Ik leerde surfen.\nEva: Was je bang?",
+          "waarom": "*be* wordt vroeger *was* of *were*. In een vraag staat dat voor wie: *were you*.",
+          "fout": {
+            "was you": "Bijna goed. *was* hoort niet bij *you*.",
+            "you were": "Bijna goed. Bij een vraag draai je de woorden om.",
+            "did you be": "Bij *be* gebruik je geen *did*.",
+            "is you": "Dat is voor nu. Hier is het al voorbij.",
+            "are you": "Dat is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "you + fall",
+          "zin": "Leo: A little.\nEva: How often ___?",
+          "antwoord": "did you fall",
+          "vertaling": "Leo: Een beetje.\nEva: Hoe vaak ben je gevallen?",
+          "waarom": "Eerst *did*, dan wie: *you*. Dan het hele werkwoord: *fall*.",
+          "fout": {
+            "didn't you fell": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did you fell": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "you didn't fall": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you did fall": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you fall": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "you fell": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't you fall": "*do* is voor nu. Hier is het al voorbij.",
+            "do you fall": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "you + meet",
+          "zin": "Leo: About fifty times!\nEva: And who ___?",
+          "antwoord": "did you meet",
+          "vertaling": "Leo: Ongeveer vijftig keer!\nEva: En wie heb je ontmoet?",
+          "waarom": "Eerst *did*, dan wie: *you*. Dan het hele werkwoord: *meet*.",
+          "fout": {
+            "didn't you met": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did you met": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "you didn't meet": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you did meet": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you meet": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "you met": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't you meet": "*do* is voor nu. Hier is het al voorbij.",
+            "do you meet": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "tekst": "The broken window",
+          "woord": "it + happen",
+          "zin": "Teacher: The window is broken! When ___?",
+          "antwoord": "did it happen",
+          "vertaling": "Docent: Het raam is kapot! Wanneer gebeurde het?",
+          "waarom": "Eerst *did*, dan wie: *it*. Dan het hele werkwoord: *happen*.",
+          "fout": {
+            "didn't it happened": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did it happened": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "it didn't happen": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "it did happen": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "it happen": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "it happened": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't it happen": "*do* is voor nu. Hier is het al voorbij.",
+            "do it happen": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "you + be",
+          "zin": "Tim: Ten minutes ago.\nTeacher: Where ___ then?",
+          "antwoord": "were you",
+          "vertaling": "Tim: Tien minuten geleden.\nDocent: Waar waren jullie toen?",
+          "waarom": "*be* wordt vroeger *was* of *were*. In een vraag staat dat voor wie: *were you*.",
+          "fout": {
+            "was you": "Bijna goed. *was* hoort niet bij *you*.",
+            "you were": "Bijna goed. Bij een vraag draai je de woorden om.",
+            "did you be": "Bij *be* gebruik je geen *did*.",
+            "is you": "Dat is voor nu. Hier is het al voorbij.",
+            "are you": "Dat is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "Sam + kick",
+          "zin": "Tim: We played outside.\nTeacher: ___ the ball?",
+          "antwoord": "did Sam kick",
+          "vertaling": "Tim: Wij speelden buiten.\nDocent: Heeft Sam de bal geschopt?",
+          "waarom": "Eerst *did*, dan wie: *Sam*. Dan het hele werkwoord: *kick*.",
+          "fout": {
+            "didn't sam kicked": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did sam kicked": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "sam didn't kick": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "sam did kick": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "sam kick": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "sam kicked": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't sam kick": "*do* is voor nu. Hier is het al voorbij.",
+            "do sam kick": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "you + not tell",
+          "zin": "Tim: No, Adam did.\nTeacher: Why ___ me?",
+          "antwoord": "didn't you tell",
+          "ookGoed": {
+            "did you not tell": "*Why did you not tell me?* kan ook."
+          },
+          "vertaling": "Tim: Nee, dat deed Adam.\nDocent: Waarom hebben jullie het mij niet verteld?",
+          "waarom": "Een vraag met niet begint met *didn't*. Dan wie en het hele werkwoord: *tell*.",
+          "fout": {
+            "didn't you told": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did you told": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "you didn't tell": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you did tell": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you tell": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "you told": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't you tell": "*do* is voor nu. Hier is het al voorbij.",
+            "do you tell": "*do* is voor nu. Hier is het al voorbij.",
+            "did you tell": "Bijna goed. Er staat ook *not* bij."
+          }
+        },
+        {
+          "woord": "you + say",
+          "zin": "Tim: We were afraid.\nTeacher: ___ sorry to the neighbour?",
+          "antwoord": "did you say",
+          "vertaling": "Tim: Wij waren bang.\nDocent: Hebben jullie sorry gezegd tegen de buurman?",
+          "waarom": "Eerst *did*, dan wie: *you*. Dan het hele werkwoord: *say*.",
+          "fout": {
+            "didn't you said": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did you said": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "you didn't say": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you did say": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "you say": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "you said": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't you say": "*do* is voor nu. Hier is het al voorbij.",
+            "do you say": "*do* is voor nu. Hier is het al voorbij."
+          }
+        },
+        {
+          "woord": "he + answer",
+          "zin": "Tim: Yes, we did.\nTeacher: And what ___?",
+          "antwoord": "did he answer",
+          "vertaling": "Tim: Ja.\nDocent: En wat antwoordde hij?",
+          "waarom": "Eerst *did*, dan wie: *he*. Dan het hele werkwoord: *answer*.",
+          "fout": {
+            "didn't he answered": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "did he answered": "Bijna goed. *did* laat al zien dat het voorbij is. Het werkwoord verandert dan niet meer.",
+            "he didn't answer": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "he did answer": "Bijna goed. Bij een vraag staat *did* voor wie.",
+            "he answer": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "he answered": "Dit is nog geen vraag. Welk woord hoort er vooraan?",
+            "don't he answer": "*do* is voor nu. Hier is het al voorbij.",
+            "do he answer": "*do* is voor nu. Hier is het al voorbij."
           }
         }
       ]

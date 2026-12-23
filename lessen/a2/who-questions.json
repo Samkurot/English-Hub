@@ -2,7 +2,7 @@
   "id": "who-questions",
   "niveau": "a2",
   "titel": "Subject and object questions",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les weet je wanneer je *do* of *did* nodig hebt in een vraag met *who* of *what*.",
   "uitleg": [
     {
@@ -50,12 +50,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Met of zonder *did*? Kijk naar het antwoord.",
       "vragen": [
         {
           "zin": "Who ___ the window? Tom broke it.",
-          "opties": ["did break", "broke", "breaks"],
+          "opties": ["did break", "breaks", "broke"],
           "antwoord": "broke",
           "vertaling": "Wie heeft het raam gebroken? Tom heeft het gebroken.",
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *broke*.",
@@ -66,7 +66,7 @@
         },
         {
           "zin": "Who ___ in town? I met Adam.",
-          "opties": ["did you meet", "you met", "met you"],
+          "opties": ["you met", "met you", "did you meet"],
           "antwoord": "did you meet",
           "vertaling": "Wie heb je in de stad ontmoet? Ik heb Adam ontmoet.",
           "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
@@ -87,6 +87,17 @@
           }
         },
         {
+          "zin": "Who ___ this parcel? My aunt sent it.",
+          "opties": ["sent", "did send", "sends"],
+          "antwoord": "sent",
+          "vertaling": "Wie heeft dit pakje gestuurd? Mijn tante heeft het gestuurd.",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *sent*.",
+          "fout": {
+            "did send": "De vraag is wie of wat het doet. Heb je dan *do* of *did* nodig?",
+            "sends": "Kijk naar het antwoord. Welke vorm van het werkwoord past erbij?"
+          }
+        },
+        {
           "zin": "What ___ yesterday? There was a fire.",
           "opties": ["happened", "did happen", "happens"],
           "antwoord": "happened",
@@ -95,6 +106,42 @@
           "fout": {
             "did happen": "De vraag is wie of wat het doet. Heb je dan *do* of *did* nodig?",
             "happens": "Kijk naar het antwoord. Welke vorm van het werkwoord past erbij?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "There is mud on the floor!",
+          "opties": ["Who did come in with dirty shoes?", "Who did you come in with dirty shoes?", "Who came in with dirty shoes?"],
+          "antwoord": "Who came in with dirty shoes?",
+          "vertaling": "Er ligt modder op de vloer!\nWie kwam er met vieze schoenen binnen?",
+          "waarom": "De vraag is wie het deed. Dan heb je geen *did* nodig: *came in*.",
+          "fout": {
+            "Who did come in with dirty shoes?": "Bijna goed. De vraag is wie het deed. Heb je dan *did* nodig?",
+            "Who did you come in with dirty shoes?": "Je vraagt juist wie het was. Past *you* er dan bij?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I heard you on the phone.",
+          "opties": ["Who did you talk to?", "Who you talked to?", "Who talked you to?"],
+          "antwoord": "Who did you talk to?",
+          "vertaling": "Ik hoorde je aan de telefoon.\nMet wie praatte je?",
+          "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "Who you talked to?": "Je weet al wie het doet. Welk klein woord heb je dan nodig?",
+            "Who talked you to?": "Je weet al wie het doet. Welk klein woord heb je dan nodig?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "This cake looks lovely!",
+          "opties": ["Who did make it?", "Who made it?", "Who make it?"],
+          "antwoord": "Who made it?",
+          "vertaling": "Deze taart ziet er heerlijk uit!\nWie heeft hem gemaakt?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *made*.",
+          "fout": {
+            "Who did make it?": "De vraag is wie of wat het doet. Heb je dan *do* of *did* nodig?",
+            "Who make it?": "*Who* is net als *he*. Past *make* daarbij? En is de taart al klaar?"
           }
         },
         {
@@ -109,8 +156,19 @@
           }
         },
         {
+          "zin": "What ___ on Sunday? They went to the zoo.",
+          "opties": ["did they do", "they did", "did they did"],
+          "antwoord": "did they do",
+          "vertaling": "Wat hebben zij zondag gedaan? Zij gingen naar de dierentuin.",
+          "waarom": "Je weet al wie het doet: *they*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "they did": "Je weet al wie het doet. Welk klein woord heb je dan nodig?",
+            "did they did": "Bijna goed. Na *did* komt het hele werkwoord."
+          }
+        },
+        {
           "zin": "How many people ___ to the party? About fifty.",
-          "opties": ["did come", "coming", "came"],
+          "opties": ["did come", "came", "coming"],
           "antwoord": "came",
           "vertaling": "Hoeveel mensen kwamen er naar het feest? Ongeveer vijftig.",
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *came*.",
@@ -121,7 +179,7 @@
         },
         {
           "zin": "What ___? I ate a pizza.",
-          "opties": ["ate you", "did you eat", "you ate"],
+          "opties": ["did you eat", "ate you", "you ate"],
           "antwoord": "did you eat",
           "vertaling": "Wat heb je gegeten? Ik heb een pizza gegeten.",
           "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
@@ -132,7 +190,7 @@
         },
         {
           "zin": "Who ___ some cake? Me!",
-          "opties": ["wants", "does want", "want"],
+          "opties": ["does want", "wants", "want"],
           "antwoord": "wants",
           "vertaling": "Wie wil er taart? Ik!",
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *wants*. Er komt een *s* achter, net als bij *he*.",
@@ -142,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Who ___ you invite to your party? I invited Adam.",
+          "foutWoord": "do",
+          "antwoord": "did",
+          "vertaling": "Wie heb je voor je feest uitgenodigd? Ik heb Adam uitgenodigd.",
+          "waarom": "Je weet al wie het doet: *you*. En het is al gebeurd: *I invited Adam*. Dan gebruik je *did*.",
+          "tip": "Staat er *did* in de zin? En hoort er na *who* een *s* achter het werkwoord?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Who ___ next door?",
+          "foutWoord": "live",
+          "antwoord": "lives",
+          "vertaling": "Wie woont hiernaast?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *lives*. Er komt een *s* achter, net als bij *he*.",
+          "tip": "Staat er *did* in de zin? En hoort er na *who* een *s* achter het werkwoord?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "What did you ___ in the museum?",
+          "foutWoord": "saw",
+          "antwoord": "see",
+          "vertaling": "Wat heb je in het museum gezien?",
+          "waarom": "Na *did* komt het hele werkwoord: *see*.",
+          "tip": "Staat er *did* in de zin? En hoort er na *who* een *s* achter het werkwoord?"
+        },
+        {
+          "zin": "Who ___ the answer? I do!",
+          "opties": ["does know", "know", "knows"],
+          "antwoord": "knows",
+          "vertaling": "Wie weet het antwoord? Ik!",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *knows*. Er komt een *s* achter, net als bij *he*.",
+          "fout": {
+            "does know": "De vraag is wie of wat het doet. Heb je dan *do* of *did* nodig?",
+            "know": "Na *who* is het net als bij *he*. Wat komt er dan achter het werkwoord?"
+          }
+        },
+        {
           "zin": "Who ___ Mum phone? She phoned Grandma.",
-          "opties": ["does", "was", "did"],
+          "opties": ["does", "did", "was"],
           "antwoord": "did",
           "vertaling": "Wie heeft mama gebeld? Zij heeft oma gebeld.",
           "waarom": "Je weet al wie het doet: *Mum*. Dan gebruik je *did* en het hele werkwoord.",
@@ -161,6 +260,17 @@
           "fout": {
             "did win": "De vraag is wie of wat het doet. Heb je dan *do* of *did* nodig?",
             "winning": "Kijk naar het antwoord. Welke vorm van het werkwoord past erbij?"
+          }
+        },
+        {
+          "zin": "Who ___ Adam sit next to? He sits next to Sam.",
+          "opties": ["do", "does", "is"],
+          "antwoord": "does",
+          "vertaling": "Naast wie zit Adam? Hij zit naast Sam.",
+          "waarom": "Je weet al wie het doet: *Adam*. Dan gebruik je *does* en het hele werkwoord.",
+          "fout": {
+            "do": "*do* past niet bij één persoon.",
+            "is": "*sit* is een gewoon werkwoord. Dan gebruik je geen *is*."
           }
         }
       ]
@@ -181,6 +291,12 @@
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *ate*."
         },
         {
+          "vertaling": "Wie heeft deze foto gemaakt?",
+          "woorden": ["took", "who", "photo", "this"],
+          "antwoord": "Who took this photo?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *took*."
+        },
+        {
           "vertaling": "Wie heb je gisteren ontmoet?",
           "woorden": ["you", "meet", "yesterday", "who", "did"],
           "antwoord": "Who did you meet yesterday?",
@@ -193,10 +309,46 @@
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *what*, dan het werkwoord: *makes*."
         },
         {
+          "vertaling": "Wie hebben zij in Londen bezocht?",
+          "woorden": ["visit", "they", "who", "London", "did", "in"],
+          "antwoord": "Who did they visit in London?",
+          "waarom": "Je weet al wie het doet: *they*. Dan komt *did* ervoor."
+        },
+        {
+          "opdracht": "Is de vraag wie het doet? Of weet je dat al? Eén woord blijft over.",
+          "vertaling": "Wie heeft jou met je huiswerk geholpen?",
+          "woorden": ["your", "homework", "with", "did", "you", "who", "helped"],
+          "over": "did",
+          "antwoord": "Who helped you with your homework?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *helped*."
+        },
+        {
+          "opdracht": "Is de vraag wie het doet? Of weet je dat al? Eén woord blijft over.",
+          "vertaling": "Wat vond hij in zijn schoen?",
+          "woorden": ["he", "did", "find", "what", "shoe", "his", "in", "found"],
+          "over": "found",
+          "antwoord": "What did he find in his shoe?",
+          "waarom": "Je weet al wie het doet: *he*. Dan komt *did* ervoor."
+        },
+        {
+          "opdracht": "Is de vraag wie het doet? Of weet je dat al? Eén woord blijft over.",
+          "vertaling": "Wie wil er iets drinken?",
+          "woorden": ["drink", "does", "who", "wants", "a"],
+          "over": "does",
+          "antwoord": "Who wants a drink?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *wants*."
+        },
+        {
           "vertaling": "Wie kent jouw zus in Parijs?",
           "woorden": ["does", "Paris", "sister", "in", "know", "your", "who"],
           "antwoord": "Who does your sister know in Paris?",
           "waarom": "Je weet al wie het doet: *your sister*. Dan komt *does* ervoor."
+        },
+        {
+          "vertaling": "Wat is er met je arm gebeurd?",
+          "woorden": ["arm", "your", "happened", "what", "to"],
+          "antwoord": "What happened to your arm?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *what*, dan het werkwoord: *happened*."
         },
         {
           "vertaling": "Wie heeft deze brief geschreven?",
@@ -205,10 +357,40 @@
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *wrote*."
         },
         {
+          "vertaling": "Wat doet jouw oom op het vliegveld?",
+          "woorden": ["at", "airport", "your", "do", "what", "uncle", "the", "does"],
+          "antwoord": "What does your uncle do at the airport?",
+          "waarom": "Je weet al wie het doet: *your uncle*. Dan komt *does* ervoor."
+        },
+        {
           "vertaling": "Wat zei hij tegen jou?",
           "woorden": ["say", "to", "did", "he", "what", "you"],
           "antwoord": "What did he say to you?",
           "waarom": "Je weet al wie het doet: *he*. Dan komt *did* ervoor."
+        },
+        {
+          "opdracht": "Je weet niet wie het is. Vraag het met *who*.",
+          "van": "Somebody found my bag.",
+          "vertaling": "Wie heeft mijn tas gevonden?",
+          "woorden": ["found", "who", "bag", "my"],
+          "antwoord": "Who found my bag?",
+          "waarom": "De vraag is wie het doet. Dan heb je geen *do* of *did* nodig."
+        },
+        {
+          "opdracht": "Je weet niet wie het is. Vraag het met *who*.",
+          "van": "Somebody works here at night.",
+          "vertaling": "Wie werkt hier 's nachts?",
+          "woorden": ["here", "who", "night", "works", "at"],
+          "antwoord": "Who works here at night?",
+          "waarom": "De vraag is wie het doet. Dan heb je geen *do* of *did* nodig."
+        },
+        {
+          "opdracht": "Vraag het met *who* en *did*.",
+          "van": "She phoned somebody.",
+          "vertaling": "Wie heeft zij gebeld?",
+          "woorden": ["did", "phone", "she", "who"],
+          "antwoord": "Who did she phone?",
+          "waarom": "Je weet al wie het deed: *she*. Dan gebruik je *did* en het hele werkwoord."
         },
         {
           "vertaling": "Wie zit er naast jou?",
@@ -217,10 +399,22 @@
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *sits*."
         },
         {
+          "vertaling": "Van wie krijg jij Franse les?",
+          "woorden": ["teaches", "French", "who", "you"],
+          "antwoord": "Who teaches you French?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *who*, dan het werkwoord: *teaches*."
+        },
+        {
           "vertaling": "Hoeveel leerlingen haalden de toets?",
           "woorden": ["pupils", "the", "many", "test", "how", "passed"],
           "antwoord": "How many pupils passed the test?",
           "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *how many pupils*, dan het werkwoord: *passed*."
+        },
+        {
+          "vertaling": "Hoeveel kinderen wonen er in deze straat?",
+          "woorden": ["live", "this", "how", "street", "many", "in", "children"],
+          "antwoord": "How many children live in this street?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig. Eerst *how many children*, dan het werkwoord: *live*."
         }
       ]
     },
@@ -298,6 +492,25 @@
           }
         },
         {
+          "woord": "drive",
+          "zin": "Who ___ the school bus? Mr Jones drives it.",
+          "antwoord": "drives",
+          "vertaling": "Wie rijdt er op de schoolbus? Meneer Jones rijdt erop.",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *drives*. Er komt een *s* achter, net als bij *he*.",
+          "fout": {
+            "did drive": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did drives": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does drive": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does drives": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do drive": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do drives": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "drive": "Bijna goed. *drive* moet nog veranderen. Na *who* is het net als bij *he*.",
+            "drove": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "driving": "Hier heb je geen *ing* nodig.",
+            "is driving": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
           "woord": "she + buy",
           "zin": "What ___? She bought a hat.",
           "antwoord": "did she buy",
@@ -316,6 +529,71 @@
             "did buy she": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
             "do she buy": "Kijk nog eens. Is het nu, of is het al gebeurd?",
             "does she buy": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "did open",
+          "zin": "Who ___ my letter?",
+          "antwoord": "opened",
+          "ookGoed": {
+            "has opened": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "Wie heeft mijn brief opengemaakt?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *opened*.",
+          "fout": {
+            "did open": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did opened": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does open": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does opened": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do open": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do opened": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "open": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "opens": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "opening": "Hier heb je geen *ing* nodig.",
+            "is opening": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "cooked you",
+          "zin": "What ___ last night?",
+          "antwoord": "did you cook",
+          "ookGoed": {
+            "have you cooked": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "Wat heb je gisteravond gekookt?",
+          "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "you cooked": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "cooked you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "you cook": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "cook you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "did you cooked": "Bijna goed. Na *did* komt het hele werkwoord.",
+            "you did cook": "Bijna goed. De eerste twee woorden staan andersom.",
+            "did cook you": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
+            "do you cook": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "does you cook": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "play",
+          "zin": "Who ___ the piano in your family?",
+          "antwoord": "plays",
+          "vertaling": "Wie speelt er bij jullie thuis piano?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *plays*. Er komt een *s* achter, net als bij *he*.",
+          "fout": {
+            "did play": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did plays": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does play": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does plays": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do play": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do plays": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "play": "Bijna goed. *play* moet nog veranderen. Na *who* is het net als bij *he*.",
+            "played": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "playing": "Hier heb je geen *ing* nodig.",
+            "is playing": "Hier heb je geen *ing* nodig."
           }
         },
         {
@@ -338,6 +616,27 @@
             "happens": "Kijk nog eens. Is het nu, of is het al gebeurd?",
             "happening": "Hier heb je geen *ing* nodig.",
             "is happening": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "he + visit",
+          "zin": "Who ___? He visited his aunt.",
+          "antwoord": "did he visit",
+          "ookGoed": {
+            "has he visited": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "Wie heeft hij bezocht? Hij heeft zijn tante bezocht.",
+          "waarom": "Je weet al wie het doet: *he*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "he visited": "Bijna goed. Je weet al wie het doet: *he*. Welk klein woord mist er nog?",
+            "visited he": "In het Nederlands staat het zo. In het Engels heb je nog een klein woord nodig.",
+            "he visit": "Bijna goed. Je weet al wie het doet: *he*. Welk klein woord mist er nog?",
+            "visit he": "In het Nederlands staat het zo. In het Engels heb je nog een klein woord nodig.",
+            "did he visited": "Bijna goed. Na *did* komt het hele werkwoord.",
+            "he did visit": "Bijna goed. De eerste twee woorden staan andersom.",
+            "did visit he": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
+            "do he visit": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "does he visit": "Kijk nog eens. Is het nu, of is het al gebeurd?"
           }
         },
         {
@@ -404,6 +703,54 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Je weet niet wie het is. Vraag het met *who*. Typ de hele zin.",
+          "van": "Somebody closed the window.",
+          "vertaling": "Wie heeft het raam dichtgedaan?",
+          "antwoord": "Who closed the window?",
+          "ookGoed": ["Who has closed the window?"],
+          "waarom": "De vraag is wie het doet. Dan heb je geen *do* of *did* nodig."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vraag het met *what* en *did*. Typ de hele zin.",
+          "van": "They lost something.",
+          "vertaling": "Wat zijn zij kwijtgeraakt?",
+          "antwoord": "What did they lose?",
+          "waarom": "Je weet al wie het deed: *they*. Dan gebruik je *did* en het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Je weet niet wie het is. Vraag het met *who*. Typ de hele zin.",
+          "van": "Somebody needs this chair.",
+          "vertaling": "Wie heeft deze stoel nodig?",
+          "antwoord": "Who needs this chair?",
+          "waarom": "De vraag is wie het doet. Dan heb je geen *do* of *did* nodig."
+        },
+        {
+          "woord": "make",
+          "zin": "What ___ that noise? The cat made it.",
+          "antwoord": "made",
+          "ookGoed": {
+            "has made": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "Wat maakte dat geluid? De kat maakte het.",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *made*.",
+          "fout": {
+            "did make": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did made": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does make": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does made": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do make": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do made": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "make": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "makes": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "maked": "Bijna goed. Dit werkwoord is onregelmatig.",
+            "making": "Hier heb je geen *ing* nodig.",
+            "is making": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
           "woord": "play",
           "zin": "Who ___ the drums? My brother plays the drums.",
           "antwoord": "plays",
@@ -444,15 +791,32 @@
             "telling": "Hier heb je geen *ing* nodig.",
             "is telling": "Hier heb je geen *ing* nodig."
           }
+        },
+        {
+          "woord": "they + eat",
+          "zin": "What ___? They eat grass.",
+          "antwoord": "do they eat",
+          "vertaling": "Wat eten zij? Zij eten gras.",
+          "waarom": "Je weet al wie het doet: *they*. Dan gebruik je *do* en het hele werkwoord.",
+          "fout": {
+            "they eats": "Bijna goed. Je weet al wie het doet: *they*. Welk klein woord mist er nog?",
+            "eats they": "In het Nederlands staat het zo. In het Engels heb je nog een klein woord nodig.",
+            "they eat": "Bijna goed. Je weet al wie het doet: *they*. Welk klein woord mist er nog?",
+            "eat they": "In het Nederlands staat het zo. In het Engels heb je nog een klein woord nodig.",
+            "do they eats": "Bijna goed. Na *do* komt het hele werkwoord.",
+            "they do eat": "Bijna goed. De eerste twee woorden staan andersom.",
+            "do eat they": "Kijk naar de volgorde: eerst *do*, dan wie, en dan het werkwoord.",
+            "does they eat": "*does* past niet bij *they*.",
+            "did they eat": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Papa zoekt zijn taart. Lees eerst de Nederlandse zin en typ dan de goede vorm.",
-      "verhaal": "Where is the cake?",
+      "titel": "Maak de teksten af",
+      "opdracht": "Lees eerst de Nederlandse zin en typ dan de goede vorm.",
       "vertalingVooraf": true,
       "woordUitleg": "Gebruik",
       "fout": {
@@ -460,6 +824,7 @@
       },
       "vragen": [
         {
+          "tekst": "Where is the cake?",
           "woord": "eat",
           "zin": "The chocolate cake is gone! \"Who ___ my cake?\" asks Dad.",
           "antwoord": "ate",
@@ -623,6 +988,244 @@
             "happens": "Kijk nog eens. Is het nu, of is het al gebeurd?",
             "happening": "Hier heb je geen *ing* nodig.",
             "is happening": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "tekst": "Leo's secret cake",
+          "woord": "make",
+          "zin": "There is a big pink cake on the table. \"Who ___ it?\" asks Grandma.",
+          "antwoord": "made",
+          "ookGoed": {
+            "has made": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "Er staat een grote roze taart op de tafel. \"Wie heeft hem gemaakt?\" vraagt oma.",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *made*.",
+          "fout": {
+            "did make": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did made": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does make": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does made": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do make": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do made": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "make": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "makes": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "maked": "Bijna goed. Dit werkwoord is onregelmatig.",
+            "making": "Hier heb je geen *ing* nodig.",
+            "is making": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "you + put",
+          "zin": "\"I did!\" says Leo.\n\"Well done! And what ___ in it?\"",
+          "antwoord": "did you put",
+          "ookGoed": {
+            "have you put": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "\"Ik!\" zegt Leo.\n\"Goed gedaan! En wat heb je erin gedaan?\"",
+          "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "you put": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "put you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "you did put": "Bijna goed. De eerste twee woorden staan andersom.",
+            "did put you": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
+            "do you put": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "does you put": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
+        },
+        {
+          "woord": "want",
+          "zin": "\"That's a secret,\" says Leo. \"Who ___ the first piece?\"",
+          "antwoord": "wants",
+          "vertaling": "\"Dat is een geheim,\" zegt Leo. \"Wie wil het eerste stuk?\"",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *wants*. Er komt een *s* achter, net als bij *he*.",
+          "fout": {
+            "did want": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did wants": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does want": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does wants": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do want": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do wants": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "want": "Bijna goed. *want* moet nog veranderen. Na *who* is het net als bij *he*.",
+            "wanted": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "wanting": "Hier heb je geen *ing* nodig.",
+            "is wanting": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "happen",
+          "zin": "Grandpa takes a bite. His face is red! \"What ___ to Grandpa?\" asks Mum.",
+          "antwoord": "happened",
+          "ookGoed": {
+            "has happened": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "Opa neemt een hap. Zijn gezicht is rood! \"Wat is er met opa gebeurd?\" vraagt mama.",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *happened*.",
+          "fout": {
+            "did happen": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did happened": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does happen": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does happened": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do happen": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do happened": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "happen": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "happens": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "happening": "Hier heb je geen *ing* nodig.",
+            "is happening": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "you + take",
+          "zin": "\"Leo! Which bottle ___ from the cupboard?\"",
+          "antwoord": "did you take",
+          "ookGoed": {
+            "have you taken": "Dat kan ook. Met *has* of *have* zeg je dat het net gebeurd is."
+          },
+          "vertaling": "\"Leo! Welke fles heb je uit de kast gepakt?\"",
+          "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "you took": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "took you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "you take": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "take you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "did you took": "Bijna goed. Na *did* komt het hele werkwoord.",
+            "you did take": "Bijna goed. De eerste twee woorden staan andersom.",
+            "did take you": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
+            "do you take": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "does you take": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
+        },
+        {
+          "woord": "like",
+          "zin": "\"The hot sauce!\" says Leo. \"Who ___ spicy cake?\"",
+          "antwoord": "likes",
+          "vertaling": "\"De hete saus!\" zegt Leo. \"Wie houdt er van pittige taart?\"",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *likes*. Er komt een *s* achter, net als bij *he*.",
+          "fout": {
+            "did like": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did likes": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does like": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does likes": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do like": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do likes": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "like": "Bijna goed. *like* moet nog veranderen. Na *who* is het net als bij *he*.",
+            "liked": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "liking": "Hier heb je geen *ing* nodig.",
+            "is liking": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "tekst": "Detective Emma",
+          "woord": "see",
+          "zin": "Mr Jones: My lunch is gone!\nEmma: Who ___ it last?",
+          "antwoord": "saw",
+          "vertaling": "Meneer Jones: Mijn lunch is weg!\nEmma: Wie zag hem het laatst?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *saw*.",
+          "fout": {
+            "did see": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did saw": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does see": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does saw": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do see": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do saw": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "see": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "sees": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "seed": "Bijna goed. Dit werkwoord is onregelmatig.",
+            "seen": "Bijna goed. Die vorm gebruik je na *has* of *have*.",
+            "seeing": "Hier heb je geen *ing* nodig.",
+            "is seeing": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "you + go",
+          "zin": "Mr Jones: I did. It was on my desk.\nEmma: And where ___ after that?",
+          "antwoord": "did you go",
+          "vertaling": "Meneer Jones: Ik. Hij lag op mijn bureau.\nEmma: En waar ging u daarna heen?",
+          "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "you went": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "went you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "you go": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "go you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "did you went": "Bijna goed. Na *did* komt het hele werkwoord.",
+            "you did go": "Bijna goed. De eerste twee woorden staan andersom.",
+            "did go you": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
+            "do you go": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "does you go": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
+        },
+        {
+          "woord": "stay",
+          "zin": "Mr Jones: To the library.\nEmma: Who ___ in the classroom?",
+          "antwoord": "stayed",
+          "vertaling": "Meneer Jones: Naar de bibliotheek.\nEmma: Wie bleef er in het lokaal?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *stayed*.",
+          "fout": {
+            "did stay": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did stayed": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does stay": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does stayed": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do stay": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do stayed": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "stay": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "stays": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "staying": "Hier heb je geen *ing* nodig.",
+            "is staying": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "you + have",
+          "zin": "Mr Jones: Nobody. Only the fish!\nEmma: Hm. What ___ for lunch today?",
+          "antwoord": "did you have",
+          "vertaling": "Meneer Jones: Niemand. Alleen de vis!\nEmma: Hm. Wat had u vandaag als lunch?",
+          "waarom": "Je weet al wie het doet: *you*. Dan gebruik je *did* en het hele werkwoord.",
+          "fout": {
+            "you had": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "had you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "you have": "Bijna goed. Je weet al wie het doet: *you*. Welk klein woord mist er nog?",
+            "have you": "Dan vraag je wie het deed. Maar dat weet je al: *you*. Welk klein woord heb je nodig?",
+            "did you had": "Bijna goed. Na *did* komt het hele werkwoord.",
+            "you did have": "Bijna goed. De eerste twee woorden staan andersom.",
+            "did have you": "Kijk naar de volgorde: eerst *did*, dan wie, en dan het werkwoord.",
+            "do you have": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "does you have": "Kijk nog eens. Is het nu, of is het al gebeurd?"
+          }
+        },
+        {
+          "woord": "have",
+          "zin": "Mr Jones: Two cheese sandwiches.\nEmma: And who ___ cheese on his tie?",
+          "antwoord": "has",
+          "vertaling": "Meneer Jones: Twee boterhammen met kaas.\nEmma: En wie heeft er kaas op zijn das?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *has*. Het is net als bij *he*.",
+          "fout": {
+            "did have": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did has": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does have": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does has": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do have": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do has": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "have": "Bijna goed. *have* moet nog veranderen. Na *who* is het net als bij *he*.",
+            "had": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "having": "Hier heb je geen *ing* nodig.",
+            "is having": "Hier heb je geen *ing* nodig."
+          }
+        },
+        {
+          "woord": "need",
+          "zin": "Mr Jones: Oh! I ate them already!\nEmma: Yes, sir. Who ___ a holiday?",
+          "antwoord": "needs",
+          "vertaling": "Meneer Jones: O! Ik heb ze al opgegeten!\nEmma: Ja, meneer. Wie heeft er vakantie nodig?",
+          "waarom": "De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig: *needs*. Er komt een *s* achter, net als bij *he*.",
+          "fout": {
+            "did need": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "did needs": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does need": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "does needs": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do need": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "do needs": "Bijna goed. De vraag is wie of wat het doet. Dan heb je geen *do* of *did* nodig.",
+            "need": "Bijna goed. *need* moet nog veranderen. Na *who* is het net als bij *he*.",
+            "needed": "Kijk nog eens. Is het nu, of is het al gebeurd?",
+            "needing": "Hier heb je geen *ing* nodig.",
+            "is needing": "Hier heb je geen *ing* nodig."
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "all-every-both",
   "niveau": "a2",
   "titel": "Quantifiers: all, every, both",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je praten over alle, elke, allebei en andere.",
   "uitleg": [
     {
@@ -53,12 +53,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Alle, elke, allebei of andere? Kies wat past.",
       "vragen": [
         {
           "zin": "I have breakfast ___ morning.",
-          "opties": ["all", "both", "every"],
+          "opties": ["all", "every", "both"],
           "antwoord": "every",
           "vertaling": "Ik ontbijt elke morgen.",
           "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
@@ -80,7 +80,7 @@
         },
         {
           "zin": "Lisa has two brothers. ___ of them play football.",
-          "opties": ["every", "another", "both"],
+          "opties": ["both", "every", "another"],
           "antwoord": "both",
           "vertaling": "Lisa heeft twee broers. Zij voetballen allebei.",
           "waarom": "*Both* betekent: allebei. Het gaat over twee.",
@@ -90,8 +90,19 @@
           }
         },
         {
+          "zin": "I brush my teeth ___ evening.",
+          "opties": ["every", "all", "both"],
+          "antwoord": "every",
+          "vertaling": "Ik poets elke avond mijn tanden.",
+          "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Past dat hier?",
+            "both": "*both* betekent: allebei. Gaat het hier over twee?"
+          }
+        },
+        {
           "zin": "This cup is dirty. Can I have ___ one?",
-          "opties": ["another", "other", "all"],
+          "opties": ["other", "all", "another"],
           "antwoord": "another",
           "vertaling": "Dit kopje is vies. Mag ik een ander kopje?",
           "waarom": "*Another* betekent: een andere, of nog een. Het gaat over één ding.",
@@ -101,8 +112,42 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["All child gets a balloon.", "Both child gets a balloon.", "Every child gets a balloon."],
+          "antwoord": "Every child gets a balloon.",
+          "vertaling": "Elk kind krijgt een ballon.",
+          "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
+          "fout": {
+            "All child gets a balloon.": "*all* betekent: alle, of de hele. Past dat hier?",
+            "Both child gets a balloon.": "*both* betekent: allebei. Gaat het hier over twee?"
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Here is one shoe.",
+          "opties": ["Where is the another shoe?", "Where is the other shoe?", "Where is the every shoe?"],
+          "antwoord": "Where is the other shoe?",
+          "vertaling": "Hier is één schoen.\nWaar is de andere schoen?",
+          "waarom": "*Other* betekent: andere. Er staat al een woord voor: *the*.",
+          "fout": {
+            "Where is the another shoe?": "In *another* zit al *an*. Hier staat al een woord voor: *the*.",
+            "Where is the every shoe?": "*every* betekent: elke. Daarna komt één ding, zonder *s*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["All the lights were on.", "All the lights was on.", "All the lights is on."],
+          "antwoord": "All the lights were on.",
+          "vertaling": "Alle lampen waren aan.",
+          "waarom": "Na *all* komen meer dingen: *lights*. Daar hoort *were* bij.",
+          "fout": {
+            "All the lights was on.": "*was* gebruik je bij één ding. Gaat het hier over één lamp?",
+            "All the lights is on.": "*is* gebruik je bij één ding. Gaat het hier over één lamp?"
+          }
+        },
+        {
           "zin": "Every student ___ a locker.",
-          "opties": ["has", "have", "are"],
+          "opties": ["have", "are", "has"],
           "antwoord": "has",
           "vertaling": "Elke leerling heeft een kluisje.",
           "waarom": "Na *every* komt één persoon. Dan gebruik je *has*.",
@@ -112,8 +157,19 @@
           }
         },
         {
+          "zin": "___ the shops are closed today.",
+          "opties": ["every", "all", "another"],
+          "antwoord": "all",
+          "vertaling": "Alle winkels zijn vandaag dicht.",
+          "waarom": "*All* betekent: alle. Daarna komen meer dingen.",
+          "fout": {
+            "every": "*every* betekent: elke. Daarna komt één ding, zonder *s*.",
+            "another": "*another* betekent: een andere, of nog een. Past dat hier?"
+          }
+        },
+        {
           "zin": "All my cousins ___ coming.",
-          "opties": ["is", "are", "has"],
+          "opties": ["is", "has", "are"],
           "antwoord": "are",
           "vertaling": "Al mijn neven en nichten komen.",
           "waarom": "Na *all* komen meer personen. Dan gebruik je *are*.",
@@ -124,7 +180,7 @@
         },
         {
           "zin": "The glass is full. Hold it with ___ hands.",
-          "opties": ["every", "both", "another"],
+          "opties": ["both", "every", "another"],
           "antwoord": "both",
           "vertaling": "Het glas is vol. Houd het met twee handen vast.",
           "waarom": "*Both* betekent: allebei. Het gaat over twee.",
@@ -135,7 +191,7 @@
         },
         {
           "zin": "Tom is here, but where are the ___ players?",
-          "opties": ["other", "another", "every"],
+          "opties": ["another", "every", "other"],
           "antwoord": "other",
           "vertaling": "Tom is hier, maar waar zijn de andere spelers?",
           "waarom": "*Other* betekent: andere. Er staat al een woord voor: *the*.",
@@ -145,8 +201,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Every ___ has a laptop.",
+          "foutWoord": "students",
+          "antwoord": "student",
+          "vertaling": "Elke leerling heeft een laptop.",
+          "waarom": "Na *every* komt één ding of één persoon, zonder *s*: *student*.",
+          "tip": "Gaat het over één, over twee of over alles? Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Hold the ball with ___ hands.",
+          "foutWoord": "every",
+          "antwoord": "both",
+          "vertaling": "Houd de bal met beide handen vast.",
+          "waarom": "*Both* betekent: allebei. Het gaat over twee.",
+          "tip": "Gaat het over één, over twee of over alles? Welk woord past daar niet bij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Can I have ___ biscuit?",
+          "foutWoord": "other",
+          "antwoord": "another",
+          "vertaling": "Mag ik nog een koekje?",
+          "waarom": "*Another* betekent: een andere, of nog een. Het gaat over één ding.",
+          "tip": "Gaat het over één, over twee of over alles? Welk woord past daar niet bij?"
+        },
+        {
+          "zin": "We have two goats. ___ of them are white.",
+          "opties": ["both", "every", "another"],
+          "antwoord": "both",
+          "vertaling": "Wij hebben twee geiten. Ze zijn allebei wit.",
+          "waarom": "*Both* betekent: allebei. Het gaat over twee.",
+          "fout": {
+            "every": "*every* betekent: elke. Daarna komt één ding, zonder *s*.",
+            "another": "*another* betekent: een andere, of nog een. Past dat hier?"
+          }
+        },
+        {
           "zin": "We go to France every ___.",
-          "opties": ["summers", "the summer", "summer"],
+          "opties": ["summers", "summer", "the summer"],
           "antwoord": "summer",
           "vertaling": "Wij gaan elke zomer naar Frankrijk.",
           "waarom": "Na *every* komt één ding, zonder *s*.",
@@ -164,6 +261,17 @@
           "fout": {
             "both": "*both* betekent: allebei. Gaat het hier over twee?",
             "other": "*other* betekent: andere. Past dat hier?"
+          }
+        },
+        {
+          "zin": "I don't like this song. Let's sing ___ one.",
+          "opties": ["other", "another", "all"],
+          "antwoord": "another",
+          "vertaling": "Ik vind dit lied niet mooi. Laten we een ander zingen.",
+          "waarom": "*Another* betekent: een andere, of nog een. Het gaat over één ding.",
+          "fout": {
+            "other": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "all": "*all* betekent: alle, of de hele. Past dat hier?"
           }
         }
       ]
@@ -185,6 +293,12 @@
           "waarom": "Eerst *I*. Dan *see*. Dan *him*. Dan *every morning*."
         },
         {
+          "vertaling": "Elk raam is open.",
+          "woorden": ["open", "every", "is", "window"],
+          "antwoord": "Every window is open.",
+          "waarom": "Eerst *every window*. Dan *is*. Dan *open*."
+        },
+        {
           "vertaling": "Geen van mijn vrienden woont hier.",
           "woorden": ["live", "my", "none", "here", "of", "friends"],
           "antwoord": "None of my friends live here.",
@@ -198,10 +312,47 @@
           "waarom": "Eerst *both my parents*. Dan *work*. Dan *in a hospital*."
         },
         {
+          "vertaling": "Ik heb alle foto's gezien.",
+          "woorden": ["photos", "all", "saw", "I", "the"],
+          "antwoord": "I saw all the photos.",
+          "waarom": "Eerst *I*. Dan *saw*. Dan *all*. Dan *the photos*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Het sneeuwde de hele nacht.",
+          "woorden": ["every", "night", "it", "all", "snowed"],
+          "over": "every",
+          "antwoord": "It snowed all night.",
+          "ookGoed": ["All night it snowed."],
+          "waarom": "Eerst *it*. Dan *snowed*. Dan *all night*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Elke kamer heeft een tv.",
+          "woorden": ["room", "has", "a", "TV", "every", "have"],
+          "over": "have",
+          "antwoord": "Every room has a TV.",
+          "waarom": "Eerst *every room*. Dan *has*. Dan *a TV*."
+        },
+        {
+          "opdracht": "Maak een zin of een vraag. Eén woord blijft over.",
+          "vertaling": "Ik ken allebei je broers.",
+          "woorden": ["know", "both", "I", "your", "all", "brothers"],
+          "over": "all",
+          "antwoord": "I know both your brothers.",
+          "waarom": "Eerst *I*. Dan *know*. Dan *both*. Dan *your brothers*."
+        },
+        {
           "vertaling": "Mag ik nog een stuk taart?",
           "woorden": ["another", "I", "have", "cake", "piece", "of", "can"],
           "antwoord": "Can I have another piece of cake?",
           "waarom": "Eerst *can*. Dan *I*. Dan *have*. Dan *another piece*. Dan *of cake*."
+        },
+        {
+          "vertaling": "Allebei de teams zijn heel moe.",
+          "woorden": ["teams", "both", "very", "tired", "are"],
+          "antwoord": "Both teams are very tired.",
+          "waarom": "Eerst *both teams*. Dan *are*. Dan *very tired*."
         },
         {
           "vertaling": "Elk kind krijgt een cadeau.",
@@ -210,10 +361,40 @@
           "waarom": "Eerst *every child*. Dan *gets*. Dan *a present*."
         },
         {
+          "vertaling": "We hebben nog een stoel nodig.",
+          "woorden": ["another", "chair", "we", "need"],
+          "antwoord": "We need another chair.",
+          "waarom": "Eerst *we*. Dan *need*. Dan *another*. Dan *chair*."
+        },
+        {
           "vertaling": "Waar zijn de andere schoenen?",
           "woorden": ["the", "shoes", "where", "are", "other"],
           "antwoord": "Where are the other shoes?",
           "waarom": "Eerst *where*. Dan *are*. Dan *the other*. Dan *shoes*."
+        },
+        {
+          "opdracht": "Zeg het met *every*.",
+          "van": "All the students have a book.",
+          "vertaling": "Elke leerling heeft een boek.",
+          "woorden": ["book", "student", "a", "has", "every"],
+          "antwoord": "Every student has a book.",
+          "waarom": "Na *every* komt één ding of één persoon. Daar hoort ook het werkwoord van één bij."
+        },
+        {
+          "opdracht": "Zeg het met *every*.",
+          "van": "All the houses are white.",
+          "vertaling": "Elk huis is wit.",
+          "woorden": ["is", "house", "every", "white"],
+          "antwoord": "Every house is white.",
+          "waarom": "Na *every* komt één ding of één persoon. Daar hoort ook het werkwoord van één bij."
+        },
+        {
+          "opdracht": "Zeg het met *all the*.",
+          "van": "Every child was ill.",
+          "vertaling": "Alle kinderen waren ziek.",
+          "woorden": ["children", "ill", "all", "were", "the"],
+          "antwoord": "All the children were ill.",
+          "waarom": "Na *all the* komen meer dingen of personen. Daar hoort *were* bij."
         },
         {
           "vertaling": "Zij was de hele week ziek.",
@@ -223,10 +404,23 @@
           "waarom": "Eerst *she*. Dan *was*. Dan *ill*. Dan *all week*."
         },
         {
+          "vertaling": "Zij belt elk weekend haar oma.",
+          "woorden": ["every", "weekend", "she", "phones", "grandma", "her"],
+          "antwoord": "She phones her grandma every weekend.",
+          "ookGoed": ["Every weekend she phones her grandma."],
+          "waarom": "Eerst *she*. Dan *phones*. Dan *her grandma*. Dan *every weekend*."
+        },
+        {
           "vertaling": "Ik vind allebei de kleuren mooi.",
           "woorden": ["both", "like", "colours", "I"],
           "antwoord": "I like both colours.",
           "waarom": "Eerst *I*. Dan *like*. Dan *both colours*."
+        },
+        {
+          "vertaling": "De andere kinderen zijn buiten.",
+          "woorden": ["children", "other", "are", "the", "outside"],
+          "antwoord": "The other children are outside.",
+          "waarom": "Eerst *the other*. Dan *children*. Dan *are*. Dan *outside*."
         }
       ]
     },
@@ -289,6 +483,24 @@
           }
         },
         {
+          "zin": "She goes running ___ morning.",
+          "antwoord": "every",
+          "ookGoed": {
+            "each": "*each* betekent bijna hetzelfde als *every*. Dat is ook goed."
+          },
+          "vertaling": "Zij gaat elke ochtend hardlopen.",
+          "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "This pen doesn't work. I need ___ one.",
           "antwoord": "another",
           "vertaling": "Deze pen doet het niet. Ik heb een andere nodig.",
@@ -304,6 +516,60 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "every",
+          "zin": "We stayed in bed ___ morning.",
+          "antwoord": "all",
+          "vertaling": "We bleven de hele ochtend in bed.",
+          "waarom": "*All morning* betekent: de hele ochtend.",
+          "fout": {
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "another",
+          "zin": "Where are the ___ books?",
+          "antwoord": "other",
+          "vertaling": "Waar zijn de andere boeken?",
+          "waarom": "*Other* betekent: andere. Er staat al een woord voor: *the*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "In *another* zit al *an*. Hier staat al een woord voor: *the*.",
+            "an other": "In *another* zit al *an*. Hier staat al een woord voor: *the*.",
+            "others": "Bijna goed. Er komt nog een ding achter. Dan staat er geen *s*.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "all",
+          "zin": "There is a café in ___ village.",
+          "antwoord": "every",
+          "ookGoed": {
+            "each": "*each* betekent bijna hetzelfde als *every*. Dat is ook goed."
+          },
+          "vertaling": "Er is een café in elk dorp.",
+          "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "He plays the guitar ___ evening.",
           "antwoord": "every",
           "ookGoed": {
@@ -314,6 +580,21 @@
           "fout": {
             "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
             "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "___ my sisters are taller than me.",
+          "antwoord": "both",
+          "vertaling": "Allebei mijn zussen zijn langer dan ik.",
+          "waarom": "*Both* betekent: allebei. Het gaat over twee.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
             "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
             "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
             "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
@@ -367,6 +648,45 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *every*. Typ de hele zin.",
+          "van": "All the rooms have a balcony.",
+          "vertaling": "Elke kamer heeft een balkon.",
+          "antwoord": "Every room has a balcony.",
+          "waarom": "Na *every* komt één ding of één persoon. Daar hoort ook het werkwoord van één bij."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *every*. Typ de hele zin.",
+          "van": "All the buses are full.",
+          "vertaling": "Elke bus is vol.",
+          "antwoord": "Every bus is full.",
+          "waarom": "Na *every* komt één ding of één persoon. Daar hoort ook het werkwoord van één bij."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het met *all the*. Typ de hele zin.",
+          "van": "Every door was open.",
+          "vertaling": "Alle deuren waren open.",
+          "antwoord": "All the doors were open.",
+          "waarom": "Na *all the* komen meer dingen of personen. Daar hoort *were* bij."
+        },
+        {
+          "zin": "I'm still hungry. I want ___ sandwich.",
+          "antwoord": "another",
+          "vertaling": "Ik heb nog steeds honger. Ik wil nog een boterham.",
+          "waarom": "*Another* betekent: een andere, of nog een. Het gaat over één ding.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "other": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "an other": "Bijna goed. Schrijf het als één woord.",
+            "others": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
           "zin": "We played outside ___ day.",
           "antwoord": "all",
           "vertaling": "Wij speelden de hele dag buiten.",
@@ -395,21 +715,36 @@
             "others": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
             "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
           }
+        },
+        {
+          "zin": "He ate ___ the strawberries!",
+          "antwoord": "all",
+          "vertaling": "Hij heeft alle aardbeien opgegeten!",
+          "waarom": "*All* betekent: alle. Daarna komen meer dingen.",
+          "fout": {
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Kijk naar de Nederlandse zin. Typ *all*, *every*, *both*, *another* of *other*.",
-      "verhaal": "The twins next door",
       "vertalingVooraf": true,
       "fout": {
         "anders": "Kies uit vijf woorden: *all*, *every*, *both*, *another* of *other*."
       },
       "vragen": [
         {
+          "tekst": "The twins next door",
           "zin": "Finn and Jack are twins. ___ boys have red hair.",
           "antwoord": "both",
           "vertaling": "Finn en Jack zijn een tweeling. De jongens hebben allebei rood haar.",
@@ -528,6 +863,194 @@
           "fout": {
             "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
             "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "tekst": "My two grandmas",
+          "zin": "I have two grandmas, and ___ of them are great cooks.",
+          "antwoord": "both",
+          "vertaling": "Ik heb twee oma's, en ze kunnen allebei geweldig koken.",
+          "waarom": "*Both* betekent: allebei. Het gaat over twee.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "Grandma Rose makes soup ___ Sunday.",
+          "antwoord": "every",
+          "ookGoed": {
+            "each": "*each* betekent bijna hetzelfde als *every*. Dat is ook goed."
+          },
+          "vertaling": "Oma Rose maakt elke zondag soep.",
+          "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "She puts ___ the vegetables from her garden in it.",
+          "antwoord": "all",
+          "vertaling": "Zij doet er alle groente uit haar tuin in.",
+          "waarom": "*All* betekent: alle. Daarna komen meer dingen.",
+          "fout": {
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "My ___ grandma lives in Turkey.",
+          "antwoord": "other",
+          "vertaling": "Mijn andere oma woont in Turkije.",
+          "waarom": "*Other* betekent: andere. Er staat al een woord voor: *my*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "In *another* zit al *an*. Hier staat al een woord voor: *my*.",
+            "an other": "In *another* zit al *an*. Hier staat al een woord voor: *my*.",
+            "others": "Bijna goed. Er komt nog een ding achter. Dan staat er geen *s*.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "When we visit her, she cooks ___ day.",
+          "antwoord": "all",
+          "vertaling": "Als wij bij haar op bezoek zijn, kookt zij de hele dag.",
+          "waarom": "*All day* betekent: de hele dag.",
+          "fout": {
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* kan, maar dan met *the* ervoor. Hier past een ander woord."
+          }
+        },
+        {
+          "zin": "\"Eat!\" she says. \"Do you want ___ plate?\"",
+          "antwoord": "another",
+          "vertaling": "\"Eet!\" zegt zij. \"Wil je nog een bord?\"",
+          "waarom": "*Another* betekent: een andere, of nog een. Het gaat over één ding.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "other": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "an other": "Bijna goed. Schrijf het als één woord.",
+            "others": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "tekst": "A strange hotel",
+          "zin": "We stayed in a hotel with a hundred rooms. ___ room had a different colour.",
+          "antwoord": "every",
+          "ookGoed": {
+            "each": "*each* betekent bijna hetzelfde als *every*. Dat is ook goed."
+          },
+          "vertaling": "We sliepen in een hotel met honderd kamers. Elke kamer had een andere kleur.",
+          "waarom": "*Every* betekent: elke. Daarna komt één ding, zonder *s*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "Our room was orange. ___ the lamps were orange too.",
+          "antwoord": "all",
+          "vertaling": "Onze kamer was oranje. Alle lampen waren ook oranje.",
+          "waarom": "*All* betekent: alle. Daarna komen meer dingen.",
+          "fout": {
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "My sister didn't like it. \"I want ___ room!\" she said.",
+          "antwoord": "another",
+          "vertaling": "Mijn zus vond het niet mooi. \"Ik wil een andere kamer!\" zei zij.",
+          "waarom": "*Another* betekent: een andere, of nog een. Het gaat over één ding.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "other": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "an other": "Bijna goed. Schrijf het als één woord.",
+            "others": "Bijna goed. Voor *other* moet nog een woord staan. Dat staat hier niet.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "But the ___ rooms were worse: pink, brown and purple.",
+          "antwoord": "other",
+          "vertaling": "Maar de andere kamers waren erger: roze, bruin en paars.",
+          "waarom": "*Other* betekent: andere. Er staat al een woord voor: *the*.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "In *another* zit al *an*. Hier staat al een woord voor: *the*.",
+            "an other": "In *another* zit al *an*. Hier staat al een woord voor: *the*.",
+            "others": "Bijna goed. Er komt nog een ding achter. Dan staat er geen *s*.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "So we put on our sunglasses and stayed there ___ night.",
+          "antwoord": "all",
+          "vertaling": "Dus wij zetten onze zonnebril op en bleven daar de hele nacht.",
+          "waarom": "*All night* betekent: de hele nacht.",
+          "fout": {
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
+            "both": "*both* betekent: allebei. Kijk nog eens naar de Nederlandse zin.",
+            "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
+            "others": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
+            "whole": "*whole* betekent: heel. Kijk nog eens naar de Nederlandse zin."
+          }
+        },
+        {
+          "zin": "In the morning ___ my eyes hurt!",
+          "antwoord": "both",
+          "vertaling": "In de ochtend deden allebei mijn ogen pijn!",
+          "waarom": "*Both* betekent: allebei. Het gaat over twee.",
+          "fout": {
+            "all": "*all* betekent: alle, of de hele. Kijk nog eens naar de Nederlandse zin.",
+            "every": "*every* betekent: elke. Kijk nog eens naar de Nederlandse zin.",
             "another": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",
             "other": "*other* betekent: andere. Kijk nog eens naar de Nederlandse zin.",
             "an other": "*another* betekent: een andere, of nog een. Kijk nog eens naar de Nederlandse zin.",

@@ -2,7 +2,7 @@
   "id": "possessive-s",
   "niveau": "pre-a1",
   "titel": "Possessive 's",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je met *'s* zeggen van wie iets is.",
   "uitleg": [
     {
@@ -19,7 +19,7 @@
       "kop": "Altijd met een '",
       "tekst": [
         "In het Nederlands schrijf je vaak: Toms fiets.",
-        "In het Engels staat er altijd een ' voor de s."
+        "In het Engels komt er wel een ' voor de s."
       ],
       "voorbeelden": [
         { "en": "This is *Emma's* book.", "nl": "Dit is het boek van Emma." }
@@ -40,12 +40,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Staat er van wie iets is? Dan heb je *'s* of *'* nodig.",
       "vragen": [
         {
           "zin": "This is ___ bag.",
-          "opties": ["Tom's", "Tom"],
+          "opties": ["Tom", "Tom's"],
           "antwoord": "Tom's",
           "vertaling": "Dit is de tas van Tom.",
           "waarom": "Van wie is *bag*? Van *Tom*. Daar komt *'s* achter.",
@@ -75,7 +75,7 @@
         },
         {
           "zin": "___ mother is a doctor.",
-          "opties": ["Noor", "Noor's"],
+          "opties": ["Noor's", "Noor"],
           "antwoord": "Noor's",
           "vertaling": "De moeder van Noor is dokter.",
           "waarom": "Van wie is *mother*? Van *Noor*. Daar komt *'s* achter.",
@@ -85,7 +85,7 @@
         },
         {
           "zin": "Where is the ___ ball?",
-          "opties": ["dog", "dog's"],
+          "opties": ["dog's", "dog"],
           "antwoord": "dog's",
           "vertaling": "Waar is de bal van de hond?",
           "waarom": "Van wie is *ball*? Van *dog*. Daar komt *'s* achter.",
@@ -94,13 +94,54 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Jack sister is my best friend.", "Jack's sister is my best friend."],
+          "antwoord": "Jack's sister is my best friend.",
+          "vertaling": "De zus van Jack is mijn beste vriendin.",
+          "waarom": "Van wie is *sister*? Van *Jack*. Daar komt *'s* achter.",
+          "fout": {
+            "Jack sister is my best friend.": "Hier staat van wie *sister* is. Dat moet je kunnen zien aan het woord."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["This is my father's car.", "This is the car my father.", "This is my father car."],
+          "antwoord": "This is my father's car.",
+          "vertaling": "Dit is de auto van mijn vader.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding.",
+          "fout": {
+            "This is the car my father.": "Je ziet nu niet van wie de auto is. Zet eerst van wie het is.",
+            "This is my father car.": "Bijna goed. Er mist nog iets achter *father*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The boys' room is upstairs.", "The boys room is upstairs."],
+          "antwoord": "The boys' room is upstairs.",
+          "vertaling": "De kamer van de jongens is boven.",
+          "waarom": "Van wie is *room*? Van *boys*. Daar komt een ' achter.",
+          "fout": {
+            "The boys room is upstairs.": "Hier staat van wie *room* is. Dat moet je kunnen zien aan het woord."
+          }
+        },
+        {
           "zin": "___ is my cousin.",
-          "opties": ["Adam", "Adam's"],
+          "opties": ["Adam's", "Adam"],
           "antwoord": "Adam",
           "vertaling": "Adam is mijn neef.",
           "waarom": "Hier staat geen ding dat van *Adam* is. Dan komt er niets achter.",
           "fout": {
             "Adam's": "*Adam's* zegt van wie iets is. Maar er staat geen ding achter."
+          }
+        },
+        {
+          "zin": "I like ___ photos.",
+          "opties": ["Anna's", "Anna"],
+          "antwoord": "Anna's",
+          "vertaling": "Ik vind de foto's van Anna mooi.",
+          "waarom": "Van wie zijn *photos*? Van *Anna*. Daar komt *'s* achter.",
+          "fout": {
+            "Anna": "Hier staat van wie *photos* zijn. Dat moet je kunnen zien aan het woord."
           }
         },
         {
@@ -125,13 +166,43 @@
         },
         {
           "zin": "The ___ are outside.",
-          "opties": ["girls'", "girls"],
+          "opties": ["girls", "girls'"],
           "antwoord": "girls",
           "vertaling": "De meisjes zijn buiten.",
           "waarom": "Hier staat geen ding dat van *girls* is. Dan komt er niets achter.",
           "fout": {
             "girls'": "*girls'* zegt van wie iets is. Maar er staat geen ding achter."
           }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Where is ___ phone?",
+          "foutWoord": "Emma",
+          "antwoord": "Emma's",
+          "vertaling": "Waar is de telefoon van Emma?",
+          "waarom": "Van wie is *phone*? Van *Emma*. Daar komt *'s* achter.",
+          "tip": "Staat er een ding achter? Dan zeg je van wie het is, met *'s*. Staat er geen ding achter? Dan niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ is in the garden with his dog.",
+          "foutWoord": "Tim's",
+          "antwoord": "Tim",
+          "vertaling": "Tim is in de tuin met zijn hond.",
+          "waarom": "Hier staat geen ding dat van *Tim* is. Dan komt er niets achter.",
+          "tip": "Staat er een ding achter? Dan zeg je van wie het is, met *'s*. Staat er geen ding achter? Dan niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My ___ house is very small.",
+          "foutWoord": "grandmother",
+          "antwoord": "grandmother's",
+          "vertaling": "Het huis van mijn oma is heel klein.",
+          "waarom": "Van wie is *house*? Van *grandmother*. Daar komt *'s* achter.",
+          "tip": "Staat er een ding achter? Dan zeg je van wie het is, met *'s*. Staat er geen ding achter? Dan niet."
         },
         {
           "zin": "It is ___ birthday today.",
@@ -145,7 +216,7 @@
         },
         {
           "zin": "My ___ name is Omar.",
-          "opties": ["brother's", "brother"],
+          "opties": ["brother", "brother's"],
           "antwoord": "brother's",
           "vertaling": "De naam van mijn broer is Omar.",
           "waarom": "Van wie is *name*? Van *brother*. Daar komt *'s* achter.",
@@ -161,6 +232,16 @@
           "waarom": "Hier staat geen ding dat van *Emma* is. Dan komt er niets achter.",
           "fout": {
             "Emma's": "*Emma's* zegt van wie iets is. Maar er staat geen ding achter."
+          }
+        },
+        {
+          "zin": "My ___ lives in Germany.",
+          "opties": ["uncle's", "uncle"],
+          "antwoord": "uncle",
+          "vertaling": "Mijn oom woont in Duitsland.",
+          "waarom": "Hier staat geen ding dat van *uncle* is. Dan komt er niets achter.",
+          "fout": {
+            "uncle's": "*uncle's* zegt van wie iets is. Maar er staat geen ding achter."
           }
         }
       ]
@@ -197,16 +278,52 @@
           "waarom": "Eerst wie of wat: *Tim's sister*. Dan *is*. Dan de rest: *in my class*."
         },
         {
+          "vertaling": "De broer van Ella is heel lang.",
+          "woorden": ["very", "is", "tall", "Ella's", "brother"],
+          "antwoord": "Ella's brother is very tall.",
+          "waarom": "Eerst wie of wat: *Ella's brother*. Dan *is*. Dan de rest: *very tall*."
+        },
+        {
           "vertaling": "Ik vind de schoenen van Lisa leuk.",
           "woorden": ["Lisa's", "I", "like", "shoes"],
           "antwoord": "I like Lisa's shoes.",
           "waarom": "Eerst wie of wat: *I*. Dan *like*. Dan de rest: *Lisa's shoes*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "De fiets van Max staat buiten.",
+          "woorden": ["is", "Max", "outside", "bike", "Max's"],
+          "over": "Max",
+          "antwoord": "Max's bike is outside.",
+          "waarom": "Eerst wie of wat: *Max's bike*. Dan *is*. Dan de rest: *outside*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Dit is de jas van mijn zus.",
+          "woorden": ["coat", "sister", "my", "this", "sister's", "is"],
+          "over": "sister",
+          "antwoord": "This is my sister's coat.",
+          "waarom": "Eerst wie of wat: *this*. Dan *is*. Dan de rest: *my sister's coat*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik vind de grappen van jouw broer leuk.",
+          "woorden": ["brother", "I", "like", "brother's", "jokes", "your"],
+          "over": "brother",
+          "antwoord": "I like your brother's jokes.",
+          "waarom": "Eerst wie of wat: *I*. Dan *like*. Dan de rest: *your brother's jokes*."
+        },
+        {
           "vertaling": "De fiets van Omar is kapot.",
           "woorden": ["is", "Omar's", "broken", "bike"],
           "antwoord": "Omar's bike is broken.",
           "waarom": "Eerst wie of wat: *Omar's bike*. Dan *is*. Dan de rest: *broken*."
+        },
+        {
+          "vertaling": "De mand van de hond staat in de keuken.",
+          "woorden": ["dog's", "bed", "the", "kitchen", "in", "is", "the"],
+          "antwoord": "The dog's bed is in the kitchen.",
+          "waarom": "Eerst wie of wat: *the dog's bed*. Dan *is*. Dan de rest: *in the kitchen*."
         },
         {
           "vertaling": "Dat is het huis van mijn tante.",
@@ -227,6 +344,36 @@
           "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan de rest: *at Emma's party*."
         },
         {
+          "opdracht": "Maak er één zin van. Gebruik *'s*.",
+          "van": "Tom has a bike. The bike is old.",
+          "vertaling": "De fiets van Tom is oud.",
+          "woorden": ["old", "bike", "is", "Tom's"],
+          "antwoord": "Tom's bike is old.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *'s*.",
+          "van": "My aunt has a dog. The dog is brown.",
+          "vertaling": "De hond van mijn tante is bruin.",
+          "woorden": ["is", "brown", "aunt's", "dog", "my"],
+          "antwoord": "My aunt's dog is brown.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding."
+        },
+        {
+          "opdracht": "Maak er één zin van. Gebruik *'s*.",
+          "van": "Lisa has a room. The room is big.",
+          "vertaling": "De kamer van Lisa is groot.",
+          "woorden": ["is", "big", "room", "Lisa's"],
+          "antwoord": "Lisa's room is big.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding."
+        },
+        {
+          "vertaling": "Wij zitten in de klas van meneer Smith.",
+          "woorden": ["are", "class", "in", "Mr", "Smith's", "we"],
+          "antwoord": "We are in Mr Smith's class.",
+          "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan de rest: *in Mr Smith's class*."
+        },
+        {
           "vertaling": "De kamer van mijn broer is boven.",
           "woorden": ["brother's", "upstairs", "my", "room", "is"],
           "antwoord": "My brother's room is upstairs.",
@@ -237,6 +384,12 @@
           "woorden": ["the", "floor", "Sam's", "on", "phone", "is"],
           "antwoord": "Sam's phone is on the floor.",
           "waarom": "Eerst wie of wat: *Sam's phone*. Dan *is*. Dan de rest: *on the floor*."
+        },
+        {
+          "vertaling": "Mijn moeder is in mei jarig.",
+          "woorden": ["birthday", "is", "May", "my", "mum's", "in"],
+          "antwoord": "My mum's birthday is in May.",
+          "waarom": "Eerst wie of wat: *my mum's birthday*. Dan *is*. Dan de rest: *in May*."
         }
       ]
     },
@@ -280,11 +433,54 @@
           }
         },
         {
+          "woord": "Ben",
+          "zin": "___ birthday is in July.",
+          "antwoord": "Ben's",
+          "vertaling": "Ben is in juli jarig.",
+          "waarom": "Van wie is *birthday*? Van *Ben*. Daar komt *'s* achter.",
+          "fout": {
+            "ben": "Er mist nog iets achter *Ben*. Het woord zegt van wie iets is."
+          }
+        },
+        {
           "woord": "baby",
           "zin": "The ___ bed is small.",
           "antwoord": "baby's",
           "vertaling": "Het bed van de baby is klein.",
           "waarom": "Van wie is *bed*? Van *baby*. Daar komt *'s* achter.",
+          "fout": {
+            "baby": "Er mist nog iets achter *baby*. Het woord zegt van wie iets is."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "Sara",
+          "zin": "___ mother is my teacher.",
+          "antwoord": "Sara's",
+          "vertaling": "De moeder van Sara is mijn docent.",
+          "waarom": "Van wie is *mother*? Van *Sara*. Daar komt *'s* achter.",
+          "fout": {
+            "sara": "Er mist nog iets achter *Sara*. Het woord zegt van wie iets is."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "sister",
+          "zin": "This is my ___ bed.",
+          "antwoord": "sister's",
+          "vertaling": "Dit is het bed van mijn zus.",
+          "waarom": "Van wie is *bed*? Van *sister*. Daar komt *'s* achter.",
+          "fout": {
+            "sister": "Er mist nog iets achter *sister*. Het woord zegt van wie iets is."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "baby",
+          "zin": "The ___ hands are cold.",
+          "antwoord": "baby's",
+          "vertaling": "De handen van de baby zijn koud.",
+          "waarom": "Van wie zijn *hands*? Van *baby*. Daar komt *'s* achter.",
           "fout": {
             "baby": "Er mist nog iets achter *baby*. Het woord zegt van wie iets is."
           }
@@ -297,6 +493,16 @@
           "waarom": "Van wie is *house*? Van *friend*. Daar komt *'s* achter.",
           "fout": {
             "friend": "Er mist nog iets achter *friend*. Het woord zegt van wie iets is."
+          }
+        },
+        {
+          "woord": "dog",
+          "zin": "The ___ name is Max.",
+          "antwoord": "dog's",
+          "vertaling": "De hond heet Max.",
+          "waarom": "Van wie is *name*? Van *dog*. Daar komt *'s* achter.",
+          "fout": {
+            "dog": "Er mist nog iets achter *dog*. Het woord zegt van wie iets is."
           }
         },
         {
@@ -330,6 +536,40 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *'s*. Typ de hele zin.",
+          "van": "Omar has a sister. The sister is ten.",
+          "vertaling": "De zus van Omar is tien.",
+          "antwoord": "Omar's sister is ten.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *'s*. Typ de hele zin.",
+          "van": "My friend has a cat. The cat is white.",
+          "vertaling": "De kat van mijn vriend is wit.",
+          "antwoord": "My friend's cat is white.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er één zin van. Gebruik *'s*. Typ de hele zin.",
+          "van": "The teacher has a car. The car is new.",
+          "vertaling": "De auto van de docent is nieuw.",
+          "antwoord": "The teacher's car is new.",
+          "waarom": "Eerst van wie het is, met *'s*. Dan het ding."
+        },
+        {
+          "woord": "brother",
+          "zin": "I have my ___ old bike.",
+          "antwoord": "brother's",
+          "vertaling": "Ik heb de oude fiets van mijn broer.",
+          "waarom": "Van wie is *old bike*? Van *brother*. Daar komt *'s* achter.",
+          "fout": {
+            "brother": "Er mist nog iets achter *brother*. Het woord zegt van wie iets is."
+          }
+        },
+        {
           "woord": "parents",
           "zin": "My ___ bedroom is upstairs.",
           "antwoord": "parents'",
@@ -349,6 +589,18 @@
           "waarom": "Van wie is *hair*? Van *Emma*. Daar komt *'s* achter.",
           "fout": {
             "emma": "Er mist nog iets achter *Emma*. Het woord zegt van wie iets is."
+          }
+        },
+        {
+          "woord": "parents",
+          "zin": "My ___ friends are from Greece.",
+          "antwoord": "parents'",
+          "vertaling": "De vrienden van mijn ouders komen uit Griekenland.",
+          "waarom": "Van wie zijn *friends*? Van *parents*. Daar komt een ' achter.",
+          "fout": {
+            "parents": "Er mist nog iets achter *parents*. Het woord zegt van wie iets is.",
+            "parents's": "Bijna goed. *parents* eindigt al op een s. Dan is alleen een ' genoeg.",
+            "parent's": "Bijna goed. *parent* is er maar één. Gebruik *parents*."
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "pronouns",
   "niveau": "pre-a1",
   "titel": "Subject pronouns",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les weet je wanneer je *he*, *she*, *it*, *we* of *they* gebruikt.",
   "uitleg": [
     {
@@ -65,7 +65,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kijk naar de vette woorden. Welk woord past in de tweede zin?",
       "vragen": [
         {
@@ -124,14 +124,61 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Omar is my cousin.",
+          "opties": ["She is very funny.", "It is very funny.", "He is very funny."],
+          "antwoord": "He is very funny.",
+          "vertaling": "Omar is mijn neef.\nHij is heel grappig.",
+          "waarom": "*Omar*: dat is een jongen of man. Dan gebruik je *he*.",
+          "fout": {
+            "She is very funny.": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *Omar*.",
+            "It is very funny.": "*it* gebruik je voor één ding of dier. Hier gaat het over *Omar*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "The shoes are cheap.",
+          "opties": ["It are from Italy.", "They are from Italy.", "She are from Italy."],
+          "antwoord": "They are from Italy.",
+          "vertaling": "De schoenen zijn goedkoop.\nZij komen uit Italië.",
+          "waarom": "*The shoes*: dat zijn er meer. Dan gebruik je *they*.",
+          "fout": {
+            "It are from Italy.": "*it* gebruik je voor één ding of dier. Hier gaat het over *the shoes*.",
+            "She are from Italy.": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *the shoes*."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Eva and I are late.",
+          "opties": ["We are on the bus.", "They are on the bus.", "She are on the bus."],
+          "antwoord": "We are on the bus.",
+          "vertaling": "Eva en ik zijn te laat.\nWij zitten in de bus.",
+          "waarom": "*Eva and I*: ik hoor er zelf bij. Dan gebruik je *we*.",
+          "fout": {
+            "They are on the bus.": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *Eva and I*.",
+            "She are on the bus.": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *Eva and I*."
+          }
+        },
+        {
           "zin": "*My jacket* is old. ___ is still warm.",
-          "opties": ["he", "it", "they"],
+          "opties": ["he", "they", "it"],
           "antwoord": "it",
           "vertaling": "Mijn jas is oud. Hij is nog steeds warm.",
           "waarom": "*My jacket*: dat is een ding. Dan gebruik je *it*.",
           "fout": {
             "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *my jacket*.",
             "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *my jacket*."
+          }
+        },
+        {
+          "zin": "*The children* are hungry. ___ are in the kitchen.",
+          "opties": ["he", "she", "they"],
+          "antwoord": "they",
+          "vertaling": "De kinderen hebben honger. Zij zijn in de keuken.",
+          "waarom": "*The children*: dat zijn er meer. Dan gebruik je *they*.",
+          "fout": {
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *the children*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *the children*."
           }
         },
         {
@@ -168,6 +215,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My aunt is at work. ___ is a dentist.",
+          "foutWoord": "he",
+          "antwoord": "she",
+          "vertaling": "Mijn tante is op haar werk. Zij is tandarts.",
+          "waarom": "*My aunt*: dat is een meisje of vrouw. Dan gebruik je *she*.",
+          "tip": "Kijk naar de eerste zin. Over wie of wat gaat het? Past de tweede zin daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The cars are fast. ___ are from Germany.",
+          "foutWoord": "it",
+          "antwoord": "they",
+          "vertaling": "De auto's zijn snel. Zij komen uit Duitsland.",
+          "waarom": "*The cars*: dat zijn er meer. Dan gebruik je *they*.",
+          "tip": "Kijk naar de eerste zin. Over wie of wat gaat het? Past de tweede zin daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "Ali and I are friends. ___ are in the same class.",
+          "foutWoord": "they",
+          "antwoord": "we",
+          "vertaling": "Ali en ik zijn vrienden. Wij zitten in dezelfde klas.",
+          "waarom": "*Ali and I*: ik hoor er zelf bij. Dan gebruik je *we*.",
+          "tip": "Kijk naar de eerste zin. Over wie of wat gaat het? Past de tweede zin daarbij?"
+        },
+        {
           "zin": "*My grandmother* is eighty. ___ is very strong.",
           "opties": ["he", "she", "they"],
           "antwoord": "she",
@@ -198,6 +275,17 @@
           "fout": {
             "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *my dad and I*.",
             "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *my dad and I*."
+          }
+        },
+        {
+          "zin": "*My phone* is broken. ___ is very old.",
+          "opties": ["he", "it", "they"],
+          "antwoord": "it",
+          "vertaling": "Mijn telefoon is kapot. Hij is heel oud.",
+          "waarom": "*My phone*: dat is een ding. Dan gebruik je *it*.",
+          "fout": {
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *my phone*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *my phone*."
           }
         }
       ]
@@ -234,16 +322,52 @@
           "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan de rest: *a funny story*."
         },
         {
+          "vertaling": "Jij bent goed in tekenen.",
+          "woorden": ["drawing", "are", "you", "good", "at"],
+          "antwoord": "You are good at drawing.",
+          "waarom": "Eerst wie of wat: *you*. Dan *are*. Dan de rest: *good at drawing*."
+        },
+        {
           "vertaling": "Wij zijn op vakantie.",
           "woorden": ["holiday", "we", "are", "on"],
           "antwoord": "We are on holiday.",
           "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan de rest: *on holiday*."
         },
         {
+          "opdracht": "Maak een gewone zin. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Zij is mijn nicht.",
+          "woorden": ["cousin", "is", "my", "she", "he"],
+          "over": "he",
+          "antwoord": "She is my cousin.",
+          "waarom": "Eerst wie of wat: *she*. Dan *is*. Dan de rest: *my cousin*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Wij zijn bij het zwembad.",
+          "woorden": ["are", "the", "swimming", "they", "we", "at", "pool"],
+          "over": "they",
+          "antwoord": "We are at the swimming pool.",
+          "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan de rest: *at the swimming pool*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Het is een rustige straat.",
+          "woorden": ["quiet", "is", "street", "she", "a", "it"],
+          "over": "she",
+          "antwoord": "It is a quiet street.",
+          "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan de rest: *a quiet street*."
+        },
+        {
           "vertaling": "Zij is een beroemde zangeres.",
           "woorden": ["famous", "a", "is", "she", "singer"],
           "antwoord": "She is a famous singer.",
           "waarom": "Eerst wie of wat: *she*. Dan *is*. Dan de rest: *a famous singer*."
+        },
+        {
+          "vertaling": "Het ligt onder de stoel.",
+          "woorden": ["the", "it", "under", "is", "chair"],
+          "antwoord": "It is under the chair.",
+          "waarom": "Eerst wie of wat: *it*. Dan *is*. Dan de rest: *under the chair*."
         },
         {
           "vertaling": "Ik ben goed in wiskunde.",
@@ -264,6 +388,36 @@
           "waarom": "Eerst wie of wat: *they*. Dan *are*. Dan de rest: *from the same town*."
         },
         {
+          "opdracht": "Zeg het korter. Begin met *he*, *she*, *it*, *we* of *they*.",
+          "van": "My mother is in the kitchen.",
+          "vertaling": "Zij is in de keuken.",
+          "woorden": ["kitchen", "in", "she", "the", "is"],
+          "antwoord": "She is in the kitchen.",
+          "waarom": "Eén jongen of man: *he*. Eén meisje of vrouw: *she*. Eén ding: *it*. Meer dan één: *they*. Zit jij er ook bij? Dan is het *we*."
+        },
+        {
+          "opdracht": "Zeg het korter. Begin met *he*, *she*, *it*, *we* of *they*.",
+          "van": "The bus is empty.",
+          "vertaling": "Hij is leeg.",
+          "woorden": ["empty", "it", "is"],
+          "antwoord": "It is empty.",
+          "waarom": "Eén jongen of man: *he*. Eén meisje of vrouw: *she*. Eén ding: *it*. Meer dan één: *they*. Zit jij er ook bij? Dan is het *we*."
+        },
+        {
+          "opdracht": "Zeg het korter. Begin met *he*, *she*, *it*, *we* of *they*.",
+          "van": "My friends are outside.",
+          "vertaling": "Zij zijn buiten.",
+          "woorden": ["outside", "are", "they"],
+          "antwoord": "They are outside.",
+          "waarom": "Eén jongen of man: *he*. Eén meisje of vrouw: *she*. Eén ding: *it*. Meer dan één: *they*. Zit jij er ook bij? Dan is het *we*."
+        },
+        {
+          "vertaling": "Hij is in de winkel.",
+          "woorden": ["in", "the", "is", "he", "shop"],
+          "antwoord": "He is in the shop.",
+          "waarom": "Eerst wie of wat: *he*. Dan *is*. Dan de rest: *in the shop*."
+        },
+        {
           "vertaling": "Het is op de tweede verdieping.",
           "woorden": ["is", "floor", "on", "second", "the", "it"],
           "antwoord": "It is on the second floor.",
@@ -274,6 +428,12 @@
           "woorden": ["teams", "different", "in", "are", "we"],
           "antwoord": "We are in different teams.",
           "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan de rest: *in different teams*."
+        },
+        {
+          "vertaling": "Zij zijn heel luidruchtig.",
+          "woorden": ["are", "they", "noisy", "very"],
+          "antwoord": "They are very noisy.",
+          "waarom": "Eerst wie of wat: *they*. Dan *are*. Dan de rest: *very noisy*."
         }
       ]
     },
@@ -329,6 +489,20 @@
           }
         },
         {
+          "zin": "*The cats* are black. ___ are under the bed.",
+          "antwoord": "they",
+          "vertaling": "De katten zijn zwart. Zij liggen onder het bed.",
+          "waarom": "*The cats*: dat zijn er meer. Dan gebruik je *they*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *the cats*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *the cats*.",
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *the cats*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *the cats*.",
+            "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *the cats*.",
+            "we": "*we* betekent: wij. Dan hoor je er zelf bij. Hier gaat het over *the cats*."
+          }
+        },
+        {
           "zin": "*Tim and Yara* are not here. ___ are at home.",
           "antwoord": "they",
           "vertaling": "Tim en Yara zijn niet hier. Zij zijn thuis.",
@@ -343,6 +517,54 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "he",
+          "zin": "Where is my sister? ___ is upstairs.",
+          "antwoord": "she",
+          "vertaling": "Waar is mijn zus? Zij is boven.",
+          "waarom": "*My sister*: dat is een meisje of vrouw. Dan gebruik je *she*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *my sister*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *my sister*.",
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *my sister*.",
+            "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *my sister*.",
+            "we": "*we* betekent: wij. Dan hoor je er zelf bij. Hier gaat het over *my sister*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *my sister*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "she",
+          "zin": "The book is new. ___ is very good.",
+          "antwoord": "it",
+          "vertaling": "Het boek is nieuw. Het is heel goed.",
+          "waarom": "*The book*: dat is een ding. Dan gebruik je *it*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *the book*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *the book*.",
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *the book*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *the book*.",
+            "we": "*we* betekent: wij. Dan hoor je er zelf bij. Hier gaat het over *the book*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *the book*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "they",
+          "zin": "Tim and I are cold. ___ are outside.",
+          "antwoord": "we",
+          "vertaling": "Tim en ik hebben het koud. Wij zijn buiten.",
+          "waarom": "*Tim and I*: ik hoor er zelf bij. Dan gebruik je *we*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *Tim and I*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *Tim and I*.",
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *Tim and I*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *Tim and I*.",
+            "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *Tim and I*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *Tim and I*."
+          }
+        },
+        {
           "zin": "*My sister and I* are busy. ___ are in the kitchen.",
           "antwoord": "we",
           "vertaling": "Mijn zus en ik zijn bezig. Wij zijn in de keuken.",
@@ -354,6 +576,20 @@
             "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *my sister and I*.",
             "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *my sister and I*.",
             "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *my sister and I*."
+          }
+        },
+        {
+          "zin": "Where is *Mr Brown*? ___ is in room 5.",
+          "antwoord": "he",
+          "vertaling": "Waar is meneer Brown? Hij is in lokaal 5.",
+          "waarom": "*Mr Brown*: dat is een jongen of man. Dan gebruik je *he*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *Mr Brown*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *Mr Brown*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *Mr Brown*.",
+            "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *Mr Brown*.",
+            "we": "*we* betekent: wij. Dan hoor je er zelf bij. Hier gaat het over *Mr Brown*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *Mr Brown*."
           }
         },
         {
@@ -399,6 +635,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Begin met *he*, *she*, *it*, *we* of *they*. Typ de hele zin.",
+          "van": "Mrs Brown is our teacher.",
+          "vertaling": "Zij is onze docent.",
+          "antwoord": "She is our teacher.",
+          "waarom": "Eén jongen of man: *he*. Eén meisje of vrouw: *she*. Eén ding: *it*. Meer dan één: *they*. Zit jij er ook bij? Dan is het *we*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Begin met *he*, *she*, *it*, *we* of *they*. Typ de hele zin.",
+          "van": "The keys are in my jacket.",
+          "vertaling": "Zij zitten in mijn jas.",
+          "antwoord": "They are in my jacket.",
+          "waarom": "Eén jongen of man: *he*. Eén meisje of vrouw: *she*. Eén ding: *it*. Meer dan één: *they*. Zit jij er ook bij? Dan is het *we*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het korter. Begin met *he*, *she*, *it*, *we* of *they*. Typ de hele zin.",
+          "van": "Max and I are ready.",
+          "vertaling": "Wij zijn klaar.",
+          "antwoord": "We are ready.",
+          "waarom": "Eén jongen of man: *he*. Eén meisje of vrouw: *she*. Eén ding: *it*. Meer dan één: *they*. Zit jij er ook bij? Dan is het *we*."
+        },
+        {
+          "zin": "*Zoe and I* are at school. ___ are in class 2.",
+          "antwoord": "we",
+          "vertaling": "Zoe en ik zijn op school. Wij zitten in klas 2.",
+          "waarom": "*Zoe and I*: ik hoor er zelf bij. Dan gebruik je *we*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *Zoe and I*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *Zoe and I*.",
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *Zoe and I*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *Zoe and I*.",
+            "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *Zoe and I*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *Zoe and I*."
+          }
+        },
+        {
           "zin": "*The boys* are tired. ___ are in bed.",
           "antwoord": "they",
           "vertaling": "De jongens zijn moe. Zij liggen in bed.",
@@ -424,6 +698,20 @@
             "it": "*it* gebruik je voor één ding of dier. Hier gaat het over *my grandfather*.",
             "we": "*we* betekent: wij. Dan hoor je er zelf bij. Hier gaat het over *my grandfather*.",
             "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *my grandfather*."
+          }
+        },
+        {
+          "zin": "I like *this song*. ___ is great!",
+          "antwoord": "it",
+          "vertaling": "Ik vind dit liedje leuk. Het is geweldig!",
+          "waarom": "*This song*: dat is een ding. Dan gebruik je *it*.",
+          "fout": {
+            "i": "*I* betekent: ik. Je praat over jezelf. Hier gaat het over *this song*.",
+            "you": "*you* betekent: jij of jullie. Je praat tegen iemand. Hier gaat het over *this song*.",
+            "he": "*he* gebruik je voor één jongen of man. Hier gaat het over *this song*.",
+            "she": "*she* gebruik je voor één meisje of vrouw. Hier gaat het over *this song*.",
+            "we": "*we* betekent: wij. Dan hoor je er zelf bij. Hier gaat het over *this song*.",
+            "they": "*they* gebruik je voor meer mensen, dieren of dingen. Hier gaat het over *this song*."
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "think-hope-say",
   "niveau": "a2",
   "titel": "That-clauses: think, hope, say",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je zeggen wat jij denkt, hoopt of weet, en wat een ander zegt.",
   "uitleg": [
     {
@@ -55,12 +55,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Let op de volgorde en op *say* en *tell*.",
       "vragen": [
         {
           "zin": "I think ___ ill.",
-          "opties": ["is he", "he", "he is"],
+          "opties": ["is he", "he is", "he"],
           "antwoord": "he is",
           "vertaling": "Ik denk dat hij ziek is.",
           "waarom": "Eerst wie: *he*. Dan het werkwoord: *is*.",
@@ -71,7 +71,7 @@
         },
         {
           "zin": "She ___ that she is tired.",
-          "opties": ["tells", "talks", "says"],
+          "opties": ["says", "tells", "talks"],
           "antwoord": "says",
           "vertaling": "Zij zegt dat ze moe is.",
           "waarom": "Er komt geen persoon achter. Dan gebruik je *say*.",
@@ -82,7 +82,7 @@
         },
         {
           "zin": "Can you ___ me your name?",
-          "opties": ["tell", "say", "speak"],
+          "opties": ["say", "speak", "tell"],
           "antwoord": "tell",
           "vertaling": "Kun je me vertellen hoe je heet?",
           "waarom": "Er komt een persoon achter: *me*. Dan gebruik je *tell*.",
@@ -92,14 +92,61 @@
           }
         },
         {
+          "zin": "I'm sure ___ at home.",
+          "opties": ["are they", "they", "they are"],
+          "antwoord": "they are",
+          "vertaling": "Ik weet zeker dat ze thuis zijn.",
+          "waarom": "Eerst wie: *they*. Dan het werkwoord: *are*.",
+          "fout": {
+            "are they": "Dit is de volgorde van een vraag. Is dit een vraag?",
+            "they": "Er mist een werkwoord."
+          }
+        },
+        {
           "zin": "Is it going to rain? I hope ___!",
-          "opties": ["no", "don't", "not"],
+          "opties": ["no", "not", "don't"],
           "antwoord": "not",
           "vertaling": "Gaat het regenen? Ik hoop het niet!",
           "waarom": "Ik hoop het niet: dat is *I hope not*.",
           "fout": {
             "no": "Bijna goed. Niet: dat is hier een ander woord dan *no*.",
             "don't": "*don't* staat voor een werkwoord. Er komt hier niets achter."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Where is Dad?",
+          "opties": ["I think is he in the garden.", "I think he is in the garden.", "I think that is he in the garden."],
+          "antwoord": "I think he is in the garden.",
+          "vertaling": "Waar is papa?\nIk denk dat hij in de tuin is.",
+          "waarom": "Eerst wie: *he*. Dan het werkwoord: *is*.",
+          "fout": {
+            "I think is he in the garden.": "Dit is de volgorde van een vraag. Is dit een vraag?",
+            "I think that is he in the garden.": "*that* mag. Maar daarna komt eerst wie, en dan pas het werkwoord."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Our new teacher is great.",
+          "opties": ["She says us a lot about Africa.", "She speaks us a lot about Africa.", "She tells us a lot about Africa."],
+          "antwoord": "She tells us a lot about Africa.",
+          "vertaling": "Onze nieuwe docent is geweldig.\nZij vertelt ons veel over Afrika.",
+          "waarom": "Er komt een persoon achter: *us*. Dan gebruik je *tell*.",
+          "fout": {
+            "She says us a lot about Africa.": "Er komt een persoon achter: *us*. Gebruik je dan *say*?",
+            "She speaks us a lot about Africa.": "*speak* betekent: spreken. Je bedoelt: vertellen."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I want to take a shower.",
+          "opties": ["But I don't know where the bathroom is.", "But I don't know where is the bathroom.", "But I don't know where the bathroom."],
+          "antwoord": "But I don't know where the bathroom is.",
+          "vertaling": "Ik wil gaan douchen.\nMaar ik weet niet waar de badkamer is.",
+          "waarom": "Na *I don't know where* komt eerst wat, en dan het werkwoord.",
+          "fout": {
+            "But I don't know where is the bathroom.": "Dit is de volgorde van een gewone vraag. Maar kijk eens naar *I don't know*.",
+            "But I don't know where the bathroom.": "Er mist een werkwoord."
           }
         },
         {
@@ -111,6 +158,17 @@
           "fout": {
             "does she work": "Dit is de volgorde van een vraag. Maar je zegt juist dat je het weet.",
             "works she": "In het Engels staat eerst wie, en dan het werkwoord."
+          }
+        },
+        {
+          "zin": "Please ___ the teacher that I'm ill.",
+          "opties": ["say", "tell", "speak"],
+          "antwoord": "tell",
+          "vertaling": "Zeg alsjeblieft tegen de docent dat ik ziek ben.",
+          "waarom": "Er komt een persoon achter: *the teacher*. Dan gebruik je *tell*.",
+          "fout": {
+            "say": "Er komt een persoon achter: *the teacher*. Gebruik je dan *say*?",
+            "speak": "*speak* betekent: spreken. Je bedoelt: iets tegen iemand zeggen."
           }
         },
         {
@@ -126,7 +184,7 @@
         },
         {
           "zin": "Is Tom at home? I think ___.",
-          "opties": ["so", "it", "this"],
+          "opties": ["it", "this", "so"],
           "antwoord": "so",
           "vertaling": "Is Tom thuis? Ik denk het.",
           "waarom": "Ik denk het: dat is *I think so*.",
@@ -137,13 +195,54 @@
         },
         {
           "zin": "Do you know where ___?",
-          "opties": ["is the station", "the station is", "the station"],
+          "opties": ["the station is", "is the station", "the station"],
           "antwoord": "the station is",
           "vertaling": "Weet je waar het station is?",
           "waarom": "Na *do you know* komt eerst wie of wat, en dan het werkwoord.",
           "fout": {
             "is the station": "Kijk naar *do you know*. Dan is de volgorde anders dan in een gewone vraag.",
             "the station": "Er mist een werkwoord."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My dad ___ that I'm too loud.",
+          "foutWoord": "tells",
+          "antwoord": "says",
+          "vertaling": "Mijn vader zegt dat ik te veel lawaai maak.",
+          "waarom": "Er komt geen persoon achter. Dan gebruik je *say*, en hier *says*.",
+          "tip": "Let op *say* en *tell*, en op het woordje *so*."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He never ___ me his secrets.",
+          "foutWoord": "says",
+          "antwoord": "tells",
+          "vertaling": "Hij vertelt mij nooit zijn geheimen.",
+          "waarom": "Er komt een persoon achter: *me*. Dan gebruik je *tell*, en hier *tells*.",
+          "tip": "Let op *say* en *tell*, en op het woordje *so*."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I don't think ___.",
+          "foutWoord": "it",
+          "antwoord": "so",
+          "vertaling": "Ik denk het niet.",
+          "waarom": "Ik denk het niet: dat is *I don't think so*.",
+          "tip": "Let op *say* en *tell*, en op het woordje *so*."
+        },
+        {
+          "zin": "Do you know when ___?",
+          "opties": ["the shop opens", "does the shop open", "opens the shop"],
+          "antwoord": "the shop opens",
+          "vertaling": "Weet je wanneer de winkel opengaat?",
+          "waarom": "Na *do you know when* komt eerst wie of wat, en dan het werkwoord.",
+          "fout": {
+            "does the shop open": "Kijk naar *do you know*. Dan is de volgorde anders dan in een gewone vraag.",
+            "opens the shop": "In het Engels staat eerst wie of wat, en dan pas het werkwoord."
           }
         },
         {
@@ -167,6 +266,17 @@
             "like you": "Eerst komt wie, en dan pas het werkwoord.",
             "that like": "Er mist een woord: wie vindt het leuk?"
           }
+        },
+        {
+          "zin": "Will we win the match? I hope ___!",
+          "opties": ["it", "that", "so"],
+          "antwoord": "so",
+          "vertaling": "Gaan we de wedstrijd winnen? Ik hoop het!",
+          "waarom": "Ik hoop het: dat is *I hope so*.",
+          "fout": {
+            "it": "In het Nederlands zeg je: het. In het Engels gebruik je hier een ander woord.",
+            "that": "Na *I hope that* komt nog een hele zin. Staat die hier?"
+          }
         }
       ]
     },
@@ -186,6 +296,12 @@
           "waarom": "Eerst *I*. Dan *think*. Dan *that*. Dan *she*. Dan *is right*."
         },
         {
+          "vertaling": "Ik hoop dat het goed met hem gaat.",
+          "woorden": ["he", "is", "hope", "I", "OK"],
+          "antwoord": "I hope he is OK.",
+          "waarom": "Eerst *I*. Dan *hope*. Dan *he*. Dan *is*. Dan *OK*."
+        },
+        {
           "vertaling": "Hij zegt dat hij honger heeft.",
           "woorden": ["says", "he", "hungry", "he", "is"],
           "antwoord": "He says he is hungry.",
@@ -201,11 +317,47 @@
           }
         },
         {
+          "vertaling": "Wij weten waar jij woont.",
+          "woorden": ["live", "you", "where", "we", "know"],
+          "antwoord": "We know where you live.",
+          "waarom": "Eerst *we*. Dan *know*. Dan *where*. Dan *you*. Dan *live*."
+        },
+        {
+          "opdracht": "Eerst wie, dan het werkwoord. Ook in het tweede stuk! Eén woord blijft over.",
+          "vertaling": "Ik weet waar hij is.",
+          "woorden": ["where", "know", "I", "does", "he", "is"],
+          "over": "does",
+          "antwoord": "I know where he is.",
+          "waarom": "Eerst *I*. Dan *know*. Dan *where*. Dan *he*. Dan *is*."
+        },
+        {
+          "opdracht": "Eerst wie, dan het werkwoord. Ook in het tweede stuk! Eén woord blijft over.",
+          "vertaling": "Zij zeggen dat de film grappig is.",
+          "woorden": ["say", "the", "is", "tell", "film", "that", "funny", "they"],
+          "over": "tell",
+          "antwoord": "They say that the film is funny.",
+          "waarom": "Eerst *they*. Dan *say*. Dan *that*. Dan *the film*. Dan *is*. Dan *funny*."
+        },
+        {
+          "opdracht": "Eerst wie, dan het werkwoord. Ook in het tweede stuk! Eén woord blijft over.",
+          "vertaling": "Denk je dat zij boos is?",
+          "woorden": ["she", "think", "you", "does", "angry", "is", "do"],
+          "over": "does",
+          "antwoord": "Do you think she is angry?",
+          "waarom": "Eerst *do*. Dan *you*. Dan *think*. Dan *she*. Dan *is*. Dan *angry*."
+        },
+        {
           "vertaling": "Ik hoop dat je je snel beter voelt.",
           "woorden": ["you", "that", "better", "I", "soon", "hope", "feel"],
           "antwoord": "I hope that you feel better soon.",
           "ookGoed": ["I hope that you soon feel better."],
           "waarom": "Eerst *I*. Dan *hope*. Dan *that*. Dan *you*. Dan *feel better*. Dan *soon*."
+        },
+        {
+          "vertaling": "Kun je ons je geheim vertellen?",
+          "woorden": ["us", "tell", "can", "you", "your", "secret"],
+          "antwoord": "Can you tell us your secret?",
+          "waarom": "Eerst *can*. Dan *you*. Dan *tell*. Dan *us*. Dan *your secret*."
         },
         {
           "vertaling": "Kun je me de waarheid vertellen?",
@@ -214,10 +366,40 @@
           "waarom": "Eerst *can*. Dan *you*. Dan *tell*. Dan *me*. Dan *the truth*."
         },
         {
+          "vertaling": "Zij zegt dat het makkelijk is.",
+          "woorden": ["that", "it", "she", "is", "easy", "says"],
+          "antwoord": "She says that it is easy.",
+          "waarom": "Eerst *she*. Dan *says*. Dan *that*. Dan *it*. Dan *is*. Dan *easy*."
+        },
+        {
           "vertaling": "Ik weet zeker dat wij gaan winnen.",
           "woorden": ["win", "will", "I'm", "sure", "we"],
           "antwoord": "I'm sure we will win.",
           "waarom": "Eerst *I'm sure*. Dan *we*. Dan *will win*."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *I know*.",
+          "van": "Where is the key?",
+          "vertaling": "Ik weet waar de sleutel is.",
+          "woorden": ["where", "the", "I", "is", "know", "key"],
+          "antwoord": "I know where the key is.",
+          "waarom": "Nu is het geen gewone vraag meer. Eerst wie of wat, dan het werkwoord."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *Do you know*.",
+          "van": "Where does Eva live?",
+          "vertaling": "Weet je waar Eva woont?",
+          "woorden": ["know", "do", "Eva", "lives", "where", "you"],
+          "antwoord": "Do you know where Eva lives?",
+          "waarom": "Nu is het geen gewone vraag meer. Eerst wie of wat, dan het werkwoord."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *I think*.",
+          "van": "Is Adam asleep?",
+          "vertaling": "Ik denk dat Adam slaapt.",
+          "woorden": ["think", "Adam", "I", "asleep", "is"],
+          "antwoord": "I think Adam is asleep.",
+          "waarom": "Nu is het geen gewone vraag meer. Eerst wie of wat, dan het werkwoord."
         },
         {
           "vertaling": "Ik weet niet wat het betekent.",
@@ -226,10 +408,25 @@
           "waarom": "Eerst *I*. Dan *don't know*. Dan *what*. Dan *it*. Dan *means*."
         },
         {
+          "vertaling": "Ik denk niet dat het gaat regenen.",
+          "woorden": ["think", "don't", "I", "rain", "will", "it"],
+          "antwoord": "I don't think it will rain.",
+          "waarom": "Eerst *I*. Dan *don't think*. Dan *it*. Dan *will rain*.",
+          "fout": {
+            "I think it don't will rain.": "In het Engels staat *don't* bij *think*: *I don't think*."
+          }
+        },
+        {
           "vertaling": "Zij denken dat de winkel dicht is.",
           "woorden": ["closed", "think", "they", "the", "shop", "is", "that"],
           "antwoord": "They think that the shop is closed.",
           "waarom": "Eerst *they*. Dan *think*. Dan *that*. Dan *the shop*. Dan *is closed*."
+        },
+        {
+          "vertaling": "Weet je wat dit woord betekent?",
+          "woorden": ["means", "word", "know", "you", "do", "this", "what"],
+          "antwoord": "Do you know what this word means?",
+          "waarom": "Eerst *do*. Dan *you*. Dan *know*. Dan *what*. Dan *this word*. Dan *means*."
         }
       ]
     },
@@ -300,6 +497,25 @@
           }
         },
         {
+          "zin": "My brother ___ he can speak Chinese.",
+          "antwoord": "says",
+          "vertaling": "Mijn broer zegt dat hij Chinees kan spreken.",
+          "waarom": "Er komt geen persoon achter. Dan gebruik je *say*. *My brother* is net als *he*. Dan komt er een *s* achter het werkwoord: *says*.",
+          "fout": {
+            "say": "Bijna goed. Kijk goed wie het is: *my brother*. Komt er dan een *s* achter het werkwoord?",
+            "tell": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "tells": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "said": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "told": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
+        },
+        {
           "zin": "What did he ___?",
           "antwoord": "say",
           "vertaling": "Wat zei hij?",
@@ -319,6 +535,69 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "tells",
+          "zin": "She ___ that she likes you.",
+          "antwoord": "says",
+          "vertaling": "Zij zegt dat ze jou leuk vindt.",
+          "waarom": "Er komt geen persoon achter. Dan gebruik je *say*. Bij *she* komt er een *s* achter het werkwoord: *says*.",
+          "fout": {
+            "say": "Bijna goed. Kijk goed wie het is: *she*. Komt er dan een *s* achter het werkwoord?",
+            "tell": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "tells": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "said": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "told": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "say",
+          "zin": "Can you ___ us where the museum is?",
+          "antwoord": "tell",
+          "vertaling": "Kunt u ons vertellen waar het museum is?",
+          "waarom": "Er komt een persoon achter: *us*. Dan gebruik je *tell*.",
+          "fout": {
+            "say": "Er komt een persoon achter: *us*. Welk werkwoord gebruik je dan?",
+            "says": "Er komt een persoon achter: *us*. Welk werkwoord gebruik je dan?",
+            "tells": "Bijna goed. Hier komt het hele werkwoord, zonder *s*.",
+            "said": "Hier komt het hele werkwoord. Dit is de *past simple*.",
+            "told": "Hier komt het hele werkwoord. Dit is de *past simple*.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "says",
+          "zin": "My teacher always ___ me that I can do it.",
+          "antwoord": "tells",
+          "vertaling": "Mijn docent zegt altijd tegen mij dat ik het kan.",
+          "waarom": "Er komt een persoon achter: *me*. Dan gebruik je *tell*. *My teacher*: dat is er één. Dan komt er een *s* achter het werkwoord: *tells*.",
+          "fout": {
+            "say": "Er komt een persoon achter: *me*. Welk werkwoord gebruik je dan?",
+            "says": "Er komt een persoon achter: *me*. Welk werkwoord gebruik je dan?",
+            "tell": "Bijna goed. Kijk goed wie het is: *my teacher*. Komt er dan een *s* achter het werkwoord?",
+            "said": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "told": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
+        },
+        {
           "zin": "My parents always ___: \"Be careful!\"",
           "antwoord": "say",
           "vertaling": "Mijn ouders zeggen altijd: \"Wees voorzichtig!\"",
@@ -327,6 +606,25 @@
             "says": "Bijna goed. Kijk goed wie het is: *my parents*. Komt er dan een *s* achter het werkwoord?",
             "tell": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
             "tells": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "said": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "told": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
+        },
+        {
+          "zin": "Mila always ___ me about her weekend.",
+          "antwoord": "tells",
+          "vertaling": "Mila vertelt mij altijd over haar weekend.",
+          "waarom": "Er komt een persoon achter: *me*. Dan gebruik je *tell*. *Mila* is net als *she*. Dan komt er een *s* achter het werkwoord: *tells*.",
+          "fout": {
+            "say": "Er komt een persoon achter: *me*. Welk werkwoord gebruik je dan?",
+            "says": "Er komt een persoon achter: *me*. Welk werkwoord gebruik je dan?",
+            "tell": "Bijna goed. Kijk goed wie het is: *Mila*. Komt er dan een *s* achter het werkwoord?",
             "said": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
             "told": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
             "saying": "Hier heb je geen *ing* nodig.",
@@ -395,6 +693,50 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *I know*. Typ de hele zin.",
+          "van": "What is her name?",
+          "vertaling": "Ik weet hoe zij heet.",
+          "antwoord": "I know what her name is.",
+          "waarom": "Nu is het geen gewone vraag meer. Eerst wie of wat, dan het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *Do you know*. Typ de hele zin.",
+          "van": "Where are the others?",
+          "vertaling": "Weet je waar de anderen zijn?",
+          "antwoord": "Do you know where the others are?",
+          "waarom": "Nu is het geen gewone vraag meer. Eerst wie of wat, dan het werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *I hope*. Typ de hele zin.",
+          "van": "They like the food.",
+          "vertaling": "Ik hoop dat zij het eten lekker vinden.",
+          "antwoord": "I hope they like the food.",
+          "ookGoed": ["I hope that they like the food."],
+          "waarom": "Na *I hope* komt eerst wie: *they*. Dan pas het werkwoord. Je mag er *that* tussen zetten."
+        },
+        {
+          "zin": "Can you ___ that again, please?",
+          "antwoord": "say",
+          "vertaling": "Kun je dat nog een keer zeggen, alsjeblieft?",
+          "waarom": "Er komt geen persoon achter. Dan gebruik je *say*.",
+          "fout": {
+            "says": "Bijna goed. Hier komt het hele werkwoord, zonder *s*.",
+            "tell": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "tells": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "said": "Hier komt het hele werkwoord. Dit is de *past simple*.",
+            "told": "Hier komt het hele werkwoord. Dit is de *past simple*.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
+        },
+        {
           "zin": "You should always ___ thank you.",
           "antwoord": "say",
           "vertaling": "Je zou altijd dank je wel moeten zeggen.",
@@ -431,6 +773,25 @@
             "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
             "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
           }
+        },
+        {
+          "zin": "People ___ that this house is 300 years old.",
+          "antwoord": "say",
+          "vertaling": "Mensen zeggen dat dit huis 300 jaar oud is.",
+          "waarom": "Er komt geen persoon achter. Dan gebruik je *say*. *People*: dat zijn er meer. Dan komt er niets achter het werkwoord: *say*.",
+          "fout": {
+            "says": "Bijna goed. Kijk goed wie het is: *people*. Komt er dan een *s* achter het werkwoord?",
+            "tell": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "tells": "Er komt geen persoon achter. Welk werkwoord gebruik je dan?",
+            "said": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "told": "Dat is de *past simple*. Hier heb je de *present simple* nodig.",
+            "saying": "Hier heb je geen *ing* nodig.",
+            "telling": "Hier heb je geen *ing* nodig.",
+            "talk": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "talks": "*talk* betekent: praten. Gebruik *say* of *tell*.",
+            "speak": "*speak* betekent: spreken. Gebruik *say* of *tell*.",
+            "speaks": "*speak* betekent: spreken. Gebruik *say* of *tell*."
+          }
         }
       ]
     },
@@ -439,13 +800,13 @@
       "moeilijk": 3,
       "titel": "Maak het verhaal af",
       "opdracht": "Typ de woorden die erbij staan in de goede volgorde en de goede vorm. Eerst wie, dan het werkwoord.",
-      "verhaal": "A noise in the night",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Typ eerst wie of wat, en dan het werkwoord. Komt er een *s* achter?"
       },
       "vragen": [
         {
+          "tekst": "A noise in the night",
           "woord": "somebody + be",
           "zin": "It is night. Emma hears a noise. \"I think that ___ in the kitchen!\"",
           "antwoord": "somebody is",
@@ -607,6 +968,252 @@
             "eat": "Bijna goed. Wie of wat doet het? Dat mist nog.",
             "i": "Bijna goed. Er mist nog een werkwoord.",
             "that i eat": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "tekst": "The new neighbours",
+          "woord": "they + come",
+          "zin": "\"Look! New neighbours!\" says Lisa. \"Do you know where ___ from?\"",
+          "antwoord": "they come",
+          "vertaling": "\"Kijk! Nieuwe buren!\" zegt Lisa. \"Weet je waar ze vandaan komen?\"",
+          "waarom": "Eerst wie of wat: *they*. Dan pas het werkwoord: *come*.",
+          "fout": {
+            "come they": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "they comes": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "comes they": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do they come": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "they do come": "Je hebt hier geen *do* of *does* nodig.",
+            "does they come": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "they does come": "Je hebt hier geen *do* of *does* nodig.",
+            "come": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "they": "Bijna goed. Er mist nog een werkwoord.",
+            "that they come": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "they + have",
+          "zin": "\"No,\" says Mum. \"But I think that ___ a lot of children.\"",
+          "antwoord": "they have",
+          "vertaling": "\"Nee,\" zegt mama. \"Maar ik denk dat ze veel kinderen hebben.\"",
+          "waarom": "Eerst wie of wat: *they*. Dan pas het werkwoord: *have*.",
+          "fout": {
+            "have they": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "they has": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "has they": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do they have": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "they do have": "Je hebt hier geen *do* of *does* nodig.",
+            "does they have": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "they does have": "Je hebt hier geen *do* of *does* nodig.",
+            "have": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "they": "Bijna goed. Er mist nog een werkwoord.",
+            "that they have": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "the girl + like",
+          "zin": "\"I hope that ___ football!\" says Lisa.",
+          "antwoord": "the girl likes",
+          "vertaling": "\"Ik hoop dat het meisje van voetbal houdt!\" zegt Lisa.",
+          "waarom": "Eerst wie of wat: *the girl*. Dan pas het werkwoord: *likes*.",
+          "fout": {
+            "likes the girl": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "the girl like": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "like the girl": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do the girl like": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "the girl do like": "Je hebt hier geen *do* of *does* nodig.",
+            "does the girl like": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "the girl does like": "Je hebt hier geen *do* of *does* nodig.",
+            "likes": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "the girl": "Bijna goed. Er mist nog een werkwoord.",
+            "that the girl likes": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "that man + do",
+          "zin": "Mum looks out of the window again. \"I know what ___. He is a cook!\"",
+          "antwoord": "that man does",
+          "vertaling": "Mama kijkt weer uit het raam. \"Ik weet wat die man doet. Hij is kok!\"",
+          "waarom": "Eerst wie of wat: *that man*. Dan pas het werkwoord: *does*.",
+          "fout": {
+            "does that man": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "that man do": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "do that man": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do that man do": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "that man do do": "Je hebt hier geen *do* of *does* nodig.",
+            "does that man do": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "that man does do": "Je hebt hier geen *do* of *does* nodig.",
+            "does": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "that man": "Bijna goed. Er mist nog een werkwoord.",
+            "that that man does": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "this oven + work",
+          "zin": "An hour later the man is at the door. \"Can you tell me how ___?\"",
+          "antwoord": "this oven works",
+          "vertaling": "Een uur later staat de man voor de deur. \"Kunt u me vertellen hoe deze oven werkt?\"",
+          "waarom": "Eerst wie of wat: *this oven*. Dan pas het werkwoord: *works*.",
+          "fout": {
+            "works this oven": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "this oven work": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "work this oven": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do this oven work": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "this oven do work": "Je hebt hier geen *do* of *does* nodig.",
+            "does this oven work": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "this oven does work": "Je hebt hier geen *do* of *does* nodig.",
+            "works": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "this oven": "Bijna goed. Er mist nog een werkwoord.",
+            "that this oven works": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "everybody + be",
+          "zin": "\"We want to make pizza for the whole street! I hope ___ hungry!\"",
+          "antwoord": "everybody is",
+          "vertaling": "\"Wij willen pizza maken voor de hele straat! Ik hoop dat iedereen honger heeft!\"",
+          "waarom": "Eerst wie of wat: *everybody*. Dan pas het werkwoord: *is*.",
+          "fout": {
+            "is everybody": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "everybody be": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "be everybody": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "everybody are": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "are everybody": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "everybody am": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "am everybody": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do everybody be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "everybody do be": "Je hebt hier geen *do* of *does* nodig.",
+            "does everybody be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "everybody does be": "Je hebt hier geen *do* of *does* nodig.",
+            "is": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "everybody": "Bijna goed. Er mist nog een werkwoord.",
+            "that everybody is": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "tekst": "What is in the box?",
+          "woord": "his train + be",
+          "zin": "Tim: Where is Mr Jones?\nSara: I think ___ late.",
+          "antwoord": "his train is",
+          "vertaling": "Tim: Waar is meneer Jones?\nSara: Ik denk dat zijn trein te laat is.",
+          "waarom": "Eerst wie of wat: *his train*. Dan pas het werkwoord: *is*.",
+          "fout": {
+            "is his train": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "his train be": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "be his train": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "his train are": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "are his train": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "his train am": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "am his train": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do his train be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "his train do be": "Je hebt hier geen *do* of *does* nodig.",
+            "does his train be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "his train does be": "Je hebt hier geen *do* of *does* nodig.",
+            "is": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "his train": "Bijna goed. Er mist nog een werkwoord.",
+            "that his train is": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "that woman + be",
+          "zin": "Tim: Do you know who ___?\nSara: Maybe she is our teacher today.",
+          "antwoord": "that woman is",
+          "vertaling": "Tim: Weet je wie die vrouw is?\nSara: Misschien is zij vandaag onze docent.",
+          "waarom": "Eerst wie of wat: *that woman*. Dan pas het werkwoord: *is*.",
+          "fout": {
+            "is that woman": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "that woman be": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "be that woman": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "that woman are": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "are that woman": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "that woman am": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "am that woman": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do that woman be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "that woman do be": "Je hebt hier geen *do* of *does* nodig.",
+            "does that woman be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "that woman does be": "Je hebt hier geen *do* of *does* nodig.",
+            "is": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "that woman": "Bijna goed. Er mist nog een werkwoord.",
+            "that that woman is": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "she + have",
+          "zin": "Tim: I don't know what ___ in that box.\nSara: Look! The box is moving!",
+          "antwoord": "she has",
+          "vertaling": "Tim: Ik weet niet wat ze in die doos heeft.\nSara: Kijk! De doos beweegt!",
+          "waarom": "Eerst wie of wat: *she*. Dan pas het werkwoord: *has*.",
+          "fout": {
+            "has she": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "she have": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "have she": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do she have": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "she do have": "Je hebt hier geen *do* of *does* nodig.",
+            "does she have": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "she does have": "Je hebt hier geen *do* of *does* nodig.",
+            "has": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "she": "Bijna goed. Er mist nog een werkwoord.",
+            "that she has": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "it + sleep",
+          "zin": "Tim: It's an animal! I hope that ___ a lot.\nSara: She is opening the box now.",
+          "antwoord": "it sleeps",
+          "vertaling": "Tim: Het is een dier! Ik hoop dat het veel slaapt.\nSara: Ze doet de doos nu open.",
+          "waarom": "Eerst wie of wat: *it*. Dan pas het werkwoord: *sleeps*.",
+          "fout": {
+            "sleeps it": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "it sleep": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "sleep it": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do it sleep": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "it do sleep": "Je hebt hier geen *do* of *does* nodig.",
+            "does it sleep": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "it does sleep": "Je hebt hier geen *do* of *does* nodig.",
+            "sleeps": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "it": "Bijna goed. Er mist nog een werkwoord.",
+            "that it sleeps": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "this + be",
+          "zin": "Woman: Good morning! Do you know what ___?\nSara: A little penguin!",
+          "antwoord": "this is",
+          "vertaling": "Vrouw: Goedemorgen! Weten jullie wat dit is?\nSara: Een kleine pinguïn!",
+          "waarom": "Eerst wie of wat: *this*. Dan pas het werkwoord: *is*.",
+          "fout": {
+            "is this": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "this be": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "be this": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "this are": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "are this": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "this am": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "am this": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do this be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "this do be": "Je hebt hier geen *do* of *does* nodig.",
+            "does this be": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "this does be": "Je hebt hier geen *do* of *does* nodig.",
+            "is": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "this": "Bijna goed. Er mist nog een werkwoord.",
+            "that this is": "Bijna goed. *that* heb je hier niet nodig."
+          }
+        },
+        {
+          "woord": "he + want",
+          "zin": "Woman: Yes! And I think that ___ fish for breakfast.\nTim: This is the best lesson ever!",
+          "antwoord": "he wants",
+          "vertaling": "Vrouw: Ja! En ik denk dat hij vis als ontbijt wil.\nTim: Dit is de leukste les ooit!",
+          "waarom": "Eerst wie of wat: *he*. Dan pas het werkwoord: *wants*.",
+          "fout": {
+            "wants he": "Dit is de volgorde van een gewone vraag. Hier komt eerst wie of wat, en dan het werkwoord.",
+            "he want": "Bijna goed. Kijk goed wie of wat het is. Welke vorm van het werkwoord hoort daarbij?",
+            "want he": "Kijk naar twee dingen: de volgorde, en de vorm van het werkwoord.",
+            "do he want": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "he do want": "Je hebt hier geen *do* of *does* nodig.",
+            "does he want": "Je hebt hier geen *do* of *does* nodig. Eerst wie, dan het werkwoord.",
+            "he does want": "Je hebt hier geen *do* of *does* nodig.",
+            "wants": "Bijna goed. Wie of wat doet het? Dat mist nog.",
+            "he": "Bijna goed. Er mist nog een werkwoord.",
+            "that he wants": "Bijna goed. *that* heb je hier niet nodig."
           }
         }
       ]

@@ -2,7 +2,7 @@
   "id": "used-to",
   "niveau": "a2",
   "titel": "Used to",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vertellen wat vroeger anders was.",
   "uitleg": [
     {
@@ -50,12 +50,12 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat was er vroeger anders? Kies wat past.",
       "vragen": [
         {
           "zin": "When I was five, I ___ be afraid of dogs. Now I have two!",
-          "opties": ["use to", "uses to", "used to"],
+          "opties": ["used to", "use to", "uses to"],
           "antwoord": "used to",
           "vertaling": "Toen ik vijf was, was ik bang voor honden. Nu heb ik er twee!",
           "waarom": "Vroeger wel, nu niet meer. Dan gebruik je *used to*.",
@@ -87,6 +87,17 @@
           }
         },
         {
+          "zin": "Our town ___ have a cinema. Now it's a supermarket.",
+          "opties": ["used to", "use to", "uses to"],
+          "antwoord": "used to",
+          "vertaling": "Onze stad had vroeger een bioscoop. Nu is het een supermarkt.",
+          "waarom": "Vroeger wel, nu niet meer. Dan gebruik je *used to*.",
+          "fout": {
+            "use to": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde."
+          }
+        },
+        {
           "zin": "We didn't ___ have a car.",
           "opties": ["use to", "used to", "uses to"],
           "antwoord": "use to",
@@ -98,8 +109,44 @@
           }
         },
         {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "I love coffee now.",
+          "opties": ["I didn't used to like it.", "I don't use to like it.", "I didn't use to like it."],
+          "antwoord": "I didn't use to like it.",
+          "vertaling": "Ik ben nu dol op koffie.\nVroeger vond ik het niet lekker.",
+          "waarom": "Vroeger niet: dat is *didn't use to*. Na *didn't* schrijf je *use*, zonder *d*.",
+          "fout": {
+            "I didn't used to like it.": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "I don't use to like it.": "*don't* is voor nu. Hier gaat het over vroeger."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "This is a photo of my dad.",
+          "opties": ["He use to have a beard.", "He used to have a beard.", "He uses to have a beard."],
+          "antwoord": "He used to have a beard.",
+          "vertaling": "Dit is een foto van mijn vader.\nHij had vroeger een baard.",
+          "waarom": "Vroeger wel, nu niet meer. Dan gebruik je *used to*.",
+          "fout": {
+            "He use to have a beard.": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "He uses to have a beard.": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "Now we go on holiday by car.",
+          "opties": ["We used to take the train.", "We used to took the train.", "We used to taking the train."],
+          "antwoord": "We used to take the train.",
+          "vertaling": "Nu gaan wij met de auto op vakantie.\nVroeger namen wij de trein.",
+          "waarom": "Na *used to* komt het hele werkwoord: *take*.",
+          "fout": {
+            "We used to took the train.": "Na *used to* en *use to* verandert het werkwoord niet.",
+            "We used to taking the train.": "Na *used to* en *use to* verandert het werkwoord niet."
+          }
+        },
+        {
           "zin": "___ you use to play with dolls?",
-          "opties": ["do", "did", "were"],
+          "opties": ["do", "were", "did"],
           "antwoord": "did",
           "vertaling": "Speelde jij vroeger met poppen?",
           "waarom": "Een vraag met *use to* begint met *did*.",
@@ -109,8 +156,19 @@
           }
         },
         {
+          "zin": "My brother didn't use to ___ tomatoes.",
+          "opties": ["ate", "eating", "eat"],
+          "antwoord": "eat",
+          "vertaling": "Mijn broer at vroeger geen tomaten.",
+          "waarom": "Na *use to* komt het hele werkwoord: *eat*.",
+          "fout": {
+            "ate": "Na *used to* en *use to* verandert het werkwoord niet.",
+            "eating": "Na *used to* en *use to* verandert het werkwoord niet."
+          }
+        },
+        {
           "zin": "They used to ___ to school, but now they cycle.",
-          "opties": ["walked", "walk", "walking"],
+          "opties": ["walk", "walked", "walking"],
           "antwoord": "walk",
           "vertaling": "Zij liepen vroeger naar school, maar nu fietsen zij.",
           "waarom": "Na *used to* komt het hele werkwoord: *walk*.",
@@ -132,7 +190,7 @@
         },
         {
           "zin": "People ___ write letters. Now they send messages.",
-          "opties": ["used to", "use to", "are"],
+          "opties": ["use to", "are", "used to"],
           "antwoord": "used to",
           "vertaling": "Mensen schreven vroeger brieven. Nu sturen zij berichten.",
           "waarom": "Vroeger wel, nu niet meer. Dan gebruik je *used to*.",
@@ -142,8 +200,49 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My aunt used to ___ a dancer.",
+          "foutWoord": "was",
+          "antwoord": "be",
+          "vertaling": "Mijn tante was vroeger danseres.",
+          "waarom": "Na *used to* komt het hele werkwoord: *be*.",
+          "tip": "Het gaat over vroeger. Kijk naar *used to* of *didn't use to*, en naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We didn't ___ to have a garden.",
+          "foutWoord": "used",
+          "antwoord": "use",
+          "vertaling": "Wij hadden vroeger geen tuin.",
+          "waarom": "Na *didn't* schrijf je *use to*, zonder *d*.",
+          "tip": "Het gaat over vroeger. Kijk naar *used to* of *didn't use to*, en naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ you use to share a room?",
+          "foutWoord": "Do",
+          "antwoord": "did",
+          "vertaling": "Deelden jullie vroeger een kamer?",
+          "waarom": "Een vraag met *use to* begint met *did*.",
+          "tip": "Het gaat over vroeger. Kijk naar *used to* of *didn't use to*, en naar het werkwoord erachter."
+        },
+        {
+          "zin": "___ your grandparents use to live on a farm?",
+          "opties": ["do", "did", "were"],
+          "antwoord": "did",
+          "vertaling": "Woonden jouw opa en oma vroeger op een boerderij?",
+          "waarom": "Een vraag met *use to* begint met *did*.",
+          "fout": {
+            "do": "*do* gebruik je voor nu. Hier gaat het over vroeger.",
+            "were": "Er staat al een werkwoord: *live*. Dan heb je *were* niet nodig."
+          }
+        },
+        {
           "zin": "Did your mum use to ___ in a band?",
-          "opties": ["sing", "sang", "sings"],
+          "opties": ["sang", "sing", "sings"],
           "antwoord": "sing",
           "vertaling": "Zong jouw moeder vroeger in een band?",
           "waarom": "Na *use to* komt het hele werkwoord: *sing*.",
@@ -154,13 +253,24 @@
         },
         {
           "zin": "We ___ to the zoo yesterday.",
-          "opties": ["used to go", "go", "went"],
+          "opties": ["used to go", "went", "go"],
           "antwoord": "went",
           "vertaling": "Wij gingen gisteren naar de dierentuin.",
           "waarom": "Dit gebeurde één keer. Dan gebruik je de *past simple*: *went*.",
           "fout": {
             "used to go": "*used to* gebruik je als iets vroeger vaak of lang zo was. Is dat hier zo?",
             "go": "Het is al gebeurd. Dan verandert het werkwoord."
+          }
+        },
+        {
+          "zin": "Yesterday I ___ my keys.",
+          "opties": ["used to lose", "lost", "lose"],
+          "antwoord": "lost",
+          "vertaling": "Gisteren verloor ik mijn sleutels.",
+          "waarom": "Dit gebeurde één keer: gisteren. Dan gebruik je de *past simple*: *lost*.",
+          "fout": {
+            "used to lose": "*used to* gebruik je als iets vroeger vaak of lang zo was. Is dat hier zo?",
+            "lose": "Het is al gebeurd. Dan verandert het werkwoord."
           }
         }
       ]
@@ -185,6 +295,13 @@
           "waarom": "Eerst *my brother*, dan *used to*. Daarna komt het hele werkwoord: *play*. Dan de rest: *the piano*."
         },
         {
+          "vertaling": "Mama las ons vroeger elke avond voor.",
+          "woorden": ["used", "us", "Mum", "to", "every", "read", "night", "to"],
+          "antwoord": "Mum used to read to us every night.",
+          "ookGoed": ["Every night Mum used to read to us."],
+          "waarom": "Eerst *Mum*, dan *used to*. Daarna komt het hele werkwoord: *read*. Dan de rest: *to us every night*."
+        },
+        {
           "vertaling": "Wij gingen vroeger elke zomer kamperen.",
           "woorden": ["go", "to", "summer", "we", "used", "every", "camping"],
           "antwoord": "We used to go camping every summer.",
@@ -198,16 +315,58 @@
           "waarom": "Eerst *I*, dan *didn't use to*. Daarna komt het hele werkwoord: *like*. Dan de rest: *vegetables*."
         },
         {
+          "vertaling": "Mijn zus hield vroeger niet van honden.",
+          "woorden": ["dogs", "like", "didn't", "my", "sister", "to", "use"],
+          "antwoord": "My sister didn't use to like dogs.",
+          "waarom": "Eerst *my sister*, dan *didn't use to*. Daarna komt het hele werkwoord: *like*. Dan de rest: *dogs*."
+        },
+        {
+          "opdracht": "Vertel of vraag hoe het vroeger was. Eén woord blijft over.",
+          "vertaling": "Mijn haar was vroeger blond.",
+          "woorden": ["to", "blond", "was", "my", "be", "used", "hair"],
+          "over": "was",
+          "antwoord": "My hair used to be blond.",
+          "waarom": "Eerst *my hair*, dan *used to*. Daarna komt het hele werkwoord: *be*. Dan de rest: *blond*."
+        },
+        {
+          "opdracht": "Vertel of vraag hoe het vroeger was. Eén woord blijft over.",
+          "vertaling": "Woonden zij vroeger hiernaast?",
+          "woorden": ["used", "live", "they", "door", "did", "to", "use", "next"],
+          "over": "used",
+          "antwoord": "Did they use to live next door?",
+          "waarom": "Eerst *did* en wie: *did they*. Dan *use to*, en dan het hele werkwoord: *live*. Dan de rest: *next door*."
+        },
+        {
+          "opdracht": "Vertel of vraag hoe het vroeger was. Eén woord blijft over.",
+          "vertaling": "Wij hadden vroeger geen internet.",
+          "woorden": ["didn't", "had", "have", "internet", "to", "use", "we"],
+          "over": "had",
+          "antwoord": "We didn't use to have internet.",
+          "waarom": "Eerst *we*, dan *didn't use to*. Daarna komt het hele werkwoord: *have*. Dan de rest: *internet*."
+        },
+        {
           "vertaling": "Had jij vroeger een hond?",
           "woorden": ["use", "to", "you", "dog", "a", "did", "have"],
           "antwoord": "Did you use to have a dog?",
           "waarom": "Eerst *did* en wie: *did you*. Dan *use to*, en dan het hele werkwoord: *have*. Dan de rest: *a dog*."
         },
         {
+          "vertaling": "Fietste jouw vader vroeger naar zijn werk?",
+          "woorden": ["to", "dad", "to", "did", "your", "work", "cycle", "use"],
+          "antwoord": "Did your dad use to cycle to work?",
+          "waarom": "Eerst *did* en wie: *did your dad*. Dan *use to*, en dan het hele werkwoord: *cycle*. Dan de rest: *to work*."
+        },
+        {
           "vertaling": "Zij was vroeger heel verlegen.",
           "woorden": ["be", "very", "she", "to", "used", "shy"],
           "antwoord": "She used to be very shy.",
           "waarom": "Eerst *she*, dan *used to*. Daarna komt het hele werkwoord: *be*. Dan de rest: *very shy*."
+        },
+        {
+          "vertaling": "Mensen reisden vroeger te paard.",
+          "woorden": ["used", "travel", "horse", "people", "to", "by"],
+          "antwoord": "People used to travel by horse.",
+          "waarom": "Eerst *people*, dan *used to*. Daarna komt het hele werkwoord: *travel*. Dan de rest: *by horse*."
         },
         {
           "vertaling": "Er was hier vroeger een winkel.",
@@ -217,16 +376,52 @@
           "waarom": "Eerst *there*, dan *used to*. Daarna komt het hele werkwoord: *be*. Dan de rest: *a shop here*."
         },
         {
+          "opdracht": "Het is nu niet meer zo. Zeg het met *used to*.",
+          "van": "I don't play tennis any more.",
+          "vertaling": "Ik tenniste vroeger.",
+          "woorden": ["tennis", "play", "used", "to", "I"],
+          "antwoord": "I used to play tennis.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Daarna komt het hele werkwoord."
+        },
+        {
+          "opdracht": "Het is nu niet meer zo. Zeg het met *used to*.",
+          "van": "She doesn't live in Paris any more.",
+          "vertaling": "Zij woonde vroeger in Parijs.",
+          "woorden": ["to", "live", "in", "used", "she", "Paris"],
+          "antwoord": "She used to live in Paris.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Daarna komt het hele werkwoord."
+        },
+        {
+          "opdracht": "Maak er een vraag van.",
+          "van": "You used to sing in the school choir.",
+          "vertaling": "Zong jij vroeger in het schoolkoor?",
+          "woorden": ["sing", "school", "choir", "the", "use", "to", "did", "you", "in"],
+          "antwoord": "Did you use to sing in the school choir?",
+          "waarom": "Een vraag begint met *did*. Dan schrijf je *use to*, zonder *d*."
+        },
+        {
           "vertaling": "Opa werkte vroeger op een boerderij.",
           "woorden": ["a", "to", "work", "Grandpa", "used", "farm", "on"],
           "antwoord": "Grandpa used to work on a farm.",
           "waarom": "Eerst *Grandpa*, dan *used to*. Daarna komt het hele werkwoord: *work*. Dan de rest: *on a farm*."
         },
         {
+          "vertaling": "Deze rivier was vroeger heel vies.",
+          "woorden": ["to", "this", "be", "dirty", "river", "very", "used"],
+          "antwoord": "This river used to be very dirty.",
+          "waarom": "Eerst *this river*, dan *used to*. Daarna komt het hele werkwoord: *be*. Dan de rest: *very dirty*."
+        },
+        {
           "vertaling": "Waar woonde jij vroeger?",
           "woorden": ["to", "where", "use", "live", "did", "you"],
           "antwoord": "Where did you use to live?",
           "waarom": "Eerst het vraagwoord: *where*. Dan *did* en wie: *did you*. Dan *use to*, en dan het hele werkwoord: *live*."
+        },
+        {
+          "vertaling": "Wat deed jij vroeger na school?",
+          "woorden": ["you", "use", "to", "school", "did", "after", "what", "do"],
+          "antwoord": "What did you use to do after school?",
+          "waarom": "Eerst het vraagwoord: *what*. Dan *did* en wie: *did you*. Dan *use to*, en dan het hele werkwoord: *do*. Dan de rest: *after school*."
         }
       ]
     },
@@ -334,6 +529,40 @@
           }
         },
         {
+          "woord": "be",
+          "zin": "This building ___ a school. Now it is a hotel.",
+          "antwoord": "used to be",
+          "vertaling": "Dit gebouw was vroeger een school. Nu is het een hotel.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *be*.",
+          "fout": {
+            "use to be": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to be": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used be": "Bijna goed. Er mist nog een klein woord.",
+            "used to is": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to are": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to was": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to were": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to being": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to be": "Je hebt hier geen *was* nodig.",
+            "was use to be": "Je hebt hier geen *was* nodig.",
+            "were used to be": "Je hebt hier geen *were* nodig.",
+            "were use to be": "Je hebt hier geen *were* nodig.",
+            "is used to be": "Je hebt hier geen *is* nodig.",
+            "is use to be": "Je hebt hier geen *is* nodig.",
+            "am used to be": "Je hebt hier geen *am* nodig.",
+            "am use to be": "Je hebt hier geen *am* nodig.",
+            "are used to be": "Je hebt hier geen *are* nodig.",
+            "are use to be": "Je hebt hier geen *are* nodig.",
+            "did used to be": "Je hebt hier geen *did* nodig.",
+            "did use to be": "Je hebt hier geen *did* nodig.",
+            "didn't use to be": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "was": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "were": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "be": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
           "woord": "not like",
           "zin": "He ___ school. Now he is a teacher!",
           "antwoord": "didn't use to like",
@@ -371,6 +600,108 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "used to played",
+          "zin": "She ___ the violin.",
+          "antwoord": "used to play",
+          "vertaling": "Zij speelde vroeger viool.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *play*.",
+          "fout": {
+            "use to play": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to play": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used play": "Bijna goed. Er mist nog een klein woord.",
+            "used to plays": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to played": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to playing": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to play": "Je hebt hier geen *was* nodig.",
+            "was use to play": "Je hebt hier geen *was* nodig.",
+            "were used to play": "Je hebt hier geen *were* nodig.",
+            "were use to play": "Je hebt hier geen *were* nodig.",
+            "is used to play": "Je hebt hier geen *is* nodig.",
+            "is use to play": "Je hebt hier geen *is* nodig.",
+            "am used to play": "Je hebt hier geen *am* nodig.",
+            "am use to play": "Je hebt hier geen *am* nodig.",
+            "are used to play": "Je hebt hier geen *are* nodig.",
+            "are use to play": "Je hebt hier geen *are* nodig.",
+            "did used to play": "Je hebt hier geen *did* nodig.",
+            "did use to play": "Je hebt hier geen *did* nodig.",
+            "didn't use to play": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "played": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "play": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "didn't used to have",
+          "zin": "My parents ___ a car.",
+          "antwoord": "didn't use to have",
+          "ookGoed": {
+            "did not use to have": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Mijn ouders hadden vroeger geen auto.",
+          "waarom": "Vroeger niet: *didn't use to*. Dan komt het hele werkwoord: *have*.",
+          "fout": {
+            "didn't used to have": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "didn't use have": "Bijna goed. Er mist nog een klein woord.",
+            "didn't have": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "didn't use to has": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to had": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to having": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not used to have": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "did not use have": "Bijna goed. Er mist nog een klein woord.",
+            "did not have": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "did not use to has": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to had": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to having": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "don't use to have": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "don't used to have": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't use to have": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't used to have": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "used to have": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "use to have": "Bijna goed. Maar het is een zin met niet. Kijk nog eens naar het foute stukje.",
+            "not used to have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "not use to have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "used to not have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "use to not have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "didn't use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "did not use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "have": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "use to collect",
+          "zin": "Omar ___ stamps.",
+          "antwoord": "used to collect",
+          "vertaling": "Omar verzamelde vroeger postzegels.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *collect*.",
+          "fout": {
+            "use to collect": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to collect": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used collect": "Bijna goed. Er mist nog een klein woord.",
+            "used to collects": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to collected": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to collecting": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to collect": "Je hebt hier geen *was* nodig.",
+            "was use to collect": "Je hebt hier geen *was* nodig.",
+            "were used to collect": "Je hebt hier geen *were* nodig.",
+            "were use to collect": "Je hebt hier geen *were* nodig.",
+            "is used to collect": "Je hebt hier geen *is* nodig.",
+            "is use to collect": "Je hebt hier geen *is* nodig.",
+            "am used to collect": "Je hebt hier geen *am* nodig.",
+            "am use to collect": "Je hebt hier geen *am* nodig.",
+            "are used to collect": "Je hebt hier geen *are* nodig.",
+            "are use to collect": "Je hebt hier geen *are* nodig.",
+            "did used to collect": "Je hebt hier geen *did* nodig.",
+            "did use to collect": "Je hebt hier geen *did* nodig.",
+            "didn't use to collect": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "collected": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "collect": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
           "woord": "tell",
           "zin": "Grandma ___ us stories every night.",
           "antwoord": "used to tell",
@@ -399,6 +730,37 @@
             "told": "Je bedoelt het goed, maar je oefent hier *used to*.",
             "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
             "tell": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "drive",
+          "zin": "My dad ___ a taxi.",
+          "antwoord": "used to drive",
+          "vertaling": "Mijn vader reed vroeger op een taxi.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *drive*.",
+          "fout": {
+            "use to drive": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to drive": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used drive": "Bijna goed. Er mist nog een klein woord.",
+            "used to drives": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to drove": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to driving": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to drive": "Je hebt hier geen *was* nodig.",
+            "was use to drive": "Je hebt hier geen *was* nodig.",
+            "were used to drive": "Je hebt hier geen *were* nodig.",
+            "were use to drive": "Je hebt hier geen *were* nodig.",
+            "is used to drive": "Je hebt hier geen *is* nodig.",
+            "is use to drive": "Je hebt hier geen *is* nodig.",
+            "am used to drive": "Je hebt hier geen *am* nodig.",
+            "am use to drive": "Je hebt hier geen *am* nodig.",
+            "are used to drive": "Je hebt hier geen *are* nodig.",
+            "are use to drive": "Je hebt hier geen *are* nodig.",
+            "did used to drive": "Je hebt hier geen *did* nodig.",
+            "did use to drive": "Je hebt hier geen *did* nodig.",
+            "didn't use to drive": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "drove": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "drive": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
           }
         },
         {
@@ -504,6 +866,67 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Het is nu niet meer zo. Zeg het met *used to*. Typ de hele zin.",
+          "van": "We don't have a dog any more.",
+          "vertaling": "Wij hadden vroeger een hond.",
+          "antwoord": "We used to have a dog.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Daarna komt het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin met niet. Typ de hele zin.",
+          "van": "Adam used to like salad.",
+          "vertaling": "Adam hield vroeger niet van salade.",
+          "antwoord": "Adam didn't use to like salad.",
+          "waarom": "Vroeger niet: dat is *didn't use to*. Je schrijft *use*, zonder *d*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak er een vraag van. Typ de hele zin.",
+          "van": "They used to be friends.",
+          "vertaling": "Waren zij vroeger vrienden?",
+          "antwoord": "Did they use to be friends?",
+          "waarom": "Een vraag begint met *did*. Dan schrijf je *use to*, zonder *d*."
+        },
+        {
+          "woord": "not drink",
+          "zin": "I ___ tea, but now I love it.",
+          "antwoord": "didn't use to drink",
+          "ookGoed": {
+            "did not use to drink": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Vroeger dronk ik geen thee, maar nu ben ik er dol op.",
+          "waarom": "Vroeger niet: *didn't use to*. Dan komt het hele werkwoord: *drink*.",
+          "fout": {
+            "didn't used to drink": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "didn't use drink": "Bijna goed. Er mist nog een klein woord.",
+            "didn't drink": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "didn't use to drinks": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to drank": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to drinking": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not used to drink": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "did not use drink": "Bijna goed. Er mist nog een klein woord.",
+            "did not drink": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "did not use to drinks": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to drank": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to drinking": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "don't use to drink": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "don't used to drink": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't use to drink": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't used to drink": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "used to drink": "Bijna goed. Er staat ook *not* bij.",
+            "use to drink": "Bijna goed. Er staat ook *not* bij.",
+            "not used to drink": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "not use to drink": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "used to not drink": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "use to not drink": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "didn't use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "did not use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "drink": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
           "woord": "not eat",
           "zin": "We ___ fish.",
           "antwoord": "didn't use to eat",
@@ -573,21 +996,52 @@
             "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
             "be": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
           }
+        },
+        {
+          "woord": "go",
+          "zin": "We ___ to the beach every weekend.",
+          "antwoord": "used to go",
+          "vertaling": "Wij gingen vroeger elk weekend naar het strand.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *go*.",
+          "fout": {
+            "use to go": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to go": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used go": "Bijna goed. Er mist nog een klein woord.",
+            "used to goes": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to went": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to going": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to go": "Je hebt hier geen *was* nodig.",
+            "was use to go": "Je hebt hier geen *was* nodig.",
+            "were used to go": "Je hebt hier geen *were* nodig.",
+            "were use to go": "Je hebt hier geen *were* nodig.",
+            "is used to go": "Je hebt hier geen *is* nodig.",
+            "is use to go": "Je hebt hier geen *is* nodig.",
+            "am used to go": "Je hebt hier geen *am* nodig.",
+            "am use to go": "Je hebt hier geen *am* nodig.",
+            "are used to go": "Je hebt hier geen *are* nodig.",
+            "are use to go": "Je hebt hier geen *are* nodig.",
+            "did used to go": "Je hebt hier geen *did* nodig.",
+            "did use to go": "Je hebt hier geen *did* nodig.",
+            "didn't use to go": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "went": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "go": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
-      "opdracht": "Opa was vroeger heel anders. Typ *used to* en het werkwoord. Staat er *not* bij? Typ dan *didn't use to* en het werkwoord.",
-      "verhaal": "Cool Grandpa",
+      "titel": "Maak de teksten af",
+      "opdracht": "Typ *used to* en het werkwoord. Staat er *not* bij? Typ dan *didn't use to* en het werkwoord.",
       "woordUitleg": "Gebruik",
       "fout": {
         "anders": "Typ *used to* en dan het hele werkwoord. Bij niet is het *didn't use to*."
       },
       "vragen": [
         {
+          "tekst": "Cool Grandpa",
           "woord": "ride",
           "zin": "My grandpa ___ a motorbike.",
           "antwoord": "used to ride",
@@ -848,6 +1302,410 @@
             "loved": "Je bedoelt het goed, maar je oefent hier *used to*.",
             "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
             "love": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "tekst": "A mouse in the wall",
+          "woord": "live",
+          "zin": "When I was little, we ___ in a very old house.",
+          "antwoord": "used to live",
+          "vertaling": "Toen ik klein was, woonden wij in een heel oud huis.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *live*.",
+          "fout": {
+            "use to live": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to live": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used live": "Bijna goed. Er mist nog een klein woord.",
+            "used to lives": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to lived": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to living": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to live": "Je hebt hier geen *was* nodig.",
+            "was use to live": "Je hebt hier geen *was* nodig.",
+            "were used to live": "Je hebt hier geen *were* nodig.",
+            "were use to live": "Je hebt hier geen *were* nodig.",
+            "is used to live": "Je hebt hier geen *is* nodig.",
+            "is use to live": "Je hebt hier geen *is* nodig.",
+            "am used to live": "Je hebt hier geen *am* nodig.",
+            "am use to live": "Je hebt hier geen *am* nodig.",
+            "are used to live": "Je hebt hier geen *are* nodig.",
+            "are use to live": "Je hebt hier geen *are* nodig.",
+            "did used to live": "Je hebt hier geen *did* nodig.",
+            "did use to live": "Je hebt hier geen *did* nodig.",
+            "didn't use to live": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "lived": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "live": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "sleep",
+          "zin": "My brother and I ___ in the same room.",
+          "antwoord": "used to sleep",
+          "vertaling": "Mijn broer en ik sliepen toen in dezelfde kamer.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *sleep*.",
+          "fout": {
+            "use to sleep": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to sleep": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used sleep": "Bijna goed. Er mist nog een klein woord.",
+            "used to sleeps": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to slept": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to sleeping": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to sleep": "Je hebt hier geen *was* nodig.",
+            "was use to sleep": "Je hebt hier geen *was* nodig.",
+            "were used to sleep": "Je hebt hier geen *were* nodig.",
+            "were use to sleep": "Je hebt hier geen *were* nodig.",
+            "is used to sleep": "Je hebt hier geen *is* nodig.",
+            "is use to sleep": "Je hebt hier geen *is* nodig.",
+            "am used to sleep": "Je hebt hier geen *am* nodig.",
+            "am use to sleep": "Je hebt hier geen *am* nodig.",
+            "are used to sleep": "Je hebt hier geen *are* nodig.",
+            "are use to sleep": "Je hebt hier geen *are* nodig.",
+            "did used to sleep": "Je hebt hier geen *did* nodig.",
+            "did use to sleep": "Je hebt hier geen *did* nodig.",
+            "didn't use to sleep": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "slept": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "sleep": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "not have",
+          "zin": "We ___ a shower. We washed in the kitchen!",
+          "antwoord": "didn't use to have",
+          "ookGoed": {
+            "did not use to have": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Wij hadden vroeger geen douche. Wij wasten ons in de keuken!",
+          "waarom": "Vroeger niet: *didn't use to*. Dan komt het hele werkwoord: *have*.",
+          "fout": {
+            "didn't used to have": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "didn't use have": "Bijna goed. Er mist nog een klein woord.",
+            "didn't have": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "didn't use to has": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to had": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to having": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not used to have": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "did not use have": "Bijna goed. Er mist nog een klein woord.",
+            "did not have": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "did not use to has": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to had": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to having": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "don't use to have": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "don't used to have": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't use to have": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't used to have": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "used to have": "Bijna goed. Er staat ook *not* bij.",
+            "use to have": "Bijna goed. Er staat ook *not* bij.",
+            "not used to have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "not use to have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "used to not have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "use to not have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "didn't use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "did not use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "have": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "come",
+          "zin": "Every night a mouse ___ out of the wall.",
+          "antwoord": "used to come",
+          "vertaling": "Elke avond kwam er een muis uit de muur.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *come*.",
+          "fout": {
+            "use to come": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to come": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used come": "Bijna goed. Er mist nog een klein woord.",
+            "used to comes": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to came": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to coming": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to come": "Je hebt hier geen *was* nodig.",
+            "was use to come": "Je hebt hier geen *was* nodig.",
+            "were used to come": "Je hebt hier geen *were* nodig.",
+            "were use to come": "Je hebt hier geen *were* nodig.",
+            "is used to come": "Je hebt hier geen *is* nodig.",
+            "is use to come": "Je hebt hier geen *is* nodig.",
+            "am used to come": "Je hebt hier geen *am* nodig.",
+            "am use to come": "Je hebt hier geen *am* nodig.",
+            "are used to come": "Je hebt hier geen *are* nodig.",
+            "are use to come": "Je hebt hier geen *are* nodig.",
+            "did used to come": "Je hebt hier geen *did* nodig.",
+            "did use to come": "Je hebt hier geen *did* nodig.",
+            "didn't use to come": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "came": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "come": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "not finish",
+          "zin": "My brother ___ his bread, because he gave it to the mouse.",
+          "antwoord": "didn't use to finish",
+          "ookGoed": {
+            "did not use to finish": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Mijn broer at zijn brood nooit op, want hij gaf het aan de muis.",
+          "waarom": "Vroeger niet: *didn't use to*. Dan komt het hele werkwoord: *finish*.",
+          "fout": {
+            "didn't used to finish": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "didn't use finish": "Bijna goed. Er mist nog een klein woord.",
+            "didn't finish": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "didn't use to finishes": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to finished": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to finishing": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not used to finish": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "did not use finish": "Bijna goed. Er mist nog een klein woord.",
+            "did not finish": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "did not use to finishes": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to finished": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to finishing": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "don't use to finish": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "don't used to finish": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't use to finish": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't used to finish": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "used to finish": "Bijna goed. Er staat ook *not* bij.",
+            "use to finish": "Bijna goed. Er staat ook *not* bij.",
+            "not used to finish": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "not use to finish": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "used to not finish": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "use to not finish": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "didn't use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "did not use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "finish": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "Now we have a new house. Mum is happy, because she ___ afraid of that mouse!",
+          "antwoord": "used to be",
+          "vertaling": "Nu hebben wij een nieuw huis. Mama is blij, want zij was altijd bang voor die muis!",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *be*.",
+          "fout": {
+            "use to be": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to be": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used be": "Bijna goed. Er mist nog een klein woord.",
+            "used to is": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to are": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to was": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to were": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to being": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to be": "Je hebt hier geen *was* nodig.",
+            "was use to be": "Je hebt hier geen *was* nodig.",
+            "were used to be": "Je hebt hier geen *were* nodig.",
+            "were use to be": "Je hebt hier geen *were* nodig.",
+            "is used to be": "Je hebt hier geen *is* nodig.",
+            "is use to be": "Je hebt hier geen *is* nodig.",
+            "am used to be": "Je hebt hier geen *am* nodig.",
+            "am use to be": "Je hebt hier geen *am* nodig.",
+            "are used to be": "Je hebt hier geen *are* nodig.",
+            "are use to be": "Je hebt hier geen *are* nodig.",
+            "did used to be": "Je hebt hier geen *did* nodig.",
+            "did use to be": "Je hebt hier geen *did* nodig.",
+            "didn't use to be": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "was": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "were": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "be": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "tekst": "The famous singer",
+          "woord": "work",
+          "zin": "Reporter: You are famous now. And before that?\nElla: I ___ in a supermarket.",
+          "antwoord": "used to work",
+          "vertaling": "Verslaggever: Je bent nu beroemd. En daarvoor?\nElla: Ik werkte vroeger in een supermarkt.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *work*.",
+          "fout": {
+            "use to work": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to work": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used work": "Bijna goed. Er mist nog een klein woord.",
+            "used to works": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to worked": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to working": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to work": "Je hebt hier geen *was* nodig.",
+            "was use to work": "Je hebt hier geen *was* nodig.",
+            "were used to work": "Je hebt hier geen *were* nodig.",
+            "were use to work": "Je hebt hier geen *were* nodig.",
+            "is used to work": "Je hebt hier geen *is* nodig.",
+            "is use to work": "Je hebt hier geen *is* nodig.",
+            "am used to work": "Je hebt hier geen *am* nodig.",
+            "am use to work": "Je hebt hier geen *am* nodig.",
+            "are used to work": "Je hebt hier geen *are* nodig.",
+            "are use to work": "Je hebt hier geen *are* nodig.",
+            "did used to work": "Je hebt hier geen *did* nodig.",
+            "did use to work": "Je hebt hier geen *did* nodig.",
+            "didn't use to work": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "worked": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "work": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "sing",
+          "zin": "Reporter: Did you sing there too?\nElla: Yes! I ___ for the customers.",
+          "antwoord": "used to sing",
+          "vertaling": "Verslaggever: Zong je daar ook?\nElla: Ja! Ik zong altijd voor de klanten.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *sing*.",
+          "fout": {
+            "use to sing": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to sing": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used sing": "Bijna goed. Er mist nog een klein woord.",
+            "used to sings": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to sang": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to singing": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to sing": "Je hebt hier geen *was* nodig.",
+            "was use to sing": "Je hebt hier geen *was* nodig.",
+            "were used to sing": "Je hebt hier geen *were* nodig.",
+            "were use to sing": "Je hebt hier geen *were* nodig.",
+            "is used to sing": "Je hebt hier geen *is* nodig.",
+            "is use to sing": "Je hebt hier geen *is* nodig.",
+            "am used to sing": "Je hebt hier geen *am* nodig.",
+            "am use to sing": "Je hebt hier geen *am* nodig.",
+            "are used to sing": "Je hebt hier geen *are* nodig.",
+            "are use to sing": "Je hebt hier geen *are* nodig.",
+            "did used to sing": "Je hebt hier geen *did* nodig.",
+            "did use to sing": "Je hebt hier geen *did* nodig.",
+            "didn't use to sing": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "sang": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "sing": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "run",
+          "zin": "Reporter: Did they like it?\nElla: No! They ___ away.",
+          "antwoord": "used to run",
+          "vertaling": "Verslaggever: Vonden ze het leuk?\nElla: Nee! Zij renden altijd weg.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *run*.",
+          "fout": {
+            "use to run": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to run": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used run": "Bijna goed. Er mist nog een klein woord.",
+            "used to runs": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to ran": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to running": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to run": "Je hebt hier geen *was* nodig.",
+            "was use to run": "Je hebt hier geen *was* nodig.",
+            "were used to run": "Je hebt hier geen *were* nodig.",
+            "were use to run": "Je hebt hier geen *were* nodig.",
+            "is used to run": "Je hebt hier geen *is* nodig.",
+            "is use to run": "Je hebt hier geen *is* nodig.",
+            "am used to run": "Je hebt hier geen *am* nodig.",
+            "am use to run": "Je hebt hier geen *am* nodig.",
+            "are used to run": "Je hebt hier geen *are* nodig.",
+            "are use to run": "Je hebt hier geen *are* nodig.",
+            "did used to run": "Je hebt hier geen *did* nodig.",
+            "did use to run": "Je hebt hier geen *did* nodig.",
+            "didn't use to run": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "ran": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "run": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "not say",
+          "zin": "Reporter: Oh dear. And your boss?\nElla: He ___ much. He was always asleep.",
+          "antwoord": "didn't use to say",
+          "ookGoed": {
+            "did not use to say": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Verslaggever: O jee. En je baas?\nElla: Hij zei nooit veel. Hij sliep altijd.",
+          "waarom": "Vroeger niet: *didn't use to*. Dan komt het hele werkwoord: *say*.",
+          "fout": {
+            "didn't used to say": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "didn't use say": "Bijna goed. Er mist nog een klein woord.",
+            "didn't say": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "didn't use to says": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to said": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to saying": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not used to say": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "did not use say": "Bijna goed. Er mist nog een klein woord.",
+            "did not say": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "did not use to says": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to said": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to saying": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "don't use to say": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "don't used to say": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't use to say": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't used to say": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "used to say": "Bijna goed. Er staat ook *not* bij.",
+            "use to say": "Bijna goed. Er staat ook *not* bij.",
+            "not used to say": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "not use to say": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "used to not say": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "use to not say": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "didn't use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "did not use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "say": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "be",
+          "zin": "Reporter: Do you miss the supermarket?\nElla: Sometimes. The other girls ___ so kind to me.",
+          "antwoord": "used to be",
+          "vertaling": "Verslaggever: Mis je de supermarkt?\nElla: Soms. De andere meisjes waren altijd zo aardig voor mij.",
+          "waarom": "Vroeger wel, nu niet meer: *used to*. Dan komt het hele werkwoord: *be*.",
+          "fout": {
+            "use to be": "Bijna goed. Hier staat geen *did* of *didn't*. Welke letter mist er dan?",
+            "uses to be": "Er komt geen *s* achter *use*. Het is bij iedereen hetzelfde.",
+            "used be": "Bijna goed. Er mist nog een klein woord.",
+            "used to is": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to are": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to was": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to were": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "used to being": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "was used to be": "Je hebt hier geen *was* nodig.",
+            "was use to be": "Je hebt hier geen *was* nodig.",
+            "were used to be": "Je hebt hier geen *were* nodig.",
+            "were use to be": "Je hebt hier geen *were* nodig.",
+            "is used to be": "Je hebt hier geen *is* nodig.",
+            "is use to be": "Je hebt hier geen *is* nodig.",
+            "am used to be": "Je hebt hier geen *am* nodig.",
+            "am use to be": "Je hebt hier geen *am* nodig.",
+            "are used to be": "Je hebt hier geen *are* nodig.",
+            "are use to be": "Je hebt hier geen *are* nodig.",
+            "did used to be": "Je hebt hier geen *did* nodig.",
+            "did use to be": "Je hebt hier geen *did* nodig.",
+            "didn't use to be": "Er staat geen *not* bij. Lees de zin nog eens.",
+            "was": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "were": "Je bedoelt het goed, maar je oefent hier *used to*.",
+            "used to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "be": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
+          }
+        },
+        {
+          "woord": "not have",
+          "zin": "Reporter: What is different now?\nElla: I ___ any money. Now people pay to hear me!",
+          "antwoord": "didn't use to have",
+          "ookGoed": {
+            "did not use to have": "*did not* is de lange vorm van *didn't*. Dat is ook goed."
+          },
+          "vertaling": "Verslaggever: Wat is er nu anders?\nElla: Ik had vroeger geen geld. Nu betalen mensen om mij te horen!",
+          "waarom": "Vroeger niet: *didn't use to*. Dan komt het hele werkwoord: *have*.",
+          "fout": {
+            "didn't used to have": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "didn't use have": "Bijna goed. Er mist nog een klein woord.",
+            "didn't have": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "didn't use to has": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to had": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "didn't use to having": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not used to have": "Bijna goed. *didn't* laat al zien dat het vroeger is. Welke letter valt er dan weg?",
+            "did not use have": "Bijna goed. Er mist nog een klein woord.",
+            "did not have": "Je bedoelt het goed, maar je oefent hier *use to*.",
+            "did not use to has": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to had": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "did not use to having": "Bijna goed. Na *used to* en *use to* verandert het werkwoord niet.",
+            "don't use to have": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "don't used to have": "*don't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't use to have": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "doesn't used to have": "*doesn't* is voor nu. Hier gaat het over vroeger. Welk woord gebruik je dan?",
+            "used to have": "Bijna goed. Er staat ook *not* bij.",
+            "use to have": "Bijna goed. Er staat ook *not* bij.",
+            "not used to have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "not use to have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "used to not have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "use to not have": "Bij niet heb je nog een woord nodig: *didn't*. Het staat vooraan.",
+            "didn't use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "did not use to": "Bijna goed. Typ ook het werkwoord dat erbij staat.",
+            "have": "Er mist nog iets voor het werkwoord. Hoe laat je zien dat het over vroeger gaat?"
           }
         }
       ]

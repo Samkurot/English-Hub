@@ -2,7 +2,7 @@
   "id": "have-has",
   "niveau": "pre-a1",
   "titel": "To have: have, has",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand heeft.",
   "uitleg": [
     {
@@ -53,7 +53,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kies *have* of *has*.",
       "opties": ["have", "has"],
       "vragen": [
@@ -103,12 +103,53 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I have two sisters.", "I has two sisters.", "I am two sisters."],
+          "antwoord": "I have two sisters.",
+          "vertaling": "Ik heb twee zussen.",
+          "waarom": "Bij *I* hoort *have*, net als bij *you*, *we* en *they*.",
+          "fout": {
+            "I has two sisters.": "*has* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "I am two sisters.": "*am* betekent: ben. Hier zoek je: heb."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The teacher has a red pen.", "The teacher have a red pen."],
+          "antwoord": "The teacher has a red pen.",
+          "vertaling": "De docent heeft een rode pen.",
+          "waarom": "*The teacher*: dat is er één. Dan gebruik je *has*.",
+          "fout": {
+            "The teacher have a red pen.": "Bij meer dan één gebruik je *have*. *The teacher*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We has a test on Friday.", "We have a test on Friday.", "We are a test on Friday."],
+          "antwoord": "We have a test on Friday.",
+          "vertaling": "Wij hebben vrijdag een toets.",
+          "waarom": "Bij *we* hoort *have*, net als bij *I*, *you* en *they*.",
+          "fout": {
+            "We has a test on Friday.": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*.",
+            "We are a test on Friday.": "*are* betekent: zijn. Hier zoek je: hebben."
+          }
+        },
+        {
           "zin": "You ___ a message.",
           "antwoord": "have",
           "vertaling": "Jij hebt een bericht.",
           "waarom": "Bij *you* hoort *have*, net als bij *I*, *we* en *they*.",
           "fout": {
             "has": "*has* hoort bij *he*, *she* en *it*. Hier staat *you*."
+          }
+        },
+        {
+          "zin": "My friend ___ a new scooter.",
+          "antwoord": "has",
+          "vertaling": "Mijn vriend heeft een nieuwe scooter.",
+          "waarom": "*My friend*: dat is er één. Dan gebruik je *has*.",
+          "fout": {
+            "have": "Bij meer dan één gebruik je *have*. *My friend*: dat is er één."
           }
         },
         {
@@ -139,6 +180,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My brother ___ a blue car.",
+          "foutWoord": "have",
+          "antwoord": "has",
+          "vertaling": "Mijn broer heeft een blauwe auto.",
+          "waarom": "*My brother*: dat is er één. Dan gebruik je *has*.",
+          "tip": "Kijk wie of wat het is. Past *have* of *has* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "These rooms ___ big windows.",
+          "foutWoord": "has",
+          "antwoord": "have",
+          "vertaling": "Deze kamers hebben grote ramen.",
+          "waarom": "*These rooms*: dat zijn er meer. Dan gebruik je *have*.",
+          "tip": "Kijk wie of wat het is. Past *have* of *has* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The dog ___ a new ball.",
+          "foutWoord": "have",
+          "antwoord": "has",
+          "vertaling": "De hond heeft een nieuwe bal.",
+          "waarom": "*The dog*: dat is er één. Dan gebruik je *has*.",
+          "tip": "Kijk wie of wat het is. Past *have* of *has* daarbij?"
+        },
+        {
           "zin": "The house ___ six rooms.",
           "antwoord": "has",
           "vertaling": "Het huis heeft zes kamers.",
@@ -163,6 +234,15 @@
           "waarom": "*Tom and Lisa*: dat zijn er meer. Dan gebruik je *have*.",
           "fout": {
             "has": "Bij één gebruik je *has*. *Tom and Lisa*: dat zijn er meer."
+          }
+        },
+        {
+          "zin": "You and I ___ the same shoes.",
+          "antwoord": "have",
+          "vertaling": "Jij en ik hebben dezelfde schoenen.",
+          "waarom": "*You and I*: dat zijn er meer. Dan gebruik je *have*.",
+          "fout": {
+            "has": "Bij één gebruik je *has*. *You and I*: dat zijn er meer."
           }
         }
       ]
@@ -200,16 +280,52 @@
           "waarom": "Eerst wie of wat: *we*. Dan *have*. Dan de rest: *a break*. Dan wanneer: *at ten*."
         },
         {
+          "vertaling": "Hij heeft een grappige hoed.",
+          "woorden": ["has", "a", "funny", "hat", "he"],
+          "antwoord": "He has a funny hat.",
+          "waarom": "Eerst wie of wat: *he*. Dan *has*. Dan de rest: *a funny hat*."
+        },
+        {
           "vertaling": "De hond heeft een lange staart.",
           "woorden": ["dog", "the", "has", "a", "tail", "long"],
           "antwoord": "The dog has a long tail.",
           "waarom": "Eerst wie of wat: *the dog*. Dan *has*. Dan de rest: *a long tail*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij heeft blauwe ogen.",
+          "woorden": ["has", "eyes", "she", "have", "blue"],
+          "over": "have",
+          "antwoord": "She has blue eyes.",
+          "waarom": "Eerst wie of wat: *she*. Dan *has*. Dan de rest: *blue eyes*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Zij hebben een kleine hond.",
+          "woorden": ["dog", "they", "have", "has", "a", "small"],
+          "over": "has",
+          "antwoord": "They have a small dog.",
+          "waarom": "Eerst wie of wat: *they*. Dan *have*. Dan de rest: *a small dog*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Het hotel heeft een zwembad.",
+          "woorden": ["pool", "is", "a", "the", "has", "hotel"],
+          "over": "is",
+          "antwoord": "The hotel has a pool.",
+          "waarom": "Eerst wie of wat: *the hotel*. Dan *has*. Dan de rest: *a pool*."
+        },
+        {
           "vertaling": "Jij hebt een mooie lach.",
           "woorden": ["have", "you", "smile", "a", "nice"],
           "antwoord": "You have a nice smile.",
           "waarom": "Eerst wie of wat: *you*. Dan *have*. Dan de rest: *a nice smile*."
+        },
+        {
+          "vertaling": "Jij hebt veel boeken.",
+          "woorden": ["lot", "have", "you", "a", "of", "books"],
+          "antwoord": "You have a lot of books.",
+          "waarom": "Eerst wie of wat: *you*. Dan *have*. Dan de rest: *a lot of books*."
         },
         {
           "vertaling": "Mijn vrienden hebben een boot.",
@@ -230,6 +346,36 @@
           "waarom": "Eerst wie of wat: *our cat*. Dan *has*. Dan de rest: *white feet*."
         },
         {
+          "opdracht": "Maak de zin opnieuw. Begin met *she*.",
+          "van": "I have a cold.",
+          "vertaling": "Zij is verkouden.",
+          "woorden": ["has", "she", "cold", "a"],
+          "antwoord": "She has a cold.",
+          "waarom": "Bij *he*, *she*, *it* en bij één gebruik je *has*. Bij de rest gebruik je *have*."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *we*.",
+          "van": "He has a question.",
+          "vertaling": "Wij hebben een vraag.",
+          "woorden": ["a", "we", "have", "question"],
+          "antwoord": "We have a question.",
+          "waarom": "Bij *he*, *she*, *it* en bij één gebruik je *has*. Bij de rest gebruik je *have*."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *the cat*.",
+          "van": "The dogs have a toy.",
+          "vertaling": "De kat heeft een speeltje.",
+          "woorden": ["a", "cat", "has", "the", "toy"],
+          "antwoord": "The cat has a toy.",
+          "waarom": "Bij *he*, *she*, *it* en bij één gebruik je *has*. Bij de rest gebruik je *have*."
+        },
+        {
+          "vertaling": "De school heeft twee gymzalen.",
+          "woorden": ["has", "gyms", "the", "school", "two"],
+          "antwoord": "The school has two gyms.",
+          "waarom": "Eerst wie of wat: *the school*. Dan *has*. Dan de rest: *two gyms*."
+        },
+        {
           "vertaling": "Zij hebben om negen uur les.",
           "woorden": ["lesson", "a", "nine", "at", "they", "have"],
           "antwoord": "They have a lesson at nine.",
@@ -241,6 +387,13 @@
           "woorden": ["camera", "a", "my", "has", "good", "phone"],
           "antwoord": "My phone has a good camera.",
           "waarom": "Eerst wie of wat: *my phone*. Dan *has*. Dan de rest: *a good camera*."
+        },
+        {
+          "vertaling": "Ik heb op dinsdag pianoles.",
+          "woorden": ["Tuesday", "lesson", "I", "on", "a", "have", "piano"],
+          "antwoord": "I have a piano lesson on Tuesday.",
+          "ookGoed": ["On Tuesday I have a piano lesson."],
+          "waarom": "Eerst wie of wat: *I*. Dan *have*. Dan de rest: *a piano lesson*. Dan wanneer: *on Tuesday*."
         }
       ]
     },
@@ -281,6 +434,15 @@
           }
         },
         {
+          "zin": "My neighbours ___ a big tree.",
+          "antwoord": "have",
+          "vertaling": "Mijn buren hebben een grote boom.",
+          "waarom": "*My neighbours*: dat zijn er meer. Dan gebruik je *have*.",
+          "fout": {
+            "has": "Bij één gebruik je *has*. *My neighbours*: dat zijn er meer."
+          }
+        },
+        {
           "zin": "Emma ___ a headache.",
           "antwoord": "has",
           "vertaling": "Emma heeft hoofdpijn.",
@@ -290,12 +452,36 @@
           }
         },
         {
-          "zin": "The car ___ a flat tyre.",
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "have",
+          "zin": "The shop ___ nice jackets.",
           "antwoord": "has",
-          "vertaling": "De auto heeft een lekke band.",
-          "waarom": "*The car*: dat is er één. Dan gebruik je *has*.",
+          "vertaling": "De winkel heeft mooie jassen.",
+          "waarom": "*The shop*: dat is er één. Dan gebruik je *has*.",
           "fout": {
-            "have": "Bij meer dan één gebruik je *have*. *The car*: dat is er één."
+            "have": "Bij meer dan één gebruik je *have*. *The shop*: dat is er één."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "has",
+          "zin": "We ___ a lot of homework.",
+          "antwoord": "have",
+          "vertaling": "Wij hebben veel huiswerk.",
+          "waarom": "Bij *we* hoort *have*, net als bij *I*, *you* en *they*.",
+          "fout": {
+            "has": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "have",
+          "zin": "His sister ___ a baby.",
+          "antwoord": "has",
+          "vertaling": "Zijn zus heeft een baby.",
+          "waarom": "*His sister*: dat is er één. Dan gebruik je *has*.",
+          "fout": {
+            "have": "Bij meer dan één gebruik je *have*. *His sister*: dat is er één."
           }
         },
         {
@@ -305,6 +491,24 @@
           "waarom": "Bij *we* hoort *have*, net als bij *I*, *you* en *they*.",
           "fout": {
             "has": "*has* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "zin": "This phone ___ a small screen.",
+          "antwoord": "has",
+          "vertaling": "Deze telefoon heeft een klein scherm.",
+          "waarom": "*This phone*: dat is er één. Dan gebruik je *has*.",
+          "fout": {
+            "have": "Bij meer dan één gebruik je *have*. *This phone*: dat is er één."
+          }
+        },
+        {
+          "zin": "The car ___ a flat tyre.",
+          "antwoord": "has",
+          "vertaling": "De auto heeft een lekke band.",
+          "waarom": "*The car*: dat is er één. Dan gebruik je *has*.",
+          "fout": {
+            "have": "Bij meer dan één gebruik je *have*. *The car*: dat is er één."
           }
         },
         {
@@ -326,6 +530,39 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *he*. Typ de hele zin.",
+          "van": "You have a nice room.",
+          "vertaling": "Hij heeft een mooie kamer.",
+          "antwoord": "He has a nice room.",
+          "waarom": "Bij *he*, *she*, *it* en bij één gebruik je *has*. Bij de rest gebruik je *have*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *I*. Typ de hele zin.",
+          "van": "She has a good idea.",
+          "vertaling": "Ik heb een goed idee.",
+          "antwoord": "I have a good idea.",
+          "waarom": "Bij *he*, *she*, *it* en bij één gebruik je *has*. Bij de rest gebruik je *have*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *my parents*. Typ de hele zin.",
+          "van": "My aunt has a garden.",
+          "vertaling": "Mijn ouders hebben een tuin.",
+          "antwoord": "My parents have a garden.",
+          "waarom": "Bij *he*, *she*, *it* en bij één gebruik je *has*. Bij de rest gebruik je *have*."
+        },
+        {
+          "zin": "You ___ a very nice name.",
+          "antwoord": "have",
+          "vertaling": "Jij hebt een heel mooie naam.",
+          "waarom": "Bij *you* hoort *have*, net als bij *I*, *we* en *they*.",
+          "fout": {
+            "has": "*has* hoort bij *he*, *she* en *it*. Hier staat *you*."
+          }
+        },
+        {
           "zin": "The students ___ a test tomorrow.",
           "antwoord": "have",
           "vertaling": "De leerlingen hebben morgen een toets.",
@@ -341,6 +578,15 @@
           "waarom": "Bij *he* hoort *has*, net als bij *she* en *it*.",
           "fout": {
             "have": "*have* hoort bij *I*, *you*, *we* en *they*. Hier staat *he*."
+          }
+        },
+        {
+          "zin": "Mia ___ a guitar lesson today.",
+          "antwoord": "has",
+          "vertaling": "Mia heeft vandaag gitaarles.",
+          "waarom": "*Mia*: dat is er één. Dan gebruik je *has*.",
+          "fout": {
+            "have": "Bij meer dan één gebruik je *have*. *Mia*: dat is er één."
           }
         }
       ]

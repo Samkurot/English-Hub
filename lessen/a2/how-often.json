@@ -2,7 +2,7 @@
   "id": "how-often",
   "niveau": "a2",
   "titel": "Expressions of frequency",
-  "minuten": 20,
+  "minuten": 40,
   "doel": "Na deze les kun je vragen en zeggen hoe vaak iets gebeurt.",
   "uitleg": [
     {
@@ -55,7 +55,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Hoe vaak gebeurt het? Kies wat past.",
       "vragen": [
         {
@@ -71,7 +71,7 @@
         },
         {
           "zin": "___ do you go to the cinema? Only in the holidays.",
-          "opties": ["how many", "how old", "how often"],
+          "opties": ["how often", "how many", "how old"],
           "antwoord": "how often",
           "vertaling": "Hoe vaak ga jij naar de bioscoop? Alleen in de vakantie.",
           "waarom": "*how often* betekent: hoe vaak.",
@@ -82,7 +82,7 @@
         },
         {
           "zin": "He feeds the cat three ___ a day.",
-          "opties": ["time", "times", "twice"],
+          "opties": ["time", "twice", "times"],
           "antwoord": "times",
           "vertaling": "Hij geeft de kat drie keer per dag eten.",
           "waarom": "*times* betekent: keer. Je gebruikt het vanaf drie: *three times*.",
@@ -92,8 +92,19 @@
           }
         },
         {
+          "zin": "He goes to the dentist ___ a year, in January and in July.",
+          "opties": ["once", "twice", "times"],
+          "antwoord": "twice",
+          "vertaling": "Hij gaat twee keer per jaar naar de tandarts, in januari en in juli.",
+          "waarom": "*twice* betekent: twee keer.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*."
+          }
+        },
+        {
           "zin": "My grandpa ___ gets up at six, but today he is still in bed.",
-          "opties": ["usually", "never", "once"],
+          "opties": ["never", "usually", "once"],
           "antwoord": "usually",
           "vertaling": "Mijn opa staat meestal om zes uur op, maar vandaag ligt hij nog in bed.",
           "waarom": "*usually* betekent: meestal.",
@@ -103,14 +114,59 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We eat fish once the week.", "We eat fish once in week.", "We eat fish once a week."],
+          "antwoord": "We eat fish once a week.",
+          "vertaling": "Wij eten één keer per week vis.",
+          "waarom": "Per week is in het Engels: *a week*.",
+          "fout": {
+            "We eat fish once the week.": "Per week zeg je niet met *the*.",
+            "We eat fish once in week.": "Per week zeg je niet met *in*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["How often he trains?", "How often does he train?", "How often trains he?"],
+          "antwoord": "How often does he train?",
+          "vertaling": "Hoe vaak traint hij?",
+          "waarom": "Na *How often* komt *does*, dan wie, en dan het hele werkwoord.",
+          "fout": {
+            "How often he trains?": "Dit is een vraag. Er mist een woord na *How often*.",
+            "How often trains he?": "Zo doe je het in het Nederlands. In het Engels heb je nog een woord nodig."
+          }
+        },
+        {
+          "opdracht": "Welke zin past hierbij?",
+          "van": "She has piano lessons on Monday, Tuesday and Friday.",
+          "opties": ["That is three times a week.", "That is once a week.", "That is twice a week."],
+          "antwoord": "That is three times a week.",
+          "vertaling": "Zij heeft pianoles op maandag, dinsdag en vrijdag.\nDat is drie keer per week.",
+          "waarom": "Vanaf drie gebruik je *times*: *three times*.",
+          "fout": {
+            "That is once a week.": "*once* is één keer. Past dat hier?",
+            "That is twice a week.": "*twice* is twee keer. Past dat hier?"
+          }
+        },
+        {
           "zin": "The bus leaves four times ___ hour.",
-          "opties": ["an", "a", "the"],
+          "opties": ["a", "the", "an"],
           "antwoord": "an",
           "vertaling": "De bus vertrekt vier keer per uur.",
           "waarom": "Per uur is *an hour*. Je hoort geen *h*, dus gebruik je *an*.",
           "fout": {
             "a": "Bijna goed. Zeg *hour* eens hardop. Met welke klank begint het?",
             "the": "Je bedoelt per uur. Dan gebruik je geen *the*."
+          }
+        },
+        {
+          "zin": "Does he take the bus to work? Yes, he ___ takes the bus. He doesn't have a car.",
+          "opties": ["always", "never", "once"],
+          "antwoord": "always",
+          "vertaling": "Neemt hij de bus naar zijn werk? Ja, hij neemt altijd de bus. Hij heeft geen auto.",
+          "waarom": "*always* betekent: altijd.",
+          "fout": {
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "once": "*once* is één keer. Past dat hier?"
           }
         },
         {
@@ -126,7 +182,7 @@
         },
         {
           "zin": "We have a maths test every ___.",
-          "opties": ["weeks", "a week", "week"],
+          "opties": ["weeks", "week", "a week"],
           "antwoord": "week",
           "vertaling": "Wij hebben elke week een wiskundetoets.",
           "waarom": "Na *every* komt er één: *every week*.",
@@ -137,13 +193,54 @@
         },
         {
           "zin": "How often ___ your brother cook?",
-          "opties": ["do", "does", "is"],
+          "opties": ["does", "do", "is"],
           "antwoord": "does",
           "vertaling": "Hoe vaak kookt jouw broer?",
           "waarom": "*Your brother*: dat is er één, net als *he*. Daar hoort *does* bij.",
           "fout": {
             "do": "*do* hoort bij *I*, *you*, *we* en *they*. Hier staat *your brother*.",
             "is": "Je vraagt naar iets wat hij doet: koken. Dan gebruik je geen *is*."
+          }
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I go to the library ___ a month.",
+          "foutWoord": "two",
+          "antwoord": "twice",
+          "vertaling": "Ik ga twee keer per maand naar de bibliotheek.",
+          "waarom": "*twice* betekent: twee keer.",
+          "tip": "Kijk naar de woorden die zeggen hoe vaak het gebeurt. Eén daarvan klopt niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "How ___ do you eat pizza?",
+          "foutWoord": "many",
+          "antwoord": "often",
+          "vertaling": "Hoe vaak eet jij pizza?",
+          "waarom": "*often* betekent: vaak. *How often* is: hoe vaak.",
+          "tip": "Kijk naar de woorden die zeggen hoe vaak het gebeurt. Eén daarvan klopt niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He washes his car four ___ a year.",
+          "foutWoord": "time",
+          "antwoord": "times",
+          "vertaling": "Hij wast vier keer per jaar zijn auto.",
+          "waarom": "*times* betekent: keer. Je gebruikt het vanaf drie: *three times*.",
+          "tip": "Kijk naar de woorden die zeggen hoe vaak het gebeurt. Eén daarvan klopt niet."
+        },
+        {
+          "zin": "___ does this bus come? Every ten minutes.",
+          "opties": ["how many", "how old", "how often"],
+          "antwoord": "how often",
+          "vertaling": "Hoe vaak komt deze bus? Elke tien minuten.",
+          "waarom": "*how often* betekent: hoe vaak.",
+          "fout": {
+            "how many": "*How many* betekent: hoeveel. Past dat bij het antwoord?",
+            "how old": "*How old* betekent: hoe oud. Past dat bij het antwoord?"
           }
         },
         {
@@ -166,6 +263,17 @@
           "fout": {
             "once": "*once* is één keer. Past dat hier?",
             "usually": "*usually* betekent: meestal. Past dat hier?"
+          }
+        },
+        {
+          "zin": "She phones her grandma every ___.",
+          "opties": ["days", "day", "a day"],
+          "antwoord": "day",
+          "vertaling": "Zij belt elke dag haar oma.",
+          "waarom": "Achter *every* komt hier het enkelvoud: *every day*.",
+          "fout": {
+            "days": "Achter *every* komt hier geen meervoud.",
+            "a day": "Achter *every* komt geen *a*."
           }
         }
       ]
@@ -190,6 +298,12 @@
           "waarom": "Begin met *How often*. Dan *do* of *does* met wie of wat. Dan het werkwoord en de rest: *play tennis*."
         },
         {
+          "vertaling": "Hoe vaak komt zij bij jou op bezoek?",
+          "woorden": ["you", "how", "does", "often", "visit", "she"],
+          "antwoord": "How often does she visit you?",
+          "waarom": "Begin met *How often*. Dan *do* of *does* met wie of wat. Dan het werkwoord en de rest: *visit you*."
+        },
+        {
           "vertaling": "Ik was drie keer per week mijn haar.",
           "woorden": ["wash", "my", "times", "hair", "I", "week", "a", "three"],
           "antwoord": "I wash my hair three times a week.",
@@ -203,10 +317,48 @@
           "waarom": "*hardly ever* staat voor het werkwoord: *eats*."
         },
         {
+          "vertaling": "Hij maakt één keer per week zijn kamer schoon.",
+          "woorden": ["once", "a", "he", "week", "room", "cleans", "his"],
+          "antwoord": "He cleans his room once a week.",
+          "ookGoed": ["Once a week he cleans his room."],
+          "waarom": "Hoe vaak staat achteraan: *once a week*. Daarvoor staat wie en wat iemand doet."
+        },
+        {
+          "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.",
+          "vertaling": "Zij laat drie keer per dag de hond uit.",
+          "woorden": ["dog", "she", "times", "a", "walks", "time", "the", "three", "day"],
+          "over": "time",
+          "antwoord": "She walks the dog three times a day.",
+          "ookGoed": ["Three times a day she walks the dog."],
+          "waarom": "Hoe vaak staat achteraan: *three times a day*. Daarvoor staat wie en wat iemand doet."
+        },
+        {
+          "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.",
+          "vertaling": "Hoe vaak was jij je haar?",
+          "woorden": ["does", "hair", "wash", "you", "often", "your", "how", "do"],
+          "over": "does",
+          "antwoord": "How often do you wash your hair?",
+          "waarom": "Begin met *How often*. Dan *do* of *does* met wie of wat. Dan het werkwoord en de rest: *wash your hair*."
+        },
+        {
+          "opdracht": "Maak een goede zin of een goede vraag. Eén woord blijft over.",
+          "vertaling": "Hij eet bijna nooit vlees.",
+          "woorden": ["eat", "hardly", "he", "ever", "eats", "meat"],
+          "over": "eat",
+          "antwoord": "He hardly ever eats meat.",
+          "waarom": "*hardly ever* staat voor het werkwoord: *eats*."
+        },
+        {
           "vertaling": "Hoe vaak stopt de trein hier?",
           "woorden": ["stop", "how", "train", "does", "the", "here", "often"],
           "antwoord": "How often does the train stop here?",
           "waarom": "Begin met *How often*. Dan *do* of *does* met wie of wat. Dan het werkwoord en de rest: *stop here*."
+        },
+        {
+          "vertaling": "Ik drink nooit koffie.",
+          "woorden": ["coffee", "I", "drink", "never"],
+          "antwoord": "I never drink coffee.",
+          "waarom": "*never* staat voor het werkwoord: *drink*."
         },
         {
           "vertaling": "Hij laat twee keer per dag de hond uit.",
@@ -216,11 +368,42 @@
           "waarom": "Hoe vaak staat achteraan: *twice a day*. Daarvoor staat wie en wat iemand doet."
         },
         {
+          "vertaling": "Onze docent is altijd op tijd.",
+          "woorden": ["always", "on", "teacher", "our", "is", "time"],
+          "antwoord": "Our teacher is always on time.",
+          "waarom": "*always* staat achter *is*."
+        },
+        {
           "vertaling": "Zij lunchen meestal op school.",
           "woorden": ["at", "they", "school", "lunch", "have", "usually"],
           "antwoord": "They usually have lunch at school.",
           "ookGoed": ["Usually they have lunch at school."],
           "waarom": "*usually* staat voor het werkwoord: *have*."
+        },
+        {
+          "opdracht": "Vraag hoe vaak het gebeurt. Begin met *How often*.",
+          "van": "She swims twice a week.",
+          "vertaling": "Hoe vaak zwemt zij?",
+          "woorden": ["swim", "often", "does", "how", "she"],
+          "antwoord": "How often does she swim?",
+          "waarom": "Na *How often* komt *do* of *does*, dan wie, en dan het hele werkwoord."
+        },
+        {
+          "opdracht": "Vraag hoe vaak het gebeurt. Begin met *How often*.",
+          "van": "They eat chips once a month.",
+          "vertaling": "Hoe vaak eten zij friet?",
+          "woorden": ["often", "do", "chips", "they", "how", "eat"],
+          "antwoord": "How often do they eat chips?",
+          "waarom": "Na *How often* komt *do* of *does*, dan wie, en dan het hele werkwoord."
+        },
+        {
+          "opdracht": "Zet *usually* in de zin.",
+          "van": "He is late.",
+          "vertaling": "Hij is meestal te laat.",
+          "woorden": ["usually", "he", "late", "is"],
+          "antwoord": "He is usually late.",
+          "ookGoed": ["Usually he is late."],
+          "waarom": "*usually* staat achter *is*."
         },
         {
           "vertaling": "Wij gaan één keer per maand naar mijn tante.",
@@ -230,11 +413,24 @@
           "waarom": "Hoe vaak staat achteraan: *once a month*. Daarvoor staat wie en wat iemand doet."
         },
         {
+          "vertaling": "Zij kaarten vier keer per maand.",
+          "woorden": ["times", "play", "cards", "they", "a", "month", "four"],
+          "antwoord": "They play cards four times a month.",
+          "ookGoed": ["Four times a month they play cards."],
+          "waarom": "Hoe vaak staat achteraan: *four times a month*. Daarvoor staat wie en wat iemand doet."
+        },
+        {
           "vertaling": "Mijn vader is vaak in de tuin.",
           "woorden": ["dad", "often", "garden", "in", "my", "the", "is"],
           "antwoord": "My dad is often in the garden.",
           "ookGoed": ["Often my dad is in the garden."],
           "waarom": "*often* staat achter *is*."
+        },
+        {
+          "vertaling": "Hoe vaak gaan jouw ouders uit?",
+          "woorden": ["parents", "do", "go", "often", "out", "your", "how"],
+          "antwoord": "How often do your parents go out?",
+          "waarom": "Begin met *How often*. Dan *do* of *does* met wie of wat. Dan het werkwoord en de rest: *go out*."
         }
       ]
     },
@@ -291,9 +487,70 @@
           }
         },
         {
+          "zin": "How ___ does it rain in summer?",
+          "antwoord": "often",
+          "vertaling": "Hoe vaak regent het in de zomer?",
+          "waarom": "*often* betekent: vaak. *How often* is: hoe vaak.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "one": "*once* is één keer. Past dat hier?",
+            "two": "*twice* is twee keer. Past dat hier?"
+          }
+        },
+        {
           "zin": "I drink water six ___ a day.",
           "antwoord": "times",
           "vertaling": "Ik drink zes keer per dag water.",
+          "waarom": "*times* betekent: keer. Je gebruikt het vanaf drie: *three times*.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "one": "*once* is één keer. Past dat hier?",
+            "two": "*twice* is twee keer. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "one",
+          "zin": "He feeds the fish ___ a day.",
+          "antwoord": "once",
+          "vertaling": "Hij geeft de vissen één keer per dag eten.",
+          "waarom": "*once* betekent: één keer.",
+          "fout": {
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "two": "*twice* is twee keer. Past dat hier?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "many",
+          "zin": "How ___ do they practise?",
+          "antwoord": "often",
+          "vertaling": "Hoe vaak oefenen zij?",
+          "waarom": "*often* betekent: vaak. *How often* is: hoe vaak.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "one": "*once* is één keer. Past dat hier?",
+            "two": "*twice* is twee keer. Past dat hier?",
+            "many": "Dat is het foute woord. Wat moet het zijn?"
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "time",
+          "zin": "I have English five ___ a week.",
+          "antwoord": "times",
+          "vertaling": "Ik heb vijf keer per week Engels.",
           "waarom": "*times* betekent: keer. Je gebruikt het vanaf drie: *three times*.",
           "fout": {
             "once": "*once* is één keer. Past dat hier?",
@@ -314,6 +571,19 @@
             "often": "*often* betekent: vaak. Past dat hier?",
             "one": "*once* is één keer. Past dat hier?",
             "two": "*twice* is twee keer. Past dat hier?"
+          }
+        },
+        {
+          "zin": "I eat fruit at breakfast and at dinner, so ___ a day.",
+          "antwoord": "twice",
+          "vertaling": "Ik eet fruit bij het ontbijt en bij het avondeten, dus twee keer per dag.",
+          "waarom": "*twice* betekent: twee keer.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "one": "*once* is één keer. Past dat hier?"
           }
         },
         {
@@ -357,6 +627,43 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Vraag hoe vaak het gebeurt. Begin met *How often*. Typ de hele zin.",
+          "van": "He cooks every day.",
+          "vertaling": "Hoe vaak kookt hij?",
+          "antwoord": "How often does he cook?",
+          "waarom": "Na *How often* komt *do* of *does*, dan wie, en dan het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Vraag hoe vaak het gebeurt. Begin met *How often*. Typ de hele zin.",
+          "van": "You read a book once a month.",
+          "vertaling": "Hoe vaak lees jij een boek?",
+          "antwoord": "How often do you read a book?",
+          "waarom": "Na *How often* komt *do* of *does*, dan wie, en dan het hele werkwoord."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zet *never* in de zin. Typ de hele zin.",
+          "van": "She eats breakfast.",
+          "vertaling": "Zij ontbijt nooit.",
+          "antwoord": "She never eats breakfast.",
+          "waarom": "*never* staat voor het werkwoord."
+        },
+        {
+          "zin": "We see each other three ___ a week.",
+          "antwoord": "times",
+          "vertaling": "Wij zien elkaar drie keer per week.",
+          "waarom": "*times* betekent: keer. Je gebruikt het vanaf drie: *three times*.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "one": "*once* is één keer. Past dat hier?",
+            "two": "*twice* is twee keer. Past dat hier?"
+          }
+        },
+        {
           "zin": "Our teacher says it four ___ every lesson!",
           "antwoord": "times",
           "vertaling": "Onze docent zegt het elke les vier keer!",
@@ -381,21 +688,34 @@
             "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
             "one": "*once* is één keer. Past dat hier?"
           }
+        },
+        {
+          "zin": "New Year comes only ___ a year.",
+          "antwoord": "once",
+          "vertaling": "Nieuwjaar komt maar één keer per jaar.",
+          "waarom": "*once* betekent: één keer.",
+          "fout": {
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "two": "*twice* is twee keer. Past dat hier?"
+          }
         }
       ]
     },
     {
       "type": "typen",
       "moeilijk": 3,
-      "titel": "Maak het verhaal af",
+      "titel": "Maak de teksten af",
       "opdracht": "Lees de Nederlandse zin. Typ het woord dat mist.",
-      "verhaal": "Noor and her team",
       "vertalingVooraf": true,
       "fout": {
         "anders": "Kijk in de Nederlandse zin hoe vaak het gebeurt. Welk Engels woord hoort daarbij?"
       },
       "vragen": [
         {
+          "tekst": "Noor and her team",
           "zin": "Noor plays football. She trains ___ a week.",
           "antwoord": "twice",
           "vertaling": "Noor zit op voetbal. Zij traint twee keer per week.",
@@ -517,6 +837,196 @@
             "usually": "*usually* betekent: meestal. Past dat hier?",
             "never": "*never* betekent: nooit. Past dat hier?",
             "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "tekst": "A singer talks",
+          "zin": "\"How ___ do you sing?\" asks the reporter.",
+          "antwoord": "often",
+          "vertaling": "\"Hoe vaak zing jij?\" vraagt de verslaggever.",
+          "waarom": "*often* betekent: vaak. *How often* is: hoe vaak.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "\"I ___ sing in the shower!\" says Ella.",
+          "antwoord": "always",
+          "vertaling": "\"Ik zing altijd onder de douche!\" zegt Ella.",
+          "waarom": "*always* betekent: altijd.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?"
+          }
+        },
+        {
+          "zin": "She has a concert ___ a month.",
+          "antwoord": "twice",
+          "vertaling": "Zij heeft twee keer per maand een concert.",
+          "waarom": "*twice* betekent: twee keer.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Before a concert, she ___ drinks tea.",
+          "antwoord": "usually",
+          "ookGoed": {
+            "normally": "*normally* kan hier ook. In deze les gebruiken we *usually*."
+          },
+          "vertaling": "Voor een concert drinkt zij meestal thee.",
+          "waarom": "*usually* betekent: meestal.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "She ___ drinks cold water.",
+          "antwoord": "never",
+          "vertaling": "Zij drinkt nooit koud water.",
+          "waarom": "*never* betekent: nooit.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Her mother sees her on TV ___ week.",
+          "antwoord": "every",
+          "vertaling": "Haar moeder ziet haar elke week op tv.",
+          "waarom": "*every* betekent: elke.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "tekst": "A note for the neighbour",
+          "zin": "Thank you for helping! The cat eats three ___ a day.",
+          "antwoord": "times",
+          "vertaling": "Bedankt voor je hulp! De kat eet drie keer per dag.",
+          "waarom": "*times* betekent: keer. Je gebruikt het vanaf drie: *three times*.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "time": "*time* is één keer. Hier zijn het er meer.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "She ___ sleeps on the sofa.",
+          "antwoord": "usually",
+          "ookGoed": {
+            "normally": "*normally* kan hier ook. In deze les gebruiken we *usually*."
+          },
+          "vertaling": "Zij slaapt meestal op de bank.",
+          "waarom": "*usually* betekent: meestal.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Please give the plants water ___ a week.",
+          "antwoord": "once",
+          "vertaling": "Geef de planten alsjeblieft één keer per week water.",
+          "waarom": "*once* betekent: één keer.",
+          "fout": {
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "The post comes ___ morning at ten.",
+          "antwoord": "every",
+          "vertaling": "De post komt elke ochtend om tien uur.",
+          "waarom": "*every* betekent: elke.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "Please feed the birds ___ a day.",
+          "antwoord": "twice",
+          "vertaling": "Voer de vogels alsjeblieft twee keer per dag.",
+          "waarom": "*twice* betekent: twee keer.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?",
+            "always": "*always* betekent: altijd. Past dat hier?"
+          }
+        },
+        {
+          "zin": "The dog next door ___ barks, but he is very nice!",
+          "antwoord": "always",
+          "vertaling": "De hond van hiernaast blaft altijd, maar hij is heel lief!",
+          "waarom": "*always* betekent: altijd.",
+          "fout": {
+            "once": "*once* is één keer. Past dat hier?",
+            "twice": "*twice* is twee keer. Past dat hier?",
+            "times": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "time": "*times* gebruik je na een getal vanaf drie, zoals *three times*.",
+            "often": "*often* betekent: vaak. Past dat hier?",
+            "usually": "*usually* betekent: meestal. Past dat hier?",
+            "never": "*never* betekent: nooit. Past dat hier?"
           }
         }
       ]

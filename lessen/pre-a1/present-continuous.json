@@ -2,7 +2,7 @@
   "id": "present-continuous",
   "niveau": "pre-a1",
   "titel": "Present continuous",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand nu aan het doen is.",
   "uitleg": [
     {
@@ -52,7 +52,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat gebeurt er nu? Maak de zin af.",
       "vragen": [
         {
@@ -90,7 +90,7 @@
         },
         {
           "zin": "Look! It is ___.",
-          "opties": ["rain", "raining", "rains"],
+          "opties": ["rain", "rains", "raining"],
           "antwoord": "raining",
           "vertaling": "Kijk! Het regent.",
           "waarom": "Het gebeurt nu. Achter *is* komt dan een werkwoord met *ing*.",
@@ -111,6 +111,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["He playing a game.", "He is play a game.", "He is playing a game."],
+          "antwoord": "He is playing a game.",
+          "vertaling": "Hij is een spel aan het spelen.",
+          "waarom": "Het gebeurt nu. Dan gebruik je *is* en een werkwoord met *ing*.",
+          "fout": {
+            "He playing a game.": "Bijna goed. Er mist nog een woord voor *playing*.",
+            "He is play a game.": "Bijna goed. Er mist nog iets achter het werkwoord. Het gebeurt nu."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We am eating outside.", "We are eating outside.", "We is eating outside."],
+          "antwoord": "We are eating outside.",
+          "vertaling": "Wij zijn buiten aan het eten.",
+          "waarom": "Bij *we* hoort *are*, net als bij *you* en *they*.",
+          "fout": {
+            "We am eating outside.": "*am* hoort alleen bij *I*. Hier staat *we*.",
+            "We is eating outside.": "*is* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["My sister is reading a book.", "My sister is read a book.", "My sister is reads a book."],
+          "antwoord": "My sister is reading a book.",
+          "vertaling": "Mijn zus is een boek aan het lezen.",
+          "waarom": "Het gebeurt nu. Achter *is* komt dan een werkwoord met *ing*.",
+          "fout": {
+            "My sister is read a book.": "Het gebeurt nu, en er staat *is* in de zin. Dan past *read* niet.",
+            "My sister is reads a book.": "Het gebeurt nu, en er staat *is* in de zin. Dan past *reads* niet."
+          }
+        },
+        {
           "zin": "He is ___ now.",
           "opties": ["sleeping", "sleep", "sleeps"],
           "antwoord": "sleeping",
@@ -119,6 +152,17 @@
           "fout": {
             "sleep": "Het gebeurt nu, en er staat *is* in de zin. Dan past *sleep* niet.",
             "sleeps": "Het gebeurt nu, en er staat *is* in de zin. Dan past *sleeps* niet."
+          }
+        },
+        {
+          "zin": "I ___ writing an email.",
+          "opties": ["am", "is", "are"],
+          "antwoord": "am",
+          "vertaling": "Ik ben een e-mail aan het schrijven.",
+          "waarom": "Bij *I* hoort altijd *am*.",
+          "fout": {
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *I*."
           }
         },
         {
@@ -134,7 +178,7 @@
         },
         {
           "zin": "My friends are ___.",
-          "opties": ["dance", "dancing", "dances"],
+          "opties": ["dance", "dances", "dancing"],
           "antwoord": "dancing",
           "vertaling": "Mijn vrienden zijn aan het dansen.",
           "waarom": "Het gebeurt nu. Achter *are* komt dan een werkwoord met *ing*.",
@@ -155,8 +199,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They ___ watching a match.",
+          "foutWoord": "is",
+          "antwoord": "are",
+          "vertaling": "Zij zijn naar een wedstrijd aan het kijken.",
+          "waarom": "Bij *they* hoort *are*, net als bij *you* en *we*.",
+          "tip": "Het gebeurt nu. Kijk naar *am*, *is* of *are* en naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "She is ___ the dishes.",
+          "foutWoord": "wash",
+          "antwoord": "washing",
+          "vertaling": "Zij is de afwas aan het doen.",
+          "waarom": "Het gebeurt nu. Achter *is* komt dan een werkwoord met *ing*.",
+          "tip": "Het gebeurt nu. Kijk naar *am*, *is* of *are* en naar het werkwoord erachter."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "The dog ___ sleeping under the table.",
+          "foutWoord": "are",
+          "antwoord": "is",
+          "vertaling": "De hond ligt onder de tafel te slapen.",
+          "waarom": "*The dog*: dat is er één. Dan gebruik je *is*.",
+          "tip": "Het gebeurt nu. Kijk naar *am*, *is* of *are* en naar het werkwoord erachter."
+        },
+        {
           "zin": "I am ___ my homework.",
-          "opties": ["doing", "do", "does"],
+          "opties": ["do", "doing", "does"],
           "antwoord": "doing",
           "vertaling": "Ik ben mijn huiswerk aan het maken.",
           "waarom": "Het gebeurt nu. Achter *am* komt dan een werkwoord met *ing*.",
@@ -178,13 +252,24 @@
         },
         {
           "zin": "Mum is ___ dinner.",
-          "opties": ["cook", "cooks", "cooking"],
+          "opties": ["cook", "cooking", "cooks"],
           "antwoord": "cooking",
           "vertaling": "Mama is het avondeten aan het koken.",
           "waarom": "Het gebeurt nu. Achter *is* komt dan een werkwoord met *ing*.",
           "fout": {
             "cook": "Het gebeurt nu, en er staat *is* in de zin. Dan past *cook* niet.",
             "cooks": "Het gebeurt nu, en er staat *is* in de zin. Dan past *cooks* niet."
+          }
+        },
+        {
+          "zin": "The children are ___.",
+          "opties": ["laughing", "laugh", "laughs"],
+          "antwoord": "laughing",
+          "vertaling": "De kinderen zijn aan het lachen.",
+          "waarom": "Het gebeurt nu. Achter *are* komt dan een werkwoord met *ing*.",
+          "fout": {
+            "laugh": "Het gebeurt nu, en er staat *are* in de zin. Dan past *laugh* niet.",
+            "laughs": "Het gebeurt nu, en er staat *are* in de zin. Dan past *laughs* niet."
           }
         }
       ]
@@ -221,16 +306,52 @@
           "waarom": "Eerst wie of wat: *they*. Dan *are*. Dan het werkwoord: *playing*. Dan de rest: *a game*."
         },
         {
+          "vertaling": "Hij is op mijn fiets aan het rijden.",
+          "woorden": ["bike", "my", "he", "riding", "is"],
+          "antwoord": "He is riding my bike.",
+          "waarom": "Eerst wie of wat: *he*. Dan *is*. Dan het werkwoord: *riding*. Dan de rest: *my bike*."
+        },
+        {
           "vertaling": "Hij is een strip aan het lezen.",
           "woorden": ["reading", "he", "is", "comic", "a"],
           "antwoord": "He is reading a comic.",
           "waarom": "Eerst wie of wat: *he*. Dan *is*. Dan het werkwoord: *reading*. Dan de rest: *a comic*."
         },
         {
+          "opdracht": "Maak een gewone zin. Wat gebeurt er nu? Eén woord blijft over.",
+          "vertaling": "Zij is een liedje aan het zingen.",
+          "woorden": ["song", "is", "sings", "she", "singing", "a"],
+          "over": "sings",
+          "antwoord": "She is singing a song.",
+          "waarom": "Eerst wie of wat: *she*. Dan *is*. Dan het werkwoord: *singing*. Dan de rest: *a song*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Wat gebeurt er nu? Eén woord blijft over.",
+          "vertaling": "Zij zijn buiten aan het spelen.",
+          "woorden": ["is", "playing", "they", "outside", "are"],
+          "over": "is",
+          "antwoord": "They are playing outside.",
+          "waarom": "Eerst wie of wat: *they*. Dan *are*. Dan het werkwoord: *playing*. Dan de rest: *outside*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Wat gebeurt er nu? Eén woord blijft over.",
+          "vertaling": "Ik sta op mijn moeder te wachten.",
+          "woorden": ["my", "wait", "mother", "for", "I", "am", "waiting"],
+          "over": "wait",
+          "antwoord": "I am waiting for my mother.",
+          "waarom": "Eerst wie of wat: *I*. Dan *am*. Dan het werkwoord: *waiting*. Dan de rest: *for my mother*."
+        },
+        {
           "vertaling": "Wij wachten op jou.",
           "woorden": ["are", "you", "for", "waiting", "we"],
           "antwoord": "We are waiting for you.",
           "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan het werkwoord: *waiting*. Dan de rest: *for you*."
+        },
+        {
+          "vertaling": "Wij zijn Engels aan het leren.",
+          "woorden": ["learning", "are", "we", "English"],
+          "antwoord": "We are learning English.",
+          "waarom": "Eerst wie of wat: *we*. Dan *are*. Dan het werkwoord: *learning*. Dan de rest: *English*."
         },
         {
           "vertaling": "Mijn vader is de deur aan het verven.",
@@ -251,6 +372,36 @@
           "waarom": "Eerst wie of wat: *the dog*. Dan *is*. Dan het werkwoord: *eating*. Dan de rest: *my sandwich*."
         },
         {
+          "opdracht": "Zeg dat het nu gebeurt.",
+          "van": "He reads a book.",
+          "vertaling": "Hij is een boek aan het lezen.",
+          "woorden": ["is", "he", "book", "a", "reading"],
+          "antwoord": "He is reading a book.",
+          "waarom": "Je gebruikt *am*, *is* of *are*. Achter het werkwoord komt *ing*."
+        },
+        {
+          "opdracht": "Zeg dat het nu gebeurt.",
+          "van": "I drink tea.",
+          "vertaling": "Ik ben thee aan het drinken.",
+          "woorden": ["am", "drinking", "tea", "I"],
+          "antwoord": "I am drinking tea.",
+          "waarom": "Je gebruikt *am*, *is* of *are*. Achter het werkwoord komt *ing*."
+        },
+        {
+          "opdracht": "Zeg dat het nu gebeurt.",
+          "van": "They walk to school.",
+          "vertaling": "Zij zijn naar school aan het lopen.",
+          "woorden": ["to", "walking", "they", "school", "are"],
+          "antwoord": "They are walking to school.",
+          "waarom": "Je gebruikt *am*, *is* of *are*. Achter het werkwoord komt *ing*."
+        },
+        {
+          "vertaling": "Ik ben een boterham aan het maken.",
+          "woorden": ["a", "am", "sandwich", "making", "I"],
+          "antwoord": "I am making a sandwich.",
+          "waarom": "Eerst wie of wat: *I*. Dan *am*. Dan het werkwoord: *making*. Dan de rest: *a sandwich*."
+        },
+        {
           "vertaling": "Jij draagt mijn jas.",
           "woorden": ["wearing", "my", "are", "you", "jacket"],
           "antwoord": "You are wearing my jacket.",
@@ -261,6 +412,12 @@
           "woorden": ["is", "his", "cleaning", "Tim", "bike"],
           "antwoord": "Tim is cleaning his bike.",
           "waarom": "Eerst wie of wat: *Tim*. Dan *is*. Dan het werkwoord: *cleaning*. Dan de rest: *his bike*."
+        },
+        {
+          "vertaling": "De jongens zijn in een boom aan het klimmen.",
+          "woorden": ["are", "a", "climbing", "the", "boys", "tree"],
+          "antwoord": "The boys are climbing a tree.",
+          "waarom": "Eerst wie of wat: *the boys*. Dan *are*. Dan het werkwoord: *climbing*. Dan de rest: *a tree*."
         }
       ]
     },
@@ -310,6 +467,17 @@
           }
         },
         {
+          "woord": "carry",
+          "zin": "He is ___ a heavy bag.",
+          "antwoord": "carrying",
+          "vertaling": "Hij draagt een zware tas.",
+          "waarom": "Achter *carry* komt *ing*: *carrying*.",
+          "fout": {
+            "carry": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "carries": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s."
+          }
+        },
+        {
           "woord": "drink",
           "zin": "He is ___ water.",
           "antwoord": "drinking",
@@ -318,6 +486,43 @@
           "fout": {
             "drink": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
             "drinks": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "cook",
+          "zin": "She is ___ for ten people.",
+          "antwoord": "cooking",
+          "vertaling": "Zij is voor tien mensen aan het koken.",
+          "waarom": "Achter *cook* komt *ing*: *cooking*.",
+          "fout": {
+            "cook": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "cooks": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "drives",
+          "zin": "They are ___ to the beach.",
+          "antwoord": "driving",
+          "vertaling": "Zij rijden naar het strand.",
+          "waarom": "De e van *drive* valt weg: *driving*.",
+          "fout": {
+            "drive": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "drives": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s.",
+            "driveing": "Bijna goed. De e aan het einde valt weg."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "read",
+          "zin": "I am ___ your message.",
+          "antwoord": "reading",
+          "vertaling": "Ik ben jouw bericht aan het lezen.",
+          "waarom": "Achter *read* komt *ing*: *reading*.",
+          "fout": {
+            "read": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "reads": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s."
           }
         },
         {
@@ -330,6 +535,18 @@
             "make": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
             "makes": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s.",
             "makeing": "Bijna goed. De e aan het einde valt weg."
+          }
+        },
+        {
+          "woord": "dance",
+          "zin": "We are ___ in the kitchen.",
+          "antwoord": "dancing",
+          "vertaling": "Wij zijn in de keuken aan het dansen.",
+          "waarom": "De e van *dance* valt weg: *dancing*.",
+          "fout": {
+            "dance": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "dances": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s.",
+            "danceing": "Bijna goed. De e aan het einde valt weg."
           }
         },
         {
@@ -368,6 +585,42 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het nu gebeurt. Typ de hele zin.",
+          "van": "She eats an apple.",
+          "vertaling": "Zij is een appel aan het eten.",
+          "antwoord": "She is eating an apple.",
+          "waarom": "Je gebruikt *am*, *is* of *are*. Achter het werkwoord komt *ing*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het nu gebeurt. Typ de hele zin.",
+          "van": "We watch TV.",
+          "vertaling": "Wij zijn tv aan het kijken.",
+          "antwoord": "We are watching TV.",
+          "waarom": "Je gebruikt *am*, *is* of *are*. Achter het werkwoord komt *ing*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg dat het nu gebeurt. Typ de hele zin.",
+          "van": "The baby sleeps.",
+          "vertaling": "De baby is aan het slapen.",
+          "antwoord": "The baby is sleeping.",
+          "waarom": "Je gebruikt *am*, *is* of *are*. Achter het werkwoord komt *ing*."
+        },
+        {
+          "woord": "stop",
+          "zin": "The bus is ___ here.",
+          "antwoord": "stopping",
+          "vertaling": "De bus stopt hier.",
+          "waarom": "Bij *stop* schrijf je de laatste letter twee keer: *stopping*.",
+          "fout": {
+            "stop": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "stops": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s.",
+            "stoping": "Bijna goed. Schrijf de laatste letter van het werkwoord twee keer."
+          }
+        },
+        {
           "woord": "swim",
           "zin": "The children are ___.",
           "antwoord": "swimming",
@@ -388,6 +641,17 @@
           "fout": {
             "look": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
             "looks": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s."
+          }
+        },
+        {
+          "woord": "call",
+          "zin": "I am ___ my grandmother.",
+          "antwoord": "calling",
+          "vertaling": "Ik ben mijn oma aan het bellen.",
+          "waarom": "Achter *call* komt *ing*: *calling*.",
+          "fout": {
+            "call": "Er mist nog iets achter het werkwoord. Het gebeurt nu.",
+            "calls": "Het gebeurt nu. Dan komt er iets anders achter het werkwoord dan een s."
           }
         }
       ]

@@ -217,6 +217,7 @@
 .verschil li + li { border-top: 1px solid var(--lijn); }
 .verschil a { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 2.75rem; padding-block: 0.4rem; line-height: 1.35; }
 .verschil a .i { width: 1.15rem; height: 1.15rem; color: var(--blauw); }
+.verschil .geen { display: flex; align-items: center; min-height: 2.75rem; color: var(--zacht); }
 .verschil .later { border: 1.5px dashed var(--blauw-midden); background: transparent; }
 .verschil .later .niveau { background: transparent; box-shadow: inset 0 0 0 1px var(--lijn); color: var(--zacht); font-weight: 400; }
 .verschil .later p { margin-block: 0.75rem; color: var(--zacht); }
@@ -234,7 +235,7 @@
 
 /* ==================== EEN LIJST MET LESSEN ==================== */
 
-/* Deze lijst staat op teacher.html en op de pagina Grammatica (a1.html en a2.html) */
+/* Deze lijst staat op teacher.html en op de pagina Grammatica (a1.html, a2.html en b1.html) */
 .lijst { margin: 0.4rem -0.5rem 0; }
 .lijst li { position: relative; display: grid; grid-template-columns: 2.25rem 1fr; align-items: center; gap: 0.25rem 0.75rem; padding: 0.85rem 0.5rem; border-top: 1px solid var(--lijn); }
 .lijst .vakje, .lijst .kopie { grid-row: span 2; align-self: start; }
@@ -270,7 +271,9 @@
 .leerling .vlak { padding-bottom: calc(4.25rem + env(safe-area-inset-bottom)); }
 .leerling .werk { gap: 1.75rem; }
 .leerling .werkkop h1 { font-size: 2rem; }
+/* De drie niveaus. Op een telefoon staat de naam onder het niveau. */
 .werkkop .schakel { width: 100%; }
+.werkkop .schakel a { flex-flow: column; padding-inline: 0.35rem; font-size: 1rem; }
 .leerling .werk h2 { font-size: 1.4375rem; }
 
 /* ---------- Begin hier: de eerste les ---------- */
@@ -299,6 +302,8 @@
 
 /* Op een telefoon: een lijst met een kleine foto. Op een groter scherm: kaarten met de foto bovenaan. */
 .onderwerpen { display: grid; gap: 0.75rem; margin-top: 1rem; }
+/* Nog leeg? Dan houden we de plek vrij tot de onderwerpen er zijn. Zo verspringt er niets. */
+.onderwerpen:empty { min-height: 100vh; }
 .onderwerpen a { display: flex; height: 100%; overflow: hidden; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); line-height: 1.35; }
 .onderwerpen img { flex: none; width: 6rem; height: auto; object-fit: cover; }
 .onderwerpen img[src*="a1-moeten"] { object-position: 73% 50%; }
@@ -307,6 +312,9 @@
 .onderwerpen b ~ span { color: var(--zacht); }
 
 /* ---------- De pagina Grammatica: alle lessen van een niveau ---------- */
+
+/* Ook hier houden we de plek vrij tot de lessen er zijn. */
+body[data-niveau] .werk { align-content: start; min-height: 100vh; }
 
 /* Knopjes om snel naar een onderwerp te gaan. Op een telefoon schuif je de rij opzij. */
 .snel { margin-inline: -1rem; overflow-x: auto; scroll-padding-inline: 1rem; scrollbar-width: none; }
@@ -382,12 +390,12 @@
   .velden { grid-template-columns: 11rem 1fr; }
   .kaartkop .veld { flex: 0 1 21rem; }
   .verschil { grid-template-columns: 1fr 1fr; }
-  .verschil .later { grid-column: 1 / -1; }
   .zoekbalk { grid-template-columns: 1fr auto; }
   .tegels { grid-template-columns: 1fr 1fr; }
   #toon-alles { width: auto; }
 
   .werkkop .schakel { width: auto; }
+  .werkkop .schakel a { flex-flow: row; padding-inline: 0.9rem; font-size: inherit; }
   .onderwerpen { grid-template-columns: repeat(3, 1fr); gap: 0.85rem; }
   .onderwerpen a { display: block; }
   .onderwerpen img { width: 100%; height: 6.5rem; }
@@ -423,7 +431,7 @@
   .telkop, .sluit, .gordijn, .onderbalk, .telefoonlink { display: none; }
   .leerling .vlak { padding-bottom: 0; }
   .verschil { grid-template-columns: repeat(3, 1fr); }
-  .verschil .later { grid-column: auto; }
+  .verschil .later { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; padding-block: 0.35rem; }
 
   /* In de lijst krijgt het voorbeeld een eigen kolom */
   .lijst li { grid-template-columns: 2.75rem 1.25fr 1fr; grid-auto-flow: column; gap: 0 1rem; padding-block: 0.7rem; }

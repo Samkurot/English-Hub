@@ -2,9 +2,8 @@
   "id": "to-be",
   "niveau": "pre-a1",
   "titel": "To be: am, is, are",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les weet je wanneer je *am*, *is* of *are* gebruikt.",
-
   "uitleg": [
     {
       "kop": "Wat is *to be*?",
@@ -73,12 +72,11 @@
       ]
     }
   ],
-
   "oefeningen": [
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Kies *am*, *is* of *are*.",
       "opties": ["am", "is", "are"],
       "vragen": [
@@ -133,6 +131,39 @@
           }
         },
         {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We are very happy.", "We am very happy.", "We is very happy."],
+          "antwoord": "We are very happy.",
+          "vertaling": "Wij zijn heel blij.",
+          "waarom": "Bij *we* hoort *are*, net als bij *you* en *they*.",
+          "fout": {
+            "We am very happy.": "*am* hoort alleen bij *I*. Hier staat *we*.",
+            "We is very happy.": "*is* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["The cat am under the table.", "The cat are under the table.", "The cat is under the table."],
+          "antwoord": "The cat is under the table.",
+          "vertaling": "De kat is onder de tafel.",
+          "waarom": "*The cat*: dat is één dier. Dan gebruik je *is*.",
+          "fout": {
+            "The cat am under the table.": "*am* hoort alleen bij *I*. Hier staat *the cat*.",
+            "The cat are under the table.": "Bij meer dan één gebruik je *are*. *The cat*: dat is één dier."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I is at the bus stop now.", "I am at the bus stop now.", "I are at the bus stop now."],
+          "antwoord": "I am at the bus stop now.",
+          "vertaling": "Ik ben nu bij de bushalte.",
+          "waarom": "Bij *I* hoort altijd *am*.",
+          "fout": {
+            "I is at the bus stop now.": "*is* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "I are at the bus stop now.": "*are* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
           "zin": "I ___ twelve.",
           "antwoord": "am",
           "vertaling": "Ik ben twaalf.",
@@ -140,6 +171,16 @@
           "fout": {
             "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *I*.",
             "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
+          "zin": "She ___ my neighbour.",
+          "antwoord": "is",
+          "vertaling": "Zij is mijn buurvrouw.",
+          "waarom": "Bij *she* hoort *is*, net als bij *he* en *it*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *she*.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *she*."
           }
         },
         {
@@ -173,6 +214,36 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "My bike ___ broken.",
+          "foutWoord": "are",
+          "antwoord": "is",
+          "vertaling": "Mijn fiets is kapot.",
+          "waarom": "*My bike*: dat is één ding. Dan gebruik je *is*.",
+          "tip": "Kijk wie of wat het is. Past *am*, *is* of *are* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "I ___ in the garden.",
+          "foutWoord": "is",
+          "antwoord": "am",
+          "vertaling": "Ik ben in de tuin.",
+          "waarom": "Bij *I* hoort altijd *am*.",
+          "tip": "Kijk wie of wat het is. Past *am*, *is* of *are* daarbij?"
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "They ___ good friends.",
+          "foutWoord": "is",
+          "antwoord": "are",
+          "vertaling": "Zij zijn goede vrienden.",
+          "waarom": "Bij *they* hoort *are*, net als bij *you* en *we*.",
+          "tip": "Kijk wie of wat het is. Past *am*, *is* of *are* daarbij?"
+        },
+        {
           "zin": "I ___ nervous.",
           "antwoord": "am",
           "vertaling": "Ik ben zenuwachtig.",
@@ -201,6 +272,16 @@
             "am": "*am* hoort alleen bij *I*. Hier staat *she*.",
             "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *she*."
           }
+        },
+        {
+          "zin": "They ___ very busy.",
+          "antwoord": "are",
+          "vertaling": "Zij hebben het heel druk.",
+          "waarom": "Bij *they* hoort *are*, net als bij *you* en *we*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *they*.",
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *they*."
+          }
         }
       ]
     },
@@ -225,57 +306,129 @@
         },
         {
           "vertaling": "Hij is boos.",
-          "woorden": ["is", "angry", "he"],
+          "woorden": ["angry", "he", "is"],
           "antwoord": "He is angry.",
           "waarom": "Eerst wie: *he*. Dan *is*. Dan de rest: *angry*."
         },
         {
           "vertaling": "Jij bent heel aardig.",
-          "woorden": ["nice", "you", "very", "are"],
+          "woorden": ["nice", "very", "you", "are"],
           "antwoord": "You are very nice.",
           "waarom": "Eerst wie: *you*. Dan *are*. Dan de rest: *very nice*."
         },
         {
+          "vertaling": "Hij is heel vriendelijk.",
+          "woorden": ["friendly", "is", "he", "very"],
+          "antwoord": "He is very friendly.",
+          "waarom": "Eerst wie: *he*. Dan *is*. Dan de rest: *very friendly*."
+        },
+        {
           "vertaling": "Mijn telefoon is nieuw.",
-          "woorden": ["new", "my", "is", "phone"],
+          "woorden": ["is", "phone", "my", "new"],
           "antwoord": "My phone is new.",
           "waarom": "Eerst wat: *my phone*. Dan *is*. Dan de rest: *new*."
         },
         {
+          "opdracht": "Maak een gewone zin. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Zij is mijn docent.",
+          "woorden": ["are", "my", "is", "teacher", "she"],
+          "over": "are",
+          "antwoord": "She is my teacher.",
+          "waarom": "Eerst wie: *she*. Dan *is*. Dan de rest: *my teacher*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "De honden zijn in de tuin.",
+          "woorden": ["garden", "dogs", "the", "are", "the", "is", "in"],
+          "over": "is",
+          "antwoord": "The dogs are in the garden.",
+          "waarom": "Eerst wie of wat: *the dogs*. Dan *are*. Dan de rest: *in the garden*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Maak geen vraag. Eén woord blijft over.",
+          "vertaling": "Ik ben veertien jaar oud.",
+          "woorden": ["fourteen", "is", "years", "I", "old", "am"],
+          "over": "is",
+          "antwoord": "I am fourteen years old.",
+          "waarom": "Eerst wie: *I*. Dan *am*. Dan de rest: *fourteen years old*."
+        },
+        {
           "vertaling": "De schoenen zijn rood.",
-          "woorden": ["are", "red", "shoes", "the"],
+          "woorden": ["shoes", "are", "red", "the"],
           "antwoord": "The shoes are red.",
           "waarom": "Eerst wat: *the shoes*. Dan *are*. Dan de rest: *red*."
         },
         {
+          "vertaling": "De boeken liggen op de tafel.",
+          "woorden": ["books", "the", "the", "on", "table", "are"],
+          "antwoord": "The books are on the table.",
+          "waarom": "Eerst wat: *the books*. Dan *are*. Dan de rest: *on the table*."
+        },
+        {
           "vertaling": "Wij zijn op het strand.",
-          "woorden": ["beach", "we", "the", "are", "at"],
+          "woorden": ["are", "we", "beach", "at", "the"],
           "antwoord": "We are at the beach.",
           "waarom": "Eerst wie: *we*. Dan *are*. Dan de rest: *at the beach*."
         },
         {
           "vertaling": "Het is heel heet.",
-          "woorden": ["hot", "it", "very", "is"],
+          "woorden": ["hot", "very", "is", "it"],
           "antwoord": "It is very hot.",
           "waarom": "Eerst wat: *it*. Dan *is*. Dan de rest: *very hot*."
         },
         {
           "vertaling": "Mijn ouders zijn op hun werk.",
-          "woorden": ["work", "parents", "at", "my", "are"],
+          "woorden": ["at", "parents", "work", "my", "are"],
           "antwoord": "My parents are at work.",
           "waarom": "Eerst wie: *my parents*. Dan *are*. Dan de rest: *at work*."
         },
         {
+          "opdracht": "Maak de zin opnieuw. Begin met *she*.",
+          "van": "I am tired today.",
+          "vertaling": "Zij is vandaag moe.",
+          "woorden": ["today", "tired", "she", "is"],
+          "antwoord": "She is tired today.",
+          "waarom": "Het begin van de zin is anders. Dan verandert *am*, *is* of *are* vaak ook."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *they*.",
+          "van": "He is at school.",
+          "vertaling": "Zij zijn op school.",
+          "woorden": ["school", "are", "they", "at"],
+          "antwoord": "They are at school.",
+          "waarom": "Het begin van de zin is anders. Dan verandert *am*, *is* of *are* vaak ook."
+        },
+        {
+          "opdracht": "Maak de zin opnieuw. Begin met *the windows*.",
+          "van": "The door is open.",
+          "vertaling": "De ramen zijn open.",
+          "woorden": ["windows", "open", "are", "the"],
+          "antwoord": "The windows are open.",
+          "waarom": "Het begin van de zin is anders. Dan verandert *am*, *is* of *are* vaak ook."
+        },
+        {
+          "vertaling": "Jij bent een snelle loper.",
+          "woorden": ["fast", "are", "you", "runner", "a"],
+          "antwoord": "You are a fast runner.",
+          "waarom": "Eerst wie: *you*. Dan *are*. Dan de rest: *a fast runner*."
+        },
+        {
           "vertaling": "Zij is aan de telefoon.",
-          "woorden": ["phone", "is", "on", "she", "the"],
+          "woorden": ["is", "on", "phone", "she", "the"],
           "antwoord": "She is on the phone.",
           "waarom": "Eerst wie: *she*. Dan *is*. Dan de rest: *on the phone*."
         },
         {
           "vertaling": "Onze hond is heel oud.",
-          "woorden": ["old", "our", "very", "dog", "is"],
+          "woorden": ["is", "old", "our", "dog", "very"],
           "antwoord": "Our dog is very old.",
-          "waarom": "Eerst wat: *our dog*. Dan *is*. Dan de rest: *very old*."
+          "waarom": "Eerst wie of wat: *our dog*. Dan *is*. Dan de rest: *very old*."
+        },
+        {
+          "vertaling": "Mijn zus is in de badkamer.",
+          "woorden": ["sister", "the", "is", "bathroom", "my", "in"],
+          "antwoord": "My sister is in the bathroom.",
+          "waarom": "Eerst wie: *my sister*. Dan *is*. Dan de rest: *in the bathroom*."
         }
       ]
     },
@@ -319,6 +472,16 @@
           }
         },
         {
+          "zin": "My mother ___ very strict.",
+          "antwoord": "is",
+          "vertaling": "Mijn moeder is heel streng.",
+          "waarom": "*My mother*: dat is één persoon. Dan gebruik je *is*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *my mother*.",
+            "are": "Bij meer dan één gebruik je *are*. *My mother*: dat is één persoon."
+          }
+        },
+        {
           "zin": "My brother ___ sixteen.",
           "antwoord": "is",
           "vertaling": "Mijn broer is zestien.",
@@ -329,6 +492,42 @@
           }
         },
         {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "are",
+          "zin": "The bus ___ late again.",
+          "antwoord": "is",
+          "vertaling": "De bus is weer te laat.",
+          "waarom": "*The bus*: dat is één ding. Dan gebruik je *is*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *the bus*.",
+            "are": "Bij meer dan één gebruik je *are*. *The bus*: dat is één ding."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "is",
+          "zin": "We ___ ready for the test.",
+          "antwoord": "are",
+          "vertaling": "Wij zijn klaar voor de toets.",
+          "waarom": "Bij *we* hoort *are*, net als bij *you* en *they*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *we*.",
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *we*."
+          }
+        },
+        {
+          "opdracht": "Eén woord is fout. Typ het goede woord.",
+          "foutWoord": "are",
+          "zin": "I ___ in the wrong room.",
+          "antwoord": "am",
+          "vertaling": "Ik ben in de verkeerde kamer.",
+          "waarom": "Bij *I* hoort altijd *am*.",
+          "fout": {
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
           "zin": "Amir and Lisa ___ in the gym.",
           "antwoord": "are",
           "vertaling": "Amir en Lisa zijn in de gymzaal.",
@@ -336,6 +535,16 @@
           "fout": {
             "am": "*am* hoort alleen bij *I*. Hier staat *Amir and Lisa*.",
             "is": "Bij één gebruik je *is*. *Amir and Lisa*: dat zijn twee personen."
+          }
+        },
+        {
+          "zin": "The chairs ___ new.",
+          "antwoord": "are",
+          "vertaling": "De stoelen zijn nieuw.",
+          "waarom": "*The chairs*: dat zijn meer dingen. Dan gebruik je *are*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *the chairs*.",
+            "is": "Bij één gebruik je *is*. *The chairs*: dat zijn meer dingen."
           }
         },
         {
@@ -369,6 +578,40 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *we*. Typ de hele zin.",
+          "van": "He is at home.",
+          "vertaling": "Wij zijn thuis.",
+          "antwoord": "We are at home.",
+          "waarom": "Het begin van de zin is anders. Dan verandert *am*, *is* of *are* vaak ook."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *my friend*. Typ de hele zin.",
+          "van": "I am very funny.",
+          "vertaling": "Mijn vriend is heel grappig.",
+          "antwoord": "My friend is very funny.",
+          "waarom": "Het begin van de zin is anders. Dan verandert *am*, *is* of *are* vaak ook."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Maak de zin opnieuw. Begin met *I*. Typ de hele zin.",
+          "van": "She is good at sport.",
+          "vertaling": "Ik ben goed in sport.",
+          "antwoord": "I am good at sport.",
+          "waarom": "Het begin van de zin is anders. Dan verandert *am*, *is* of *are* vaak ook."
+        },
+        {
+          "zin": "Where are you? I ___ in the library.",
+          "antwoord": "am",
+          "vertaling": "Waar ben je? Ik ben in de bibliotheek.",
+          "waarom": "Bij *I* hoort altijd *am*.",
+          "fout": {
+            "is": "*is* hoort bij *he*, *she* en *it*. Hier staat *I*.",
+            "are": "*are* hoort bij *you*, *we* en *they*. Hier staat *I*."
+          }
+        },
+        {
           "zin": "I ___ very tired today.",
           "antwoord": "am",
           "vertaling": "Ik ben vandaag heel moe.",
@@ -386,6 +629,16 @@
           "fout": {
             "am": "*am* hoort alleen bij *I*. Hier staat *Lisa*.",
             "are": "Bij meer dan één gebruik je *are*. *Lisa*: dat is één persoon."
+          }
+        },
+        {
+          "zin": "Noor and Sam ___ in the same team.",
+          "antwoord": "are",
+          "vertaling": "Noor en Sam zitten in hetzelfde team.",
+          "waarom": "*Noor and Sam*: dat zijn twee personen. Dan gebruik je *are*.",
+          "fout": {
+            "am": "*am* hoort alleen bij *I*. Hier staat *Noor and Sam*.",
+            "is": "Bij één gebruik je *is*. *Noor and Sam*: dat zijn twee personen."
           }
         }
       ]

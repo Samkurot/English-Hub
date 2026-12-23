@@ -2,7 +2,7 @@
   "id": "want-would-like",
   "niveau": "pre-a1",
   "titel": "Infinitive: want to, would like to",
-  "minuten": 15,
+  "minuten": 25,
   "doel": "Na deze les kun je zeggen wat iemand wil. Je kunt het ook vriendelijk zeggen.",
   "uitleg": [
     {
@@ -51,7 +51,7 @@
     {
       "type": "kiezen",
       "moeilijk": 1,
-      "titel": "Kies het goede woord",
+      "titel": "Kies het goede antwoord",
       "opdracht": "Wat wil iemand? Maak de zin af.",
       "vragen": [
         {
@@ -77,7 +77,7 @@
         },
         {
           "zin": "We would like ___, please.",
-          "opties": ["order", "ordering", "to order"],
+          "opties": ["to order", "order", "ordering"],
           "antwoord": "to order",
           "vertaling": "Wij willen graag bestellen, alsjeblieft.",
           "waarom": "Achter *would like* komt *to*. Dan komt het hele werkwoord: *to order*.",
@@ -99,13 +99,45 @@
         },
         {
           "zin": "They want ___ a house.",
-          "opties": ["buy", "to buy", "buying"],
+          "opties": ["to buy", "buy", "buying"],
           "antwoord": "to buy",
           "vertaling": "Zij willen een huis kopen.",
           "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to buy*.",
           "fout": {
             "buy": "Er mist nog een klein woord voor *buy*.",
             "buying": "Achter *want* komt geen werkwoord met *ing*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["I would like to pay, please.", "I would like pay, please.", "I would like paying, please."],
+          "antwoord": "I would like to pay, please.",
+          "vertaling": "Ik wil graag betalen.",
+          "waarom": "Achter *would like* komt *to*. Dan komt het hele werkwoord: *to pay*.",
+          "fout": {
+            "I would like pay, please.": "Er mist nog een klein woord voor *pay*.",
+            "I would like paying, please.": "*would like* is anders dan *like*. Hier komt geen werkwoord met *ing*."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["We want like two tickets, please.", "We would like two tickets, please.", "We are like two tickets, please."],
+          "antwoord": "We would like two tickets, please.",
+          "vertaling": "Wij willen graag twee kaartjes.",
+          "waarom": "*would* en *like* horen bij elkaar. Zo zeg je vriendelijk wat je wilt.",
+          "fout": {
+            "We want like two tickets, please.": "*want* en *like* kunnen niet naast elkaar staan.",
+            "We are like two tickets, please.": "*are* past niet bij *like*. Je zegt het vriendelijk."
+          }
+        },
+        {
+          "opdracht": "Welke zin is goed?",
+          "opties": ["Tom wants a dog.", "Tom want a dog."],
+          "antwoord": "Tom wants a dog.",
+          "vertaling": "Tom wil een hond.",
+          "waarom": "*Tom*: dat is er één. Dan komt er een s achter het werkwoord: *wants*.",
+          "fout": {
+            "Tom want a dog.": "*want* gebruik je bij meer dan één. *Tom*: dat is er één."
           }
         },
         {
@@ -120,6 +152,17 @@
           }
         },
         {
+          "zin": "She wants ___ a song.",
+          "opties": ["sing", "singing", "to sing"],
+          "antwoord": "to sing",
+          "vertaling": "Zij wil een lied zingen.",
+          "waarom": "Achter *wants* komt *to*. Dan komt het hele werkwoord: *to sing*.",
+          "fout": {
+            "sing": "Er mist nog een klein woord voor *sing*.",
+            "singing": "Achter *wants* komt geen werkwoord met *ing*."
+          }
+        },
+        {
           "zin": "My parents ___ to go to Spain.",
           "opties": ["want", "wants"],
           "antwoord": "want",
@@ -131,7 +174,7 @@
         },
         {
           "zin": "My brother wants ___ a cook.",
-          "opties": ["be", "to be", "is"],
+          "opties": ["to be", "be", "is"],
           "antwoord": "to be",
           "vertaling": "Mijn broer wil kok worden.",
           "waarom": "Achter *wants* komt *to*. Dan komt het hele werkwoord: *to be*.",
@@ -152,8 +195,38 @@
           }
         },
         {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "He ___ to go home.",
+          "foutWoord": "want",
+          "antwoord": "wants",
+          "vertaling": "Hij wil naar huis.",
+          "waarom": "Bij *he* komt er een s achter het werkwoord: *wants*.",
+          "tip": "Kijk naar elk werkwoord in de zin. Eén daarvan klopt niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "We would like to ___ now.",
+          "foutWoord": "eating",
+          "antwoord": "eat",
+          "vertaling": "Wij willen graag nu eten.",
+          "waarom": "Achter *to* verandert het werkwoord niet: *eat*.",
+          "tip": "Kijk naar elk werkwoord in de zin. Eén daarvan klopt niet."
+        },
+        {
+          "soort": "fout-zoeken",
+          "opdracht": "Eén woord is fout. Klik op dat woord.",
+          "zin": "___ you like a biscuit?",
+          "foutWoord": "are",
+          "antwoord": "would",
+          "vertaling": "Wil je een koekje?",
+          "waarom": "Je biedt iets aan. Dan begin je met *would*.",
+          "tip": "Kijk naar elk werkwoord in de zin. Eén daarvan klopt niet."
+        },
+        {
           "zin": "Would you like ___ with us?",
-          "opties": ["to come", "come", "coming"],
+          "opties": ["come", "to come", "coming"],
           "antwoord": "to come",
           "vertaling": "Wil je met ons meekomen?",
           "waarom": "Achter *would you like* komt *to*. Dan komt het hele werkwoord: *to come*.",
@@ -174,13 +247,24 @@
         },
         {
           "zin": "Do you want ___ TV?",
-          "opties": ["to watch", "watch", "watching"],
+          "opties": ["watch", "to watch", "watching"],
           "antwoord": "to watch",
           "vertaling": "Wil je tv kijken?",
           "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to watch*.",
           "fout": {
             "watch": "Er mist nog een klein woord voor *watch*.",
             "watching": "Achter *want* komt geen werkwoord met *ing*."
+          }
+        },
+        {
+          "zin": "___ you like an ice cream?",
+          "opties": ["are", "would", "is"],
+          "antwoord": "would",
+          "vertaling": "Wil je een ijsje?",
+          "waarom": "Je biedt iets aan. Dan begin je met *would*.",
+          "fout": {
+            "are": "*are* past niet bij *like*. Je zegt het vriendelijk.",
+            "is": "*is* past niet bij *like*. Je zegt het vriendelijk."
           }
         }
       ]
@@ -217,16 +301,52 @@
           "waarom": "Eerst *we*. Dan *would like*. Dan *to sit*. Dan *outside*."
         },
         {
+          "vertaling": "Ik wil thuisblijven.",
+          "woorden": ["at", "to", "I", "want", "stay", "home"],
+          "antwoord": "I want to stay at home.",
+          "waarom": "Eerst *I*. Dan *want*. Dan *to stay*. Dan *at home*."
+        },
+        {
           "vertaling": "Hij wil een kaartje kopen.",
           "woorden": ["buy", "he", "to", "a", "ticket", "wants"],
           "antwoord": "He wants to buy a ticket.",
           "waarom": "Eerst *he*. Dan *wants*. Dan *to buy*. Dan *a ticket*."
         },
         {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Hij wil piloot worden.",
+          "woorden": ["is", "he", "be", "wants", "to", "pilot", "a"],
+          "over": "is",
+          "antwoord": "He wants to be a pilot.",
+          "waarom": "Eerst *he*. Dan *wants*. Dan *to be*. Dan *a pilot*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Ik wil graag naar huis.",
+          "woorden": ["home", "like", "would", "to", "I", "am", "go"],
+          "over": "am",
+          "antwoord": "I would like to go home.",
+          "waarom": "Eerst *I*. Dan *would like*. Dan *to go*. Dan *home*."
+        },
+        {
+          "opdracht": "Maak een gewone zin. Eén woord blijft over.",
+          "vertaling": "Wij willen iets vragen.",
+          "woorden": ["something", "to", "ask", "want", "asking", "we"],
+          "over": "asking",
+          "antwoord": "We want to ask something.",
+          "waarom": "Eerst *we*. Dan *want*. Dan *to ask*. Dan *something*."
+        },
+        {
           "vertaling": "Ik wil graag een kopje thee.",
           "woorden": ["a", "cup", "of", "tea", "I", "like", "would"],
           "antwoord": "I would like a cup of tea.",
           "waarom": "Eerst *I*. Dan *would like*. Dan *a cup of tea*."
+        },
+        {
+          "vertaling": "Zij wil graag met ons meekomen.",
+          "woorden": ["would", "like", "she", "to", "us", "come", "with"],
+          "antwoord": "She would like to come with us.",
+          "waarom": "Eerst *she*. Dan *would like*. Dan *to come*. Dan *with us*."
         },
         {
           "vertaling": "Zij willen het kasteel zien.",
@@ -248,6 +368,36 @@
           "waarom": "Eerst *I'd like*. Dan *to drink*. Dan *something*."
         },
         {
+          "opdracht": "Zeg het vriendelijker. Gebruik *would like*.",
+          "van": "I want a cola.",
+          "vertaling": "Ik wil graag een cola.",
+          "woorden": ["like", "would", "a", "I", "cola"],
+          "antwoord": "I would like a cola.",
+          "waarom": "*would like* betekent: graag willen. Dat klinkt vriendelijker dan *want*."
+        },
+        {
+          "opdracht": "Zeg het vriendelijker. Gebruik *would like*.",
+          "van": "We want to sit here.",
+          "vertaling": "Wij willen hier graag zitten.",
+          "woorden": ["sit", "would", "here", "we", "like", "to"],
+          "antwoord": "We would like to sit here.",
+          "waarom": "*would like* betekent: graag willen. Dat klinkt vriendelijker dan *want*."
+        },
+        {
+          "opdracht": "Zeg het vriendelijker. Gebruik *would like*.",
+          "van": "My brother wants to pay.",
+          "vertaling": "Mijn broer wil graag betalen.",
+          "woorden": ["like", "would", "my", "to", "brother", "pay"],
+          "antwoord": "My brother would like to pay.",
+          "waarom": "*would like* betekent: graag willen. Dat klinkt vriendelijker dan *want*."
+        },
+        {
+          "vertaling": "Zij willen Spaans leren.",
+          "woorden": ["Spanish", "to", "they", "want", "learn"],
+          "antwoord": "They want to learn Spanish.",
+          "waarom": "Eerst *they*. Dan *want*. Dan *to learn*. Dan *Spanish*."
+        },
+        {
           "vertaling": "Wij willen niet wachten.",
           "woorden": ["to", "want", "we", "don't", "wait"],
           "antwoord": "We don't want to wait.",
@@ -258,6 +408,12 @@
           "woorden": ["like", "would", "Tim", "drums", "the", "to", "play"],
           "antwoord": "Tim would like to play the drums.",
           "waarom": "Eerst *Tim*. Dan *would like*. Dan *to play*. Dan *the drums*."
+        },
+        {
+          "vertaling": "Mijn opa wil graag de foto's zien.",
+          "woorden": ["the", "see", "would", "my", "like", "to", "photos", "grandfather"],
+          "antwoord": "My grandfather would like to see the photos.",
+          "waarom": "Eerst *my grandfather*. Dan *would like*. Dan *to see*. Dan *the photos*."
         }
       ]
     },
@@ -315,6 +471,20 @@
           }
         },
         {
+          "woord": "buy",
+          "zin": "I want ___ new shoes.",
+          "antwoord": "to buy",
+          "vertaling": "Ik wil nieuwe schoenen kopen.",
+          "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to buy*.",
+          "fout": {
+            "buy": "Er mist nog een klein woord voor *buy*.",
+            "buying": "Hier komt geen werkwoord met *ing*.",
+            "to buying": "Achter *to* komt geen werkwoord met *ing*.",
+            "to buys": "Achter *to* verandert het werkwoord niet.",
+            "too buy": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
           "woord": "help",
           "zin": "I would like ___ you.",
           "antwoord": "to help",
@@ -329,6 +499,51 @@
           }
         },
         {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "drink",
+          "zin": "I want ___ water.",
+          "antwoord": "to drink",
+          "vertaling": "Ik wil water drinken.",
+          "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to drink*.",
+          "fout": {
+            "drink": "Er mist nog een klein woord voor *drink*.",
+            "drinking": "Hier komt geen werkwoord met *ing*.",
+            "to drinking": "Achter *to* komt geen werkwoord met *ing*.",
+            "to drinks": "Achter *to* verandert het werkwoord niet.",
+            "too drink": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "working",
+          "zin": "She would like ___ in a hospital.",
+          "antwoord": "to work",
+          "vertaling": "Zij wil graag in een ziekenhuis werken.",
+          "waarom": "Achter *would like* komt *to*. Dan komt het hele werkwoord: *to work*.",
+          "fout": {
+            "work": "Er mist nog een klein woord voor *work*.",
+            "working": "Hier komt geen werkwoord met *ing*.",
+            "to working": "Achter *to* komt geen werkwoord met *ing*.",
+            "to works": "Achter *to* verandert het werkwoord niet.",
+            "too work": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
+          "opdracht": "Een stukje van de zin is fout. Typ het goede stukje.",
+          "foutWoord": "to building",
+          "zin": "They want ___ a tree house.",
+          "antwoord": "to build",
+          "vertaling": "Zij willen een boomhut bouwen.",
+          "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to build*.",
+          "fout": {
+            "build": "Er mist nog een klein woord voor *build*.",
+            "building": "Hier komt geen werkwoord met *ing*.",
+            "to building": "Achter *to* komt geen werkwoord met *ing*.",
+            "to builds": "Achter *to* verandert het werkwoord niet.",
+            "too build": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
           "woord": "try",
           "zin": "He wants ___ it.",
           "antwoord": "to try",
@@ -340,6 +555,20 @@
             "to trying": "Achter *to* komt geen werkwoord met *ing*.",
             "to tries": "Achter *to* verandert het werkwoord niet.",
             "too try": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
+          "woord": "see",
+          "zin": "We would like ___ the menu.",
+          "antwoord": "to see",
+          "vertaling": "Wij willen graag de menukaart zien.",
+          "waarom": "Achter *would like* komt *to*. Dan komt het hele werkwoord: *to see*.",
+          "fout": {
+            "see": "Er mist nog een klein woord voor *see*.",
+            "seeing": "Hier komt geen werkwoord met *ing*.",
+            "to seeing": "Achter *to* komt geen werkwoord met *ing*.",
+            "to sees": "Achter *to* verandert het werkwoord niet.",
+            "too see": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
           }
         },
         {
@@ -385,6 +614,44 @@
           }
         },
         {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het vriendelijker. Gebruik *would like*. Typ de hele zin.",
+          "van": "I want to say something.",
+          "vertaling": "Ik wil graag iets zeggen.",
+          "antwoord": "I would like to say something.",
+          "waarom": "*would like* betekent: graag willen. Dat klinkt vriendelijker dan *want*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het vriendelijker. Gebruik *would like*. Typ de hele zin.",
+          "van": "She wants a sandwich.",
+          "vertaling": "Zij wil graag een broodje.",
+          "antwoord": "She would like a sandwich.",
+          "waarom": "*would like* betekent: graag willen. Dat klinkt vriendelijker dan *want*."
+        },
+        {
+          "soort": "zin-typen",
+          "opdracht": "Zeg het vriendelijker. Gebruik *would like*. Typ de hele zin.",
+          "van": "They want to see the room.",
+          "vertaling": "Zij willen graag de kamer zien.",
+          "antwoord": "They would like to see the room.",
+          "waarom": "*would like* betekent: graag willen. Dat klinkt vriendelijker dan *want*."
+        },
+        {
+          "woord": "go",
+          "zin": "He doesn't want ___ to the dentist.",
+          "antwoord": "to go",
+          "vertaling": "Hij wil niet naar de tandarts.",
+          "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to go*.",
+          "fout": {
+            "go": "Er mist nog een klein woord voor *go*.",
+            "going": "Hier komt geen werkwoord met *ing*.",
+            "to going": "Achter *to* komt geen werkwoord met *ing*.",
+            "to goes": "Achter *to* verandert het werkwoord niet.",
+            "too go": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
           "woord": "dance",
           "zin": "Would you like ___?",
           "antwoord": "to dance",
@@ -410,6 +677,20 @@
             "to leaving": "Achter *to* komt geen werkwoord met *ing*.",
             "to leaves": "Achter *to* verandert het werkwoord niet.",
             "too leave": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
+          }
+        },
+        {
+          "woord": "use",
+          "zin": "Do you want ___ my pen?",
+          "antwoord": "to use",
+          "vertaling": "Wil jij mijn pen gebruiken?",
+          "waarom": "Achter *want* komt *to*. Dan komt het hele werkwoord: *to use*.",
+          "fout": {
+            "use": "Er mist nog een klein woord voor *use*.",
+            "using": "Hier komt geen werkwoord met *ing*.",
+            "to using": "Achter *to* komt geen werkwoord met *ing*.",
+            "to uses": "Achter *to* verandert het werkwoord niet.",
+            "too use": "Bijna goed. *too* betekent: ook. Hier heb je één o nodig."
           }
         }
       ]
