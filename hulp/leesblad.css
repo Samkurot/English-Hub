@@ -8,7 +8,8 @@
 }
 
 html { font-size: 11pt; }
-body { max-width: 176mm; margin-inline: auto; background: #fff; font-size: 11pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+main { max-width: 176mm; margin-inline: auto; background: #fff; }
+body { background: #fff; font-size: 11pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 h1 { margin-top: 1.5mm; color: var(--navy); font-size: 21pt; }
 h2 { color: var(--navy); font-size: 14.5pt; }
 h3 { font-size: 11.5pt; line-height: 1.35; }
@@ -25,6 +26,7 @@ p { margin-block: 1mm; orphans: 3; widows: 3; }
 .naamregel .naam i { width: 44mm; }
 .plek { display: flex; align-items: center; gap: 2.5mm; margin-top: 5mm; color: var(--zacht); }
 .niveau { min-height: 0; padding: 0.3mm 2.5mm; font-size: 10pt; }
+.plek .code { margin-left: auto; font-size: 10pt; white-space: nowrap; }
 
 .groep { margin-top: 7mm; }
 .les .deel, .opdrachten .deel.eigen { break-before: auto; }
@@ -66,7 +68,7 @@ body.tekst header + .tekstblad { margin-top: 5mm; break-before: auto; }
 .tekst .foto.liggend img { width: 100%; max-height: 62mm; object-fit: cover; }
 .alineas { margin-top: 2.5mm; }
 .alineas > * + * { margin-top: 2.6mm; }
-.alineas p { line-height: 1.6; }
+.alineas p { line-height: 1.6; white-space: pre-line; }
 .alineas > p:first-child, .kort p { margin-block: 0; }
 .genummerd { position: relative; padding-left: 7mm; }
 .alineanummer { position: absolute; left: 0; color: var(--blauw-donker); font-size: 9.5pt; font-weight: 700; }
@@ -142,3 +144,13 @@ ol.antwoorden:has(.goed.lang) > li { grid-template-columns: 6.5mm 34mm 1fr; }
 .fout { margin-top: 0.6mm; color: var(--zacht); font-size: 9.5pt; line-height: 1.35; }
 ol.antwoorden .waar { margin-top: 0.6mm; font-size: 9.5pt; }
 .voorbeeld { padding: 3mm 4mm; border: 0.25mm solid #b9c4d4; border-radius: 2mm; white-space: pre-line; }
+
+/* Op het scherm zie je het papier, met een balk erboven. Op de print staat die balk niet. */
+@media screen {
+  body { background: #e9eff8; }
+  main { max-width: none; width: 210mm; margin-block: 8mm; padding: 14mm 17mm 17mm; box-shadow: var(--schaduw); }
+  .schermbalk { position: sticky; z-index: 5; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: 0.75rem 1.5rem; background: var(--navy); color: #fff; font-size: 1.15rem; }
+  .schermbalk p { margin: 0; }
+  .schermbalk .knop { flex: none; }
+}
+@media print { .schermbalk { display: none; } }

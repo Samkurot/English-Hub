@@ -1,0 +1,2394 @@
+{
+  "niveau": "b1",
+  "doelen": [
+    "Understand the main idea and the details of a longer text.",
+    "Find names, numbers and reasons quickly.",
+    "Complete a summary with the right grammar words.",
+    "Give your opinion and support it with a reason."
+  ],
+  "noot": "This text was made by the text generator. The people and events are fictional.",
+  "onderwerpen": [
+    {"id":"sport", "nl":"Sport", "en":"Sport", "icoon":"soccer-ball", "foto":"a2-vroeger"},
+    {"id":"reizen", "nl":"Reizen", "en":"Travel", "icoon":"airplane", "foto":"ballon"},
+    {"id":"eten", "nl":"Eten en koken", "en":"Food", "icoon":"pizza", "foto":"a1-hoeveel"},
+    {"id":"dieren", "nl":"Dieren", "en":"Animals", "icoon":"dog", "foto":"a1-zijn"},
+    {"id":"school", "nl":"School en vrienden", "en":"School and friends", "icoon":"backpack", "foto":"a1-mensen"},
+    {"id":"muziek", "nl":"Muziek en film", "en":"Music and film", "icoon":"guitar", "foto":"a1-nu"},
+    {"id":"telefoon", "nl":"Telefoon en internet", "en":"Phones and the internet", "icoon":"mobile-phone", "foto":"a2-mensen"},
+    {"id":"winkelen", "nl":"Winkelen en werk", "en":"Shopping and work", "icoon":"shopping-bags", "foto":"a2-hoeveel"},
+    {"id":"natuur", "nl":"Natuur en weer", "en":"Nature and weather", "icoon":"deciduous-tree", "foto":"berg"},
+    {"id":"spanning", "nl":"Spanning", "en":"Mystery", "icoon":"magnifying-glass-tilted-left", "foto":"vuurtoren"}
+  ],
+  "lijsten": {
+    "mens": [
+      {"n":"Mia", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Zoe", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Ella", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Ruby", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Amara", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Layla", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Sofia", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Emma", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Nina", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Priya", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Hannah", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Grace", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Jade", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Freya", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Aisha", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Lily", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Leo", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Sam", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Noah", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Omar", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Ben", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Adam", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Jack", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Ravi", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Luca", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Finn", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Kofi", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Daniel", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Max", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Theo", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Yusuf", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Oscar", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"}
+    ],
+    "docent": [
+      {"n":"Mrs Patel", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Anita", "i":"A.P."},
+      {"n":"Mrs Young", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Carol", "i":"C.Y."},
+      {"n":"Ms Reed", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Holly", "i":"H.R."},
+      {"n":"Mrs Cook", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Janet", "i":"J.C."},
+      {"n":"Ms Lopez", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Elena", "i":"E.L."},
+      {"n":"Mrs Khan", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Nabila", "i":"S.K."},
+      {"n":"Mr Cole", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Peter", "i":"P.C."},
+      {"n":"Mr Green", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Alan", "i":"A.G."},
+      {"n":"Mr Shah", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Vijay", "i":"V.S."},
+      {"n":"Mr Wood", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Simon", "i":"S.W."},
+      {"n":"Mr Ellis", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"David", "i":"D.E."},
+      {"n":"Mr Adeyemi", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Tunde", "i":"T.A."}
+    ],
+    "stad": ["Leeds", "Bristol", "Bath", "York", "Cardiff", "Glasgow", "Belfast", "Brighton", "Oxford", "Norwich", "Liverpool", "Sheffield"],
+    "dag": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "schooldag": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+  },
+  "plannen": [
+    {
+      "code": "S1",
+      "onderwerp": "sport",
+      "genre": "Magazine article",
+      "titel": ["The Team That Nobody Wanted to Join", "From Zero to {leden.g}", "A Strange Sport Finds a Home"],
+      "intro": "When {a} started a sports club for {sport}, almost nobody came. What happened next?",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "docent": "@docent",
+        "stad": "@stad",
+        "dag": "@schooldag",
+        "sport": [
+          {
+            "n": "underwater hockey",
+            "waar": "at the bottom of a swimming pool",
+            "moet": "hold your breath and push a heavy disc across the floor",
+            "leer": "stay calm when you cannot breathe",
+            "gek": "a sport that you cannot even see from the side of the pool",
+            "plek": "swimming pool",
+            "oud": "an old swimming pool"
+          },
+          {
+            "n": "wheelchair basketball",
+            "waar": "in a sports hall, with everybody in a wheelchair",
+            "moet": "steer, stop and throw at the same time",
+            "leer": "use your arms and your eyes much better",
+            "gek": "a sport in which strong legs do not help you at all",
+            "plek": "sports hall",
+            "oud": "an old sports hall"
+          },
+          {
+            "n": "unicycle hockey",
+            "waar": "in a gym, on a bike with only one wheel",
+            "moet": "keep your balance and hit a ball with a stick",
+            "leer": "fall without hurting yourself",
+            "gek": "a sport in which nobody can stand still",
+            "plek": "gym",
+            "oud": "an old gym"
+          },
+          {
+            "n": "goalball",
+            "waar": "in a quiet hall, with something over your eyes",
+            "moet": "listen to a ball with bells in it and stop it with your body",
+            "leer": "trust your ears instead of your eyes",
+            "gek": "a sport in which the audience has to be silent",
+            "plek": "sports hall",
+            "oud": "an old sports hall"
+          }
+        ],
+        "leeftijd": ["fourteen", "fifteen", "sixteen", "seventeen"],
+        "ontdek": [
+          {"n":"while {a.he} was watching videos on a rainy afternoon", "k":"By watching videos"},
+          {"n":"at a sports festival where {a.he} was selling drinks", "k":"At an event where {a.he} was working"},
+          {"n":"because {a.his} cousin plays it in Canada", "k":"Through a member of {a.his} family"},
+          {"n":"in an old book from the school library", "k":"By reading about it"}
+        ],
+        "eerst": ["three", "four", "five"],
+        "leden": [{"n":"thirty-two", "g":"32"},{"n":"forty-one", "g":"41"},{"n":"thirty-six", "g":"36"},{"n":"twenty-eight", "g":"28"}],
+        "fout": ["weg", "kapot"],
+        "maanden": ["six", "eight", "ten"],
+        "idee": [
+          {"id":"ouders", "n":"invited all the parents to play against the children", "k":"Parents had to play too"},
+          {"id":"video", "n":"filmed their worst mistakes and put the video online", "k":"They showed their mistakes"},
+          {"id":"gratis", "n":"gave free lessons during the lunch break", "k":"They gave lessons at school"},
+          {"id":"bieb", "n":"gave a show in the middle of the market square", "k":"They played in the town centre"}
+        ],
+        "plaats": ["third", "fourth", "fifth"],
+        "teams": ["twelve", "fourteen", "sixteen"],
+        "pond": ["two", "three"]
+      },
+      "tekst": [
+        [
+          "@start Every {dag} evening, a group of teenagers in {stad} does something unusual.",
+          "@waar They meet {sport.waar}, and they play {sport}.",
+          "@gek It is {sport.gek}, and that is exactly why {a}, who is {leeftijd}, loves it."
+        ],
+        [
+          "@ontdek {a} discovered the sport {ontdek}.",
+          "@verliefd “I had tried football, tennis and judo, but I was never very good at any of them,” {a.he} says. “When I saw this, I knew immediately that I wanted to try it.”",
+          "@regels The rules sound simple: you have to {sport.moet}. In real life, it is much harder than it looks."
+        ],
+        [
+          "@club There was one problem: the nearest club was more than a hundred kilometres away. So {a} decided to start {a.his} own.",
+          "@poster {^a.he} put up posters all over school, and {docent}, a PE teacher, promised to help.",
+          "@eerste On the first evening, only {eerst} people came, and one of them was looking for the toilet.",
+          {"als":{"fout":"weg"},"t":["@weg After a month, two of them had already stopped because they were always cold and tired."]},
+          {"als":{"fout":"kapot"},"t":["@kapot To make things worse, half of their equipment broke in the second week, and they had no money for new things."]},
+          "@op “I almost gave up,” {a} admits. “I cried on the bus home.”"
+        ],
+        [
+          "@b It was {b}, the youngest member, who changed everything.",
+          "@idee {^b.he} had a simple idea: they {idee}.",
+          "@lach “People laughed at us, but in a nice way,” says {b}. “And when people laugh, they stop being afraid of looking stupid themselves.”",
+          "@groei Within {maanden} months, the club had {leden} members. The youngest is eleven, and the oldest is a grandfather of sixty-eight."
+        ],
+        [
+          "@wedstrijd Last month, the team took part in a national competition for the first time. They finished {plaats} out of {teams} teams.",
+          "@trots {a} is proud of the result, but {a.he} thinks that other things matter more. “Here you learn to {sport.leer},” {a.he} says. “You can use that everywhere, not only in sport.”",
+          "@prijs Would you like to try it yourself? The first two lessons are free, and after that you pay {pond} pounds a week. You don’t need any experience. “Just bring a towel and a sense of humour,” says {a}. “We have everything else.”"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "b",
+          "What is the writer’s main purpose in this article?",
+          "To show how a small club became a success",
+          ["To explain why traditional sports are boring", "To warn readers about a dangerous sport", "To complain about the price of sports clubs"]
+        ],
+        [
+          "h",
+          "trots",
+          "Which sentence best describes the article?",
+          "A difficult start does not have to be the end",
+          [
+            "Winning is the only thing that counts in sport",
+            "You need a lot of money to start a sports club",
+            "Teenagers should spend more time on their homework"
+          ]
+        ],
+        [
+          "k",
+          "gek",
+          "detail",
+          "Why does {a} like {sport}?",
+          "Because it is so different from other sports",
+          ["Because it is easier than other sports", "Because {a.his} parents played it too", "Because you can become famous with it"]
+        ],
+        ["k", "ontdek", "zoek", "How did {a} find out about the sport?", "{ontdek.k}",["{ontdek~1.k}", "{ontdek~2.k}", "{ontdek~3.k}"]],
+        [
+          "k",
+          "verliefd",
+          "detail",
+          "What does {a} say about football, tennis and judo?",
+          "{^a.he} was not very good at them",
+          ["{^a.he} still plays them at the weekend", "{^a.he} thought they were too expensive", "{^a.he} only liked watching them on TV"]
+        ],
+        [
+          "k",
+          "club",
+          "detail",
+          "Why did {a} start a new club?",
+          "The other club was too far away",
+          ["The other club was too expensive", "The other club was only for adults", "The other club had too many members"]
+        ],
+        [
+          "k",
+          "op",
+          "tussen",
+          "How did {a} feel after the first weeks?",
+          "Very disappointed",
+          ["Pleasantly surprised", "Proud and confident", "Angry with {docent}"]
+        ],
+        ["k", "idee", "detail", "What was {b}’s idea?", "{idee.k}",["{idee~1.k}", "{idee~2.k}", "{idee~3.k}"]],
+        [
+          "k",
+          "lach",
+          "tussen",
+          "What does {b} mean?",
+          "People join more easily when they are having fun",
+          ["People should not laugh at other people", "People were afraid of the members of the club", "People thought that the sport was too difficult"]
+        ],
+        [
+          "k",
+          "trots",
+          "detail",
+          "What is most important for {a}?",
+          "What you learn from the sport",
+          ["How many matches the team wins", "How many people come to watch", "How much money the club makes"]
+        ],
+        [
+          "k",
+          "prijs",
+          "detail",
+          "What do we learn about new members?",
+          "They can try the sport without paying first",
+          ["They have to buy their own equipment", "They need some experience with sport", "They have to be younger than eighteen"]
+        ],
+        ["w", "start", "zoek", "The club meets once a week.",true],
+        ["w", "waar", "detail", "The members train outside.",false],
+        ["w", "regels", "detail", "The sport is more difficult than people think.",true],
+        ["w", "regels", "detail", "It takes a lot of time to understand the rules.",false,"De regels zijn juist simpel: “The rules sound simple”."],
+        ["w", "poster", "zoek", "A teacher offered to help {a}.",true],
+        ["w", "eerste", "detail", "A lot of people came on the first evening.",false],
+        ["w", "eerste", "detail", "One person on the first evening did not come for the sport.",true],
+        ["w", "weg", "zoek", "Two people left the club after a month.",true],
+        ["w", "kapot", "detail", "The club could easily buy new equipment.",false],
+        ["w", "kapot", "zoek", "A lot of their equipment broke.",true],
+        ["w", "op", "detail", "{a} never thought about stopping.",false],
+        ["w", "groei", "detail", "All the members of the club are teenagers.",false],
+        ["w", "groei", "detail", "One of the members is over sixty.",true],
+        ["w", "wedstrijd", "detail", "The team won the national competition.",false],
+        ["w", "wedstrijd", "zoek", "It was the team’s first national competition.",true],
+        ["w", "b", "zoek", "{b} is younger than the other members.",true],
+        ["t", "gek", "How old is {a}?",["{leeftijd}"]],
+        ["t", "eerste", "How many people came on the first evening?",["{eerst}"]],
+        ["t", "groei", "How many members did the club have after {maanden} months?",["{leden}"]],
+        ["t", "wedstrijd", "How many teams were there in the competition?",["{teams}"]],
+        ["t", "prijs", "How many pounds a week do members pay?",["{pond}"]],
+        ["t", "poster", "What subject does {docent} teach?",["PE"]],
+        ["t", "start", "On which day does the club meet?",["{dag}"]]
+      ],
+      "s": [
+        [
+          "{a} fell in love [[with|“Verliefd worden op” is in het Engels “fall in love with”.]] {sport}, a sport [[that/which|Het gaat over een ding (a sport). Dan gebruik je “that” of “which”.]] is very different from football or tennis.",
+          "{^a.he} started a club [[because/as/since|Hierna komt de reden. “Omdat” is “because”.]] there wasn’t one near {stad}.",
+          "In the beginning, there [[were|“People” is meervoud en het is verleden tijd: “there were”.]] only {eerst} people."
+        ],
+        [
+          "Then {b} [[had/got|Het is verleden tijd: “{b} had an idea”.]] an idea, and more and more people wanted [[to|Na “want” komt “to”: “wanted to join”.]] join.",
+          "Now the club is much bigger [[than|Bij een vergelijking gebruik je “than”: “bigger than”.]] it was a year [[ago/before/earlier|“Een jaar geleden” is “a year ago”.]].",
+          "If you would like to try it, you [[can/could/may/will|Het mag: “you can have two free lessons”.]] have two free lessons."
+        ]
+      ],
+      "w": [
+        ["to discover", "ontdekken", "discovered"],
+        ["equipment", "spullen, uitrusting", "equipment"],
+        ["a member", "een lid", "member"],
+        ["to give up", "opgeven", "gave up"],
+        ["to admit", "toegeven", "admits"],
+        ["a competition", "een wedstrijd, een toernooi", "competition"],
+        ["to matter", "belangrijk zijn", "matter"],
+        ["experience", "ervaring", "experience"],
+        ["unusual", "ongewoon", "unusual"],
+        ["to promise", "beloven", "promised"],
+        ["to take part in", "meedoen aan", "took part in"],
+        ["a sense of humour", "gevoel voor humor", "sense of humour"],
+        ["the audience", "het publiek", "audience"],
+        ["to breathe", "ademen", "breathe"],
+        ["to steer", "sturen", "steer"],
+        ["to trust", "vertrouwen", "trust"],
+        ["balance", "evenwicht", "balance"],
+        ["PE", "gym (lichamelijke opvoeding)", "a pe teacher"],
+        ["within", "binnen", "within"]
+      ],
+      "voorspel": {
+        "tekst": "Only a few people came to the first training. What did the club do, do you think?",
+        "opties": ["They found a fun way to show the sport to others.", "They stopped after a few weeks.", "They paid people to join."],
+        "terug": "One of the members had a clever idea, and it worked."
+      },
+      "stelling": "Schools should teach unusual sports, not only football and athletics.",
+      "na": {
+        "vragen": [
+          "Would you like to try this sport? Why, or why not?",
+          "What makes people stop with a sport or a hobby?",
+          "What is the best way to get new members for a club?"
+        ],
+        "hulp": ["I would (not) like to try it because …", "Many people stop because …", "In my opinion, the best way is …", "For example, you could …"],
+        "taak": {
+          "kop": "Write a post for the school website",
+          "tekst": "You want to start a new club at your school. Write a post of about 100 words. Say what the club is about, when and where you meet, and why people should come.",
+          "voorbeeld": "Join our new Night Sky Club!\n\nHave you ever looked at the stars for more than five minutes? You should! We meet every second Thursday on the sports field behind the school, from eight to nine in the evening. We bring a telescope, hot chocolate and a lot of questions.\n\nYou don’t have to be good at science. I got a four for my last test, and I started this club! If it is cloudy, we stay inside and tell stories about space.\n\nWould you like to come? Send me a message before Wednesday, and don’t forget your warm socks.\n\nBilal (class 3C)"
+        }
+      }
+    },
+    {
+      "code": "R1",
+      "onderwerp": "reizen",
+      "genre": "Travel article",
+      "titel": ["{nachten.groot} Nights Without a Hotel", "Sleeping at the Neighbours’ House", "The Cheapest Holiday of My Life"],
+      "intro": "Travel writer {a} wanted to find out if you can have a good holiday close to home. The answer surprised {a.him}.",
+      "feiten": {
+        "a": "@mens",
+        "c": "@docent",
+        "d": "@docent",
+        "stad": "@stad",
+        "nachten": [{"n":"three", "groot":"Three"},{"n":"four", "groot":"Four"},{"n":"five", "groot":"Five"}],
+        "pond": ["forty", "fifty", "sixty"],
+        "km": ["twenty", "twenty-five", "thirty", "fifteen"],
+        "hoe": ["on foot", "by bike"],
+        "eerst": [
+          {"n":"in a tent in a farmer’s field", "k":"In a tent", "ding":"At six in the morning, twelve cows were looking at me."},
+          {"n":"on a boat that belongs to an old teacher", "k":"On a boat", "ding":"All night, the water sang under my bed."},
+          {"n":"in a tiny wooden house without electricity", "k":"In a very small house", "ding":"I read a book by the light of a candle, and I finished it."},
+          {"n":"in the attic of a village school", "k":"In a school building", "ding":"I woke up when thirty children started to sing downstairs."}
+        ],
+        "werk": [
+          {"n":"helped to pick apples", "k":"picking fruit"},
+          {"n":"painted a garden fence", "k":"painting something"},
+          {"n":"washed the dishes for twenty people", "k":"doing the dishes"},
+          {"n":"walked four very big dogs", "k":"looking after animals"}
+        ],
+        "verhaal": [
+          {"n":"had worked on a ship for thirty years and had seen every ocean", "k":"worked at sea"},
+          {"n":"had been a dancer in Paris a long time ago", "k":"was a dancer"},
+          {"n":"had written eleven detective stories, and nobody in the village knew", "k":"wrote books"},
+          {"n":"had once driven a bus from London to Istanbul", "k":"drove a bus"}
+        ],
+        "fout": ["regen", "kwijt", "telefoon"],
+        "over": ["eleven", "twelve", "nine", "fourteen"],
+        "jaar": ["ten", "twelve", "fifteen"]
+      },
+      "tekst": [
+        [
+          "@vliegen Last year, I flew to three different countries, and I can hardly remember what I did there. I took photos, I stood in lines, and I came home more tired than when I left.",
+          "@plan So this spring, I made a new plan: a holiday of {nachten} nights, {hoe}, with only {pond} pounds in my pocket.",
+          "@regel There was one more rule. I was not allowed to go further than {km} kilometres from my own front door in {stad}."
+        ],
+        [
+          "@vrienden My friends thought that I was crazy. “You already know everything there,” they said.",
+          "@waar1 But did I? I have lived in {stad} for {jaar} years, and on the first day I discovered a village that I had never heard of.",
+          "@nacht1 I spent my first night {eerst}. {eerst.ding}",
+          "@betaal I didn’t pay with money. In return, I {werk} for a couple of hours."
+        ],
+        [
+          "@moeilijk Not everything was perfect, of course.",
+          {
+            "als": {"fout":"regen"},
+            "t": [
+              "@regen On the second day, it rained for nine hours, and even my socks in their plastic bag got wet.",
+              "@cafe I ran into a small café, where the owner, {c}, dried my clothes above the oven."
+            ]
+          },
+          {
+            "als": {"fout":"kwijt"},
+            "t": [
+              "@kwijt On the second day, I got completely lost in a forest, although I was only an hour from my own kitchen.",
+              "@cafe After walking in circles, I met {c}, who was looking for mushrooms and showed me the way."
+            ]
+          },
+          {
+            "als": {"fout":"telefoon"},
+            "t": [
+              "@telefoon On the second day, my phone fell into a river, so I had no map and no music.",
+              "@cafe {c}, who works in the village shop, drew a map for me on the back of a paper bag."
+            ]
+          },
+          "@beter It was the best thing that could happen to me. When you need help, you start talking to people."
+        ],
+        [
+          "@d That is how I met {d}. We drank tea in the garden, and it turned out that my host {verhaal}.",
+          "@dichtbij “People travel around the world to hear good stories,” I was told, “but they never ask the person next door.”",
+          "@denk I have thought about that sentence almost every day since then."
+        ],
+        [
+          "@geld When I got home, I still had {over} pounds left.",
+          "@foto I had only taken six photos, but I can tell you a story about each of them.",
+          "@advies I am not saying that you should never get on a plane again. There are places that I would still love to see.",
+          "@slot But if you think that you need an airport to have an adventure, you are wrong. Sometimes you just need good shoes and enough time."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "slot",
+          "What is the writer’s main message?",
+          "You can have an adventure close to home",
+          ["Flying is bad, and nobody should do it", "Travelling without money is dangerous", "Villages are better places to live than cities"]
+        ],
+        [
+          "h",
+          "dichtbij",
+          "What would be a good subtitle for this article?",
+          "How I discovered the area around my own home",
+          ["How I lost all my money on holiday", "Why I will never talk to strangers again", "The ten best hotels near {stad}"]
+        ],
+        [
+          "k",
+          "vliegen",
+          "detail",
+          "What does the writer say about last year’s holidays?",
+          "They were not very memorable",
+          ["They were the best holidays ever", "They were cancelled at the last moment", "They were cheaper than this one"]
+        ],
+        [
+          "k",
+          "vrienden",
+          "tussen",
+          "Why did the writer’s friends think the plan was crazy?",
+          "They thought there was nothing new to see",
+          ["They thought it was too dangerous", "They wanted to come too, but could not", "They thought it was much too expensive"]
+        ],
+        ["k", "nacht1", "zoek", "Where did the writer sleep on the first night?", "{eerst.k}",["{eerst~1.k}", "{eerst~2.k}", "{eerst~3.k}"]],
+        ["k", "betaal", "detail", "How did the writer pay for the first night?", "By {werk.k}",["By {werk~1.k}", "By {werk~2.k}", "By {werk~3.k}"]],
+        [
+          "k",
+          "regen",
+          "detail",
+          "What went wrong on the second day?",
+          "The weather was terrible",
+          ["The writer had an accident", "There was no place to sleep", "Somebody stole the writer’s bag"]
+        ],
+        [
+          "k",
+          "kwijt",
+          "detail",
+          "What went wrong on the second day?",
+          "The writer did not know the way",
+          ["The writer had an accident", "There was no place to sleep", "Somebody stole the writer’s bag"]
+        ],
+        [
+          "k",
+          "telefoon",
+          "detail",
+          "What went wrong on the second day?",
+          "The writer lost something useful",
+          ["The writer had an accident", "There was no place to sleep", "The weather was terrible"]
+        ],
+        [
+          "k",
+          "beter",
+          "detail",
+          "Why was the writer happy about the problem on the second day?",
+          "It led to conversations with people",
+          ["It made the holiday shorter", "It made a good photo for the article", "It was a reason to go home early"]
+        ],
+        [
+          "k",
+          "d",
+          "detail",
+          "What do we learn about {d}?",
+          "{^d.he} once {verhaal.k}",
+          ["{^d.he} once {verhaal~1.k}", "{^d.he} once {verhaal~2.k}", "{^d.he} once {verhaal~3.k}"]
+        ],
+        [
+          "k",
+          "dichtbij",
+          "tussen",
+          "What does {d} mean?",
+          "People near you have interesting stories too",
+          ["People should travel around the world more often", "People do not like to talk about themselves", "People who travel a lot tell the best stories"]
+        ],
+        [
+          "k",
+          "foto",
+          "tussen",
+          "What is the difference with the holidays of last year?",
+          "The writer remembers this one very well",
+          ["The writer took many more photos this time", "The writer came home more tired this time", "The writer spent more money this time"]
+        ],
+        ["w", "plan", "zoek", "The writer travelled {hoe}.",true],
+        ["w", "regel", "detail", "The writer was allowed to travel as far as possible.",false],
+        ["w", "waar1", "detail", "The writer already knew all the villages in the area.",false],
+        ["w", "waar1", "zoek", "The writer has lived in {stad} for {jaar} years.",true],
+        ["w", "betaal", "detail", "The first night was completely free, without any work.",false],
+        ["w", "cafe", "detail", "{c} helped the writer.",true],
+        ["w", "moeilijk", "detail", "There were some problems during the trip.",true],
+        ["w", "denk", "detail", "The writer soon forgot what {d} had said.",false],
+        ["w", "geld", "detail", "The writer spent all the money.",false],
+        ["w", "geld", "zoek", "There was still some money left at the end.",true],
+        ["w", "foto", "zoek", "The writer took only a few photos.",true],
+        ["w", "advies", "detail", "The writer never wants to fly again.",false],
+        ["w", "advies", "detail", "The writer still wants to visit other places.",true],
+        ["w", "vliegen", "zoek", "The writer visited three countries last year.",true],
+        ["t", "plan", "How many nights did the holiday last?",["{nachten}"]],
+        ["t", "plan", "How many pounds did the writer take?",["{pond}"]],
+        ["t", "regel", "What was the greatest distance from home, in kilometres?",["{km}"]],
+        ["t", "geld", "How many pounds were left at the end?",["{over}"]],
+        ["t", "foto", "How many photos did the writer take?",["six"]],
+        ["t", "waar1", "How many years has the writer lived in {stad}?",["{jaar}"]]
+      ],
+      "s": [
+        [
+          "The writer went [[on|“Op vakantie gaan” is “go on holiday”.]] holiday close to home, with very [[little|“Money” kun je niet tellen. Daarom is het “little money” en niet “few”.]] money.",
+          "{^a.he} was not allowed [[to|“Mocht niet verder gaan” is “was not allowed to go”.]] go further than {km} kilometres.",
+          "{^a.he} slept in a strange place and worked for a couple [[of|“A couple of hours” betekent: een paar uur.]] hours instead of paying."
+        ],
+        [
+          "On the second day, something [[went/was|“Er ging iets mis” is “something went wrong”.]] wrong, but {c}, [[who|Het gaat over een persoon: gebruik “who”.]] was very kind, helped {a.him}.",
+          "The writer learned [[that|“Leerde dat …”: “learned that”.]] you don’t need an airport to have an adventure.",
+          "Good stories can [[be|Na “can” komt het hele werkwoord: “can be found”.]] found next door."
+        ]
+      ],
+      "w": [
+        ["hardly", "nauwelijks", "hardly"],
+        ["to be allowed to", "mogen", "allowed to"],
+        ["to discover", "ontdekken", "discovered"],
+        ["in return", "in ruil daarvoor", "in return"],
+        ["a host", "een gastheer of gastvrouw", "my host"],
+        ["an adventure", "een avontuur", "adventure"],
+        ["further", "verder", "further"],
+        ["a couple of", "een paar", "a couple of"],
+        ["the owner", "de eigenaar", "owner"],
+        ["lost", "verdwaald", "lost"],
+        ["it turned out", "het bleek", "it turned out"],
+        ["a field", "een veld, een weiland", "field"],
+        ["tiny", "heel klein", "tiny"],
+        ["the attic", "de zolder", "attic"],
+        ["a fence", "een hek", "fence"],
+        ["although", "hoewel", "although"],
+        ["since then", "sindsdien", "since then"],
+        ["to belong to", "zijn van iemand", "belongs to"],
+        ["wooden", "van hout", "wooden"]
+      ],
+      "voorspel": {
+        "tekst": "The writer has a holiday close to home with almost no money. What is the result, do you think?",
+        "opties": ["It is boring, and the writer goes home early.", "It becomes a trip with special meetings.", "The writer has to borrow money."],
+        "terug": "The writer meets interesting people and even brings some money home."
+      },
+      "stelling": "You don’t have to travel far to have a good holiday.",
+      "na": {
+        "vragen": [
+          "Which place near your home would you show to a visitor?",
+          "Would you enjoy a holiday like this? Why, or why not?",
+          "What do you remember best from your last holiday?"
+        ],
+        "hulp": ["I would take a visitor to … because …", "The best thing about this kind of holiday is …", "I would miss …", "What I remember best is …"],
+        "taak": {
+          "kop": "Write a travel tip",
+          "tekst": "An English friend is going to visit you for one day. Write a message of about 100 words. Describe a place near your home that tourists do not know. Explain how you will get there and what you are going to do.",
+          "voorbeeld": "Hi Oliver,\n\nI have a great plan for Saturday. We are not going to the city centre, because everybody goes there. I want to show you the old brick factory behind our village. It has been empty for years, but there is a path through the garden and a tower that you can climb.\n\nWe can cycle there in twenty minutes. My sister will lend you her bike. If the weather is good, we can swim in the lake next to it, so bring a towel. After that, I will take you to my grandmother. She makes the best soup in the country!\n\nSee you soon,\nTess"
+        }
+      }
+    },
+    {
+      "code": "E1",
+      "onderwerp": "eten",
+      "genre": "Blog",
+      "titel": ["A Week Without Throwing Food Away", "What Is Behind the Milk?", "My Rubbish Bin Is Hungry"],
+      "intro": "{a} tried to throw away no food at all for one week. It sounds easy, but was it?",
+      "feiten": {
+        "a": "@mens",
+        "c": "@docent",
+        "b": "@mens",
+        "dag": "@schooldag",
+        "begin": [
+          {"n":"when our teacher asked us to weigh our food rubbish", "k":"A teacher gave them an unusual task"},
+          {"n":"when I found three black bananas in my school bag", "k":"There was old fruit in a bag"},
+          {"n":"when I helped my dad to clean the fridge", "k":"The fridge had to be cleaned"},
+          {"n":"when I saw a documentary about supermarkets", "k":"There was a programme about shops"}
+        ],
+        "kilo": ["two", "three", "four"],
+        "wie": [
+          {"n":"my dad", "k":"{a}’s dad", "he":"he"},
+          {"n":"my mum", "k":"{a}’s mum", "he":"she"},
+          {"n":"my grandmother", "k":"{a}’s grandmother", "he":"she"},
+          {"n":"my older brother", "k":"{a}’s older brother", "he":"he"}
+        ],
+        "soep": [
+          {"n":"soup from old carrots, half an onion and the last potatoes", "k":"soup"},
+          {"n":"pancakes with two brown bananas in them", "k":"pancakes"},
+          {"n":"a pizza with everything that was left in the fridge", "k":"a pizza"},
+          {"n":"fried rice with yesterday’s vegetables", "k":"a rice dish"}
+        ],
+        "mis": [
+          {"id":"kaas", "n":"I made a sauce from very old cheese. The smell was so strong that our cat left the house.", "k":"The food smelled terrible"},
+          {
+            "id": "zout",
+            "n": "I made bread pudding, but I used salt instead of sugar. Even the dog refused to eat it.",
+            "k": "There was salt in it instead of sugar"
+          },
+          {
+            "id": "brand",
+            "n": "I tried to dry some apples in the oven, but I forgot them. We had to open every window in the house.",
+            "k": "The food stayed in the oven too long"
+          }
+        ],
+        "winkel": [
+          {"n":"bread from yesterday", "k":"old bread"},
+          {"n":"vegetables with a strange shape", "k":"strange vegetables"},
+          {"n":"fruit that has a brown spot", "k":"fruit that does not look perfect"}
+        ],
+        "prijs": [{"n":"half the price", "k":"half the normal price"}],
+        "gram": ["two hundred", "three hundred", "a hundred and fifty"],
+        "geld": ["fifteen", "eighteen", "twenty"]
+      },
+      "tekst": [
+        [
+          "@begin It started {begin}.",
+          "@kilo I decided to put everything that my family threw away in one box. After seven days, there were {kilo} kilos of food in it! Half a loaf of bread, a whole cucumber, rice, yoghurt … and most of it had still been good.",
+          "@plan “That is just silly,” I thought. So I made a plan. For one week, nothing that we could still eat was allowed to go into the bin."
+        ],
+        [
+          "@eerst Day one was easy. I checked the fridge and made a list of all the things that we had to eat first.",
+          "@achter Behind the milk, I found a jar of jam that was older than my little cousin. That was the only thing I had to throw away.",
+          "@kook On day two, I cooked for the whole family. I made {soep}.",
+          "@verrast “It is better than what I usually make,” said {wie}, and {wie.he} never says things like that."
+        ],
+        [
+          "@mis Of course, there was also a disaster. On day four, {mis}",
+          "@les I learned something from it, though: saving food doesn’t mean that you have to eat everything. You also have to know what you are doing.",
+          "@datum For example, there are two kinds of dates on food. “Use by” is about safety, so you should follow it. “Best before” only tells you when something tastes best. After that date, you can look, smell and taste before you decide."
+        ],
+        [
+          "@winkel On {dag}, I talked to {c}, who has a small shop in our street. I asked what happens to {winkel}.",
+          "@cz “People don’t want to buy it,” {c.he} said, “although there is nothing wrong with it. Everybody takes the things that look best.”",
+          "@bak Together we put a box next to the door with a sign: “Not beautiful, but delicious. Half price!” By the end of the day, the box was empty."
+        ],
+        [
+          "@eind At the end of the week, I weighed our rubbish again. This time, it was only {gram} grams, and we had spent {geld} pounds less than normal.",
+          "@verder Are we going to continue? Yes, but not in the same way. I’m not going to cook every day, because I have homework too.",
+          "@vrijdag From now on, Friday is “fridge day”: we eat what is left, and nobody is allowed to complain.",
+          "@b My friend {b} has already started the same thing at home. If you want to try it, start small. Just look behind the milk!"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "eind",
+          "What does {a} want to show in this blog?",
+          "Small changes at home can make a difference",
+          ["Only supermarkets can solve the problem", "Cooking for a family is far too much work", "It is healthier to eat only fresh food"]
+        ],
+        [
+          "h",
+          "b",
+          "Why did {a} write this blog?",
+          "To give other people an idea",
+          ["To sell food from a small shop", "To complain about {a.his} family", "To explain how to cook a perfect meal"]
+        ],
+        ["k", "begin", "zoek", "How did it all start?", "{begin.k}",["{begin~1.k}", "{begin~2.k}", "{begin~3.k}"]],
+        [
+          "k",
+          "kilo",
+          "tussen",
+          "How did {a} feel when {a.he} saw the box?",
+          "Surprised that it was so much",
+          ["Proud of {a.his} family", "Pleased that it was so little", "Afraid that the food was dangerous"]
+        ],
+        [
+          "k",
+          "eerst",
+          "detail",
+          "What did {a} do first?",
+          "{^a.he} looked at what was already there",
+          ["{^a.he} bought a lot of fresh food", "{^a.he} cooked for all the neighbours", "{^a.he} cleaned the whole kitchen"]
+        ],
+        ["k", "kook", "zoek", "What did {a} make on day two?", "{soep.k}",["{soep~1.k}", "{soep~2.k}", "{soep~3.k}"]],
+        [
+          "k",
+          "verrast",
+          "tussen",
+          "What do we learn about {wie.k}?",
+          "{^wie.k} does not often give compliments",
+          ["{^wie.k} did not like the food at all", "{^wie.k} never cooks for the family", "{^wie.k} was too busy to eat at home"]
+        ],
+        ["k", "mis", "detail", "What went wrong on day four?", "{mis.k}",["{mis~1.k}", "{mis~2.k}", "There was not enough food for everybody"]],
+        [
+          "k",
+          "datum",
+          "detail",
+          "When should you be careful?",
+          "When you see the words “use by”",
+          ["When you see the words “best before”", "When the food is cheaper than normal", "When there is no picture on the box"]
+        ],
+        [
+          "k",
+          "cz",
+          "detail",
+          "Why don’t people buy these things, according to {c}?",
+          "They look for things that look nicer",
+          ["They think that the price is too high", "They cannot find them in the shop", "They know that they are bad for you"]
+        ],
+        [
+          "k",
+          "verder",
+          "detail",
+          "What is going to change after this week?",
+          "{a} is going to cook less often than in this week",
+          ["{a} is going to stop with the project", "{a} is going to work in the shop", "{a} is going to do the shopping every day"]
+        ],
+        ["w", "kilo", "detail", "Most of the food in the box was already bad.",false],
+        ["w", "kilo", "zoek", "There was bread in the box.",true],
+        ["w", "plan", "detail", "The plan was for one month.",false],
+        ["w", "achter", "zoek", "There was some very old jam in the fridge.",true],
+        ["w", "achter", "detail", "{a} ate the old jam.",false],
+        ["w", "les", "detail", "{a} thinks that you must always eat everything.",false],
+        ["w", "datum", "detail", "After the “best before” date, food is sometimes still good.",true],
+        ["w", "datum", "detail", "“Use by” and “best before” mean the same thing.",false],
+        ["w", "winkel", "zoek", "{c} has a shop near {a}’s house.",true],
+        ["w", "bak", "detail", "Nobody wanted to buy the things from the box.",false],
+        ["w", "bak", "detail", "The things in the box were cheaper than normal.",true],
+        ["w", "eind", "detail", "The family saved money in this week.",true],
+        ["w", "eind", "detail", "There was more rubbish than in the week before.",false],
+        ["w", "vrijdag", "zoek", "On Fridays, the family is going to eat what is left.",true],
+        ["w", "b", "detail", "{b} thinks it is a bad idea.",false],
+        ["w", "b", "zoek", "{b} is doing the same thing at home.",true],
+        ["t", "kilo", "How many kilos of food were there in the box?",["{kilo}"]],
+        ["t", "achter", "What was in the old jar?",["jam"]],
+        ["t", "winkel", "On which day did {a} go to the shop?",["{dag}"]],
+        ["t", "eind", "How many pounds less did the family spend?",["{geld}"]],
+        ["t", "vrijdag", "Which day is “fridge day”?",["Friday"]],
+        ["t", "bak", "What was next to the door of the shop?",["box"]],
+        ["t", "eerst", "What did {a} make on day one?",["list"]]
+      ],
+      "s": [
+        [
+          "For one week, {a} tried [[not/never|Het doel was: geen eten weggooien. “Not to throw” betekent “niet weggooien”.]] to throw away any food. Before that, {a.his} family had wasted {kilo} kilos [[of|“Kilo’s eten” is in het Engels “kilos of food”.]] food in seven days.",
+          "{^a.he} cooked with old food, and most of it [[was/tasted/smelled/looked|“Most of it” is enkelvoud, en het is verleden tijd: “was”.]] delicious."
+        ],
+        [
+          "{c} told {a.him} that people don’t buy food [[if/when/because|“Als het er niet mooi uitziet”: “if” of “when” is goed.]] it doesn’t look perfect.",
+          "At the end of the week, there was much [[less|Rubbish kun je niet tellen. “Minder” is dan “less”.]] rubbish than before.",
+          "The family is going [[to|“Going to” gebruik je voor een plan.]] have a “fridge day” [[every/each/on|“Elke vrijdag” is “every Friday”.]] Friday.",
+          "{b} is trying [[it/this/that|“It” slaat op het idee: {b} probeert het ook.]] too."
+        ]
+      ],
+      "w": [
+        ["rubbish", "afval", "rubbish"],
+        ["to throw away", "weggooien", "throw away"],
+        ["the bin", "de afvalbak", " bin"],
+        ["a jar", "een pot (van glas)", "a jar"],
+        ["a disaster", "een ramp", "disaster"],
+        ["delicious", "heerlijk", "delicious"],
+        ["to weigh", "wegen", "weigh"],
+        ["silly", "dom, raar", "silly"],
+        ["a loaf of bread", "een heel brood", "loaf"],
+        ["to refuse", "weigeren", "refused"],
+        ["safety", "veiligheid", "safety"],
+        ["to taste", "proeven, smaken", "taste"],
+        ["although", "hoewel", "although"],
+        ["to complain", "klagen", "complain"],
+        ["to continue", "doorgaan", "continue"],
+        ["instead of", "in plaats van", "instead of"],
+        ["a sauce", "een saus", "sauce"],
+        ["a shape", "een vorm", "shape"],
+        ["a spot", "een vlek", "spot"],
+        ["a sign", "een bord", "sign"]
+      ],
+      "voorspel": {
+        "tekst": "{a} doesn’t want to throw away any food for a week. Which problem will {a.he} have, do you think?",
+        "opties": ["Something goes wrong in the kitchen.", "The family refuses to help.", "There is nothing to eat on the last day."],
+        "terug": "There is a small disaster on day four. The family does help."
+      },
+      "stelling": "Food that does not look perfect should always be cheaper.",
+      "na": {
+        "vragen": [
+          "Which food do you or your family throw away most often?",
+          "Would you buy vegetables with a strange shape? Why, or why not?",
+          "What could your school do to waste less food?"
+        ],
+        "hulp": ["We often throw away …", "I would (not) buy them because …", "Our school could …", "It would help if …"],
+        "taak": {
+          "kop": "Write an article for the school paper",
+          "tekst": "How can pupils waste less food at school? Write an article of about 100 words. Describe the problem, give two tips and end with a question for the reader.",
+          "voorbeeld": "Look into the bin next to our canteen, and you will see apples, sandwiches and half-full bottles. That is a shame, because someone paid for all that food.\n\nMy first tip is simple: tell your parents what you really want for lunch. My mother gave me cheese sandwiches for two years, and I never told her that I don’t like cheese!\n\nMy second tip is a sharing table. If you don’t want your banana, put it on the table. Another pupil can take it for free.\n\nWe could start next Monday. What did you throw away this week?"
+        }
+      }
+    },
+    {
+      "code": "D1",
+      "onderwerp": "dieren",
+      "genre": "Interview",
+      "titel": ["“They Don’t Care About My Marks”", "The Quiet Friends of {a}", "Saturday Mornings at the Shelter"],
+      "intro": "Every Saturday, {a} gets up early to work at an animal shelter. We asked {a.him} why.",
+      "feiten": {
+        "a": "@mens",
+        "baas": "@docent",
+        "stad": "@stad",
+        "leeftijd": [{"n":"fourteen", "g":"14"},{"n":"fifteen", "g":"15"},{"n":"sixteen", "g":"16"}],
+        "maanden": ["six", "eight", "nine", "ten"],
+        "tijd": ["seven", "half past seven", "half past six"],
+        "honden": ["eighteen", "twenty-one", "twenty-four"],
+        "katten": ["thirty", "thirty-five", "forty"],
+        "reden": [
+          {"n":"My parents said no to a dog because our flat is too small.", "k":"There was no room for a dog at home"},
+          {"n":"We had a dog for twelve years. When she died, our house was much too quiet.", "k":"There was no longer a dog at home"},
+          {"n":"I had to do twenty hours of voluntary work for school, and I simply never stopped.", "k":"It started as a task for school"}
+        ],
+        "dier": [
+          {
+            "n": "a black dog called Shadow",
+            "nm": "Shadow",
+            "wat": "He was scared of everything: bicycles, umbrellas, even his own tail.",
+            "hoe": "I sat on the floor with my back to him and read a book aloud. That was all I did.",
+            "k": "by reading to him"
+          },
+          {
+            "n": "an old dog called Duke",
+            "nm": "Duke",
+            "wat": "He lay in the corner all day and didn’t look at anyone.",
+            "hoe": "I brought my guitar and played very softly. On the third Saturday, he came and lay on my feet.",
+            "k": "by playing music"
+          },
+          {
+            "n": "a small dog called Button",
+            "nm": "Button",
+            "wat": "He barked at everybody who came near his cage.",
+            "hoe": "I just walked past every ten minutes and dropped a piece of chicken, without looking at him.",
+            "k": "by giving him food and time"
+          }
+        ],
+        "weken": ["five", "six", "seven"],
+        "gezin": [
+          {"n":"an old man who lives alone", "k":"An older man"},
+          {"n":"a family with two quiet daughters", "k":"A family with children"},
+          {"n":"a bus driver and his wife", "k":"A couple"},
+          {"n":"a teacher from my own school", "k":"A teacher"}
+        ],
+        "foto": ["every month", "every week"],
+        "fout": [
+          {"n":"buy an animal as a present", "k":"They give animals as presents"},
+          {"n":"choose an animal because it looks cute in a photo", "k":"They only look at the outside"},
+          {"n":"forget that a dog can live for fifteen years", "k":"They do not think about the future"}
+        ]
+      },
+      "tekst": [
+        [
+          "@wie {a} ({leeftijd.g}) has worked as a volunteer at the animal shelter in {stad} for {maanden} months. On Saturdays, {a.he} is there from {tijd} o’clock, while most of {a.his} friends are still asleep."
+        ],
+        [
+          "*Why did you start here?*\n",
+          "@reden {reden}",
+          "@eng On my first day I was quite nervous, to be honest. I had imagined that I would cuddle animals all morning. Instead, {baas}, who runs the shelter, gave me a bucket and a brush."
+        ],
+        [
+          "*So what do you actually do?*\n",
+          "@taak About eighty per cent of the work is cleaning! There are {honden} dogs and {katten} cats at the moment, and they all need a clean place to sleep.",
+          "@wandel After that I walk the dogs, wash the bowls and answer the phone.",
+          "@leuk It isn’t always fun, but when I leave, I can see that I have done something useful. I don’t often have that feeling after a maths lesson."
+        ],
+        [
+          "*Is there an animal that you will never forget?*\n",
+          "@dier Yes, {dier}. {dier.wat}",
+          "@advies {^baas} told me not to touch him and not to hurry.",
+          "@hoe So {dier.hoe}",
+          "@duur It took {weken} weeks, but then he put his head on my knee. I didn’t dare to move for half an hour!",
+          "@gezin He was adopted by {gezin}, and they still send me a photo {foto}. I cried when he left, but I was happy at the same time."
+        ],
+        [
+          "*What do people do wrong?*\n",
+          "@fout They often {fout}. Then, a few months later, they bring it back to us.",
+          "@vraag {^baas} always asks visitors the same question: “Who is going to walk with him when it is raining?” If nobody answers, they don’t get a dog."
+        ],
+        [
+          "*What has this work taught you?*\n",
+          "@geduld That you can’t force anybody to trust you. You have to wait until they are ready, and I think that is true for people too.",
+          "@cijfers And animals don’t care about your clothes, your phone or your marks.",
+          "@later I used to want to be an architect, but now I’m thinking of becoming a vet. {^baas} says that I should first learn to arrive on time …"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "geduld",
+          "What is the interview mainly about?",
+          "What {a} does and learns at the shelter",
+          ["How you can adopt a dog or a cat in {stad}", "Why there are too many animals in shelters", "How {a} became a professional dog trainer"]
+        ],
+        ["k", "reden", "detail", "Why did {a} start with this work?", "{reden.k}",["{reden~1.k}", "{reden~2.k}", "{^a.he} needed the money for a new phone"]],
+        [
+          "k",
+          "eng",
+          "detail",
+          "What surprised {a} on the first day?",
+          "{^a.he} had to clean",
+          ["{^a.he} was sent home", "The dogs were dangerous", "There were no animals"]
+        ],
+        [
+          "k",
+          "leuk",
+          "detail",
+          "What does {a} like about the work?",
+          "You can see the result",
+          ["It is always exciting", "It is better paid than other jobs", "It is the same as a maths lesson"]
+        ],
+        ["k", "hoe", "detail", "How did {a} help {dier.nm}?", "{^dier.k}",["{^dier~1.k}", "{^dier~2.k}", "By taking him home at night"]],
+        [
+          "k",
+          "duur",
+          "tussen",
+          "Why didn’t {a} move for half an hour?",
+          "{^a.he} didn’t want to spoil the moment",
+          ["{^a.he} was afraid of the dog", "{^a.he} had hurt {a.his} knee", "{^a.he} had fallen asleep on the floor"]
+        ],
+        [
+          "k",
+          "gezin",
+          "detail",
+          "How did {a} feel when {dier.nm} left?",
+          "Both sad and happy",
+          ["Only sad", "Angry with the new owner", "Pleased that the work was over"]
+        ],
+        [
+          "k",
+          "fout",
+          "detail",
+          "What do some people do wrong, according to {a}?",
+          "{fout.k}",
+          ["{fout~1.k}", "{fout~2.k}", "They pay too much money for an animal"]
+        ],
+        [
+          "k",
+          "vraag",
+          "tussen",
+          "Why does {baas} ask this question?",
+          "To find out if people have really thought about it",
+          ["To make a joke with the visitors", "To find people who want to walk the dogs", "To explain that dogs do not like rain"]
+        ],
+        [
+          "k",
+          "later",
+          "detail",
+          "What do we learn at the end of the interview?",
+          "{a} is sometimes late",
+          ["{a} wants to stop with the work", "{a} has just become a vet", "{a} is going to design a new shelter"]
+        ],
+        ["w", "wie", "detail", "{a} gets money for the work.",false,"{a} is vrijwilliger: “a volunteer”. Een vrijwilliger krijgt geen loon."],
+        ["w", "wie", "zoek", "{a} works there on Saturdays.",true],
+        ["w", "eng", "detail", "{a} was completely relaxed on the first day.",false],
+        ["w", "taak", "zoek", "Most of the work is cleaning.",true],
+        ["w", "taak", "detail", "There are more dogs than cats.",false],
+        ["w", "wandel", "zoek", "{a} also answers the phone.",true],
+        ["w", "advies", "detail", "{baas} told {a} to play with the dog immediately.",false],
+        ["w", "dier", "detail", "{dier.nm} was a happy dog from the beginning.",false],
+        ["w", "gezin", "zoek", "{a} still gets photos of {dier.nm}.",true],
+        ["w", "fout", "detail", "People sometimes bring animals back.",true],
+        ["w", "vraag", "detail", "Everybody who visits the shelter gets a dog.",false],
+        ["w", "geduld", "detail", "{a} thinks that trust needs time.",true],
+        ["w", "cijfers", "detail", "{a} likes it that animals do not judge people.",true],
+        ["w", "later", "detail", "{a} still wants to be an architect.",false],
+        ["t", "wie", "How many months has {a} worked at the shelter?",["{maanden}"]],
+        ["t", "taak", "How many dogs are there at the moment?",["{honden}"]],
+        ["t", "taak", "How many cats are there at the moment?",["{katten}"]],
+        ["t", "duur", "How many weeks did it take before {dier.nm} trusted {a}?",["{weken}"]],
+        ["t", "later", "Which job would {a} like to have now?",["vet"]],
+        ["t", "eng", "What did {a} get on the first day, together with a brush?",["bucket"]],
+        ["t", "dier", "What is the name of the dog that {a} will never forget?",["{dier.nm}"]]
+      ],
+      "s": [
+        [
+          "{a} has worked at an animal shelter [[for|Het duurt al {maanden} maanden. Bij een periode gebruik je “for”.]] {maanden} months. Most [[of|“Het meeste van het werk” is “most of the work”.]] the work is cleaning, but {a.he} does [[it/this/that|“It” slaat op het werk.]] with pleasure.",
+          "One dog, {dier.nm}, [[was/seemed|Verleden tijd, één hond: “was”.]] difficult at first. {a} was patient, and [[after/within/in|Eerst gingen er {weken} weken voorbij. “Na” is “after”.]] {weken} weeks the dog trusted {a.him}."
+        ],
+        [
+          "{^baas}, [[who|Het gaat over een persoon: gebruik “who”.]] runs the shelter, asks visitors difficult questions. Some people don’t think [[about/of|“Denken over” is hier “think about”.]] the work [[that/which|Het gaat over een ding (the work). Dan gebruik je “that” of “which”.]] an animal needs.",
+          "{a} would like [[to|Na “would like” komt “to”.]] be a vet in the future."
+        ]
+      ],
+      "w": [
+        ["an animal shelter", "een dierenasiel", "shelter"],
+        ["a volunteer", "een vrijwilliger", "volunteer"],
+        ["a bucket", "een emmer", "bucket"],
+        ["to trust", "vertrouwen", "trust"],
+        ["to force", "dwingen", "force"],
+        ["a vet", "een dierenarts", "a vet"],
+        ["to adopt", "adopteren, in huis nemen", "adopted"],
+        ["to imagine", "je voorstellen", "imagined"],
+        ["to cuddle", "knuffelen", "cuddle"],
+        ["useful", "nuttig", "useful"],
+        ["to dare", "durven", "dare"],
+        ["to bark", "blaffen", "barked"],
+        ["a cage", "een hok", "cage"],
+        ["softly", "zachtjes", "softly"],
+        ["aloud", "hardop", "aloud"],
+        ["to hurry", "haast maken", "hurry"],
+        ["cute", "schattig", "cute"],
+        ["to be honest", "eerlijk gezegd", "to be honest"],
+        ["the corner", "de hoek", "corner"],
+        ["on time", "op tijd", "on time"]
+      ],
+      "voorspel": {
+        "tekst": "What is the most important thing that {a} learns at the shelter, do you think?",
+        "opties": ["How to train dogs for competitions", "That trust takes time", "That cats are easier than dogs"],
+        "terug": "{a} learns that you have to wait until someone trusts you."
+      },
+      "stelling": "Everybody should do voluntary work for a while.",
+      "na": {
+        "vragen": [
+          "Would you like to do this work? Which part would you like least?",
+          "What questions would you ask people who want to adopt an animal?",
+          "When was the last time that you had to be very patient?"
+        ],
+        "hulp": ["The part I would like least is …", "I would ask them if …", "I had to be patient when …", "It is important to know …"],
+        "taak": {
+          "kop": "Write an email",
+          "tekst": "You want to work as a volunteer. Choose a place: an animal shelter, a home for older people or a sports club. Write an email of about 100 words. Say who you are, why you want to help and when you are free. Ask two questions.",
+          "voorbeeld": "Dear Mrs Bakker,\n\nMy name is Jayden and I am fifteen years old. I saw on your website that you are looking for volunteers. I would love to help at your home for older people, because I miss my own grandfather, who lives in Suriname.\n\nI am patient and I like games. I can play cards, draughts and chess, although I usually lose. I am free on Wednesday afternoons and on Sundays.\n\nI have two questions. How many hours do volunteers normally work? And may I bring my guitar?\n\nI look forward to your answer.\n\nKind regards,\nJayden Pinas"
+        }
+      }
+    },
+    {
+      "code": "C1",
+      "onderwerp": "school",
+      "genre": "School magazine",
+      "titel": ["The Big School Experiment", "What Happened When We Changed the Rules", "Four Weeks That Changed {school}"],
+      "intro": "For four weeks, {school} did something that most pupils only dream of. {a}, a pupil in Year 10, reports.",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "c": "@mens",
+        "docent": "@docent",
+        "hoofd": "@docent",
+        "school": ["Hill Road School", "Park Lane School", "Riverside School", "Oak Tree School"],
+        "proef": [
+          {
+            "id": "laat",
+            "n": "school started at ten o’clock instead of half past eight",
+            "kort": "a later start",
+            "idee": "teenagers need more sleep than adults, and their day has a different rhythm",
+            "kg": "School started later in the morning",
+            "goed": "The number of pupils who came late dropped from twenty-five a day to four",
+            "slecht": "the school day ended at half past four, so sports clubs had to wait",
+            "slk": "The school day finished later",
+            "wat": "sleep",
+            "tegen": "who wants to train twice a week"
+          },
+          {
+            "id": "huiswerk",
+            "n": "there was no homework at all",
+            "kort": "no homework",
+            "idee": "pupils who are always busy after school have no time to rest or to read",
+            "kg": "Pupils did not get any homework",
+            "goed": "The library lent three times as many books as in a normal month",
+            "slecht": "some pupils forgot their French words within a few days",
+            "slk": "Some pupils remembered less",
+            "wat": "time",
+            "tegen": "who has an important exam in May"
+          },
+          {
+            "id": "telefoon",
+            "n": "all phones stayed in a box from the first lesson until the last",
+            "kort": "no phones",
+            "idee": "a phone on the table takes your attention, even when it is off",
+            "kg": "Pupils could not use their phones",
+            "goed": "The noise in the canteen doubled, because everybody was talking",
+            "slecht": "the queue for the only telephone in the office was sometimes twenty metres long",
+            "slk": "It was hard to call home",
+            "wat": "attention",
+            "tegen": "whose little brother is often ill"
+          },
+          {
+            "id": "buiten",
+            "n": "one lesson a day had to take place outside",
+            "kort": "lessons outside",
+            "idee": "people think better when they move and get fresh air",
+            "kg": "Pupils had some of their lessons outdoors",
+            "goed": "Pupils asked more questions, and three teachers said that their own headaches had disappeared",
+            "slecht": "on two days, the wind blew all the worksheets into the river",
+            "slk": "The weather caused problems",
+            "wat": "fresh air",
+            "tegen": "who has hay fever"
+          }
+        ],
+        "procent": ["sixty-eight", "seventy-one", "seventy-four"],
+        "leerlingen": ["six hundred", "seven hundred", "eight hundred"],
+        "cijfer": ["a little higher", "exactly the same"],
+        "besluit": ["ja", "half"],
+        "maand": ["September", "January"],
+        "jaar": ["two", "three"]
+      },
+      "tekst": [
+        [
+          "@droom Imagine that a teacher walks into your classroom and says: “For the next four weeks, everything is going to be different.” That is exactly what happened at our school last month.",
+          "@wat As an experiment, {proef}. All {leerlingen} pupils took part, and so did the teachers."
+        ],
+        [
+          "@idee The idea came from {docent}, who teaches biology. “{^proef.idee},” {docent.he} explains. “I had been reading about it for {jaar} years, and I was tired of only talking about it.”",
+          "@hoofd {^hoofd}, the head teacher, needed some time to think. In the end, {hoofd.he} said yes, but on one condition: afterwards, there had to be numbers, not just opinions."
+        ],
+        [
+          "@eerste The first few days were strange. “I didn’t know what to do with myself,” says {b}, who is in my class. “By the second week, I couldn’t imagine going back.”",
+          "@goed The numbers tell the same story. {proef.goed}.",
+          "@cijfer And the test results? They were {cijfer} – so nobody could say that we had learned less."
+        ],
+        [
+          "@niet Not everyone was enthusiastic, however. There was a practical problem: {proef.slecht}.",
+          "@c “It is a nice idea, but not for everybody,” says {c}, {proef.tegen}. “The school should have asked us before it started.”",
+          "@ouders Some parents complained as well, although most of them changed their minds after a while."
+        ],
+        [
+          "@stem When the four weeks were over, all the pupils could vote. {procent} per cent wanted to continue.",
+          {
+            "als": {"besluit":"ja"},
+            "t": ["@ja {^hoofd} has listened to them. From {maand}, the new rule will be permanent, but there will be a solution for pupils with special problems."]
+          },
+          {
+            "als": {"besluit":"half"},
+            "t": [
+              "@half {^hoofd} has now chosen something in the middle. From {maand}, the new rule will be used on two days a week, and after a year the school will decide again."
+            ]
+          },
+          "@slot For me, the most important lesson was a different one. If you want to change something, don’t just complain about it. Test it, count it and show people what happens."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "slot",
+          "What does the writer think is the most important lesson?",
+          "You can change things if you can prove that it works",
+          ["Teachers always know best what is good for pupils", "Experiments at school are a waste of time", "Pupils should make all the rules at school"]
+        ],
+        ["k", "wat", "detail", "What was the experiment?", "{proef.kg}",["{proef~1.kg}", "{proef~2.kg}", "{proef~3.kg}"]],
+        [
+          "k",
+          "idee",
+          "detail",
+          "Why did {docent} want to do this experiment?",
+          "{^docent.he} had read a lot about it",
+          ["{^docent.he} had seen it at another school", "{^docent.he} wanted to have less work", "The pupils had asked {docent.him} to do it"]
+        ],
+        [
+          "k",
+          "hoofd",
+          "detail",
+          "What did {hoofd} want?",
+          "Facts that show what the result was",
+          ["A letter from every parent", "More money for the school", "A shorter experiment than four weeks"]
+        ],
+        [
+          "k",
+          "eerste",
+          "detail",
+          "What does {b} say?",
+          "{^b.he} got used to the change",
+          ["{^b.he} never liked the change", "{^b.he} wanted to stop after two weeks", "{^b.he} did not notice any difference"]
+        ],
+        [
+          "k",
+          "cijfer",
+          "tussen",
+          "Why does the writer talk about the test results?",
+          "To show that the experiment did no harm",
+          ["To show that the tests were too easy", "To show that pupils had worked harder", "To show that tests are not important"]
+        ],
+        ["k", "niet", "detail", "What was the practical problem?", "{proef.slk}",["{proef~1.slk}", "{proef~2.slk}", "{proef~3.slk}"]],
+        [
+          "k",
+          "c",
+          "detail",
+          "What does {c} think?",
+          "The school should listen to pupils first",
+          ["The school should do it for a whole year", "The school should never change its rules", "The school should do more experiments"]
+        ],
+        [
+          "k",
+          "ja",
+          "detail",
+          "What is going to happen now?",
+          "The change will stay",
+          ["The school will go back to the old rules", "There will be a second experiment", "The parents will decide next year"]
+        ],
+        [
+          "k",
+          "half",
+          "detail",
+          "What is going to happen now?",
+          "The change will stay for a part of the week",
+          ["The change will stay for every day of the week", "The school will go back to the old rules", "The parents will decide what happens"]
+        ],
+        ["w", "wat", "detail", "Only one class took part in the experiment.",false],
+        ["w", "wat", "zoek", "The teachers took part too.",true],
+        ["w", "idee", "zoek", "{docent} is a biology teacher.",true],
+        ["w", "hoofd", "detail", "{hoofd} said yes immediately.",false],
+        ["w", "eerste", "detail", "{b} found it easy from the first day.",false],
+        ["w", "goed", "detail", "The numbers showed that something had changed.",true],
+        ["w", "cijfer", "detail", "The test results were lower than before.",false],
+        ["w", "niet", "detail", "Everybody was happy with the experiment.",false],
+        ["w", "ouders", "zoek", "Some of the parents complained.",true],
+        ["w", "ouders", "detail", "Most parents stayed negative until the end.",false],
+        ["w", "stem", "detail", "More than half of the pupils wanted to continue.",true],
+        ["w", "stem", "detail", "Only the teachers could vote.",false],
+        ["w", "ja", "zoek", "The new rule starts in {maand}.",true],
+        ["w", "half", "zoek", "The new rule starts in {maand}.",true],
+        ["w", "slot", "detail", "The writer thinks that complaining is enough.",false],
+        ["t", "wat", "How many pupils took part?",["{leerlingen}"]],
+        ["t", "droom", "How many weeks did the experiment last?",["four"]],
+        ["t", "idee", "For how many years had {docent} been reading about the idea?",["{jaar}"]],
+        ["t", "stem", "What percentage of the pupils wanted to continue?",["{procent}"]],
+        ["t", "ja", "In which month will the new rule start?",["{maand}"]],
+        ["t", "half", "In which month will the new rule start?",["{maand}"]],
+        ["t", "idee", "What subject does {docent} teach?",["biology"]]
+      ],
+      "s": [
+        [
+          "{school} did an experiment [[for/of/lasting|“Vier weken lang” is “for four weeks”. “An experiment of four weeks” is ook goed.]] four weeks. {^docent}, a biology teacher, had read a lot [[about/on|“Lezen over” is “read about”.]] the subject.",
+          "At first it [[was/seemed/felt/looked|Verleden tijd, enkelvoud: “it was strange”.]] strange, but soon most pupils liked it.",
+          "The test results were not worse [[than|Bij een vergelijking gebruik je “than”.]] before."
+        ],
+        [
+          "Some people, [[such|“Zoals” is “such as”.]] as {c}, were not so happy.",
+          "In the end, {procent} per cent [[of|“… procent van de leerlingen” is “… per cent of the pupils”.]] the pupils wanted [[to|Na “want” komt “to”.]] continue.",
+          "The writer thinks that you [[should/must/can/could|Het is een advies: “you should”.]] test an idea instead of complaining."
+        ]
+      ],
+      "w": [
+        ["an experiment", "een experiment, een proef", "experiment"],
+        ["to take part", "meedoen", "took part"],
+        ["a condition", "een voorwaarde", "condition"],
+        ["however", "echter, maar", "however"],
+        ["to complain", "klagen", "complain"],
+        ["to vote", "stemmen", "vote"],
+        ["permanent", "blijvend", "permanent"],
+        ["a solution", "een oplossing", "solution"],
+        ["to imagine", "je voorstellen", "imagine"],
+        ["the head teacher", "de directeur", "head teacher"],
+        ["an opinion", "een mening", "opinions"],
+        ["enthusiastic", "enthousiast", "enthusiastic"],
+        ["practical", "praktisch", "practical"],
+        ["to change your mind", "van mening veranderen", "changed their minds"],
+        ["to continue", "doorgaan", "continue"],
+        ["attention", "aandacht", "attention"],
+        ["a queue", "een rij", "queue"],
+        ["hay fever", "hooikoorts", "hay fever"],
+        ["rhythm", "ritme", "rhythm"],
+        ["afterwards", "daarna", "afterwards"]
+      ],
+      "voorspel": {
+        "tekst": "The school changed one important rule for four weeks. What did the pupils think of it at the end, do you think?",
+        "opties": ["Most pupils wanted to continue.", "Most pupils wanted to stop.", "Nobody had an opinion."],
+        "terug": "Most pupils wanted to continue, but there were also problems."
+      },
+      "stelling": "Pupils should have more influence on the rules at school.",
+      "na": {
+        "vragen": [
+          "What do you think of this experiment? Would it work at your school?",
+          "{c} is not happy. Do you agree with {c.him}?",
+          "Which rule at your school would you like to test for four weeks?"
+        ],
+        "hulp": ["I think it would (not) work because …", "I (don’t) agree with … because …", "I would like to test …", "After four weeks, you could count …"],
+        "taak": {
+          "kop": "Write a plan",
+          "tekst": "Think of an experiment for your own school. Write a message to the head teacher of about 100 words. Explain what should change, why it is a good idea and how you will measure the result.",
+          "voorbeeld": "Dear Mr De Wit,\n\nI have an idea for an experiment. I think that our breaks are too short. We have fifteen minutes, and the queue in the canteen takes ten. After that, we have to eat while we are running to class.\n\nCould we try one long break of forty minutes for four weeks? Pupils would have time to eat, to go outside and to talk. We could count how many pupils come late after the break, and we could ask every class for its opinion.\n\nMy class would like to help with the counting. Shall we come and talk about it?\n\nKind regards,\nNoor, 3D"
+        }
+      }
+    },
+    {
+      "code": "M1",
+      "onderwerp": "muziek",
+      "genre": "Magazine article",
+      "titel": ["Famous for Two Seconds", "A Day on a Film Set", "The Back of My Head Is in a Film"],
+      "intro": "{a} spent a day on the set of a real film. It was not what {a.he} had expected.",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "reg": "@docent",
+        "stad": "@stad",
+        "leeftijd": ["fifteen", "sixteen", "fourteen"],
+        "tijd": ["five", "half past five", "six"],
+        "uren": ["eleven", "twelve", "thirteen"],
+        "keer": ["nineteen", "twenty-three", "twenty-seven", "thirty-one"],
+        "pond": ["sixty", "seventy", "eighty"],
+        "extra": ["forty", "fifty", "sixty"],
+        "vond": [
+          {"n":"My aunt saw a message on the website of our town", "k":"A family member told {a.him} about it"},
+          {"n":"Our drama teacher put a note on the classroom door", "k":"There was a note at school"},
+          {"n":"A woman stopped me in the street and gave me a card", "k":"Someone spoke to {a.him} in the street"},
+          {"n":"I heard about it on the local radio", "k":"{^a.he} was listening to the radio"}
+        ],
+        "film": [
+          {
+            "n": "a film about a train robbery in 1910",
+            "kleed": "a wool coat that weighed more than my little sister",
+            "doe": "walk across the platform and look at the clock",
+            "plek": "station",
+            "k": "a station"
+          },
+          {
+            "n": "a film about a hospital in the 1950s",
+            "kleed": "grey pyjamas and a bandage around my head",
+            "doe": "lie in bed and turn my head when the doctor came in",
+            "plek": "hospital",
+            "k": "a hospital"
+          },
+          {
+            "n": "a film about a village without water",
+            "kleed": "a dusty shirt and shoes with holes in them",
+            "doe": "carry a bucket across the square and stop for a second",
+            "plek": "village",
+            "k": "a village"
+          },
+          {
+            "n": "a film about a school for spies",
+            "kleed": "a black uniform that was two sizes too big",
+            "doe": "walk down the stairs and drop a book",
+            "plek": "school",
+            "k": "a school"
+          }
+        ],
+        "mis": [
+          {"id":"vliegtuig", "n":"an aeroplane flew over", "k":"There was noise from the air"},
+          {"id":"hond", "n":"a dog ran after the main actor", "k":"An animal disturbed the scene"},
+          {"id":"telefoon", "n":"somebody’s phone started to ring", "k":"Someone had forgotten to turn off a phone"},
+          {"id":"nies", "n":"the man behind me sneezed", "k":"Someone could not be quiet"}
+        ],
+        "eet": ["cold pasta", "a cheese sandwich", "tomato soup"],
+        "uit": [
+          {"id":"hoofd", "n":"You can see the back of my head for two seconds.", "k":"You can see {a} from behind"},
+          {"id":"arm", "n":"You can see my left arm for two seconds.", "k":"You can only see {a}’s arm"},
+          {"id":"schoen", "n":"You can see one of my shoes for two seconds.", "k":"You can only see {a}’s shoe"}
+        ]
+      },
+      "tekst": [
+        [
+          "@droom Have you ever watched a film and wondered who all those people in the background are? They are called extras, and last summer I was one of them.",
+          "@vond {vond}: they needed {extra} people for {film}. I was {leeftijd}, I had nothing to do, and I was sure that I was going to be discovered."
+        ],
+        [
+          "@vroeg My day began at {tijd} in the morning, in a car park near {stad}. A bus took us to a big hall.",
+          "@bouw From the outside, it looked like a factory. Inside, they had built a complete {film.plek}, but when I touched a wall, it moved. Everything was made of wood and paint!",
+          "@kleed A woman looked at me for three seconds and gave me {film.kleed}. “Perfect,” she said. I had never felt so ugly in my life."
+        ],
+        [
+          "@wacht Then we waited. And waited. Nobody tells you that, but making a film is mostly waiting.",
+          "@b I sat next to {b}, who had already been an extra in eight films. “Always bring a book and warm socks,” {b.he} advised me. “And never look into the camera. Never!”",
+          "@lunch At one o’clock we got {eet}, and we were still waiting."
+        ],
+        [
+          "@taak At last, it was our turn. My job was to {film.doe}. That was all.",
+          "@keer It sounds simple, but we did it {keer} times! First, the light wasn’t right. Then {mis}. After that, the main actor forgot his words.",
+          "@reg {^reg}, the director, never got angry. “Once more, please,” {reg.he} said each time, as if it was the first time.",
+          "@moe By the end of the day, I had worked for {uren} hours, and I couldn’t feel my feet."
+        ],
+        [
+          "@geld I earned {pond} pounds. That isn’t much for such a long day, but I would do it again tomorrow.",
+          "@film2 Last week, I finally saw the film in the cinema, together with my whole family. {uit}",
+          "@juich My grandmother shouted “That’s my {a}!” so loudly that everybody turned around.",
+          "@nu I haven’t been discovered yet. But I look at films in a completely different way now: I always watch the people in the background, and I wonder how long they had to wait."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "nu",
+          "What does {a} want to tell the reader?",
+          "What it is really like to work on a film",
+          ["How you can become a famous actor", "Why films are better in the cinema", "That extras should get much more money"]
+        ],
+        ["k", "vond", "detail", "How did {a} hear about the film?", "{vond.k}",["{vond~1.k}", "{vond~2.k}", "{vond~3.k}"]],
+        ["k", "bouw", "detail", "What did {a} discover about the {film.plek}?", "It was not real",["It was very old", "It was too small", "It was dangerous"]],
+        [
+          "k",
+          "kleed",
+          "tussen",
+          "What did {a} think about {a.his} clothes?",
+          "{^a.he} did not feel attractive in them",
+          ["{^a.he} wanted to take them home", "{^a.he} thought they were very modern", "{^a.he} thought they were too expensive"]
+        ],
+        [
+          "k",
+          "wacht",
+          "detail",
+          "What surprised {a} most?",
+          "How little happens for most of the day",
+          ["How friendly the actors are", "How many people work on a film", "How good the food is"]
+        ],
+        ["k", "b", "detail", "What was {b}’s advice?", "Take something to read",["Smile at the camera", "Arrive as early as possible", "Talk to the main actor"]],
+        [
+          "k",
+          "keer",
+          "detail",
+          "Why did they have to do the scene so often?",
+          "Something went wrong every time",
+          ["The director was in a bad mood", "{a} made a mistake every time", "The actors enjoyed it so much"]
+        ],
+        ["k", "reg", "tussen", "How would you describe the director?", "Patient",["Impatient", "Nervous", "Unfriendly"]],
+        [
+          "k",
+          "film2",
+          "detail",
+          "What can you see of {a} in the film?",
+          "Almost nothing",
+          ["{^a.his} whole family", "{^a.his} face, very clearly", "Nothing at all"]
+        ],
+        [
+          "k",
+          "nu",
+          "detail",
+          "What has changed for {a}?",
+          "The way {a.he} watches films",
+          ["The job that {a.he} wants to have", "The way {a.he} spends {a.his} money", "The kind of films {a.he} likes"]
+        ],
+        ["w", "droom", "detail", "Extras are the most important actors in a film.",false],
+        ["w", "vond", "detail", "{a} hoped to become famous.",true],
+        ["w", "vroeg", "detail", "{a} travelled to the film set by bus.",true],
+        ["w", "vroeg", "zoek", "The day started in the afternoon.",false],
+        ["w", "bouw", "detail", "The building looked like a {film.plek} from the outside.",false],
+        ["w", "b", "detail", "It was {b}’s first time as an extra.",false],
+        ["w", "b", "zoek", "{b} told {a} not to look into the camera.",true],
+        ["w", "lunch", "zoek", "They had something to eat at one o’clock.",true],
+        ["w", "taak", "detail", "{a} had a lot of text to learn.",false],
+        ["w", "keer", "zoek", "The main actor forgot what he had to say.",true],
+        ["w", "reg", "detail", "{reg} became angry when things went wrong.",false],
+        ["w", "moe", "detail", "{a}’s feet hurt or felt strange at the end of the day.",true],
+        ["w", "geld", "detail", "{a} never wants to do it again.",false],
+        ["w", "juich", "detail", "{a}’s grandmother was very proud.",true],
+        ["w", "film2", "detail", "{a} watched the film alone at home.",false],
+        ["t", "keer", "How many times did they do the scene?",["{keer}"]],
+        ["t", "moe", "How many hours did {a} work?",["{uren}"]],
+        ["t", "geld", "How many pounds did {a} earn?",["{pond}"]],
+        ["t", "vond", "How many extras did they need?",["{extra}"]],
+        ["t", "b", "In how many films had {b} been an extra before?",["eight"]],
+        ["t", "juich", "Who shouted in the cinema? {^a}’s …",["grandmother"]],
+        ["t", "droom", "What do you call the people in the background of a film?",["extras"]]
+      ],
+      "s": [
+        [
+          "{a} was an extra [[in/on/for|“In een film” is “in a film”.]] {film}. {^a.he} had [[to|“Moest” is “had to”.]] get up very early, and then {a.he} waited [[for|Een periode: “for hours” betekent urenlang.]] hours.",
+          "They did the scene {keer} times, [[because/as/since|Hierna komt de reden. “Omdat” is “because”.]] something went wrong every time."
+        ],
+        [
+          "The director, [[who|Het gaat over een persoon: gebruik “who”.]] was very patient, never got angry.",
+          "{a} earned {pond} pounds, [[which|“Which” slaat op alles wat ervoor staat: dat bedrag was niet veel.]] was not a lot.",
+          "In the film, you can only see {a.him} [[for|“Twee seconden lang” is “for two seconds”.]] two seconds.",
+          "Now {a.he} looks [[at|“Kijken naar” is “look at”.]] the people in the background [[of/in|“De achtergrond van elke film”: “the background of every film”.]] every film."
+        ]
+      ],
+      "w": [
+        ["the background", "de achtergrond", "background"],
+        ["an extra", "een figurant", "extras"],
+        ["to wonder", "je afvragen", "wondered"],
+        ["a scene", "een scène", "scene"],
+        ["the director", "de regisseur", "the director"],
+        ["to earn", "verdienen", "earned"],
+        ["to be discovered", "ontdekt worden", "be discovered"],
+        ["a factory", "een fabriek", "factory"],
+        ["ugly", "lelijk", "ugly"],
+        ["to advise", "advies geven", "advised"],
+        ["at last", "eindelijk", "at last"],
+        ["the main actor", "de hoofdrolspeler", "main actor"],
+        ["to sneeze", "niezen", "sneezed"],
+        ["a robbery", "een overval", "robbery"],
+        ["a bandage", "een verband", "bandage"],
+        ["dusty", "stoffig", "dusty"],
+        ["a spy", "een spion", "spies"],
+        ["a size", "een maat", "sizes"],
+        ["loudly", "hard, luid", "loudly"],
+        ["a car park", "een parkeerplaats", "car park"],
+        ["the cinema", "de bioscoop", "cinema"]
+      ],
+      "voorspel": {
+        "tekst": "{a} spends a whole day on a film set. What does {a.he} do most of the time, do you think?",
+        "opties": ["Talk to famous actors", "Wait", "Learn a long text"],
+        "terug": "Making a film is mostly waiting, {a} says."
+      },
+      "stelling": "Being famous is not as nice as it looks.",
+      "na": {
+        "vragen": [
+          "Would you like to be an extra in a film? What kind of film?",
+          "What else do people often find more interesting than it really is?",
+          "Which film would you advise {a} to watch, and why?"
+        ],
+        "hulp": ["I would like to be in a film about …", "People think that … is exciting, but …", "You should watch … because …", "It is a film that …"],
+        "taak": {
+          "kop": "Write a review",
+          "tekst": "Write a review of about 100 words of a film or a series. Describe what it is about, but do not give away the ending. Say what you liked, what you did not like and who should watch it.",
+          "voorbeeld": "Last weekend, I watched a film about two sisters who live in a lighthouse. One day, they find a boat with nobody in it, and they decide to keep it a secret. That is the start of a lot of trouble.\n\nWhat I liked best was the sea. It looked different in every scene, and sometimes it was even a bit frightening. The actors were good too. However, the music was so loud that I couldn’t always hear the words.\n\nIf you like quiet films with a secret, you should watch it. If you need a car chase every five minutes, choose something else!"
+        }
+      }
+    },
+    {
+      "code": "T1",
+      "onderwerp": "telefoon",
+      "genre": "Personal story",
+      "titel": ["The Message That Looked Real", "Almost Too Good to Be True", "How I Nearly Lost {pond.g} Pounds"],
+      "intro": "{a} got a message that seemed completely normal. One small detail saved {a.him}.",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "dag": "@dag",
+        "pond": [{"n":"eighty", "g":"80"},{"n":"ninety", "g":"90"},{"n":"a hundred and twenty", "g":"120"}],
+        "leeftijd": ["fourteen", "fifteen", "sixteen"],
+        "tijd": ["ten", "five", "fifteen"],
+        "jaar": ["eight", "ten", "twelve"],
+        "bericht": [
+          {
+            "n": "There was a problem with my parcel, and I had to pay two pounds before midnight to receive it",
+            "waarom": "I was waiting for a pair of shoes that I had ordered",
+            "k": "It was about a parcel",
+            "echt": "the shoes arrived the next morning, and nobody asked for money",
+            "soort": "parcel"
+          },
+          {
+            "n": "I had won two tickets for a concert, and I only had to pay two pounds for the postage",
+            "waarom": "I had taken part in an online competition the week before",
+            "k": "It was about a concert",
+            "echt": "the competition had never even been closed",
+            "soort": "tickets"
+          },
+          {
+            "n": "Somebody had tried to get into my account, and I had to type in my password to stop them",
+            "waarom": "my friends had been talking about hackers at lunch",
+            "k": "It was about a password",
+            "echt": "nobody had touched my account at all",
+            "soort": "account"
+          },
+          {
+            "n": "I could get a holiday job at a theme park, but first I had to send my bank details",
+            "waarom": "I had been looking for a job for weeks",
+            "k": "It was about a job",
+            "echt": "the theme park had never heard of me",
+            "soort": "job"
+          }
+        ],
+        "foutje": [
+          {"n":"the name of the company was spelled with one letter too many", "k":"There was a spelling mistake in a name"},
+          {"n":"the web address ended in a strange row of letters and numbers", "k":"The web address looked strange"},
+          {"n":"the message began with “Dear costumer” instead of “Dear customer”", "k":"One word was wrong at the beginning"}
+        ],
+        "wie": [
+          {"n":"my aunt, who works for a bank", "k":"{a}’s aunt", "he":"she", "him":"her"},
+          {"n":"my cousin, who studies computer science", "k":"{a}’s cousin", "he":"he", "him":"him"},
+          {"n":"our neighbour, who used to be a police officer", "k":"a neighbour of {a}", "he":"he", "him":"him"}
+        ],
+        "les": [
+          {"n":"my grandparents and their friends", "k":"older people"},
+          {"n":"my little brother’s class", "k":"young children"},
+          {"n":"the members of our music club", "k":"people from a club"}
+        ]
+      },
+      "tekst": [
+        [
+          "@start I have always thought that I was too clever to be tricked online. I’m {leeftijd}, I grew up with a phone, and I know what a fake message looks like. Or so I thought.",
+          "@bericht Last {dag} evening, I received a message. {bericht}.",
+          "@geloof I didn’t find it strange, because {bericht.waarom}. The message had a nice logo, a friendly text and a button. I pressed the button."
+        ],
+        [
+          "@haast The website looked very professional. At the top, a clock was counting down: I had only {tijd} minutes left!",
+          "@kaart It asked for my bank details. I took my card out of my bag and started to type. My heart was beating fast, as if I was running for a bus.",
+          "@detail Then I saw it: {foutje}.",
+          "@stop It was a tiny detail, but I stopped, and I put my phone upside down on the table."
+        ],
+        [
+          "@bel I called {wie}. “Don’t touch anything,” {wie.he} said. “Thousands of people get this message every week.”",
+          "@truc “It’s always the same trick,” {wie.he} explained. “They make you happy or scared, and then they put you under time pressure. When people are in a hurry, they stop thinking.”",
+          "@echt The next day I found out that {bericht.echt}."
+        ],
+        [
+          "@b I felt stupid, and I didn’t want to tell anybody. But when I told my friend {b}, {b.he} went red.",
+          "@bpond Two months earlier, {b} had lost {pond} pounds in exactly the same way, and {b.he} had never told anyone, not even {b.his} parents.",
+          "@schaam “That is just what these criminals want,” I said. “If nobody talks about it, they can go on for ever.”"
+        ],
+        [
+          "@les So we decided to do something. We made a short presentation, and we have already given it to {les}.",
+          "@regels Our advice has three rules. First, never press a button in a message: go to the website yourself. Second, wait for {jaar} minutes, because a real company can wait too. And third, ask someone, even if you feel silly.",
+          "@slot People often ask me if I’m angry about that message. Actually, I’m quite grateful. It cost me nothing, and it taught me more than all the warnings on the internet."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "slot",
+          "Why did {a} write this text?",
+          "To help other people to avoid the same mistake",
+          ["To sell a course about safe websites", "To say that phones are bad for children", "To complain about a bank"]
+        ],
+        [
+          "k",
+          "start",
+          "tussen",
+          "What did {a} think before this happened?",
+          "“This will never happen to me.”",
+          ["“The internet is far too dangerous.”", "“I don’t know much about phones.”", "“I should be more careful online.”"]
+        ],
+        ["k", "bericht", "detail", "What was the message about?", "{bericht.k}",["{bericht~1.k}", "{bericht~2.k}", "{bericht~3.k}"]],
+        ["k", "detail", "detail", "What made {a} stop?", "{foutje.k}",["{foutje~1.k}", "{foutje~2.k}", "The clock on the website had stopped"]],
+        [
+          "k",
+          "haast",
+          "tussen",
+          "Why was there a clock on the website?",
+          "To make people act too quickly",
+          ["To show how late it was", "To help people who are slow", "To make the website look nicer"]
+        ],
+        [
+          "k",
+          "truc",
+          "detail",
+          "What is the trick, according to {wie.k}?",
+          "They use your feelings",
+          ["They steal your phone", "They send you real presents", "They pretend to be your friend"]
+        ],
+        [
+          "k",
+          "b",
+          "tussen",
+          "Why did {b} go red?",
+          "{^b.he} had fallen for the trick too",
+          ["{^b.he} had sent the message {b.him}self", "{^b.he} was angry with {a}", "{^b.he} did not believe the story"]
+        ],
+        [
+          "k",
+          "schaam",
+          "detail",
+          "Why is it bad if nobody talks about it, according to {a}?",
+          "The criminals can continue",
+          ["People will lose their friends", "The police will become angry", "The parents will have to pay"]
+        ],
+        [
+          "k",
+          "regels",
+          "detail",
+          "Which advice does {a} give?",
+          "Visit the website without using the link",
+          ["Answer the message as soon as possible", "Never buy anything on the internet", "Send the message to all your friends"]
+        ],
+        [
+          "k",
+          "slot",
+          "detail",
+          "How does {a} feel about the message now?",
+          "Quite positive",
+          ["Still very angry", "Completely indifferent", "Afraid of new messages"]
+        ],
+        ["w", "bericht", "zoek", "The message came in the evening.",true],
+        ["w", "geloof", "detail", "{a} found the message strange immediately.",false],
+        ["w", "geloof", "zoek", "{a} pressed the button in the message.",true],
+        ["w", "haast", "detail", "You could see that the website was made by a beginner.",false],
+        ["w", "kaart", "detail", "{a} was calm while {a.he} was typing.",false],
+        ["w", "stop", "detail", "{a} did not finish typing.",true],
+        ["w", "bel", "detail", "Only a few people get messages like this.",false],
+        ["w", "bpond", "zoek", "{b} had lost {pond} pounds.",true],
+        ["w", "bpond", "detail", "{b} had told {b.his} parents about it.",false],
+        ["w", "echt", "detail", "The message was real after all.",false],
+        ["w", "les", "zoek", "{a} and {b} have given a presentation.",true],
+        ["w", "regels", "detail", "{a} thinks that you should ask someone for help.",true],
+        ["w", "slot", "detail", "{a} lost a lot of money.",false],
+        ["t", "start", "How old is {a}?",["{leeftijd}"]],
+        ["t", "haast", "How many minutes were left on the clock?",["{tijd}"]],
+        ["t", "bericht", "On which day did {a} get the message?",["{dag}"]],
+        ["t", "regels", "How many minutes should you wait, according to the second rule?",["{jaar}"]],
+        ["t", "regels", "How many rules are there in the advice?",["three"]],
+        ["t", "stop", "Where did {a} put the phone? On the …",["table"]],
+        ["t", "bpond", "How many months earlier had {b} lost the money?",["two"]]
+      ],
+      "s": [
+        [
+          "{a} got a message [[that/which|Het gaat over een ding (a message). Dan gebruik je “that” of “which”.]] looked real, and {a.he} almost sent {a.his} bank details [[to|Je stuurt iets áán iemand: “send … to”.]] criminals.",
+          "Then {a.he} saw a small mistake and stopped. {^wie.k} explained [[how/why|“Hoe de truc werkt” is “how the trick works”.]] the trick works: people [[who/that|Het gaat over personen: gebruik “who”. “That” is ook goed.]] are in a hurry don’t think."
+        ],
+        [
+          "{b} [[had|Dit was nog eerder. Dan gebruik je “had”: “had lost”.]] lost {pond} pounds two months earlier.",
+          "Now they give presentations [[about/on|Een presentatie “over” iets is “about”.]] fake messages.",
+          "Their advice: never press a button, wait a few minutes, and [[if/when|“Als je twijfelt” is “if you are not sure”.]] you are not sure, ask someone.",
+          "A real company [[can/will/could/would|“Een echt bedrijf kan wachten”: “can wait”.]] always wait."
+        ]
+      ],
+      "w": [
+        ["fake", "nep", "fake"],
+        ["to trick someone", "iemand erin laten lopen", "tricked"],
+        ["to receive", "ontvangen", "receive"],
+        ["a detail", "een detail", "detail"],
+        ["time pressure", "tijdsdruk", "time pressure"],
+        ["to be in a hurry", "haast hebben", "in a hurry"],
+        ["a criminal", "een misdadiger", "criminals"],
+        ["clever", "slim", "clever"],
+        ["a parcel", "een pakje", "parcel"],
+        ["the postage", "de verzendkosten", "postage"],
+        ["an account", "een account", "account"],
+        ["bank details", "bankgegevens", "bank details"],
+        ["a competition", "een prijsvraag, een wedstrijd", "competition"],
+        ["to count down", "aftellen", "counting down"],
+        ["upside down", "ondersteboven", "upside down"],
+        ["to explain", "uitleggen", "explained"],
+        ["advice", "advies", "advice"],
+        ["grateful", "dankbaar", "grateful"],
+        ["a warning", "een waarschuwing", "warnings"],
+        ["actually", "eigenlijk", "actually"]
+      ],
+      "voorspel": {
+        "tekst": "{a} gets a message that is not real. What saves {a.him}, do you think?",
+        "opties": ["A small mistake on the website or in the message", "A call from the police", "An empty battery"],
+        "terug": "{a} sees a small mistake, just in time."
+      },
+      "stelling": "Schools should teach pupils how to recognise fake messages.",
+      "na": {
+        "vragen": [
+          "Have you ever received a strange message? What did you do?",
+          "Why do people feel ashamed when they are tricked?",
+          "Who in your family needs {a}’s advice most, and why?"
+        ],
+        "hulp": ["I once got a message that …", "People feel ashamed because …", "I would tell … to …", "You should never …"],
+        "taak": {
+          "kop": "Write a warning",
+          "tekst": "Write a message for a family member who does not know much about the internet. Use about 100 words. Explain what a fake message looks like and give at least three pieces of advice.",
+          "voorbeeld": "Dear Grandma,\n\nYou told me about the message from your “bank”. I’m glad that you called me first, because it wasn’t your bank at all!\n\nA real bank never asks for your code. If someone does, stop immediately. Look at the language too: there are often strange mistakes in it. And be careful when you have to do something quickly. Nobody has to pay within ten minutes.\n\nMy most important advice is this: don’t press any buttons. Make a cup of tea and call me, even if it is late. You never have to feel silly. It happens to clever people too.\n\nLove,\nMilan"
+        }
+      }
+    },
+    {
+      "code": "W1",
+      "onderwerp": "winkelen",
+      "genre": "News article",
+      "titel": ["The Shop Without a Till", "Bring One, Take One", "Where Your Old {ding.kort} Is Worth Something"],
+      "intro": "In {stad}, a group of pupils has opened a shop where you cannot pay with money. How does it work?",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "klant": "@docent",
+        "docent": "@docent",
+        "stad": "@stad",
+        "dag": "@dag",
+        "dagen": [{"n":"Wednesdays and Saturdays", "k":"Wednesday", "t":"two"},{"n":"Tuesdays, Thursdays and Saturdays", "k":"Thursday", "t":"three"}],
+        "leeftijd": [{"n":"fifteen", "g":"15"},{"n":"sixteen", "g":"16"},{"n":"seventeen", "g":"17"}],
+        "ding": [
+          {
+            "n": "clothes",
+            "kort": "Jacket",
+            "begin": "a cupboard full of jeans that didn’t fit any more",
+            "dat": "it",
+            "mooi": "a green velvet jacket",
+            "verhaal": "I wore it when I met my wife in 1974",
+            "k": "clothes",
+            "w": "worn"
+          },
+          {
+            "n": "books and games",
+            "kort": "Book",
+            "begin": "three boxes full of books that {a.he} would never read again",
+            "dat": "it",
+            "mooi": "an old atlas",
+            "verhaal": "My father gave it to me when I was seven",
+            "k": "books",
+            "w": "read"
+          },
+          {
+            "n": "sports things",
+            "kort": "Racket",
+            "begin": "a garage full of balls, rackets and skates that nobody used",
+            "dat": "them",
+            "mooi": "a pair of wooden skis",
+            "verhaal": "I learned to ski on them in 1968",
+            "k": "sports things",
+            "w": "used"
+          }
+        ],
+        "plek": [
+          {"n":"an empty bakery", "k":"a bakery"},
+          {"n":"an old post office", "k":"a post office"},
+          {"n":"a former bicycle shop", "k":"a bicycle shop"},
+          {"n":"the old ticket office of the station", "k":"a ticket office"}
+        ],
+        "punten": ["ten", "twenty", "fifteen"],
+        "eerste": ["forty", "sixty", "seventy"],
+        "nu": ["two hundred", "three hundred", "two hundred and fifty"],
+        "kritiek": [
+          {
+            "id": "winkel",
+            "n": "Some shopkeepers in the area were worried that they would lose customers.",
+            "op": "But the opposite has happened: people who come to swap often buy a coffee or some bread next door.",
+            "k": "They were afraid of having fewer customers",
+            "o": "More people come to the street"
+          },
+          {
+            "id": "rommel",
+            "n": "In the beginning, some people used the shop as a rubbish bin and left broken things at the door at night.",
+            "op": "Now there is a clear rule: if you wouldn’t give it to a friend, don’t bring it here.",
+            "k": "People left broken things",
+            "o": "There is a rule about quality"
+          },
+          {
+            "id": "druk",
+            "n": "On the first day, it was so crowded that a window broke.",
+            "op": "Now only fifteen people can come in at the same time, and the queue outside has become a place to chat.",
+            "k": "There were too many people inside",
+            "o": "There is a maximum number of visitors"
+          }
+        ],
+        "wil": [
+          {"n":"repair lessons on Friday evenings", "k":"teach people how to repair things"},
+          {"n":"a second shop near the hospital", "k":"open another shop"},
+          {"n":"a van that visits villages without shops", "k":"travel to villages"}
+        ]
+      },
+      "tekst": [
+        [
+          "@open {stad} – There are shelves, there is a mirror, and there is even a bell on the door. Only one thing is missing: the till. In the new shop in {plek}, nobody pays with money.",
+          "@pupils The shop was started by {a} ({leeftijd.g}) and {b} ({leeftijd.g}), who are in the same class. It opens on {dagen}, and it is run completely by young people."
+        ],
+        [
+          "@idee The idea is simple. You bring {ding} that you don’t need any more, and you get points for them. With those points, you can choose something else.",
+          "@punten Everyone who comes for the first time gets {punten} points for free, so you can also start with empty hands.",
+          "@waarom “I had {ding.begin},” says {a}. “At the same time, I wanted new things all the time. That made no sense.”"
+        ],
+        [
+          "@moeilijk It took almost a year to find a building. “Adults were always friendly, but they didn’t take us seriously,” {b} remembers.",
+          "@docent Things only changed when {docent}, their economics teacher, came with them to the town hall. “I didn’t say a word,” {docent.he} laughs. “I just sat there and looked important.”"
+        ],
+        [
+          "@kritiek {kritiek}",
+          "@oplos {kritiek.op}",
+          "@groei The numbers are impressive. In the first week, {eerste} people visited the shop. Now it is more than {nu} a week."
+        ],
+        [
+          "@klant One of them is {klant}, who is seventy-nine. Last {dag}, {klant.he} brought {ding.mooi}.",
+          "@verhaal “{ding.verhaal},” {klant.he} says. “I couldn’t throw {ding.dat} away. But when I saw how happy a young girl was with {ding.dat}, I went home with a smile.”",
+          "@kaart That is why the shop now has small cards. If you like, you can write down the story of what you bring. “People love those cards,” says {b}. “Sometimes they take something because of the story.”"
+        ],
+        [
+          "@wil The two friends already have a new plan: {wil}. But first, they have to pass their exams.",
+          "@slot And do they still buy new things themselves? “Sometimes,” {a} admits. “But I always wait for a week first. After that week, I usually don’t want it any more.”"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "idee",
+          "What is this article mainly about?",
+          "A new way to give old things a second life",
+          ["The problems of young people who need money", "The best shops for cheap things in {stad}", "A teacher who started his own business"]
+        ],
+        [
+          "k",
+          "open",
+          "detail",
+          "What is unusual about the shop?",
+          "You cannot use money there",
+          ["There are no shelves in it", "You can only visit it online", "Only adults can buy things there"]
+        ],
+        [
+          "k",
+          "idee",
+          "detail",
+          "How do you get something in this shop?",
+          "You bring something that you no longer use",
+          ["You work in the shop for an hour", "You pay a small amount every month", "You tell a story to the other visitors"]
+        ],
+        [
+          "k",
+          "waarom",
+          "tussen",
+          "What did {a} realise?",
+          "{^a.he} had too much and still wanted more",
+          ["{^a.he} had thrown away something valuable", "{^a.he} needed more space for new things", "{^a.he} was spending too little time at home"]
+        ],
+        [
+          "k",
+          "docent",
+          "tussen",
+          "Why did it help that {docent} came with them?",
+          "Now people took them more seriously",
+          ["{^docent.he} gave a very good speech", "{^docent.he} paid for the building", "{^docent.he} worked at the town hall before"]
+        ],
+        ["k", "kritiek", "detail", "What was the problem at first?", "{kritiek.k}",["{kritiek~1.k}", "{kritiek~2.k}", "The building was too far away"]],
+        ["k", "oplos", "detail", "What is the situation now?", "{kritiek.o}",["{kritiek~1.o}", "{kritiek~2.o}", "The shop is closed for a month"]],
+        [
+          "k",
+          "verhaal",
+          "detail",
+          "Why did {klant} go home with a smile?",
+          "{^klant.his} old things made somebody happy",
+          ["{^klant.he} got a lot of money for them", "{^klant.he} met someone from the past", "{^klant.he} found exactly what {klant.he} needed"]
+        ],
+        [
+          "k",
+          "kaart",
+          "detail",
+          "What are the cards for?",
+          "To tell the history of an object",
+          ["To count the points of the visitors", "To show the price of an object", "To write a complaint about the shop"]
+        ],
+        ["k", "wil", "detail", "What do {a} and {b} want to do in the future?", "{wil.k}",["{wil~1.k}", "{wil~2.k}", "sell the shop to an adult"]],
+        ["w", "pupils", "detail", "Adults work in the shop every day.",false],
+        ["w", "pupils", "zoek", "{a} and {b} are in the same class.",true],
+        ["w", "punten", "detail", "You can get something on your first visit, even if you bring nothing.",true],
+        ["w", "moeilijk", "detail", "It was easy to find a building.",false],
+        ["w", "moeilijk", "zoek", "It took nearly a year to find a place.",true],
+        ["w", "docent", "zoek", "{docent} teaches economics.",true],
+        ["w", "groei", "detail", "The shop has fewer visitors now than in the first week.",false],
+        ["w", "klant", "zoek", "{klant} is seventy-nine years old.",true],
+        ["w", "kaart", "detail", "Everybody has to write a story on a card.",false],
+        ["w", "kaart", "detail", "A story can make an object more interesting.",true],
+        ["w", "wil", "detail", "{a} and {b} have already finished their exams.",false],
+        ["w", "slot", "detail", "{a} never buys anything new.",false],
+        ["w", "slot", "detail", "{a} thinks for some time before {a.he} buys something.",true],
+        ["t", "punten", "How many points do new visitors get?",["{punten}"]],
+        ["t", "groei", "How many people came in the first week?",["{eerste}"]],
+        ["t", "klant", "On which day did {klant} visit the shop?",["{dag}"]],
+        ["t", "pupils", "How old are {a} and {b}?",["{leeftijd}"]],
+        ["t", "open", "What is on the door of the shop?",["bell"]],
+        ["t", "docent", "What subject does {docent} teach?",["economics"]]
+      ],
+      "s": [
+        [
+          "Two pupils from {stad} have opened a shop [[where|“Een winkel waar …” is “a shop where …”.]] you can swap things. You get points [[for|Je krijgt punten vóór iets: “points for”.]] everything that you bring.",
+          "It took them almost a year [[to|“Het duurde een jaar om … te vinden”: “to find”.]] find a building.",
+          "At first there [[was|Eén probleem, verleden tijd: “there was a problem”.]] a problem, but that [[has/had|Het is nu opgelost: “has been solved”.]] been solved."
+        ],
+        [
+          "Now [[more|“Meer dan” is “more than”.]] than {nu} people visit the shop every week.",
+          "Visitors can write down the story [[of/behind/about|“Het verhaal van een voorwerp” is “the story of an object”.]] an object. {a} still buys new things, [[but/although/though|Dit is een tegenstelling: “maar” is “but”.]] {a.he} always waits for a week first."
+        ]
+      ],
+      "w": [
+        ["a till", "een kassa", "till"],
+        ["to be run by", "geleid worden door", "run completely by"],
+        ["to swap", "ruilen", "swap"],
+        ["the town hall", "het gemeentehuis", "town hall"],
+        ["impressive", "indrukwekkend", "impressive"],
+        ["economics", "economie", "economics"],
+        ["a shelf, shelves", "een plank, planken", "shelves"],
+        ["a mirror", "een spiegel", "mirror"],
+        ["to make sense", "logisch zijn", "made no sense"],
+        ["seriously", "serieus", "seriously"],
+        ["worried", "bezorgd", "worried"],
+        ["the opposite", "het tegenovergestelde", "the opposite"],
+        ["crowded", "druk, vol", "crowded"],
+        ["a queue", "een rij", "queue"],
+        ["velvet", "fluweel", "velvet"],
+        ["former", "voormalig", "former"],
+        ["to admit", "toegeven", "admits"],
+        ["to pass an exam", "slagen voor een examen", "pass their exams"],
+        ["points", "punten", "points"]
+      ],
+      "voorspel": {
+        "tekst": "There is a shop where you cannot use money. How do people get something there, do you think?",
+        "opties": ["They bring something that they don’t need.", "They work there for an hour.", "Everything is free for everybody."],
+        "terug": "People bring things and get points for them."
+      },
+      "stelling": "People buy too many new things.",
+      "na": {
+        "vragen": [
+          "What would you bring to this shop, and what would you like to find?",
+          "{a} always waits for a week before {a.he} buys something. Would that work for you?",
+          "Which object in your room has a good story?"
+        ],
+        "hulp": ["I would bring … because …", "For me, that would (not) work because …", "I have a … that …", "It reminds me of …"],
+        "taak": {
+          "kop": "Write a card for the shop",
+          "tekst": "You bring something to the shop. Write its story on a card, in about 100 words. Say what it is, where it comes from, what you did with it and who should have it now.",
+          "voorbeeld": "This is not just a red backpack. It has been to five countries, although it is only four years old.\n\nMy parents gave it to me for my first school trip. On that trip, I forgot it on a bus in Antwerp, and the driver brought it back the next day. Since then, I have called it “Boomerang”, because it always comes back.\n\nThere is a small hole in the left pocket. That was a mouse, not me!\n\nI need a bigger bag now, so Boomerang is looking for a new owner. I hope it goes to someone who likes trains, forests and biscuits.\n\nSelin"
+        }
+      }
+    },
+    {
+      "code": "N1",
+      "onderwerp": "natuur",
+      "genre": "News feature",
+      "titel": ["A Message From the River", "What the River Gave Back", "The Letter in the Bottle"],
+      "intro": "A group of young people cleaned a river. Between the plastic, they found something that was much older than they were.",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "schrijver": "@docent",
+        "leider": "@docent",
+        "stad": "@stad",
+        "dag": ["Saturday", "Sunday"],
+        "leden": ["twenty-two", "twenty-six", "thirty-one"],
+        "zakken": ["forty", "fifty", "sixty"],
+        "oud": [
+          {"n":"thirty-four", "toen":"eleven", "nu":"forty-five"},
+          {"n":"forty-one", "toen":"ten", "nu":"fifty-one"},
+          {"n":"thirty-eight", "toen":"twelve", "nu":"fifty"}
+        ],
+        "vond": [
+          {"n":"two bicycles, a pram and hundreds of plastic bottles", "k":"bicycles"},
+          {"n":"a supermarket trolley, a suitcase and eleven shoes", "k":"a suitcase"},
+          {"n":"a traffic sign, half a boat and a lot of plastic cups", "k":"a traffic sign"}
+        ],
+        "wens": [
+          {"n":"to sail around the world", "nu":"teaches geography and has never owned a boat", "k":"to travel by boat", "nk":"teaches at a school"},
+          {"n":"to become a famous singer", "nu":"drives an ambulance and sings only in the car", "k":"to be on stage", "nk":"works for a hospital"},
+          {"n":"to live in a tree house", "nu":"builds houses, but always on the ground", "k":"to live high up", "nk":"works as a builder"},
+          {
+            "n": "to discover a new kind of fish",
+            "nu": "has a restaurant where fish is not even on the menu",
+            "k": "to study the sea",
+            "nk": "has a place where people can eat"
+          }
+        ],
+        "vraag": [
+          {"n":"Are there still fish in the river?", "k":"if there were still fish in the river"},
+          {"n":"Do people still write letters?", "k":"if people still wrote letters"},
+          {"n":"Are you happy?", "k":"if the reader was happy"}
+        ],
+        "zoek": [
+          {"n":"posted a photo of the letter online", "k":"They used the internet"},
+          {"n":"called the local radio station", "k":"They asked a radio station"},
+          {"n":"put up a copy of the letter in every shop", "k":"They hung up copies"}
+        ],
+        "uren": ["five", "nine", "twelve"],
+        "volgend": ["March", "April", "May"]
+      },
+      "tekst": [
+        [
+          "@groep {^stad} – Every last {dag} of the month, a group of {leden} young people meets at the bridge near {stad}. They put on gloves and rubber boots, and then they clean the river.",
+          "@afval “You wouldn’t believe what people throw into the water,” says {a}, who started the group with {b}. “This spring we have already found {vond}.”"
+        ],
+        [
+          "@fles But last month, they found something different. {b} was pulling a plastic bag out of the mud when {b.he} saw a small green bottle.",
+          "@papier “I was going to throw it in the bag with the other rubbish,” {b.he} says, “but then I saw that there was paper in it.”",
+          "@open It took them ten minutes to get the bottle open without breaking it. The paper was wet at the edges, but most of the words could still be read."
+        ],
+        [
+          "@brief The letter had been written {oud} years earlier by a child of {oud.toen}. “Hello, finder!” it began. “My name is {schrijver.kort}. One day I am going {wens}.”",
+          "@vraag At the bottom, there was a question: “{vraag}”",
+          "@stil “We all went quiet,” says {a}. “Somebody had waited for an answer for {oud} years.”"
+        ],
+        [
+          "@zoek The group decided to find the writer. They {zoek}, and only {uren} hours later they had an answer.",
+          "@schrijver {^schrijver} is {oud.nu} now, and {schrijver.he} still lives in the area. {^schrijver.he} {wens.nu}.",
+          "@vergeten “I had completely forgotten about that bottle,” {schrijver.he} says. “When I saw my own handwriting, I had to sit down.”"
+        ],
+        [
+          "@mee The next time the group met, {schrijver.kort} was there too, in brand-new boots. That day, they filled {zakken} bags.",
+          "@antwoord And what about the question? “I wrote an answer to myself,” {schrijver.he} smiles, “but it’s private.”",
+          "@nieuw The group is not planning to put new bottles into the river, of course. “That would be rubbish too,” says {leider}, who organises the clean-ups for the town.",
+          "@kist Instead, all the members have written a letter to the future. The letters are in a metal box under the bridge, and nobody is allowed to open it for twenty-five years.",
+          "@slot New helpers are welcome from {volgend}. Gloves are provided, but you have to bring your own boots. And look carefully before you throw anything away!"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "fles",
+          "What is the article mainly about?",
+          "A discovery that connected two generations",
+          ["A new law against rubbish in rivers", "A child who got lost near a river", "A competition for people who love fishing"]
+        ],
+        ["k", "afval", "zoek", "What did the group find this spring?", "{vond.k}",["{vond~1.k}", "{vond~2.k}", "a box with money"]],
+        ["k", "papier", "detail", "What did {b} almost do?", "Throw the bottle away",["Break the bottle", "Fall into the river", "Keep the bottle secretly"]],
+        ["k", "brief", "detail", "What did the child want?", "{wens.k}",["{wens~1.k}", "{wens~2.k}", "{wens~3.k}"]],
+        ["k", "vraag", "detail", "What did the child want to know?", "{vraag.k}",["{vraag~1.k}", "{vraag~2.k}", "where the bottle was found"]],
+        [
+          "k",
+          "stil",
+          "tussen",
+          "How did the group feel when they read the letter?",
+          "It touched them",
+          ["It made them laugh", "It made them angry", "It bored them"]
+        ],
+        ["k", "zoek", "detail", "How did they find the writer?", "{zoek.k}",["{zoek~1.k}", "{zoek~2.k}", "They went to the police"]],
+        [
+          "k",
+          "schrijver",
+          "detail",
+          "What does {schrijver} do now?",
+          "{^schrijver.he} {wens.nk}",
+          ["{^schrijver.he} {wens~1.nk}", "{^schrijver.he} {wens~2.nk}", "{^schrijver.he} {wens~3.nk}"]
+        ],
+        [
+          "k",
+          "vergeten",
+          "tussen",
+          "How did {schrijver} react to the letter?",
+          "{^schrijver.he} was surprised and moved",
+          ["{^schrijver.he} was angry with the group", "{^schrijver.he} did not believe that it was real", "{^schrijver.he} had expected it for years"]
+        ],
+        [
+          "k",
+          "nieuw",
+          "detail",
+          "Why doesn’t the group put bottles into the river?",
+          "It would make the river dirty again",
+          ["Nobody would ever find them", "It is too expensive for the town", "The writer asked them not to do it"]
+        ],
+        [
+          "k",
+          "kist",
+          "detail",
+          "What is in the metal box?",
+          "Letters for people in the future",
+          ["Everything that was found in the river", "The gloves and boots of the members", "Money for the next clean-up"]
+        ],
+        ["w", "groep", "zoek", "The group cleans the river once a month.",true],
+        ["w", "groep", "detail", "The group meets every weekend.",false],
+        ["w", "fles", "detail", "{a} found the bottle.",false],
+        ["w", "open", "detail", "They had to break the bottle to get the letter out.",false],
+        ["w", "open", "detail", "They could read most of the letter.",true],
+        ["w", "zoek", "zoek", "They had an answer within one day.",true],
+        ["w", "schrijver", "detail", "{schrijver} has moved to another part of the country.",false],
+        ["w", "vergeten", "detail", "{schrijver} recognised {schrijver.his} own handwriting.",true],
+        ["w", "mee", "zoek", "{schrijver} joined the group for a day.",true],
+        ["w", "antwoord", "detail", "{schrijver} told everybody the answer to the question.",false],
+        ["w", "kist", "detail", "You can read the new letters next year.",false],
+        ["w", "slot", "detail", "New members have to buy their own gloves.",false],
+        ["w", "slot", "zoek", "New members have to bring their own boots.",true],
+        ["t", "groep", "How many young people are there in the group?",["{leden}"]],
+        ["t", "brief", "How old was the writer of the letter?",["{oud.toen}"]],
+        ["t", "brief", "How many years earlier had the letter been written?",["{oud}"]],
+        ["t", "mee", "How many bags did they fill together with {schrijver}?",["{zakken}"]],
+        ["t", "zoek", "After how many hours did they have an answer?",["{uren}"]],
+        ["t", "slot", "From which month are new helpers welcome?",["{volgend}"]],
+        ["t", "fles", "What colour was the bottle?",["green"]],
+        ["t", "schrijver", "How old is {schrijver} now?",["{oud.nu}"]]
+      ],
+      "s": [
+        [
+          "A group of young people was cleaning a river [[when/and|Terwijl ze bezig waren, gebeurde er iets: “when”.]] one of them found an old bottle.",
+          "There was a letter [[in/inside|De brief zat ín de fles: “in it” of “inside it”.]] it, which had [[been|Iemand schreef de brief. “Was geschreven” is “had been written”.]] written {oud} years earlier.",
+          "They found the writer [[by|“Door … te gebruiken” is “by using”.]] using their contacts in the area."
+        ],
+        [
+          "{^schrijver}, [[who|Het gaat over een persoon: gebruik “who”.]] is {oud.nu} now, had forgotten all [[about|“Vergeten over” is “forget about”.]] the bottle.",
+          "{^schrijver.he} [[has/had|“Has joined”: het is gebeurd en het telt nu nog.]] even joined the group for a day.",
+          "The members have written letters [[to/for|Je schrijft een brief áán iemand: “a letter to”.]] the future. They are in a box [[under/beneath/below/underneath|In de tekst staat: “under the bridge”.]] the bridge."
+        ]
+      ],
+      "w": [
+        ["the mud", "de modder", "mud"],
+        ["the edge", "de rand", "edges"],
+        ["handwriting", "handschrift", "handwriting"],
+        ["to organise", "organiseren", "organises"],
+        ["the future", "de toekomst", "the future"],
+        ["rubbish", "afval", "rubbish"],
+        ["gloves", "handschoenen", "gloves"],
+        ["a pram", "een kinderwagen", "pram"],
+        ["a trolley", "een winkelwagen", "trolley"],
+        ["to pull", "trekken", "pulling"],
+        ["the area", "de omgeving", "the area"],
+        ["rubber boots", "rubberlaarzen", "rubber boots"],
+        ["private", "privé", "private"],
+        ["instead", "in plaats daarvan", "instead"],
+        ["to provide", "zorgen voor, geven", "provided"],
+        ["carefully", "voorzichtig, goed", "carefully"],
+        ["to decide", "besluiten", "decided"],
+        ["a bridge", "een brug", "bridge"]
+      ],
+      "voorspel": {
+        "tekst": "Young people find an old letter in a bottle. What do they do with it, do you think?",
+        "opties": ["They look for the person who wrote it.", "They put it back into the river.", "They sell it on the internet."],
+        "terug": "They look for the writer, and they find {schrijver.him} quickly."
+      },
+      "stelling": "Young people should help to keep their own town clean.",
+      "na": {
+        "vragen": [
+          "What would you do if you found a letter in a bottle?",
+          "What would you write to somebody in the future?",
+          "Did you have a dream when you were little? Has it changed?"
+        ],
+        "hulp": ["If I found a letter, I would …", "I would tell them that …", "When I was little, I wanted to …", "Now I would rather …"],
+        "taak": {
+          "kop": "Write a letter to the future",
+          "tekst": "Write a letter of about 100 words to a person who finds it in twenty-five years. Tell something about yourself and your life now. Ask two questions about the future.",
+          "voorbeeld": "Hello, finder!\n\nMy name is Sem. I am fourteen, and I live above a bakery. Every morning I wake up because of the smell of fresh bread, so I can’t complain.\n\nAt the moment, we carry a phone with us all day. We even walk into lampposts because of it. My favourite things are drawing comics and swimming in the canal, although the water is always too cold.\n\nI hope that I will be a designer when you read this. I have two questions for you. Do people still ride bikes? And have you finally found a way to keep socks together in the washing machine?\n\nSem"
+        }
+      }
+    },
+    {
+      "code": "G1",
+      "onderwerp": "spanning",
+      "genre": "Mystery story",
+      "titel": ["The Note on Page {blz}", "Someone Was Here Before Me", "The Library Mystery"],
+      "intro": "{a} borrows an old book from the library. Then a strange note falls out of it.",
+      "feiten": {
+        "a": "@mens",
+        "b": "@mens",
+        "bieb": "@docent",
+        "oud": "@docent",
+        "dag": "@schooldag",
+        "blz": ["47", "82", "113", "139", "164"],
+        "jaren": ["twenty-six", "thirty-one", "forty"],
+        "leeftijd": ["fourteen", "fifteen", "thirteen"],
+        "boek": [
+          {"n":"a book about stars", "k":"space"},
+          {"n":"a book about pirates", "k":"pirates"},
+          {"n":"a book about wild birds", "k":"birds"},
+          {"n":"a book about old trains", "k":"trains"}
+        ],
+        "plek": [
+          {"n":"behind the clock in the reading room", "q":"Look where time lives", "kamer":"reading room", "k":"behind a clock"},
+          {"n":"under the third step of the stairs", "q":"Look where feet go up", "kamer":"main hall", "k":"under the stairs"},
+          {"n":"at the back of the old map cabinet", "q":"Look where the world is flat", "kamer":"map room", "k":"in a place for maps"},
+          {"n":"inside the empty flowerpot by the window", "q":"Look where nothing grows any more", "kamer":"reading room", "k":"in a flowerpot"}
+        ],
+        "ding": [
+          {"n":"a small silver key", "k":"a key", "past":"It fitted the last locker in the basement. Inside, there was a pile of notebooks with stories."},
+          {
+            "n": "an old picture of a girl with a bicycle",
+            "k": "a picture",
+            "past": "On the back, somebody had written a street and a number. At that address, an old man gave us a box full of stories."
+          },
+          {
+            "n": "a red envelope without a name",
+            "k": "an envelope",
+            "past": "There was only a number in it. It was the number of a box in the basement, and that box was full of stories."
+          }
+        ],
+        "einde": [
+          {"id":"boek", "n":"The library has now printed the stories, and there is a launch party next week.", "k":"The stories have become a book"},
+          {"id":"nieuw", "n":"Since then, {oud} and I have been writing a new story together, one page a week.", "k":"They write a story together"},
+          {
+            "id": "club",
+            "n": "Since then, there has been a story club in the library every Thursday, and {oud} always reads first.",
+            "k": "There is a club for stories"
+          }
+        ]
+      },
+      "tekst": [
+        [
+          "@regen It was raining so hard that {dag} that I went into the library, although I wasn’t planning to borrow anything.",
+          "@boek On a low shelf, I found {boek}. It looked as if nobody had touched it for years. When I opened it, a piece of yellow paper fell on the floor.",
+          "@briefje “If you are reading this,” it said, “you are curious, just like me. {plek.q}. – Page {blz}.”"
+        ],
+        [
+          "@bieb I showed it to {bieb}, the librarian, but {bieb.he} only shook {bieb.his} head. “Children’s jokes,” {bieb.he} said, a little too quickly.",
+          "@b I sent a photo to my friend {b}, who loves puzzles. Ten minutes later, {b.he} was standing next to me with wet hair. “Page {blz},” {b.he} whispered. “What does it say?”",
+          "@letters On that page, some letters had a tiny pencil dot under them. Together, they spelled “{plek.kamer}”."
+        ],
+        [
+          "@zoek We searched for almost an hour. We were just about to give up when {b} looked {plek}.",
+          "@vond There, under a thick layer of dust, was {ding}.",
+          "@past {ding.past}"
+        ],
+        [
+          "@verhaal The stories were wonderful. They were about a girl who could walk through walls, and they had been written by somebody of our age.",
+          "@naam There were only two letters at the bottom of the last page: “{oud.i}”",
+          "@kijk {^b} looked at me. I looked at the desk, where a photo of all the people who had ever worked in the library was hanging on the wall. One of them was called {oud}."
+        ],
+        [
+          "@bezoek We found {oud.him} in a small house behind the church. {^oud.he} was silent for a long time when {oud.he} saw what we had brought.",
+          "@reden “I was {leeftijd},” {oud.he} said at last. “My father thought that writing was a waste of time. So I hid everything, and I left a note for someone who would understand.”",
+          "@wacht “And how long did you wait?” asked {b}. {^oud} laughed. “{jaren} years. I had almost stopped looking at that shelf.”",
+          "@einde {einde}",
+          "@slot And {bieb}? “I had promised not to help you,” {bieb.he} told us with a smile. “But I did put that book on a lower shelf.”"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "reden",
+          "What is this story really about?",
+          "Somebody who hoped to be found by the right reader",
+          ["A thief who stole books from a library", "Two friends who had an argument about a book", "A librarian who was tired of the work"]
+        ],
+        ["k", "regen", "detail", "Why did {a} go into the library?", "To stay dry",["To meet {b}", "To do homework", "To return a book"]],
+        ["k", "boek", "zoek", "What was the book about?", "{boek.k}",["{boek~1.k}", "{boek~2.k}", "{boek~3.k}"]],
+        [
+          "k",
+          "bieb",
+          "tussen",
+          "What is strange about {bieb}’s reaction?",
+          "{^bieb.he} answers too fast",
+          ["{^bieb.he} becomes very angry", "{^bieb.he} asks too many questions", "{^bieb.he} starts to cry"]
+        ],
+        [
+          "k",
+          "letters",
+          "detail",
+          "How did they find the next clue?",
+          "Some letters on the page were marked",
+          ["There was a map on the page", "{bieb} told them where to look", "A second note was in the book"]
+        ],
+        ["k", "zoek", "detail", "Where was the hidden object?", "{^plek.k}",["{^plek~1.k}", "{^plek~2.k}", "{^plek~3.k}"]],
+        ["k", "vond", "zoek", "What did they find?", "{ding.k}",["{ding~1.k}", "{ding~2.k}", "a gold ring"]],
+        [
+          "k",
+          "kijk",
+          "detail",
+          "How did they discover the writer’s name?",
+          "They saw it with a photo",
+          ["They found it on the internet", "They heard it on the radio", "They read it in the newspaper"]
+        ],
+        [
+          "k",
+          "reden",
+          "detail",
+          "Why did {oud} hide the stories?",
+          "{^oud.his} father did not like {oud.him} to write",
+          ["{^oud.he} was afraid that someone would steal them", "{^oud.he} thought that they were not good enough", "{^oud.he} had to move to another country"]
+        ],
+        ["k", "einde", "detail", "What has happened since then?", "{einde.k}",["{einde~1.k}", "{einde~2.k}", "The library has been closed"]],
+        [
+          "k",
+          "slot",
+          "tussen",
+          "What do we learn about {bieb} at the end?",
+          "{^bieb.he} had helped them a little",
+          ["{^bieb.he} had written the note {bieb.him}self", "{^bieb.he} did not like the stories", "{^bieb.he} had never seen the book before"]
+        ],
+        ["w", "regen", "detail", "{a} had planned to borrow a book.",false],
+        ["w", "boek", "zoek", "The note was in a book.",true],
+        ["w", "b", "detail", "{b} was not interested in the note.",false],
+        ["w", "b", "zoek", "{b} loves puzzles.",true],
+        ["w", "zoek", "detail", "They found the hidden place immediately.",false],
+        ["w", "zoek", "detail", "They almost stopped searching.",true],
+        ["w", "verhaal", "detail", "{a} liked the stories.",true],
+        ["w", "verhaal", "detail", "The stories were written by an adult.",false],
+        ["w", "naam", "detail", "The full name of the writer was on the last page.",false],
+        ["w", "kijk", "detail", "{oud} used to work in the library.",true],
+        ["w", "bezoek", "detail", "{oud} started to talk immediately.",false],
+        ["w", "wacht", "detail", "{oud} had been waiting for a very long time.",true],
+        ["w", "slot", "detail", "{bieb} knew nothing about the note.",false],
+        ["t", "briefje", "Which page did the note mention?",["{blz}"]],
+        ["t", "regen", "On which day did {a} find the note?",["{dag}"]],
+        ["t", "wacht", "How many years did {oud} wait?",["{jaren}"]],
+        ["t", "reden", "How old was {oud} when {oud.he} hid everything?",["{leeftijd}"]],
+        ["t", "bezoek", "{^oud}’s house is behind a building. Which building?",["church"]],
+        ["t", "letters", "What was there under some of the letters? A pencil …",["dot"]]
+      ],
+      "s": [
+        [
+          "{a} found a note in an old library book. The librarian said that it was [[just/only/simply/merely/probably|“Alleen maar een grap” is “just a joke” of “only a joke”.]] a joke, but {a} did not believe {bieb.him}.",
+          "Together [[with|“Samen met” is “together with”.]] {b}, {a.he} followed the clues. They found some stories [[that/which|Het gaat over dingen (stories). Dan gebruik je “that” of “which”.]] had [[been|Iemand anders had ze geschreven: “had been written”.]] written long ago."
+        ],
+        [
+          "The writer was {oud}, who used [[to|“Used to work” betekent: werkte er vroeger.]] work in the library.",
+          "{^oud.his} father [[had|Dit was nog eerder. Dan gebruik je “had”: “had thought”.]] thought that writing was a waste [[of|“Tijdverspilling” is “a waste of time”.]] time.",
+          "If {a} had not opened the book, nobody would [[have|“Zou hebben gevonden” is “would have found”.]] found the stories."
+        ]
+      ],
+      "w": [
+        ["curious", "nieuwsgierig", "curious"],
+        ["a librarian", "een bibliothecaris", "librarian"],
+        ["to whisper", "fluisteren", "whispered"],
+        ["dust", "stof", "dust"],
+        ["a waste of time", "tijdverspilling", "waste of time"],
+        ["to hide, hid", "verstoppen, verstopte", " hid "],
+        ["a shelf", "een plank", "shelf"],
+        ["to borrow", "lenen", "borrow"],
+        ["a pencil", "een potlood", "pencil"],
+        ["a dot", "een punt, een stip", "dot"],
+        ["to give up", "opgeven", "give up"],
+        ["a layer", "een laag", "layer"],
+        ["a locker", "een kluisje", "locker"],
+        ["the basement", "de kelder", "basement"],
+        ["silent", "stil", "silent"],
+        ["at last", "eindelijk", "at last"],
+        ["a pile", "een stapel", "pile"],
+        ["a puzzle", "een puzzel, een raadsel", "puzzles"],
+        ["to promise", "beloven", "promised"],
+        ["the stairs", "de trap", "stairs"],
+        ["a church", "een kerk", "church"]
+      ],
+      "voorspel": {
+        "tekst": "{a} finds a note in an old book. Who wrote it, do you think?",
+        "opties": ["Somebody who wanted to be found one day", "A thief", "A classmate who is making a joke"],
+        "terug": "It was somebody who hoped that the right person would find it."
+      },
+      "stelling": "You should follow your dream, even if your parents don’t like it.",
+      "na": {
+        "vragen": [
+          "Would you follow the clues, or would you put the note back? Why?",
+          "Why do some people hide what they make?",
+          "Where would you hide something for a stranger?"
+        ],
+        "hulp": ["I would follow the clues because …", "Maybe they are afraid that …", "I would hide it in …", "I would leave a note that says …"],
+        "taak": {
+          "kop": "Write the note",
+          "tekst": "You have hidden something in your school or in your town. Write a short story of about 100 words that starts with this sentence: “When I opened the door, I knew that somebody had read my note.”",
+          "voorbeeld": "When I opened the door, I knew that somebody had read my note. The old blue suitcase was gone.\n\nI had hidden it in the music room, behind the broken piano. There was nothing valuable in it, only drawings of places that don’t exist. For three weeks, nobody had touched it.\n\nNow there was a piece of paper on the floor. “I love your city with the upside-down houses,” it said. “I have drawn the people who live there. Look in locker 214.”\n\nMy heart was beating like a drum. Locker 214 belonged to Jonas, the boy who never said a word. I took a deep breath and walked down the stairs."
+        }
+      }
+    }
+  ]
+}

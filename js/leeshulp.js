@@ -6,6 +6,7 @@
 // Zo werken de bestanden samen:
 //   teksten/overzicht.json                       alle thema's, met hun datum en foto
 //   teksten/usa/martin-luther-king-day/b1.json   één les: de teksten, de vragen en de uitleg
+//   js/tekstmaker.js                             maakt een nieuwe les, voor de tekstgenerator
 //   dit bestand                                  maakt van een tekst een stukje pagina
 
 const LETTERS = 'ABCDEFGH';
@@ -27,16 +28,42 @@ const VAARDIGHEDEN = {
 
 const EXAMEN = 'English Hub hoort niet bij Cambridge. Alle teksten en vragen zijn zelf geschreven.';
 
-// Haalt een les op met het adres van de pagina: ?thema=usa/martin-luther-king-day&niveau=b1
+// Haalt een les op met het adres van de pagina. Dat kan op twee manieren:
+//   ?thema=usa/martin-luther-king-day&niveau=b1   een les over een bijzondere dag
+//   ?tekst=A2-R1-7KQ2M9                           een les uit de tekstgenerator
 // Geeft niets terug als de les niet bestaat.
 async function haalLeesles(overzicht) {
   const adres = new URLSearchParams(location.search);
+  if (adres.has('tekst')) return haalGemaakteLes(adres.get('tekst'));
+
   const niveau = adres.get('niveau');
   const thema = overzicht.themas.find((t) => `${t.land}/${t.id}` === adres.get('thema'));
   if (!thema?.lessen?.[niveau]) return null;
-  const les = await haal(`teksten/${thema.land}/${thema.id}/${niveau}.json`);
+  const les = maakKlaar(await haal(`teksten/${thema.land}/${thema.id}/${niveau}.json`));
+  const land = overzicht.landen.find((l) => l.id === thema.land);
+  return {
+    les, thema, land, fotos: overzicht.fotos,
+    waar: `${thema.titel} · ${land.naam}`,   // staat boven de titel
+    kopfoto: { src: `fotos/lezen/${thema.foto}.webp`, midden: overzicht.fotos[thema.foto].midden },
+  };
+}
 
-  // Elke vraag krijgt een nummer. Dat loopt door over alle delen, net als in een examen.
+// Maakt de les die bij een code van de tekstgenerator hoort. Dezelfde code geeft altijd dezelfde les.
+async function haalGemaakteLes(code) {
+  const gelezen = Tekstmaker.leesCode(code);
+  if (!gelezen) return null;
+  const bouwstenen = await Tekstmaker.haalBouwstenen(gelezen.niveau);
+  try {
+    const { les, thema } = Tekstmaker.maakLes(bouwstenen, gelezen);
+    return { les: maakKlaar(les), thema, fotos: {}, waar: `${thema.titel} · ${thema.genre}`, kopfoto: { src: `fotos/${thema.foto}.webp`, midden: 'center' } };
+  } catch (fout) {
+    console.info(`${code}: ${fout.message}`);   // deze code bestaat niet
+    return null;
+  }
+}
+
+// Elke vraag krijgt een nummer. Dat loopt door over alle delen, net als in een examen.
+function maakKlaar(les) {
   let nr = 0;
   les.delen.forEach((deel, i) => {
     deel.nr = i + 1;
@@ -44,9 +71,9 @@ async function haalLeesles(overzicht) {
   });
   les.aantal = nr;
   les.punten = tel(les.delen, (deel) => deel.vragen.length * deel.punt);
-  les.taal = ['a1', 'a2'].includes(niveau) ? 'nl' : 'en';   // de taal van de opdrachten
-  les.uitlegtaal = niveau === 'b2' ? 'en' : 'nl';           // de taal van de uitleg bij een antwoord
-  return { les, thema, land: overzicht.landen.find((l) => l.id === thema.land), fotos: overzicht.fotos };
+  les.taal = ['a1', 'a2'].includes(les.niveau) ? 'nl' : 'en';   // de taal van de opdrachten
+  les.uitlegtaal = les.niveau === 'b2' ? 'en' : 'nl';           // de taal van de uitleg bij een antwoord
+  return les;
 }
 
 // Telt iets op, bijvoorbeeld alle punten van alle delen
@@ -84,7 +111,7 @@ function maakFoto(foto, naam, laden = 'lazy') {
   const licentie = foto.licentieadres ? maak('a', { href: foto.licentieadres }, foto.licentie) : foto.licentie;
   return maak('figure', { class: `foto ${foto.hoog > foto.breed ? 'staand' : 'liggend'}` },
     maak('img', { src: `fotos/lezen/${naam}.webp`, alt: foto.alt, width: foto.breed, height: foto.hoog, loading: laden, style: `object-position: ${foto.midden}` }),
-    maak('figcaption', {}, `${foto.bijschrift}. Foto: `, maak('a', { href: foto.adres }, foto.maker), ' (', licentie, ')'));
+    maak('figcaption', {}, `${foto.bijschrift}. ${foto.soort ?? 'Foto'}: `, maak('a', { href: foto.adres }, foto.maker), ' (', licentie, ')'));
 }
 
 // Maakt van een tekst uit de JSON een stukje pagina. Er zijn drie vormen:

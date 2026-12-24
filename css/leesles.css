@@ -1,5 +1,6 @@
 /* English Hub: de opmaak van een leesles (leesles.html).
    De kleuren, letters, knoppen en kaarten komen uit huisstijl.css.
+   Hoe de tekst zelf eruitziet, staat in tekst.css.
    De balk met stappen en het donkerblauwe vak komen uit les.css.
    Blauw betekent goed en oranje betekent fout. Er staat altijd ook een woord bij. */
 
@@ -27,46 +28,6 @@
 .delenlijst { margin-top: 0.6rem; }
 .delenlijst li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding-block: 0.55rem; border-top: 1px solid var(--lijn); }
 .delenlijst .zacht { font-size: 1.0625rem; }
-
-
-/* ---------- De tekst: rustig en goed te lezen ---------- */
-
-.leesblad { padding: 1.35rem 1.15rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); }
-.leesblad > .tekst { max-width: 41rem; margin-inline: auto; }
-
-.genre { margin: 0; color: var(--zacht); font-size: 1rem; }
-.tekst h2 { margin-top: 0.35rem; font-size: 1.5rem; }
-.alineas { display: grid; gap: 1rem; margin-top: 1rem; }
-.alineas p { margin: 0; line-height: 1.7; }
-.genummerd { position: relative; padding-left: 1.9rem; }
-.alineanummer { position: absolute; top: 0.1em; left: 0; color: var(--blauw-donker); font-size: 1rem; font-weight: 700; }
-
-.foto { margin: 1rem 0 0; }
-.foto img { width: 100%; height: auto; max-height: 21rem; border-radius: 12px; object-fit: cover; }
-.foto.staand img { width: auto; max-width: 100%; max-height: 24rem; }
-.foto figcaption { margin-top: 0.4rem; color: var(--zacht); font-size: 1rem; line-height: 1.45; }
-.foto a { color: var(--blauw); text-decoration: underline; text-underline-offset: 0.15em; }
-
-/* Moeilijke woorden onder de tekst */
-.woordenlijst { display: grid; gap: 0 2rem; margin-top: 1.4rem; padding: 0.4rem 1rem; border-radius: 12px; background: var(--mist); font-size: 1.0625rem; line-height: 1.4; }
-.woordenlijst div { display: grid; grid-template-columns: minmax(min-content, 2fr) 3fr; gap: 0.75rem; padding-block: 0.45rem; }
-.woordenlijst div + div { border-top: 1px solid var(--lijn); }
-.woordenlijst dt { font-weight: 700; }
-.woordenlijst dd { color: var(--zacht); }
-.noot { margin: 1rem 0 0; color: var(--zacht); font-size: 1.0625rem; }
-
-/* Een poster, zoals op een prikbord */
-.poster .alineas { gap: 0.5rem; padding: 1.25rem 1rem; border: 2px solid var(--navy); border-radius: 12px; text-align: center; }
-
-/* Korte teksten met een letter ervoor */
-.kort { padding-top: 1rem; border-top: 1px solid var(--lijn); }
-.alineas .kort:first-child { padding-top: 0; border-top: 0; }
-.kort h3 { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.4rem; font-size: 1.1875rem; }
-
-.letter { display: grid; place-items: center; flex: none; width: 1.9rem; height: 1.9rem; border-radius: 8px; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; font-weight: 700; line-height: 1; letter-spacing: 0; }
-
-/* Het stukje tekst waar het antwoord staat */
-mark { padding-block: 0.1em; border-radius: 4px; background: #ffe9a8; color: inherit; scroll-margin-block: 6rem; }
 
 
 /* ---------- Voordat je gaat lezen ---------- */
@@ -233,10 +194,6 @@ textarea.invoer.heel { min-height: 6rem; border-width: 1.5px; border-color: var(
   .schermkop h1 { font-size: 2rem; }
   .naast-elkaar { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .naast-elkaar > :only-child { grid-column: 1 / -1; }
-  .leesblad { padding: 2.25rem 2rem; }
-  .tekst h2 { font-size: 1.75rem; }
-  .woordenlijst { grid-template-columns: 1fr 1fr; padding-inline: 1.25rem; }
-  .woordenlijst div:nth-child(2) { border-top: 0; }
   .voorkaart { grid-template-columns: 2.25rem 1fr; gap: 1.1rem; }
   .koppels li { grid-template-columns: 10rem minmax(0, 22rem) 1fr; align-items: center; }
   .koppels .oordeel:empty { display: block; }
@@ -263,7 +220,6 @@ textarea.invoer.heel { min-height: 6rem; border-width: 1.5px; border-color: var(
 /* ---------- De uitslag op papier ---------- */
 
 @media print {
-  @page { size: A4; margin: 15mm; }
   body, .leesles { min-height: 0; background: #fff; font-size: 11pt; }
   .lesbalk, .lesvoet, .knoppen, .nog-open .punten { display: none; }
   main { max-width: none; padding: 0; }

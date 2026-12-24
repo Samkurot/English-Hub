@@ -1,0 +1,2389 @@
+{
+  "niveau": "b2",
+  "doelen": [
+    "Follow a longer text with a clear line of thought.",
+    "Read between the lines: attitude, tone and purpose.",
+    "Work out the meaning of words from the context.",
+    "Discuss an idea and weigh the arguments."
+  ],
+  "noot": "This text was made by the text generator. The people and events are fictional.",
+  "onderwerpen": [
+    {"id":"sport", "nl":"Sport", "en":"Sport", "icoon":"soccer-ball", "foto":"a2-vroeger"},
+    {"id":"reizen", "nl":"Reizen", "en":"Travel", "icoon":"airplane", "foto":"ballon"},
+    {"id":"eten", "nl":"Eten en koken", "en":"Food", "icoon":"pizza", "foto":"a1-hoeveel"},
+    {"id":"dieren", "nl":"Dieren", "en":"Animals", "icoon":"dog", "foto":"a1-zijn"},
+    {"id":"school", "nl":"School en vrienden", "en":"School and friends", "icoon":"backpack", "foto":"a1-mensen"},
+    {"id":"muziek", "nl":"Muziek en film", "en":"Music and film", "icoon":"guitar", "foto":"a1-nu"},
+    {"id":"telefoon", "nl":"Telefoon en internet", "en":"Phones and the internet", "icoon":"mobile-phone", "foto":"a2-mensen"},
+    {"id":"winkelen", "nl":"Winkelen en werk", "en":"Shopping and work", "icoon":"shopping-bags", "foto":"a2-hoeveel"},
+    {"id":"natuur", "nl":"Natuur en weer", "en":"Nature and weather", "icoon":"deciduous-tree", "foto":"berg"},
+    {"id":"spanning", "nl":"Spanning", "en":"Mystery", "icoon":"magnifying-glass-tilted-left", "foto":"vuurtoren"}
+  ],
+  "lijsten": {
+    "mens": [
+      {"n":"Mia", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Zoe", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Ella", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Ruby", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Amara", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Layla", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Sofia", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Emma", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Nina", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Priya", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Hannah", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Grace", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Jade", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Freya", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Aisha", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Lily", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij"},
+      {"n":"Leo", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Sam", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Noah", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Omar", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Ben", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Adam", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Jack", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Ravi", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Luca", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Finn", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Kofi", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Daniel", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Max", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Theo", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Yusuf", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"},
+      {"n":"Oscar", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij"}
+    ],
+    "docent": [
+      {"n":"Mrs Patel", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Anita", "i":"A.P."},
+      {"n":"Mrs Young", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Carol", "i":"C.Y."},
+      {"n":"Ms Reed", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Holly", "i":"H.R."},
+      {"n":"Mrs Cook", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Janet", "i":"J.C."},
+      {"n":"Ms Lopez", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Elena", "i":"E.L."},
+      {"n":"Mrs Khan", "he":"she", "him":"her", "his":"her", "kind":"girl", "nl":"zij", "kort":"Nabila", "i":"S.K."},
+      {"n":"Mr Cole", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Peter", "i":"P.C."},
+      {"n":"Mr Green", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Alan", "i":"A.G."},
+      {"n":"Mr Shah", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Vijay", "i":"V.S."},
+      {"n":"Mr Wood", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Simon", "i":"S.W."},
+      {"n":"Mr Ellis", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"David", "i":"D.E."},
+      {"n":"Mr Adeyemi", "he":"he", "him":"him", "his":"his", "kind":"boy", "nl":"hij", "kort":"Tunde", "i":"T.A."}
+    ],
+    "stad": ["Leeds", "Bristol", "Bath", "York", "Cardiff", "Glasgow", "Belfast", "Brighton", "Oxford", "Norwich", "Liverpool", "Sheffield"],
+    "dag": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "schooldag": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+  },
+  "plannen": [
+    {
+      "code": "S1",
+      "onderwerp": "sport",
+      "genre": "Opinion article",
+      "titel": ["In Praise of Losing", "What {verlies.groot} Defeats Taught Me", "The Worst Team in the League"],
+      "intro": "The writer’s {fam} plays for a team that never wins. Why is that worth writing about?",
+      "feiten": {
+        "a": "@mens",
+        "coach": "@docent",
+        "stad": "@stad",
+        "dag": ["Saturday", "Sunday"],
+        "fam": ["nephew", "neighbour", "godson"],
+        "verlies": [{"n":"fourteen", "groot":"Fourteen"},{"n":"sixteen", "groot":"Sixteen"},{"n":"nineteen", "groot":"Nineteen"}],
+        "sport": ["football", "hockey", "lacrosse"],
+        "jongen": [{"n":"Leo", "x":1},{"n":"Sam", "x":1},{"n":"Finn", "x":1},{"n":"Kofi", "x":1}],
+        "uitslag": ["eleven", "nine", "twelve"],
+        "weer": ["in sideways rain", "in a biting wind", "in thick fog"],
+        "eten": ["crisps", "biscuits", "orange segments"],
+        "kritiek": [
+          {"id":"echt", "n":"life rewards winners, and children had better get used to it", "k":"Children should learn early that results count"},
+          {"id":"talent", "n":"gifted children become bored in a team that has no ambition", "k":"Talented players may lose interest"},
+          {"id":"lui", "n":"praising children for losing simply makes them lazy", "k":"Too much praise takes away the need to try"}
+        ],
+        "slot": [
+          {
+            "id": "winst",
+            "n": "Last {dag}, something unthinkable happened: they won. The parents went wild. The players, I noticed, celebrated for about a minute and then asked who had brought the {eten}.",
+            "k": "They were less impressed by the victory than the adults"
+          },
+          {
+            "id": "gelijk",
+            "n": "Last {dag}, something unthinkable happened: they drew. The parents went wild. The players, I noticed, shook hands and then asked who had brought the {eten}.",
+            "k": "They were less impressed by the result than the adults"
+          }
+        ]
+      },
+      "tekst": [
+        [
+          "@open My {fam} {jongen} plays {sport} for what is, statistically speaking, the worst team in {stad}. This season, they have lost {verlies} matches in a row.",
+          "@langs I know, because I have stood beside the pitch for most of them, usually {weer}, clapping politely while the other side scored yet again.",
+          "@wacht At first, I went out of a sense of duty. Now I would not miss it for the world."
+        ],
+        [
+          "@verwacht What I had expected to see was misery: tears, slammed doors, perhaps a gradual loss of interest. What I saw instead was a group of twelve-year-olds who were getting visibly better, week after week, at something that is hard to put into words.",
+          [
+            "@voorbeeld After their heaviest defeat, by {uitslag} goals, I overheard {a}, the captain, telling the others exactly what had gone well. It was a short list, but it was an honest one.",
+            "@voorbeeld On the day that they lost by {uitslag} goals, I overheard {a}, the captain, asking everybody to name one thing that had gone better than the week before. Nobody had to think for long."
+          ],
+          "@volwassen I have sat through meetings with highly paid adults who could not have done the same."
+        ],
+        [
+          "@studie We tend to treat losing as an accident on the way to success, something to be fixed as quickly as possible. I have come to believe that it is a skill in its own right.",
+          "@leer To lose well, you need to look at your own mistakes without looking away, to congratulate somebody whom you would rather ignore, and to turn up again seven days later. None of that is taught by winning.",
+          "@kampioen On the contrary, the unbeaten team at the top of the table strikes me as the most nervous group of children in the league. They have everything to lose, and they know it."
+        ],
+        [
+          "@kritiek There are, of course, objections. A father whom I spoke to put it bluntly: {kritiek}.",
+          "@toegeven He has a point, up to a point. Nobody wants to raise children who shrug at failure, and I would be lying if I claimed that these players do not care. They do.",
+          "@verschil But caring about the result is one thing, and being crushed by it is quite another. {^coach}, their coach, sums it up in one sentence that ought to be printed on every changing-room door: “The score tells you what happened, not who you are.”"
+        ],
+        [
+          "@ouders If anybody needs a lesson, it is not the players but the people behind the line. It is the adults who shout at referees, who analyse every pass in the car on the way home, and who ask “Did you win?” before they ask “Did you enjoy it?”",
+          "@bekentenis I should know. I used to be one of them."
+        ],
+        ["@slot {slot}", "@eind It took me a whole season to understand what they had apparently known all along."]
+      ],
+      "v": [
+        [
+          "h",
+          "eind",
+          "What is the writer’s main argument?",
+          "Learning to deal with defeat is valuable in itself",
+          [
+            "Children should not take part in competitions at all",
+            "A good coach can turn any team into a winning team",
+            "Losing is only useful if you win in the end"
+          ]
+        ],
+        [
+          "h",
+          "studie",
+          "Which statement would the writer most probably agree with?",
+          "You can learn things from losing that winning does not teach",
+          [
+            "Results in youth sport should be kept secret",
+            "Parents should play a bigger role during matches",
+            "Teams should be made up of equally strong players"
+          ]
+        ],
+        [
+          "k",
+          "wacht",
+          "tussen",
+          "How has the writer’s attitude to the matches changed?",
+          "What started as an obligation has become a pleasure",
+          ["What started as a hobby has become a job", "What started with enthusiasm has become a burden", "What started as a joke has become a serious problem"]
+        ],
+        [
+          "k",
+          "verwacht",
+          "detail",
+          "What surprised the writer about the team?",
+          "The defeats did not make the players give up",
+          [
+            "The players hid their sadness from the coach",
+            "The players were older than the writer had expected",
+            "The team did not realise how badly it was playing"
+          ]
+        ],
+        [
+          "k",
+          "volwassen",
+          "tussen",
+          "Why does the writer mention the meetings?",
+          "To show that the captain did something that many adults cannot do",
+          [
+            "To complain about the writer’s own working conditions",
+            "To explain why the writer had so little time for sport",
+            "To suggest that adults should do more team sports"
+          ]
+        ],
+        [
+          "k",
+          "kampioen",
+          "detail",
+          "What does the writer say about the best team in the league?",
+          "Success has put the players under pressure",
+          ["They deserve more respect than they get", "They do not take the other teams seriously", "They have won because of an unfair system"]
+        ],
+        [
+          "k",
+          "kritiek",
+          "detail",
+          "What is the father’s objection?",
+          "{kritiek.k}",
+          ["{kritiek~1.k}", "{kritiek~2.k}", "The coach does not have enough experience"]
+        ],
+        [
+          "k",
+          "toegeven",
+          "tussen",
+          "How does the writer react to the father’s objection?",
+          "The writer partly agrees, but adds an important difference",
+          ["The writer rejects it without giving any convincing reason", "The writer accepts it and changes sides", "The writer pretends not to understand it"]
+        ],
+        [
+          "k",
+          "ouders",
+          "detail",
+          "What does the writer criticise in the parents?",
+          "They care more about the score than about the fun",
+          [
+            "They are never there when their children play",
+            "They refuse to drive their children to matches",
+            "They pay the referees too little respect and money"
+          ]
+        ],
+        [
+          "k",
+          "bekentenis",
+          "tussen",
+          "What does the writer admit here?",
+          "That the criticism applies to the writer too",
+          ["That the writer has never understood the rules", "That the writer used to be a referee", "That the writer’s own children do not play any sport"]
+        ],
+        [
+          "k",
+          "slot",
+          "detail",
+          "What did the writer notice about the players at the end?",
+          "{slot.k}",
+          [
+            "They were too tired to understand the result",
+            "They blamed the other team for the result",
+            "They were disappointed with the way in which they had played"
+          ]
+        ],
+        ["m", "open", "in a row", "one after the other",["on the same field", "without good reason", "in a very short time"]],
+        [
+          "m",
+          "wacht",
+          "out of a sense of duty",
+          "because it felt like something that had to be done",
+          ["because it promised to be exciting", "because somebody had paid for it", "because there was nothing better to do that day"]
+        ],
+        ["m", "verwacht", "gradual", "happening slowly",["happening suddenly", "happening in secret", "happening for the first time"]],
+        ["m", "voorbeeld", "overheard", "heard by chance",["heard too late", "misunderstood", "heard from somebody else"]],
+        ["m", "kampioen", "unbeaten", "that has not lost",["that has not been noticed", "that has not trained", "that is not liked"]],
+        ["m", "kritiek", "bluntly", "in a direct way",["in a polite way", "in a funny way", "in a confused way"]],
+        ["m", "verschil", "crushed", "deeply hurt",["pleasantly surprised", "slightly irritated", "suddenly inspired"]],
+        ["m", "eind", "apparently", "as it now seems",["without any doubt", "in the opinion of experts", "much to their regret"]]
+      ],
+      "s": [
+        [
+          "The writer goes to watch a team that has lost {verlies} matches. At first, the writer only went [[because/as/since|A reason follows: “because it felt like a duty”.]] it felt like a duty, but things have changed [[since|“Since then” means: from that moment until now.]] then.",
+          "The young players are [[not/never/hardly/rarely/seldom|They do care, but they do not let a defeat destroy them.]] destroyed by a defeat. [[Instead/Rather/Afterwards/Then|“Instead” introduces what they do in place of giving up.]], they look at what went well and what went wrong.",
+          "According [[to|The fixed expression is “according to”.]] the writer, losing is a skill, and it is one [[that/which|A relative pronoun is needed: “one that you have to learn”.]] you have to learn."
+        ],
+        [
+          "Some people do not agree [[with|You agree or disagree “with” a person or an idea.]] this. The writer admits that results matter, but thinks that parents should pay less attention [[to|The fixed expression is “pay attention to”.]] them.",
+          "If parents asked about the fun first, their children [[would/might/could|A second conditional: “If parents asked …, children would enjoy …”.]] enjoy sport even more."
+        ]
+      ],
+      "w": [
+        ["a defeat", "a match that you lose", "defeat"],
+        ["a skill", "something that you can do well because you have practised it", "a skill"],
+        ["an objection", "a reason why somebody disagrees", "objections"],
+        ["a sense of duty", "the feeling that you have to do something", "sense of duty"],
+        ["the pitch", "the field on which a match is played", "the pitch"],
+        ["misery", "great unhappiness", "misery"],
+        ["honest", "telling the truth", "honest"],
+        ["to congratulate", "to tell somebody that you are happy about their success", "congratulate"],
+        ["to shrug", "to lift your shoulders to show that you do not care", "shrug"],
+        ["a referee", "the person who makes sure that players follow the rules", "referees"],
+        ["to tend to", "to do something usually", "tend to"],
+        ["on the contrary", "exactly the opposite is true", "on the contrary"],
+        ["to ignore", "to pay no attention to", "ignore"],
+        ["to celebrate", "to do something special because you are happy", "celebrated"],
+        ["unthinkable", "impossible to imagine", "unthinkable"]
+      ],
+      "voorspel": {
+        "tekst": "The title suggests that something bad can have a good side. What will the writer say about losing, do you think?",
+        "opties": ["It teaches you things that winning cannot teach.", "It is always the fault of the coach.", "It should be avoided at any price."],
+        "terug": "The writer sees losing as a skill, although not everybody agrees."
+      },
+      "stelling": "We learn more from failure than from success.",
+      "na": {
+        "vragen": [
+          "Think of something at which you failed. What did it teach you, if anything?",
+          "The coach says: “The score tells you what happened, not who you are.” Does that also apply to marks at school?",
+          "Do parents put too much pressure on children who do sports? Give an example."
+        ],
+        "hulp": ["Looking back, I realise that …", "The same could be said about …", "I agree up to a point, but …", "It depends on whether …"],
+        "taak": {
+          "kop": "Write an essay",
+          "tekst": "“Competition is good for young people.” Do you agree? Write an essay of 140 to 190 words. Discuss how competition affects motivation and friendship, and add one idea of your own. Finish with a clear conclusion.",
+          "voorbeeld": "Young people compete all the time: for marks, for a place in the team and even for likes. The question is whether that does them any good.\n\nOn the one hand, competition can be a strong motivation. Without a match on Saturday, few people would train in the rain on Tuesday. A clear goal makes it easier to keep going, and progress becomes visible.\n\nOn the other hand, competition can damage friendships. When two friends want the same place in a team, one of them will be disappointed. If they never learned how to lose, that disappointment can easily turn into jealousy.\n\nThere is one more thing to consider. Competition only works if the difference between the players is not too great. Somebody who comes last every single time will not be motivated at all.\n\nIn conclusion, I believe that competition is useful, provided that adults keep it in proportion. We should teach young people to do their best, and then to shake hands. The second lesson may well be the more important one."
+        }
+      }
+    },
+    {
+      "code": "R1",
+      "onderwerp": "reizen",
+      "genre": "Memoir",
+      "titel": ["Living Somebody Else’s Life", "The House Swap", "A Stranger’s Slippers"],
+      "intro": "For {weken} weeks, the writer lived in a stranger’s house, while the stranger lived in the writer’s. It was meant to be a cheap holiday.",
+      "feiten": {
+        "ruil": "@docent",
+        "buur": "@docent",
+        "plek": [
+          {
+            "n": "a fishing village on the coast of Norway",
+            "kort": "Norway",
+            "zicht": "a harbour full of red boats",
+            "winkel": "the fish shop",
+            "dag": "untied a boat",
+            "soort": "village"
+          },
+          {
+            "n": "a mountain village in the north of Italy",
+            "kort": "Italy",
+            "zicht": "a valley that disappeared in the mist every morning",
+            "winkel": "the bakery",
+            "dag": "fed eleven goats",
+            "soort": "village"
+          },
+          {
+            "n": "an island off the coast of Scotland",
+            "kort": "Scotland",
+            "zicht": "a grey sea with nothing behind it",
+            "winkel": "the post office",
+            "dag": "collected eggs",
+            "soort": "island"
+          },
+          {
+            "n": "a small town in the south of Portugal",
+            "kort": "Portugal",
+            "zicht": "a square with four orange trees",
+            "winkel": "the café on the corner",
+            "dag": "watered a vegetable garden",
+            "soort": "town"
+          }
+        ],
+        "weken": ["three", "four", "five"],
+        "stad": "@stad",
+        "lijst": ["seven", "nine", "eleven"],
+        "spul": [
+          {"n":"a piano that had not been tuned for decades", "k":"an instrument"},
+          {"n":"a wall covered with clocks, each showing a different time", "k":"a collection of clocks"},
+          {"n":"a shelf with forty identical notebooks, all of them full", "k":"a row of notebooks"}
+        ],
+        "briefje": [
+          {"n":"The third stair complains, but it is harmless", "k":"a stair that makes a noise"},
+          {"n":"The kitchen door is shy: push it gently", "k":"a door that is difficult to open"},
+          {"n":"The boiler sings at night. Do not be alarmed", "k":"a machine that makes a noise"}
+        ],
+        "ontdek": [
+          {
+            "n": "my neighbours, whom I had not spoken to in six years, played cards on Thursdays and had been one player short all that time",
+            "k": "The neighbours would have welcomed the writer"
+          },
+          {"n":"the old man across the street, whom I had always thought unfriendly, was simply hard of hearing", "k":"The writer had misjudged somebody"},
+          {"n":"there was a garden behind my own building, and that my key had fitted the gate all along", "k":"There was something nice close to home"}
+        ]
+      },
+      "tekst": [
+        [
+          "@open The key was under a flowerpot, exactly as {ruil} had written. I had never met {ruil.him}, and yet I was about to sleep in {ruil.his} bed, cook in {ruil.his} pans and, as it turned out, feel oddly guilty about using {ruil.his} good towels.",
+          "@ruil We had found each other on a website for house swaps. For {weken} weeks, I would live in {plek}, and {ruil.he} would live in my flat in {stad}. No money would change hands. It was, I told my friends, the perfect way to travel on a small budget."
+        ],
+        [
+          "@huis You can learn a great deal about people from their houses, provided that they are not there to explain them. There was {spul}. From the kitchen window, I looked out over {plek.zicht}.",
+          "@briefje Everywhere, I found little notes in neat handwriting. “{briefje},” said one of them. After a few days, I caught myself answering out loud.",
+          "@lijst {^ruil} had also left a list of {lijst} tasks, apologising for each of them. I had imagined long, lazy mornings. Instead, I {plek.dag} at seven o’clock, in somebody else’s boots."
+        ],
+        [
+          "@verwacht I had assumed that I would feel like a guest. What I had not foreseen was that the {plek.soort} would treat me as a kind of replacement.",
+          "@winkel In {plek.winkel}, nobody asked who I was. “Ah, you are {ruil} this month,” said the woman behind the counter, and she handed me what {ruil.he} always had.",
+          "@buur {^buur}, who lived next door, knocked every evening at six, because that was what {buur.he} had done for twenty years. We had hardly a word in common. We drank tea and watched the light fade, and I have rarely felt so little need to say something clever."
+        ],
+        [
+          "@denk It made me wonder what {ruil} was finding out about me. What do my rooms say? There is a bicycle that I never ride and a drawer full of instructions for machines that I no longer own. I had not left any notes, except one with the password for the wifi.",
+          "@niemand More uncomfortably, I realised that nobody in my own street would be knocking at six. I had lived there for six years, and I could not have told {ruil.him} the name of a single person in the building."
+        ],
+        [
+          "@thuis When I came home, the flat was spotless. On the table lay a letter of four pages. {^ruil} thanked me for “the quiet”, and then told me, in the friendliest possible way, what {ruil.he} had discovered in my absence: that {ontdek}.",
+          "@slot People sometimes ask me whether I would recommend a house swap. I always say yes, although not for the reasons that I used to give. I went away to see how somebody else lives. It took a stranger in my kitchen to show me how I did."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "slot",
+          "What did the writer gain most from the experience?",
+          "A new way of looking at life at home",
+          ["A cheap way to travel around the world", "A close friendship with the owner of the house", "A strong wish to move to {plek.kort}"]
+        ],
+        [
+          "h",
+          "slot",
+          "What is the tone of the text as a whole?",
+          "Reflective, with some gentle humour",
+          ["Angry and critical", "Factual, like a travel guide", "Nostalgic and full of regret about the past"]
+        ],
+        [
+          "k",
+          "open",
+          "tussen",
+          "How does the writer feel in the first paragraph?",
+          "Slightly uneasy about using somebody else’s things",
+          ["Disappointed by the condition of the house", "Afraid that {ruil} will suddenly come back", "Annoyed that nobody was there to help"]
+        ],
+        [
+          "k",
+          "huis",
+          "detail",
+          "What does the writer say about houses?",
+          "They tell you more when the owner is absent",
+          ["They are less interesting than their owners", "They should be explained by the people who live there", "They look the same all over the world"]
+        ],
+        [
+          "k",
+          "briefje",
+          "tussen",
+          "What does the note show about {ruil}?",
+          "{^ruil.he} has a playful way of describing problems",
+          ["{^ruil.he} does not trust visitors", "{^ruil.he} is worried that the house is dangerous", "{^ruil.he} wants the writer to repair things"]
+        ],
+        [
+          "k",
+          "lijst",
+          "detail",
+          "What was different from what the writer had expected?",
+          "The mornings were filled with work",
+          ["There were no instructions at all", "The house was much smaller", "The writer had to pay for the stay"]
+        ],
+        [
+          "k",
+          "winkel",
+          "tussen",
+          "What does the woman behind the counter mean?",
+          "The writer has taken {ruil}’s place for a while",
+          ["The writer looks very much like {ruil}", "The writer still has to pay {ruil}’s bill", "The writer should not pretend to be somebody else"]
+        ],
+        [
+          "k",
+          "buur",
+          "detail",
+          "What did the writer appreciate about the evenings with {buur}?",
+          "There was no pressure to impress anybody",
+          ["There was a lot of lively conversation", "They helped the writer to learn the language", "They were different every time"]
+        ],
+        [
+          "k",
+          "denk",
+          "tussen",
+          "What does the writer suspect about the flat?",
+          "It does not give a very flattering picture of its owner",
+          ["It is far more comfortable than {ruil}’s house", "It contains things that {ruil} might want to buy", "It is too full for a guest"]
+        ],
+        [
+          "k",
+          "niemand",
+          "detail",
+          "Which uncomfortable truth does the writer discover?",
+          "The writer hardly knows anybody at home",
+          ["The writer has been a bad guest", "The writer’s neighbours are unfriendly", "The writer has never felt at home anywhere"]
+        ],
+        ["k", "thuis", "detail", "What did {ruil}’s letter reveal?", "{ontdek.k}",["{ontdek~1.k}", "{ontdek~2.k}", "Something in the flat had been broken"]],
+        ["m", "open", "oddly", "in a strange way",["in an honest way", "extremely", "for the first time"]],
+        ["m", "huis", "provided that", "on condition that",["in spite of the fact that", "at the moment that", "as a result of the fact that"]],
+        ["m", "lijst", "lazy", "relaxed and without much activity",["dark and cold", "boring and lonely", "busy and noisy"]],
+        ["m", "verwacht", "foreseen", "expected",["hoped", "wanted", "understood"]],
+        ["m", "buur", "fade", "slowly disappear",["become brighter", "change colour", "suddenly go out"]],
+        ["m", "thuis", "spotless", "completely clean",["completely empty", "freshly painted", "in a mess"]],
+        ["m", "thuis", "in my absence", "while I was away",["without my permission", "behind my back", "in my own interest"]],
+        ["m", "slot", "recommend", "advise other people to do",["do again", "pay money for", "write about"]]
+      ],
+      "s": [
+        [
+          "The writer swapped houses [[with|You swap something “with” somebody.]] {ruil}, a person whom the writer had [[never/not|They did not know each other: “had never met”.]] met.",
+          "It was supposed [[to|The fixed structure is “be supposed to”.]] be a cheap holiday, but it turned [[out|The phrasal verb is “turn out”: the result was different from what was expected.]] to be much more than that.",
+          "People in {plek.kort} treated the writer as [[if/though|“As if” or “as though” introduces a comparison with something that is not true.]] {ruil} had simply changed faces."
+        ],
+        [
+          "The writer started to think about life at home, [[where|“Where” refers to a place: home.]] nobody knocked on the door. [[Although/Though/While/Whilst|There is a contrast between the two parts of the sentence.]] the writer had lived there for six years, the neighbours were still strangers.",
+          "If the writer [[had|A third conditional: “If the writer had stayed …, … would never have …”.]] stayed at home, this would never have become clear."
+        ]
+      ],
+      "w": [
+        ["guilty", "feeling that you have done something wrong", "guilty"],
+        ["a budget", "the amount of money that you can spend", "budget"],
+        ["to assume", "to think that something is true without proof", "assumed"],
+        ["a replacement", "a person or thing that takes the place of another", "replacement"],
+        ["uncomfortably", "in a way that makes you feel uneasy", "uncomfortably"],
+        ["a stranger", "a person whom you do not know", "stranger"],
+        ["neat", "tidy", "neat"],
+        ["harmless", "not dangerous", "harmless"],
+        ["alarmed", "suddenly worried", "alarmed"],
+        ["gently", "softly and carefully", "gently"],
+        ["decades", "periods of ten years", "decades"],
+        ["identical", "exactly the same", "identical"],
+        ["a harbour", "a safe place for boats", "harbour"],
+        ["a valley", "low land between hills or mountains", "valley"],
+        ["a counter", "the table in a shop where you pay", "counter"],
+        ["to apologise", "to say sorry", "apologising"],
+        ["rarely", "not often", "rarely"],
+        ["instructions", "information that tells you how to do something", "instructions"],
+        ["to recommend", "to say that something is good and worth doing", "recommend"]
+      ],
+      "voorspel": {
+        "tekst": "Two strangers live in each other’s houses for {weken} weeks. What will the writer discover, do you think?",
+        "opties": ["Something about the writer’s own life", "A secret about the other person’s past", "That hotels are better after all"],
+        "terug": "The writer learns at least as much about home as about the other place."
+      },
+      "stelling": "You can only understand your own life when you look at it from a distance.",
+      "na": {
+        "vragen": [
+          "What would a stranger learn about you from your room?",
+          "Would you trust somebody you have never met with your house? Why, or why not?",
+          "How well do you know the people who live near you? Is that important?"
+        ],
+        "hulp": [
+          "A stranger would probably conclude that …",
+          "I would (not) feel comfortable with …, because …",
+          "What struck me most in the text is …",
+          "It is easy to say …, but in practice …"
+        ],
+        "taak": {
+          "kop": "Write a letter",
+          "tekst": "You are going to swap houses with a student from another country for one week. Write a letter of 140 to 190 words to leave on the kitchen table. Explain two peculiar things about your home, recommend something in the neighbourhood and introduce one person whom the student should meet.",
+          "voorbeeld": "Dear Aino,\n\nWelcome to my room! I hope you had a good journey and that you managed to open the front door. It sticks when it rains, which means that it sticks most of the time. Lift it a little, then push.\n\nThere is one other thing that you should know. At a quarter to six in the morning, you will hear somebody singing. That is Mr Pinas from the ground floor, who bakes bread for a living and believes that everybody else is awake too. You will get used to it, and by Thursday you may even know the words.\n\nIf you feel like going out, skip the shopping street and take the path behind the station. After ten minutes, you will reach an old garden with a tea house that is run by volunteers. Ask for the ginger cake.\n\nFinally, please knock on the door of number 14. Mrs De Boer is eighty-six, plays chess like a professional and loves visitors who lose politely.\n\nMake yourself at home!\n\nYours,\nRobin"
+        }
+      }
+    },
+    {
+      "code": "E1",
+      "onderwerp": "eten",
+      "genre": "Feature article",
+      "titel": ["A Table for {gasten.groot} Strangers", "No Phones, No Jobs, No Small Talk", "The Cook Who Invites Everybody"],
+      "intro": "Once a month, {kok} cooks for people who have never met. There are only three rules, and one of them makes most guests nervous.",
+      "feiten": {
+        "kok": "@docent",
+        "a": "@mens",
+        "b": "@docent",
+        "stad": "@stad",
+        "gasten": [{"n":"twelve", "groot":"Twelve"},{"n":"ten", "groot":"Ten"},{"n":"fourteen", "groot":"Fourteen"}],
+        "jaren": ["three", "four", "six"],
+        "prijs": ["nine", "ten", "twelve"],
+        "plek": [
+          {"n":"a former fire station", "k":"an old fire station"},
+          {"n":"the back of a bicycle workshop", "k":"a bicycle workshop"},
+          {"n":"a greenhouse between the tomato plants", "k":"a greenhouse"},
+          {"n":"a disused railway carriage", "k":"an old railway carriage"}
+        ],
+        "begin": [
+          {
+            "n": "After moving to {stad} for work, {kok.he} ate alone for eleven months. “I was cooking for four out of habit,” {kok.he} says, “and throwing three portions away.”",
+            "k": "Being lonely in a new city"
+          },
+          {
+            "n": "After thirty years in hotel kitchens, {kok.he} realised that {kok.he} had never once seen the faces of the people for whom {kok.he} cooked. “I might as well have been feeding a wall,” {kok.he} says.",
+            "k": "Never meeting the guests at work"
+          },
+          {
+            "n": "When a power cut hit {kok.his} street, all the neighbours brought the contents of their freezers to {kok.his} kitchen. “It was the best evening that the street had ever had,” {kok.he} says, “and I thought: why wait for the next disaster?”",
+            "k": "An emergency that brought neighbours together"
+          }
+        ],
+        "vraag": [
+          {"n":"What have you changed your mind about?", "k":"a change of opinion"},
+          {"n":"What did you believe as a child that turned out to be wrong?", "k":"a childhood mistake"},
+          {"n":"What would you do if nobody was watching?", "k":"secret behaviour"}
+        ],
+        "gang": ["soup", "bread"],
+        "gast": [
+          {"n":"a surgeon and a man who has been looking for work for two years", "k":"a surgeon"},
+          {"n":"a judge and a woman who once spent a year in prison", "k":"a judge"},
+          {"n":"a mayor and a student who had voted against her", "k":"a politician"}
+        ],
+        "ruzie": ["ja", "stil"],
+        "plan": [
+          {"n":"has turned down two investors who wanted to open the same thing in ten cities", "k":"{^kok.he} is not interested in making it bigger"},
+          {"n":"refuses to appear on television, because cameras would change the conversation", "k":"{^kok.he} does not want to become famous with it"}
+        ]
+      },
+      "tekst": [
+        [
+          "@aankomst The invitation says seven o’clock, and it says nothing else. No menu, no dress code, no list of guests. At five to seven, {gasten} people are standing outside {plek} in {stad}, all pretending to read something important on their phones.",
+          "@doos It is the last time that they will do so this evening. Just inside the door stands a wooden box, and everybody knows what it is for."
+        ],
+        [
+          "@begin The host, {kok}, has been organising these dinners for {jaren} years. {begin}",
+          "@regels The rules are simple. Phones go into the box. Nobody is allowed to say what they do for a living. And before the {gang} is served, all the guests have to answer the question that is written under their plate.",
+          "@eng “That is the one that frightens people,” {kok.he} admits cheerfully. “They would rather tell you their salary.”"
+        ],
+        [
+          "@vraag Tonight, the question is: “{vraag}” There is some nervous laughter, and somebody asks for more water. Then {a}, who is easily the youngest person in the room, begins to talk, and the others put down their forks.",
+          "@stilte What follows is not exactly a conversation, at least not at first. It is more like watching ice melt. By the time the main course arrives, people are interrupting each other."
+        ],
+        [
+          "@beroep Why the ban on jobs? “Because it’s a shortcut,” {kok} explains. “You hear what somebody does, and you stop being curious. You think that you know the rest.”",
+          "@gast Last spring, {gast} talked for two hours about their fathers. They only discovered afterwards who the other person was. “If they had known,” {kok.he} says, “they would have been polite to each other. Polite is the enemy.”",
+          {
+            "als": {"ruzie":"ja"},
+            "t": [
+              "@ruzie It does not always go smoothly. Voices have been raised, and one guest left before dessert. {^kok} is not bothered. “A dinner at which nobody disagrees is just people eating at the same time.”"
+            ]
+          },
+          {
+            "als": {"ruzie":"stil"},
+            "t": [
+              "@ruzie It does not always work. There have been evenings on which the silence was heavier than the food. {^kok} is not bothered. “Silence is only awkward if you are in a hurry to end it.”"
+            ]
+          }
+        ],
+        [
+          "@geld The guests pay {prijs} pounds, or whatever they can afford; nobody checks. {^kok} hardly breaks even. All the same, {kok.he} {plan}. “It works because it is small,” {kok.he} shrugs. “You can’t mass-produce a table.”",
+          "@twijfel One might object that a single evening does not change anybody’s life, and that most of the guests will never see each other again. {^b}, who has been three times, sees it differently. “I don’t remember all the names,” {b.he} says, “but I look at people on the bus in another way now. Any of them could have been sitting next to me.”"
+        ],
+        [
+          "@slot At half past eleven, the box is opened again. For a moment, {gasten} phones light up the hall. Then something odd happens: most of them disappear into coat pockets, unread, and the talking simply continues on the pavement."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "beroep",
+          "What does {kok} want to achieve with the dinners?",
+          "That people meet each other without prejudice",
+          ["That people learn to cook for large groups", "That people make useful contacts for their work", "That people pay more attention to healthy food"]
+        ],
+        [
+          "h",
+          "slot",
+          "What is the writer’s attitude to the project?",
+          "Sympathetic, but aware of its limits",
+          ["Enthusiastic, and hoping to start something similar", "Sceptical, because it is expensive", "Neutral, without showing any feelings"]
+        ],
+        [
+          "k",
+          "aankomst",
+          "tussen",
+          "What does the first paragraph suggest about the guests?",
+          "They feel a little uncomfortable",
+          ["They have already become friends", "They are angry about the lack of information", "They are busy with their work"]
+        ],
+        ["k", "begin", "detail", "What gave {kok} the idea?", "{begin.k}",["{begin~1.k}", "{begin~2.k}", "Reading about it in a magazine"]],
+        [
+          "k",
+          "eng",
+          "tussen",
+          "What does {kok}’s remark about salaries show?",
+          "Personal questions are harder than questions about money",
+          [
+            "People are not honest with strangers about how much they earn",
+            "People think that the dinners are too expensive",
+            "People are used to talking about their feelings"
+          ]
+        ],
+        [
+          "k",
+          "stilte",
+          "detail",
+          "What does the writer compare to melting ice?",
+          "The way in which the guests slowly open up",
+          ["The speed at which the food gets cold", "The way in which the guests forget the rules", "The moment at which people start to leave"]
+        ],
+        [
+          "k",
+          "beroep",
+          "detail",
+          "Why does {kok} not want people to mention their jobs?",
+          "It makes them stop asking questions",
+          ["It makes some of the guests feel jealous", "It takes too much time", "It reminds them of their problems"]
+        ],
+        [
+          "k",
+          "gast",
+          "tussen",
+          "What does {kok} mean by “Polite is the enemy”?",
+          "Good manners can prevent a real conversation",
+          ["Guests should be ruder to each other", "Polite people are usually not honest about themselves", "Some guests behave like enemies"]
+        ],
+        [
+          "k",
+          "ruzie",
+          "tussen",
+          "How does {kok} react to difficult evenings?",
+          "{^kok.he} accepts them as part of the idea",
+          ["{^kok.he} tries to forget them quickly", "{^kok.he} blames the guests for them", "{^kok.he} changes the rules for the next evening"]
+        ],
+        [
+          "k",
+          "geld",
+          "detail",
+          "What do we learn about the business side?",
+          "{plan.k}",
+          ["{^kok.he} earns a good living with it", "{^kok.he} checks what everybody has paid", "{^kok.he} is looking for somebody who wants to invest"]
+        ],
+        [
+          "k",
+          "twijfel",
+          "detail",
+          "What effect did the dinners have on {b}?",
+          "{^b.he} looks at strangers with more interest",
+          ["{^b.he} has made a large number of new friends there", "{^b.he} remembers names better than before", "{^b.he} has started to organise dinners too"]
+        ],
+        ["m", "aankomst", "pretending", "acting as if something were true",["trying very hard", "refusing politely", "hoping that nobody will notice"]],
+        ["m", "eng", "admits", "says honestly",["says angrily", "says proudly", "says quietly"]],
+        [
+          "m",
+          "stilte",
+          "interrupting",
+          "starting to talk before others have finished",
+          ["listening to others with great attention", "asking each other to be a little quieter", "saying nothing at all to each other"]
+        ],
+        ["m", "beroep", "a ban on", "a rule that forbids",["a preference for", "a discussion about", "an interest in"]],
+        ["m", "beroep", "a shortcut", "a quicker but less complete way",["a dangerous mistake", "a polite way to start a conversation", "a good beginning"]],
+        ["m", "geld", "breaks even", "earns just enough to cover the costs",["loses a great deal of money every time", "makes a large profit", "pays the staff"]],
+        ["m", "geld", "all the same", "in spite of that",["for that reason", "in the same way", "at the same time"]],
+        ["m", "twijfel", "object", "say that you disagree",["prove that it is true", "explain in detail", "hope"]],
+        ["m", "slot", "odd", "strange",["sad", "dangerous", "typical"]]
+      ],
+      "s": [
+        [
+          "Once a month, {kok} cooks for {gasten} people [[who/that|A relative pronoun for people: “people who do not know each other”.]] do not know each other. The guests have to leave their phones in a box and are [[not/never|A rule: they “are not allowed to” talk about work.]] allowed to talk about their work.",
+          "{^kok} believes that people stop [[being/feeling|After “stop”, use the -ing form: “stop being curious”.]] curious as soon [[as|The fixed expression is “as soon as”.]] they hear what somebody does for a living."
+        ],
+        [
+          "The dinners do not make {kok} rich, but {kok.he} is not interested [[in|The fixed expression is “interested in”.]] growing.",
+          "[[Although/Though/While/Whilst|There is a contrast between the two parts of the sentence.]] most guests never meet again, the evenings do have [[an/some|“Effect” starts with a vowel sound: “an effect”.]] effect.",
+          "If the guests [[had|A third conditional: “If they had known …, they would have been …”.]] known more about each other, they would have been more careful."
+        ]
+      ],
+      "w": [
+        ["a ban", "a rule that says that something is not allowed", "the ban"],
+        ["curious", "wanting to know more", "curious"],
+        ["a habit", "something that you do regularly without thinking", "habit"],
+        ["for a living", "as your job", "for a living"],
+        ["a salary", "the money that you get for your work", "salary"],
+        ["awkward", "embarrassing, uncomfortable", "awkward"],
+        ["a host", "a person who receives guests", "the host"],
+        ["former", "that used to be something in the past", "former"],
+        ["a dress code", "rules about what you should wear", "dress code"],
+        ["to frighten", "to make somebody afraid", "frightens"],
+        ["cheerfully", "in a happy way", "cheerfully"],
+        ["smoothly", "without problems", "smoothly"],
+        ["a surgeon", "a doctor who does operations", "surgeon"],
+        ["a judge", "a person who makes decisions in a court", "a judge"],
+        ["a mayor", "the head of a town or city", "mayor"],
+        ["to mass-produce", "to make in very large numbers", "mass-produce"],
+        ["the pavement", "the path at the side of a street", "pavement"],
+        ["to afford", "to have enough money for", "afford"],
+        ["a power cut", "a period without electricity", "power cut"]
+      ],
+      "voorspel": {
+        "tekst": "At this dinner, nobody is allowed to talk about their job. Why not, do you think?",
+        "opties": ["Because it makes people judge each other too quickly", "Because work is boring", "Because some guests are famous"],
+        "terug": "According to the cook, people stop being curious when they know what somebody does."
+      },
+      "stelling": "You can have a better conversation with a stranger than with a friend.",
+      "na": {
+        "vragen": [
+          "How would you answer the question under the plate?",
+          "“Polite is the enemy.” In which situations is it better to be polite than honest?",
+          "Which people would you like to put together at one table, and why?"
+        ],
+        "hulp": [
+          "If I am honest, I would say that …",
+          "It is more important to be … when …",
+          "It would be interesting to see …",
+          "What I find convincing is … What I doubt is …"
+        ],
+        "taak": {
+          "kop": "Write an article",
+          "tekst": "Your school magazine asks: “What makes a good conversation?” Write an article of 140 to 190 words. Give your opinion, support it with examples and give your readers one practical piece of advice.",
+          "voorbeeld": "The Art of Asking One More Question\n\nWhen did you last have a really good conversation? I had mine on a delayed train, with a woman who repaired church organs. I knew nothing about organs. After forty minutes, I knew why some of them breathe.\n\nWhat made it so good? In my view, it was not her job but the fact that neither of us was in a hurry. Most of our conversations are more like table tennis: you hit something back as quickly as you can. While the other person is talking, you are already thinking of your own story.\n\nPhones do not help, of course, but it would be too easy to put all the blame on them. My grandparents can ignore each other perfectly well without one.\n\nSo here is my advice. Next time somebody tells you something, do not answer with “Me too”. Ask one more question. Then be quiet for three seconds, even if it feels strange. You will be surprised by what people say when somebody is actually waiting for it."
+        }
+      }
+    },
+    {
+      "code": "D1",
+      "onderwerp": "dieren",
+      "genre": "Profile",
+      "titel": ["The Woman Who Finds Them", "Lost: One {dier.kort}", "Looking for {naam}"],
+      "intro": "{b} looks for missing pets, and it is a real job. We spent a day with her.",
+      "feiten": {
+        "b": [{"n":"Ms Reed", "x":1},{"n":"Mrs Khan", "x":1},{"n":"Ms Lopez", "x":1},{"n":"Mrs Cook", "x":1}],
+        "eig": "@mens",
+        "stad": "@stad",
+        "naam": ["Biscuit", "Nelson", "Pepper", "Olive"],
+        "uren": ["sixty", "seventy", "fifty"],
+        "jaren": ["seven", "nine", "eleven"],
+        "procent": ["seventy", "seventy-five", "eighty"],
+        "dier": [
+          {
+            "n": "a cat",
+            "kort": "Cat",
+            "w": "cat",
+            "plek": "inside the wall of a half-finished house three doors away",
+            "hoe": "a builder had closed a hole without looking",
+            "k": "in a building nearby"
+          },
+          {
+            "n": "a tortoise",
+            "kort": "Tortoise",
+            "w": "tortoise",
+            "plek": "under a pile of leaves, less than twenty metres from the back door",
+            "hoe": "nobody had thought of looking so close",
+            "k": "almost at home"
+          },
+          {
+            "n": "a parrot",
+            "kort": "Parrot",
+            "w": "parrot",
+            "plek": "on the windowsill of an old people’s home, where it was entertaining the residents",
+            "hoe": "they had assumed that it was a gift",
+            "k": "in a home for older people"
+          }
+        ],
+        "vroeger": [
+          {"n":"a police officer", "k":"She worked for the police", "les":"“People lie to the police,” she says, “but animals never do.”"},
+          {
+            "n": "a tax inspector",
+            "k": "She checked people’s finances",
+            "les": "“In both jobs you look for something that has disappeared,” she says, “but this time people are happy when I find it.”"
+          },
+          {
+            "n": "a librarian",
+            "k": "She worked with books",
+            "les": "“It’s the same skill,” she says. “You have to know where something is likely to be when it isn’t where it should be.”"
+          }
+        ],
+        "spul": [
+          {"n":"a thermos flask, a stethoscope and a bag of dried fish", "k":"dried fish"},
+          {"n":"a torch, a folding ladder and a jar of peanut butter", "k":"peanut butter"},
+          {"n":"a pair of binoculars, a blanket and a tin of sardines", "k":"sardines"}
+        ],
+        "betaal": [
+          {"n":"She charges by the day, and nothing at all to children and pensioners.", "k":"Some people do not have to pay"},
+          {"n":"She asks for a fixed price, but she sends the money back if she fails.", "k":"You only pay when she is successful"}
+        ]
+      },
+      "tekst": [
+        [
+          "@telefoon The phone rings at ten past six in the morning, and {b} is out of bed before the second ring. “The first {uren} hours matter most,” she explains, pulling on her boots. “After that, people start looking in the wrong places, because they have already looked in the right ones. Badly.”",
+          "@werk {^b} is a pet detective. It sounds like something out of a children’s film, and she has heard all the jokes. For {jaren} years, she has been tracking down missing animals in and around {stad}, and according to her own records, she finds about {procent} per cent of them."
+        ],
+        [
+          "@vroeger She used to be {vroeger}. {vroeger.les}",
+          "@spul In the back of her van, there are no nets or cages. There is {spul}. “Technology is overrated,” she says. “I had a drone once. It was chased away by a seagull.”"
+        ],
+        [
+          "@zaak Today’s client is {eig}, whose {dier.w}, {naam}, has been missing since the weekend. {^eig.he} has hardly slept. There are posters on every lamppost, with a phone number that is one digit short.",
+          "@rustig {^b} notices it immediately, but she does not mention it until {eig.he} has finished {eig.his} tea. She asks the same questions two or three times, in different words. It takes me a while to realise that she is not testing {eig.his} memory. She is calming {eig.him} down."
+        ],
+        [
+          "@mens “The animal is usually the easy part,” she tells me when we are outside. “It’s behaving like an animal. It’s the people who need explaining.” Owners, she says, tend to search where they would hide themselves. They shout, although a frightened animal stays away from noise. And they feel guilty, so they invent dramatic stories: thieves, foxes, a stranger in a white van.",
+          "@saai “The truth is nearly always more boring, and nearly always closer to home.”"
+        ],
+        [
+          "@zoek We walk for five hours. {^b} kneels, listens, waits. Twice I am convinced that we have found something, and twice I am wrong. She never says so; she just raises an eyebrow and moves on.",
+          "@vond Then, at twenty past four, she holds up her hand. {^naam} is sitting {dier.plek}. It turns out that {dier.hoe}.",
+          "@blij {^eig} cannot speak. {^b} looks the other way and starts to tidy up her van, which was perfectly tidy already."
+        ],
+        [
+          "@betaal What does all this cost? {betaal} “I’ll never be rich,” she admits, “but then again, how many people get hugged at work?”",
+          "@niet On the way back, I ask about the animals that she does not find. For the first time that day, she takes a moment to answer. “I keep their pictures,” she says. “Not to feel sad. Every now and then, one of them walks back in after a year, as if nothing had happened. I like to be ready.”"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "mens",
+          "What is the main impression that we get of {b}?",
+          "She understands people at least as well as animals",
+          ["She prefers animals because she does not like people", "She takes risks that other detectives avoid", "She is mainly interested in modern equipment"]
+        ],
+        [
+          "h",
+          "saai",
+          "Which title would also fit this article?",
+          "Closer Than You Think",
+          ["Never Trust a Stranger", "Animals That Behave Like People", "Why Pets Run Away From Home"]
+        ],
+        [
+          "k",
+          "telefoon",
+          "detail",
+          "Why do people look in the wrong places, according to {b}?",
+          "They did not search properly the first time",
+          ["They simply follow the advice of their neighbours", "They are too tired to think clearly", "They do not know their own animal"]
+        ],
+        ["k", "vroeger", "detail", "What do we learn about {b}’s former job?", "{vroeger.k}",["{vroeger~1.k}", "{vroeger~2.k}", "She trained animals for films"]],
+        [
+          "k",
+          "spul",
+          "tussen",
+          "Why does {b} mention the drone?",
+          "To show that expensive tools are not always useful",
+          ["To explain how she once found a missing bird with it", "To complain that somebody stole it", "To prove that she keeps up with the times"]
+        ],
+        [
+          "k",
+          "zaak",
+          "tussen",
+          "What does the detail about the posters tell us?",
+          "{eig} was too upset to notice a mistake",
+          ["{eig} did not want anybody to call", "{eig} had asked a child to make the posters", "{eig} had used an old phone number"]
+        ],
+        [
+          "k",
+          "rustig",
+          "detail",
+          "Why does {b} repeat her questions?",
+          "To help {eig} to relax",
+          ["To find out if {eig} is lying", "To hide that she has no plan", "To write everything down correctly"]
+        ],
+        [
+          "k",
+          "mens",
+          "detail",
+          "What mistake do owners often make?",
+          "They behave in a way that keeps the animal away",
+          ["They wait much too long before they start to search", "They ask too many people to help them", "They forget what their animal looks like"]
+        ],
+        [
+          "k",
+          "zoek",
+          "tussen",
+          "How does {b} treat the writer during the search?",
+          "She corrects mistakes without a word",
+          ["She gets impatient and walks away from the writer", "She asks for help all the time", "She explains every step in detail"]
+        ],
+        ["k", "vond", "detail", "Where was the animal?", "{^dier.k}",["{^dier~1.k}", "{^dier~2.k}", "In a white van"]],
+        [
+          "k",
+          "blij",
+          "tussen",
+          "Why does {b} tidy up her van?",
+          "She wants to give {eig} a private moment",
+          ["She is in a hurry to go home", "She is annoyed about the mess", "She is looking for something she has lost"]
+        ],
+        [
+          "k",
+          "betaal",
+          "detail",
+          "What do we learn about her prices?",
+          "{betaal.k}",
+          ["{betaal~1.k}", "She charges more for difficult animals", "She has become rich with her work"]
+        ],
+        [
+          "k",
+          "niet",
+          "detail",
+          "Why does {b} keep the pictures?",
+          "She does not completely give up hope",
+          ["She wants to learn from her own mistakes", "She uses them to advertise her work", "She has to show them to the police"]
+        ],
+        ["m", "werk", "tracking down", "finding after a search",["taking care of", "selling", "taking pictures of"]],
+        ["m", "spul", "overrated", "not as good as people think",["too expensive", "difficult to use", "better than people think"]],
+        ["m", "zaak", "client", "a person who pays for a service",["a person who works for you", "a neighbour", "a member of the same family"]],
+        ["m", "mens", "tend to", "usually do",["refuse to", "are allowed to", "learn to"]],
+        ["m", "mens", "invent", "make up",["remember", "listen to", "forget"]],
+        ["m", "zoek", "convinced", "completely sure",["afraid", "disappointed", "surprised"]],
+        ["m", "blij", "tidy up", "put in order",["drive away", "look for", "sell again"]],
+        ["m", "niet", "every now and then", "sometimes",["almost always", "at the same time", "from now on"]]
+      ],
+      "s": [
+        [
+          "{^b} has been [[looking/searching/hunting|Present perfect continuous: “has been looking for”.]] for missing pets for {jaren} years. She [[used|“Used to be” describes a situation in the past that has changed.]] to be {vroeger}.",
+          "People often search in the wrong places [[because/as/since|A reason follows.]] they think like people, not like animals. [[Instead|“Instead of” means “in place of”.]] of waiting quietly, they shout."
+        ],
+        [
+          "After five hours, {b} managed [[to|The structure is “manage to do something”.]] find {naam}. The animal had been much closer to home [[than|A comparison: “closer than”.]] {eig} had thought.",
+          "{^b} is good [[at|The fixed expression is “good at”.]] her job, but she does not find every animal. She keeps the pictures of those [[that/which|A relative pronoun is needed: “those that have not come back”.]] have not come back yet."
+        ]
+      ],
+      "w": [
+        ["missing", "lost, impossible to find", "missing"],
+        ["a detective", "a person whose job is to find out what happened", "detective"],
+        ["records", "information that you have written down over time", "records"],
+        ["a client", "a person who pays for a service", "client"],
+        ["guilty", "feeling that you have done something wrong", "guilty"],
+        ["frightened", "afraid", "frightened"],
+        ["to chase away", "to make somebody or something leave", "chased away"],
+        ["a digit", "one of the numbers from 0 to 9", "digit"],
+        ["a lamppost", "a tall pole with a light in the street", "lamppost"],
+        ["to kneel", "to go down on your knees", "kneels"],
+        ["an eyebrow", "the line of hair above your eye", "eyebrow"],
+        ["to hug", "to put your arms around somebody", "hugged"],
+        ["a seagull", "a white or grey bird that lives near the sea", "seagull"],
+        ["to be likely to", "to be probably going to", "likely to"],
+        ["the residents", "the people who live in a place", "residents"],
+        ["binoculars", "an instrument for looking at things far away", "binoculars"],
+        ["a pensioner", "an older person who no longer works", "pensioners"]
+      ],
+      "voorspel": {
+        "tekst": "{b} finds about {procent} per cent of the animals that she looks for. What is her secret, do you think?",
+        "opties": ["She understands how animals and their owners think.", "She uses the most modern equipment.", "She pays people for information."],
+        "terug": "She hardly uses any equipment. She watches, waits and understands both animals and people."
+      },
+      "stelling": "People care too much about their pets.",
+      "na": {
+        "vragen": [
+          "“The animal is usually the easy part.” What does this tell you about people?",
+          "Which qualities do you need for a job like this? Which of them do you have?",
+          "Is it right to pay a professional to find a pet? Explain your answer."
+        ],
+        "hulp": ["What she means is that …", "You would need to be … and …", "It seems reasonable to me to …", "Although I see why …, I think …"],
+        "taak": {
+          "kop": "Write an email of application",
+          "tekst": "{b} is looking for an assistant for the summer holidays. Write an email of 140 to 190 words. Explain why you are interested, describe two qualities with an example of each, and ask a question about the work.",
+          "voorbeeld": "Dear Ms Van Dam,\n\nI am writing to apply for the position of assistant during the summer holidays. I read about your work in the local paper and was impressed by how calm you remain when everybody else is panicking.\n\nI believe that I have two qualities that you could use. First, I am patient. Last summer, I spent four evenings in our garden to photograph a hedgehog, and I only moved when my left leg had gone to sleep. Second, I am good with people. I work at a service desk on Saturdays, where customers are not always at their best. I have learned that most of them simply want somebody to listen.\n\nI have to admit that I am slightly afraid of large dogs, although I am working on it.\n\nCould you tell me how the days are planned? I live twenty minutes from the station and would be happy to start early.\n\nI look forward to hearing from you.\n\nYours sincerely,\nIlias Haddou"
+        }
+      }
+    },
+    {
+      "code": "C1",
+      "onderwerp": "school",
+      "genre": "Newspaper feature",
+      "titel": ["The Teacher Who Stopped Giving Marks", "No Numbers, Please", "A Year Without a Single Mark"],
+      "intro": "{docent} teaches {vak} without giving marks. {^docent.his} pupils like it, but not everybody is convinced.",
+      "feiten": {
+        "docent": "@docent",
+        "a": "@mens",
+        "b": "@mens",
+        "ouder": "@docent",
+        "stad": "@stad",
+        "vak": ["history", "geography", "English", "biology"],
+        "jaar": ["two", "three", "four"],
+        "leeftijd": ["fifteen", "sixteen"],
+        "aanleiding": [
+          {"n":"a girl handed in a brilliant essay and asked only one question: “Was it an eight or a nine?”", "k":"A pupil who cared only about the result"},
+          {
+            "n": "{docent.he} found forty tests in a bin, one hour after {docent.he} had returned them, with all {docent.his} comments still unread",
+            "k": "Pupils who threw their work away"
+          },
+          {
+            "n": "a boy who had improved more than anybody else in the class burst into tears, because his mark was still the lowest",
+            "k": "A pupil whose progress was not visible in his mark"
+          }
+        ],
+        "werk": [
+          {"n":"three questions in green ink", "k":"questions"},
+          {"n":"a recorded message of about a minute", "k":"a spoken comment"},
+          {"n":"a five-minute conversation at the back of the room", "k":"a short talk"}
+        ],
+        "zorg": [
+          {"n":"“Universities will not ask my son for a conversation,” she says. “They will ask him for a number.”", "k":"Her child will need marks later"},
+          {
+            "n": "“I had to learn from a neighbour that my daughter was struggling,” she says. “A number would have told me in October.”",
+            "k": "She found out too late that there was a problem"
+          },
+          {
+            "n": "“It works for children who are motivated already,” she says. “My son simply concluded that nothing counted.”",
+            "k": "It does not work for every kind of pupil"
+          }
+        ],
+        "uitkomst": [
+          {"id":"beter", "n":"slightly better than those of the other classes", "k":"They were a little better"},
+          {"id":"gelijk", "n":"almost exactly the same as those of the other classes", "k":"They were practically the same"}
+        ],
+        "besluit": [
+          {"n":"has given {docent.him} permission to continue for one more year", "k":"{^docent.he} may go on for now"},
+          {"n":"has asked four other teachers to join the experiment", "k":"More teachers will take part"}
+        ],
+        "moeder": ["Mrs Ellis", "Mrs Wood", "Mrs Green"]
+      },
+      "tekst": [
+        [
+          "@open There is a moment in every classroom that pupils know by heart. The teacher walks between the desks with a pile of tests, and for ten seconds nobody breathes. Then come the sighs, the comparisons and the sums on the back of a hand.",
+          "@afwezig In the {vak} lessons of {docent} in {stad}, that moment no longer exists. For {jaar} years now, {docent.he} has refused to put a single mark on a single piece of paper."
+        ],
+        [
+          "@aanleiding It began on an ordinary afternoon, when {aanleiding}. “I went home and could not sleep,” {docent} recalls. “I had spent eleven hours writing advice, and I might just as well have written a shopping list.”",
+          "@werk Now, instead of a number, pupils get {werk}. What was good? What is missing? What will you do next? They hand in their work again, and sometimes a third time.",
+          "@tijd “People think that I have made life easy for myself,” {docent.he} says drily. “I would invite them to look at my kitchen table on a Sunday evening.”"
+        ],
+        [
+          "@a Asked what they make of it, the pupils give surprisingly mixed answers. {a}, who is {leeftijd}, needed time to get used to it. “At first, I felt cheated,” {a.he} says. “I had always had high marks, and suddenly nobody could see them. I had to ask myself whether I actually liked the subject. It turned out that I did, but it was a close call.”",
+          "@b {^b} is less diplomatic. “I love it,” {b.he} says, “but I do nothing for my other subjects any more on the days that I have to hand something in here. Marks shout louder.”"
+        ],
+        [
+          "@moeder Some parents are far from enthusiastic. {moeder} has raised the matter at two meetings. {zorg}",
+          "@eerlijk {^docent} does not wave such worries aside. “It is a fair point,” {docent.he} concedes, “and I lose sleep over it. But a system in which children only work when they are being counted is not exactly a triumph either.”"
+        ],
+        [
+          "@uitkomst At the end of the year, all pupils sit the same exam, marks and all. The results of {docent}’s classes were {uitkomst}. Both sides immediately claimed this as proof that they had been right.",
+          "@onderzoek Perhaps they are asking the wrong question. What no exam can measure is what one of the other teachers told me, half joking and half jealous: that in {docent}’s lessons, pupils keep on talking about the subject after the bell."
+        ],
+        [
+          "@besluit For the time being, the head teacher {besluit}.",
+          "@slot When I leave, there is a sheet of paper on the noticeboard. A pupil has given {docent} a report: no number, three compliments and one piece of advice. “Speak a little more slowly,” it says. {^docent} has underlined it. Twice."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "eerlijk",
+          "What does the article show about teaching without marks?",
+          "It has clear advantages, but it also raises questions",
+          ["It is the only way to motivate pupils", "It has failed completely in practice", "It is popular with parents but not with pupils"]
+        ],
+        [
+          "h",
+          "onderzoek",
+          "What is the writer’s own position?",
+          "Interested and careful, without choosing a side completely",
+          [
+            "Strongly against, because the results are disappointing",
+            "Completely convinced that every school in the country should follow",
+            "Indifferent, because the exam decides everything anyway"
+          ]
+        ],
+        [
+          "k",
+          "open",
+          "tussen",
+          "Why does the writer describe this moment at the beginning?",
+          "To show how much power marks have in a classroom",
+          ["To show that {docent} is a strict teacher", "To explain how tests should be handed back", "To make fun of pupils who cannot do sums"]
+        ],
+        [
+          "k",
+          "aanleiding",
+          "detail",
+          "What made {docent} change {docent.his} methods?",
+          "{aanleiding.k}",
+          ["{aanleiding~1.k}", "{aanleiding~2.k}", "An article about schools in another country"]
+        ],
+        [
+          "k",
+          "tijd",
+          "tussen",
+          "What does {docent} suggest with the remark about the kitchen table?",
+          "The new approach takes a lot of extra work",
+          ["{^docent.he} prefers to work at home", "{^docent.he} would like people to visit more often", "The new approach leaves more time for the family"]
+        ],
+        [
+          "k",
+          "a",
+          "detail",
+          "What effect did the change have on {a}?",
+          "{^a.he} had to think about {a.his} real motivation",
+          [
+            "{^a.he} started to get much lower marks than {a.he} had before",
+            "{^a.he} decided to give up the subject",
+            "{^a.he} was proud of {a.his} progress at once"
+          ]
+        ],
+        [
+          "k",
+          "b",
+          "tussen",
+          "What problem does {b}’s remark reveal?",
+          "Subjects with marks still get priority",
+          ["The lessons are too noisy to work in", "The tasks are too difficult to finish", "Pupils do not know when to hand in their work"]
+        ],
+        ["k", "moeder", "detail", "What is {moeder} worried about?", "{zorg.k}",["{zorg~1.k}", "{zorg~2.k}", "The teacher does not know the subject well enough"]],
+        [
+          "k",
+          "eerlijk",
+          "tussen",
+          "How does {docent} respond to criticism?",
+          "{^docent.he} takes it seriously but defends the idea",
+          [
+            "{^docent.he} becomes angry and refuses to talk about it",
+            "{^docent.he} admits that the experiment was a mistake",
+            "{^docent.he} says that parents should not get involved"
+          ]
+        ],
+        [
+          "k",
+          "uitkomst",
+          "tussen",
+          "What does the writer suggest about both sides?",
+          "They see in the results whatever they want to see",
+          ["They have finally reached an agreement", "They have not read the results carefully", "They are disappointed with the results"]
+        ],
+        [
+          "k",
+          "onderzoek",
+          "detail",
+          "What does the writer find important?",
+          "Pupils stay interested after the lesson has ended",
+          ["Pupils learn to work faster under pressure", "Pupils are quieter than in other lessons", "Pupils get better results in all their subjects"]
+        ],
+        [
+          "k",
+          "besluit",
+          "detail",
+          "What has the head teacher decided?",
+          "{besluit.k}",
+          ["{besluit~1.k}", "{^docent.he} has to give marks again", "The parents may vote about it"]
+        ],
+        ["m", "open", "by heart", "extremely well, from memory",["with great love", "much better than their teachers do", "only from stories"]],
+        ["m", "aanleiding", "recalls", "remembers",["regrets", "invents", "repeats"]],
+        ["m", "aanleiding", "brilliant", "extremely good",["very long", "rather strange", "unfinished"]],
+        ["m", "tijd", "drily", "with quiet irony",["in an angry voice", "full of enthusiasm", "without thinking"]],
+        [
+          "m",
+          "a",
+          "a close call",
+          "something that almost went the other way",
+          ["a difficult phone call", "a decision made by others", "something that was clear from the very start"]
+        ],
+        ["m", "moeder", "raised the matter", "started to talk about the subject",["made the problem bigger than it was", "paid for it", "solved the problem"]],
+        ["m", "eerlijk", "concedes", "admits",["denies", "jokes", "complains"]],
+        ["m", "eerlijk", "wave … aside", "treat as unimportant",["welcome warmly", "write down", "discuss in public"]],
+        ["m", "besluit", "for the time being", "for now",["in a hurry", "at the last minute", "for ever"]]
+      ],
+      "s": [
+        [
+          "For {jaar} years, {docent} has taught {vak} [[without|The text says that there is not a single mark.]] giving marks. {^docent.his} pupils get advice [[instead|“Instead of” means “in place of”.]] of a number and may improve their work.",
+          "Not everybody is happy [[with/about|You are happy “with” or “about” something.]] this. One mother, [[whose|“Whose” shows possession: the child of this mother.]] child is in the class, has complained twice.",
+          "{^docent} admits [[that|After “admit” you can use “that” + a sentence.]] some of the criticism is fair."
+        ],
+        [
+          "The exam results did not solve the discussion, [[because/as/since|A reason follows.]] both sides thought that they had [[been|“They had been right” is the past perfect of “be”.]] right.",
+          "The writer points [[out|The phrasal verb is “point out”: to draw attention to something.]] that some things cannot [[be|A passive after “cannot”: “cannot be measured”.]] measured by an exam."
+        ]
+      ],
+      "w": [
+        ["to hand in", "to give your work to the teacher", "hand in"],
+        ["to refuse", "to say that you will not do something", "refused"],
+        ["progress", "the process of getting better", "progress"],
+        ["enthusiastic", "very interested and positive", "enthusiastic"],
+        ["proof", "facts that show that something is true", "proof"],
+        ["to underline", "to draw a line under", "underlined"],
+        ["a comparison", "looking at how things are the same or different", "comparisons"],
+        ["a sigh", "a long, deep breath that shows a feeling", "sighs"],
+        ["ordinary", "normal, not special", "ordinary"],
+        ["to cheat", "to act dishonestly", "cheated"],
+        ["mixed", "both positive and negative", "mixed answers"],
+        ["to measure", "to find out the size or amount of", "measure"],
+        ["jealous", "unhappy because you want what somebody else has", "jealous"],
+        ["permission", "being allowed to do something", "permission"],
+        ["to burst into tears", "to start crying suddenly", "burst into tears"],
+        ["a triumph", "a great success", "triumph"],
+        ["to struggle", "to have great difficulty", "struggling"],
+        ["the head teacher", "the person who runs a school", "head teacher"]
+      ],
+      "voorspel": {
+        "tekst": "{docent} does not give marks. What will the exam results of {docent.his} classes be like, do you think?",
+        "opties": ["Much better than the other results", "Not very different from the other results", "Much worse than the other results"],
+        "terug": "The difference was small. The writer thinks that the exam does not tell the whole story."
+      },
+      "stelling": "Marks do more harm than good.",
+      "na": {
+        "vragen": [
+          "Would you work as hard for a subject if there were no marks? Be honest.",
+          "Which argument against the idea do you find strongest?",
+          "What should a good report tell you, apart from numbers?"
+        ],
+        "hulp": ["I would probably …, because …", "The strongest argument, in my view, is …", "What a number does not show is …", "One possible solution would be to …"],
+        "taak": {
+          "kop": "Write an essay",
+          "tekst": "“Schools should stop giving marks.” Do you agree? Write an essay of 140 to 190 words. Discuss motivation and fairness, and add one idea of your own. Use information from the article, but choose your own words.",
+          "voorbeeld": "Few things at school cause as much stress as marks. Would we be better off without them?\n\nLet us first look at motivation. According to some teachers, pupils stop reading the comments as soon as they see a number. I recognise that: I have never corrected an essay for which I got an eight. Without marks, I would have to look at what could be better. However, I must admit that I might also start later, or not at all.\n\nThen there is the question of fairness. A mark looks objective, but it does not show how far somebody has come. On the other hand, universities need some way to compare people, and a friendly conversation is not necessarily more honest than a test.\n\nPersonally, I would choose something in the middle. In the first three years, pupils should get advice only. After that, marks could slowly be introduced. By then, they would have learned to look at their work before looking at the number.\n\nIn short, marks are not the enemy. Our obsession with them is."
+        }
+      }
+    },
+    {
+      "code": "M1",
+      "onderwerp": "muziek",
+      "genre": "Profile",
+      "titel": ["The Sound of Celery", "Listening to a Lie", "The {b.sekse} Behind the Footsteps"],
+      "intro": "When somebody walks through snow in a film, you are probably not listening to snow at all. {b} knows, because {b.he} made the sound.",
+      "feiten": {
+        "b": [
+          {"n":"Ms Lopez", "he":"she", "him":"her", "his":"her", "sekse":"Woman"},
+          {"n":"Mrs Young", "he":"she", "him":"her", "his":"her", "sekse":"Woman"},
+          {"n":"Mr Shah", "he":"he", "him":"him", "his":"his", "sekse":"Man"},
+          {"n":"Mr Cole", "he":"he", "him":"him", "his":"his", "sekse":"Man"}
+        ],
+        "hulp": "@mens",
+        "stad": "@stad",
+        "films": ["sixty", "eighty", "ninety"],
+        "schoenen": ["a hundred and ten", "a hundred and forty", "two hundred"],
+        "uur": ["four", "five", "six"],
+        "eerst": [
+          {"n":"wanted to be a drummer, but the band broke up before the first concert", "r":"{^b.he} wanted to play in a band"},
+          {"n":"was studying to be a dancer when a knee injury put an end to it", "r":"{^b.he} wanted to become a dancer"},
+          {"n":"repaired radios in {b.his} father’s shop and was bored to death", "r":"{^b.he} worked in {b.his} father’s shop"}
+        ],
+        "scene": [
+          {
+            "n": "an old man takes off his coat after a funeral",
+            "k": "A man who undresses after a sad day",
+            "detail": "He is tired, so the coat has to sound heavy",
+            "w": "coat"
+          },
+          {
+            "n": "a girl opens a letter that she has been afraid of for weeks",
+            "k": "A girl who is about to read bad news",
+            "detail": "She is afraid, so the paper has to hesitate",
+            "w": "paper"
+          },
+          {
+            "n": "a woman puts a cup back on the table and decides to leave her husband",
+            "k": "A woman who makes an important decision",
+            "detail": "She has made up her mind, so the cup has to sound final",
+            "w": "cup"
+          }
+        ],
+        "les": [
+          {"n":"an award that {b.he} uses as a doorstop", "k":"{^b.he} does not take prizes too seriously"},
+          {"n":"a letter from a blind film fan, framed and hung above the sink", "k":"{^b.he} values a letter from somebody who cannot see"}
+        ],
+        "keer": ["fourteen", "nineteen", "twenty-two"]
+      },
+      "tekst": [
+        [
+          "@geheim If you have ever heard a bone break in a film, there is a good chance that you were listening to a vegetable. Celery, to be precise, twisted slowly next to a microphone. Horses may well be two halves of a coconut, and fresh snow is often nothing but a bag of cornflour, squeezed by a warm hand.",
+          "@b {^b} has been telling lies like these for a living since {b.he} was twenty-four. {^b.he} is a foley artist: somebody who adds everyday sounds to a film after it has been shot."
+        ],
+        [
+          "@studio {^b.his} studio in {stad} looks like the garage of somebody who is unable to throw anything away. There are doors that lead nowhere, a bath, a square metre of gravel and {schoenen} pairs of shoes. “Those are my instruments,” {b.he} says. “I can’t play a sad scene in happy shoes.”",
+          "@waarom But why go to so much trouble? Surely there are microphones on the film set? “They are pointed at the actors’ mouths,” {b} explains patiently, clearly not for the first time. “Everything else either disappears or sounds wrong. Real life, unfortunately, is a very bad actor.”"
+        ],
+        [
+          "@eerst {^b.he} came to the profession by accident. Years ago, {b.he} {eerst}. Then a friend asked for help with a student film. “I had to walk up a flight of stairs for somebody else’s feet,” {b.he} recalls. “I had never paid so much attention to anything.”"
+        ],
+        [
+          "@scene I am allowed to watch while {b.he} works on a scene in which {scene}. It takes eight seconds. {^b} plays it again and again, and watches the hands rather than the face. “{scene.detail},” {b.he} murmurs.",
+          "@keer {^hulp}, {b.his} assistant, holds the microphone. After {keer} attempts, {hulp.he} finally nods. I must confess that I had liked the second one just as much. “That one was correct,” says {hulp}, not unkindly. “This one is true.”"
+        ],
+        [
+          "@onzichtbaar It is a strange kind of career, in which you have succeeded only if nobody notices you. {^b} has worked on more than {films} films, and {b.his} own mother still asks when {b.he} is going to be in one.",
+          "@prijs Does that not hurt? {^b.he} points at {les}. That, apparently, is the answer.",
+          "@computer Neither does {b.he} seem to lose much sleep over computers that can produce any sound at the push of a button. “They can give you a footstep,” {b.he} says. “They can’t tell you why somebody is walking.”"
+        ],
+        [
+          "@slot That evening I watch a film at home, and I hardly follow the story. I hear a key, a sleeve, a spoon in a glass. Somewhere, somebody has thought about that spoon for an entire afternoon. I turn up the volume, and for {uur} minutes I simply listen."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "slot",
+          "How has the visit changed the writer?",
+          "The writer now notices things that used to go unnoticed",
+          [
+            "The writer no longer enjoys watching films with other people",
+            "The writer wants to become a foley artist too",
+            "The writer has lost respect for film-makers"
+          ]
+        ],
+        [
+          "h",
+          "onzichtbaar",
+          "What is the main idea of this profile?",
+          "Good work can be important and invisible at the same time",
+          [
+            "Modern films contain far too many artificial sounds",
+            "Technology is making most creative professions completely unnecessary",
+            "You need expensive equipment to produce good sound"
+          ]
+        ],
+        [
+          "k",
+          "geheim",
+          "detail",
+          "What do the examples in the first paragraph show?",
+          "Film sounds are often made with surprising objects",
+          [
+            "Film-makers waste a great deal of food while they are working",
+            "It is dangerous to record sounds outdoors",
+            "Audiences can easily hear which sounds are fake"
+          ]
+        ],
+        [
+          "k",
+          "studio",
+          "tussen",
+          "Why does {b} need so many shoes?",
+          "They help to express different moods",
+          ["They are used by actors on the set", "They belong to a collection of film history", "They wear out quickly on gravel"]
+        ],
+        [
+          "k",
+          "waarom",
+          "tussen",
+          "What does {b} mean by “Real life is a very bad actor”?",
+          "Real sounds are often not convincing in a film",
+          ["Ordinary people are not able to act", "Actors never behave as they do at home", "Films about real life are usually boring for most people"]
+        ],
+        [
+          "k",
+          "eerst",
+          "detail",
+          "What do we learn about {b}’s early years?",
+          "{eerst.r}",
+          ["{eerst~1.r}", "{eerst~2.r}", "{^b.he} had always dreamt of this profession"]
+        ],
+        [
+          "k",
+          "scene",
+          "detail",
+          "What does {b} concentrate on during this scene?",
+          "What a movement says about somebody’s feelings",
+          ["Which words the actors use when they talk to each other", "How long the whole film is going to be", "How expensive the clothes and objects look"]
+        ],
+        [
+          "k",
+          "keer",
+          "tussen",
+          "What is the difference between the second and the last attempt?",
+          "The last one also expresses the right emotion",
+          ["The last one was recorded with better equipment", "The second one contained a technical mistake", "The second one was much louder"]
+        ],
+        [
+          "k",
+          "onzichtbaar",
+          "tussen",
+          "What does the detail about {b}’s mother illustrate?",
+          "Hardly anybody understands what {b.he} does",
+          ["{^b.his} mother is not interested in films", "{^b.he} secretly wants to become an actor", "{^b.his} mother is proud of {b.his} fame"]
+        ],
+        [
+          "k",
+          "prijs",
+          "detail",
+          "What does {b}’s answer to the question tell us?",
+          "{les.k}",
+          ["{les~1.k}", "{^b.he} is hurt by the lack of attention", "{^b.he} would rather not talk about the past"]
+        ],
+        [
+          "k",
+          "computer",
+          "detail",
+          "Why isn’t {b} afraid of computers?",
+          "They do not understand what a sound means",
+          ["They are too expensive for most film-makers", "They cannot make realistic sounds yet", "They are difficult to use in such a small studio"]
+        ],
+        ["m", "geheim", "to be precise", "to say it exactly",["to be honest", "to be polite", "to make a long story short"]],
+        ["m", "studio", "gravel", "small stones",["green grass", "old paint", "broken glass"]],
+        ["m", "waarom", "patiently", "without becoming irritated",["without really listening to anybody", "as quickly as possible", "in a secretive way"]],
+        ["m", "eerst", "by accident", "without having planned it",["because of an injury", "after a long search", "against {b.his} will"]],
+        ["m", "scene", "murmurs", "says very quietly",["shouts across the room", "writes down", "asks {hulp}"]],
+        ["m", "keer", "confess", "admit",["promise", "forget", "suggest"]],
+        ["m", "keer", "attempts", "tries",["minutes", "questions", "mistakes"]],
+        ["m", "computer", "at the push of a button", "very easily",["very loudly", "only once", "after a long time"]],
+        ["m", "slot", "entire", "whole",["free", "boring", "short"]]
+      ],
+      "s": [
+        [
+          "{^b} makes the sounds [[that/which|A relative pronoun is needed: “the sounds that you hear”.]] you hear in films. Many of them are [[not/never|The text gives examples of sounds that are different from what you think.]] what they seem.",
+          "[[For|“For example” introduces an example.]] example, the sound of a breaking bone may [[be|After “may” comes the infinitive: “may be made”.]] made with a vegetable.",
+          "{^b.he} came to this job [[by|The fixed expression is “by accident”.]] accident."
+        ],
+        [
+          "The work is only successful [[if/when/because|A condition: this happens only if nobody notices it.]] nobody notices it. {^b} is not worried [[about|The fixed expression is “worried about”.]] computers, because they do not know why somebody is walking.",
+          "After the visit, the writer could not watch a film [[without|The writer kept on listening: “not … without” means that it happened every time.]] listening to every spoon."
+        ]
+      ],
+      "w": [
+        ["a profession", "a job that needs special training or skill", "profession"],
+        ["everyday", "ordinary, normal", "everyday"],
+        ["to squeeze", "to press firmly with your hand", "squeezed"],
+        ["to twist", "to turn something in different directions", "twisted"],
+        ["an attempt", "the act of trying to do something", "attempts"],
+        ["a sleeve", "the part of your clothes that covers your arm", "sleeve"],
+        ["to notice", "to see or hear something", "notices"],
+        ["to succeed", "to manage to do what you wanted", "succeeded"],
+        ["bored to death", "extremely bored", "bored to death"],
+        ["a funeral", "the ceremony after somebody has died", "funeral"],
+        ["to hesitate", "to wait because you are not sure", "hesitate"],
+        ["an award", "a prize", "an award"],
+        ["blind", "unable to see", "blind"],
+        ["an assistant", "a person who helps", "assistant"],
+        ["celery", "a vegetable with long, green, hard stems", "celery"],
+        ["cornflour", "very fine white flour made from maize", "cornflour"],
+        ["the volume", "how loud something is", "volume"],
+        ["an injury", "damage to your body", "injury"]
+      ],
+      "voorspel": {
+        "tekst": "How do you think film-makers often produce the sound of footsteps in snow?",
+        "opties": ["By recording somebody in the mountains", "By squeezing a bag of cornflour", "By crushing ice in a kitchen"],
+        "terug": "It is a well-known trick: cornflour sounds more like snow than snow itself."
+      },
+      "stelling": "A film without good sound is worse than a film without good pictures.",
+      "na": {
+        "vragen": [
+          "Close your eyes for one minute. Which sounds would you need to recreate this moment in a film?",
+          "Which other jobs are only noticed when something goes wrong?",
+          "Will computers replace people like {b}? Explain your answer."
+        ],
+        "hulp": ["To recreate …, you could use …", "Nobody thinks about … until …", "I doubt whether computers will …", "It seems likely that …"],
+        "taak": {
+          "kop": "Write a review",
+          "tekst": "Choose a film, a series or a game that you know well and write a review of 140 to 190 words. Pay special attention to sound and music. Explain what they add, give an example and say to whom you would recommend it.",
+          "voorbeeld": "The Quiet Harbour: a film for your ears\n\nMost people will remember this film for its beautiful pictures of the coast. I will remember it for a door.\n\nThe story is simple. A fisherman comes home after ten years and discovers that his brother has sold their boat. For almost twenty minutes, hardly anybody says a word. Instead, we hear the wind, a clock and, above all, the kitchen door. In the opening scene, it closes softly. Near the end, it closes again, and you know that this time nobody will come back. It is the same door, but it sounds completely different.\n\nThe music, unfortunately, is less successful. As soon as something sad happens, forty violins tell us that we should cry. A film that trusts its silences so much does not need them.\n\nAll in all, I can recommend it to anybody who likes stories that take their time. If you tend to look at your phone during a film, leave it off. You might miss the door."
+        }
+      }
+    },
+    {
+      "code": "T1",
+      "onderwerp": "telefoon",
+      "genre": "Column",
+      "titel": ["The Café That Switched Off the Wifi", "Out of Reach", "How to Be Unavailable"],
+      "intro": "A small café decided to do something that many people would call commercial suicide. The writer went to have a look.",
+      "feiten": {
+        "eig": "@docent",
+        "a": "@mens",
+        "b": "@docent",
+        "stad": "@stad",
+        "naam": ["The Slow Cup", "The Paper Boat", "The Old Clock", "The Yellow Door"],
+        "tijd": ["four", "five", "six"],
+        "minder": ["a fifth", "a quarter", "a third"],
+        "minuten": ["eleven", "nine", "seven"],
+        "keer": ["nineteen", "twenty-three", "twenty-seven"],
+        "leeftijd": ["seventeen", "nineteen", "sixteen"],
+        "ding": [
+          {"n":"a box of old board games", "k":"games"},
+          {"n":"a jar full of questions on strips of paper", "k":"questions"},
+          {"n":"a pile of postcards, stamps included", "k":"postcards"}
+        ],
+        "reden": [
+          {
+            "n": "One afternoon, {eig.he} counted twenty-two customers, twenty-two screens and not a single voice. “It was like running a waiting room,” {eig.he} says, “but with cake.”",
+            "k": "Nobody was talking any more"
+          },
+          {
+            "n": "One afternoon, an old man asked {eig.him} whether he could sit somewhere else, because he felt that he was disturbing people by saying hello.",
+            "k": "A customer felt that he was not welcome"
+          },
+          {
+            "n": "One afternoon, a couple celebrated their wedding anniversary at the window table, each of them looking at a different film.",
+            "k": "Two people were together but did not look at each other"
+          }
+        ],
+        "boos": [
+          {"n":"One customer called it “stealing”", "k":"as a kind of theft"},
+          {"n":"A student demanded his money back for a cup of tea", "k":"as a reason to complain about the price"},
+          {"n":"Somebody wrote online that it was “like a prison with muffins”", "k":"as a loss of freedom"}
+        ],
+        "ruil": [
+          {"n":"I read half a newspaper, including the page about gardening", "k":"read about something new"},
+          {"n":"I listened to two women who were planning to sell everything and buy a boat", "k":"overheard a remarkable conversation"},
+          {"n":"I drew the coffee machine on a napkin, badly, for the first time since primary school", "k":"made a drawing"}
+        ]
+      },
+      "tekst": [
+        [
+          "@bord The sign on the door is small and rather polite. “We have no wifi,” it says. “Your table does not mind.” Inside {naam}, a café on the edge of {stad}, the chairs do not match, the coffee is excellent, and the thick old walls make sure that mobile phones do not work either.",
+          "@mee It has been like this for {tijd} months. Until last year, there was a free network, and the place was full from morning till night."
+        ],
+        [
+          "@reden So why would {eig}, the owner, get rid of it? {reden}",
+          "@besluit That evening, {eig.he} pulled the plug. {^eig.he} did not announce it, and {eig.he} did not explain it either, which may have been a mistake.",
+          "@boos The reactions were fierce. {boos}. Within a few weeks, {eig} had lost {minder} of {eig.his} regular customers."
+        ],
+        [
+          "@zelf I should admit at this point that I am not a neutral observer. I am the kind of person who takes a phone to the bathroom. When I arrived, I put mine on the table out of habit, face up, like a small guest who might want to say something.",
+          "@onrust For the first {minuten} minutes, I was miserable. I picked it up, looked at nothing and put it down again. I did this, I later worked out, {keer} times in one hour."
+        ],
+        [
+          "@omslag Then something shifted. Because there was nothing else to do, {ruil}. It was not spectacular. It was merely pleasant, in a way that I had almost forgotten.",
+          "@ding On the counter stood {ding}. Nobody told me to use it. At the table next to mine, {a}, a {leeftijd}-year-old with headphones around {a.his} neck, was already doing so. “I come here to be unavailable,” {a.he} told me. “At home, I would have to explain why I wasn’t answering. Here, I can blame the walls.”"
+        ],
+        [
+          "@gedachte I have thought about that remark a great deal. We usually speak of phones as if the problem were our own weak will. Perhaps what we are really short of is an excuse.",
+          "@tegen Let us not get carried away, however. {^b}, a nurse who used to drop in between shifts, no longer comes. “My children need to be able to reach me,” {b.he} says. “Being offline is a luxury, and not everybody can afford it.” {^b.he} is right, and it would be arrogant to pretend otherwise."
+        ],
+        [
+          "@geld And the business? Fewer people come in, but they stay for a second cup, and some of them have started to bring friends. {^eig} now earns roughly what {eig.he} did before. “I didn’t do it to save the world,” {eig.he} says. “I just wanted to hear cups again.”",
+          "@slot When I stepped outside, my phone woke up and shook like a wet dog: fourteen messages. I read them all, standing on the pavement. Not one of them had been urgent."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "gedachte",
+          "What is the writer’s most important insight?",
+          "People sometimes need a good reason to be offline",
+          [
+            "People should throw away their mobile phones",
+            "Cafés are responsible for people’s loneliness",
+            "People with a strong will do not need any rules about phones"
+          ]
+        ],
+        [
+          "h",
+          "zelf",
+          "How would you describe the writer’s tone?",
+          "Humorous and critical of the writer’s own behaviour",
+          [
+            "Serious and disappointed in the behaviour of young people",
+            "Proud and slightly arrogant towards others",
+            "Cold and scientific from beginning to end"
+          ]
+        ],
+        [
+          "k",
+          "bord",
+          "tussen",
+          "What impression does the sign give?",
+          "It tries to be friendly about something unpopular",
+          ["It warns people that they are not welcome any longer", "It apologises for a technical problem", "It asks customers to order more quickly"]
+        ],
+        [
+          "k",
+          "reden",
+          "detail",
+          "What made {eig} change {eig.his} mind about the wifi?",
+          "{reden.k}",
+          ["{reden~1.k}", "{reden~2.k}", "The network had become too expensive"]
+        ],
+        [
+          "k",
+          "besluit",
+          "tussen",
+          "What does the writer suggest about {eig}’s decision?",
+          "{^eig.he} should perhaps have told people why",
+          [
+            "{^eig.he} should have waited until the next summer season",
+            "{^eig.he} should have asked for more money",
+            "{^eig.he} should never have done it at all"
+          ]
+        ],
+        ["k", "boos", "detail", "How did one of the customers see the change?", "{^boos.k}",["{^boos~1.k}", "{^boos~2.k}", "As an interesting experiment"]],
+        ["k", "onrust", "detail", "How did the writer feel at first?", "Restless",["Relieved", "Lonely but calm", "Angry with the owner"]],
+        ["k", "omslag", "detail", "What did the writer do after a while? The writer …", "{ruil.k}",["{ruil~1.k}", "{ruil~2.k}", "went outside to make a call"]],
+        [
+          "k",
+          "ding",
+          "tussen",
+          "Why does {a} like the café?",
+          "Nobody expects {a.him} to answer there",
+          ["{^a.he} can use the internet there for free", "{^a.he} is allowed to play loud music", "{^a.he} wants to meet new people"]
+        ],
+        [
+          "k",
+          "tegen",
+          "detail",
+          "Why does the writer mention {b}?",
+          "To show that the idea does not suit everybody",
+          ["To prove that nurses work too hard", "To show that parents often worry without any good reason", "To explain why the coffee is so good"]
+        ],
+        [
+          "k",
+          "geld",
+          "detail",
+          "What has happened to the business?",
+          "The income is about the same as before",
+          ["The café will probably have to close", "The café is fuller than it has ever been", "The prices have gone up considerably"]
+        ],
+        [
+          "k",
+          "slot",
+          "tussen",
+          "What does the last sentence suggest?",
+          "The writer could easily have missed the messages",
+          ["The writer had forgotten an important appointment", "The writer’s friends were worried", "The writer will never go back to the café"]
+        ],
+        ["m", "reden", "get rid of", "remove",["improve", "pay for", "hide"]],
+        ["m", "boos", "fierce", "strong and angry",["mixed and unclear", "friendly and warm", "slow and careful"]],
+        ["m", "zelf", "neutral", "without a personal opinion",["without any experience", "very enthusiastic", "well informed"]],
+        ["m", "onrust", "worked out", "calculated",["practised", "regretted", "dreamt"]],
+        ["m", "omslag", "merely", "only",["hardly", "surprisingly", "never"]],
+        ["m", "gedachte", "short of", "lacking",["tired of", "afraid of", "proud of"]],
+        ["m", "tegen", "get carried away", "become too enthusiastic",["leave the place much too early", "lose our way", "become too serious"]],
+        ["m", "tegen", "afford", "permit yourself",["understand completely", "look forward to", "remember later"]],
+        ["m", "geld", "roughly", "more or less",["exactly", "secretly", "with difficulty"]],
+        ["m", "slot", "urgent", "needing attention at once",["interesting enough to read twice", "written by a stranger", "sent by mistake"]]
+      ],
+      "s": [
+        [
+          "A café in {stad} no [[longer|“No longer” means: not any more.]] has wifi. Many customers were angry [[about/at/over|You are angry “about” or “at” a situation.]] this, and {minder} of the regular customers [[stopped/quit|The customers were lost: they “stopped coming”.]] coming.",
+          "At first, the writer could not get used [[to|The fixed expression is “get used to”.]] the silence, but after a [[while/bit/time/moment|“After a while” means: after some time.]] it became pleasant."
+        ],
+        [
+          "Some people use the café [[as|“As an excuse”: in the function of.]] an excuse for not answering. For others, such [[as|“Such as” introduces an example.]] {b}, being offline is impossible, because [[their/the|“Children” belongs to these others: “their children”.]] children must be able to reach them.",
+          "If the messages had [[been|A third conditional with “be”: “If they had been urgent …”.]] urgent, the writer would have felt differently."
+        ]
+      ],
+      "w": [
+        ["unavailable", "not able or willing to be reached", "unavailable"],
+        ["fierce", "strong and angry", "fierce"],
+        ["an excuse", "a reason that you give for not doing something", "an excuse"],
+        ["a luxury", "something that is pleasant but not necessary", "luxury"],
+        ["arrogant", "thinking that you are better than others", "arrogant"],
+        ["miserable", "very unhappy", "miserable"],
+        ["the owner", "the person to whom something belongs", "the owner"],
+        ["to announce", "to tell people officially", "announce"],
+        ["an observer", "somebody who watches", "observer"],
+        ["regular customers", "people who often come to the same shop or café", "regular customers"],
+        ["spectacular", "very impressive", "spectacular"],
+        ["a remark", "something that you say", "remark"],
+        ["a shift", "the hours that you work", "shifts"],
+        ["a counter", "the place in a shop or café where you order", "counter"],
+        ["to match", "to look alike or go well together", "do not match"],
+        ["to pretend", "to act as if something were true", "pretend"],
+        ["a wedding anniversary", "the day on which you married, one or more years later", "anniversary"]
+      ],
+      "voorspel": {
+        "tekst": "A café switches off its wifi. What will happen to the number of customers, do you think?",
+        "opties": ["It will go down at first.", "It will go up immediately.", "Nothing will change."],
+        "terug": "The café lost customers at first, but those who stayed drank a second cup."
+      },
+      "stelling": "Being offline is a luxury.",
+      "na": {
+        "vragen": [
+          "When did you last enjoy doing nothing special? Describe the moment.",
+          "“Perhaps what we are really short of is an excuse.” Do you recognise this?",
+          "Should schools or trains also have places without a network? Discuss."
+        ],
+        "hulp": [
+          "I recognise this, because …",
+          "It would be a good idea to …, provided that …",
+          "For somebody who …, this would be impossible.",
+          "The last time I …, I noticed that …"
+        ],
+        "taak": {
+          "kop": "Write a review",
+          "tekst": "Write a review of 140 to 190 words of a place where you like to spend time: a café, a library, a park or a sports canteen. Describe the atmosphere, mention one disadvantage and say to whom you would recommend it.",
+          "voorbeeld": "The Library on the Third Floor\n\nMost visitors to our library never get further than the ground floor, where the comics and the computers are. That is their loss. If you take the stairs, not the lift, you will find a room with eleven green chairs and the best view in town.\n\nWhat makes it special is the silence. It is not a strict silence, with somebody frowning at you, but a friendly one. You can hear pages, rain and, every quarter of an hour, the bells of the church. I have written some of my best essays there, and I have slept through some of my worst afternoons.\n\nThere is one drawback. The heating dates from another century, so either you freeze or you melt. Bring a jumper, and be prepared to take it off.\n\nI would recommend this room to anybody who shares a bedroom with a younger brother. If you need music or company in order to concentrate, however, you had better stay downstairs. That leaves one more green chair for me."
+        }
+      }
+    },
+    {
+      "code": "W1",
+      "onderwerp": "winkelen",
+      "genre": "Feature article",
+      "titel": ["The Customer Who Isn’t One", "Paid to Complain", "A Day With a Mystery Shopper"],
+      "intro": "{b} buys things that {b.he} does not need, asks questions to which {b.he} knows the answers, and gets paid for it.",
+      "feiten": {
+        "b": "@docent",
+        "jong": "@mens",
+        "stad": "@stad",
+        "dag": "@schooldag",
+        "jaren": ["five", "eight", "ten"],
+        "winkels": ["six", "seven", "eight"],
+        "sec": ["forty", "fifty", "ninety"],
+        "punten": ["thirty-one", "forty-two", "twenty-eight"],
+        "was": [
+          {"n":"an actor between jobs", "k":"{^b.he} was waiting for work on the stage"},
+          {"n":"a shop manager who was tired of guessing what customers thought", "k":"{^b.he} had been in charge of a shop"},
+          {"n":"a student who needed money for a new laptop", "k":"{^b.he} was still studying"}
+        ],
+        "rol": [
+          {"n":"a parent looking for a present for a daughter who hates everything", "k":"Somebody who cannot find a gift"},
+          {"n":"a tourist who has lost a suitcase and needs clothes for a wedding in two hours", "k":"Somebody who is in a great hurry"},
+          {"n":"a person who has never owned a mobile phone", "k":"Somebody who does not know much about technology"}
+        ],
+        "fout": [
+          {"n":"looked over {b.his} shoulder the whole time, as if somebody more important might come in", "k":"Showing no real interest"},
+          {"n":"sighed when {b.he} asked a second question", "k":"Showing impatience"},
+          {"n":"answered every question with “It’s on the website”", "k":"Sending the customer to the internet"}
+        ],
+        "goed": [
+          {"n":"told {b.him} honestly that the cheaper model was just as good", "k":"{^jong.he} advised {b.him} to spend less"},
+          {
+            "n": "admitted that {jong.he} did not know the answer, and ran to the back of the shop to find out",
+            "k": "{^jong.he} was honest about what {jong.he} did not know"
+          },
+          {"n":"sent {b.him} to a competitor across the street, who had exactly what {b.he} needed", "k":"{^jong.he} mentioned another shop"}
+        ],
+        "gevolg": [
+          {"id":"baan", "n":"that somebody might lose a job because of {b.him}", "k":"That the reports could have serious consequences"},
+          {"id":"zelf", "n":"that {b.he} can no longer walk into a shop without giving it marks", "k":"That {b.he} cannot stop working in {b.his} free time"}
+        ]
+      },
+      "tekst": [
+        [
+          "@binnen At ten past ten on a grey {dag} morning, {b} walks into a department store in {stad}. {^b.he} looks around helplessly, picks something up and puts it down again. Nobody would guess that {b.he} has already started counting.",
+          "@sec It takes {sec} seconds before somebody says hello. {^b.he} makes a mental note, smiles vaguely and turns into {rol}."
+        ],
+        [
+          "@wat {^b} is a mystery shopper. Companies pay {b.him} to visit their own shops, unannounced and in disguise, and to report on what {b.he} finds. Is the floor clean? How long is the queue? Does anybody look you in the eye?",
+          "@was {^b.he} has been doing this for {jaren} years. When {b.he} started, {b.he} was {was}. “I thought that it would be free shopping,” {b.he} says. “In reality, it’s mostly homework. For every ten minutes in a shop, I spend forty minutes on a form with {punten} questions.”"
+        ],
+        [
+          "@winkels Today, there are {winkels} shops on the list. By lunchtime, it has become clear to me that good service has little to do with rules. In one shop, a man in a perfect uniform said all the right sentences, and yet he {fout}.",
+          "@jong Two doors away, {jong}, who has worked there for just three weeks, forgot to offer us a bag, a leaflet and a loyalty card. {^jong.he} did something better, though: {jong.he} {goed}.",
+          "@formulier “On paper, {jong.he} has just failed,” {b} says when we are outside. {^b.he} looks at the form for a while. Then {b.he} writes something in the margin, where there is officially no space for remarks."
+        ],
+        [
+          "@verraad Is it not a form of betrayal, I ask over a sandwich, to be nice to people and then to write a report about them? {^b} puts down {b.his} cup. It is evidently not the first time that {b.he} has considered this.",
+          "@antwoord “I never write down a name if I can avoid it,” {b.he} says finally. “I describe what happened. If a shop is always understaffed, it isn’t the fault of the girl behind the counter, and I say so.”",
+          "@gevolg Still, there is one thing that bothers {b.him}: {gevolg}."
+        ],
+        [
+          "@camera Some companies have begun to replace people like {b} with cameras and software, which can count smiles more cheaply. {^b.he} is not impressed. “A camera sees that somebody is smiling,” {b.he} remarks. “It doesn’t see that you wished they would stop.”",
+          "@les I ask {b.him} what {b.he} has learned about shops after all these years. {^b.he} thinks about it. “Next to nothing,” {b.he} says, “but a lot about being tired. Come back at five o’clock, and you’ll meet completely different people in the same uniforms.”"
+        ],
+        [
+          "@slot On the way to the station, I buy a bottle of water. The boy at the till does not look up, and I feel a sharp remark coming. Then I see the clock: it is ten to six. “Long day?” I ask. He looks at me in surprise, and there it is, for free and not on anybody’s list: a real smile."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "winkels",
+          "What is the main point of the article?",
+          "Real attention cannot be captured by a list of rules",
+          ["Shops should replace their staff more often", "Most shop assistants are rude to customers", "It is easy to earn money with shopping"]
+        ],
+        [
+          "h",
+          "slot",
+          "What does the final paragraph show?",
+          "The writer has learned to look at staff differently",
+          [
+            "The writer has decided to become a mystery shopper",
+            "The writer is irritated by the service at the station",
+            "The writer has discovered another mystery shopper"
+          ]
+        ],
+        [
+          "k",
+          "binnen",
+          "tussen",
+          "What do we learn about {b} in the first paragraph?",
+          "{^b.he} is not as helpless as {b.he} seems",
+          ["{^b.he} is lost in the building", "{^b.he} is afraid of being recognised", "{^b.he} has been there many times before"]
+        ],
+        ["k", "sec", "detail", "Which part does {b} play in this shop?", "{rol.k}",["{rol~1.k}", "{rol~2.k}", "Somebody who wants to return something"]],
+        ["k", "was", "detail", "What do we know about {b}’s start in this job?", "{was.k}",["{was~1.k}", "{was~2.k}", "{^b.he} had read about it in a newspaper"]],
+        ["k", "winkels", "detail", "What was wrong with the man in the uniform?", "{fout.k}",["{fout~1.k}", "{fout~2.k}", "Wearing the wrong clothes"]],
+        ["k", "jong", "detail", "What did {jong} do well?", "{goed.k}",["{goed~1.k}", "{goed~2.k}", "{^jong.he} remembered to offer a loyalty card"]],
+        [
+          "k",
+          "formulier",
+          "tussen",
+          "What does {b} probably write in the margin?",
+          "Something positive that the form does not ask for",
+          ["A complaint about the length of the form", "The address of the next shop on the list", "An explanation of the company’s rules"]
+        ],
+        [
+          "k",
+          "antwoord",
+          "detail",
+          "How does {b} try to be fair?",
+          "{^b.he} looks at the circumstances, not only at the person",
+          ["{^b.he} tells people afterwards who {b.he} is", "{^b.he} only writes down the good things", "{^b.he} shows the report to the staff first"]
+        ],
+        [
+          "k",
+          "gevolg",
+          "detail",
+          "What bothers {b} about the work?",
+          "{gevolg.k}",
+          ["{gevolg~1.k}", "That {b.he} earns less than other people", "That {b.he} has to travel so much"]
+        ],
+        [
+          "k",
+          "camera",
+          "tussen",
+          "What is {b}’s objection to cameras?",
+          "They cannot judge whether a smile is pleasant",
+          ["They are far more expensive than people", "They make customers feel unsafe", "They break down too often in busy shops"]
+        ],
+        [
+          "k",
+          "les",
+          "tussen",
+          "What does {b} suggest about shop staff?",
+          "Their behaviour depends on how tired they are",
+          ["They are friendlier when they are being watched", "They should not work in uniforms", "They are not interested in their work"]
+        ],
+        ["m", "sec", "vaguely", "not clearly",["very happily", "at the same time", "without moving"]],
+        ["m", "wat", "in disguise", "without showing who you are",["with a colleague", "after closing time", "in a formal way"]],
+        ["m", "wat", "unannounced", "without telling anybody in advance",["without being paid", "once every month", "against the rules"]],
+        ["m", "formulier", "the margin", "the empty space at the side of a page",["the last page of a report", "a separate notebook", "the title of a form"]],
+        ["m", "verraad", "betrayal", "being disloyal to somebody who trusts you",["making a harmless joke", "giving useful advice", "making an honest mistake"]],
+        ["m", "verraad", "evidently", "clearly",["luckily", "possibly", "hardly"]],
+        ["m", "antwoord", "understaffed", "with too few employees",["with too many customers", "badly cleaned", "closed in the evening"]],
+        ["m", "les", "next to nothing", "almost nothing",["more than enough", "nothing useful", "a little every day"]],
+        ["m", "slot", "sharp", "unkind",["funny", "clever", "friendly"]]
+      ],
+      "s": [
+        [
+          "Companies pay {b} [[to|The purpose: “pay somebody to do something”.]] visit their shops. The staff do not know who {b.he} [[is/was|Reported question: “who {b.he} is”.]]. The most polite assistant is not always the best one.",
+          "{^jong} forgot several rules, [[but/yet|There is a contrast between the two parts of the sentence.]] {jong.he} was more helpful [[than|A comparison: “more helpful than”.]] the man in the uniform."
+        ],
+        [
+          "{^b} tries [[not/never|“Try not to” means: attempt to avoid.]] to mention names, because people may be judged [[by/on|You are judged “by” or “on” something.]] one bad moment.",
+          "According [[to|The fixed expression is “according to”.]] {b.him}, a camera can count smiles, but it does not understand them."
+        ]
+      ],
+      "w": [
+        ["a department store", "a large shop that sells many kinds of things", "department store"],
+        ["staff", "the people who work somewhere", "understaffed"],
+        ["a competitor", "a company that sells the same things as you", "competitor"],
+        ["a form", "a paper with questions that you have to answer", "on a form"],
+        ["a queue", "a line of waiting people", "queue"],
+        ["to bother", "to make somebody feel worried", "bothers"],
+        ["to replace", "to put somebody or something else in the place of", "replace"],
+        ["helplessly", "as if you do not know what to do", "helplessly"],
+        ["mental", "happening in your mind", "mental"],
+        ["a leaflet", "a sheet of paper with information", "leaflet"],
+        ["a loyalty card", "a card with which regular customers get a discount", "loyalty card"],
+        ["to avoid", "to prevent something from happening", "avoid"],
+        ["officially", "according to the rules", "officially"],
+        ["to remark", "to say", "remarks"],
+        ["the till", "the place where you pay", "the till"],
+        ["to sigh", "to breathe out loudly because you are tired or annoyed", "sighed"],
+        ["a disguise", "something that hides who you are", "disguise"]
+      ],
+      "voorspel": {
+        "tekst": "A mystery shopper secretly judges the service in shops. What is the hardest part of the job, do you think?",
+        "opties": ["Judging people fairly", "Finding the shops", "Spending enough money"],
+        "terug": "The work raises questions about what is fair and about what a form can measure."
+      },
+      "stelling": "It is acceptable to judge people at work without telling them.",
+      "na": {
+        "vragen": [
+          "Describe the best or the worst service that you have ever had. What made the difference?",
+          "Is it betrayal, or simply a job? Explain your opinion.",
+          "How would you feel if somebody secretly wrote a report about you?"
+        ],
+        "hulp": ["What made it special was …", "You could argue that …", "I would feel … if …", "It all depends on what happens with …"],
+        "taak": {
+          "kop": "Write a report",
+          "tekst": "The manager of a cinema, a sports centre or a shop has asked you to visit and to write a report. Write 140 to 190 words. Use headings, describe what was good and what could be better, and make two recommendations.",
+          "voorbeeld": "Report: visit to the Harbour Swimming Pool\n\nIntroduction\nThis report describes my visit on a Wednesday afternoon in November. Its aim is to show how a new visitor experiences the pool.\n\nPositive points\nThe building is easy to find and the water is clean and warm. The young woman at the entrance noticed that I was looking for my card, and she gave me time to search without making me feel foolish.\n\nPoints for improvement\nThe changing rooms are less attractive. Two showers were out of order, and there was no sign to explain this. As a result, several people waited in the cold for nothing. In addition, the opening hours on the website were not correct.\n\nRecommendations\nI would suggest putting up a clear notice whenever something is broken, with a date on which it will be repaired. I would also recommend checking the website once a week.\n\nConclusion\nOn the whole, my visit was a pleasant one, mainly because of the staff. If the small problems are solved, new visitors will certainly come back."
+        }
+      }
+    },
+    {
+      "code": "N1",
+      "onderwerp": "natuur",
+      "genre": "Essay",
+      "titel": ["The Collector of Silence", "Four Minutes Without an Engine", "Listening to {plek.titel}"],
+      "intro": "{b} records places before they become noisy. The writer went along, and discovered how hard it is to be quiet.",
+      "feiten": {
+        "b": "@docent",
+        "maand": ["March", "November", "late October"],
+        "jaren": ["twelve", "fifteen", "twenty"],
+        "rec": ["nine hundred", "eleven hundred", "twelve hundred"],
+        "min": ["four", "six", "seven"],
+        "plek": [
+          {
+            "n": "a marsh",
+            "titel": "the Marsh",
+            "de": "the marsh",
+            "hoor": "water moving under thin ice, a duck complaining, the reeds rubbing against each other like old paper",
+            "toen": "frogs",
+            "k": "a wet area"
+          },
+          {
+            "n": "an old forest",
+            "titel": "the Forest",
+            "de": "the forest",
+            "hoor": "a branch creaking like a door, something small in the dry leaves, a bird that seemed to ask the same question over and over again",
+            "toen": "owls",
+            "k": "a wooded area"
+          },
+          {
+            "n": "a mountain meadow",
+            "titel": "the Meadow",
+            "de": "the meadow",
+            "hoor": "grass, a distant stream, and a bell on an animal that I never got to see",
+            "toen": "grasshoppers",
+            "k": "a grassy area in the hills"
+          }
+        ],
+        "stoor": [
+          {"n":"an aeroplane, so high that we could not even see it", "k":"air traffic"},
+          {"n":"a motorway, nine kilometres away and still there, like a bad mood", "k":"road traffic"},
+          {"n":"somebody’s chainsaw, starting, stopping and starting again", "k":"a machine for cutting wood"}
+        ],
+        "fout": [
+          {"n":"my jacket. “Nylon,” {b.he} whispers, in the tone in which other people say “snake”", "k":"clothes that made a noise"},
+          {"n":"my stomach, which chooses this moment to ask for breakfast", "k":"being hungry"},
+          {"n":"my pen. I have never realised that writing makes a sound", "k":"taking notes"}
+        ],
+        "vroeger": [
+          {"n":"used to be a sound engineer for a rock band, which is how {b.he} lost part of the hearing in {b.his} left ear", "k":"worked with a band"},
+          {"n":"used to be a primary school teacher, “which explains everything”, {b.he} adds", "k":"worked with children"},
+          {"n":"used to work at an airport, where {b.he} guided planes to their gates", "k":"worked near planes"}
+        ],
+        "wie": [
+          {"n":"a hospital plays them to patients who cannot sleep", "k":"They help people who are ill"},
+          {"n":"a town council used one of them to stop a new road", "k":"They influenced a decision about traffic"},
+          {"n":"a prison asked for an hour of rain", "k":"They are used by people who cannot go outside"}
+        ]
+      },
+      "tekst": [
+        [
+          "@vroeg We leave the car at half past four in the morning, because that, says {b}, is when the world makes the fewest mistakes. It is {maand}, it is freezing, and I have been told to bring nothing that rustles. We walk for an hour without speaking. Then {b.he} puts down {b.his} microphone at the edge of {plek}, sits on a folded towel, and closes {b.his} eyes.",
+          "@fout After about a minute, {b.he} opens them again and looks at me. The problem, it turns out, is {fout}."
+        ],
+        [
+          "@vroeger {^b} {vroeger}. For the past {jaren} years, {b.he} has been collecting something that most of us do not notice until it is gone: places where you can hear no engine, no voice and no machine.",
+          "@rec {^b.he} has made some {rec} recordings. “People call it silence,” {b.he} says later, over coffee from a flask, “but silence is the wrong word. I have never recorded silence. What I record is what you can hear when we shut up.”"
+        ],
+        [
+          "@hoor And there is a lot to hear. Once my own breathing had calmed down, {plek.de} slowly filled up: {plek.hoor}. I had been convinced that nothing was happening. In fact, I had walked into the middle of a conversation.",
+          "@stoor It lasted for {min} minutes. Then came {stoor}. {^b} did not swear. {^b.he} looked at {b.his} watch and wrote down a number, as calmly as a doctor who notes the time."
+        ],
+        [
+          "@verlies That number is what the work is really about. When {b.he} started, {b.he} could easily record for an hour in this very spot without being interrupted. The oldest tapes, moreover, contain sounds that have disappeared altogether. {^b.he} once played me two recordings of the same place, made in the same week of the year, a decade apart. On the first, the {plek.toen} were so loud that I had to turn the volume down. On the second, I checked whether the machine was broken.",
+          "@droog “That’s the trouble with losing a sound,” {b.he} said. “Nobody sends you a letter.”"
+        ],
+        [
+          "@nut Is it more than a beautiful hobby? I had my doubts, and I still have some. A recording saves nothing, just as a photograph of a house does not keep out the rain. Yet the tapes do find their way into the world: {wie}. And they have certainly changed the way in which I walk to work.",
+          "@gewoon We are so used to protecting what we can see. We put fences around views and signs next to old trees. It has rarely occurred to anybody to protect an hour of peace, perhaps because you cannot sell tickets for it."
+        ],
+        [
+          "@slot On the way back, {b} finally talks, and once {b.he} has started, {b.he} hardly stops. Halfway through a story, {b.he} raises a finger. We stand still. I hear nothing at all. {^b.he} smiles, waits a little longer and walks on, and it is not until we reach the car that I dare to ask what it was. “Oh, nothing,” {b.he} says happily. “Nothing whatsoever.”"
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "gewoon",
+          "What is the writer’s main point?",
+          "Natural sounds deserve more attention than they get",
+          ["Machines should be forbidden in natural areas", "Recording sounds is the best way to save nature", "People who live in cities cannot enjoy nature"]
+        ],
+        [
+          "h",
+          "nut",
+          "How does the writer feel about {b}’s work?",
+          "Full of admiration, though not without questions",
+          ["Jealous of the attention that it receives", "Certain that it will solve a serious problem", "Bored by it, although the writer hides this"]
+        ],
+        [
+          "k",
+          "vroeg",
+          "detail",
+          "Why do they start so early?",
+          "There is less human noise at that time",
+          ["{^b} has to be back at work by nine", "The animals are easier to photograph", "The place is closed during the day"]
+        ],
+        ["k", "fout", "detail", "What disturbed the recording at first?", "{fout.k}",["{fout~1.k}", "{fout~2.k}", "a phone that had not been turned off"]],
+        ["k", "vroeger", "detail", "What do we learn about {b}’s past? {^b.he} …", "{vroeger.k}",["{vroeger~1.k}", "{vroeger~2.k}", "studied wild animals"]],
+        [
+          "k",
+          "rec",
+          "tussen",
+          "Why does {b} dislike the word “silence”?",
+          "Nature is never really without sound",
+          ["It makes people think of something sad", "It is used too often in advertisements", "It does not exist in every language"]
+        ],
+        [
+          "k",
+          "hoor",
+          "tussen",
+          "What does the writer mean by “the middle of a conversation”?",
+          "There was much more going on than expected",
+          ["Other visitors were talking to each other", "{^b} had started to talk to the writer", "The writer was thinking aloud all the time"]
+        ],
+        ["k", "stoor", "zoek", "What ended the peaceful moment?", "{stoor.k}",["{stoor~1.k}", "{stoor~2.k}", "a group of tourists"]],
+        [
+          "k",
+          "verlies",
+          "detail",
+          "What was the difference between the two recordings?",
+          "The animals could hardly be heard any more",
+          ["The second one was made in another season", "The first one was of a much lower quality", "The second one had been made with a broken machine"]
+        ],
+        [
+          "k",
+          "droog",
+          "tussen",
+          "What does {b} mean by “Nobody sends you a letter”?",
+          "Sounds disappear without anybody noticing",
+          ["People no longer write to each other", "The authorities do not answer questions", "Nobody pays for this kind of work"]
+        ],
+        ["k", "nut", "detail", "What has happened to the recordings?", "{wie.k}",["{wie~1.k}", "{wie~2.k}", "They have been sold to a film company"]],
+        [
+          "k",
+          "slot",
+          "tussen",
+          "Why is {b} happy at the end?",
+          "{^b.he} has found a moment without any human sound",
+          ["{^b.he} has discovered a rare bird", "{^b.he} has played a trick on the writer", "{^b.he} can finally go home and sleep"]
+        ],
+        ["m", "vroeg", "rustles", "makes a soft, dry sound",["smells strongly", "looks bright in the dark", "breaks easily"]],
+        ["m", "rec", "shut up", "stop talking and making noise",["close all the doors", "fall asleep", "go away for ever"]],
+        ["m", "hoor", "convinced", "completely certain",["afraid", "disappointed", "told by others"]],
+        ["m", "stoor", "swear", "use angry words",["lose hope", "tell a lie", "start to laugh"]],
+        ["m", "verlies", "altogether", "completely",["at the same time", "in a group", "for a while"]],
+        ["m", "verlies", "a decade", "a period of ten years",["a period of a hundred years", "a distance of ten kilometres", "a period of two weeks"]],
+        [
+          "m",
+          "gewoon",
+          "occurred to anybody",
+          "come into somebody’s mind",
+          ["happened to somebody by accident", "been told to somebody", "been useful to somebody"]
+        ],
+        ["m", "slot", "whatsoever", "at all",["special", "yet", "dangerous"]]
+      ],
+      "s": [
+        [
+          "{^b} has [[been|Present perfect continuous: “has been collecting”.]] collecting the sounds of quiet places for {jaren} years. {^b.he} does not like the word “silence”, because nature is [[never/not/hardly/rarely/seldom|There is always something to hear.]] completely quiet.",
+          "It is getting harder and harder [[to|“It is hard to do something”.]] find places [[where|“Where” refers to places.]] you cannot hear an engine.",
+          "Some animals can no [[longer|“No longer” means: not any more.]] be heard at all."
+        ],
+        [
+          "The writer wonders [[whether/if/how|An indirect question: “wonders whether …” or “wonders if …”.]] recordings can really save anything. People protect [[what/everything/whatever/things/anything/all|“What they can see” means: the things that they can see.]] they can see, but hardly ever think [[about/of|The fixed expression is “think about” or “think of”.]] protecting sounds."
+        ]
+      ],
+      "w": [
+        ["an engine", "the part of a vehicle that makes it move", "engine"],
+        ["to interrupt", "to stop something for a moment", "interrupted"],
+        ["a recording", "sound that has been stored", "recordings"],
+        ["a decade", "a period of ten years", "decade"],
+        ["a hobby", "something that you do for fun", "hobby"],
+        ["to protect", "to keep safe", "protect"],
+        ["a marsh", "soft, wet land", "a marsh"],
+        ["reeds", "tall plants that grow in or near water", "reeds"],
+        ["to creak", "to make the noise of an old door", "creaking"],
+        ["a meadow", "a field with grass and flowers", "meadow"],
+        ["a stream", "a small, narrow river", "stream"],
+        ["a chainsaw", "a machine for cutting wood", "chainsaw"],
+        ["a motorway", "a wide road for fast traffic", "motorway"],
+        ["a fence", "something that is put around a piece of land", "fences"],
+        ["a flask", "a bottle that keeps drinks hot", "flask"],
+        ["to rub", "to move against something while pressing", "rubbing"],
+        ["rarely", "not often", "rarely"],
+        ["edge", "the outer part of a place", "the edge of"]
+      ],
+      "voorspel": {
+        "tekst": "{b} collects places without human noise. What makes this work more and more difficult, do you think?",
+        "opties": ["There are fewer and fewer quiet places.", "The equipment is too heavy.", "Nobody wants to listen to the recordings."],
+        "terug": "Traffic and machines can be heard almost everywhere, and some animals have disappeared."
+      },
+      "stelling": "Everybody has a right to silence.",
+      "na": {
+        "vragen": [
+          "Which sound from your childhood do you hardly ever hear now?",
+          "Should a town protect its quiet places, even if that means fewer roads or houses?",
+          "Can you be alone with your thoughts without music or a screen? How does that feel?"
+        ],
+        "hulp": ["What I miss is the sound of …", "On the one hand, … On the other hand, …", "Personally, I find it … to …", "It would be worth … if …"],
+        "taak": {
+          "kop": "Write an article",
+          "tekst": "A nature website asks readers to write about “The Sounds of My Neighbourhood”. Write an article of 140 to 190 words. Describe the sounds at two different moments, explain which you would keep and which you would remove, and give your reasons.",
+          "voorbeeld": "The Sounds of My Neighbourhood\n\nAt six in the morning, my street belongs to the birds and to one man with a rubbish truck. The birds start first. There is a blackbird on the roof of the chemist’s who has clearly taken singing lessons. Then the truck arrives, stops in front of every door and beeps as though it were proud of itself.\n\nTwelve hours later, everything is different. Scooters race home, somebody on the second floor practises the trumpet, and the smell of six kinds of dinner seems to have a sound of its own: lids, plates, laughter, a door.\n\nIf I could remove one sound, it would be the scooters. They are gone in five seconds, but it takes me much longer to forget them. You might expect me to get rid of the trumpet too, but I would keep it. In September, it was terrible. Now I can recognise the tune. It is the only sound in the street that is getting better."
+        }
+      }
+    },
+    {
+      "code": "G1",
+      "onderwerp": "spanning",
+      "genre": "Short story",
+      "titel": ["The Tenant Upstairs", "Above My Head", "Nobody on the Fourth Floor"],
+      "intro": "Every night, the narrator hears the same sound from the flat above. There is only one problem: nobody lives there.",
+      "feiten": {
+        "b": "@docent",
+        "vrouw": [{"n":"Mrs Bell"},{"n":"Mrs Lane"},{"n":"Miss Harper"}],
+        "kop": ["October", "November", "January"],
+        "tijd": ["ten past two", "twenty to three", "a quarter past three"],
+        "jaren": ["eight", "eleven", "fourteen"],
+        "vrij": ["three", "four", "five"],
+        "geluid": [
+          {
+            "n": "a typewriter",
+            "hoor": "a series of quick, dry taps, then a bell, then the taps again",
+            "doet": "typing",
+            "mis": "letters to a brother in Australia",
+            "heb": "a typewriter",
+            "k": "Somebody was writing",
+            "brief": "Your letters sound so cheerful",
+            "w": "type"
+          },
+          {
+            "n": "a piano",
+            "hoor": "a slow tune, always the same one, and always with the same mistake in the middle",
+            "doet": "playing",
+            "mis": "a waltz that her sister had written",
+            "heb": "a piano",
+            "k": "Somebody was making music",
+            "brief": "You have nearly mastered that difficult part",
+            "w": "play"
+          },
+          {
+            "n": "a sewing machine",
+            "hoor": "a low, steady rattle that stopped, thought for a while and continued",
+            "doet": "sewing",
+            "mis": "costumes for a theatre that had closed long ago",
+            "heb": "a sewing machine",
+            "k": "Somebody was making clothes",
+            "brief": "I hope that the dress will be ready in time",
+            "w": "sew"
+          }
+        ],
+        "gek": [
+          {"n":"one of the floorboards was free of dust, as though somebody had wiped it", "k":"A part of the floor was clean"},
+          {"n":"the window was open, although it had been nailed shut for years, according to {b}", "k":"A window that should be closed was open"},
+          {"n":"there was a chair in the middle of the room, facing the wall", "k":"There was a single piece of furniture"}
+        ],
+        "verklaar": [{"n":"old chimney", "k":"Through a chimney"},{"n":"pipes of the old heating system", "k":"Through the pipes"}]
+      },
+      "tekst": [
+        [
+          "@huur I took the flat because it was cheap, and I did not ask why. It was on the third floor of a tall, narrow house, it had a view of other people’s laundry, and for the first {vrij} nights I slept like a stone.",
+          "@eerste Then, on a wet night in {kop}, I woke up at {tijd}. Somebody was {geluid.doet} above my head. It was unmistakable: {geluid.hoor}. It went on for almost an hour. I remember thinking, not without sympathy, that I was not the only one who could not sleep."
+        ],
+        [
+          "@b In the morning, I mentioned it to {b}, the caretaker, who was mopping the stairs. {^b.he} went on mopping. “The fourth floor is empty,” {b.he} said. “It’s been empty for {jaren} years.”",
+          "@grap I laughed. {^b.he} did not. {^b.he} merely moved the bucket a little, so that I could pass."
+        ],
+        [
+          "@week After a week of broken nights, I asked for the key. I had prepared a whole speech, but {b.he} handed it over before I had finished the first sentence, as if {b.he} had been expecting me.",
+          "@boven The rooms on the fourth floor were bare. No furniture, no curtains, nothing at all. There were pale rectangles on the wallpaper where pictures had once hung. Only one thing struck me as odd: {gek}.",
+          "@redelijk I am a reasonable person. I told myself that there had to be a reasonable explanation, and two days later, I found one."
+        ],
+        [
+          "@buur It was on the other side of the wall. In the house next door lived {vrouw}, who was eighty-eight and as light as a bird. When I described what I heard at night, she put her hand over her mouth. “Oh, how dreadful,” she said. “That must be me.”",
+          "@uitleg There it stood, in the corner of her bedroom: {geluid}. At night, when her thoughts kept her awake, she worked on {geluid.mis}. The sound, we decided, must have travelled through the {verklaar}. It explained everything. We laughed until we cried, and she cut me a second piece of cake."
+        ],
+        [
+          "@vriend From then on, I no longer minded waking up. I would lie in the dark and listen, and in the daytime I would do her shopping. When she apologised for the noise, I told her, truthfully, that I would miss it.",
+          "@winter Towards the end of the winter, she caught a cold and was taken to hospital. It was nothing serious. I promised to water her plants."
+        ],
+        [
+          "@nacht That night, I woke up at {tijd}. Above my head, somebody was {geluid.doet}.",
+          "@stil I lay very still. I counted the people who had a key to the fourth floor, and then the people who had a key to the house next door. The second list was short. It was me.",
+          "@briefje In the morning, there was an envelope on my doormat, without a stamp. The handwriting was old-fashioned and rather beautiful. “{geluid.brief},” it said. “I listen to you every night. It is such a comfort to know that there is somebody downstairs.”",
+          "@slot I have never owned {geluid}. I still have the envelope. I keep it in a drawer, face down, and every now and then I check whether it is still there."
+        ]
+      ],
+      "v": [
+        [
+          "h",
+          "slot",
+          "What makes the ending of the story unsettling?",
+          "The convincing explanation turns out to be wrong",
+          ["The narrator turns out to have lied to the old lady", "The caretaker admits that it was all a joke", "The old lady has moved into the flat upstairs"]
+        ],
+        [
+          "h",
+          "redelijk",
+          "Which words describe the narrator best?",
+          "Calm and sensible, but finally shaken",
+          ["Nervous and suspicious from the first day", "Cold and uninterested in other people", "Dishonest, but also rather funny"]
+        ],
+        [
+          "k",
+          "huur",
+          "tussen",
+          "What does the first sentence suggest?",
+          "The narrator should perhaps have asked a question",
+          ["The narrator had been warned about the house by friends", "The narrator had plenty of money to spend", "The narrator had lived there as a child"]
+        ],
+        [
+          "k",
+          "eerste",
+          "detail",
+          "What did the narrator think at first?",
+          "Another person could not sleep either",
+          ["Somebody was trying to break into the house", "It was only a bad dream", "The noise came from the street"]
+        ],
+        [
+          "k",
+          "grap",
+          "tussen",
+          "What does {b}’s reaction tell us?",
+          "{^b.he} does not think that it is funny",
+          ["{^b.he} has not understood the question", "{^b.he} is annoyed about the dirty stairs", "{^b.he} wants the narrator to help"]
+        ],
+        [
+          "k",
+          "week",
+          "tussen",
+          "Why is it remarkable that {b} gave the key so quickly?",
+          "It seems that {b.he} had known that this would happen",
+          ["It shows that {b.he} was secretly afraid of the narrator", "It was the only key that {b.he} had left", "It was against the rules of the house"]
+        ],
+        ["k", "boven", "detail", "What was strange about the empty flat?", "{gek.k}",["{gek~1.k}", "{gek~2.k}", "The pictures were still on the wall"]],
+        [
+          "k",
+          "uitleg",
+          "detail",
+          "How could the narrator have heard the sound, they thought?",
+          "{verklaar.k}",
+          ["{verklaar~1.k}", "Through an open window", "Through a hole in the floor"]
+        ],
+        [
+          "k",
+          "vriend",
+          "detail",
+          "How did the narrator’s feelings about the noise change?",
+          "It became something pleasant",
+          ["It became more and more irritating", "It became a reason to move out", "It became a secret that had to be kept"]
+        ],
+        [
+          "k",
+          "stil",
+          "tussen",
+          "Why does the narrator think about the keys?",
+          "To work out who could be making the sound",
+          ["To remember where the keys of the houses had been left", "To decide who should water the plants", "To find a way to leave the building"]
+        ],
+        [
+          "k",
+          "briefje",
+          "tussen",
+          "Who seems to have written the letter?",
+          "Somebody who hears the same sound from above",
+          ["The old lady, from her hospital bed", "The caretaker, who wants to apologise", "A neighbour who is complaining about all the noise"]
+        ],
+        ["m", "huur", "slept like a stone", "slept very deeply",["had bad dreams", "slept on the floor", "could not sleep at all"]],
+        [
+          "m",
+          "eerste",
+          "unmistakable",
+          "impossible to confuse with anything else",
+          ["impossible to hear without an instrument", "impossible to stop", "impossible to forget"]
+        ],
+        ["m", "boven", "bare", "empty",["dark", "dirty", "enormous"]],
+        ["m", "boven", "struck me as", "seemed to me",["hurt me because it was", "reminded me of something", "made me feel"]],
+        ["m", "buur", "dreadful", "terrible",["surprising", "funny", "interesting"]],
+        ["m", "vriend", "no longer minded", "was not bothered any more by",["did not remember", "could not stop", "was suddenly very much afraid of"]],
+        [
+          "m",
+          "briefje",
+          "a comfort",
+          "something that makes you feel better",
+          ["a piece of furniture", "an unpleasant surprise", "a good reason to complain to somebody"]
+        ],
+        ["m", "slot", "face down", "with the written side underneath",["locked away in a safe place at home", "folded in two", "in a sad mood"]]
+      ],
+      "s": [
+        [
+          "The narrator moves into a flat and hears [[somebody/someone/people|A person whom we do not know: “somebody” or “someone”.]] {geluid.doet} upstairs at night, [[although/though|There is a contrast: a sound, but no people.]] the flat has been empty for years.",
+          "The sound seems to come [[from|The fixed expression is “come from”.]] the house next door, [[where|“Where” refers to the house.]] an old lady lives.",
+          "The two of them become friends, and the narrator gets used [[to|The fixed expression is “get used to”.]] the noise."
+        ],
+        [
+          "Then the old lady is [[taken/rushed/sent/brought/moved/driven/admitted|A passive: “is taken to hospital”.]] to hospital, but the sound does [[not|The sound continues while she is away.]] stop. The narrator receives a letter from somebody [[who/that|A relative pronoun for a person.]] hears the same thing.",
+          "It looks as [[if/though|“As if” or “as though” introduces what something seems to be.]] there is another flat above the empty one."
+        ]
+      ],
+      "w": [
+        ["the caretaker", "the person who looks after a building", "the caretaker"],
+        ["a reasonable explanation", "a logical reason", "reasonable explanation"],
+        ["odd", "strange", "as odd"],
+        ["to apologise", "to say sorry", "apologised"],
+        ["a comfort", "something that makes you feel better", "a comfort"],
+        ["narrow", "not wide", "narrow"],
+        ["laundry", "clothes that have been washed", "laundry"],
+        ["sympathy", "understanding for how somebody feels", "sympathy"],
+        ["to mop", "to clean a floor with water", "mopping"],
+        ["a rectangle", "a shape with four sides, longer than it is wide", "rectangles"],
+        ["a chimney", "a pipe through which smoke leaves a house", "chimney"],
+        ["a typewriter", "an old machine for writing letters", "typewriter"],
+        ["a sewing machine", "a machine for making clothes", "sewing machine"],
+        ["an envelope", "a paper cover for a letter", "envelope"],
+        ["a doormat", "a small mat in front of a door", "doormat"],
+        ["truthfully", "honestly", "truthfully"],
+        ["handwriting", "the way in which somebody writes", "handwriting"],
+        ["old-fashioned", "not modern", "old-fashioned"]
+      ],
+      "voorspel": {
+        "tekst": "The narrator hears a sound from an empty flat. Will the story give an explanation, do you think?",
+        "opties": ["Yes, and it solves everything.", "Yes, but it raises a new question.", "No, there is no explanation at all."],
+        "terug": "There is an explanation halfway through the story. Read on until the very last line."
+      },
+      "stelling": "The best stories do not explain everything.",
+      "na": {
+        "vragen": [
+          "Who wrote the letter, in your opinion? Use details from the story.",
+          "At which moment did you start to feel that something was wrong?",
+          "Do you like stories with an open ending? Why, or why not?"
+        ],
+        "hulp": ["It seems to me that …", "The first clue is …", "What I like (dislike) about an open ending is …", "One explanation could be that …"],
+        "taak": {
+          "kop": "Continue the story",
+          "tekst": "What happens the next night? Continue the story in 140 to 190 words. Use the past tense and the same style: calm, precise and slightly unsettling. Decide for yourself whether you explain the mystery.",
+          "voorbeeld": "The next night, I did not go to bed. I made a pot of coffee, put a chair in the hall and left the front door open, so that I could see the stairs.\n\nNothing happened until five past two. Then the light in the stairwell went on, one floor above me. I heard no footsteps. I heard a key, a door and, a little later, the scrape of a chair.\n\nI had always believed that I was not a coward. I climbed the stairs slowly, holding my cup in front of me as though it were a lamp. The door of the fourth floor was open. The room was empty, but the wallpaper was new, and the pale rectangles had gone. In their places hung photographs.\n\nThey were all of the same staircase, taken from above. In every one of them, a person was sitting in a hall with a cup of coffee. The clothes were different and so were the faces. In the last frame, there was no picture yet, only a small card with a date.\n\nIt was tomorrow’s."
+        }
+      }
+    }
+  ]
+}

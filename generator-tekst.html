@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tekstgenerator - English Hub</title>
+  <meta name="description" content="Voor docenten Engels: kies een niveau en maak een nieuwe leestekst. Elke keer anders, met vragen en antwoorden.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/generator.css">
+  <link rel="stylesheet" href="css/tekst.css">
+  <link rel="preload" href="teksten/generator/a1.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <script src="js/tekstmaker.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/tekstgenerator.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="generator">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html" aria-current="true"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/hub.js. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <div class="werkkop">
+        <div>
+          <h1>Tekstgenerator</h1>
+          <p>Kies een niveau en een onderwerp. Je krijgt elke keer een nieuwe leestekst, met vragen en antwoorden.</p>
+        </div>
+          <nav class="schakel" aria-label="Kies een generator">
+            <a href="generator.html">Werkbladen</a>
+            <a href="generator-tekst.html" aria-current="page">Leesteksten</a>
+          </nav>
+      </div>
+
+      <!-- De drie stappen -->
+      <form class="kaart maker" id="maker" autocomplete="off">
+        <div role="radiogroup" aria-labelledby="niveau-kop">
+          <h2 class="stapkop" id="niveau-kop"><b>1</b>Kies een niveau</h2>
+          <div class="soorten niveaus" id="niveaus"></div>
+        </div>
+
+        <div role="radiogroup" aria-labelledby="onderwerp-kop">
+          <h2 class="stapkop" id="onderwerp-kop"><b>2</b>Kies een onderwerp</h2>
+          <div class="soorten" id="onderwerpen"></div>
+        </div>
+
+        <div>
+          <h2 class="stapkop"><b>3</b>Maak je tekst</h2>
+          <button class="knop" id="maak-nieuw"><span class="i i-generator" aria-hidden="true"></span>Maak een nieuwe tekst</button>
+        </div>
+      </form>
+      <p class="foutmelding" id="fout" role="alert"></p>
+
+      <!-- Dit staat er tot de eerste tekst klaar is -->
+      <section class="kaart leeg" id="nog-leeg">
+        <img src="werkbladen/plaatjes/memo.svg" alt="" width="64" height="64">
+        <h2>Hier komt je tekst</h2>
+        <p>Daarna kun je de les delen met je klas, of alles printen.</p>
+      </section>
+
+      <!-- De tekst. js/tekstgenerator.js vult alles met een id. -->
+      <section id="uitslag" aria-labelledby="tekst-titel" hidden>
+        <div class="balk donker">
+          <div>
+            <h2 id="tekst-titel" lang="en"></h2>
+            <p id="tekst-feiten"></p>
+            <p>Code <span class="code" id="tekst-code"></span></p>
+          </div>
+          <div class="knoppen">
+            <button type="button" class="knop" id="nog-een"><span class="i i-generator" aria-hidden="true"></span>Nog een nieuwe tekst</button>
+            <a class="knop lijn" id="tekst-open" href="lezen.html">Open de les</a>
+            <button type="button" class="knop lijn" id="tekst-kopieer"><span class="i i-link" aria-hidden="true"></span>Kopieer link</button>
+          </div>
+        </div>
+
+        <div class="resultaat">
+          <div class="leesblad" id="tekst"></div>
+
+          <div class="ernaast">
+            <section class="kaart">
+              <h3>Op het scherm</h3>
+              <p class="zacht">Stuur de link naar je klas. Leerlingen lezen de tekst, maken de vragen en krijgen meteen uitleg.</p>
+            </section>
+            <section class="kaart">
+              <h3>Op papier</h3>
+              <ul class="printlijst" id="printlijst"></ul>
+            </section>
+            <section class="kaart">
+              <h3>De vragen, met de antwoorden</h3>
+              <div class="antwoordlijst" id="vragen"></div>
+            </section>
+          </div>
+        </div>
+      </section>
+      <p class="verborgen" id="melding" role="status"></p>
+
+      <section class="kaart">
+        <h2>Goed om te weten</h2>
+        <ul class="punten">
+          <li>De generator heeft op elk niveau tien verhaallijnen, één bij elk onderwerp. Hij kiest elke keer andere personen, plaatsen, gebeurtenissen en vragen.</li>
+          <li>Wil je een heel ander verhaal? Kies dan een ander onderwerp, of kies: Verras mij.</li>
+          <li>Alle personen en gebeurtenissen zijn verzonnen.</li>
+          <li>Elke tekst heeft een eigen code. Met die code krijg je altijd dezelfde tekst en dezelfde vragen terug.</li>
+          <li>Lees de tekst zelf een keer door voordat je hem in de klas gebruikt.</li>
+          <li>Deze website is openbaar. Ook leerlingen kunnen de antwoorden vinden.</li>
+        </ul>
+      </section>
+
+      <section class="kaart">
+        <h2>Een oude tekst terughalen</h2>
+        <p class="zacht">Typ de code. Die staat op elk blad dat je hebt geprint, en bij de start van de les.</p>
+        <form class="terughalen" id="terughalen" autocomplete="off">
+          <label class="veld">Code <input id="oude-code" placeholder="A2-R1-7KQ2M9" spellcheck="false" autocapitalize="characters" aria-describedby="code-fout"></label>
+          <button class="knop lijn">Haal de tekst terug</button>
+        </form>
+        <p class="foutmelding" id="code-fout" role="alert"></p>
+      </section>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. Er wordt niets bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+
+  <!-- Hier verschijnt even een bericht, bijvoorbeeld: de link is gekopieerd -->
+  <p class="briefje" id="briefje" role="status"></p>
+</body>
+</html>

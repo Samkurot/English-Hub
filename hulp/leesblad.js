@@ -2,9 +2,10 @@
 
 // English Hub: een leesles op papier.
 // Deze pagina leest hetzelfde JSON-bestand als de les op het scherm. Zo staat er altijd hetzelfde op.
-// De browser maakt er een pdf van. Die staat in de map teksten, bijvoorbeeld teksten/uk/windrush-day/b1-les.pdf.
+// Bij een les over een bijzondere dag maken wij er een pdf van, bijvoorbeeld teksten/uk/windrush-day/b1-les.pdf.
+// Een tekst uit de tekstgenerator print de docent zelf vanaf deze pagina.
 
-let les, thema, land, fotos;
+let les, thema, waar, fotos;
 
 const NAMEN = {
   nl: { vooraf: 'Voordat je gaat lezen', daarna: 'Na het lezen', mening: 'Wat vind jij?', hulp: 'Deze zinnen kunnen je helpen:', totaal: 'Totaal' },
@@ -28,7 +29,7 @@ function maakKop(soort) {
     maak('div', { class: 'boven' },
       maak('span', { class: 'merk' }, maak('img', { src: 'icoon.svg', alt: '', width: 30, height: 30 }), 'English Hub'),
       ...(soort === 'antwoorden' ? [maak('span', { class: 'docent' }, 'Voor de docent')] : soort === 'tekst' ? [] : [naam])),
-    maak('p', { class: 'plek' }, maak('span', { class: 'niveau' }, les.niveau.toUpperCase()), maak('span', { lang: 'en' }, `Reading · ${thema.titel} · ${land.naam}`)),
+    maak('p', { class: 'plek' }, maak('span', { class: 'niveau' }, les.niveau.toUpperCase()), maak('span', { lang: 'en' }, `Reading · ${waar}`), ...(thema.code ? [maak('span', { class: 'code' }, `Code ${thema.code}`)] : [])),
     maak('h1', {}, ...(soort === 'antwoorden' ? ['Antwoorden: '] : []), maak('span', { lang: 'en' }, les.titel)));
 }
 
@@ -117,12 +118,13 @@ const zonderKop = (zin) => zin.replace(/^(Goed|Correct|Waar|Niet waar)\. /, '');
 
 function maakAntwoord(deel, vraag) {
   const uitleg = (tekst) => maak('span', { lang: les.uitlegtaal }, ...metTaal(zonderKop(tekst), les.uitlegtaal));
-  const waar = deel.soort === 'gaten' ? '' : deel.tekst === 'main' || deel.soort === 'zinnen' ? `alinea ${vraag.alinea}` : `tekst ${LETTERS[vraag.alinea - 1]}`;
+  const plek = deel.soort === 'gaten' ? '' : deel.tekst === 'main' || deel.soort === 'zinnen' ? `alinea ${vraag.alinea}` : `tekst ${LETTERS[vraag.alinea - 1]}`;
   const vorm = les.teksten[deel.tekst].vorm;
   const regels = [];
   if (deel.soort === 'kies') {
     regels.push(maak('p', {}, maak('b', { lang: 'en' }, vraag.opties[vraag.goed]), maak('br'), uitleg(vraag.uitleg[vraag.goed])));
-    regels.push(maak('ul', { class: 'fout' }, ...vraag.opties.map((_, i) => i).filter((i) => i !== vraag.goed).map((i) => maak('li', {}, maak('b', {}, `${LETTERS[i]} `), uitleg(vraag.uitleg[i])))));
+    const fout = vraag.opties.map((_, i) => i).filter((i) => i !== vraag.goed && !Tekstmaker.ALGEMEEN.has(vraag.uitleg[i]));   // "Dat staat niet in de tekst" helpt een docent niet
+    if (fout.length) regels.push(maak('ul', { class: 'fout' }, ...fout.map((i) => maak('li', {}, maak('b', {}, `${LETTERS[i]} `), uitleg(vraag.uitleg[i])))));
   } else {
     if (deel.soort === 'zinnen') regels.push(maak('p', {}, maak('b', { lang: 'en' }, deel.zinnen[vraag.goed])));
     regels.push(maak('p', {}, uitleg(vraag.uitleg)));
@@ -130,15 +132,16 @@ function maakAntwoord(deel, vraag) {
   if (vraag.plek && deel.soort !== 'gaten' && deel.soort !== 'zinnen') {
     // Staat het stukje tekst al in de uitleg? Dan noemen we alleen de plek.
     const citaat = vraag.plek.replaceAll('*', '');
-    const alinea = vorm === 'poster' ? 'de tekst' : waar;
-    const alGezegd = [vraag.uitleg].flat().some((zin) => zin.includes(citaat.replace(/[.!?]$/, '')));
+    const alinea = vorm === 'poster' ? 'de tekst' : plek;
+    const kaal = (zin) => zin.replace(/[“”‘’]|[.!?]$/g, '');
+    const alGezegd = [vraag.uitleg].flat().some((zin) => kaal(zin).includes(kaal(citaat)));
     regels.push(maak('p', { class: 'waar' }, ...(alGezegd ? [`Zie ${alinea}.`] : [`In ${alinea}: `, maak('span', { lang: 'en' }, `“${citaat}”`)])));
   }
   const alle = Array.isArray(vraag.goed) ? vraag.goed.join(' / ') : goedAntwoord(deel, vraag);
   return maak('li', {}, maak('b', { class: 'nr' }, `${vraag.nr}`), maak('b', { class: `goed ${alle.length > 6 ? 'lang' : ''}`.trim(), lang: 'en' }, alle), maak('div', {}, ...regels));
 }
 
-function maakAntwoorden({ let_op: letOp }) {
+function maakAntwoorden(letOp) {
   const koppel = les.voor.find((opdracht) => opdracht.soort === 'koppel');
   const betekenissen = koppel.paren.map((paar) => paar[1]).sort((a, b) => a.localeCompare(b));
   const voorspel = les.voor.find((opdracht) => opdracht.soort === 'voorspel');
@@ -173,13 +176,33 @@ function maakAntwoorden({ let_op: letOp }) {
 
 // ==================== START ====================
 
+const BLADEN = { les: 'Hele les', tekst: 'Teksten', opdrachten: 'Opdrachten', antwoorden: 'Antwoorden' };
+
+// Wat een docent moet weten bij een tekst uit de tekstgenerator
+const maakLetOp = () => [
+  'Deze tekst komt uit de tekstgenerator van English Hub. De personen en de gebeurtenissen zijn verzonnen.',
+  `De code is ${thema.code}. Met deze code krijg je op de pagina Generator altijd dezelfde tekst en dezelfde vragen terug.`,
+  'Bij een gat zijn soms meer woorden goed. Die staan er dan bij.',
+];
+
+// De balk boven het papier. Die zie je alleen op het scherm, niet op de print.
+function maakBalk(blad) {
+  const knop = maak('button', { type: 'button', class: 'knop' }, icoon('print'), 'Print of bewaar als pdf');
+  knop.addEventListener('click', () => print());
+  return maak('div', { class: 'schermbalk donker' }, maak('p', {}, maak('b', {}, BLADEN[blad]), ` · ${les.niveau.toUpperCase()} · `, maak('span', { lang: 'en' }, les.titel)), knop);
+}
+
 begin(async (overzicht) => {
-  ({ les, thema, land, fotos } = await haalLeesles(overzicht));
-  const blad = new URLSearchParams(location.search).get('blad');
+  const gevonden = await haalLeesles(overzicht);
+  if (!gevonden) return toonMelding('Deze tekst is er niet', 'Kijk of de code klopt.', 'generator-tekst.html', 'Naar de generator');
+  ({ les, thema, waar, fotos } = gevonden);
+  const gevraagd = new URLSearchParams(location.search).get('blad');
+  const blad = gevraagd in BLADEN ? gevraagd : 'les';
   document.body.className = blad;
-  document.title = `${{ les: 'Hele les', tekst: 'Teksten', opdrachten: 'Opdrachten', antwoorden: 'Antwoorden' }[blad]}: ${les.titel} (${les.niveau.toUpperCase()})`;
+  document.title = `${BLADEN[blad]}: ${les.titel} (${les.niveau.toUpperCase()})${thema.code ? ` ${thema.code}` : ''}`;
+  document.body.prepend(maakBalk(blad));
   // Onderaan elke bladzijde staan de naam van de les en het nummer van de bladzijde
-  document.head.append(maak('style', {}, `@page { @bottom-left { content: "English Hub · ${thema.titel} · ${les.niveau.toUpperCase()}"; } @bottom-right { content: ${blad === 'antwoorden' ? '"Voor de docent · " ' : ''}counter(page) " / " counter(pages); } }`));
+  document.head.append(maak('style', {}, `@page { @bottom-left { content: "English Hub · ${thema.titel} · ${thema.code ?? les.niveau.toUpperCase()}"; } @bottom-right { content: ${blad === 'antwoorden' ? '"Voor de docent · " ' : ''}counter(page) " / " counter(pages); } }`));
 
   const teksten = Object.entries(les.teksten).filter(([naam]) => !les.delen.some((deel) => deel.tekst === naam && ['gaten', 'zinnen'].includes(deel.soort)));
   const totaal = maak('p', { class: 'totaal' }, maak('b', {}, NAMEN[les.taal].totaal), maak('i'), ` / ${les.punten}`);
@@ -189,7 +212,7 @@ begin(async (overzicht) => {
     opdrachten: () => [...les.delen.flatMap((deel) => maakDeel(deel, { metTekst: false })), totaal, maakNa()],
     antwoorden: () => [],
   }[blad]());
-  if (blad === 'antwoorden') inhoud.append(...maakAntwoorden(await haal(`teksten/${thema.land}/${thema.id}/bronnen.json`)));
+  if (blad === 'antwoorden') inhoud.append(...maakAntwoorden(thema.code ? maakLetOp() : (await haal(`teksten/${thema.land}/${thema.id}/bronnen.json`)).let_op));
   await document.fonts.ready;
   await Promise.all([...document.images].map((foto) => { foto.loading = 'eager'; return foto.decode(); }));
   document.body.dataset.klaar = 'ja';

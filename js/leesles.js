@@ -2,6 +2,7 @@
 
 // English Hub: een leesles, in zes stappen.
 // Adres van een les: leesles.html?thema=usa/martin-luther-king-day&niveau=b1
+// Adres van een tekst uit de tekstgenerator: leesles.html?tekst=A2-R1-7KQ2M9
 // Achter # staat de stap: #start, #vooraf, #lezen, #deel-1 (de vragen), #mening of #uitslag.
 // De hulpjes maak(), icoon() en begin() komen uit js/hulp.js. De rest komt uit js/leeshulp.js.
 // Er wordt niets opgeslagen. Wie de pagina sluit, begint later opnieuw.
@@ -11,8 +12,9 @@ const breedScherm = matchMedia('(min-width: 62rem)');
 const rustig = matchMedia('(prefers-reduced-motion: reduce)');
 
 let les;      // de inhoud van het lesbestand
-let thema;    // het thema in het overzicht: titel, datum en foto
-let land;
+let thema;    // het thema in het overzicht: titel, datum en foto. Een tekst uit de generator heeft hier ook een code.
+let waar;     // wat er boven de titel staat, zoals "Windrush Day · United Kingdom"
+let kopfoto;  // de foto bovenaan
 let fotos;
 let eersteScore;               // de punten van de eerste keer
 const schermen = new Map();    // stappen die al open waren. Ga je terug? Dan staan je antwoorden er nog.
@@ -66,22 +68,24 @@ function maakStart() {
   return scherm(
     maak('section', { class: 'lesvak donker' },
       maak('div', {},
-        maak('span', { class: 'niveau' }, les.niveau.toUpperCase()), maak('span', { lang: 'en' }, `${thema.titel} · ${land.naam}`),
+        maak('span', { class: 'niveau' }, les.niveau.toUpperCase()), maak('span', { lang: 'en' }, waar),
         maak('h1', { lang: 'en' }, les.titel),
         maak('p', { lang: les.taal }, les.intro),
         maak('div', { class: 'knoppen' }, eerste)),
-      maak('img', { src: `fotos/lezen/${thema.foto}.webp`, alt: '', style: `object-position: ${fotos[thema.foto].midden}` })),
+      maak('img', { src: kopfoto.src, alt: '', style: `object-position: ${kopfoto.midden}` })),
     maak('div', { class: 'naast-elkaar' },
       maak('section', { class: 'kaart' },
         maak('h2', {}, 'Dit ga je leren'),
         maak('ul', { class: 'punten', lang: les.taal }, ...les.doelen.map((doel) => maak('li', {}, doel)))),
       maak('section', { class: 'kaart' },
-        maak('h2', {}, 'Over deze dag'),
+        maak('h2', {}, thema.code ? 'Over deze tekst' : 'Over deze dag'),
         maak('ul', { class: 'punten' },
-          maak('li', {}, `Wanneer: ${thema.wanneer}`),
-          maak('li', {}, thema.vrij),
+          ...(thema.code
+            ? [maak('li', {}, `Onderwerp: ${thema.nl}`), maak('li', {}, 'Soort tekst: ', maak('span', { lang: les.taal }, thema.genre))]
+            : [maak('li', {}, `Wanneer: ${thema.wanneer}`), maak('li', {}, thema.vrij)]),
           maak('li', {}, `Hoofdtekst: ${gegevens.woorden} woorden, ongeveer ${gegevens.minuten} ${gegevens.minuten === 1 ? 'minuut' : 'minuten'} lezen`),
-          maak('li', {}, `${les.aantal} vragen, samen ${les.punten} punten`)))),
+          maak('li', {}, `${les.aantal} vragen, samen ${les.punten} punten`),
+          ...(thema.code ? [maak('li', {}, `Code van deze tekst: ${thema.code}`)] : [])))),
     maak('section', { class: 'kaart' },
       maak('h2', {}, 'De opdrachten'),
       maak('ol', { class: 'delenlijst' }, ...les.delen.map((deel) => maak('li', {},
@@ -538,7 +542,7 @@ addEventListener('beforeunload', (gebeurtenis) => {
 begin(async (overzicht) => {
   const gevonden = await haalLeesles(overzicht);
   if (!gevonden) return toonMelding('Deze tekst is er niet', 'Kies een andere tekst in het overzicht.', 'lezen.html', 'Naar alle teksten');
-  ({ les, thema, land, fotos } = gevonden);
+  ({ les, thema, waar, kopfoto, fotos } = gevonden);
   document.getElementById('alle-lessen').href = `lezen.html?niveau=${les.niveau}`;
   addEventListener('hashchange', () => toonStap());
   toonStap(true);

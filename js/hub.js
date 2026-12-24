@@ -2,7 +2,7 @@
 
 // English Hub: de twee dashboards, teacher.html en student.html,
 // en de pagina's powerpoints.html en werkbladen.html.
-// De generator en de leespagina's gebruiken ook de hulpjes en het menu uit dit bestand.
+// De twee generators en de leespagina's gebruiken ook de hulpjes en het menu uit dit bestand.
 //
 // Zo werken de bestanden samen:
 //   de HTML zegt WAT er op de pagina staat,
@@ -497,4 +497,4 @@ function startMenu() {
 const { hub } = document.body.dataset;   // staat in de HTML: <body data-hub="teacher">
 if (pak('menu')) startMenu();   // de Teacher Hub heeft een menu dat open kan schuiven
 const start = { teacher: startTeacher, powerpoints: startPowerpoints, werkbladen: startWerkbladen, student: startStudent }[hub];
-if (start) begin(start);   // de generator en de leespagina's starten zelf: js/generator.js en js/lezen.js
+if (start) begin(start);   // de generators en de leespagina's starten zelf: js/generator.js, js/tekstgenerator.js en js/lezen.js
