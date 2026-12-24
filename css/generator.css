@@ -1,0 +1,96 @@
+/* English Hub: de generator voor werkbladen (generator.html).
+   Het zijmenu, de kaarten en de knoppen komen uit huisstijl.css en hub.css.
+   Hoe het papier eruitziet, staat in werkblad.css.
+   Onderaan staat wat er verandert als je print. */
+
+[data-hub="generator"] .werk { align-content: start; min-height: 100vh; }
+
+/* ---------- De drie stappen ---------- */
+
+.maker { display: grid; gap: 1.5rem; }
+.stapkop { display: flex; align-items: center; gap: 0.75rem; }
+.stapkop b { flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--navy); color: #fff; font-size: 1.0625rem; }
+.maker .velden { grid-template-columns: 1fr; margin-top: 0.75rem; }
+.maker .gekozen { min-height: 3lh; margin-block: 0.75rem 0; }
+
+/* De soorten werkbladen: elk vakje is een keuzerondje met een plaatje */
+.soorten { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: 0.6rem; margin-top: 0.9rem; }
+.soorten:empty { min-height: 49rem; }   /* nog leeg? Dan houden we de plek vrij, zodat er niets verspringt */
+.soort { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.35rem; min-height: 5.5rem; padding: 0.6rem 0.4rem; border: 1.5px solid var(--lijn); border-radius: 12px; background: var(--wit); font-size: 1rem; line-height: 1.25; text-align: center; cursor: pointer; }
+.soort:last-child:nth-child(odd) { grid-column: 1 / -1; }   /* blijft er één over? Dan krijgt die de hele rij */
+.soort input { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; opacity: 0; cursor: pointer; }
+.soort img { flex: none; }
+.soort:has(:checked) { border-color: var(--blauw); background: var(--blauw-licht); color: var(--blauw-donker); font-weight: 700; box-shadow: inset 0 0 0 1px var(--blauw); }
+.soort:has(:focus-visible) { outline: 3px solid var(--blauw); outline-offset: 2px; }
+
+.maker .knop { min-height: 3.5rem; margin-top: 0.9rem; font-size: 1.1875rem; }
+.foutmelding { color: #8a4300; font-weight: 700; }
+.foutmelding:empty { display: none; }
+
+/* ---------- Het werkblad op het scherm ---------- */
+
+#uitslag { display: grid; gap: 1.25rem; }
+.balk { display: grid; gap: 1rem; padding: 1.35rem 1.25rem; border-radius: var(--hoek); background: var(--navy); color: #fff; }
+.balk p { margin-top: 0.2rem; color: var(--op-navy); }
+.balk .knop { flex: 1 1 auto; }
+.balk .code { color: #fff; font-weight: 700; white-space: nowrap; }
+
+.vellen { display: grid; gap: 1.25rem; }
+.velvak { position: relative; aspect-ratio: 210 / 297; overflow: hidden; border-radius: 4px; background: #fff; box-shadow: 0 0 0 1px var(--lijn), 0 12px 34px rgb(12 35 64 / 0.14); }
+.papier { width: 210mm; height: 297mm; transform: scale(var(--schaal, 1)); transform-origin: 0 0; }
+
+/* Hier meten we of een werkblad past. Deze plek zie je niet. */
+.meetplek { position: absolute; top: 0; left: 0; width: 0; height: 0; overflow: hidden; visibility: hidden; }
+
+.kaart.leeg { padding-block: 2.5rem; text-align: center; }
+.leeg img { margin: 0 auto 0.75rem; }
+
+/* ---------- Een oud werkblad terughalen ---------- */
+
+.terughalen { display: grid; gap: 0.75rem; margin-top: 1rem; }
+
+@media (hover: hover) and (pointer: fine) {
+  .soort:not(:has(:checked)):hover { border-color: var(--blauw); background: var(--mist); }
+}
+
+/* ---------- Grotere schermen ---------- */
+
+@media (min-width: 42rem) {
+  .maker .velden { grid-template-columns: 11rem minmax(0, 32rem); }
+  .maker .gekozen { min-height: 2lh; }
+  .maker .knop { padding-inline: 2rem; }
+  .soorten { grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); }
+  .soorten:empty { min-height: 16rem; }
+  .soort:last-child:nth-child(odd) { grid-column: auto; }
+  .soort { flex-direction: row; justify-content: flex-start; gap: 0.7rem; min-height: 3.5rem; padding: 0.45rem 0.8rem; font-size: inherit; text-align: left; }
+  .balk { padding: 1.5rem; }
+  .terughalen { grid-template-columns: 17rem auto; justify-content: start; align-items: end; }
+}
+
+/* Vanaf een laptop: het werkblad en de antwoorden staan naast elkaar */
+@media (min-width: 62rem) {
+  .balk { grid-template-columns: 1fr auto; align-items: center; }
+  .vellen { grid-template-columns: 1fr 1fr; }
+}
+
+@media (forced-colors: active) {
+  .soort:has(:checked) { outline: 3px solid Highlight; }
+  .balk { border: 1px solid; }
+}
+
+
+/* ==================== PRINTEN ==================== */
+
+@page { size: A4; margin: 0; }
+
+@media print {
+  /* Is er een werkblad? Dan print je alleen het papier, en niet de rest van de pagina. */
+  .met-werkblad > :not(.vlak), .met-werkblad .hubvoet, .met-werkblad .werk > :not(#uitslag), .met-werkblad #uitslag > :not(.vellen) { display: none !important; }
+  .met-werkblad, .met-werkblad .vlak, .met-werkblad .werk, .met-werkblad #uitslag, .met-werkblad .vellen { display: block; min-height: 0; max-width: none; margin: 0; padding: 0; background: #fff; }
+
+  .velvak { width: 210mm; height: 297mm; border-radius: 0; box-shadow: none; break-after: page; break-inside: avoid; }
+  .papier { transform: none; }
+
+  /* js/generator.js zet op de pagina welke vellen je wilt printen. */
+  [data-print="leerling"] .antw, [data-print="antw"] .leerling { display: none; }
+}

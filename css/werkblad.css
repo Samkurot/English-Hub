@@ -1,0 +1,301 @@
+/* English Hub: hoe een werkblad uit de generator eruitziet.
+   Alles is in millimeters en punten, want een werkblad is een vel papier van 210 bij 297 millimeter.
+
+   Dit bestand hoort alleen bij het papier. js/generator.js zet elk vel in een eigen doosje
+   (dat heet een shadow root). Daarbinnen gelden alleen deze regels, en niet die van de website.
+   :host is dat doosje zelf. */
+
+:host {
+  --navy: #0c2340;
+  --blauw: #2560c4;
+  --blauw-donker: #1b4a9c;
+  --blauw-midden: #a3c2f0;
+  --blauw-licht: #e5edfa;
+  --mist: #f5f8fc;
+  --lijn: #c9d5e6;
+  --rand: #7e8da3;
+  --inkt: #0f213a;
+  --zacht: #46566e;
+  --hulpww: #5b2a9d;
+  --hulpww-licht: #f1eafb;
+  --ww: #0b5a4a;
+  --ww-licht: #cfeee4;
+  --oranje: #8a4300;
+  --oranje-licht: #fdeedd;
+
+  color: var(--inkt);
+  font: 400 12pt/1.38 "Atkinson Hyperlegible Next", Verdana, sans-serif;
+  letter-spacing: 0;
+  word-spacing: 0;
+  text-align: left;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;   /* print ook de gekleurde vakken */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
+h1, h2 { line-height: 1.2; }
+ol, ul { list-style: none; }
+table { border-collapse: collapse; }
+
+.pl { flex: none; width: 1.5em; height: 1.5em; vertical-align: -0.4em; }
+.pl.in { width: 1.15em; height: 1.15em; vertical-align: -0.22em; }
+
+
+/* ==================== HET VEL ==================== */
+
+.vel { display: flex; flex-direction: column; width: 210mm; height: 297mm; padding: 9mm 13mm 8mm; overflow: hidden; background: #fff; }
+.vel.kaal { padding: 8mm 7mm; }
+
+/* Naam, klas en datum */
+.boven { flex: none; display: flex; align-items: center; gap: 5mm; height: 8mm; color: var(--zacht); font-size: 10.5pt; }
+.boven i { display: inline-block; height: 5mm; margin-left: 1.5mm; border-bottom: 0.35mm solid var(--rand); vertical-align: -1mm; }
+.merk { display: flex; align-items: center; gap: 2mm; margin-right: auto; color: var(--navy); font-size: 12pt; font-weight: 700; }
+.merk img { width: 6.6mm; height: 6.6mm; }
+
+/* Het donkerblauwe vak met de titel */
+.kop-vak { flex: none; display: flex; align-items: center; gap: 4.5mm; margin-top: 3mm; padding: 2.6mm 5mm 2.8mm; border-radius: 5mm; background: var(--navy); color: #fff; }
+.kop-vak h1 { font-size: 20pt; line-height: 1.15; letter-spacing: -0.1mm; }
+.kop-vak p { margin-top: 0.4mm; color: #cfdcef; font-size: 11.5pt; line-height: 1.28; }
+.kop-vak .rond { flex: none; display: grid; place-items: center; width: 15mm; height: 15mm; border-radius: 50%; background: #fff; }
+.kop-vak .rond .pl { width: 10mm; height: 10mm; }
+.kop-vak .label { flex: none; margin-left: auto; color: #cfdcef; font-size: 10.5pt; line-height: 1.45; text-align: right; }
+.kop-vak .label b { display: inline-block; padding: 0.6mm 3mm; border-radius: 3mm; background: #fff; color: var(--navy); font-size: 11pt; }
+
+/* De drie stappen: zo werkt het */
+.zo { flex: none; display: flex; gap: 5mm; margin-top: 3mm; padding: 3mm 4mm; border-radius: 4mm; background: var(--blauw-licht); font-size: 11pt; line-height: 1.32; }
+.zo li { display: flex; gap: 2.4mm; }
+.num { flex: none; display: inline-grid; place-items: center; width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--blauw); color: #fff; font-size: 11pt; font-weight: 700; line-height: 1; }
+
+/* De oefening zelf. --s is de grootte van de letters. js/generator.js rekent uit wat er past. */
+.inhoud { flex: 1 1 0; display: flex; flex-direction: column; gap: 3.2mm; min-height: 0; margin-top: 4mm; font-size: calc(12pt * var(--s, 1)); }
+.inhoud.los { justify-content: space-between; }
+.groei { flex: 1 1 auto; }
+
+.onder { flex: none; display: flex; justify-content: space-between; gap: 6mm; margin-top: 3mm; color: var(--zacht); font-size: 9.5pt; }
+
+
+/* ==================== BOUWSTENEN ==================== */
+
+.nl { display: block; color: var(--zacht); font-size: 0.89em; font-weight: 400; line-height: 1.3; }
+.nb { white-space: nowrap; }
+.gat { display: inline-block; max-width: 100%; height: 1em; border-bottom: 0.4mm solid var(--navy); vertical-align: -0.1em; }
+.chip { display: inline-block; padding: 0 1.8mm; border: 0.25mm solid var(--blauw-midden); border-radius: 2mm; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 0.92em; font-weight: 700; white-space: nowrap; }
+.pil { display: inline-block; padding: 0.3mm 3mm; border: 0.35mm solid var(--rand); border-radius: 3.4mm; background: #fff; }
+.lijn { display: block; height: 8.6mm; border-bottom: 0.35mm solid var(--rand); }
+.hok { flex: none; display: inline-block; width: 4.4mm; height: 4.4mm; border: 0.4mm solid var(--navy); border-radius: 1mm; }
+
+/* De kleuren zijn dezelfde als in de lessen: h is een hulpwerkwoord, w is een werkwoord, t is het onderwerp van de les */
+b.h { padding: 0 0.8mm; border: 0.35mm solid var(--hulpww); border-radius: 1.2mm; background: var(--hulpww-licht); color: var(--hulpww); }
+b.w { padding: 0 0.8mm; border-radius: 1.2mm; background: var(--ww-licht); color: var(--ww); }
+b.t { color: var(--blauw-donker); }
+
+.kaart { padding: 3.2mm 4mm; border: 0.35mm solid var(--lijn); border-radius: 4mm; background: #fff; }
+.kaart.groei { display: flex; flex-direction: column; }
+.kaart > h2, .kop { display: flex; align-items: center; gap: 2mm; color: var(--navy); font-size: 1.09em; }
+.kaart > h2 { margin-bottom: 1.4mm; }
+.kop .num { margin-right: 0.6mm; }
+
+/* De nummers voor de vragen */
+ol.mc, ol.vul, ol.bouw, ol.fouten, ol.wijs { counter-reset: n; }
+ol > li { position: relative; }
+.mc li, .vul li, .bouw li, .fouten li { padding-left: 8.5mm; }
+.mc li::before, .vul li::before, .bouw li::before, .fouten li::before { counter-increment: n; content: counter(n); position: absolute; top: 0.1em; left: 0; width: 6.5mm; color: var(--blauw-donker); font-weight: 700; text-align: right; }
+
+
+/* ==================== OEFENINGEN ==================== */
+
+/* Meerkeuze */
+.mc { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 1.6mm; }
+.mc li { display: flex; align-items: center; justify-content: space-between; gap: 4mm; padding-bottom: 1.4mm; border-bottom: 0.25mm solid var(--lijn); }
+.mc li:last-child { border-bottom: 0; }
+.mc .zin { flex: 1 1 40%; }
+.opt { flex: 0 1 auto; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2mm; max-width: 62%; }
+.opt .pil { white-space: nowrap; }
+.let { display: inline-flex; align-items: center; gap: 1.6mm; padding-left: 0.5mm; }
+.let b { display: inline-grid; place-items: center; width: 5.4mm; height: 5.4mm; border-radius: 50%; background: var(--navy); color: #fff; font-size: 0.86em; line-height: 1; }
+/* Twee kolommen */
+.twee-k { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 7mm; }
+.twee-k li { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 1.2mm; }
+.twee-k .opt { justify-content: flex-start; max-width: none; }
+.twee-k .zin { flex: none; }
+
+/* Welke zin is goed? */
+.drie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+.drie.n2 { grid-template-columns: 1fr 1fr; }
+.drie .kaart { position: relative; padding-top: 2.6mm; }
+.klein { color: var(--blauw-donker); }
+.kruis { display: flex; gap: 2mm; margin-top: 1.4mm; line-height: 1.28; }
+.kruis i { flex: none; width: 4.4mm; height: 4.4mm; margin-top: 0.4mm; border: 0.4mm solid var(--navy); border-radius: 1mm; }
+
+/* Vul in */
+.vul { display: flex; flex-direction: column; justify-content: space-between; gap: 2mm; }
+.vul li { padding-bottom: 1.6mm; border-bottom: 0.25mm solid var(--lijn); }
+.vul .chip { margin-left: 3mm; }
+
+/* Zinnen bouwen */
+.bouw { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 1.6mm; }
+.nlzin { font-weight: 700; }
+.tegels { display: flex; flex-wrap: wrap; gap: 1.6mm; margin-top: 1mm; }
+.tegel { padding: 0.2mm 2.6mm; border: 0.35mm solid var(--blauw); border-radius: 1.8mm; background: var(--mist); }
+
+/* Zoek de fout */
+.fouten { display: flex; flex-direction: column; justify-content: space-between; gap: 2mm; }
+.fouten li { display: flex; align-items: center; justify-content: space-between; gap: 5mm; padding: 1.8mm 4mm 1.8mm 10.5mm; border: 0.35mm solid var(--lijn); border-radius: 3mm; }
+.fouten li::before { top: 1.7mm; left: 1.5mm; }
+.fouten .zin { font-size: 1.06em; }
+.wordt { flex: none; display: flex; align-items: center; gap: 2mm; }
+.wordt .pl { width: 5mm; height: 5mm; }
+
+/* Verbind */
+.verbind { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 3mm 26mm; }
+.verbind p { position: relative; display: flex; align-items: center; gap: 2.4mm; padding: 1.6mm 3mm; border: 0.35mm solid var(--lijn); border-radius: 3mm; background: var(--mist); }
+.verbind b { color: var(--blauw-donker); }
+.verbind span { flex: 1; }
+.verbind .re { background: #fff; }
+.verbind i { position: absolute; top: calc(50% - 1.7mm); width: 3.4mm; height: 3.4mm; border-radius: 50%; background: var(--navy); }
+.verbind .li i { right: -6mm; }
+.verbind .re i { left: -6mm; }
+
+
+/* ==================== PUZZELS ==================== */
+
+/* Woordzoeker */
+.zoekvak { display: flex; justify-content: center; }
+.zoek { border: 0.6mm solid var(--navy); }
+.zoek tr + tr { border-top: 0.2mm solid var(--lijn); }
+.zoek col + col { border-left: 0.2mm solid var(--lijn); }
+.zoek td { width: 7.9mm; height: 7.9mm; font-size: 13pt; font-weight: 700; line-height: 1; text-align: center; vertical-align: middle; }
+.zoek.op td { width: 7.4mm; height: 7.4mm; color: var(--zacht); font-size: 11.5pt; font-weight: 400; }
+.op td.ja, .zoek.op td.ja { background: var(--blauw-midden); color: var(--navy); font-weight: 700; }
+
+/* De zinnen onder een puzzel */
+.wijs { flex: 1 1 auto; display: grid; grid-template-columns: 1fr 1fr; align-content: space-between; gap: 2mm 7mm; }
+.wijs li { padding-left: 8mm; }
+.wijs li::before { counter-increment: n; content: counter(n); position: absolute; left: 0; width: 6mm; color: var(--blauw-donker); font-weight: 700; text-align: right; }
+.wijs.een { display: block; }
+.wijs.een li { margin-bottom: 1.8mm; break-inside: avoid; }
+.wijs.een li::before { counter-increment: none; content: attr(value); }
+.eerste { color: var(--blauw-donker); }
+.kolommen { columns: 2; column-gap: 8mm; }
+.kolommen .kop { margin-bottom: 1.4mm; break-after: avoid; }
+.kolommen .kop .pl { width: 5mm; height: 5mm; }
+
+/* Kruiswoordpuzzel. --c is de grootte van een vakje. */
+.kruisw td { position: relative; width: var(--c, 8mm); height: var(--c, 8mm); font-weight: 700; line-height: 1; text-align: center; vertical-align: middle; }
+.kruisw td.vak { border: 0.4mm solid var(--navy); background: #fff; }
+.kruisw sup { position: absolute; top: 0.4mm; left: 0.5mm; color: var(--blauw-donker); font-size: 7.5pt; line-height: 1; vertical-align: baseline; }
+
+/* Geheime code */
+.kluis { display: flex; align-items: center; gap: 5mm; border-color: var(--blauw-midden); background: var(--blauw-licht); }
+.kluis > .pl { width: 14mm; height: 14mm; }
+.kluis h2 { margin-bottom: 1.5mm; color: var(--navy); font-size: 1.09em; }
+.code { display: flex; gap: 6mm; }
+.code span { display: flex; gap: 1.6mm; }
+.code i { font-style: normal; text-align: center; }
+.code b { display: grid; place-items: center; width: 10.5mm; height: 11mm; border: 0.45mm solid var(--navy); border-radius: 2mm; background: #fff; font-size: 15pt; }
+.code small { color: var(--zacht); font-size: 10pt; }
+
+/* Verborgen tekening */
+.pixelvak { display: flex; align-items: center; gap: 6mm; }
+.pixelvak .kaart { flex: 1; }
+.pixel { flex: none; table-layout: fixed; width: 121mm; border: 0.6mm solid var(--navy); }
+.pixel td { width: 10mm; height: min(8.8mm, calc(8.4mm * var(--s, 1))); border: 0.25mm solid var(--rand); font-size: 10.5pt; line-height: 1; text-align: center; vertical-align: middle; }
+.pixel.groot { width: 134mm; }
+.pixel.groot td { height: 13mm; font-size: 11.5pt; }
+.pixel.op { width: 104mm; }
+.pixel.op td { width: 8.6mm; height: 7.6mm; color: var(--zacht); font-size: 9.5pt; }
+
+/* Doolhof */
+.doolhof { flex: 1 1 auto; table-layout: fixed; width: calc(100% + 4.4mm); height: 1mm; margin: 0 -2.2mm; border-collapse: separate; border-spacing: 2.2mm; }
+.doolhof td { padding: 1.4mm 2mm; border: 0.5mm solid var(--navy); border-radius: 3mm; font-size: 0.92em; line-height: 1.25; text-align: center; vertical-align: middle; }
+.doolhof .zin { display: block; margin-bottom: 1mm; }
+.doolhof em { display: block; color: var(--blauw-donker); font-style: normal; font-weight: 700; }
+.doolhof .start { background: var(--blauw-licht); }
+.doolhof .einde { background: var(--navy); color: #fff; font-size: 1.15em; }
+.einde .pl { display: block; width: 12mm; height: 12mm; margin: 0 auto 1mm; }
+.keus { display: inline-flex; align-items: center; gap: 1mm; margin: 0.4mm 0.3mm; padding: 0.2mm 1.4mm; border: 0.3mm solid var(--rand); border-radius: 2mm; background: #fff; color: var(--inkt); font-weight: 700; }
+.keus .pl { width: 1.2em; height: 1.2em; }
+.doolhof.op { flex: none; height: auto; }
+.doolhof.op td { height: 15mm; }
+.doolhof.op td.ja { background: var(--blauw-midden); }
+
+
+/* ==================== SPELLEN ==================== */
+
+/* Domino */
+.domino { flex: 1; display: grid; grid-template-columns: 1fr 1fr; border: solid var(--rand); border-width: 0.25mm 0 0 0.25mm; }
+.steen { position: relative; display: grid; grid-template-columns: 1fr 1.15fr; padding: 1.8mm; border: solid var(--rand); border-width: 0 0.25mm 0.25mm 0; }
+.steen p { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1mm 2mm; line-height: 1.3; text-align: center; }
+.steen p:nth-of-type(1) { border-radius: 3mm 0 0 3mm; background: var(--blauw-licht); }
+.steen p:nth-of-type(2) { border: 0.35mm solid var(--blauw-midden); border-radius: 0 3mm 3mm 0; }
+.steen br { display: none; }
+.steen .chip { margin-top: 1mm; white-space: normal; }
+.steen small { position: absolute; top: 2mm; left: 2.6mm; color: var(--zacht); font-size: 9pt; font-weight: 700; }
+.dom { font-weight: 700; }
+.keten { display: flex; flex-wrap: wrap; align-items: center; gap: 1.1mm; }
+.keten b { display: grid; place-items: center; width: 7mm; height: 7mm; border: 0.3mm solid var(--blauw-midden); border-radius: 2mm; background: var(--blauw-licht); }
+.keten i { color: var(--zacht); font-style: normal; }
+
+/* Bordspel */
+.uitleg { display: grid; gap: 1.2mm; }
+.uitleg p { display: flex; align-items: flex-start; gap: 2mm; }
+.blok { flex: none; width: 5mm; height: 5mm; margin-top: 0.3mm; border: 0.4mm solid var(--navy); border-radius: 1.2mm; }
+.blok.b { background: var(--blauw-licht); }
+.bord { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); grid-auto-rows: 1fr; gap: 1.8mm; }
+.bord.k4 { grid-template-columns: repeat(4, 1fr); }
+.bord.k3 { grid-template-columns: repeat(3, 1fr); }
+.bord .vak { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1mm; padding: 1mm 1.6mm 1.2mm; border: 0.4mm solid var(--navy); border-radius: 3mm; font-size: 0.92em; line-height: 1.24; text-align: center; }
+.bord .vak small { position: absolute; top: -0.3mm; left: -0.3mm; min-width: 6mm; padding: 0.7mm 1mm; border-radius: 3mm 0 2.4mm 0; background: var(--navy); color: #fff; font-size: 9pt; font-weight: 700; line-height: 1; }
+.bord .zin { margin-top: 3mm; }
+.bord .keuze { background: var(--blauw-licht); }
+.bord .start { background: var(--navy); color: #fff; font-size: 1.1em; }
+.bord .start .pl { width: 11mm; height: 11mm; }
+.bord .extra { background: var(--oranje-licht); font-weight: 700; }
+.bord .extra .pl { width: 9mm; height: 9mm; }
+.of { color: var(--blauw-donker); font-weight: 700; }
+.of i { margin: 0 0.8mm; color: var(--zacht); font-style: normal; font-weight: 400; }
+
+/* Bingo */
+.bingo { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; height: 100%; }
+.kaartje { display: flex; flex-direction: column; padding: 6mm; border: 0 solid var(--rand); }
+.kaartje:nth-child(odd) { border-right-width: 0.25mm; }
+.kaartje:nth-child(-n+2) { border-bottom-width: 0.25mm; }
+.kaartje h2 { display: flex; align-items: center; gap: 2.4mm; padding: 2mm 4mm; border-radius: 4mm 4mm 0 0; background: var(--navy); color: #fff; font-size: 17pt; }
+.kaartje h2 .pl { width: 8mm; height: 8mm; }
+.kaartje h2 small { margin-left: auto; color: #cfdcef; font-size: 10pt; font-weight: 400; }
+.kaartje table { flex: 1; table-layout: fixed; width: 100%; height: 1mm; }
+.kaartje tr { height: 33.3%; }
+.kaartje td { padding: 1mm 1.2mm; border: 0.45mm solid var(--navy); font-size: calc(12pt * var(--s, 1)); line-height: 1.25; text-align: center; vertical-align: middle; }
+
+/* Een lijst met Engels en Nederlands naast elkaar */
+.paar { width: 100%; }
+.paar td { padding: 1.5mm 3mm 1.5mm 0; border-top: 0.25mm solid var(--lijn); vertical-align: top; }
+.paar td:first-child { width: 14mm; }
+.roep { flex: 1; margin-top: 2mm; }
+.roep td { vertical-align: middle; }
+
+
+/* ==================== HET BLAD MET DE ANTWOORDEN ==================== */
+
+.antw .inhoud { font-size: calc(11.5pt * var(--s, 1)); }
+.antw h2 { color: var(--navy); font-size: 1.09em; }
+.antw .kop-vak { padding: 2.6mm 5mm; border: 0.5mm solid var(--navy); background: #fff; color: var(--navy); }
+.antw .kop-vak h1 { font-size: 18pt; }
+.antw .kop-vak .rond { width: 12mm; height: 12mm; background: var(--blauw-licht); }
+.antw .kop-vak .rond .pl { width: 8mm; height: 8mm; }
+.antw .kop-vak p, .antw .kop-vak .label { color: var(--zacht); }
+.antw .kop-vak .label b { background: var(--navy); color: #fff; }
+
+.ant { counter-reset: a; display: flex; flex-direction: column; gap: 2mm; }
+.ant li { padding-left: 9mm; }
+.ant li::before { counter-increment: a; content: counter(a); position: absolute; left: 0; width: 6.5mm; color: var(--blauw-donker); font-weight: 700; text-align: right; }
+.ant li[value]::before { counter-increment: none; content: attr(value); }
+.ant.dubbel { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 8mm; }
+
+.goed { color: var(--blauw-donker); }
+s { color: var(--oranje); text-decoration-thickness: 0.35mm; }
+.ook { display: block; font-size: 0.93em; }
+.mini { display: inline-grid; place-items: center; min-width: 5.2mm; height: 5.2mm; margin-right: 1.2mm; border-radius: 50%; background: var(--navy); color: #fff; font-size: 9pt; font-weight: 700; line-height: 1; vertical-align: 0.12em; }
+.naast { display: flex; align-items: flex-start; gap: 9mm; }
+.naast table { flex: none; }
+.twee { flex: 1 1 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }

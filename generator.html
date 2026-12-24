@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Werkbladgenerator - English Hub</title>
+  <meta name="description" content="Voor docenten Engels: kies een onderwerp en maak een nieuw werkblad. Elke keer anders, met de antwoorden erbij.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/generator.css">
+  <link rel="preload" href="lessen/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <script src="js/puzzels.js" defer></script>
+  <script src="js/werkbladmaker.js" defer></script>
+  <script src="js/generator.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="generator">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html" aria-current="page"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Vaardigheden <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/hub.js. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <div class="werkkop">
+        <div>
+          <h1>Werkbladgenerator</h1>
+          <p>Kies een onderwerp. Je krijgt elke keer een nieuw werkblad, met de antwoorden erbij.</p>
+        </div>
+      </div>
+
+      <!-- De drie stappen -->
+      <form class="kaart maker" id="maker" autocomplete="off">
+        <div>
+          <h2 class="stapkop"><b>1</b>Kies een onderwerp</h2>
+          <div class="velden">
+            <label class="veld">Niveau <select id="kies-niveau"></select></label>
+            <label class="veld">Onderwerp <select id="kies-les"></select></label>
+          </div>
+          <div class="gekozen">
+            <p id="les-nl"></p>
+            <p class="vb" id="les-voorbeeld" lang="en"></p>
+          </div>
+        </div>
+
+        <div role="radiogroup" aria-labelledby="soort-kop">
+          <h2 class="stapkop" id="soort-kop"><b>2</b>Kies een soort werkblad</h2>
+          <div class="soorten" id="soorten"></div>
+        </div>
+
+        <div>
+          <h2 class="stapkop"><b>3</b>Maak je werkblad</h2>
+          <button class="knop" id="maak-nieuw"><span class="i i-generator" aria-hidden="true"></span>Maak een nieuw werkblad</button>
+        </div>
+      </form>
+      <p class="foutmelding" id="fout" role="alert"></p>
+
+      <!-- Dit staat er tot het eerste werkblad klaar is -->
+      <section class="kaart leeg" id="nog-leeg">
+        <img src="werkbladen/plaatjes/memo.svg" alt="" width="64" height="64">
+        <h2>Hier komt je werkblad</h2>
+        <p>Daarna kun je het printen of opslaan als PDF.</p>
+      </section>
+
+      <!-- Het werkblad. js/generator.js zet de vellen papier in het vak met id="vellen". -->
+      <section id="uitslag" aria-labelledby="blad-naam" hidden>
+        <div class="balk donker">
+          <div>
+            <h2 id="blad-naam"></h2>
+            <p id="blad-les" lang="en"></p>
+            <p><span id="blad-plek"></span> · code <span class="code" id="blad-code"></span></p>
+          </div>
+          <div class="knoppen">
+            <button type="button" class="knop" id="nog-een"><span class="i i-generator" aria-hidden="true"></span>Nog een nieuw werkblad</button>
+            <button type="button" class="knop lijn" id="print-werkblad"><span class="i i-print" aria-hidden="true"></span>Print werkblad</button>
+            <button type="button" class="knop lijn" id="print-antwoorden"><span class="i i-print" aria-hidden="true"></span>Print antwoorden</button>
+          </div>
+        </div>
+        <p class="zacht">Wil je een bestand? Klik op Print. Kies in het printvenster bij de printer: Opslaan als PDF.</p>
+        <div class="vellen" id="vellen"></div>
+      </section>
+      <p class="verborgen" id="melding" role="status"></p>
+      <div class="meetplek" id="meetplek" aria-hidden="true"></div>
+
+      <section class="kaart">
+        <h2>Goed om te weten</h2>
+        <ul class="punten">
+          <li>Elk werkblad is een nieuwe mix van zinnen, namen en puzzels. Een losse zin kan later nog een keer terugkomen.</li>
+          <li>Elk werkblad heeft een eigen code. Die staat op het werkblad en op het blad met de antwoorden. Zo zie je wat bij elkaar hoort.</li>
+          <li>Er wordt niets bewaard. Print de antwoorden dus meteen mee.</li>
+          <li>Bij bingo krijg je een lijst om voor te lezen en vier bladen met kaarten.</li>
+          <li>Gaat je klas knippen, zoals bij domino? Print dan op één kant van het papier.</li>
+        </ul>
+      </section>
+
+      <section class="kaart">
+        <h2>Een oud werkblad terughalen</h2>
+        <p class="zacht">Ben je de antwoorden kwijt? Kies bovenaan hetzelfde onderwerp en dezelfde soort. Typ daarna de code van het werkblad.</p>
+        <form class="terughalen" id="terughalen" autocomplete="off">
+          <label class="veld">Code <input id="oude-code" placeholder="B7K4R2M9-3" spellcheck="false" autocapitalize="characters" aria-describedby="code-fout"></label>
+          <button class="knop lijn">Haal het werkblad terug</button>
+        </form>
+        <p class="foutmelding" id="code-fout" role="alert"></p>
+      </section>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. Er wordt niets bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

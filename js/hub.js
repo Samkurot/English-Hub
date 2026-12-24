@@ -2,6 +2,7 @@
 
 // English Hub: de twee dashboards, teacher.html en student.html,
 // en de pagina's powerpoints.html en werkbladen.html.
+// De generator (generator.html) gebruikt ook de hulpjes en het menu uit dit bestand.
 //
 // Zo werken de bestanden samen:
 //   de HTML zegt WAT er op de pagina staat,
@@ -23,6 +24,13 @@ const uitAdres = (naam) => new URLSearchParams(location.search).get(naam);
 // Laat bij een groepje knoppen zien welke je hebt gekozen.
 function kiesKnop(groep, waarde) {
   for (const knop of groep.children) knop.setAttribute('aria-pressed', knop.value === waarde);
+}
+
+// Vult een keuzelijst met lessen, netjes per onderwerp.
+function vulLessen(keuzelijst, lessen) {
+  const groepen = [...new Set(lessen.map((les) => les.groep))];
+  keuzelijst.replaceChildren(...groepen.map((groep) => maak('optgroup', { label: groep.kop },
+    ...lessen.filter((les) => les.groep === groep).map((les) => maak('option', { value: les.code }, `${les.nummer}. ${les.titel}`)))));
 }
 
 
@@ -89,10 +97,7 @@ function startTeacher(overzicht) {
 function startLesKiezen(overzicht, lessen) {
   let les = lessen.find((l) => l.code === uitAdres('les')) ?? lessen[0];
 
-  function vulKeuzes() {
-    pak('kies-les').replaceChildren(...les.niveau.groepen.map((groep) => maak('optgroup', { label: groep.kop },
-      ...lessen.filter((l) => l.groep === groep).map((l) => maak('option', { value: l.code }, `${l.nummer}. ${l.titel}`)))));
-  }
+  const vulKeuzes = () => vulLessen(pak('kies-les'), lessen.filter((l) => l.niveau === les.niveau));
 
   function toonLes() {
     pak('kies-niveau').value = les.niveau.id;
@@ -391,6 +396,7 @@ function toonWerkbladen(les, aantal) {
   pak('les-open').href = les.adres;
   pak('les-powerpoint').href = powerpoint(les);
   pak('les-powerpoint').download = bestandsnaam(les, '.pptx');
+  pak('les-generator').href = `generator.html?les=${les.code}`;
 
   pak('pakket-download').href = werkblad(les, 'alle-werkbladen');
   pak('pakket-download').download = bestandsnaam(les, ' - alle werkbladen.pdf');
@@ -489,4 +495,5 @@ function startMenu() {
 
 const { hub } = document.body.dataset;   // staat in de HTML: <body data-hub="teacher">
 if (hub !== 'student') startMenu();
-begin({ teacher: startTeacher, powerpoints: startPowerpoints, werkbladen: startWerkbladen, student: startStudent }[hub]);
+const start = { teacher: startTeacher, powerpoints: startPowerpoints, werkbladen: startWerkbladen, student: startStudent }[hub];
+if (start) begin(start);   // de generator start zelf, onderaan js/generator.js
