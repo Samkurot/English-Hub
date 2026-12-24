@@ -1,6 +1,6 @@
 'use strict';
 
-// English Hub: de twee dashboards, teacher.html en student.html.
+// English Hub: de twee dashboards, teacher.html en student.html, en de pagina powerpoints.html.
 //
 // Zo werken de bestanden samen:
 //   de HTML zegt WAT er op de pagina staat,
@@ -18,6 +18,11 @@ const pak = (id) => document.getElementById(id);
 
 // Haalt iets uit het adres, bijvoorbeeld a2 uit student.html?niveau=a2
 const uitAdres = (naam) => new URLSearchParams(location.search).get(naam);
+
+// Laat bij een groepje knoppen zien welke je hebt gekozen.
+function kiesKnop(groep, waarde) {
+  for (const knop of groep.children) knop.setAttribute('aria-pressed', knop.value === waarde);
+}
 
 
 // ==================== TEACHER HUB ====================
@@ -97,6 +102,8 @@ function startLesKiezen(overzicht, lessen) {
     pak('les-nl').textContent = les.nl;
     pak('les-voorbeeld').textContent = les.voorbeeld;
     pak('les-open').href = les.adres;
+    pak('les-powerpoint').href = powerpoint(les);
+    pak('les-powerpoint').download = bestandsnaam(les);
   }
 
   // Onthoud de keuze in het adres. Zo staat dezelfde les er nog als je terugkomt.
@@ -161,23 +168,27 @@ function maakLesrij(les) {
     maak('span', { class: 'open', 'aria-hidden': 'true' }, 'Open'));
 }
 
-function startLijst(lessen) {
+// Maakt een zoeker. Die geeft de lessen terug die passen bij wat je typt.
+function maakZoeker(lessen) {
   // Bij elke les: alle woorden waarop je hem kunt vinden
   const zoekwoorden = new Map(lessen.map((les) => [les, schoon([
     les.titel, les.nl, les.voorbeeld, les.id, les.niveau.naam,
     ...GRAMMATICA.filter((g) => g.lessen.includes(les.id)).flatMap((g) => [g.naam, g.nl, g.zoek]),
   ].join(' '))]));
 
+  // Een kort woord moet vooraan staan. Anders vind je met "an" ook "want".
+  return (tekst) => {
+    const woorden = schoon(tekst).trim().split(' ');
+    return lessen.filter((les) => woorden.every((woord) => zoekwoorden.get(les).includes(woord.length > 3 ? woord : ` ${woord}`)));
+  };
+}
+
+function startLijst(lessen) {
+  const zoek = maakZoeker(lessen);
   let niveau = '';   // leeg is: alle niveaus
 
-  // Een kort woord moet vooraan staan. Anders vind je met "an" ook "want".
-  function past(les, woorden) {
-    return woorden.every((woord) => zoekwoorden.get(les).includes(woord.length > 3 ? woord : ` ${woord}`));
-  }
-
   function toon(alles = false) {
-    const woorden = schoon(pak('zoek').value).trim().split(' ');
-    const gevonden = lessen.filter((les) => (!niveau || les.niveau.id === niveau) && past(les, woorden));
+    const gevonden = zoek(pak('zoek').value).filter((les) => !niveau || les.niveau.id === niveau);
 
     pak('lijst').replaceChildren(...gevonden.slice(0, alles ? undefined : EERST_ZICHTBAAR).map(maakLesrij));
     pak('gevonden').textContent = gevonden.length ? telLessen(gevonden.length) : 'Geen les gevonden. Probeer een ander woord, zoals past simple of voorzetsels.';
@@ -195,7 +206,7 @@ function startLijst(lessen) {
     const knop = gebeurtenis.target.closest('button');
     if (!knop) return;
     niveau = knop.value;
-    for (const k of pak('filter').children) k.setAttribute('aria-pressed', k === knop);
+    kiesKnop(pak('filter'), niveau);
     toon();
   });
 
@@ -222,6 +233,82 @@ async function kopieerLink(les) {
   } catch {
     prompt('Kopieer deze link voor je klas:', link);
   }
+}
+
+
+
+// ==================== POWERPOINTS (powerpoints.html) ====================
+// Bij elke les hoort een PowerPoint: powerpoints/a1/to-be.pptx.
+// Het plaatje heeft dezelfde naam: powerpoints/a1/to-be.webp.
+
+const powerpoint = (les) => `powerpoints/${les.niveau.id}/${les.id}.pptx`;
+
+// Zo heet het bestand in je map Downloads: "A1 les 1 - To be.pptx".
+// Tekens die niet in een bestandsnaam mogen, zoals : en ?, gaan eruit.
+const bestandsnaam = (les) => `${les.niveau.naam} les ${les.nummer} - ${les.titel.replace(/[\\/:*?"<>|…]/g, '').replace(/ +/g, ' ').trim()}.pptx`;
+
+const telPowerpoints = (aantal) => `${aantal} ${aantal === 1 ? 'PowerPoint' : 'PowerPoints'}`;
+
+// Een kaartje met een voorbeeld van de dia's. Een klik haalt het bestand op.
+function maakDeck(les) {
+  return maak('li', {}, maak('a', { class: 'deck', href: powerpoint(les), download: bestandsnaam(les) },
+    maak('img', { src: powerpoint(les).replace('.pptx', '.webp'), alt: '', width: 480, height: 270, loading: 'lazy' }),
+    maak('span', { class: 'naam' },
+      maak('b', { lang: 'en' }, les.titel),
+      maak('span', {}, les.nl)),
+    maak('span', { class: 'haal' }, icoon('download'), 'Download')));
+}
+
+// Een onderwerp, zoals Past simple, met alle PowerPoints die erbij horen
+function maakDeckgroep(groep, lessen) {
+  const { niveau } = lessen[0];
+  return maak('section', { class: 'deckgroep' },
+    maak('div', { class: 'kaartkop' },
+      maak('div', {},
+        maak('h2', {}, maak('span', { class: 'stap' }, `${niveau.naam} stap ${niveau.groepen.indexOf(groep) + 1}`), maak('span', { lang: 'en' }, groep.kop)),
+        maak('p', { class: 'zacht' }, groep.nl)),
+      maak('p', { class: 'zacht' }, telPowerpoints(lessen.length))),
+    maak('ul', { class: 'decks' }, ...lessen.map(maakDeck)));
+}
+
+function startPowerpoints(overzicht) {
+  const zoek = maakZoeker(alleLessen(overzicht));
+  let niveau = overzicht.find((n) => n.id === uitAdres('niveau')) ?? overzicht[0];   // null is: alle niveaus
+  const keuze = pak('kies-onderwerp');
+
+  // De keuzelijst met de onderwerpen van dit niveau
+  function vulOnderwerpen() {
+    keuze.replaceChildren(maak('option', { value: '' }, 'Alle onderwerpen'),
+      ...(niveau?.groepen ?? []).map((groep, i) => maak('option', { value: groep.id }, `${i + 1}. ${groep.kop}`)));
+    keuze.disabled = !niveau;
+  }
+
+  function toon() {
+    const gevonden = zoek(pak('zoek').value).filter((les) => (!niveau || les.niveau === niveau) && (!keuze.value || les.groep.id === keuze.value));
+    const groepen = [...new Set(gevonden.map((les) => les.groep))];
+    pak('decks').replaceChildren(...groepen.map((groep) => maakDeckgroep(groep, gevonden.filter((les) => les.groep === groep))));
+
+    if (gevonden.length) pak('gevonden').textContent = telPowerpoints(gevonden.length);
+    else if (niveau) pak('gevonden').textContent = `Niets gevonden bij ${niveau.naam}. Klik op Alles om op elk niveau te zoeken.`;
+    else pak('gevonden').textContent = 'Niets gevonden. Probeer een ander woord, zoals past simple of voorzetsels.';
+  }
+
+  pak('filter').addEventListener('click', (gebeurtenis) => {
+    const knop = gebeurtenis.target.closest('button');
+    if (!knop) return;
+    niveau = overzicht.find((n) => n.id === knop.value) ?? null;
+    kiesKnop(pak('filter'), knop.value);
+    vulOnderwerpen();
+    history.replaceState(null, '', niveau ? `?niveau=${niveau.id}` : location.pathname);   // onthoud de keuze in het adres
+    toon();
+  });
+  keuze.addEventListener('change', toon);
+  pak('zoek').addEventListener('input', toon);
+  pak('naar-zoek').addEventListener('click', () => pak('zoek').focus());
+
+  kiesKnop(pak('filter'), niveau.id);
+  vulOnderwerpen();
+  toon();
 }
 
 
@@ -265,7 +352,7 @@ async function startStudent(overzicht) {
 }
 
 
-// ==================== HET MENU OP EEN TELEFOON (TEACHER HUB) ====================
+// ==================== HET MENU OP EEN TELEFOON (TEACHER HUB EN POWERPOINTS) ====================
 
 function startMenu() {
   const zijmenu = pak('menu');
@@ -293,9 +380,6 @@ function startMenu() {
 
 // ==================== START ====================
 
-if (document.body.dataset.hub === 'teacher') {
-  startMenu();
-  begin(startTeacher);
-} else {
-  begin(startStudent);
-}
+const { hub } = document.body.dataset;   // staat in de HTML: <body data-hub="teacher">
+if (hub !== 'student') startMenu();
+begin({ teacher: startTeacher, powerpoints: startPowerpoints, student: startStudent }[hub]);

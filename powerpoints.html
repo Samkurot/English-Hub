@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PowerPoints - English Hub</title>
+  <meta name="description" content="Voor docenten Engels: bij elke grammaticales een PowerPoint voor op je digibord. Eerst het Nederlands, dan het Engels.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="preload" href="lessen/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="powerpoints">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html" aria-current="page"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Vaardigheden <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="teacher.html#werkbladen"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen <span class="nog">Later</span></a></li>
+                <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/hub.js. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <div class="werkkop">
+        <div>
+          <h1>PowerPoints</h1>
+          <p>Bij elke grammaticales een PowerPoint voor op je digibord.</p>
+        </div>
+        <button type="button" class="knop lijn" id="naar-zoek"><span class="i i-zoek" aria-hidden="true"></span>Zoek een PowerPoint</button>
+      </div>
+
+      <!-- Zo zit elke PowerPoint in elkaar. De voorbeelden komen uit A1: Present simple. -->
+      <section class="kaart">
+        <h2>Zes stappen, van Nederlands naar Engels</h2>
+        <ol class="dias">
+          <li><img src="powerpoints/voorbeeld-1.webp" alt="" width="640" height="360"><h3>1. Nederlands</h3><p>Zinnen die je klas al kent</p></li>
+          <li><img src="powerpoints/voorbeeld-2.webp" alt="" width="640" height="360"><h3>2. De link</h3><p>Welke woorden horen bij elkaar?</p></li>
+          <li><img src="powerpoints/voorbeeld-3.webp" alt="" width="640" height="360"><h3>3. Engels</h3><p>De regel, stap voor stap</p></li>
+          <li><img src="powerpoints/voorbeeld-4.webp" alt="" width="640" height="360"><h3>4. Let op</h3><p>De fout die je snel maakt</p></li>
+          <li><img src="powerpoints/voorbeeld-5.webp" alt="" width="640" height="360"><h3>5. Samen</h3><p>Drie vragen en praten bij een foto</p></li>
+          <li><img src="powerpoints/voorbeeld-6.webp" alt="" width="640" height="360"><h3>6. Onthouden</h3><p>Drie regels om mee te nemen</p></li>
+        </ol>
+        <ul class="kleuren">
+          <li><b class="hulpww">hulpwerkwoord</b></li>
+          <li><b class="ww">werkwoord</b></li>
+          <li><b class="let">hier let je op</b></li>
+        </ul>
+        <p class="zacht">De kleuren zijn in elke PowerPoint gelijk. Onder de dia's staan notities voor jou, met vragen voor je klas en de antwoorden.</p>
+      </section>
+
+      <!-- Alle PowerPoints, met zoeken en een filter -->
+      <section class="kaart">
+        <h2>Kies een PowerPoint</h2>
+        <div class="zoekbalk">
+          <label class="zoek"><span class="verborgen">Zoek een PowerPoint</span><span class="i i-zoek" aria-hidden="true"></span><input type="search" id="zoek" placeholder="Zoek op grammatica, zoals past simple" autocomplete="off" spellcheck="false"></label>
+          <div class="schakel" id="filter" role="group" aria-label="Kies een niveau">
+            <button type="button" value="" aria-pressed="false">Alles</button>
+            <button type="button" value="a1" aria-pressed="false">A1</button>
+            <button type="button" value="a2" aria-pressed="false">A2</button>
+            <button type="button" value="b1" aria-pressed="false">B1</button>
+            <button type="button" value="b2" aria-pressed="false">B2</button>
+          </div>
+        </div>
+        <label class="veld onderwerp">Onderwerp <select id="kies-onderwerp" autocomplete="off"></select></label>
+        <p class="zacht" id="gevonden" role="status"></p>
+        <div id="decks"></div>
+      </section>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. Er wordt niets bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>
