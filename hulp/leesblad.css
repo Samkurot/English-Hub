@@ -1,0 +1,144 @@
+/* English Hub: de opmaak van een leesles op papier (A4). De kleuren en letters komen uit huisstijl.css. */
+
+@page {
+  size: A4;
+  margin: 14mm 17mm 17mm;
+  @bottom-left { font: 9pt "Atkinson Hyperlegible Next", sans-serif; color: #4b5b73; }
+  @bottom-right { font: 9pt "Atkinson Hyperlegible Next", sans-serif; color: #4b5b73; }
+}
+
+html { font-size: 11pt; }
+body { max-width: 176mm; margin-inline: auto; background: #fff; font-size: 11pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+h1 { margin-top: 1.5mm; color: var(--navy); font-size: 21pt; }
+h2 { color: var(--navy); font-size: 14.5pt; }
+h3 { font-size: 11.5pt; line-height: 1.35; }
+h1, h2, h3 { break-after: avoid; }
+p { margin-block: 1mm; orphans: 3; widows: 3; }
+
+.boven { display: flex; align-items: center; justify-content: space-between; gap: 8mm; padding-bottom: 3mm; border-bottom: 0.5mm solid var(--navy); }
+.boven .merk { min-height: 0; gap: 2.5mm; font-size: 12.5pt; color: var(--navy); }
+.boven .merk img { width: 7.5mm; height: 7.5mm; }
+.docent { font-weight: 700; color: var(--navy); }
+.naamregel { display: flex; gap: 4mm; font-size: 10pt; }
+.naamregel span { display: flex; align-items: end; gap: 1.5mm; }
+.naamregel i { width: 20mm; border-bottom: 0.25mm solid #55647a; }
+.naamregel .naam i { width: 44mm; }
+.plek { display: flex; align-items: center; gap: 2.5mm; margin-top: 5mm; color: var(--zacht); }
+.niveau { min-height: 0; padding: 0.3mm 2.5mm; font-size: 10pt; }
+
+.groep { margin-top: 7mm; }
+.les .deel, .opdrachten .deel.eigen { break-before: auto; }
+/* Korte vragen en een tekst met gaten blijven bij elkaar op één bladzijde */
+.deel:has(.vragen:is(.waar, .letters, .typ)), .deel.eigen:not(:has(.zinnen)) { break-inside: avoid; }
+.na > p, .na .bank { break-after: avoid; }
+.bank { break-inside: avoid; }
+.letter { display: inline-grid; place-items: center; flex: none; width: 5.2mm; height: 5.2mm; border: 0.25mm solid var(--blauw-donker); border-radius: 1.2mm; color: var(--blauw-donker); font-size: 9pt; font-weight: 700; line-height: 1; }
+.hokje { display: inline-block; flex: none; width: 4.2mm; height: 4.2mm; border: 0.3mm solid #33435a; border-radius: 0.8mm; vertical-align: -0.7mm; }
+.kortvak { display: inline-block; flex: none; width: 11mm; height: 6.5mm; border: 0.3mm solid #33435a; border-radius: 1.2mm; vertical-align: middle; }
+.lijnen { display: grid; }
+.lijnen i { height: 8.4mm; border-bottom: 0.2mm solid #7e8da3; }
+
+/* Voor het lezen */
+.vooraf { margin-top: 4mm; break-inside: avoid; }
+.vooraf .foto { width: 62mm; margin: 2mm 0 0; }
+.vooraf .foto img { width: 100%; max-height: 52mm; object-fit: cover; }
+.vooraf.denk { display: grid; grid-template-columns: 62mm 1fr; gap: 0 6mm; }
+.vooraf.denk > :not(.foto) { grid-column: 2; }
+.vooraf.denk .foto { grid-column: 1; grid-row: 1 / span 4; margin: 0; }
+.foto img { border-radius: 2mm; }
+.foto figcaption { margin-top: 1mm; color: var(--zacht); font-size: 8pt; line-height: 1.3; }
+.foto a { text-decoration: none; }
+.paren { display: grid; grid-template-columns: 1fr 1.6fr; gap: 0 10mm; margin-top: 1.5mm; }
+.paren li { display: flex; align-items: center; gap: 3mm; min-height: 8mm; }
+.hokjes { display: grid; gap: 1.5mm; margin-top: 2mm; }
+.hokjes li { display: flex; align-items: center; gap: 2.5mm; }
+.hokjes.naast { display: flex; gap: 10mm; }
+
+/* De teksten */
+.tekstblad { margin-top: 0; break-before: page; }
+body.tekst header + .tekstblad { margin-top: 5mm; break-before: auto; }
+.genre { color: var(--zacht); font-size: 9.5pt; break-after: avoid; }
+.tekst h2 { font-size: 16pt; }
+.tekst .foto { width: 100%; margin: 3mm 0; break-inside: avoid; }
+.tekst .foto img { width: 100%; height: auto; }
+/* Een staande foto komt rechts naast de tekst */
+.tekst .foto.staand { float: right; width: 47mm; margin: 1mm 0 3mm 6mm; }
+.tekst .foto.liggend img { width: 100%; max-height: 62mm; object-fit: cover; }
+.alineas { margin-top: 2.5mm; }
+.alineas > * + * { margin-top: 2.6mm; }
+.alineas p { line-height: 1.6; }
+.alineas > p:first-child, .kort p { margin-block: 0; }
+.genummerd { position: relative; padding-left: 7mm; }
+.alineanummer { position: absolute; left: 0; color: var(--blauw-donker); font-size: 9.5pt; font-weight: 700; }
+.poster .alineas > * + * { margin-top: 1.2mm; }
+.letters .alineas p { line-height: 1.5; }
+.poster .alineas { padding: 5mm; border: 0.5mm solid var(--navy); border-radius: 3mm; text-align: center; break-inside: avoid; }
+.kort { break-inside: avoid; }
+.kort h3 { display: flex; align-items: center; gap: 2.5mm; margin-bottom: 0.8mm; }
+.woordenlijst { clear: both; display: grid; grid-template-columns: 1fr 1fr; gap: 0.8mm 8mm; margin-top: 4mm; padding: 2.5mm 4mm; border: 0.25mm solid #b9c4d4; border-radius: 2mm; font-size: 9.5pt; line-height: 1.35; break-inside: avoid; }
+.woordenlijst div { display: grid; grid-template-columns: minmax(min-content, 2fr) 3fr; gap: 2mm; }
+.woordenlijst dt { font-weight: 700; }
+.noot { color: var(--zacht); font-size: 9.5pt; }
+.tekst::after { content: ""; display: block; clear: both; }
+
+/* De opdrachten */
+.deelkop { display: flex; align-items: baseline; justify-content: space-between; gap: 6mm; padding-bottom: 1mm; border-bottom: 0.25mm solid #b9c4d4; break-after: avoid; }
+.score { white-space: nowrap; }
+.score i, .totaal i { display: inline-block; width: 12mm; border-bottom: 0.25mm solid #55647a; }
+.opdracht { margin-top: 2mm; font-weight: 700; break-inside: avoid; break-after: avoid; }
+.bij { color: var(--zacht); font-weight: 400; }
+.tip { break-after: avoid; font-size: 10pt; }
+.tip b { color: var(--blauw-donker); }
+.vraag { display: grid; grid-template-columns: 7mm 1fr; gap: 2mm; padding-block: 1.8mm; break-inside: avoid; }
+.vragen.waar .vraag { padding-block: 1.2mm; }
+.nr { color: var(--blauw-donker); }
+.vraag p { margin: 0; }
+.vragen { margin-top: 1.5mm; }
+.kies .vraag p { font-weight: 700; }
+.opties { display: grid; gap: 1mm 6mm; margin-top: 1.2mm; }
+.opties.twee { grid-template-columns: 1fr 1fr; }
+.opties li { display: flex; align-items: baseline; gap: 2.2mm; line-height: 1.4; }
+.vragen.waar .vraag > div, .vragen.letters .vraag > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6mm; }
+.keus { display: flex; align-items: center; gap: 1.8mm; white-space: nowrap; }
+.keus .hokje:nth-child(2) { margin-left: 4mm; }
+.schrijfgat { display: inline-flex; align-items: end; gap: 1.2mm; margin-inline: 0.8mm; vertical-align: baseline; }
+.schrijfgat b { color: var(--blauw-donker); font-size: 9.5pt; }
+.schrijfgat i { width: 27mm; border-bottom: 0.3mm solid #33435a; }
+.schrijfgat.klein i { width: 20mm; }
+.eigen .alineas p { line-height: 1.95; }
+.eigen .foto.liggend img { max-height: 45mm; }
+.eigen .tekst { margin-top: 3mm; }
+.eigen .tekst h2 { font-size: 13.5pt; }
+.bank { display: flex; flex-wrap: wrap; gap: 1.8mm; margin-top: 2mm; }
+.bank li { padding: 0.5mm 2.5mm; border: 0.25mm solid #7e8da3; border-radius: 1.5mm; }
+.gatopties { margin-top: 3mm; }
+.gatopties li { display: grid; grid-template-columns: 8mm repeat(4, 1fr); gap: 2mm; align-items: center; padding-block: 1mm; border-top: 0.2mm solid #ccd5e2; break-inside: avoid; }
+.gatopties li:has(> span:nth-of-type(3):last-child) { grid-template-columns: 8mm repeat(3, 1fr); }
+.gatopties span:not(.letter) { display: flex; align-items: center; gap: 2mm; }
+.zinnen { margin-top: 4mm; }
+.zinnen li { display: flex; gap: 2.5mm; padding-block: 1mm; line-height: 1.4; break-inside: avoid; }
+.antwoordrij { display: flex; flex-wrap: wrap; gap: 3mm 7mm; margin-top: 3mm; break-inside: avoid; }
+.antwoordrij span:not(.kortvak) { display: flex; align-items: center; gap: 1.8mm; }
+.totaal { margin-top: 5mm; font-size: 12.5pt; text-align: right; }
+.totaal b { margin-right: 3mm; }
+
+/* Na het lezen */
+.na h3 { margin-top: 3mm; }
+.open { margin-top: 4mm; break-inside: avoid; }
+
+/* De antwoorden */
+.antwoorden { font-size: 10pt; line-height: 1.42; }
+.overzicht { display: grid; gap: 5mm; }
+table { width: 100%; margin-top: 1.5mm; border-collapse: collapse; }
+td { padding: 1mm 0; border-bottom: 0.2mm solid #ccd5e2; }
+td:not(:first-child) { width: 34mm; }
+.punten { margin: 1.5mm 0 0 4.5mm; list-style: disc; }
+.punten li { margin-bottom: 0.8mm; }
+ol.antwoorden { margin-top: 1.5mm; }
+ol.antwoorden > li { display: grid; grid-template-columns: 6.5mm 10mm 1fr; gap: 1.5mm; padding-block: 1.6mm; border-top: 0.2mm solid #ccd5e2; break-inside: avoid; }
+ol.antwoorden p { margin: 0; }
+.goed { color: var(--blauw-donker); }
+ol.antwoorden:has(.goed.lang) > li { grid-template-columns: 6.5mm 34mm 1fr; }
+.fout { margin-top: 0.6mm; color: var(--zacht); font-size: 9.5pt; line-height: 1.35; }
+ol.antwoorden .waar { margin-top: 0.6mm; font-size: 9.5pt; }
+.voorbeeld { padding: 3mm 4mm; border: 0.25mm solid #b9c4d4; border-radius: 2mm; white-space: pre-line; }

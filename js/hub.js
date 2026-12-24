@@ -2,7 +2,7 @@
 
 // English Hub: de twee dashboards, teacher.html en student.html,
 // en de pagina's powerpoints.html en werkbladen.html.
-// De generator (generator.html) gebruikt ook de hulpjes en het menu uit dit bestand.
+// De generator en de leespagina's gebruiken ook de hulpjes en het menu uit dit bestand.
 //
 // Zo werken de bestanden samen:
 //   de HTML zegt WAT er op de pagina staat,
@@ -435,6 +435,7 @@ async function startStudent(overzicht) {
   const lessen = alleLessen([niveau]);
   document.querySelector(`.schakel [data-niveau="${niveau.id}"]`).setAttribute('aria-current', 'true');
   for (const link of document.querySelectorAll('[data-grammatica]')) link.href = `${niveau.id}.html`;
+  for (const link of document.querySelectorAll('[data-lezen]')) link.href = `lezen.html?niveau=${niveau.id}`;
 
   // Alle onderwerpen, met een foto. Een klik gaat naar dat onderwerp op de pagina Grammatica.
   pak('aantal').textContent = `Grammatica op niveau ${niveau.naam}: ${telLessen(lessen.length)}`;
@@ -494,6 +495,6 @@ function startMenu() {
 // ==================== START ====================
 
 const { hub } = document.body.dataset;   // staat in de HTML: <body data-hub="teacher">
-if (hub !== 'student') startMenu();
+if (pak('menu')) startMenu();   // de Teacher Hub heeft een menu dat open kan schuiven
 const start = { teacher: startTeacher, powerpoints: startPowerpoints, werkbladen: startWerkbladen, student: startStudent }[hub];
-if (start) begin(start);   // de generator start zelf, onderaan js/generator.js
+if (start) begin(start);   // de generator en de leespagina's starten zelf: js/generator.js en js/lezen.js

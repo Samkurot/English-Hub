@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lezen - English Hub</title>
+  <meta name="description" content="Een leesles Engels, met teksten, vragen en uitleg.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/les.css">
+  <link rel="stylesheet" href="css/leesles.css">
+  <link rel="preload" href="teksten/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/leesles.js" defer></script>
+</head>
+<body class="leesles">
+  <!-- De balk bovenaan. js/leesles.js zet hier de zes stappen neer. -->
+  <header class="lesbalk">
+    <div>
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+      <a class="link" id="alle-lessen" href="lezen.html">Alle teksten</a>
+      <nav class="stappen" id="stappen" aria-label="Stappen van de les"></nav>
+    </div>
+  </header>
+
+  <!-- js/leesles.js vult dit deel met een stap van de les -->
+  <main id="inhoud">
+    <noscript>
+      <h1>Deze les heeft JavaScript nodig</h1>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+  </main>
+
+  <footer class="lesvoet">
+    <div>
+      <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </div>
+  </footer>
+</body>
+</html>

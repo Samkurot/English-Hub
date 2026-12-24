@@ -68,15 +68,16 @@ function toonMelding(kop, tekst, adres = 'index.html', knop = 'Naar de startpagi
     maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: adres }, knop)));
 }
 
-// Haalt het overzicht van alle lessen op en start de pagina.
+// Haalt een overzicht op en start de pagina. Meestal is dat het overzicht van de grammaticalessen.
+// De leeslessen hebben een eigen overzicht: teksten/overzicht.json.
 // Gaat er iets mis? Dan komt er een duidelijke melding.
-async function begin(start) {
+async function begin(start, overzicht = 'lessen/overzicht.json') {
   if (location.protocol === 'file:') {
     return toonMelding('Zo kan de pagina niet openen',
       'Dubbelklik op het bestand test-starten in de map English Hub. Dan werkt de pagina wel.');
   }
   try {
-    await start(await haal('lessen/overzicht.json'));
+    await start(await haal(overzicht));
   } catch (fout) {
     console.error(fout);
     toonMelding('De pagina kan niet worden geladen', 'Controleer je internet en probeer het nog een keer.');

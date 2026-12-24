@@ -1,0 +1,117 @@
+/* English Hub: de opmaak van de twee overzichten van leesteksten (lezen.html en lezen-docent.html).
+   De kleuren, knoppen en kaarten komen uit huisstijl.css. Het menu en de indeling komen uit hub.css. */
+
+/* Nog leeg? Dan houden we de plek vrij, zodat er niets verspringt. */
+[data-hub^="lezen"] .werk { align-content: start; min-height: 100vh; }
+
+
+/* ---------- De twee landen naast elkaar ---------- */
+
+.landen { display: grid; gap: 1.75rem; align-items: start; }
+.land > h2 { line-height: 1.2; }
+.land > .zacht { margin-top: 0.1rem; }
+.themas { display: grid; gap: 1rem; margin-top: 1rem; container-type: inline-size; }
+
+/* Een thema: de hele kaart is een link */
+.themakaart { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: var(--schaduw); line-height: 1.4; }
+.themakaart img { width: 100%; height: 14rem; object-fit: cover; }
+.themakaart .naam { display: grid; gap: 0.25rem; padding: 1.1rem 1.25rem 0.5rem; }
+.themakaart b { font-size: 1.375rem; line-height: 1.2; }
+.themakaart .lestitel { margin-top: 0.7rem; padding-top: 0.8rem; border-top: 1px solid var(--lijn); font-weight: 700; }
+.themakaart .lestitel .niveau { margin-right: 0.2rem; }
+.themakaart .haal { margin: 0; padding: 0.6rem 0 0.7rem; }
+.wanneer { color: var(--blauw-donker); font-weight: 700; }
+
+/* Genoeg plek? Dan staat de foto naast de tekst. */
+@container (min-width: 27rem) {
+  .themakaart { flex-direction: row; }
+  .themakaart img { width: 11rem; height: auto; min-height: 100%; contain: size; }
+  .themakaart .naam { flex: 1; }
+}
+
+.land details { margin-top: 1rem; padding-block: 0.4rem; }
+.land summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3rem; color: var(--blauw-donker); font-weight: 700; cursor: pointer; }
+.land summary::-webkit-details-marker { display: none; }
+.land summary::after { content: "+"; content: "+" / ""; font-size: 1.5rem; line-height: 1; }
+.land [open] summary::after { content: "\2212"; content: "\2212" / ""; }
+
+/* Wat later komt: een rustige lijst, zonder knoppen */
+.laterlijst li { display: grid; gap: 0.1rem 1rem; padding-block: 0.7rem; border-top: 1px solid var(--lijn); line-height: 1.4; }
+.laterlijst .wanneer { color: var(--zacht); font-weight: 400; }
+.laterlijst b, .laterlijst b + span { display: block; }
+.laterlijst b + span { color: var(--zacht); }
+#later h3 { margin-bottom: 0.6rem; font-size: 1.125rem; }
+#later .landen { margin-top: 1.1rem; }
+
+
+/* ---------- Voor docenten: zoeken en kiezen ---------- */
+
+abbr { text-decoration: none; }
+.keuzelijsten { display: grid; gap: 0.75rem; margin-top: 0.75rem; }
+.themalijst { display: grid; gap: 1.25rem; margin-top: 0.75rem; }
+.themarij { display: grid; gap: 1rem; padding-top: 1.25rem; border-top: 1px solid var(--lijn); }
+.themarij img { width: 100%; height: 11rem; border-radius: 12px; object-fit: cover; }
+.themarij h3 { font-size: 1.375rem; }
+.themarij p { margin-top: 0.25rem; line-height: 1.4; }
+.niveaurijen { margin-top: 0.7rem; }
+.niveaurijen li + li { border-top: 1px solid var(--lijn); }
+.niveaurijen a { display: grid; grid-template-columns: 3rem 1fr auto; align-items: center; gap: 0.75rem; min-height: 3.25rem; padding: 0.5rem 0.25rem; line-height: 1.35; }
+.niveaurijen .niveau { justify-content: center; padding-inline: 0; }
+.niveaurijen b, .niveaurijen b + span { display: block; }
+.niveaurijen .i { width: 1.2rem; height: 1.2rem; color: var(--blauw); }
+
+
+/* ---------- Voor docenten: één thema ---------- */
+
+.werkkop #niveaus { display: flex; }
+.tweeluik { display: grid; gap: 1.25rem; }
+.werk .lesnaam { margin-block: 0.7rem 0.5rem; font-size: 1.6rem; }
+.tweeluik h3 { margin-top: 1.1rem; font-size: 1.125rem; }
+.tweeluik .knoppen { margin-top: 1.35rem; }
+.delenlijst { margin-top: 0.6rem; }
+.delenlijst li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding-block: 0.55rem; border-top: 1px solid var(--lijn); }
+.delenlijst + p { margin-top: 0.6rem; }
+
+.papier { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.papier li { display: flex; flex-direction: column; padding: 1rem 1.1rem 0.5rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--mist); }
+.papier h3 { font-size: 1.125rem; }
+.papier p { margin-block: 0.2rem 0.4rem; color: var(--zacht); line-height: 1.4; }
+.letop { margin-top: 0.9rem; }
+
+.bronnen { display: grid; gap: 0 2rem; margin-top: 0.6rem; }
+.bronnen li { padding-block: 0.45rem 0.6rem; border-top: 1px solid var(--lijn); line-height: 1.4; }
+.bronnen .link { padding-block: 0.4rem; line-height: 1.35; }
+.bronnen span { display: block; color: var(--zacht); }
+
+
+/* ---------- Als je er met de muis op staat ---------- */
+
+@media (hover: hover) and (pointer: fine) {
+  .themakaart:hover { border-color: var(--blauw); }
+  .themakaart:hover .haal { text-decoration: underline; }
+  .niveaurijen a:hover { background: var(--mist); }
+  .niveaurijen a:hover b { color: var(--blauw); }
+}
+
+
+/* ---------- Grotere schermen ---------- */
+
+@media (min-width: 42rem) {
+  .keuzelijsten { grid-template-columns: repeat(3, 1fr); }
+  .themarij { grid-template-columns: 13rem 1fr; gap: 1.5rem; }
+  .themarij img { height: 100%; max-height: 21rem; }
+  .laterlijst li { grid-template-columns: 11rem 1fr; }
+  .papier { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 62rem) {
+  .landen { grid-template-columns: 1fr 1fr; gap: 1.75rem; }
+  .landen > :only-child { grid-column: 1 / -1; }
+  .laterlijst li { grid-template-columns: 9.5rem 1fr; }
+  .tweeluik { grid-template-columns: 1fr 1fr; }
+  .bronnen { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 90rem) {
+  .papier { grid-template-columns: repeat(4, 1fr); }
+}
