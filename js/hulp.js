@@ -26,7 +26,7 @@ function maakRij(les, voorbeeld, ...rest) {
     maak('span', { class: 'vakje' }, maak('span', { class: 'verborgen' }, 'Les '), `${les.nummer}`),
     maak('a', { href: les.adres },
       maak('b', { lang: 'en' }, les.titel),
-      ...(les.basis ? [' ', maak('span', { class: 'basis' }, 'Basis')] : []),   // herhaalt eerst iets van A2
+      ...(les.basis ? [' ', maak('span', { class: 'basis' }, 'Basis')] : []),   // herhaalt eerst iets van het niveau ervoor
       maak('span', {}, les.nl)),
     maak('span', { class: 'vb' }, ...voorbeeld),
     ...rest);

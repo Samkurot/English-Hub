@@ -114,6 +114,8 @@ p { margin-block: 0.5rem; }
 .bouwplan p { margin: 0; }
 .bouwplan .plan { line-height: 1.9; }
 .bouwplan .engels { grid-column: 2; line-height: 1.7; }
+.bouwplan .woordenlijst { grid-template-columns: 1fr; }
+.bouwplan .woordenlijst .engels { grid-column: 1; }
 .teken { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--navy); color: #fff; font-size: 1.4rem; font-weight: 700; line-height: 1; }
 
 .knoppen { margin-top: 1.25rem; }
@@ -328,7 +330,8 @@ button.woord:not([aria-disabled]):active { background: var(--goed-licht); }
   .slide { margin-inline: 0; padding: 1rem 1.75rem 1.75rem; border: 1px solid var(--lijn); border-radius: var(--hoek); box-shadow: var(--schaduw); }
   .opdracht { font-size: 1.4rem; }
   .bouwplan li { grid-template-columns: 2.25rem 1fr 1fr; }
-  .bouwplan .engels { grid-column: auto; }
+  .bouwplan .engels, .bouwplan .woordenlijst .engels { grid-column: auto; }
+  .bouwplan .woordenlijst { grid-template-columns: 1fr 3fr; }
   .vragen > li { grid-template-columns: 2.25rem 1fr; gap: 0 1rem; }
   .zin, .invoer.heel { font-size: 1.4375rem; }
   .woord { font-size: 1.25rem; }

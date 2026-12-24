@@ -122,10 +122,11 @@ function metTeksten(deel) {
 // ---------- De uitleg ----------
 
 // Zo bouw je de zin: met een plus (gewone zin), een min (ontkenning) en een vraagteken (vraag).
+// Staat er geen teken? Dan is het een lijstje met woorden.
 const BOUW = { '+': 'Gewone zin', '-': 'Ontkenning', '?': 'Vraag' };
 function maakBouwplan(rijen) {
-  return maak('ul', { class: 'bouwplan' }, ...rijen.map(({ teken, plan, en }) => maak('li', {},
-    maak('span', { class: 'teken' }, maak('span', { 'aria-hidden': 'true' }, teken.replace('-', '\u2212')), maak('span', { class: 'verborgen' }, `${BOUW[teken]}: `)),
+  return maak('ul', { class: 'bouwplan' }, ...rijen.map(({ teken, plan, en }) => maak('li', teken ? {} : { class: 'woordenlijst' },
+    ...(teken ? [maak('span', { class: 'teken' }, maak('span', { 'aria-hidden': 'true' }, teken.replace('-', '\u2212')), maak('span', { class: 'verborgen' }, `${BOUW[teken]}: `))] : []),
     maak('p', { class: 'plan' }, ...opmaak(plan)),
     maak('p', { class: 'engels', lang: 'en' }, ...opmaak(en)))));
 }

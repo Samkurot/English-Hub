@@ -68,12 +68,8 @@
 .ladder li:last-child { padding-bottom: 0; }
 .ladder li::before { content: ""; position: absolute; z-index: 1; top: 0.15rem; left: 0.3rem; width: 1.5rem; height: 1.5rem; border: 5px solid var(--blauw); border-radius: 50%; background: var(--wit); }
 .ladder li:not(:last-child)::after { content: ""; position: absolute; top: 1rem; bottom: -0.5rem; left: 0.9rem; width: 0.3rem; background: var(--blauw); }
-/* Een streepjeslijn: dit stuk van de route is er nog niet */
-.ladder .later::before { border-color: var(--blauw-midden); }
-.ladder li.tot-hier::after, .ladder li.later:not(:last-child)::after { background: repeating-linear-gradient(var(--blauw-midden) 0 0.45rem, transparent 0.45rem 0.9rem); }
 .ladder h3 { font-size: 1.375rem; }
 .ladder p { margin-top: 0.35rem; color: var(--zacht); }
-.ladder .straks { margin-block: 0.5rem; }
 
 /* ---------- Gemaakt voor in de klas ---------- */
 
@@ -218,9 +214,6 @@
 .verschil a { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 2.75rem; padding-block: 0.4rem; line-height: 1.35; }
 .verschil a .i { width: 1.15rem; height: 1.15rem; color: var(--blauw); }
 .verschil .geen { display: flex; align-items: center; min-height: 2.75rem; color: var(--zacht); }
-.verschil .later { border: 1.5px dashed var(--blauw-midden); background: transparent; }
-.verschil .later .niveau { background: transparent; box-shadow: inset 0 0 0 1px var(--lijn); color: var(--zacht); font-weight: 400; }
-.verschil .later p { margin-block: 0.75rem; color: var(--zacht); }
 
 /* ---------- Alle grammaticalessen ---------- */
 
@@ -228,14 +221,14 @@
 .zoek { position: relative; }
 .zoek .i { position: absolute; top: calc(50% - 0.7rem); left: 0.9rem; color: var(--zacht); pointer-events: none; }
 .zoek input { height: 100%; padding-left: 2.9rem; }
-.zoekbalk .schakel > * { padding-inline: 1.2rem; }
+.zoekbalk .schakel > * { flex: 1 1 auto; min-width: 2.75rem; padding-inline: 0.25rem; }
 #gevonden { margin-top: 0.9rem; }
 #toon-alles { width: 100%; margin-top: 0.75rem; }
 
 
 /* ==================== EEN LIJST MET LESSEN ==================== */
 
-/* Deze lijst staat op teacher.html en op de pagina Grammatica (a1.html, a2.html en b1.html) */
+/* Deze lijst staat op teacher.html en op de pagina Grammatica (a1.html, a2.html, b1.html en b2.html) */
 .lijst { margin: 0.4rem -0.5rem 0; }
 .lijst li { position: relative; display: grid; grid-template-columns: 2.25rem 1fr; align-items: center; gap: 0.25rem 0.75rem; padding: 0.85rem 0.5rem; border-top: 1px solid var(--lijn); }
 .lijst .vakje, .lijst .kopie { grid-row: span 2; align-self: start; }
@@ -243,7 +236,7 @@
 .lijst a { align-self: end; line-height: 1.35; scroll-margin-block: 1rem 4.5rem; }
 .lijst a > :last-child { display: block; color: var(--zacht); }
 .lijst b { margin-right: 0.35rem; }
-/* Een B1-les die eerst herhaalt wat je van A2 kent */
+/* Een les die eerst herhaalt wat je van het vorige niveau kent */
 .basis { display: inline-block; padding: 0.05rem 0.65rem; border-radius: 1rem; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; }
 /* De hele rij is de link naar de les. Alleen de knop met het schakeltje ligt erbovenop. */
 .lijst a::after { content: ""; position: absolute; inset: 0; }
@@ -273,8 +266,8 @@
 .leerling .vlak { padding-bottom: calc(4.25rem + env(safe-area-inset-bottom)); }
 .leerling .werk { gap: 1.75rem; }
 .leerling .werkkop h1 { font-size: 2rem; }
-/* De drie niveaus. Op een telefoon staat de naam onder het niveau. */
-.werkkop .schakel { width: 100%; }
+/* De vier niveaus: twee naast elkaar. Op een telefoon staat de naam onder het niveau. */
+.werkkop .schakel { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
 .werkkop .schakel a { flex-flow: column; padding-inline: 0.35rem; font-size: 1rem; }
 .leerling .werk h2 { font-size: 1.4375rem; }
 
@@ -398,6 +391,7 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .kaartkop .veld { flex: 0 1 21rem; }
   .verschil { grid-template-columns: 1fr 1fr; }
   .zoekbalk { grid-template-columns: 1fr auto; }
+  .zoekbalk .schakel > * { padding-inline: 1.1rem; }
   .tegels { grid-template-columns: 1fr 1fr; }
   #toon-alles { width: auto; }
 
@@ -426,7 +420,6 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .ladder p { margin-bottom: auto; }
   .ladder li::before { top: 0; left: 0; }
   .ladder li:not(:last-child)::after { top: 0.6rem; bottom: auto; left: 1rem; width: 100%; height: 0.3rem; }
-  .ladder li.tot-hier::after, .ladder li.later:not(:last-child)::after { background: repeating-linear-gradient(90deg, var(--blauw-midden) 0 0.45rem, transparent 0.45rem 0.9rem); }
   .klas .breed { grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; padding-block: 4.5rem; }
   .klas img { height: 25rem; }
   .held .breed { grid-template-columns: 31rem 1fr; align-items: center; gap: 3.5rem; min-height: 40.5rem; padding-block: 6.5rem 3rem; }
@@ -438,8 +431,6 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .zij { position: sticky; top: 0; height: 100vh; height: 100dvh; visibility: visible; transform: none; }
   .telkop, .sluit, .gordijn, .onderbalk, .telefoonlink { display: none; }
   .leerling .vlak { padding-bottom: 0; }
-  .verschil { grid-template-columns: repeat(3, 1fr); }
-  .verschil .later { grid-column: 1 / -1; display: flex; align-items: center; gap: 1rem; padding-block: 0.35rem; }
 
   /* In de lijst krijgt het voorbeeld een eigen kolom */
   .lijst li { grid-template-columns: 2.75rem 1.25fr 1fr; grid-auto-flow: column; gap: 0 1rem; padding-block: 0.7rem; }
