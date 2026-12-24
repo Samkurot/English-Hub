@@ -196,6 +196,11 @@
   .tijd span { display: block; }
 }
 
+/* Passen de vier knoppen niet naast elkaar? Dan worden het twee rijen van twee. */
+@container (min-width: 32rem) and (max-width: 43.99rem) {
+  .kiesles .knoppen { display: grid; grid-template-columns: 1fr 1fr; }
+}
+
 /* ---------- Een lege kaart: dit komt later ---------- */
 
 .kaart.leeg { border: 1.5px dashed var(--blauw-midden); background: transparent; box-shadow: none; }
@@ -290,6 +295,44 @@
 .deck .naam span { color: var(--zacht); }
 .haal { display: flex; align-items: center; gap: 0.4rem; margin-top: auto; padding: 0.6rem 1rem 0.9rem; color: var(--blauw); font-weight: 700; }
 .haal .i { width: 1.2rem; height: 1.2rem; }
+
+
+/* ==================== WERKBLADEN (werkbladen.html) ==================== */
+
+/* De pagina heeft twee delen: alle lessen of één les. js/hub.js laat er één zien.
+   display: contents betekent: doe alsof dit vak er niet is. Zo krijgen de kaarten gewoon hun ruimte van .werk. */
+.deel:not([hidden]) { display: contents; }
+[data-hub="werkbladen"] .werk { align-content: start; min-height: 100vh; }
+
+/* De 15 soorten staan naast elkaar. Je schuift de rij opzij. */
+.strook { margin: 1rem -1.25rem 0; padding: 0.25rem 1.25rem 0.75rem; overflow-x: auto; scroll-padding-inline: 1.25rem; }
+.strook ol { display: flex; gap: 1rem; width: max-content; }
+.strook li { width: 9.5rem; }
+.strook b { display: block; line-height: 1.3; }
+.strook img, .blad img { width: 100%; height: auto; border: 1px solid var(--lijn); border-radius: 8px; box-shadow: var(--schaduw); }
+.strook img { margin-bottom: 0.5rem; }
+
+/* Een kaartje met de naam van een les */
+.leskaart { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.85rem; height: 100%; padding: 0.7rem 0.85rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); line-height: 1.35; scroll-margin-block: 1rem; }
+.leskaart b, .leskaart b + span { display: block; }
+.leskaart b + span { color: var(--zacht); }
+.leskaart .i { width: 1.2rem; height: 1.2rem; color: var(--blauw); }
+
+/* De werkbladen van één les */
+.terug .i { width: 1.2rem; height: 1.2rem; transform: scaleX(-1); }
+.werkkop .plek { margin-top: 0.6rem; }
+.plek .niveau { margin-right: 0.35rem; }
+.pakket { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding: 1.35rem 1.25rem; border-radius: var(--hoek); background: var(--navy); color: #fff; }
+.pakket p { margin-top: 0.2rem; color: var(--op-navy); }
+.bladen { display: grid; gap: 1.25rem; margin-top: 1rem; }
+.blad { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; }
+.blad > div { display: flex; flex-direction: column; }
+.blad h3 { font-size: 1.125rem; line-height: 1.3; }
+.blad p { margin-top: 0.2rem; color: var(--zacht); line-height: 1.35; }
+.acties { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: auto; }
+.acties .i { width: 1.2rem; height: 1.2rem; }
+.punten { display: grid; gap: 0.4rem; margin-top: 0.75rem; padding-left: 1.25rem; list-style: disc; }
+.punten li::marker { color: var(--blauw); }
 
 
 /* ==================== STUDENT HUB ==================== */
@@ -397,7 +440,8 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .lijst li:hover { background: var(--mist); }
   .kopie:hover { background: var(--blauw-licht); }
   .onderwerpen a:hover, .deck:hover { border-color: var(--blauw); }
-  .deck:hover .haal { text-decoration: underline; }
+  .deck:hover .haal, .acties a:hover { text-decoration: underline; }
+  .leskaart:hover { border-color: var(--blauw); background: var(--mist); }
   .stops li:not(:first-child) a:hover { border-color: var(--blauw-midden); }
 }
 
@@ -440,6 +484,10 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .dias h3 { margin-top: 0.6rem; }
   .veld.onderwerp { max-width: 28rem; }
   .decks { grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+  .decks.lessen { grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 0.75rem; }
+  .strook { margin-inline: -1.5rem; padding-inline: 1.5rem; scroll-padding-inline: 1.5rem; }
+  .pakket { padding: 1.5rem; }
+  .bladen { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
 
   .werkkop .schakel { width: auto; }
   .werkkop .schakel a { flex-flow: row; padding-inline: 0.9rem; font-size: inherit; }
@@ -484,14 +532,14 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .lijst .vakje { width: 2.75rem; height: 2.75rem; }
   .lijst .open, .lijst .i-pijl { display: inline-block; }
 
-  .tegels.drie { grid-template-columns: repeat(3, 1fr); }
-  .tegels.drie .tegel, .tegels.vijf .tegel { grid-template-columns: 1fr; align-content: start; padding: 1.1rem; }
+  .tegels.vijf .tegel { grid-template-columns: 1fr; align-content: start; padding: 1.1rem; }
   .tegels.vijf { grid-template-columns: repeat(5, 1fr); }
 }
 
 /* Vanaf een brede laptop: de les en de week staan naast elkaar */
 @media (min-width: 78rem) {
   .dias { grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+  .bladen { grid-template-columns: repeat(3, 1fr); }
 
   .twee { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); }
   .kiesles, .leeg { display: flex; flex-direction: column; }

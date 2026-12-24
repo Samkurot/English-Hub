@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Werkbladen - English Hub</title>
+  <meta name="description" content="Voor docenten Engels: bij elke grammaticales 15 werkbladen om te printen. Van woordzoeker tot bordspel, met de antwoorden erbij.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="preload" href="lessen/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="werkbladen">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html" aria-current="page"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Vaardigheden <span class="nog">Later</span></a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/hub.js. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <!-- DEEL 1: kies een les. Dit zie je als er geen les in het adres staat. -->
+      <div class="deel" id="alle-lessen" hidden>
+        <div class="werkkop">
+          <div>
+            <h1>Werkbladen</h1>
+            <p>Bij elke grammaticales 15 werkbladen om te printen, met de antwoorden erbij.</p>
+          </div>
+          <button type="button" class="knop lijn" id="naar-zoek"><span class="i i-zoek" aria-hidden="true"></span>Zoek een les</button>
+        </div>
+
+        <section class="kaart">
+          <h2 id="soorten-kop">Deze 15 werkbladen krijg je bij elke les</h2>
+          <p class="zacht">Schuif de rij opzij om ze allemaal te zien.</p>
+          <div class="strook" role="group" aria-labelledby="soorten-kop" tabindex="0"><ol id="soorten"></ol></div>
+        </section>
+
+        <section class="kaart">
+          <h2>Kies een les</h2>
+          <div class="zoekbalk">
+            <label class="zoek"><span class="verborgen">Zoek een les</span><span class="i i-zoek" aria-hidden="true"></span><input type="search" id="zoek" placeholder="Zoek op grammatica, zoals past simple" autocomplete="off" spellcheck="false"></label>
+            <div class="schakel" id="filter" role="group" aria-label="Kies een niveau">
+              <button type="button" value="" aria-pressed="false">Alles</button>
+              <button type="button" value="a1" aria-pressed="false">A1</button>
+              <button type="button" value="a2" aria-pressed="false">A2</button>
+              <button type="button" value="b1" aria-pressed="false">B1</button>
+              <button type="button" value="b2" aria-pressed="false">B2</button>
+            </div>
+          </div>
+          <label class="veld onderwerp">Onderwerp <select id="kies-onderwerp" autocomplete="off"></select></label>
+          <p class="zacht" id="gevonden" role="status"></p>
+          <div id="decks"></div>
+        </section>
+      </div>
+
+      <!-- DEEL 2: de werkbladen van één les. Dit zie je bij werkbladen.html?les=a2/adverbs -->
+      <div class="deel" id="een-les" hidden>
+        <div class="werkkop">
+          <div>
+            <a class="link terug" id="terug" href="werkbladen.html"><span class="i i-pijl" aria-hidden="true"></span>Kies een andere les</a>
+            <h1 id="les-titel" lang="en"></h1>
+            <p id="les-nl"></p>
+            <p class="plek"><span class="niveau" id="les-niveau"></span> <span id="les-nummer"></span></p>
+          </div>
+          <div class="knoppen">
+            <a class="knop lijn" id="les-open" href="a1.html">Open de les</a>
+            <a class="knop lijn" id="les-powerpoint" href="powerpoints.html"><span class="i i-download" aria-hidden="true"></span>PowerPoint</a>
+          </div>
+        </div>
+
+        <section class="pakket donker">
+          <div>
+            <h2>Alle 15 werkbladen in één bestand</h2>
+            <p>Met een voorblad. De antwoorden staan achteraan.</p>
+          </div>
+          <div class="knoppen">
+            <a class="knop" id="pakket-download" href="werkbladen.html"><span class="i i-download" aria-hidden="true"></span>Download alles</a>
+            <a class="knop lijn" id="pakket-bekijk" href="werkbladen.html" target="_blank">Bekijk<span class="verborgen"> alle werkbladen</span></a>
+          </div>
+        </section>
+
+        <div class="deel" id="bladen"></div>
+
+        <section class="kaart">
+          <h2>Goed om te weten</h2>
+          <ul class="punten">
+            <li>Achter elk werkblad zit een blad met de antwoorden. Print dat blad niet mee voor je klas.</li>
+            <li>Bij bingo krijg je een lijst om voor te lezen en vier bladen met kaarten.</li>
+            <li>Gaat je klas knippen, zoals bij domino? Print dan op één kant van het papier.</li>
+            <li>De plaatjes op deze pagina zijn een voorbeeld. Ze komen uit de les <span lang="en">Present simple</span>.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. Er wordt niets bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

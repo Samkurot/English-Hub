@@ -1,6 +1,7 @@
 'use strict';
 
-// English Hub: de twee dashboards, teacher.html en student.html, en de pagina powerpoints.html.
+// English Hub: de twee dashboards, teacher.html en student.html,
+// en de pagina's powerpoints.html en werkbladen.html.
 //
 // Zo werken de bestanden samen:
 //   de HTML zegt WAT er op de pagina staat,
@@ -103,7 +104,8 @@ function startLesKiezen(overzicht, lessen) {
     pak('les-voorbeeld').textContent = les.voorbeeld;
     pak('les-open').href = les.adres;
     pak('les-powerpoint').href = powerpoint(les);
-    pak('les-powerpoint').download = bestandsnaam(les);
+    pak('les-powerpoint').download = bestandsnaam(les, '.pptx');
+    pak('les-werkbladen').href = `werkbladen.html?les=${les.code}`;
   }
 
   // Onthoud de keuze in het adres. Zo staat dezelfde les er nog als je terugkomt.
@@ -237,41 +239,23 @@ async function kopieerLink(les) {
 
 
 
-// ==================== POWERPOINTS (powerpoints.html) ====================
-// Bij elke les hoort een PowerPoint: powerpoints/a1/to-be.pptx.
-// Het plaatje heeft dezelfde naam: powerpoints/a1/to-be.webp.
+// ==================== KIEZEN OP NIVEAU EN ONDERWERP ====================
+// De pagina's PowerPoints en Werkbladen werken hetzelfde: zoeken, een niveau kiezen en een onderwerp kiezen.
+// Alleen het kaartje is anders. Daarom geef je mee hoe je een kaartje maakt, en hoe je telt.
 
-const powerpoint = (les) => `powerpoints/${les.niveau.id}/${les.id}.pptx`;
-
-// Zo heet het bestand in je map Downloads: "A1 les 1 - To be.pptx".
-// Tekens die niet in een bestandsnaam mogen, zoals : en ?, gaan eruit.
-const bestandsnaam = (les) => `${les.niveau.naam} les ${les.nummer} - ${les.titel.replace(/[\\/:*?"<>|…]/g, '').replace(/ +/g, ' ').trim()}.pptx`;
-
-const telPowerpoints = (aantal) => `${aantal} ${aantal === 1 ? 'PowerPoint' : 'PowerPoints'}`;
-
-// Een kaartje met een voorbeeld van de dia's. Een klik haalt het bestand op.
-function maakDeck(les) {
-  return maak('li', {}, maak('a', { class: 'deck', href: powerpoint(les), download: bestandsnaam(les) },
-    maak('img', { src: powerpoint(les).replace('.pptx', '.webp'), alt: '', width: 480, height: 270, loading: 'lazy' }),
-    maak('span', { class: 'naam' },
-      maak('b', { lang: 'en' }, les.titel),
-      maak('span', {}, les.nl)),
-    maak('span', { class: 'haal' }, icoon('download'), 'Download')));
-}
-
-// Een onderwerp, zoals Past simple, met alle PowerPoints die erbij horen
-function maakDeckgroep(groep, lessen) {
+// Een onderwerp, zoals Past simple, met alle kaartjes die erbij horen
+function maakDeckgroep(groep, lessen, { maakKaart, tel, vorm }) {
   const { niveau } = lessen[0];
   return maak('section', { class: 'deckgroep' },
     maak('div', { class: 'kaartkop' },
       maak('div', {},
         maak('h2', {}, maak('span', { class: 'stap' }, `${niveau.naam} stap ${niveau.groepen.indexOf(groep) + 1}`), maak('span', { lang: 'en' }, groep.kop)),
         maak('p', { class: 'zacht' }, groep.nl)),
-      maak('p', { class: 'zacht' }, telPowerpoints(lessen.length))),
-    maak('ul', { class: 'decks' }, ...lessen.map(maakDeck)));
+      maak('p', { class: 'zacht' }, tel(lessen.length))),
+    maak('ul', { class: vorm }, ...lessen.map(maakKaart)));
 }
 
-function startPowerpoints(overzicht) {
+function startKiezer(overzicht, soort) {
   const zoek = maakZoeker(alleLessen(overzicht));
   let niveau = overzicht.find((n) => n.id === uitAdres('niveau')) ?? overzicht[0];   // null is: alle niveaus
   const keuze = pak('kies-onderwerp');
@@ -286,9 +270,9 @@ function startPowerpoints(overzicht) {
   function toon() {
     const gevonden = zoek(pak('zoek').value).filter((les) => (!niveau || les.niveau === niveau) && (!keuze.value || les.groep.id === keuze.value));
     const groepen = [...new Set(gevonden.map((les) => les.groep))];
-    pak('decks').replaceChildren(...groepen.map((groep) => maakDeckgroep(groep, gevonden.filter((les) => les.groep === groep))));
+    pak('decks').replaceChildren(...groepen.map((groep) => maakDeckgroep(groep, gevonden.filter((les) => les.groep === groep), soort)));
 
-    if (gevonden.length) pak('gevonden').textContent = telPowerpoints(gevonden.length);
+    if (gevonden.length) pak('gevonden').textContent = soort.tel(gevonden.length);
     else if (niveau) pak('gevonden').textContent = `Niets gevonden bij ${niveau.naam}. Klik op Alles om op elk niveau te zoeken.`;
     else pak('gevonden').textContent = 'Niets gevonden. Probeer een ander woord, zoals past simple of voorzetsels.';
   }
@@ -309,6 +293,129 @@ function startPowerpoints(overzicht) {
   kiesKnop(pak('filter'), niveau.id);
   vulOnderwerpen();
   toon();
+}
+
+// Zo heet een bestand in je map Downloads: "A1 les 1 - To be.pptx".
+// Tekens die niet in een bestandsnaam mogen, zoals : en ?, gaan eruit.
+const bestandsnaam = (les, einde) => `${les.niveau.naam} les ${les.nummer} - ${les.titel.replace(/[\\/:*?"<>|…]/g, '').replace(/ +/g, ' ').trim()}${einde}`;
+
+
+// ==================== POWERPOINTS (powerpoints.html) ====================
+// Bij elke les hoort een PowerPoint: powerpoints/a1/to-be.pptx.
+// Het plaatje heeft dezelfde naam: powerpoints/a1/to-be.webp.
+
+const powerpoint = (les) => `powerpoints/${les.niveau.id}/${les.id}.pptx`;
+
+const telPowerpoints = (aantal) => `${aantal} ${aantal === 1 ? 'PowerPoint' : 'PowerPoints'}`;
+
+// Een kaartje met een voorbeeld van de dia's. Een klik haalt het bestand op.
+function maakDeck(les) {
+  return maak('li', {}, maak('a', { class: 'deck', href: powerpoint(les), download: bestandsnaam(les, '.pptx') },
+    maak('img', { src: powerpoint(les).replace('.pptx', '.webp'), alt: '', width: 480, height: 270, loading: 'lazy' }),
+    maak('span', { class: 'naam' },
+      maak('b', { lang: 'en' }, les.titel),
+      maak('span', {}, les.nl)),
+    maak('span', { class: 'haal' }, icoon('download'), 'Download')));
+}
+
+function startPowerpoints(overzicht) {
+  startKiezer(overzicht, { maakKaart: maakDeck, tel: telPowerpoints, vorm: 'decks' });
+}
+
+
+// ==================== WERKBLADEN (werkbladen.html) ====================
+// Bij elke les horen 15 werkbladen: werkbladen/a1/to-be/07-woordzoeker.pdf.
+// In dezelfde map staat ook één bestand met alles erin: alle-werkbladen.pdf.
+// Het voorbeeldplaatje hoort bij de soort: werkbladen/voorbeeld-07.webp.
+
+const WERKBLADEN = [
+  { kop: 'Leren en oefenen', bladen: [
+    { bestand: '01-regelkaart', naam: 'Regelkaart', kort: 'De regels op één blad' },
+    { bestand: '02-kies', naam: 'Kies het goede antwoord', kort: 'Meerkeuzevragen' },
+    { bestand: '03-vul-in', naam: 'Vul in', kort: 'Zelf het goede woord schrijven' },
+    { bestand: '04-zinnen-bouwen', naam: 'Zinnen bouwen', kort: 'Woorden op volgorde zetten' },
+    { bestand: '05-zoek-de-fout', naam: 'Zoek de fout', kort: 'Fouten vinden en verbeteren' },
+    { bestand: '06-verbind', naam: 'Verbind de zinnen', kort: 'Engels en Nederlands bij elkaar' },
+  ] },
+  { kop: 'Puzzels', bladen: [
+    { bestand: '07-woordzoeker', naam: 'Woordzoeker', kort: 'Woorden zoeken in een rooster' },
+    { bestand: '08-kruiswoordpuzzel', naam: 'Kruiswoordpuzzel', kort: 'Puzzel met Engelse woorden' },
+    { bestand: '09-geheime-code', naam: 'Geheime code', kort: 'De antwoorden maken een boodschap' },
+    { bestand: '10-verborgen-tekening', naam: 'Verborgen tekening', kort: 'Kleuren met de goede antwoorden' },
+    { bestand: '11-doolhof', naam: 'Doolhof', kort: 'Vind de weg met goede antwoorden' },
+  ] },
+  { kop: 'Spellen en praten', bladen: [
+    { bestand: '12-domino', naam: 'Domino', kort: 'Knippen en aan elkaar leggen' },
+    { bestand: '13-bordspel', naam: 'Bordspel', kort: 'Spel met een dobbelsteen' },
+    { bestand: '14-bingo', naam: 'Bingo', kort: 'Spel voor de hele klas' },
+    { bestand: '15-praat-en-schrijf', naam: 'Praat en schrijf', kort: 'Zelf praten en schrijven' },
+  ] },
+];
+
+const werkblad = (les, bestand) => `werkbladen/${les.niveau.id}/${les.id}/${bestand}.pdf`;
+const nummerVan = (blad) => blad.bestand.slice(0, 2);   // "07" uit "07-woordzoeker"
+
+const maakVoorbeeld = (blad) => maak('img', { src: `werkbladen/voorbeeld-${nummerVan(blad)}.webp`, alt: '', width: 480, height: 679, loading: 'lazy' });
+
+// Een kaartje met de naam van de les. Een klik gaat naar de 15 werkbladen van die les.
+function maakLeskaart(les) {
+  return maak('li', {}, maak('a', { class: 'leskaart', href: `werkbladen.html?les=${les.code}` },
+    maak('span', { class: 'vakje' }, maak('span', { class: 'verborgen' }, 'Les '), `${les.nummer}`),
+    maak('span', {},
+      maak('b', { lang: 'en' }, les.titel),
+      maak('span', {}, les.nl)),
+    icoon('pijl')));
+}
+
+// Een kaartje met één werkblad: bekijken of downloaden
+function maakBlad(les, blad) {
+  const adres = werkblad(les, blad.bestand);
+  const erachter = () => maak('span', { class: 'verborgen' }, ` ${blad.naam}`);
+  return maak('li', { class: 'blad' },
+    maakVoorbeeld(blad),
+    maak('div', {},
+      maak('h3', {}, `${Number(nummerVan(blad))}. ${blad.naam}`),
+      maak('p', {}, blad.kort),
+      maak('div', { class: 'acties' },
+        maak('a', { class: 'link', href: adres, download: bestandsnaam(les, ` - ${nummerVan(blad)} ${blad.naam}.pdf`) }, icoon('download'), 'Download', erachter()),
+        maak('a', { class: 'link', href: adres, target: '_blank' }, 'Bekijk', erachter()))));
+}
+
+function toonWerkbladen(les, aantal) {
+  document.title = `Werkbladen ${les.titel} - English Hub`;
+  pak('terug').href = `werkbladen.html?niveau=${les.niveau.id}`;
+  pak('les-titel').textContent = les.titel;
+  pak('les-nl').textContent = les.nl;
+  pak('les-niveau').textContent = les.niveau.naam;
+  pak('les-nummer').textContent = `Les ${les.nummer} van ${aantal}`;
+  pak('les-open').href = les.adres;
+  pak('les-powerpoint').href = powerpoint(les);
+  pak('les-powerpoint').download = bestandsnaam(les, '.pptx');
+
+  pak('pakket-download').href = werkblad(les, 'alle-werkbladen');
+  pak('pakket-download').download = bestandsnaam(les, ' - alle werkbladen.pdf');
+  pak('pakket-bekijk').href = werkblad(les, 'alle-werkbladen');
+
+  pak('bladen').replaceChildren(...WERKBLADEN.map((groep) => maak('section', { class: 'kaart' },
+    maak('h2', {}, groep.kop),
+    maak('ul', { class: 'bladen' }, ...groep.bladen.map((blad) => maakBlad(les, blad))))));
+}
+
+function startWerkbladen(overzicht) {
+  const lessen = alleLessen(overzicht);
+  const les = lessen.find((l) => l.code === uitAdres('les'));
+
+  if (les) {
+    toonWerkbladen(les, lessen.filter((l) => l.niveau === les.niveau).length);
+    pak('een-les').hidden = false;
+    return;
+  }
+
+  pak('soorten').replaceChildren(...WERKBLADEN.flatMap((groep) => groep.bladen).map((blad) => maak('li', {},
+    maakVoorbeeld(blad),
+    maak('b', {}, blad.naam))));
+  startKiezer(overzicht, { maakKaart: maakLeskaart, tel: telLessen, vorm: 'decks lessen' });
+  pak('alle-lessen').hidden = false;
 }
 
 
@@ -352,7 +459,7 @@ async function startStudent(overzicht) {
 }
 
 
-// ==================== HET MENU OP EEN TELEFOON (TEACHER HUB EN POWERPOINTS) ====================
+// ==================== HET MENU OP EEN TELEFOON (ALLE PAGINA'S VAN DE TEACHER HUB) ====================
 
 function startMenu() {
   const zijmenu = pak('menu');
@@ -382,4 +489,4 @@ function startMenu() {
 
 const { hub } = document.body.dataset;   // staat in de HTML: <body data-hub="teacher">
 if (hub !== 'student') startMenu();
-begin({ teacher: startTeacher, powerpoints: startPowerpoints, student: startStudent }[hub]);
+begin({ teacher: startTeacher, powerpoints: startPowerpoints, werkbladen: startWerkbladen, student: startStudent }[hub]);
