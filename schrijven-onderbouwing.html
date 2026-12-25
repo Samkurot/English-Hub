@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Didactische achtergrond - Writing Academy - English Hub</title>
+  <meta name="description" content="Waarom de schrijflessen van English Hub zo zijn opgebouwd, en welke bronnen we daarvoor gebruiken.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+</head>
+<body class="hub" data-hub="schrijven-uitleg">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html" aria-current="true"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak: gewone tekst, zonder JavaScript -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <div class="werkkop">
+        <div>
+          <a class="link terug" href="schrijven-docent.html"><span class="i i-pijl" aria-hidden="true"></span>Terug naar Schrijven</a>
+          <h1>Didactische achtergrond</h1>
+          <p>Waarom de schrijflessen zo zijn opgebouwd, en welke bronnen we gebruiken. <span lang="en">Pedagogical Framework &amp; References</span></p>
+        </div>
+      </div>
+
+      <div class="deel lezenvak">
+        <section class="kaart">
+          <h2>Van begrijpen naar zelf schrijven</h2>
+          <p>Elke les heeft vier stappen. Dat idee komt van Neuner, Krüger en Grewer. Zij zetten oefeningen op volgorde: eerst een tekst begrijpen, dan taal nadoen, dan taal veranderen en pas daarna vrij schrijven. Zo hoeft een leerling nooit in één keer alles zelf te bedenken.</p>
+          <div class="tabelvak"><table>
+            <thead><tr><th scope="col">Stap</th><th scope="col">Wat doet de leerling?</th><th scope="col">Voorbeeld uit de les Formal Letters</th></tr></thead>
+            <tbody>
+              <tr><td data-kop="Stap"><b>A</b> Kijken</td><td data-kop="Wat doet de leerling?">Lezen, herkennen en kiezen</td><td data-kop="Voorbeeld uit de les Formal Letters">Bij welke lezer past deze zin?</td></tr>
+              <tr><td data-kop="Stap"><b>B</b> Aanvullen</td><td data-kop="Wat doet de leerling?">Een brief op volgorde zetten en gaten vullen</td><td data-kop="Voorbeeld uit de les Formal Letters">De delen van een brief ordenen</td></tr>
+              <tr><td data-kop="Stap"><b>C</b> Verbeteren</td><td data-kop="Wat doet de leerling?">Zinnen ombouwen en fouten herstellen</td><td data-kop="Voorbeeld uit de les Formal Letters">Van te direct naar beleefd</td></tr>
+              <tr><td data-kop="Stap"><b>D</b> Schrijven</td><td data-kop="Wat doet de leerling?">Een eigen tekst maken voor een echte lezer</td><td data-kop="Voorbeeld uit de les Formal Letters">Een brief aan een museum over een vergeten jas</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="kaart">
+          <h2>Voordoen, samen doen, zelf doen</h2>
+          <p>De presentaties volgen het idee van Pearson en Gallagher. De docent doet eerst veel en laat daarna steeds meer los (<span lang="en">gradual release of responsibility</span>). De woorden <span lang="en">I do, We do, You do together, You do alone</span> horen bij de uitwerking van Fisher en Frey. Bovenaan elke dia zie je in welke fase je bent.</p>
+          <p>De hulp in de schrijfplek werkt net zo. Wood, Bruner en Ross noemen dat <span lang="en">scaffolding</span>: tijdelijke hulp bij iets wat een leerling nog niet alleen kan. Op A1 en A2 staan er een schrijfplan, woorden en zinnen klaar, met Nederlandse uitleg. Op B1 en B2 staat de Nederlandse uitleg uit, maar een leerling kan die aanzetten. Jij kunt de hulp per opdracht uitzetten.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Een brief schrijf je voor iemand</h2>
+          <p>Elke opdracht heeft een lezer, een doel en een situatie. Een leerling leert eerst hoe een soort brief in elkaar zit en waarom. Een klacht aan een theater klinkt anders dan een brief aan een vriendin. Daarom staat bij elke voorbeeldbrief wat elk deel doet, en niet alleen hoe het heet.</p>
+          <p>Deze manier van werken met tekstsoorten heet in het Engels <span lang="en">genre-based teaching</span>. Eerst onderzoek je samen een voorbeeld, dan schrijf je samen, en daarna schrijft de leerling alleen.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Schrijven gaat in rondes</h2>
+          <p>In de schrijfplek doorloopt de leerling vijf stappen: lezen, plannen, een eerste versie schrijven, verbeteren en terugkijken. De eerste versie blijft bewaard. Zo ziet de leerling wat er beter is geworden.</p>
+          <p>Graham en Perin noemen werken in zulke rondes en het bestuderen van goede voorbeelden allebei in hun aanbevelingen voor jongeren. De voorbeeldtekst bij een opdracht komt pas als de leerling klaar is. Anders wordt het overschrijven.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Feedback die verder helpt</h2>
+          <p>Hattie en Timperley beschrijven drie vragen waar goede feedback antwoord op geeft.</p>
+          <div class="tabelvak"><table>
+            <thead><tr><th scope="col">Vraag</th><th scope="col">Wat betekent dat?</th><th scope="col">Waar zie je het?</th></tr></thead>
+            <tbody>
+              <tr><td data-kop="Vraag"><span lang="en">Where am I going?</span></td><td data-kop="Wat betekent dat?">Wat is het doel?</td><td data-kop="Waar zie je het?">De leerdoelen en de punten uit de opdracht</td></tr>
+              <tr><td data-kop="Vraag"><span lang="en">How am I going?</span></td><td data-kop="Wat betekent dat?">Hoe gaat het nu?</td><td data-kop="Waar zie je het?">De controle in de schrijfplek, de checklist en de rubric</td></tr>
+              <tr><td data-kop="Vraag"><span lang="en">Where to next?</span></td><td data-kop="Wat betekent dat?">Wat is de volgende stap?</td><td data-kop="Waar zie je het?">Het vak ‘Je volgende stap’ met één ding om te doen</td></tr>
+            </tbody>
+          </table></div>
+          <p>De computer kijkt alleen vaste dingen na, zoals de aanhef, de afsluiting, de lengte en een lijst met bekende fouten. Hij begrijpt de tekst niet en herschrijft niets. Een kleur staat nooit alleen: er staat altijd een woord bij.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Doel, oefening en beoordeling passen bij elkaar</h2>
+          <p>Biggs noemt dat <span lang="en">constructive alignment</span>. De leerdoelen van een les komen terug in de oefeningen, in de checklist en in de rubric. We beoordelen het schrijven, niet de mening van de leerling.</p>
+          <p>De oefeningen lopen op in moeilijkheid. Daarbij gebruiken we de indeling van Bloom, in de versie van Anderson en Krathwohl.</p>
+          <div class="tabelvak"><table>
+            <thead><tr><th scope="col">Denkstap</th><th scope="col">Voorbeeld bij Schrijven</th></tr></thead>
+            <tbody>
+              <tr><td data-kop="Denkstap">Onthouden en begrijpen</td><td data-kop="Voorbeeld bij Schrijven">Welke afsluiting hoort bij ‘<span lang="en">Dear Sir or Madam</span>’?</td></tr>
+              <tr><td data-kop="Denkstap">Toepassen</td><td data-kop="Voorbeeld bij Schrijven">Een te directe zin beleefd maken</td></tr>
+              <tr><td data-kop="Denkstap">Analyseren en beoordelen</td><td data-kop="Voorbeeld bij Schrijven">Twee brieven vergelijken en uitleggen welke beter werkt</td></tr>
+              <tr><td data-kop="Denkstap">Maken</td><td data-kop="Voorbeeld bij Schrijven">Een eigen brief schrijven en verbeteren</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="kaart">
+          <h2>Hoe kiezen we het niveau?</h2>
+          <p>Voor de niveaus gebruiken we de schaal voor briefwisseling uit het Europees Referentiekader (ERK). In onze eigen woorden:</p>
+          <ul class="punten"><li><b>A1:</b> heel korte, eenvoudige berichten met vaste zinnen. Bijvoorbeeld een kaartje of iets over jezelf.</li><li><b>A2:</b> korte, eenvoudige brieven en berichten. Bijvoorbeeld iemand bedanken, sorry zeggen, uitnodigen of vragen beantwoorden.</li><li><b>B1:</b> brieven waarin je met wat details vertelt over ervaringen, gevoelens en gebeurtenissen. Ook eenvoudige zakelijke berichten.</li><li><b>B2:</b> brieven waarin je gevoel laat zien, reageert op het nieuws van de ander en de juiste toon kiest. Een formele brief blijft bij de feiten.</li><li><b>Bovenkant van B2:</b> een klacht die stevig én beleefd is, met details en met wat je wilt dat er gebeurt.</li></ul>
+          <div class="tabelvak"><table>
+            <thead><tr><th scope="col">Niveau</th><th scope="col">Aantal woorden bij ons</th><th scope="col">Hoe komen we daaraan?</th></tr></thead>
+            <tbody>
+              <tr><td data-kop="Niveau">A1</td><td data-kop="Aantal woorden bij ons">30 tot 60</td><td data-kop="Hoe komen we daaraan?">Onze eigen keuze. Ook een formele brief op A1 is onze keuze: kort en met vaste zinnen. Opdrachten op examenniveau staan er alleen bij B1 en B2.</td></tr>
+              <tr><td data-kop="Niveau">A2</td><td data-kop="Aantal woorden bij ons">60 tot 100</td><td data-kop="Hoe komen we daaraan?">Onze eigen keuze. Op het examen A2 Key is het minimum 25 woorden. Wij vragen meer, omdat het een hele brief is.</td></tr>
+              <tr><td data-kop="Niveau">B1</td><td data-kop="Aantal woorden bij ons">100 tot 150</td><td data-kop="Hoe komen we daaraan?">Onze eigen keuze voor brieven en e-mails. Opdrachten op examenniveau zijn ongeveer 100 woorden, net als bij B1 Preliminary.</td></tr>
+              <tr><td data-kop="Niveau">B2</td><td data-kop="Aantal woorden bij ons">140 tot 190</td><td data-kop="Hoe komen we daaraan?">Zo lang zijn ook de teksten bij B2 First.</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="kaart">
+          <h2>Wat is semiformeel?</h2>
+          <p>Een semiformele brief is voor iemand die je kent, maar die geen vriend is: een docent, een buurvrouw of een trainer. Er bestaan geen vaste, officiële regels voor. Wij kiezen voor deze vorm: de brief begint met de datum, zonder adressen. De aanhef past bij hoe je de lezer aanspreekt. Korte vormen mogen, apptaal niet.</p>
+          <p>Als afsluiting raden we <span lang="en">Kind regards</span> of <span lang="en">Best wishes</span> aan. Volgens het British Council passen <span lang="en">Regards</span> en <span lang="en">With best wishes</span> bij formele én informele e-mails. Dat maakt ze een veilige keuze.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Opdrachten op examenniveau</h2>
+          <p>Bij B1 en B2 staan ook opdrachten in de vorm van een examen. Zo leren leerlingen de tekstsoorten kennen.</p>
+          <div class="tabelvak"><table>
+            <thead><tr><th scope="col">Examen</th><th scope="col">Deel 1</th><th scope="col">Deel 2</th></tr></thead>
+            <tbody>
+              <tr><td data-kop="Examen">B1 Preliminary</td><td data-kop="Deel 1">Een e-mail beantwoorden met vier aantekeningen</td><td data-kop="Deel 2">Kiezen uit een artikel of een verhaal</td></tr>
+              <tr><td data-kop="Examen">B2 First</td><td data-kop="Deel 1">Een essay met twee gegeven punten en één eigen idee</td><td data-kop="Deel 2">Kiezen, bijvoorbeeld uit een artikel, brief, e-mail, verslag of recensie</td></tr>
+            </tbody>
+          </table></div>
+          <p>Een verslag hoort bij de gewone B2 First. In de versie <span lang="en">for Schools</span> zit een verhaal, en geen verslag. Alle opdrachten zijn van ons. Cambridge heeft ze niet gemaakt en niet gecontroleerd.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Wat hebben we zelf bedacht?</h2>
+          <ul class="punten"><li>Het onderdeel <span lang="en">Letter conventions</span> (briefregels) in de rubrics. De andere onderdelen lijken op wat in de examenwereld gebruikelijk is, maar de tekst van de rubrics is van ons.</li><li>De tijden bij de lessen en opdrachten. Dat zijn schattingen.</li><li>Alle brieven, situaties, namen en bedrijven. Er staat niets in uit examens of lesmethodes.</li><li>De lijst met fouten die de computer herkent. Die is gericht op fouten die Nederlandse leerlingen vaak maken.</li></ul>
+          <p>English Hub hoort niet bij Cambridge. Onze rubrics zijn geen officiële examenschalen, en één brief bepaalt nooit het niveau van een leerling.</p>
+        </section>
+
+        <section class="kaart">
+          <h2>Wat weten we nog niet?</h2>
+          <p>Dit materiaal is nog niet onderzocht in de klas. We hebben het gebouwd op bekende ideeën over leren schrijven, maar we kunnen niet beloven hoeveel leerlingen ervan leren. Kloppen de tijden niet of is een opdracht te moeilijk? Dan passen we die aan.</p>
+        </section>
+
+        <section class="kaart" id="bronnen">
+          <h2>Bronnen</h2>
+          <p>Bij elke bron staat eerlijk of we die zelf hebben gelezen.</p>
+          <h3>Over het schrijven van brieven en de niveaus</h3>
+          <ul class="verwijzingen">
+            <li>Council of Europe (2020). <cite lang="en">Common European Framework of Reference for Languages: Learning, teaching, assessment. Companion volume.</cite> Schaal ‘Correspondence’, blz. 82 en 83. <a href="https://rm.coe.int/16809ea0d4">Bekijk het document</a> <span class="zacht">Gelezen: de schalen voor schrijven en briefwisseling.</span></li>
+            <li>Cambridge English. <cite lang="en">Assessing writing for Cambridge English Qualifications: A guide for teachers.</cite> Uitgaven voor A2 Key for Schools en B2 First for Schools. <a href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/">Bekijk de opbouw van B2 First</a> <span class="zacht">Gelezen: beide gidsen en de pagina’s over de examens.</span></li>
+            <li>Cambridge English. <cite lang="en">B1 Preliminary: exam format.</cite> <a href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/format/">Bekijk de opbouw van B1 Preliminary</a> <span class="zacht">Gelezen: de opbouw van het onderdeel schrijven.</span></li>
+            <li>British Council, LearnEnglish. <cite lang="en">Unit 4: Starting and finishing emails.</cite> <a href="https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-4-starting-finishing-emails">Bekijk de pagina</a> <span class="zacht">Gelezen: welke aanhef en afsluiting formeel zijn, informeel zijn of bij allebei passen.</span></li>
+            <li>University of Sussex. <cite lang="en">Guide to Punctuation: Letters.</cite> <a href="https://www.sussex.ac.uk/informatics/punctuation/essaysandletters/letters">Bekijk de pagina</a> <span class="zacht">Gelezen: de Britse regels voor aanhef en afsluiting.</span></li>
+          </ul>
+          <h3>Over leren en lesgeven</h3>
+          <ul class="verwijzingen">
+            <li>Neuner, G., Krüger, M. en Grewer, U. (1981). <cite lang="de">Übungstypologie zum kommunikativen Deutschunterricht.</cite> Langenscheidt. <a href="https://www.unife.it/letterefilosofia/lm.lingue/insegnamenti/tedesco-lingua-e-didattica-della-lingua/materiale-didattico/lektion-2a-materialien">Bekijk het lesmateriaal dat het boek samenvat</a> <span class="zacht">Via een andere bron: lesmateriaal van Baliuk, Buda, Rösler en Würffel. Het boek zelf hebben we niet gelezen.</span></li>
+            <li>Pearson, P. D. en Gallagher, M. C. (1983). <cite lang="en">The instruction of reading comprehension.</cite> Contemporary Educational Psychology, 8(3), 317-344. <a href="https://emerald.com/insight/content/doi/10.1108/S2048-045820190000010001">Bekijk een hoofdstuk over dit model</a> <span class="zacht">Via een andere bron: een hoofdstuk uit 2019 over de geschiedenis van het model.</span></li>
+            <li>Fisher, D. en Frey, N. (2008). <cite lang="en">Better Learning Through Structured Teaching.</cite> ASCD. <span class="zacht">Via een andere bron. Het boek zelf hebben we niet gelezen.</span></li>
+            <li>Wood, D., Bruner, J. S. en Ross, G. (1976). <cite lang="en">The role of tutoring in problem solving.</cite> Journal of Child Psychology and Psychiatry, 17(2), 89-100. <a href="https://pubmed.ncbi.nlm.nih.gov/932126/">Bekijk de samenvatting</a> <span class="zacht">Alleen de samenvatting gelezen.</span></li>
+            <li>Rothery, J. (1994). Over de teaching and learning cycle, waarin leerlingen eerst een tekstsoort onderzoeken. <a href="https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/english/literacy/writing/Pages/the-teaching-learning-cycle.aspx">Bekijk de uitleg van het ministerie van onderwijs van Victoria, Australië</a> <span class="zacht">Via een andere bron. Het werk van Rothery zelf hebben we niet gelezen.</span></li>
+            <li>Graham, S. en Perin, D. (2007). <cite lang="en">Writing Next: Effective Strategies to Improve Writing of Adolescents in Middle and High Schools.</cite> Carnegie Corporation of New York. <a href="https://www.readingrockets.org/sites/default/files/guide/writing-next-2007_0.pdf">Bekijk het rapport</a> <span class="zacht">Deels gelezen: de lijst met aanbevelingen.</span></li>
+            <li>Biggs, J. (1996). <cite lang="en">Enhancing teaching through constructive alignment.</cite> Higher Education, 32, 347-364. En: Biggs, J. (2014). <cite lang="en">Constructive alignment in university teaching.</cite> HERDSA Review of Higher Education, 1. <a href="https://link.springer.com/content/pdf/10.1007%2FBF00138871.pdf">Bekijk het artikel uit 1996</a> <span class="zacht">Het artikel uit 2014 gelezen. Daarin legt Biggs zijn idee uit 1996 opnieuw uit.</span></li>
+            <li>Anderson, L. W. en Krathwohl, D. R. (red.) (2001). <cite lang="en">A Taxonomy for Learning, Teaching, and Assessing.</cite> Longman. <span class="zacht">Via een andere bron. Het boek zelf hebben we niet gelezen.</span></li>
+            <li>Hattie, J. en Timperley, H. (2007). <cite lang="en">The Power of Feedback.</cite> Review of Educational Research, 77(1), 81-112. <a href="https://www.uky.edu/~gmswan3/575/Hattie_Timperly_2007.pdf">Bekijk het artikel</a> <span class="zacht">Gelezen.</span></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. English Hub slaat geen gegevens van leerlingen op een server op.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentatie - Schrijven - English Hub</title>
+  <meta name="description" content="Een schrijfles Engels om te laten zien in de klas, dia voor dia, met notities voor de docent.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/presentatie.css">
+  <link rel="preload" href="schrijven/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/schrijfhulp.js" defer></script>
+  <script src="js/schrijfdias.js" defer></script>
+  <script src="js/presentatie.js" defer></script>
+</head>
+<body class="presentatie">
+  <header class="presbalk">
+    <a class="link" href="schrijven-docent.html" id="terug"><span class="i i-pijl" aria-hidden="true"></span>Terug</a>
+    <p class="lesnaam" id="lesnaam" lang="en">Presentatie</p>
+    <div class="presknoppen">
+      <a class="link" id="powerpoint" download hidden><span class="i i-download" aria-hidden="true"></span>PowerPoint</a>
+      <button type="button" class="knop lijn" id="notitieknop" aria-pressed="false" aria-controls="notities"><span class="i i-uitleg" aria-hidden="true"></span>Notities</button>
+      <button type="button" class="knop" id="groot" hidden><span class="i i-scherm" aria-hidden="true"></span>Volledig scherm</button>
+    </div>
+  </header>
+
+  <!-- js/presentatie.js zet hier de dia neer. Je bladert met de knoppen of met de pijltjes op je toetsenbord. -->
+  <main id="inhoud">
+    <noscript>
+      <p>Deze presentatie heeft JavaScript nodig. Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <h1 class="verborgen" id="paginanaam">Presentatie</h1>
+    <div class="podium" id="podium" hidden>
+      <section class="dia" id="dia" tabindex="-1" aria-label="Dia"></section>
+      <div class="bediening">
+        <button type="button" class="knop lijn" id="vorige"><span class="i i-pijl terug" aria-hidden="true"></span>Vorige</button>
+        <p id="teller" role="status"></p>
+        <button type="button" class="knop" id="volgende">Volgende<span class="i i-pijl" aria-hidden="true"></span></button>
+      </div>
+    </div>
+
+    <aside class="notities" id="notities" aria-label="Notities voor de docent" hidden>
+      <h2>Notities voor jou</h2>
+      <p class="zacht">Deze notities staan op hetzelfde scherm als de dia. Wil je ze alleen zelf zien? Gebruik dan de PowerPoint met de presentatorweergave.</p>
+      <dl id="notitielijst"></dl>
+    </aside>
+
+    <details class="inhoudsopgave" id="inhoudsopgave" hidden>
+      <summary>Alle dia's</summary>
+      <ol id="dialijst"></ol>
+    </details>
+  </main>
+</body>
+</html>

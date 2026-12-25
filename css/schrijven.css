@@ -1,0 +1,466 @@
+/* English Hub: de opmaak van schrijven (de Writing Academy).
+   De kleuren, letters, knoppen en kaarten komen uit huisstijl.css.
+   Deel 1 hoort bij alle schrijfpagina's: de brief, de tabel, de meldingen en de rubric.
+   Deel 2 hoort bij de overzichten: schrijven.html, schrijven-docent.html en schrijven-onderbouwing.html.
+   Deel 3 hoort bij de les en de schrijfplek: schrijfles.html en schrijfopdracht.html. */
+
+
+/* ==================== DEEL 1: BRIEF, TABEL, MELDINGEN EN RUBRIC ==================== */
+
+/* De Nederlandse regel onder een Engelse zin. Met de knop "Nederlandse uitleg" zet je hem uit. */
+.vertaald { display: block; color: var(--zacht); font-size: 0.9375em; font-weight: 400; line-height: 1.45; letter-spacing: 0.005em; }
+.zonder-nl .vertaald { display: none; }
+
+/* ---------- Een brief ---------- */
+
+.brief { padding: 1.25rem 1.1rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); box-shadow: var(--schaduw); line-height: 1.65; }
+.brief .briefdeel { margin: 0; white-space: pre-line; }
+.brief:not(.met-noten) .briefdeel + .briefdeel { margin-top: 1rem; }
+.brief:not(.met-noten) .afzender { width: max-content; max-width: 100%; margin-left: auto; }
+.brief .kopregel { font-weight: 700; }
+.brief .onderwerp { padding-bottom: 0.75rem; border-bottom: 1px solid var(--lijn); }
+.veldnaam { font-weight: 700; }
+
+/* Een artikel, verslag of recensie heeft een titel. Een verslag heeft ook tussenkopjes. */
+.brief .titel { font-size: 1.3em; font-weight: 700; line-height: 1.35; }
+.brief .tussenkop { font-weight: 700; }
+.brief:not(.met-noten) .tussenkop + .briefdeel { margin-top: 0.2rem; }
+
+/* Met uitleg: op een telefoon staat de uitleg eronder, op een groter scherm ernaast */
+.brief.met-noten { overflow: hidden; padding: 0; }
+.briefrij + .briefrij { border-top: 1px solid var(--lijn); }
+.briefrij .briefdeel { padding: 0.9rem 1.1rem; }
+.briefrij .onderwerp { border: 0; }
+.noot { display: flex; gap: 0.7rem; padding: 0.8rem 1.1rem 0.9rem; background: var(--mist); font-size: 1.0625rem; line-height: 1.45; }
+.brief .noot { margin: 0; }
+.noot p { margin: 0; color: var(--inkt); }
+.noot b { display: block; color: var(--blauw-donker); }
+.nootnummer { display: grid; place-items: center; flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--blauw-donker); color: #fff; font-size: 1rem; font-weight: 700; line-height: 1; letter-spacing: 0; }
+
+/* ---------- Een tabel ---------- */
+
+.tabelvak { overflow: hidden; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); }
+.tabelvak table { width: 100%; border-collapse: collapse; line-height: 1.45; }
+.tabelvak th, .tabelvak td { padding: 0.6rem 0.85rem; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+.tabelvak th { background: var(--navy); color: #fff; font-weight: 700; }
+.tabelvak tr + tr { border-top: 1px solid var(--lijn); }
+.tabelvak td + td { border-left: 1px solid var(--lijn); }
+
+/* Op een telefoon wordt elke rij een kaartje, met de naam van de kolom boven elk stukje */
+@media (max-width: 41.99rem) {
+  .tabelvak table, .tabelvak tbody, .tabelvak tr, .tabelvak td { display: block; }
+  .tabelvak thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tabelvak tr { padding-block: 0.4rem; }
+  .tabelvak td { padding: 0.35rem 0.85rem; }
+  .tabelvak td + td { border-left: 0; }
+  .tabelvak td::before { content: attr(data-kop); display: block; color: var(--zacht); font-size: 1rem; font-weight: 400; }
+}
+
+/* ---------- De meldingen van de briefcontrole ---------- */
+
+.meldingen { display: grid; gap: 0.6rem; }
+.meldingen li { padding: 0.75rem 1rem; border: 1.5px solid var(--lijn); border-radius: 12px; background: var(--wit); }
+.meldingen p { margin: 0; line-height: 1.5; }
+.meldingen .meldingkop { margin-bottom: 0.15rem; }
+.meldingen .letop { border-color: #c77a2a; background: #fff6eb; }
+.meldingen .letop .meldingkop b { color: #8a4300; }
+.meldingen .tip { border-color: var(--blauw-midden); background: var(--mist); }
+.meldingen .goed { border-color: var(--blauw); background: var(--blauw-licht); }
+.meldingen :is(.tip, .goed) .meldingkop b { color: var(--blauw-donker); }
+.meldingen .goed .meldingkop b::before { content: "\2713"; content: "\2713" / ""; margin-right: 0.35em; }
+.meldingen .stuk { margin-top: 0.35rem; font-weight: 700; }
+
+/* ---------- De rubric ---------- */
+
+.rubric { display: grid; gap: 1.5rem; }
+.criterium { margin: 0; padding: 0; border: 0; }
+.criterium legend { padding: 0; font-size: 1.1875rem; }
+.criterium > p { margin-block: 0.1rem 0; }
+.rubric .keuze { align-items: flex-start; padding-block: 0.6rem; }
+.rubric .letter { display: grid; place-items: center; flex: none; width: 1.9rem; height: 1.9rem; margin-top: -0.1rem; border-radius: 8px; background: var(--blauw-licht); color: var(--blauw-donker); font-size: 1rem; font-weight: 700; }
+.rubric .tussen { min-height: 2.75rem; padding-block: 0.35rem; color: var(--zacht); }
+
+/* De rubric om te lezen: elk onderdeel met zijn stappen */
+.rubrictabel { margin-top: 0.75rem; }
+.rubrictabel summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3rem; padding: 0.35rem 0; border-top: 1px solid var(--lijn); color: var(--inkt); cursor: pointer; }
+.rubrictabel summary::-webkit-details-marker { display: none; }
+.rubrictabel summary::before { content: none; }
+.rubrictabel summary::after { content: "+"; content: "+" / ""; color: var(--blauw); font-size: 1.5rem; line-height: 1; }
+.rubrictabel [open] > summary::after { content: "\2212"; content: "\2212" / ""; }
+.rubrictabel details { margin: 0; }
+.rubrictabel dl { display: grid; gap: 0.5rem; padding-bottom: 1rem; }
+.rubrictabel dl div { display: grid; grid-template-columns: 2.1rem 1fr; gap: 0.75rem; line-height: 1.45; }
+.rubrictabel dt { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 8px; background: var(--navy); color: #fff; font-weight: 700; }
+
+/* ---------- Aan of uit: een rij met een vinkje ---------- */
+
+.vinkrij { display: flex; align-items: center; gap: 0.8rem; min-height: 3rem; padding-block: 0.4rem; line-height: 1.4; cursor: pointer; }
+.vinkrij input { flex: none; width: 1.5rem; height: 1.5rem; min-height: 0; margin: 0; accent-color: var(--blauw); cursor: inherit; }
+.vinkrij b, .vinkrij b + span { display: block; }
+.vinkrij b + span { color: var(--zacht); }
+
+
+/* ==================== DEEL 2: DE OVERZICHTEN ==================== */
+
+[data-hub^="schrijven"] .werk { align-content: start; min-height: 100vh; }
+
+/* Er zijn veel soorten: de knoppen staan daarom onder het zoekvak, tot het scherm breed genoeg is */
+[data-hub="schrijven-docent"] .zoekbalk { grid-template-columns: 1fr; }
+
+/* Zes niveaus. Een niveau dat later komt, is geen link. */
+.werkkop .schakel.zes { grid-template-columns: repeat(3, 1fr); }
+.schakel.zes > * { flex-flow: column; min-width: 2.75rem; padding-inline: 0.35rem; font-size: 1rem; }
+.schakel.zes span { color: var(--zacht); }
+
+/* ---------- De lessen: een kaart met een foto ---------- */
+
+.fotokaarten { display: grid; gap: 1.25rem; margin-top: 1rem; }
+.fotokaart { display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: var(--navy); color: var(--op-navy); box-shadow: var(--schaduw); }
+.fotokaart img { width: 100%; height: 9.5rem; object-fit: cover; }
+.fotokaarten > :last-child:nth-child(odd), #modules > :last-child:nth-child(odd) { grid-column: 1 / -1; }   /* één of drie lessen: de laatste is breed */
+.fotokaart > div { flex: 1; display: flex; flex-direction: column; padding: 1.25rem 1.25rem 1.4rem; }
+.fotokaart h3 { margin-top: 0.6rem; color: #fff; font-size: 1.6rem; }
+.fotokaart p { margin-top: 0.35rem; }
+.fotokaart .wit { color: #fff; }
+.fotokaart .knoppen { margin-top: auto; padding-top: 1.1rem; }
+.fotokaart .niveau { align-self: flex-start; }
+
+/* ---------- De vier stappen van een les ---------- */
+
+.fasen { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.fasen li { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0 0.9rem; align-items: start; }
+.fasen b, .fasen b + span { display: block; line-height: 1.4; }
+.fasen b + span { color: var(--zacht); }
+.fasen .letter { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 10px; background: var(--navy); color: #fff; font-weight: 700; }
+
+/* ---------- De schrijfopdrachten ---------- */
+
+.opdrachten { display: grid; gap: 0.9rem; margin-top: 1rem; }
+.opdrachten a { display: flex; flex-direction: column; height: 100%; padding: 1.1rem 1.15rem 0.95rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); line-height: 1.4; scroll-margin-block: 1rem; }
+.opdrachten .soort { display: flex; align-items: center; gap: 0.5rem; color: var(--blauw-donker); font-weight: 700; }
+.opdrachten .soort .i { width: 1.25rem; height: 1.25rem; }
+.opdrachten h4 { margin: 0.45rem 0 0; font-size: 1.3125rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
+.opdrachten .zacht { display: block; }
+.opdrachten .feit { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-top: 0.7rem; }
+.opdrachten .feit span { white-space: nowrap; }
+.opdrachten .onderste { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1rem; margin-top: auto; padding-top: 0.75rem; }
+.opdrachten .open { display: flex; align-items: center; gap: 0.35rem; color: var(--blauw); font-weight: 700; }
+.opdrachten .open .i { width: 1.15rem; height: 1.15rem; }
+
+/* Hoe moeilijk? Drie bolletjes, met het woord erbij */
+.moeilijk { display: inline-flex; align-items: center; gap: 0.3rem; }
+.moeilijk i { width: 0.65rem; height: 0.65rem; border: 2px solid var(--blauw); border-radius: 50%; }
+.moeilijk .vol { background: var(--blauw); }
+.moeilijk span { margin-left: 0.25rem; }
+
+/* ---------- Teksten die op dit apparaat bewaard zijn ---------- */
+
+.bewaard li { display: grid; gap: 0.35rem 1.25rem; padding-block: 0.9rem; border-top: 1px solid var(--lijn); }
+.bewaard ul { margin-top: 0.75rem; }
+.bewaard b { font-size: 1.1875rem; }
+.bewaard .acties { gap: 0.25rem 1.25rem; margin: 0; }
+
+/* ---------- Voor docenten ---------- */
+
+.downloads { display: grid; margin-top: 0.75rem; }
+.downloads li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; padding-block: 0.35rem; border-top: 1px solid var(--lijn); }
+.downloads b, .downloads b + span { display: block; line-height: 1.35; }
+.downloads b + span { color: var(--zacht); }
+.modulekop { display: grid; gap: 1rem; }
+.modulekop img { width: 100%; height: auto; border: 1px solid var(--lijn); border-radius: 10px; }
+.modulekaart h2 { margin-top: 0.55rem; font-size: 1.5rem; }
+.modulekaart > .knoppen { margin-top: 1.1rem; }
+.modulekaart > .feit { margin-top: 0.9rem; line-height: 1.4; }
+[data-hub^="schrijven"] .kaartkop > div:first-child { flex: 1 1 18rem; }
+.feitenrij { display: grid; gap: 0 1.5rem; margin-top: 0.6rem; }
+.feitenrij div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.75rem; padding-block: 0.5rem; border-top: 1px solid var(--lijn); line-height: 1.4; }
+.feitenrij dt { color: var(--zacht); }
+.werk .engels { font-size: 1.125rem; line-height: 1.6; }
+.werk .bronvak { margin-top: 0.9rem; }
+#modeltekst, #bron:not(:empty) { margin-top: 0.9rem; }
+.linkvak { display: block; margin-top: 0.9rem; padding: 0.7rem 0.9rem; border-radius: 10px; background: var(--mist); overflow-wrap: anywhere; }
+.kaart > h3 { margin-top: 1.1rem; font-size: 1.125rem; }
+
+/* ---------- De didactische achtergrond ---------- */
+
+.lezenvak { max-width: 50rem; }
+.lezenvak h2 + p { margin-top: 0.5rem; }
+.lezenvak p + p, .lezenvak ul + p { margin-top: 0.75rem; }
+.lezenvak .tabelvak, .lezenvak .tabelvak + p { margin-top: 1rem; }
+
+.verwijzingen { display: grid; margin-top: 0.75rem; }
+.verwijzingen li { padding-block: 0.8rem; border-top: 1px solid var(--lijn); line-height: 1.5; }
+.verwijzingen a { color: var(--blauw); font-weight: 700; text-decoration: underline; text-underline-offset: 0.15em; }
+.verwijzingen .zacht { display: block; }
+
+/* Een bron waar de leerling iets uit moet halen, zoals een advertentie */
+.bronvak { padding: 1rem 1.1rem; border: 2px solid var(--navy); border-radius: 12px; background: var(--wit); }
+.bronvak h3 { margin: 0 0 0.4rem; font-size: 1.1875rem; line-height: 1.3; }
+.bronvak p { margin: 0; }
+.bronvak dl { display: grid; }
+.bronvak dl div { display: grid; grid-template-columns: minmax(6rem, 1fr) 2.4fr; gap: 0.75rem; padding-block: 0.4rem; }
+.bronvak dl div + div { border-top: 1px solid var(--lijn); }
+.bronvak dt { font-weight: 700; }
+
+/* Een e-mail met de aantekeningen van de leerling ernaast. In een smal vak staan ze eronder. */
+.mailnoten { display: grid; gap: 0.9rem; container-type: inline-size; }
+@container (min-width: 32rem) { .mailnoten > div { grid-template-columns: 1.9fr 1fr; } }
+.onder-elkaar { display: grid; gap: 1.25rem; }
+.mailnoten > div { display: grid; gap: 0.5rem 1rem; }
+.mailnoten > div + div { padding-top: 0.9rem; border-top: 1px solid var(--lijn); }
+.aantekening { align-self: start; justify-self: start; padding: 0.35rem 0.75rem; border-radius: 8px; background: var(--blauw-licht); color: var(--blauw-donker); font-weight: 700; line-height: 1.4; }
+
+/* Een soort opdracht kiezen. Op een smal scherm komen de knoppen onder elkaar. */
+#filter { flex-wrap: wrap; }
+.soortgroep { margin-top: 1.4rem; }
+.soortgroep + .soortgroep { margin-top: 2.25rem; }
+.soortgroep > h3 { font-size: 1.25rem; }
+.soortgroep > p { max-width: 46rem; margin-top: 0.15rem; }
+
+/* Heel smalle telefoon: het antwoord komt onder het kopje */
+@media (max-width: 22.99rem) {
+  .feitenrij div { grid-template-columns: 1fr; gap: 0; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .opdrachten a:hover { border-color: var(--blauw); }
+  .opdrachten a:hover .open { text-decoration: underline; }
+  .rubrictabel summary:hover { color: var(--blauw); }
+}
+
+@media (min-width: 42rem) {
+  .brief { padding: 1.75rem 2rem; }
+  .briefrij { display: grid; grid-template-columns: 1.4fr 1fr; }
+  .briefrij .briefdeel { padding: 1rem 1.4rem; }
+  .briefrij .afzender { padding-left: 35%; }
+  .noot { align-items: flex-start; padding: 1rem 1.1rem; }
+  .werkkop .schakel.zes { display: flex; }
+  .schakel.zes > * { flex-flow: row; padding-inline: 0.8rem; }
+  .opdrachten { grid-template-columns: 1fr 1fr; }
+  .fasen { grid-template-columns: 1fr 1fr; }
+  .fotokaarten { grid-template-columns: 1fr 1fr; }
+  .fotokaarten > :last-child:nth-child(odd) { flex-direction: row; }
+  .fotokaarten > :last-child:nth-child(odd) img { width: 50%; height: auto; min-height: 100%; }
+  .fotokaarten > :last-child:nth-child(odd) > div { flex: 1 1 50%; }
+  .opbouw { grid-template-columns: 1fr 1fr; }
+  .bewaard li { grid-template-columns: 1fr auto; align-items: center; }
+  .modulekop { grid-template-columns: 1fr minmax(0, 12rem); }
+  .modulekop > :only-child { grid-column: 1 / -1; }
+}
+
+@media (min-width: 62rem) {
+  .feitenrij.drie { grid-template-columns: repeat(3, 1fr); gap: 0 2rem; }
+  .feitenrij.drie div { display: block; border-top: 0; }
+  .feitenrij.drie dt { margin-bottom: 0.2rem; color: var(--blauw-donker); font-weight: 700; }
+  .fasen { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (min-width: 78rem) {
+  [data-hub="schrijven-docent"] .zoekbalk { grid-template-columns: 1fr auto; }
+  .opdrachten { grid-template-columns: repeat(3, 1fr); }
+  .fotokaart { flex-direction: row; }
+  .fotokaart img { width: 38%; height: auto; min-height: 100%; contain: size; }
+
+  /* Precies drie lessen? Dan staan ze naast elkaar, met de foto boven de tekst */
+  :is(.fotokaarten, #modules):has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
+  :is(.fotokaarten, #modules) > :nth-child(3):last-child { grid-column: auto; }
+  .fotokaarten:has(> :nth-child(3):last-child) > .fotokaart { flex-direction: column; }
+  .fotokaarten:has(> :nth-child(3):last-child) > .fotokaart img { width: 100%; height: 11rem; min-height: 0; contain: none; }
+  .fotokaarten:has(> :nth-child(3):last-child) > .fotokaart > div { flex: 1; }
+  #modules:has(> :nth-child(3):last-child) .modulekop { grid-template-columns: 1fr; }
+  #modules:has(> :nth-child(3):last-child) .modulekop img { order: -1; }
+}
+
+
+/* ==================== DEEL 3: DE LES EN DE SCHRIJFPLEK ==================== */
+
+.schrijfles .stappen ol, .schrijfplek .stappen ol { max-width: 44rem; }
+:is(.schrijfles, .schrijfplek) .kaart > h2 + p { margin-top: 0.3rem; }
+.lesvak .vertaald { color: var(--op-navy); }
+.lesvak .nlregel, .nlkop { margin: 0; }
+.nlkop .vertaald { font-size: 1.0625rem; }
+.schermkop .opdrachtkop { font-size: 1.4rem; line-height: 1.25; }
+.tekstlink { color: var(--blauw); font-weight: 700; text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* De knop Nederlandse uitleg staat rechtsboven, boven elk scherm */
+.taalknop { justify-content: flex-end; min-height: 2.75rem; margin-block: -0.5rem 0.25rem; padding: 0; color: var(--zacht); font-size: 1.0625rem; }
+
+.lesfasen { grid-template-columns: 1fr; margin-top: 0.6rem; }
+.lesfasen + .klein { margin-top: 0.9rem; }
+
+/* ---------- De uitleg ---------- */
+
+.uitlegkaart > p { max-width: 42rem; }
+.uitlegkaart > p + p { margin-top: 1rem; }
+.uitlegkaart .tabelvak { margin-top: 1.25rem; }
+.uitlegkaart .voorbeelden li { display: block; }
+.situatie { max-width: 46rem; }
+.zinnenkaarten { display: grid; gap: 1rem; }
+.zinnenkaarten li { padding-block: 0.55rem; border-top: 1px solid var(--lijn); line-height: 1.4; }
+.zinnenkaarten h2 { margin-bottom: 0.5rem; }
+.zinnenkaarten li b { font-size: 1.125rem; }
+.woordenkaart summary { padding-block: 0.35rem; }
+.woordenkaart .woordenlijst { margin-top: 0.75rem; }
+.foutenlijst { display: grid; gap: 0.9rem; }
+.foutenlijst p { margin: 0; }
+.foutenlijst .fout, .foutenlijst .goed { position: relative; padding-left: 1.9rem; }
+.foutenlijst .fout { color: var(--fout); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.foutenlijst .goed { margin-top: 0.25rem; font-weight: 700; }
+.foutenlijst .fout::before, .foutenlijst .goed::before { position: absolute; left: 0; font-weight: 700; }
+.foutenlijst .fout::before { content: "\2717"; content: "\2717" / ""; }
+.foutenlijst .goed::before { content: "\2713"; content: "\2713" / ""; color: var(--blauw); }
+.foutenlijst .waarom { margin-top: 0.6rem; padding-top: 0.6rem; border-top: 1px solid var(--lijn); font-size: 1.0625rem; }
+
+/* ---------- De oefeningen ---------- */
+
+.vragenvak { padding-block: 0.35rem; }
+.vragenvak .vraag:first-child { border-top: 0; }
+.vraagkant .vraag:first-child { border-top: 0; padding-top: 0; }
+.keuzerij.gelijk { display: grid; grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr)); max-width: 24rem; }
+.keuzerij.kort.gelijk .keuze { min-width: 0; padding-inline: 0.3rem; }
+.vraag textarea.invoer.heel { min-height: 4.5rem; margin-top: 0.6rem; width: 100%; }
+.antwoordvak.voorbeeldvak { background: var(--mist); }
+.voorbeeldvak .goed b { color: var(--goed); }
+.voorbeeldvak .letop b { color: var(--fout); }
+.tekstkant .brief { padding: 0; border: 0; box-shadow: none; }
+.tekstkant .situatie { margin: 0 0 1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--lijn); color: var(--zacht); font-size: 1.0625rem; }
+.breeduit .taalknop { max-width: 78rem; }
+.zinnenbank .zinnenlijst { margin-top: 0.6rem; }
+
+.gatenbrief .briefdeel { line-height: 2.6; }
+.gatenuitleg { padding: 0.35rem 1.25rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+.gatenuitleg:not(:has(.vraag:not([hidden]))) { display: none; }
+.gatenuitleg .vraag { padding-block: 0.7rem; }
+.gatenuitleg .vraag > div > .uitlegvak .antwoordvak { margin-top: 0; }
+
+/* Een brief op volgorde zetten: links de stukken, rechts de brief */
+.volgorde { display: grid; gap: 1rem; align-items: start; }
+.stukken, .plekken { display: grid; gap: 0.5rem; margin-top: 0.75rem; }
+.stuk { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; width: 100%; min-height: 2.75rem; padding: 0.5rem 0.8rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); font-size: 1.0625rem; line-height: 1.45; text-align: left; }
+.stuk .i { width: 1.1rem; height: 1.1rem; color: var(--zacht); }
+.plekken li { display: grid; grid-template-columns: 2rem 1fr; gap: 0.6rem; align-items: start; }
+.plekken .nr { margin-top: 0.35rem; }
+.plekken p { margin: 0; padding: 0.5rem 0.8rem; border: 1.5px solid var(--blauw); border-radius: 10px; background: var(--goed-licht); font-size: 1.0625rem; line-height: 1.45; }
+.plekken .leeg .zacht { display: flex; align-items: center; min-height: 2.75rem; padding-inline: 0.8rem; border: 1.5px dashed var(--rand); border-radius: 10px; font-size: 1.0625rem; }
+.plekken .is-goed .nr { border-color: var(--goed); background: var(--goed); color: #fff; }
+.plekken .is-fout .nr { border-color: var(--fout); color: var(--fout); }
+.plekken .is-fout .stuk { border-color: var(--fout); background: var(--fout-licht); }
+
+.opdrachtvak { border: 2px solid var(--navy); }
+.voorkaart .hulpzinnen { margin-block: 0.6rem 0.75rem; }
+.hulpzinnen li { line-height: 1.4; }
+.teller { margin: 0.35rem 0 0; font-size: 1.0625rem; }
+.voorkaart .melding { margin-top: 0.75rem; }
+.kaart .vinkrij + .vinkrij { border-top: 1px solid var(--lijn); }
+.kaart > .meldingen { margin-top: 0.9rem; }
+
+/* De lijst met opdrachten aan het einde van de les */
+.schrijfles .niveaurijen { margin-top: 0.4rem; }
+.schrijfles .niveaurijen li + li { border-top: 1px solid var(--lijn); }
+.schrijfles .niveaurijen a { display: grid; grid-template-columns: 1.5rem 1fr 1.2rem; align-items: center; gap: 0.75rem; min-height: 3.5rem; padding-block: 0.5rem; line-height: 1.35; }
+.schrijfles .niveaurijen b, .schrijfles .niveaurijen b + span { display: block; }
+.schrijfles .niveaurijen .i { color: var(--blauw); }
+.schrijfles .klaar h1 { font-size: 2rem; }
+.leesles .klaar img { min-height: 0; }
+
+@media (max-width: 47.99rem) {
+  :is(.schrijfles, .schrijfplek) .stappen a:not([aria-current]) .stapnaam { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .stuk:hover { border-color: var(--blauw); background: var(--blauw-licht); }
+  .schrijfles .niveaurijen a:hover b { color: var(--blauw); }
+}
+
+@media (min-width: 42rem) {
+  .schermkop .opdrachtkop { font-size: 1.7rem; }
+  .zinnenkaarten { grid-template-columns: 1fr 1fr; }
+  .foutenlijst { grid-template-columns: 1fr 1fr; }
+  .uitlegkaart .voorbeelden li { display: grid; }
+  .volgorde { grid-template-columns: 1fr 1fr; }
+  .volgorde > :first-child[hidden] + * { grid-column: 1 / -1; }
+}
+
+@media (min-width: 62rem) {
+  .leesles:is(.schrijfles, .schrijfplek) .stappen { flex-basis: 44rem; }
+}
+
+@media (forced-colors: active) {
+  .nootnummer, .fasen .letter, .plekken p, .stuk { border: 1px solid; }
+  .moeilijk i { forced-color-adjust: none; }
+}
+
+/* ---------- De schrijfplek ---------- */
+
+.schrijfplek .lesvak > div { flex: 1; }
+.schrijfplek .kaart > .bronvak { margin-top: 1rem; }
+.bronvak p, .bronvak dl { font-size: 1.0625rem; }
+.planlijst > li { display: grid; gap: 0.6rem; padding-block: 1rem; }
+.planlijst > li + li { border-top: 1px solid var(--lijn); }
+.planlijst p { margin: 0; }
+.schrijfplek textarea.invoer.heel { width: 100%; min-height: 4rem; }
+.woordrijen { margin-top: 0.5rem; }
+.woordrijen div { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding-block: 0.45rem; border-top: 1px solid var(--lijn); line-height: 1.4; }
+.woordrijen dt { font-weight: 700; }
+.woordrijen dd { color: var(--zacht); }
+
+.werkplek { display: grid; gap: 1.25rem; align-items: start; }
+.schrijfkant, .hulpkant.los { display: grid; gap: 1.1rem; }
+.hulpkant .schakel > * { padding-inline: 0.5rem; }
+.hulpvak { margin-top: 1rem; font-size: 1.0625rem; }
+.hulpvak h2 { font-size: 1.125rem; }
+.planterug div { padding-block: 0.5rem; border-top: 1px solid var(--lijn); }
+.planterug dt { font-weight: 700; }
+.planterug dd { white-space: pre-line; }
+.bureau .veld { margin-block: 0.6rem 0.75rem; }
+.bureau .veld input { border-width: 1.5px; font-size: 1.1875rem; }
+.vertaald.inlijn { display: inline; }
+.zonder-nl .vertaald.inlijn { display: none; }
+textarea.invoer.heel.schrijfvel { margin-top: 0.6rem; padding: 1rem 1.1rem; line-height: 1.7; }
+.stand { margin: 0.6rem 0 0; color: var(--zacht); font-size: 1.0625rem; }
+.stand b { color: var(--inkt); }
+.stand.past b { color: var(--goed); }
+
+/* Uitleg over een tekstsoort op examenniveau: de opbouw in genummerde stappen */
+.opbouw { counter-reset: deel; display: grid; gap: 0.75rem 1.5rem; margin-block: 1rem; }
+.opbouw li { counter-increment: deel; display: grid; grid-template-columns: 2rem 1fr; gap: 0 0.75rem; line-height: 1.45; }
+.opbouw li::before { content: counter(deel); display: grid; place-items: center; grid-row: 1 / span 2; width: 2rem; height: 2rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; line-height: 1; }
+.opbouw b, .opbouw li > span { grid-column: 2; }
+.stand.past b::before { content: "\2713"; content: "\2713" / ""; margin-right: 0.35em; }
+.bewaarregel { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; padding: 0.8rem 1.1rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); font-size: 1.0625rem; line-height: 1.45; }
+.bewaarregel p { flex: 1 1 18rem; margin: 0; }
+.schrijfplek .kaart > h3 { margin: 1.1rem 0 0.5rem; font-size: 1.125rem; }
+.schrijfplek .kaart > .leestip { margin-top: 0.9rem; }
+.schrijfplek details { margin: 0; }
+.schrijfplek .kaart > .brief { margin-top: 0.9rem; }
+.zelf .rubric { margin-top: 1.1rem; }
+.zelfuitslag { margin-top: 1.25rem; }
+.zelfuitslag .score p + p { margin-top: 0.3rem; font-weight: 400; }
+.modelvak .brief { margin-top: 0.9rem; }
+.modelvak { margin-top: 0.6rem; }
+.zonder-nl .metnl, body:not(.zonder-nl) .meten { display: none; }
+
+@media (min-width: 42rem) {
+  .planlijst > li { grid-template-columns: 1fr 1.4fr; gap: 1.5rem; }
+}
+
+@media (min-width: 62rem) {
+  .werkplek { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
+  .werkplek .schrijfkant { position: sticky; top: 1rem; }
+  .werkplek:has(.hulpkant:not(.los)) .schrijfkant { position: static; }
+  .werkplek .hulpkant:not(.los) { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
+  .rubric .keuzerij { grid-template-columns: repeat(3, 1fr); }
+  .rubric .keuzerij:has(.tussen) { grid-template-columns: 1fr; }
+}
+
+/* Op een telefoon staat bij Verbeter eerst je tekst, daarna de lijstjes */
+@media (max-width: 61.99rem) {
+  .werkplek .hulpkant.los { order: 2; }
+}
+
+/* Printen: alleen je tekst en je eigen oordeel */
+@media print {
+  .schrijfplek .taalknop, .schrijfplek .nietprinten, .schrijfplek .melding, .schrijfplek .lesvak .knoppen { display: none; }
+  .schrijfplek .keuze:not(:has(:checked)) { display: none; }
+  .schrijfplek .brief { padding: 0; border: 0; box-shadow: none; }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schrijfopdracht - English Hub</title>
+  <meta name="description" content="Schrijf een Engelse brief of e-mail in vijf stappen: lezen, plannen, schrijven, verbeteren en vergelijken.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/les.css">
+  <link rel="stylesheet" href="css/leesles.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="preload" href="schrijven/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/schrijfhulp.js" defer></script>
+  <script src="js/briefcontrole.js" defer></script>
+  <script src="js/schrijfbladen.js" defer></script>
+  <script src="js/wordmaker.js" defer></script>
+  <script src="js/schrijfopdracht.js" defer></script>
+</head>
+<body class="leesles schrijfplek">
+  <!-- De balk bovenaan. js/schrijfopdracht.js zet hier de vijf stappen neer. -->
+  <header class="lesbalk">
+    <div>
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+      <a class="link" id="alle-lessen" href="schrijven.html">Alle opdrachten</a>
+      <nav class="stappen" id="stappen" aria-label="Stappen van de opdracht"></nav>
+    </div>
+  </header>
+
+  <!-- js/schrijfopdracht.js vult dit deel met een stap -->
+  <main id="inhoud">
+    <noscript>
+      <h1>Deze opdracht heeft JavaScript nodig</h1>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+  </main>
+
+  <footer class="lesvoet">
+    <div>
+      <p>Je hebt geen account nodig. Je tekst wordt alleen op dit apparaat bewaard, en alleen als jij dat kiest.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </div>
+  </footer>
+</body>
+</html>

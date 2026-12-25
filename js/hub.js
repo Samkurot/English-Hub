@@ -436,6 +436,7 @@ async function startStudent(overzicht) {
   document.querySelector(`.schakel [data-niveau="${niveau.id}"]`).setAttribute('aria-current', 'true');
   for (const link of document.querySelectorAll('[data-grammatica]')) link.href = `${niveau.id}.html`;
   for (const link of document.querySelectorAll('[data-lezen]')) link.href = `lezen.html?niveau=${niveau.id}`;
+  for (const link of document.querySelectorAll('[data-schrijven]')) link.href = `schrijven.html?niveau=${niveau.id}`;
 
   // Alle onderwerpen, met een foto. Een klik gaat naar dat onderwerp op de pagina Grammatica.
   pak('aantal').textContent = `Grammatica op niveau ${niveau.naam}: ${telLessen(lessen.length)}`;

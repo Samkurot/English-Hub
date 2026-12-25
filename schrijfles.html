@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schrijfles - English Hub</title>
+  <meta name="description" content="Een schrijfles Engels: uitleg, een voorbeeldbrief en oefeningen die je stap voor stap naar een eigen brief brengen.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/les.css">
+  <link rel="stylesheet" href="css/tekst.css">
+  <link rel="stylesheet" href="css/leesles.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="preload" href="schrijven/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/schrijfhulp.js" defer></script>
+  <script src="js/briefcontrole.js" defer></script>
+  <script src="js/schrijfbladen.js" defer></script>
+  <script src="js/wordmaker.js" defer></script>
+  <script src="js/schrijfles.js" defer></script>
+</head>
+<body class="leesles schrijfles">
+  <!-- De balk bovenaan. js/schrijfles.js zet hier de zeven stappen neer. -->
+  <header class="lesbalk">
+    <div>
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+      <a class="link" id="alle-lessen" href="schrijven.html">Alle schrijflessen</a>
+      <nav class="stappen" id="stappen" aria-label="Stappen van de les"></nav>
+    </div>
+  </header>
+
+  <!-- js/schrijfles.js vult dit deel met een stap van de les -->
+  <main id="inhoud">
+    <noscript>
+      <h1>Deze les heeft JavaScript nodig</h1>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+  </main>
+
+  <footer class="lesvoet">
+    <div>
+      <p>Je hebt geen account nodig. Wat je in deze les invult, wordt niet bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </div>
+  </footer>
+</body>
+</html>

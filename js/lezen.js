@@ -40,6 +40,7 @@ function startLezen({ landen, themas, fotos }) {
 
   // De andere pagina's openen op hetzelfde niveau
   for (const link of document.querySelectorAll('[data-grammatica]')) link.href = `${niveau}.html`;
+  for (const link of document.querySelectorAll('[data-schrijven]')) link.href = `schrijven.html?niveau=${niveau}`;
   for (const link of document.querySelectorAll('a[href^="student.html"]')) link.href = link.getAttribute('href').replace('student.html', `student.html?niveau=${niveau}`);
 
   if (niveau === 'b1' || niveau === 'b2') {

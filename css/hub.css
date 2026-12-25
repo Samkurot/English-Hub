@@ -449,6 +449,13 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 @media (prefers-reduced-motion: reduce) { .zij { transition: none; } }
 
+/* Een laag scherm, zoals een kleine laptop: iets minder wit, dan past het hele zijmenu */
+@media (min-width: 62rem) and (max-height: 52rem) {
+  .zij { padding-block: 0.6rem; }
+  .zij nav { margin-block: 0.25rem; }
+  .zij nav p { padding-top: 0.35rem; }
+}
+
 
 /* ==================== GROTERE SCHERMEN ==================== */
 
@@ -533,8 +540,7 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
   .lijst .vakje { width: 2.75rem; height: 2.75rem; }
   .lijst .open, .lijst .i-pijl { display: inline-block; }
 
-  .tegels.vier .tegel { grid-template-columns: 1fr; align-content: start; padding: 1.1rem; }
-  .tegels.vier { grid-template-columns: repeat(4, 1fr); }
+  .tegels.drie { grid-template-columns: repeat(3, 1fr); }
 }
 
 /* Vanaf een brede laptop: de les en de week staan naast elkaar */

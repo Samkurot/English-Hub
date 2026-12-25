@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schrijven - Teacher Hub - English Hub</title>
+  <meta name="description" content="Voor docenten Engels: lessen, handouts, PowerPoints en schrijfopdrachten voor formele en informele brieven en e-mails.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/lezen.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="preload" href="schrijven/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/schrijfhulp.js" defer></script>
+  <script src="js/schrijven.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="schrijven-docent">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html" aria-current="page"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/schrijven.js. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <!-- DEEL 1: alles van één niveau. Dit zie je als er geen opdracht in het adres staat. -->
+      <div class="deel" id="alles" hidden>
+        <div class="werkkop">
+          <div>
+            <h1 lang="en">Writing Academy</h1>
+            <p>Formeel, semiformeel, informeel en examenniveau, van uitleg tot beoordeling.</p>
+          </div>
+          <nav class="schakel zes" id="niveaus" aria-label="Kies een niveau"></nav>
+        </div>
+
+        <section class="pakket donker">
+          <div>
+            <h2>Van begrijpen naar zelf schrijven</h2>
+            <p>Elke les gaat van kijken, naar aanvullen, naar verbeteren, naar zelf schrijven. Lees waarom we dat zo doen.</p>
+          </div>
+          <a class="knop" href="schrijven-onderbouwing.html"><span class="i i-uitleg" aria-hidden="true"></span>Didactische achtergrond</a>
+        </section>
+
+        <!-- De lessen van dit niveau -->
+        <div class="tweeluik" id="modules"></div>
+
+        <section class="kaart">
+          <h2>Schrijfopdrachten</h2>
+          <p class="zacht" id="opdrachten-uitleg"></p>
+          <div class="zoekbalk">
+            <label class="zoek"><span class="verborgen">Zoek een opdracht</span><span class="i i-zoek" aria-hidden="true"></span><input type="search" id="zoek" placeholder="Zoek een opdracht, zoals klacht of familie" autocomplete="off" spellcheck="false"></label>
+            <div class="schakel" id="filter" role="group" aria-label="Kies een soort">
+              <button type="button" value="" aria-pressed="true">Alles</button>
+              <!-- De andere knoppen zet js/schrijven.js neer: alleen de soorten die er op dit niveau zijn -->
+            </div>
+          </div>
+          <p class="zacht" id="gevonden" role="status"></p>
+          <div id="opdrachtenlijst"></div>
+        </section>
+
+        <!-- Deze kaart verhuist naar de opdracht als je er een opent -->
+        <section class="kaart" id="rubricvak">
+          <div class="kaartkop">
+            <div>
+              <h2>Beoordelen</h2>
+              <p class="zacht" id="rubric-uitleg"></p>
+            </div>
+            <a class="knop lijn" id="rubric-print" href="hulp/schrijfblad.html" target="_blank"><span class="i i-print" aria-hidden="true"></span>Print of Word<span class="verborgen">, de rubric, opent in een nieuw tabblad</span></a>
+          </div>
+          <div class="rubrictabel" id="rubric"></div>
+          <p class="zacht letop" id="rubric-noot"></p>
+        </section>
+      </div>
+
+      <!-- DEEL 2: één opdracht. Dit zie je bij schrijven-docent.html?opdracht=A2-F-01 -->
+      <div class="deel" id="een-opdracht" hidden>
+        <div class="werkkop">
+          <div>
+            <a class="link terug" id="terug" href="schrijven-docent.html"><span class="i i-pijl" aria-hidden="true"></span>Alle opdrachten</a>
+            <h1 id="titel" lang="en"></h1>
+            <p id="titel-nl"></p>
+            <p class="plek" id="plek"></p>
+          </div>
+        </div>
+
+        <div class="tweeluik">
+          <section class="kaart">
+            <h2>De opdracht</h2>
+            <p class="engels" id="situatie" lang="en"></p>
+            <div id="bron"></div>
+            <h3 id="taak" lang="en"></h3>
+            <ul class="punten" id="punten"></ul>
+            <p class="zacht letop" id="eigen-noot" hidden></p>
+          </section>
+
+          <section class="kaart">
+            <h2>Deel met je klas</h2>
+            <p class="zacht">Kies wat je leerlingen op het scherm zien.</p>
+            <label class="vinkrij"><input type="checkbox" id="met-hulp" checked autocomplete="off"><span><b>Hulp bij het schrijven</b><span>Schrijfplan, woorden en zinnen om mee te beginnen</span></span></label>
+            <label class="vinkrij"><input type="checkbox" id="met-controle" checked autocomplete="off"><span><b>Automatische controle</b><span>Kijkt vaste dingen na, zoals de lengte en bekende fouten</span></span></label>
+            <label class="vinkrij"><input type="checkbox" id="met-model" checked autocomplete="off"><span><b>Modeltekst aan het einde</b><span>Pas te zien als de leerling klaar is met schrijven</span></span></label>
+            <span class="linkvak" id="link"></span>
+            <div class="knoppen">
+              <button type="button" class="knop" id="kopieer"><span class="i i-link" aria-hidden="true"></span>Kopieer link</button>
+              <a class="knop lijn" id="open" href="schrijfopdracht.html">Open de opdracht</a>
+            </div>
+            <p class="zacht letop">Dit is geen beveiliging: een handige leerling kan het adres veranderen. Gebruik voor een toets het leerlingblad op papier.</p>
+          </section>
+        </div>
+
+        <section class="kaart">
+          <h2>Op papier en in Word</h2>
+          <p class="zacht">Elk blad opent in een nieuw tabblad. Daar print je het, bewaar je het als pdf of haal je het op voor Word.</p>
+          <ul class="papier" id="papier"></ul>
+        </section>
+
+        <div class="tweeluik">
+          <section class="kaart">
+            <h2>Over deze opdracht</h2>
+            <dl class="feitenrij een" id="feiten"></dl>
+            <h3>Leerdoelen</h3>
+            <ul class="punten" id="doelen"></ul>
+          </section>
+          <section class="kaart">
+            <h2>Voor jou als docent</h2>
+            <h3>Hier let je op</h3>
+            <ul class="punten" id="verwacht"></ul>
+            <h3>Dit gaat vaak mis</h3>
+            <ul class="punten" id="misvattingen"></ul>
+            <h3>Ook goed</h3>
+            <ul class="punten" id="alternatief"></ul>
+          </section>
+        </div>
+
+        <section class="kaart">
+          <h2>In de klas</h2>
+          <dl class="feitenrij drie">
+            <div><dt>Makkelijker</dt><dd id="makkelijker"></dd></div>
+            <div><dt>Moeilijker</dt><dd id="moeilijker"></dd></div>
+            <div><dt>Nabespreken</dt><dd id="nabespreken"></dd></div>
+          </dl>
+        </section>
+
+        <section class="kaart">
+          <h2>Modeltekst</h2>
+          <p class="zacht">Dit is één goede manier. Een andere tekst kan net zo goed zijn.</p>
+          <div id="modeltekst"></div>
+        </section>
+
+        <div class="deel" id="rubric2"></div>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. English Hub slaat geen gegevens van leerlingen op een server op.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+
+  <p class="briefje" id="briefje" role="status"></p>
+</body>
+</html>

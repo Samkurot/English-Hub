@@ -1,0 +1,278 @@
+/* English Hub: een schrijfles laten zien in de klas (schrijven-presentatie.html).
+   Op een groot scherm is een dia een vast vak van 16 bij 9, net als in PowerPoint.
+   De letters groeien dan mee met de breedte van dat vak (cqw = een honderdste van die breedte).
+   Op een telefoon is een dia een gewone pagina waar je doorheen scrolt. */
+
+.presentatie { background: var(--mist); }
+
+/* ---------- De balk bovenaan ---------- */
+
+.presbalk { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.25rem; padding: 0.6rem 1rem; border-bottom: 1px solid var(--lijn); background: var(--wit); }
+.presbalk .i-pijl { transform: rotate(180deg); }
+.lesnaam { margin: 0; font-size: 1.125rem; font-weight: 700; }
+.presknoppen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+.presknoppen .knop { min-height: 2.75rem; }
+#notitieknop[aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw-licht); }
+.presentatie main { padding: 1rem; }
+.presentatie main > h1:not(.verborgen) { margin-top: 2rem; }
+
+/* ---------- De knoppen onder de dia ---------- */
+
+.bediening { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.9rem; }
+.bediening p { margin: 0; color: var(--zacht); font-weight: 700; text-align: center; }
+.bediening .terug { transform: rotate(180deg); }
+
+/* ---------- Notities en de lijst met dia's ---------- */
+
+.notities { margin-top: 1.25rem; padding: 1.25rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+.notities h2 { font-size: 1.3125rem; }
+.notities p { margin-top: 0.35rem; }
+.notities dl { display: grid; gap: 0.9rem; margin: 1rem 0 0; }
+.notities dt { color: var(--blauw-donker); font-weight: 700; }
+.notities dd { margin: 0.15rem 0 0; line-height: 1.5; }
+.inhoudsopgave { margin-top: 1.25rem; }
+.inhoudsopgave summary { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--blauw); font-weight: 700; cursor: pointer; }
+.inhoudsopgave ol { display: grid; margin-top: 0.5rem; padding: 0; list-style: none; }
+.inhoudsopgave a { display: grid; grid-template-columns: 2rem 1fr; gap: 0 0.5rem; min-height: 2.75rem; padding: 0.6rem 0.75rem; border-radius: 10px; color: var(--inkt); line-height: 1.35; }
+.inhoudsopgave a span:first-child { grid-row: span 2; color: var(--zacht); }
+.inhoudsopgave a span:last-child { color: var(--zacht); }
+.inhoudsopgave [aria-current] { background: var(--blauw-licht); }
+
+/* ==================== DE DIA ==================== */
+
+.dia { overflow: hidden; border: 1px solid var(--lijn); border-radius: 20px; background: var(--wit); box-shadow: var(--schaduw); font-size: 1.125rem; line-height: 1.4; outline-offset: 3px; }
+.dia:focus:not(:focus-visible) { outline: none; }
+.diavlak { display: flex; flex-direction: column; padding: 1.25em 1.1em 1.4em; }
+.dia h2 { margin: 0.45em 0 0; color: var(--navy); font-size: 1.6em; line-height: 1.2; }
+.dia h3 { margin: 0; color: var(--navy); font-size: 1.15em; line-height: 1.25; }
+.dia p, .dia ol, .dia ul { margin: 0; padding: 0; list-style: none; }
+.ondertitel, .dia .klein { color: var(--zacht); font-size: 0.9em; }
+.ondertitel { padding-top: 0.2em !important; }
+.dia .klein { display: block; font-weight: 400; }
+
+.fasebalk { display: flex; flex-wrap: wrap; gap: 0.35em; }
+.fasebalk li { padding: 0.1em 0.7em; border: 1px solid var(--lijn); border-radius: 1em; background: var(--mist); color: var(--zacht); font-size: 0.89em; font-weight: 700; }
+.fasebalk [aria-current] { border-color: var(--navy); background: var(--navy); color: #fff; }
+
+.diainhoud { display: grid; gap: 0.7em; margin-top: 1em; }
+
+/* Bouwstenen */
+.schijf { display: grid; place-items: center; flex: none; width: 2.5em; height: 2.5em; border-radius: 50%; background: var(--blauw-licht); }
+.schijf img { width: 62%; height: 62%; }
+.nr { display: grid; place-items: center; flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; line-height: 1; }
+.nr.blauw, .nr.goed { background: var(--blauw); }
+.nr.wit { background: #fff; color: var(--navy); }
+.nr.licht { background: var(--blauw-licht); color: var(--blauw-donker); }
+.nr.mis { background: #8a4300; }
+.naar { flex: none; width: 1.3em; height: 1.3em; color: var(--blauw); }
+.vel { border: 1px solid var(--lijn); border-radius: 0.7em; background: var(--wit); box-shadow: var(--schaduw); }
+.pil { justify-self: start; align-self: flex-start; padding: 0.15em 0.75em; border-radius: 1em; background: var(--blauw-licht); color: var(--blauw-donker) !important; font-size: 0.95em !important; }
+.balk { display: flex; align-items: center; gap: 0.7em; padding: 0.45em 0.9em !important; border-radius: 0.7em; background: var(--navy); color: #fff; font-weight: 700; }
+.balk .schijf { width: 1.9em; height: 1.9em; background: #fff; }
+.balk a { color: #fff; }
+.opdrachtbalk { padding: 0.5em 0.9em !important; border-radius: 0.7em; background: var(--navy); color: #fff; }
+.twee { display: grid; gap: 0.8em; }
+
+/* Groepen */
+.prenten { display: grid; grid-template-columns: 1fr; gap: 0.6em; }
+.prenten li { display: flex; align-items: center; gap: 0.8em; padding: 0.6em 0.9em; border: 1px solid var(--lijn); border-radius: 0.7em; box-shadow: var(--schaduw); color: var(--navy); }
+.keuzes2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7em; }
+.keuzes2.drie { grid-template-columns: repeat(3, 1fr); }
+.keuzes2 b { display: grid; place-items: center; padding: 0.35em 0.5em; border: 1px solid var(--navy); border-radius: 2em; background: var(--navy); color: #fff; }
+.keuzes2 b + b { border-color: var(--blauw-midden); background: var(--blauw-licht); color: var(--blauw-donker); }
+.groep { display: flex; flex-direction: column; gap: 0.6em; padding: 0.9em; border-radius: 0.8em; background: var(--blauw-licht); }
+.groep.donkervak { background: var(--navy); }
+.groep.donkervak h3 { color: #fff; }
+.groep ul { flex: 1; display: grid; gap: 0.5em; }
+.groep li { display: flex; align-items: center; gap: 0.7em; padding: 0.3em 0.7em; border-radius: 0.6em; background: #fff; }
+.groep .schijf { width: 2em; height: 2em; background: none; }
+.groep .schijf img { width: 88%; height: 88%; }
+
+/* Rijen met een nummer */
+.rijen { display: grid; gap: 0.5em; }
+.rijen li { display: flex; align-items: center; gap: 0.9em; padding: 0.5em 0.9em; border: 1px solid var(--lijn); border-radius: 0.7em; }
+.rijen.gestreept li:nth-child(odd) { background: var(--mist); }
+.rijen b { color: var(--navy); }
+.rijen.groot li { box-shadow: var(--schaduw); font-size: 1.1em; }
+
+/* Berichten en brieven */
+.twee > .vel { display: flex; flex-direction: column; gap: 0.5em; padding: 0.9em 1.1em; }
+.twee > .vel:last-child .pil { background: var(--navy); color: #fff !important; }
+.leesdia { display: grid; gap: 0.8em; }
+.papier { display: flex; flex-direction: column; gap: 0.5em; padding: 0.9em 1.2em; }
+.adressen { display: flex; flex-direction: row-reverse; justify-content: space-between; gap: 1em; color: var(--zacht); font-size: 0.89em; line-height: 1.3; white-space: pre-line; }
+.adressen .afzender { text-align: right; }
+.vraagvak { display: flex; flex-direction: column; gap: 0.8em; padding: 1em !important; border-radius: 0.8em; background: var(--navy); color: #fff; }
+.vraagvak .schijf { background: #fff; }
+
+.delen { display: grid; gap: 0.6em; }
+.delen li { display: grid; border: 1px solid var(--lijn); border-radius: 0.7em; background: var(--mist); }
+.delen .vel { display: flex; align-items: center; gap: 0.8em; padding: 0.6em 0.9em; white-space: pre-line; }
+.delen .uitleg { padding: 0.6em 0.9em; }
+.uitleg b { display: block; color: var(--blauw-donker); }
+
+/* Tabel. Op een telefoon wordt elke rij een kaartje. */
+.dia table, .dia tbody { display: block; width: 100%; }
+.dia thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.dia tr { display: block; margin-bottom: 0.7em; border: 1px solid var(--lijn); border-radius: 0.7em; background: var(--mist); overflow: hidden; }
+.dia td { display: block; padding: 0.5em 0.9em; }
+.dia td::before { content: attr(data-kop); display: block; color: var(--zacht); font-size: 0.89em; font-weight: 400; }
+.dia td:last-child { background: var(--blauw-licht); color: var(--navy); font-weight: 700; }
+
+/* Kiezen */
+.quiz { display: grid; gap: 1em; }
+.quiz .vraag { display: flex; align-items: center; gap: 0.7em; padding: 0.6em 0.9em; border-radius: 0.7em; background: var(--navy); color: #fff; line-height: 1.3; }
+.quiz ol { display: grid; gap: 0.4em; margin-top: 0.4em; }
+.quiz ol li { display: flex; align-items: center; gap: 0.6em; padding: 0.4em 0.7em; border: 1px solid var(--lijn); border-radius: 0.7em; background: #fff; color: var(--navy); line-height: 1.3; }
+.quiz .niet { color: var(--zacht); }
+.quiz .juist { border-color: var(--blauw); background: var(--blauw-licht); box-shadow: inset 0 0 0 1.5px var(--blauw); font-weight: 700; }
+
+.zinnen { display: grid; gap: 0.6em; }
+.zinnen li { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0.4em 0.7em; border-radius: 0.7em; background: var(--mist); padding-bottom: 0.5em; }
+.zinnen .vel { grid-column: 1 / -1; padding: 0.5em 0.9em; color: var(--navy); font-size: 1.15em; }
+.zinnen .naar { margin-left: 0.9em; }
+
+.kaarten { display: grid; gap: 0.8em; }
+.kaarten li { display: flex; flex-direction: column; gap: 0.5em; padding: 0.9em 1em; }
+.kaartboven { display: flex; align-items: flex-start; justify-content: space-between; }
+.kaartboven .schijf { width: 3.2em; height: 3.2em; }
+
+/* Links de vraag, rechts het antwoord */
+.paren { display: grid; gap: 0.7em; }
+.paren li { display: grid; gap: 0.35em; align-items: center; }
+.paren > li > .naar { transform: rotate(90deg); justify-self: center; }
+.vak { display: flex; align-items: center; gap: 0.7em; min-height: 3em; padding: 0.5em 0.9em; border: 1px solid var(--lijn); border-radius: 0.7em; background: var(--mist); }
+.vak.leeg { border: 2px dashed var(--rand); background: #fff; }
+.vak.leeg .schijf { width: 2em; height: 2em; background: none; }
+.vak.goedvak { border-color: var(--blauw-midden); background: var(--blauw-licht); color: var(--navy); }
+.vak.foutvak { border-color: #f3c795; background: #fdf1e3; }
+.vak u { color: #8a4300; font-weight: 700; text-underline-offset: 0.15em; }
+
+/* Een schrijfopdracht */
+.taak { display: grid; gap: 0.8em; }
+.situatie { padding: 1em; border: 1px solid var(--lijn); border-radius: 0.8em; background: var(--mist); }
+.situatie h3 { display: flex; align-items: center; gap: 0.7em; margin-bottom: 0.6em; color: var(--blauw-donker); }
+.situatie .schijf { background: #fff; }
+.punten { display: grid; gap: 0.45em; padding: 0.8em 1em !important; }
+.punten li { display: flex; align-items: center; gap: 0.7em; }
+.begin { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5em; }
+.begin li { display: grid; align-items: center; padding: 0.4em 0.8em; border: 1px solid var(--blauw-midden); border-radius: 0.6em; background: var(--blauw-licht); color: var(--blauw-donker); line-height: 1.3; }
+.begin li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+.afvinken { display: grid; gap: 0.6em; }
+.afvinken li { display: flex; align-items: center; gap: 0.9em; padding: 0.6em 0.9em; border: 1px solid var(--lijn); border-radius: 0.7em; box-shadow: var(--schaduw); }
+.afvinken b { color: var(--navy); }
+.hokje { flex: none; width: 1.5em; height: 1.5em; border: 0.14em solid var(--blauw); border-radius: 0.25em; }
+
+.exit { display: grid; gap: 0.8em; }
+.exit li { display: flex; flex-direction: column; gap: 0.8em; padding: 1.1em; border-radius: 0.9em; background: var(--mist); color: var(--navy); font-size: 1.1em; }
+.exit li:nth-child(1) { background: var(--navy); color: #fff; }
+.exit li:nth-child(1) .nr { background: #fff; color: var(--navy); }
+.exit li:nth-child(2) { background: var(--blauw-licht); }
+
+/* De eerste dia */
+.titeldia { border-color: var(--navy); background: var(--navy); color: var(--op-navy); }
+.titeldia h2 { color: #fff; font-size: 2.1em; }
+.titelvak { display: grid; gap: 1.1em; }
+.dia .niveau { display: inline-block; padding: 0.1em 0.75em; border-radius: 1em; background: #fff; color: var(--navy); font-size: 1em; font-weight: 700; }
+.titelvak .academie { display: inline-block; margin-left: 0.7em; }
+.titelvak .sub { margin-top: 0.5em; font-size: 1.15em; }
+.titelvak img { width: 100%; height: auto; border-radius: 0.7em; object-fit: cover; }
+.fasestrook { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6em; margin-top: 1.2em !important; }
+.fasestrook li { display: grid; justify-items: center; align-content: center; gap: 0.35em; padding: 0.6em 0.3em; border-radius: 0.7em; background: var(--navy-2); color: #fff; text-align: center; line-height: 1.2; }
+.fasestrook .schijf { width: 2.2em; height: 2.2em; background: #fff; }
+
+/* Op een klein scherm vult de dia al het hele scherm */
+@media (max-width: 61.99rem) { #groot { display: none; } }
+
+@media (min-width: 42rem) {
+  .prenten, .twee, .afvinken, .keuzes2 { grid-template-columns: 1fr 1fr; }
+  .twee.drie { grid-template-columns: repeat(3, 1fr); }
+  .inhoudsopgave ol { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 62rem) {
+  .presbalk { flex-wrap: nowrap; padding-inline: 1.5rem; }
+  .lesnaam { flex: 1; text-align: center; }
+  .presentatie main { padding: 1rem 1.5rem 2rem; }
+  .inhoudsopgave ol { grid-template-columns: repeat(3, 1fr); }
+  .notities dl { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem 2rem; }
+
+  /* Het podium past onder de balk, zodat je de knoppen eronder ook ziet */
+  .podium { width: clamp(57rem, calc((100vh - 10.5rem) * 16 / 9), 100%); margin-inline: auto; }
+  .dia { --podium: vast; container-type: inline-size; aspect-ratio: 16 / 9; }
+  .diavlak { height: 100%; padding: 2.1cqw 4.2cqw 2.6cqw; font-size: 2cqw; line-height: 1.32; }
+  .fasebalk li { font-size: 0.86em; }
+  .ondertitel, .dia .klein, .dia td::before { font-size: 0.88em; }
+  .dia h2 { font-size: 1.6em; }
+
+  /* js/presentatie.js kiest --pas: de grootste letters waarbij alles nog past */
+  .diainhoud { flex: 1; min-height: 0; margin-top: 0.8em; font-size: calc(var(--pas, 1) * 1em); grid-template-rows: minmax(0, 1fr); }
+  .diainhoud:has(> .balk), .diainhoud:has(> .keuzes2) { grid-template-rows: minmax(min-content, 1fr) auto; }
+  .diainhoud:has(> .opdrachtbalk) { grid-template-rows: auto minmax(min-content, 1fr); }
+  .dia .klein { font-size: calc(0.88em / var(--pas, 1)); }
+  .prenten { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; }
+  .rijen, .delen, .zinnen, .paren, .afvinken, .groep ul { grid-auto-rows: 1fr; }
+  .rijen, .zinnen, .paren, .groep ul { align-content: stretch; }
+  .leesdia { grid-template-columns: 3.6fr 1fr; }
+  .leesdia .papier { gap: 0.38em; }
+  .adressen { font-size: 0.89em; line-height: 1.2; }
+  .delen li { grid-template-columns: 1.05fr 1fr; }
+  .delen .uitleg { align-self: center; }
+
+  .dia table { display: grid; grid-template-rows: auto 1fr; gap: 0.5em; }
+  .dia thead { position: static; display: block; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .dia tbody { display: grid; grid-auto-rows: 1fr; gap: 0.5em; }
+  .dia tr { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5em; margin: 0; border: 0; border-radius: 0; background: none; overflow: visible; }
+  .kol3 tr { grid-template-columns: 0.85fr 1fr 1fr; }
+  .dia th { padding: 0.25em 0.9em; border-radius: 1em; background: var(--navy); color: #fff; font-size: 0.95em; text-align: center; align-content: center; }
+  .dia td { display: flex; align-items: center; padding: 0.3em 0.9em; border: 1px solid var(--lijn); border-radius: 0.6em; }
+  .dia td:first-child { background: var(--mist); }
+  .dia td:last-child { border-color: var(--blauw-midden); }
+  .dia td::before { content: none; }
+
+  .quiz { grid-template-columns: repeat(3, 1fr); }
+  .quiz > li { display: grid; grid-template-rows: 1fr 3fr; gap: 0.5em; }
+  .quiz ol { grid-auto-rows: 1fr; margin: 0; }
+  .zinnen li { grid-template-columns: 1.7fr auto 1fr; padding: 0; }
+  .zinnen .vel { grid-column: auto; align-self: stretch; display: flex; align-items: center; }
+  .zinnen .naar { margin: 0; }
+  .kaarten { grid-auto-flow: column; grid-auto-columns: 1fr; align-items: center; }
+  .kaarten li { min-height: 88%; }
+  .paren li { grid-template-columns: 1fr auto 1fr; gap: 0.7em; }
+  .paren > li > .naar { transform: none; }
+  .vak { height: 100%; min-height: 0; }
+  .taak { grid-template-columns: 1fr 1.2fr; grid-template-rows: minmax(min-content, 1fr) auto; }
+  .situatie { grid-row: span 2; }
+  .punten { align-content: space-evenly; }
+  .begin.drie { grid-template-columns: repeat(3, 1fr); text-align: center; }
+  .begin.drie li:last-child { grid-column: auto; }
+  .begin li { min-height: 2.6em; }
+  .afvinken li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .exit { grid-template-columns: repeat(3, 1fr); align-items: center; }
+  .exit li { min-height: 88%; }
+
+  .titeldia .diavlak { justify-content: space-between; padding: 4.5cqw 5cqw 4cqw; }
+  .titelvak { grid-template-columns: 1fr 1fr; align-items: start; }
+  .titelvak img { height: 27cqw; }
+  .titelvak h2 { margin-top: 0.8em; font-size: 2.5em; }
+  .titelvak .sub { font-size: 1.35em; }
+  .fasestrook { grid-template-columns: repeat(6, 1fr); }
+  .fasestrook li { padding: 0.9em 0.2em; font-size: 0.9em; }
+
+  /* Volledig scherm: de dia zo groot mogelijk, met de knoppen klein eronder */
+  .podium:fullscreen { display: flex; flex-direction: column; justify-content: center; width: 100%; padding: 0; background: var(--navy); }
+  .podium:fullscreen .dia { width: min(100vw, calc((100vh - 3.75rem) * 16 / 9)); margin-inline: auto; border: 0; border-radius: 0; }
+  .podium:fullscreen .bediening { width: min(100vw, calc((100vh - 3.75rem) * 16 / 9)); margin: 0.5rem auto 0; padding-inline: 1rem; }
+  .podium:fullscreen .bediening p { color: var(--op-navy); }
+}
+
+@media (forced-colors: active) {
+  .nr, .schijf, .fasebalk li, .groep, .balk, .opdrachtbalk, .vraagvak, .situatie, .exit li, .quiz .vraag { border: 1px solid; }
+  .fasebalk [aria-current], .inhoudsopgave [aria-current] { outline: 3px solid Highlight; outline-offset: -3px; }
+}
+
+@media print {
+  .presbalk, .bediening, .inhoudsopgave { display: none; }
+  .dia, .notities { box-shadow: none; break-inside: avoid; }
+}
