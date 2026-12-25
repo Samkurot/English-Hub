@@ -247,6 +247,9 @@
   const voorbeeldbalk = () => voorbeeld && maak('p', { class: 'voorbeeldbalk' }, icoon('zoek'), maak('span', {}, t('Pupil view. Nothing you do here is saved.', 'Zo ziet een leerling het. Er wordt niets opgeslagen.')));
   const termijnregel = () => { const regel = data.les && School.termijn({ streef: data.les.streef, sluit: data.les.sluit }, data.les.streef && Date.now() > data.les.streef); return regel && maak('p', { class: 'zacht' }, t(...regel)); };
 
+  // Heeft de docent een les uit de bibliotheek klaargezet? Dan horen daar soms bestanden bij, zoals een werkblad.
+  const bestanden = () => data.materiaal.bestanden?.length > 0 && maak('section', { class: 'kaart' }, W.kop('Files with this lesson', 'Bestanden bij deze les'), School.bestandenlijst(data.materiaal.bestanden));
+
   // Zet Nederlands aan of uit, en log uit. Dit staat onder het werk.
   const onderkant = () => maak('div', { class: 'spelervoet' }, School.taalknop(ik), !voorbeeld && knop('Sign out', 'link', School.logUit));
 
@@ -328,7 +331,7 @@
     inhoud.replaceChildren(scherm(voorbeeldbalk(),
       maak('div', { class: 'schermkop' }, waar(), maak('h1', {}, data.materiaal.titel), termijnregel(),
         m().hulp && maak('p', {}, maak('a', { class: 'link', href: m().hulp, target: '_blank' }, icoon('uitleg'), maak('span', {}, t('Read the explanation in a new tab', 'Lees de uitleg in een nieuw tabblad'))))),
-      strip, uitlegvak, vlak, onderkant()));
+      strip, uitlegvak, vlak, bestanden(), onderkant()));
     teken();
   }
 
@@ -392,7 +395,7 @@
       document.body.classList.toggle('breeduit', werk.stap === 'write' || werk.stap === 'check');
       vlak.replaceChildren(...{ read: maakLezen, plan: maakPlannen, write: maakSchrijven, check: maakControleren }[werk.stap](naar).filter(Boolean));
     }
-    inhoud.replaceChildren(scherm(voorbeeldbalk(), uitlegvak, vlak, onderkant()));
+    inhoud.replaceChildren(scherm(voorbeeldbalk(), uitlegvak, vlak, bestanden(), onderkant()));
     teken();
   }
 

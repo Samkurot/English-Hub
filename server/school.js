@@ -14,6 +14,7 @@ const { rij, rijen, doe, samen, noteer } = require('./database');
 const { Fout, nietGevonden, ongeldig, nieuwId, nu, tekst } = require('./hulp');
 const Inloggen = require('./inloggen');
 const Kopie = require('./kopie');
+const Rechten = require('./admin/rechten');
 
 const tel = (sql, ...waarden) => rij(sql, ...waarden).n;
 
@@ -116,7 +117,7 @@ function ruimOp(ik) {
   return samen(() => {
     const aantal = doe(`DELETE FROM pogingen WHERE ${OUD}`, ik.schoolId, tot);
     doe('DELETE FROM activatiecodes WHERE verloopt < ? AND gebruiker_id IN (SELECT gebruiker_id FROM profielen WHERE school_id = ?)', tot, ik.schoolId);
-    doe('DELETE FROM logboek WHERE op < ?', tot);
+    doe('DELETE FROM logboek WHERE op < ? AND wie IN (SELECT gebruiker_id FROM profielen WHERE school_id = ?)', tot, ik.schoolId);   // alleen van de eigen school
     noteer(ik.id, 'opgeruimd', String(aantal));
     return { aantal };
   });
@@ -147,12 +148,14 @@ function nieuweCode(ik, id) {
   const wie = account(ik, id);
   if (wie.microsoft || !wie.gebruikersnaam) throw new Fout(409, 'schoollogin', 'This person signs in with a school account. The school can reset that password.', 'Deze persoon logt in met een schoolaccount. De school kan dat wachtwoord herstellen.');
   if (!wie.actief) throw ongeldig('This account is closed.', 'Dit account is gesloten.');
+  if (!ik.platform) Rechten.eisGewoonAccount(wie.id);
   return { ...wie, ...Inloggen.nieuweToegang(wie.id, ik.id) };
 }
 
 function hernoem(ik, id, nieuweNaam) {
   const wie = account(ik, id);
   const naam = tekst(nieuweNaam, { naam: 'name', max: 60 });
+  if (!ik.platform) Rechten.eisGewoonAccount(wie.id);
   doe('UPDATE user SET name = ? WHERE id = ?', naam, wie.id);
   noteer(ik.id, 'naam gewijzigd', wie.id);
   return { ...wie, naam };
@@ -184,6 +187,8 @@ function stopDocent(ik, id, naarId) {
   nietJezelf(ik, id);
   const wie = account(ik, id);
   if (wie.rol !== 'docent') throw nietGevonden();
+  if (!ik.platform) Rechten.eisGewoonAccount(wie.id);
+  Rechten.eisNietLaatste(wie.id);
   const klassen = rijen('SELECT klas_id FROM klas_docenten WHERE docent_id = ?', wie.id);
   const opvolger = klassen.length ? account(ik, naarId ?? ik.id) : null;
   if (opvolger && (opvolger.rol !== 'docent' || !opvolger.actief || opvolger.id === wie.id)) throw ongeldig('Choose a teacher who takes over the classes.', 'Kies een docent die de klassen overneemt.');
@@ -214,6 +219,7 @@ function inzage(ik, id) {
 // Wat gaat er weg als je dit account verwijdert?
 function watGaatWeg(ik, id) {
   const wie = account(ik, id);
+  Rechten.eisGewoonAccount(wie.id);
   if (rij('SELECT 1 FROM lessen WHERE docent_id = ?', wie.id)) throw new Fout(409, 'heeft-lessen', 'This teacher still has lessons that classes use. Close the account instead.', 'Deze docent heeft nog lessen die klassen gebruiken. Sluit het account in plaats van het te verwijderen.');
   return { ...wie, werk: tel('SELECT COUNT(*) AS n FROM pogingen WHERE leerling_id = ?', wie.id) };
 }
@@ -224,4 +230,4 @@ function verwijder(ik, id) {
   return wie;
 }
 
-module.exports = { isLeeg, maakSchool, koppelMicrosoft, begin, bekijk, wijzig, telOud, ruimOp, voegDocentToe, zoek, nieuweCode, hernoem, maakDocent, zetBeheerder, stopDocent, inzage, watGaatWeg, verwijder, account };
+module.exports = { keurNaam, isLeeg, maakSchool, koppelMicrosoft, begin, bekijk, wijzig, telOud, ruimOp, voegDocentToe, zoek, nieuweCode, hernoem, maakDocent, zetBeheerder, stopDocent, inzage, watGaatWeg, verwijder, account };

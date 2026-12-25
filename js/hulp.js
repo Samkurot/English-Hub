@@ -38,6 +38,7 @@ function maakRij(les, voorbeeld, ...rest) {
 
 async function haal(adres) {
   const antwoord = await fetch(adres);
+  if (antwoord.status === 403) throw Object.assign(new Error(`Niet vrij: ${adres}`), { dicht: (await antwoord.json().catch(() => ({}))).nl ?? 'Dit onderdeel is nu niet vrij te gebruiken.' });   // de schoolserver zegt nee
   if (!antwoord.ok) throw new Error(`Laden mislukt: ${adres} (${antwoord.status})`);
   return antwoord.json();
 }
@@ -79,6 +80,7 @@ async function begin(start, overzicht = 'lessen/overzicht.json') {
   try {
     await start(await haal(overzicht));
   } catch (fout) {
+    if (fout.dicht) return toonMelding('Dit is nu niet open', fout.dicht, 'gratis.html', 'Bekijk wat gratis is');
     console.error(fout);
     toonMelding('De pagina kan niet worden geladen', 'Controleer je internet en probeer het nog een keer.');
   }

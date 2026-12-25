@@ -9,6 +9,7 @@
 // Zo komt iemand binnen:
 //   1. met Microsoft, als de school dat heeft ingesteld. Bij de eerste keer ontstaat het profiel vanzelf.
 //   2. met een gebruikersnaam en een eigen wachtwoord. De docent geeft de eerste keer een activatiecode.
+//   3. met een gratis persoonlijk account (persoonlijk.js). Dat hoort bij geen enkele school.
 
 const crypto = require('node:crypto');
 const instellingen = require('./instellingen');
@@ -17,7 +18,7 @@ const { db, rij, doe, samen, noteer } = require('./database');
 const { Fout, ongeldig, nieuwId, nu, stempel, maakCode, leesCode } = require('./hulp');
 
 const { betterAuth } = haalPakket('better-auth');
-const { username } = haalPakket('better-auth/plugins');
+const { username, twoFactor } = haalPakket('better-auth/plugins');
 const { getMigrations } = haalPakket('better-auth/db/migration');
 
 const DAG = 24 * 60 * 60 * 1000;
@@ -51,7 +52,8 @@ const auth = betterAuth({
   session: { expiresIn: 7 * 24 * 60 * 60, updateAge: 24 * 60 * 60 },
   advanced: { cookiePrefix: 'englishhub', useSecureCookies: adres.startsWith('https://') },
   account: { updateAccountOnSignIn: false, accountLinking: { enabled: true, trustedProviders: ['microsoft'], allowDifferentEmails: true } },
-  plugins: [username({ minUsernameLength: 3, maxUsernameLength: 40 })],
+  // twoFactor is de tweede stap voor het beheer: een code uit een app op je telefoon
+  plugins: [username({ minUsernameLength: 3, maxUsernameLength: 40 }), twoFactor({ issuer: 'English Hub' })],
   ...(microsoft && { socialProviders: { microsoft: {
     ...microsoft, prompt: 'select_account', disableDefaultScope: true, scope: ['openid', 'profile'],
     disableProfilePhoto: true, mapProfileToUser: leesMicrosoft,
@@ -62,7 +64,12 @@ const auth = betterAuth({
       create: { before: async () => ({ data: { id: nieuwId(), ...ZONDER_SLEUTELS } }) },
       update: { before: async () => ({ data: ZONDER_SLEUTELS }) },
     },
-    session: { create: eigenNummer },
+    // Inloggen met Microsoft gaat niet via logIn(). Daarom onthouden we hier dat het bij deze school is gelukt.
+    session: { create: { ...eigenNummer, after: async (sessie, waar) => {
+      if (!waar?.path?.startsWith('/callback')) return;
+      telInlog(sessie.userId);
+      doe('UPDATE scholen SET login_gelukt_op = ? WHERE ms_tenant = ?', nu(), microsoft.tenantId);
+    } } },
     verification: { create: eigenNummer },
     // Logt iemand voor het eerst in met Microsoft? Dan maken we hier het profiel. Dat is altijd een leerling.
     // Docent word je alleen met server/beheer.js.
@@ -92,13 +99,39 @@ async function wieIsDit(koppen) {
   const { headers, response } = await auth.api.getSession({ headers: koppen, returnHeaders: true });
   const cookies = headers?.getSetCookie() ?? [];
   if (!response) return { ik: null, cookies };
+  const { id, sessie } = { id: response.user.id, sessie: response.session.id };
   const profiel = rij(`SELECT p.*, s.naam AS school, s.tijdzone, u.name AS naam, u.username AS gebruikersnaam
-    FROM profielen p JOIN scholen s ON s.id = p.school_id JOIN user u ON u.id = p.gebruiker_id WHERE p.gebruiker_id = ? AND p.actief = 1`, response.user.id);
-  if (!profiel) return { ik: null, cookies };
-  return { cookies, ik: {
-    id: profiel.gebruiker_id, naam: profiel.naam, gebruikersnaam: profiel.gebruikersnaam, rol: profiel.rol,
-    schoolId: profiel.school_id, school: profiel.school, tijdzone: profiel.tijdzone, nl: Boolean(profiel.nl_uitleg), beheerder: profiel.beheerder === 1,
-  } };
+    FROM profielen p JOIN scholen s ON s.id = p.school_id JOIN user u ON u.id = p.gebruiker_id WHERE p.gebruiker_id = ? AND ${OPEN}`, id);
+  // Een medewerker van het platform hoeft niet bij een school te horen. Die heeft dan geen rol, en kan alleen in het beheer.
+  const medewerker = !profiel && rij('SELECT u.name AS naam, u.username AS gebruikersnaam FROM medewerkers m JOIN user u ON u.id = m.gebruiker_id WHERE m.gebruiker_id = ? AND m.actief = 1', id);
+  const eigen = !profiel && !medewerker && rij('SELECT p.soort, u.username AS gebruikersnaam FROM persoonlijk p JOIN user u ON u.id = p.gebruiker_id WHERE p.gebruiker_id = ? AND p.geblokkeerd_op IS NULL', id);
+  if (eigen) return { cookies, ik: { id, sessieId: sessie, naam: eigen.gebruikersnaam, gebruikersnaam: eigen.gebruikersnaam, rol: 'persoonlijk', soort: eigen.soort, schoolId: null, vestigingId: null, school: '', tijdzone: instellingen.tijdzone, nl: true, beheerder: false, beheer: null } };
+  if (!profiel && !medewerker) return { ik: null, cookies };
+  const ik = profiel ? {
+    id, sessieId: sessie, naam: profiel.naam, gebruikersnaam: profiel.gebruikersnaam, rol: profiel.rol, schoolId: profiel.school_id, vestigingId: profiel.vestiging_id,
+    school: profiel.school, tijdzone: profiel.tijdzone, nl: Boolean(profiel.nl_uitleg), beheerder: profiel.beheerder === 1,
+  } : { id, sessieId: sessie, ...medewerker, rol: null, schoolId: null, vestigingId: null, school: '', tijdzone: instellingen.tijdzone, nl: true, beheerder: false };
+  ik.beheer = require('./admin/rechten').laad(ik);   // bij elke aanvraag opnieuw, dus een ingetrokken recht werkt meteen
+  return { cookies, ik };
+}
+
+// Is dit account open? Niet gesloten, niet geblokkeerd, en de school ook niet.
+const OPEN = 'p.actief = 1 AND p.geblokkeerd_op IS NULL AND s.geblokkeerd_op IS NULL AND s.gearchiveerd_op IS NULL';
+function hoeStaatHet(id) {
+  const p = rij(`SELECT p.rol, (${OPEN}) AS open, p.actief FROM profielen p JOIN scholen s ON s.id = p.school_id WHERE p.gebruiker_id = ?`, id);
+  if (p?.open) return { rol: p.rol };
+  if (rij('SELECT 1 FROM medewerkers WHERE gebruiker_id = ? AND actief = 1', id)) return { rol: 'medewerker' };
+  const eigen = !p && rij('SELECT geblokkeerd_op AS dicht FROM persoonlijk WHERE gebruiker_id = ?', id);
+  if (eigen && !eigen.dicht) return { rol: 'persoonlijk' };
+  if (eigen) throw new Fout(403, 'geblokkeerd', 'This account is paused at the moment.', 'Dit account staat nu stil.');
+  if (p?.actief) throw new Fout(403, 'geblokkeerd', 'Your access is paused at the moment. Ask your teacher or school administrator.', 'Je toegang staat nu even stil. Vraag je docent of schoolbeheerder.');
+  return null;
+}
+// Onthoudt de dag. Zo kunnen we tellen hoeveel mensen er inlogden, zonder precies bij te houden wanneer.
+function telInlog(id) {
+  if (doe('UPDATE persoonlijk SET gezien_op = ? WHERE gebruiker_id = ?', nu(), id)) return;   // een persoonlijk account telt niet mee bij een school
+  doe('UPDATE profielen SET gezien_op = ? WHERE gebruiker_id = ?', nu(), id);
+  doe('INSERT OR IGNORE INTO inlogdagen (gebruiker_id, dag) VALUES (?, ?)', id, Temporal.Now.plainDateISO(instellingen.tijdzone).toString());
 }
 
 // Stuurt een aanvraag door naar de bibliotheek
@@ -111,9 +144,24 @@ const vraagAuth = (pad, koppen, inhoud) => {
 async function logIn(koppen, gebruikersnaam, wachtwoord, onthoud) {
   const antwoord = await vraagAuth('/sign-in/username', koppen, { username: gebruikersnaam, password: wachtwoord, rememberMe: onthoud === true });
   if (!antwoord.ok) return null;
-  const { user } = await antwoord.json();
-  const profiel = rij('SELECT rol, actief FROM profielen WHERE gebruiker_id = ?', user.id);
-  return profiel?.actief ? { rol: profiel.rol, cookies: antwoord.headers.getSetCookie() } : null;
+  const uit = await antwoord.json();
+  if (uit.twoFactorRedirect) return { tweede: true, cookies: antwoord.headers.getSetCookie() };   // eerst nog de code uit de app
+  const stand = hoeStaatHet(uit.user.id);
+  if (stand) telInlog(uit.user.id);
+  return stand && { ...stand, cookies: antwoord.headers.getSetCookie() };
+}
+
+// De tweede stap van het inloggen: de code uit de app, of een herstelcode
+async function logInMetCode(koppen, { code, herstelcode }) {
+  const antwoord = await vraagAuth(herstelcode ? '/two-factor/verify-backup-code' : '/two-factor/verify-totp', koppen, { code: herstelcode ? String(herstelcode).trim() : String(code ?? '').replace(/\D/g, '').slice(0, 6) });
+  if (!antwoord.ok) return null;
+  const { token, user } = await antwoord.json();
+  const stand = hoeStaatHet(user.id);
+  const sessie = rij('SELECT id FROM session WHERE token = ?', token);
+  if (!stand || !sessie) return null;
+  telInlog(user.id);
+  require('./admin/tweestap').onthoud({ id: user.id }, sessie.id);   // het beheer hoeft de code nu niet nog eens te vragen
+  return { ...stand, cookies: antwoord.headers.getSetCookie() };
 }
 
 async function logUit(koppen) {
@@ -146,7 +194,7 @@ function bedenkNaam(naam) {
 async function maakAccount({ naam, gebruikersnaam, schoolId, rol }) {
   const { internalAdapter } = await auth.$context;
   const gebruiker = await internalAdapter.createUser({ name: naam, email: `${nieuwId()}@englishhub.invalid`, emailVerified: false, username: gebruikersnaam ?? bedenkNaam(naam) });
-  maakProfiel(gebruiker.id, schoolId, rol);
+  if (schoolId) maakProfiel(gebruiker.id, schoolId, rol);   // een medewerker van het platform hoort niet bij een school
   return { id: gebruiker.id, naam: gebruiker.name, gebruikersnaam: gebruiker.username };
 }
 
@@ -158,6 +206,13 @@ async function zetWachtwoord(gebruikerId, wachtwoord) {
 }
 
 
+// Weet deze persoon het eigen wachtwoord nog? Dat vragen we voor iets dat je niet kunt terugdraaien.
+async function kloptWachtwoord(gebruikerId, wachtwoord) {
+  const { password } = await auth.$context, opgeslagen = rij("SELECT password FROM account WHERE userId = ? AND providerId = 'credential'", gebruikerId)?.password;
+  return Boolean(opgeslagen) && await password.verify({ hash: opgeslagen, password: String(wachtwoord ?? '').slice(0, 128) });
+}
+
+
 // ==================== ACTIVATIECODES ====================
 
 const CODE_DAGEN = 7;
@@ -165,9 +220,9 @@ const codeAfdruk = (gebruikerId, code) => stempel('activatie', `${gebruikerId}:$
 
 // Maakt een nieuwe code. Alle oude codes van deze persoon werken dan niet meer.
 // De code zelf zie je één keer. De database bewaart alleen een afdruk.
-function maakActivatiecode(gebruikerId, doorWie) {
+function maakActivatiecode(gebruikerId, doorWie, dagen = CODE_DAGEN) {
   const code = maakCode(crypto.randomBytes(10), 10);
-  const verloopt = nu() + CODE_DAGEN * DAG;
+  const verloopt = nu() + dagen * DAG;
   samen(() => {
     doe('UPDATE activatiecodes SET ingetrokken_op = ? WHERE gebruiker_id = ? AND gebruikt_op IS NULL AND ingetrokken_op IS NULL', nu(), gebruikerId);
     doe('INSERT INTO activatiecodes (id, gebruiker_id, afdruk, verloopt, gemaakt_door, gemaakt) VALUES (?, ?, ?, ?, ?, ?)', nieuwId(), gebruikerId, codeAfdruk(gebruikerId, code), verloopt, doorWie, nu());
@@ -186,7 +241,7 @@ const nieuweToegang = (gebruikerId, doorWie) => samen(() => {
 
 const MAKKELIJK = ['12345678', '123456789', '1234567890', 'password', 'wachtwoord', 'qwertyui', 'welkom01', 'welkom123', 'englishhub', 'password1'];
 // Een docent kan bij het werk van de hele klas. Daarom moet dat wachtwoord langer zijn.
-const LENGTE = { leerling: 8, docent: 12 };
+const LENGTE = { leerling: 8, persoonlijk: 10, docent: 12 };
 function keurWachtwoord(wachtwoord, gebruikersnaam, rol = 'leerling') {
   const minstens = LENGTE[rol];
   if (typeof wachtwoord !== 'string' || wachtwoord.length < minstens) throw ongeldig(`Use at least ${minstens} characters.`, `Gebruik minstens ${minstens} tekens.`);
@@ -199,7 +254,8 @@ const codeFout = () => new Fout(400, 'code', 'This username and code do not matc
 
 // De leerling kiest zelf een wachtwoord. Het account blijft hetzelfde, dus het werk blijft bewaard.
 async function activeer(gebruikersnaam, code, wachtwoord) {
-  const gebruiker = rij('SELECT u.id, u.username, p.rol FROM user u JOIN profielen p ON p.gebruiker_id = u.id AND p.actief = 1 WHERE u.username = ?', String(gebruikersnaam).toLowerCase());
+  const gebruiker = rij(`SELECT u.id, u.username, COALESCE(p.rol, CASE WHEN e.gebruiker_id IS NOT NULL THEN 'persoonlijk' END, 'docent') AS rol FROM user u LEFT JOIN profielen p ON p.gebruiker_id = u.id LEFT JOIN medewerkers m ON m.gebruiker_id = u.id LEFT JOIN persoonlijk e ON e.gebruiker_id = u.id
+    WHERE u.username = ? AND (p.actief = 1 OR m.actief = 1 OR (e.gebruiker_id IS NOT NULL AND e.geblokkeerd_op IS NULL))`, String(gebruikersnaam).toLowerCase());
   const rauw = leesCode(code);
   if (!gebruiker || !rauw) throw codeFout();
   const gevonden = rij('SELECT id, afdruk, verloopt FROM activatiecodes WHERE gebruiker_id = ? AND gebruikt_op IS NULL AND ingetrokken_op IS NULL ORDER BY gemaakt DESC', gebruiker.id);
@@ -209,6 +265,7 @@ async function activeer(gebruikersnaam, code, wachtwoord) {
   await zetWachtwoord(gebruiker.id, wachtwoord);
   doe('DELETE FROM session WHERE userId = ?', gebruiker.id);   // op andere apparaten moet je opnieuw inloggen
   noteer(gebruiker.id, 'wachtwoord gekozen met activatiecode');
+  return { id: gebruiker.id, rol: gebruiker.rol };
 }
 
-module.exports = { auth, zetTabellenKlaar, wieIsDit, logIn, logUit, naarMicrosoft, maakAccount, maakProfiel, zetWachtwoord, keurWachtwoord, maakActivatiecode, nieuweToegang, activeer };
+module.exports = { auth, vraagAuth, zetTabellenKlaar, wieIsDit, logIn, logInMetCode, logUit, OPEN, naarMicrosoft, maakAccount, maakProfiel, zetWachtwoord, kloptWachtwoord, keurWachtwoord, maakActivatiecode, nieuweToegang, activeer };

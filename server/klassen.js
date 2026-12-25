@@ -8,6 +8,8 @@ const { Fout, nietGevonden, ongeldig, nieuwId, nu, stempel, maakCode, leesCode, 
 const { klasVanDocent, leerlingVanDocent, magNog, telFout } = require('./toegang');
 const { maakAccount, maakActivatiecode, nieuweToegang } = require('./inloggen');
 const { adres } = require('./instellingen');
+const Plaatsen = require('./admin/plaatsen');
+const Functies = require('./admin/functies');
 
 const niveauOf = (waarde) => (NIVEAUS.includes(waarde) ? waarde : null);
 
@@ -28,10 +30,11 @@ const leesKlas = (body) => {
 };
 
 function maak(ik, body) {
+  Functies.eis(ik, 'klasbeheer');
   const id = nieuwId();
   const gegevens = leesKlas(body);
   samen(() => {
-    doe('INSERT INTO klassen (id, school_id, naam, schooljaar, niveau, gemaakt) VALUES (?, ?, ?, ?, ?, ?)', id, ik.schoolId, ...gegevens, nu());
+    doe('INSERT INTO klassen (id, school_id, vestiging_id, naam, schooljaar, niveau, gemaakt) VALUES (?, ?, ?, ?, ?, ?, ?)', id, ik.schoolId, ik.vestigingId ?? null, ...gegevens, nu());
     doe('INSERT INTO klas_docenten (klas_id, docent_id) VALUES (?, ?)', id, ik.id);
     noteer(ik.id, 'klas gemaakt', id);
   });
@@ -80,6 +83,7 @@ function zetLid(klasId, leerlingId, status) {
   doe(`INSERT INTO klasleden (klas_id, leerling_id, status, sinds, gewijzigd) VALUES (?, ?, ?, ?, ?)
     ON CONFLICT (klas_id, leerling_id) DO UPDATE SET status = excluded.status, sinds = COALESCE(excluded.sinds, sinds), gewijzigd = excluded.gewijzigd`,
   klasId, leerlingId, status, status === 'lid' ? nu() : null, nu());
+  if (status === 'lid') Plaatsen.geef(leerlingId);   // is er geen plaats meer vrij, dan gaat dit hele verzoek niet door
 }
 
 // Maakt accounts voor leerlingen die geen schoollogin hebben. De codes zie je één keer.
@@ -89,9 +93,13 @@ async function maakLeerlingen(ik, klasId, body) {
   const namen = (Array.isArray(body.namen) ? body.namen : []).map((n) => String(n).trim()).filter(Boolean);
   if (!namen.length) throw ongeldig('Type at least one name.', 'Typ minstens één naam.');
   if (namen.length > 40) throw ongeldig('You can add up to 40 pupils at a time.', 'Je kunt 40 leerlingen tegelijk toevoegen.');
+  // Kijk eerst of er genoeg plaatsen zijn. Zo ontstaan er geen halve lijsten.
+  const contracten = Functies.dekking(ik.schoolId, klas.vestiging_id);
+  if (contracten.length && contracten.reduce((som, c) => som + Math.max(0, c.plaatsen - Plaatsen.bezet(c.id)), 0) < namen.length) throw Plaatsen.vol();
   const uit = [];
   for (const naam of namen) {
     const account = await maakAccount({ naam: tekst(naam, { naam: 'name', max: 60 }), schoolId: ik.schoolId, rol: 'leerling' });
+    doe('UPDATE profielen SET vestiging_id = ? WHERE gebruiker_id = ?', klas.vestiging_id, account.id);
     samen(() => { zetLid(klas.id, account.id, 'lid'); noteer(ik.id, 'leerling toegevoegd', account.id); });
     uit.push({ ...account, ...maakActivatiecode(account.id, ik.id) });
   }
@@ -102,7 +110,7 @@ function wijzigLid(ik, klasId, leerlingId, { actie, niveau }) {
   const klas = klasVanDocent(ik, klasId);
   const lid = rij('SELECT * FROM klasleden WHERE klas_id = ? AND leerling_id = ?', klas.id, String(leerlingId));
   if (!lid) throw nietGevonden();
-  if (actie === 'toelaten' && lid.status === 'wacht') { eisOpen(klas); zetLid(klas.id, lid.leerling_id, 'lid'); }
+  if (actie === 'toelaten' && lid.status === 'wacht') { eisOpen(klas); samen(() => zetLid(klas.id, lid.leerling_id, 'lid')); }
   else if (actie === 'afwijzen' && lid.status === 'wacht') zetLid(klas.id, lid.leerling_id, 'afgewezen');
   else if (actie === 'verwijderen' && lid.status === 'lid') samen(() => {
     zetLid(klas.id, lid.leerling_id, 'verwijderd');

@@ -10,6 +10,7 @@
 //   worksheet/a2/will/kies/B7K4R2M9-3   een werkblad uit de generator: de les, de soort en de code
 //   writing-practice/a2-informeel    de oefeningen bij een schrijfles
 //   writing/A2-I-01                  een hele schrijfopdracht
+//   library/<nummer>                 een les uit de centrale bibliotheek. Het nummer hoort bij één vaste versie.
 
 const Materiaalkiezer = (() => {
   const { maak, icoon, t, knop, vraag, tel, vink } = School;
@@ -44,6 +45,8 @@ const Materiaalkiezer = (() => {
   async function maakKeuze(doel, { docent = false, knoptekst, bijKlaar }) {
     const { module, id, niveau } = lees(doel);
     const klaar = (maakBron) => maak('div', { class: 'knoppen' }, knop([knoptekst, icoon('pijl')], 'knop', () => bijKlaar(maakBron())));
+
+    if (module === 'library') return maak('div', {}, maak('p', {}, t('You use this version of the lesson. A later correction does not change the work of your pupils.', 'Je gebruikt deze versie van de les. Een latere verbetering verandert het werk van je leerlingen niet.')), klaar(() => ({ module, versie: id })));
 
     if (module === 'writing') {
       if (!docent) return maak('div', {}, maak('p', {}, t('You get help with your plan, words and sentences.', 'Je krijgt hulp bij je plan, je woorden en je zinnen.')), klaar(() => ({ module, opdracht: id, kader: true, controle: true })));

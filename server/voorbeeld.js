@@ -28,7 +28,7 @@ In my free time I play the drums. My neighbours do not like it, but I still prac
 async function zetKlaar() {
   // De docent van de testomgeving mag ook de school regelen, zodat je die pagina kunt bekijken
   const beheerder = () => doe("UPDATE profielen SET beheerder = 1 WHERE rol = 'docent' AND NOT EXISTS (SELECT 1 FROM profielen WHERE beheerder = 1)");
-  if (rij('SELECT 1 FROM scholen')) return beheerder();
+  if (rij('SELECT 1 FROM scholen')) { beheerder(); return vulAan(); }
   const wachtwoord = `proef-${crypto.randomInt(1000, 10000)}`;
   const schoolId = await maakSchool('Testschool (verzonnen)');
   const accounts = [];
@@ -38,7 +38,7 @@ async function zetKlaar() {
     accounts.push({ naam, gebruikersnaam, rol, uitleg });
     return { ...account, schoolId, tijdzone: instellingen.tijdzone };
   };
-  const docent = await maak('Robin Proef', 'docent.proef', 'docent', 'docent, met een voorbeeldklas');
+  const docent = await maak('Robin Proef', 'docent.proef', 'docent', 'docent met een voorbeeldklas, en schoolbeheerder van school A');
   beheerder();
   const noor = await maak('Noor Proef', 'noor.proef', 'leerling', 'is bezig: vraag 7 en een brief van 72 woorden');
   const sem = await maak('Sem Proef', 'sem.proef', 'leerling', 'heeft alles ingeleverd');
@@ -70,6 +70,19 @@ async function zetKlaar() {
   Werk.leverIn(sem, brief2, { revisie: 0, ...opslag(), inleverId: crypto.randomUUID(), werk: { tekst: `${BRIEF.replace('Noor', 'Sem')} read one. Do you play rugby at school too?\n\nWrite back soon!\n\nBest wishes,\nSem`, onderwerp: '', plan: {}, stap: 'check' } });
 
   gemaakt = { wachtwoord, accounts };
+  await vulAan();
+}
+
+// De verzonnen gegevens voor het Admin Dashboard. Stond deze testomgeving er al? Dan komen ze er één keer bij.
+async function vulAan() {
+  const { wachtwoord, accounts: al } = accounts();
+  gemaakt = { wachtwoord: wachtwoord || `proef-${crypto.randomInt(1000, 10000)}`, accounts: al };
+  gemaakt.accounts.push(...await require('./admin/voorbeeld').zetKlaar(gemaakt.wachtwoord));
+  // Iemand zonder school, met een gratis account
+  if (!rij("SELECT 1 FROM user WHERE username = 'gratis.proef'") && require('./admin/aanbod').accountHeeftZin()) {
+    await require('./persoonlijk').maak({ akkoord: true, soort: 'docent', gebruikersnaam: 'gratis.proef', wachtwoord: gemaakt.wachtwoord });
+    gemaakt.accounts = [...gemaakt.accounts.filter((a) => a.gebruikersnaam !== 'gratis.proef'), { naam: 'Gratis account', gebruikersnaam: 'gratis.proef', rol: 'persoonlijk', uitleg: 'docent zonder school: bewaart alleen favorieten' }];
+  }
   if (instellingen.database !== ':memory:') fs.writeFileSync(LIJST, JSON.stringify(gemaakt, null, 2));
 }
 
@@ -79,4 +92,10 @@ function accounts() {
   try { return JSON.parse(fs.readFileSync(LIJST, 'utf8')); } catch { return { wachtwoord: '', accounts: [] }; }
 }
 
-module.exports = { zetKlaar, accounts, maakSchool, BRIEF };
+// De verzonnen beheerders hebben geen telefoon. Hun code van dit moment staat daarom op de inlogpagina van de testomgeving.
+async function metCodes() {
+  const { wachtwoord, accounts: lijst } = accounts();
+  return { wachtwoord, accounts: await Promise.all(lijst.map(async (a) => { const id = rij('SELECT id FROM user WHERE username = ?', a.gebruikersnaam)?.id, code = id && await require('./admin/tweestap').proefcode(id); return { ...a, ...(code && { code }) }; })) };
+}
+
+module.exports = { zetKlaar, accounts, metCodes, maakSchool, BRIEF };

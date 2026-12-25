@@ -8,13 +8,18 @@
 //   Een docent ziet alleen de eigen klassen, op de eigen school.
 //   Een leerling ziet alleen het eigen werk, in een klas waar die leerling echt lid van is.
 //   Een beheerder is een docent die ook de accounts van de eigen school regelt.
+//   Een persoonlijk account hoort niet bij een school. Het ziet nooit een klas, een leerling of een resultaat.
+//   Welke lessen en bestanden iemand mag gebruiken, staat in admin/toegangsregels.js.
+//   Het Admin Dashboard heeft eigen rechten. Die staan in admin/rechten.js.
 
 const { rij, doe } = require('./database');
 const { Fout, nietGevonden, nu } = require('./hulp');
 
 function eisRol(ik, rol) {
+  if (rol === 'beheer') return require('./admin/rechten').eisBeheer(ik);   // het Admin Dashboard heeft eigen rechten
   if (!ik) throw new Fout(401, 'niet-ingelogd', 'Please sign in first.', 'Log eerst in.');
-  if (rol === 'beheerder' ? ik.rol !== 'docent' || !ik.beheerder : rol && ik.rol !== rol) throw nietGevonden();
+  if (rol === 'account') { if (!['docent', 'persoonlijk'].includes(ik.rol)) throw nietGevonden(); return; }
+  if (rol === 'beheerder' ? ik.rol !== 'docent' || !ik.beheerder : rol ? ik.rol !== rol : !['docent', 'leerling'].includes(ik.rol)) throw nietGevonden();
 }
 
 // ---------- Docent ----------

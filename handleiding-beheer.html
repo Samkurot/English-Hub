@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handleiding beheer - English Hub</title>
+  <meta name="description" content="Zo beheer je English Hub: scholen, contracten, lessen, prijzen en hulp aan gebruikers.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="stylesheet" href="css/school.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+</head>
+<body class="hub" data-hub="handleiding">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak: gewone tekst, zonder JavaScript -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <div class="werkkop">
+        <div>
+          <a class="link terug" href="admin.html"><span class="i i-pijl" aria-hidden="true"></span>Beheer</a>
+          <h1>Handleiding voor het beheer</h1>
+          <p>Voor de eigenaar van English Hub. Je hoeft niet te kunnen programmeren.</p>
+        </div>
+      </div>
+
+      <div class="deel lezenvak handleiding">
+        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#openen">Het dashboard openen</a></li><li><a href="#eigenaar">Je eigen account eigenaar maken</a></li><li><a href="#school">Een verzonnen school aanmaken</a></li><li><a href="#offerte">Van aanvraag naar pilot en offerte</a></li><li><a href="#licentie">Een licentie activeren</a></li><li><a href="#les">Een les publiceren en later verbeteren</a></li><li><a href="#prijs">Een prijswijziging plannen</a></li><li><a href="#gratis">Kiezen wat gratis is</a></li><li><a href="#toegang">Iemand komt er niet in</a></li><li><a href="#medewerkers">Hulp van anderen toelaten</a></li><li><a href="#dag">Elke dag even kijken</a></li><li><a href="#ai">AI en generators</a></li><li><a href="#backup">Een back-up terugzetten</a></li><li><a href="#terug">Het dashboard weer weghalen</a></li><li><a href="#techniek">Hoe zit het in elkaar?</a></li><li><a href="#nietaf">Wat is er nog niet?</a></li></ol></nav>
+
+        <section class="kaart" id="openen">
+          <h2>Het dashboard openen</h2>
+          <p>Je opent het dashboard op je eigen computer, met verzonnen scholen en leerlingen. Er kan niets misgaan met echte gegevens.</p>
+          <ol class="handstappen">
+          <li>Dubbelklik in de map English Hub op <b>klas-starten.cmd</b>. Laat het zwarte venster open.</li>
+          <li>Je browser opent de inlogpagina. Kijk onderaan bij <b>Beheer van het platform</b>.</li>
+          <li>Klik bij <b>Alex Eigenaar</b> op <b lang="en">Log in</b>. In de testomgeving is de code al ingevuld. Klik op <b lang="en">Continue</b>.</li>
+          <li>Alex is ook docent. Je komt dus eerst in de Teacher Hub. Klik links op <b>Beheer</b>.</li>
+          <li>Je bent nu in het dashboard. Het adres is <b>127.0.0.1:3000/admin</b>. Links onderaan staat <b>Naar mijn Teacher Hub</b>. Zo wissel je heen en weer.</li>
+          </ol>
+          <p>Bovenaan staat altijd wat je bekijkt: alle scholen, of één school. Met de keuzelijst ernaast wissel je van school.</p>
+          <h3>Andere mensen bekijken</h3>
+          <p>Wil je zien wat een redacteur of een schoolbeheerder ziet? Log dan in een privévenster in (Ctrl + Shift + N) met een van de andere testaccounts.</p>
+        </section>
+
+        <section class="kaart" id="eigenaar">
+          <h2>Je eigen account eigenaar maken</h2>
+          <p>Niemand kan zichzelf in de browser eigenaar maken. Er is een eenmalige code voor nodig, en die maak je alleen op de computer waar de server draait.</p>
+          <h3>Oefenen op je eigen computer</h3>
+          <ol class="handstappen">
+          <li>Log in als Alex en open het dashboard. Ga naar <b>Gebruikers</b> en klik op <b>Nodig iemand uit</b>. Kies <b>Docent</b> en de Testschool, en vul een naam in. Klik op <b>Maak het account</b>.</li>
+          <li>Schrijf de gebruikersnaam en de code op die je nu ziet.</li>
+          <li>Open een privévenster (Ctrl + Shift + N) en ga naar <b>127.0.0.1:3000/inloggen.html</b>. Kies <b lang="en">First time</b>, vul de naam en de code in, en bedenk een wachtwoord van minstens 12 tekens.</li>
+          <li>Open VS Code. Kies in het menu <b lang="en">File</b> en dan <b lang="en">Open Folder</b>. Open de map English Hub. Kies daarna <b lang="en">Terminal</b> en <b lang="en">New Terminal</b>. Onderaan gaat een venster open waarin je kunt typen.</li>
+          <li>Typ de opdracht hieronder, met je eigen gebruikersnaam. Druk op Enter. Je krijgt een code die 30 minuten werkt.</li>
+          <li>Ga in het privévenster naar <b>127.0.0.1:3000/admin</b>. Typ je wachtwoord en klik op <b>Begin</b>.</li>
+          <li>Scan de QR-code met een app voor codes op je telefoon, bijvoorbeeld Microsoft Authenticator. Schrijf de herstelcodes op papier. Typ de zes cijfers uit de app en klik op <b>Klaar</b>.</li>
+          <li>Typ nu de code uit VS Code en klik op <b>Word eigenaar</b>.</li>
+          </ol>
+<pre><code>node server/beheer.js eigenaar jouw.gebruikersnaam</code></pre>
+          <p>Is er al een echte eigenaar? Dan geeft de server geen nieuwe code meer. De eigenaar kan het eigendom dan delen of overdragen bij <b>Medewerkers en rechten</b>.</p>
+          <h3>Later, op de echte schoolserver</h3>
+          <ol class="handstappen">
+          <li>Maak eerst de school en je eigen account, zoals in de <a href="handleiding-schoolserver.html#eerste">handleiding voor de schoolserver</a> staat.</li>
+          <li>Zet bij de instellingen van je hosting de twee regels hieronder. Bedenk zelf een code van minstens 12 letters en cijfers. Zet die op <b lang="en">secret</b>.</li>
+          <li>Start de server opnieuw. De code werkt daarna 30 minuten.</li>
+          <li>Log in, open <b>/admin</b> en volg dezelfde stappen als hierboven.</li>
+          <li>Haal de twee regels weer weg bij je hosting.</li>
+          </ol>
+<pre><code>ENGLISH_HUB_EIGENAAR=jouw.gebruikersnaam
+ENGLISH_HUB_EIGENAARCODE=bedenk zelf een lange code</code></pre>
+          <h3>Je telefoon kwijt?</h3>
+          <p>Klik bij het inloggen op <b lang="en">I do not have my phone</b> en gebruik een herstelcode. Heb je die ook niet meer? Typ dan in VS Code: <code>node server/beheer.js tweestap-uit jouw.gebruikersnaam</code>. Daarna stel je de tweede stap opnieuw in.</p>
+        </section>
+
+        <section class="kaart" id="school">
+          <h2>Een verzonnen school aanmaken</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Scholen</b> en klik op <b>School toevoegen</b>. Vul een naam, een plaats en een schooltype in.</li>
+          <li>Lijkt de school op een school die er al is? Dan zie je eerst de verschillen. Jij kiest: dezelfde school, of toch een nieuwe. Er wordt nooit iets vanzelf samengevoegd.</li>
+          <li>Je komt in het <b>schooldossier</b>. Alles wat je op de tabbladen doet, hoort bij deze school.</li>
+          <li>Heeft de school meer gebouwen? Voeg ze toe op het tabblad <b>Vestigingen</b>. Een licentie kan dan voor één vestiging gelden.</li>
+          <li>Zet bij <b>Contactpersonen</b> met wie je praat.</li>
+          </ol>
+          <h3>Leerlingen toevoegen</h3>
+          <p>Ga naar <b>Klassenlijst importeren</b>. Klik op <b>Download het sjabloon</b> en vul het in met Excel. Je ziet eerst wat er gaat gebeuren: nieuwe leerlingen, leerlingen die er al zijn, fouten en het aantal plaatsen. Pas na je bevestiging verandert er iets. Hetzelfde bestand nog een keer importeren geeft geen dubbele leerlingen.</p>
+          <p>Alleen in de testomgeving staat in het dossier ook de knop <b>Vul de testklassen aan</b>. Daarmee maak je snel verzonnen leerlingen.</p>
+        </section>
+
+        <section class="kaart" id="offerte">
+          <h2>Van aanvraag naar pilot en offerte</h2>
+          <p>Een school vraagt iets aan op de prijspagina. Die aanvraag staat bij <b>Aanvragen</b>. In de testomgeving ligt er al één klaar.</p>
+          <ol class="handstappen">
+          <li>Open de aanvraag. Lijkt de school op een school die je al hebt? Klik op <b>Ja, dit is de school</b>. Anders klik je op <b>Maak een nieuwe school</b>.</li>
+          <li>Wil de school eerst proberen? Klik op <b>Pilot voorbereiden</b>. Kies het pakket, het aantal leerlingen en de einddatum. Klik daarna op <b>Start de pilot</b>. Een pilot kost € 0,00 en geeft nooit vanzelf een factuur.</li>
+          <li>Wil de school kopen? Klik op <b>Offerte voorbereiden</b>. Vul het pakket en het aantal in. Het bedrag rekent de server uit. Vraagt de school minder dan 100 plaatsen? Dan staat er duidelijk bij dat er 100 worden berekend.</li>
+          <li>Je ziet de offerte zoals de school hem krijgt. Klik op <b>Afdrukken of PDF</b> en kies in je browser <b>Opslaan als PDF</b>. Je mailt hem zelf. English Hub verstuurt nog geen e-mail.</li>
+          <li>Klik op <b>Ik heb de offerte verstuurd</b>. Zegt de school ja? Klik op <b>De school is akkoord</b> en vul in wie dat zei.</li>
+          </ol>
+          <p>Klopt er iets niet? Klik op <b>Maak een nieuwe versie</b>. De oude versie blijft bewaard.</p>
+        </section>
+
+        <section class="kaart" id="licentie">
+          <h2>Een licentie activeren</h2>
+          <ol class="handstappen">
+          <li>Klik bij de offerte met akkoord op <b>Maak het contract</b>. Er is nu een contract, maar nog geen toegang.</li>
+          <li>Klik op <b>Activeer het contract</b>. Je ziet eerst wat er gebeurt, bijvoorbeeld dat 25 leerlingen meegaan van de pilot naar het contract. Ze houden hun account en hun werk.</li>
+          <li>Vul een reden in en bevestig. Vanaf nu kan de school ermee werken.</li>
+          </ol>
+          <p>Bij <b>Leerlingplaatsen</b> zie je hoeveel plaatsen er zijn ingekocht, bezet en vrij. Een leerling telt één keer, ook in twee klassen.</p>
+          <h3>Factuur en betaling</h3>
+          <p>Je maakt de factuur zelf, in je eigen boekhouding. In het dashboard klik je op <b>Factuur registreren</b> en vul je het nummer, het bedrag en de vervaldatum in. Er staat dan nog steeds dat er niets is betaald. Komt het geld binnen? Klik op <b>Betaling registreren</b>. Een deel van het bedrag mag ook.</p>
+          <h3>Later iets veranderen</h3>
+          <p>Bij <b>Contract wijzigen</b> kies je <b>Plaatsen erbij</b>, <b>Minder plaatsen</b>, <b>Ander pakket</b>, <b>Verlengen</b> of <b>Beëindigen</b>. Je ziet altijd eerst wie het raakt. Loopt een contract af? Dan blijven de accounts en het werk bestaan. Leerlingen kunnen alleen niets nieuws beginnen.</p>
+        </section>
+
+        <section class="kaart" id="les">
+          <h2>Een les publiceren en later verbeteren</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Bibliotheek</b>. Er staat al een les klaar: <span lang="en">The Saturday repair café</span>. Met <b>Nieuwe les</b> begin je zelf een les.</li>
+          <li>Op het tabblad <b>Bewerken</b> pas je de tekst, de vragen, de antwoorden en de punten aan. Onderaan voeg je bestanden toe. Kies per bestand voor wie het is: de leerling of alleen de docent.</li>
+          <li>Kijk op het tabblad <b>Voorbeeld</b> hoe het eruitziet voor een leerling en voor een docent, op een computer en op een telefoon.</li>
+          <li>Open <b>Controleren en publiceren</b>. De server zegt wat er nog mist. Is alles goed? Klik op <b>Publiceer</b>. Met <b>Plan in</b> verschijnt de les later vanzelf.</li>
+          <li>Docenten vinden de les nu in hun <b lang="en">Library</b>, als hun pakket dat toelaat.</li>
+          </ol>
+          <h3>Er zit een fout in de les</h3>
+          <ol class="handstappen">
+          <li>Verbeter de les bij <b>Bewerken</b> en klik op <b>Opslaan</b>. Docenten zien daar nog niets van.</li>
+          <li>Klik bij <b>Controleren en publiceren</b> op <b>Publiceer de correctie als nieuwe versie</b>.</li>
+          <li>Leerlingen die al bezig zijn, houden hun eigen versie en hun antwoorden. Moet de fout ook bij hen weg? Open het tabblad <b>Klassen</b> en kies de klassen. Je ziet eerst wat er gebeurt.</li>
+          </ol>
+          <p>Was de oude versie toch beter? Klik op het tabblad <b>Versies</b> op <b>Zet terug</b>.</p>
+        </section>
+
+        <section class="kaart" id="prijs">
+          <h2>Een prijswijziging plannen</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Prijzen en pakketten</b> en klik op <b>Prijswijziging voorbereiden</b>. Geef de lijst een naam en kies de dag waarop hij ingaat, bijvoorbeeld 1 augustus.</li>
+          <li>Pas de prijzen, de uitleg of de onderdelen van een pakket aan. Klik op <b>Bewaar het concept en vergelijk</b>.</li>
+          <li>Oud en nieuw staan nu naast elkaar, met voorbeelden voor 100, 300 en 1.000 leerlingen.</li>
+          <li>Klopt alles? Klik op <b>Leg de prijslijst vast</b>. Je ziet hoeveel offertes en contracten er zijn, en dat die niet veranderen.</li>
+          </ol>
+          <p>Tot die dag blijft de prijspagina gelijk. Daarna gelden de nieuwe prijzen alleen voor nieuwe offertes.</p>
+        </section>
+
+        <section class="kaart" id="gratis">
+          <h2>Kiezen wat gratis is</h2>
+          <p>Bij <b>Toegang &amp; aanbod</b> bepaal je per tool, les, oefening of bestand wie het mag gebruiken. Je hoeft hiervoor geen code te veranderen.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Keuze</th><th scope="col">Voor wie?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Keuze">Gratis zonder account</td><td data-kop="Voor wie?">Alle bezoekers. Ze hoeven niets in te vullen.</td></tr>
+          <tr><td data-kop="Keuze">Gratis met account</td><td data-kop="Voor wie?">Iedereen met een account. Er is geen school of contract nodig.</td></tr>
+          <tr><td data-kop="Keuze">Vanaf Essential</td><td data-kop="Voor wie?">Scholen met Essential, Professional of Premium.</td></tr>
+          <tr><td data-kop="Keuze">Vanaf Professional</td><td data-kop="Voor wie?">Scholen met Professional of Premium.</td></tr>
+          <tr><td data-kop="Keuze">Alleen Premium</td><td data-kop="Voor wie?">Scholen met Premium.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Een concept is voor niemand open, ook niet als je het op gratis zet. Zet je een onderdeel later op een duurder pakket? Dan houden scholen die het al in hun contract hadden, gewoon toegang.</p>
+          
+          <h3>De naam van Grade Studio veranderen</h3>
+          <ol class="handstappen">
+          <li>Open in het menu <b>Toegang &amp; aanbod</b> en klik op <b>Alle onderdelen</b>.</li>
+          <li>Klik op <b>Grade Studio: cijfer berekenen</b>.</li>
+          <li>Typ de nieuwe naam bij <b>Weergavenaam</b>.</li>
+          <li>Klik op <b>Wijziging publiceren</b>. Lees wat er gebeurt en klik nog een keer op <b>Wijziging publiceren</b>.</li>
+          </ol>
+          <p>De naam verandert op de gratis pagina, in de Teacher Hub en op de pagina zelf. De rekenmodule is er nog niet. Bezoekers zien daarom “Komt later”.</p>
+          
+          <h3>Een les gratis maken</h3>
+          <ol class="handstappen">
+          <li>Open in het menu <b>Lesmateriaal, bestanden en generators</b> en klik op <b>Bibliotheek</b>. Klik op de les.</li>
+          <li>Klik op het tabblad <b>Toegang</b>.</li>
+          <li>Kies bij <b>Normale toegang</b> voor <b>Gratis zonder account</b>.</li>
+          <li>Bekijk de <b>Voorvertoning</b>. Je ziet wat een bezoeker, een gratis account, een docent en een leerling kunnen openen. Bij <b>Wat gaat er mee?</b> zie je dat bijlagen en antwoorden dicht blijven.</li>
+          <li>Klik op <b>Wijziging publiceren</b> en bevestig het in het venster.</li>
+          <li>Is de les nog een concept? Klik dan ook op het tabblad <b>Controleren en publiceren</b> op <b>Publiceer</b>.</li>
+          </ol>
+          <p>De les staat nu op de pagina <b>Gratis tools &amp; lessen</b>. Een bijlage geef je apart vrij: klik bij <b>Wat gaat er mee?</b> op <b>Bewerken</b>. Antwoorden en docentbestanden kun je niet openbaar maken.</p>
+          
+          <h3>Een tijdelijke actie plannen</h3>
+          <ol class="handstappen">
+          <li>Open de les en klik op het tabblad <b>Toegang</b>. Laat de normale toegang staan.</li>
+          <li>Zet een vinkje bij <b>Tijdelijk gratis</b>.</li>
+          <li>Kies het <b>Begin</b> en het <b>Einde</b>. Laat je het begin leeg, dan start de actie meteen. De tijden zijn in Nederlandse tijd.</li>
+          <li>Kijk in de voorvertoning bij <b>Tijdens de actie</b> en <b>Voor en na de actie</b>.</li>
+          <li>Klik op <b>Wijziging publiceren</b> en bevestig het.</li>
+          </ol>
+          <p>Na het einde geldt vanzelf weer de normale toegang. Werk van leerlingen en opdrachten die in een klas klaarstaan, blijven bestaan.</p>
+          
+          <h3>Een wijziging terugdraaien</h3>
+          <ol class="handstappen">
+          <li>Open hetzelfde onderdeel weer: bij de les op het tabblad <b>Toegang</b>, of via <b>Alle onderdelen</b>.</li>
+          <li>Ga naar <b>Geschiedenis</b>. Je ziet wie wat wanneer veranderde.</li>
+          <li>Klik op <b>Vorige instelling herstellen</b>. Wil je verder terug? Klik dan bij een oudere regel op <b>Terug naar hiervoor</b>.</li>
+          <li>Klik op <b>Herstel deze instelling</b>.</li>
+          </ol>
+          
+          <h3>De voorgestelde indeling en de voorbeeldlessen</h3>
+          <p>Bij <b>Voorgestelde indeling</b> zie je per onderdeel wat er nu staat en wat het voorstel is. Er verandert niets totdat jij iets publiceert. Daar zet je met <b>Zet twee voorbeeldlessen klaar</b> ook twee concepten in je bibliotheek: een oefening voor A2 en een leesles voor B1. Controleer ze en publiceer ze zelf.</p>
+          
+          <h3>Gratis accounts</h3>
+          <p>Iemand zonder school kan zelf een gratis account maken. We vragen geen naam en geen e-mailadres. Zo’n account bewaart alleen favorieten. Het kan nooit bij een klas, een cijferlijst of het beheer. Bij <b>Gratis accounts</b> zie je de gebruikersnamen, en kun je een account blokkeren of verwijderen.</p>
+        </section>
+
+        <section class="kaart" id="toegang">
+          <h2>Iemand komt er niet in</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Controleer toegang</b>. Zoek op naam, gebruikersnaam of gebruikers-ID.</li>
+          <li>Kies bij <b>Wat lukt er niet?</b> om welk onderdeel het gaat.</li>
+          <li>Je ziet meteen de oorzaak. Bijvoorbeeld: “De school heeft Professional. AI-schrijfbeoordeling valt onder Premium.” Daaronder staan alle stappen die de server heeft gecontroleerd.</li>
+          <li>De knoppen eronder brengen je naar de plek waar je het oplost.</li>
+          </ol>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Wat zie je?</th><th scope="col">Wat doe je?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Wat zie je?">Nog geen wachtwoord, of wachtwoord vergeten</td><td data-kop="Wat doe je?">Open het gebruikersdossier en klik op <b>Geef een nieuwe code</b>. De persoon kiest daarmee zelf een nieuw wachtwoord.</td></tr>
+          <tr><td data-kop="Wat zie je?">Geblokkeerd</td><td data-kop="Wat doe je?">Kijk in het gebruikersdossier waarom, en hef de blokkade op.</td></tr>
+          <tr><td data-kop="Wat zie je?">Geen geldig contract</td><td data-kop="Wat doe je?">Open de school. Activeer of verleng het contract.</td></tr>
+          <tr><td data-kop="Wat zie je?">Geen vrije plaats</td><td data-kop="Wat doe je?">Open het contract. Voeg plaatsen toe of maak er een vrij.</td></tr>
+          <tr><td data-kop="Wat zie je?">De limiet is bereikt</td><td data-kop="Wat doe je?">Ga naar <b>AI-limieten</b>. Zelf feedback geven blijft gewoon werken.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Gaat het om één les, tool of bestand? Open dat onderdeel dan bij <b>Toegang &amp; aanbod</b>. Vul bij <b>Controleer toegang voor iemand</b> de gebruikersnaam in. Je leest dan waarom het open of dicht is, en of een bestaande afspraak voorgaat.</p>
+          <p>Je logt nooit in als een echte leerling. Wil je zien wat een leerling of docent ziet? Onderaan de pagina <b>Controleer toegang</b> open je een voorbeeld met verzonnen gegevens.</p>
+        </section>
+
+        <section class="kaart" id="medewerkers">
+          <h2>Hulp van anderen toelaten</h2>
+          <p>Je kunt alles zelf doen. Wil je hulp? Ga dan naar <b>Medewerkers en rechten</b> en klik op <b>Medewerker toevoegen</b>. Je kiest een functie en daarna precies wat iemand mag, en bij welke school. Vóór het opslaan zie je wat er verandert.</p>
+          <ul class="punten">
+          <li>Haal je een recht weg, dan werkt dat bij de volgende klik al niet meer.</li>
+          <li>Een redacteur mag lessen maken. Publiceren is een apart recht.</li>
+          <li>Een financieel medewerker mag een contract voorbereiden, maar niet activeren.</li>
+          <li>De laatste eigenaar kan zichzelf niet weghalen.</li>
+          <li>Een tweede eigenaar is slim. Raak je je telefoon en je herstelcodes kwijt, dan kan die je helpen.</li>
+          </ul>
+        </section>
+
+        <section class="kaart" id="dag">
+          <h2>Elke dag even kijken</h2>
+          <p>Op <b>Overzicht en actielijst</b> staat wat je aandacht nodig heeft. Klik op een getal en je ziet precies die lijst. Een actie zet je op <b>Klaar</b> of op <b>Later</b>. Dat verandert alleen de lijst, niet het contract of de factuur zelf.</p>
+          <p>Bij <b>Vragen en problemen</b> beantwoord je vragen van scholen. Een interne notitie ziet de school niet. Bij <b>Logboek</b> zie je wie wat heeft gedaan. Niemand kan daar iets in veranderen.</p>
+        </section>
+
+        <section class="kaart" id="ai">
+          <h2>AI en generators</h2>
+          <p>Een school kan AI pas gebruiken als het pakket Premium is, <b>en</b> als jij een limiet hebt ingesteld. Dat doe je bij <b>AI-limieten</b>. Is de limiet bereikt, dan stopt alleen die functie. Er komen nooit vanzelf kosten bij.</p>
+          <p>Bij <b>Generators</b> kies je per generator wie hem mag gebruiken, en hoeveel. Daar kun je hem ook tijdelijk stoppen.</p>
+          <p>Er is nog <b>geen echte AI gekoppeld</b>. In de testomgeving krijg je een vast testantwoord. Dat staat er ook bij.</p>
+        </section>
+
+        <section class="kaart" id="backup">
+          <h2>Een back-up terugzetten</h2>
+          <p>De server maakt elke dag een back-up. Je kunt er ook zelf een maken: ga naar <b>Bewaking en taken</b> en klik bij <b>Back-up maken</b> op <b>Doe dit nu</b>. Daar zie je ook hoe de back-ups heten.</p>
+          <p>Terugzetten kan bewust niet met een knop. Alles wat na de back-up is gemaakt, verdwijnt dan namelijk uit beeld.</p>
+          <ol class="handstappen">
+          <li>Schrijf de naam van de back-up op, bijvoorbeeld <code>englishhub-2026-12-25.db</code>.</li>
+          <li>Sluit het zwarte venster. De server stopt dan.</li>
+          <li>Open in VS Code een nieuwe terminal (<b lang="en">Terminal</b>, <b lang="en">New Terminal</b>). Typ de twee regels hieronder, met de goede naam.</li>
+          <li>De server start en zet de back-up terug. De database van daarvoor wordt niet weggegooid. Die staat in dezelfde map, met <b>voor-herstel</b> in de naam.</li>
+          <li>Ga naar <b>Bewaking en taken</b>. Klik bij <b>Laatste back-up nakijken</b> en bij <b>Logboek narekenen</b> op <b>Doe dit nu</b>.</li>
+          <li>Sluit de terminal. Start de server daarna weer gewoon met klas-starten.cmd.</li>
+          </ol>
+<pre><code>$env:ENGLISH_HUB_HERSTEL = "englishhub-2026-12-25.db"
+node server/start.js</code></pre>
+          <p>Op een echte server gaat het met een instelling bij je hosting. Dat staat in de <a href="handleiding-schoolserver.html#terugzetten">handleiding voor de schoolserver</a>. Oefen altijd eerst in de testomgeving.</p>
+        </section>
+
+        <section class="kaart" id="terug">
+          <h2>Het dashboard weer weghalen</h2>
+          <p>Het dashboard heeft nieuwe tabellen in de database gezet. Dat heet een <b>migratie</b>. Er zijn er vijf, met de nummers 3 tot en met 7. Je kunt ze terugdraaien. Scholen, accounts van scholen, klassen en leerlingwerk blijven dan staan. Contracten, facturen, bibliotheeklessen, toegangsregels, gratis accounts en het logboek gaan weg.</p>
+          <ol class="handstappen">
+          <li>Typ de eerste regel hieronder. Je ziet alleen wat er weg zou gaan. Er verandert niets.</li>
+          <li>Weet je het zeker? Sluit het zwarte venster van de server. Typ dan de tweede regel. Er wordt eerst een back-up gemaakt.</li>
+          <li>Start je deze versie van English Hub daarna weer, dan komen de tabellen terug, maar leeg. Wil je echt terug? Vraag Claude dan om ook de oude bestanden terug te zetten.</li>
+          </ol>
+<pre><code>node server/beheer.js terugdraaien 2
+node server/beheer.js terugdraaien 2 --echt</code></pre>
+        </section>
+
+        <section class="kaart" id="techniek">
+          <h2>Hoe zit het in elkaar?</h2>
+          <p>Dit hoef je niet te weten om het te gebruiken. Het helpt wel als je wilt begrijpen wat we bouwen.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Deel</th><th scope="col">Waar?</th><th scope="col">Wat doet het?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Deel">Het scherm</td><td data-kop="Waar?"><code>admin.html</code> en <code>js/admin/</code></td><td data-kop="Wat doet het?">Laat knoppen, lijsten en formulieren zien. Het beslist niets.</td></tr>
+          <tr><td data-kop="Deel">De server</td><td data-kop="Waar?"><code>server/admin/</code></td><td data-kop="Wat doet het?">Kijkt bij elke klik wie je bent en wat je mag. Rekent de bedragen uit en slaat alles op.</td></tr>
+          <tr><td data-kop="Deel">De toegangsregels</td><td data-kop="Waar?"><code>server/admin/toegangsregels.js</code></td><td data-kop="Wat doet het?">Eén plek die bepaalt wie iets mag openen. Elke pagina, knop en download vraagt het hier.</td></tr>
+          <tr><td data-kop="Deel">De database</td><td data-kop="Waar?"><code>AppData\Local\EnglishHub</code></td><td data-kop="Wat doet het?">Eén bestand met alle gegevens. Het staat niet in OneDrive en niet op GitHub.</td></tr>
+          <tr><td data-kop="Deel">De testen</td><td data-kop="Waar?"><code>server/proef/admin-*.test.js</code></td><td data-kop="Wat doet het?">Lopen het schoolvoorbeeld automatisch na.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Waarom beslist het scherm niets? Iemand met technische kennis kan zijn eigen scherm veranderen, maar niet de server. Daarom staat elke controle op de server.</p>
+          <h3>Zelf de testen draaien</h3>
+          <p>Typ dit in de terminal van VS Code. De testen gebruiken een lege database in het geheugen. Je eigen gegevens blijven dus hetzelfde.</p>
+<pre><code>node --test server/proef/admin-school.test.js</code></pre>
+        </section>
+
+        <section class="kaart" id="nietaf">
+          <h2>Wat is er nog niet?</h2>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Onderdeel</th><th scope="col">Hoe is het nu?</th><th scope="col">Wat is er nodig?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Onderdeel">Cijfers berekenen in Grade Studio</td><td data-kop="Hoe is het nu?">De naam, de pagina en de toegang staan klaar. De rekenmodule bestaat nog niet</td><td data-kop="Wat is er nodig?">De rekenregels, en jouw akkoord om hem te bouwen</td></tr>
+          <tr><td data-kop="Onderdeel">Normeringen bewaren, een toets becijferen en cijfers exporteren</td><td data-kop="Hoe is het nu?">Een toets geeft alleen punten</td><td data-kop="Wat is er nodig?">Eerst de rekenmodule</td></tr>
+          <tr><td data-kop="Onderdeel">E-mail versturen</td><td data-kop="Hoe is het nu?">Het dashboard maakt teksten en codes, maar verstuurt niets</td><td data-kop="Wat is er nodig?">Een maildienst en jouw akkoord</td></tr>
+          <tr><td data-kop="Onderdeel">Facturen maken</td><td data-kop="Hoe is het nu?">Je registreert facturen die je ergens anders maakt</td><td data-kop="Wat is er nodig?">Een boekhoudprogramma met een koppeling</td></tr>
+          <tr><td data-kop="Onderdeel">Betalingen</td><td data-kop="Hoe is het nu?">Je voert ze met de hand in. Dat staat er ook bij</td><td data-kop="Wat is er nodig?">Een betaaldienst</td></tr>
+          <tr><td data-kop="Onderdeel">AI</td><td data-kop="Hoe is het nu?">Een vast testantwoord</td><td data-kop="Wat is er nodig?">Een AI-dienst, een verwerkersovereenkomst en een budget</td></tr>
+          <tr><td data-kop="Onderdeel">Entree Federatie</td><td data-kop="Hoe is het nu?">Niet gekoppeld</td><td data-kop="Wat is er nodig?">Een aansluiting bij Kennisnet</td></tr>
+          <tr><td data-kop="Onderdeel">Microsoft</td><td data-kop="Hoe is het nu?">Gebouwd en getest met een nagemaakte Microsoft-server</td><td data-kop="Wat is er nodig?">Een test met een echte school</td></tr>
+          <tr><td data-kop="Onderdeel">Btw</td><td data-kop="Hoe is het nu?">Staat uit totdat jij het percentage bevestigt bij Instellingen</td><td data-kop="Wat is er nodig?">Je boekhouder</td></tr>
+          <tr><td data-kop="Onderdeel">Bewaking van buitenaf</td><td data-kop="Hoe is het nu?">Niet gekoppeld</td><td data-kop="Wat is er nodig?">Een dienst die kijkt of de server aanstaat</td></tr>
+          </tbody>
+          </table></div>
+          <h3>Belangrijk over betaalde bestanden</h3>
+          <p>De PowerPoints en werkbladen van English Hub staan nu op de openbare website. Iedereen kan ze daar downloaden, ook als je ze bij <b>Toegang &amp; aanbod</b> op een pakket zet. Die keuze werkt alleen op de schoolserver. Wil je ze echt verkopen, dan moeten ze eerst van de openbare website af. Bestanden die je zelf in de bibliotheek uploadt, zijn wel afgeschermd.</p>
+          <h3>Privacy</h3>
+          <p>Het dashboard helpt je om verzoeken en afspraken bij te houden. English Hub is daarmee niet vanzelf AVG-proof. Gebruik geen echte namen in de testomgeving.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. English Hub slaat geen gegevens van leerlingen op een server op.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

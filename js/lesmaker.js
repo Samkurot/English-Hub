@@ -10,7 +10,7 @@
   const { maak, icoon, t, knop, vraag, tel, wanneer, venster, zeker, veld, kiezer, vink, briefje, toonFout, nieuwNummer } = School;
   const inhoud = document.getElementById('inhoud');
   const NIVEAUS = ['A1', 'A2', 'B1', 'B2'];
-  const MODULENAAM = { grammar: 'Grammar', worksheet: 'Worksheet', reading: 'Reading', text: 'Generated text', 'writing-practice': 'Writing practice', writing: 'Writing task' };
+  const MODULENAAM = { grammar: 'Grammar', worksheet: 'Worksheet', reading: 'Reading', text: 'Generated text', 'writing-practice': 'Writing practice', writing: 'Writing task', library: 'Library' };
   let ik, les = null, gewijzigd = false, voor = null;   // voor: de klas en leerling die alvast gekozen zijn
 
   const niveauKiezer = (gekozen, kenmerken) => kiezer([['', 'No level'], ...NIVEAUS.map((n) => [n, n])], gekozen, kenmerken);
@@ -150,6 +150,9 @@
     writing: async () => (await haalLijst('schrijven/overzicht.json')).niveaus.flatMap((n) => (n.opdrachten ?? []).map((o) => ({ doel: `writing/${o.id}`, niveau: n.naam, titel: o.titel, uitleg: `${VORM[o.soort]} ${o.vorm} · ${o.doel} · ${o.woorden[0]}–${o.woorden[1]} words` }))),
   };
 
+  // De centrale bibliotheek komt van de server. Alleen lessen die je kunt klaarzetten en die bij je pakket horen, staan in deze lijst.
+  BRONNEN.library = async () => (await vraag('GET', '/api/bibliotheek')).lessen.filter((l) => l.open && l.vorm !== 'bestanden').map((l) => ({ doel: `library/${l.versie}`, niveau: l.niveau, titel: l.titel, uitleg: [l.categorie, l.onderwerp].filter(Boolean).join(' · ') }));
+
   function kiesOnderdeel(bijMateriaal, begin = 'grammar') {
     let soort = BRONNEN[begin] ? begin : 'grammar', niveau = NIVEAUS.includes(les.varianten[gekozenVariant].niveau) ? les.varianten[gekozenVariant].niveau : les.niveau ?? '', zoekterm = '';
     const vlak = maak('div', { class: 'onderdeelkiezer' });
@@ -189,7 +192,7 @@
     const { module } = Materiaalkiezer.lees(doel);
     if (!MODULENAAM[module]) throw new School.ServerFout(404, { en: 'We cannot find this exercise.', nl: 'We kunnen deze oefening niet vinden.' });
     const vak = maak('section', { class: 'kaart keuzevak' }, maak('h2', { class: 'verborgen' }, 'Choose the part'));
-    inhoud.replaceChildren(maak('div', { class: 'werkkop' }, maak('div', {}, terugNaar('lesmaker.html', 'My lessons'), maak('h1', {}, 'Assign an exercise'), maak('p', {}, t('First choose which part you want to use.', 'Kies eerst welk deel je wilt gebruiken.')))), vak, School.taalknop(ik));
+    inhoud.replaceChildren(maak('div', { class: 'werkkop' }, maak('div', {}, terugNaar('lesmaker.html', 'My lessons'), maak('h1', {}, 'Assign an exercise'), maak('p', {}, module === 'library' ? t('Look first: is this the right lesson?', 'Kijk eerst of dit de goede les is.') : t('First choose which part you want to use.', 'Kies eerst welk deel je wilt gebruiken.')))), vak, School.taalknop(ik));
     vak.append(await Materiaalkiezer.maakKeuze(doel, { docent: true, knoptekst: 'Go on', bijKlaar: async (bron) => {
       const [materiaal, { lessen }] = await Promise.all([vraag('POST', '/api/materiaal', bron), vraag('GET', '/api/lessen')]);
       const maakLes = async () => { const n = nieuweLes(); return vraag('POST', '/api/lessen', { titel: materiaal.titel, niveau: materiaal.niveau, varianten: [{ ...n.varianten[0], onderdelen: [alsOnderdeel(materiaal)] }] }); };
@@ -248,10 +251,11 @@
       maak('fieldset', { class: 'groepje' }, maak('legend', {}, t('When?', 'Wanneer?')), maak('div', { class: 'keuzerij' }, rondje('wanneer', 'nu', 'Publish now', 'Meteen klaarzetten', true), rondje('wanneer', 'later', 'Schedule', 'Later klaarzetten')), start),
       maak('div', { class: 'velden-rij' }, veld('Due date (optional)', 'Streefdatum (niet verplicht)', tijdveld('streef'), t('Work after this time is marked as late.', 'Werk na deze tijd krijgt “Late”.')), veld('Closing time (optional)', 'Sluiten (niet verplicht)', tijdveld('sluit'), t('After this time pupils can only read.', 'Na deze tijd kunnen leerlingen alleen nog lezen.'))),
       maak('p', { class: 'zacht' }, `All times are school time (${ik.tijdzone}).`),
-      vragen && maak('fieldset', { class: 'groepje' }, maak('legend', {}, t('Results of the questions', 'Uitslag van de vragen')), maak('div', { class: 'keuzerij' }, rondje('vrijgave', 'direct', 'Pupils see the result right after handing in', 'Leerlingen zien de uitslag meteen na het inleveren', true), rondje('vrijgave', 'docent', 'I release the results myself', 'Ik geef de uitslag zelf vrij')), vink('Show the right answers with the result', 'Laat bij de uitslag ook de goede antwoorden zien', { name: 'toonAntwoorden', checked: true })),
+      vragen && maak('div', { class: 'groepje' }, vink('This is a test', 'Dit is een toets', { name: 'toets' }), maak('p', { class: 'zacht', id: 'toetsuitleg', hidden: true }, t('You release the results yourself, when everybody has finished.', 'Je geeft de uitslag zelf vrij, als iedereen klaar is.'))),
+      vragen && maak('fieldset', { class: 'groepje' }, maak('legend', {}, t('Results of the questions', 'Uitslag van de vragen')), maak('div', { class: 'keuzerij', id: 'vrijgavekeuze' }, rondje('vrijgave', 'direct', 'Pupils see the result right after handing in', 'Leerlingen zien de uitslag meteen na het inleveren', true), rondje('vrijgave', 'docent', 'I release the results myself', 'Ik geef de uitslag zelf vrij')), vink('Show the right answers with the result', 'Laat bij de uitslag ook de goede antwoorden zien', { name: 'toonAntwoorden', checked: true })),
       schrijven && maak('p', { class: 'zacht' }, t('You review the writing yourself. Pupils see your feedback when you publish it.', 'Het schrijfwerk kijk je zelf na. Leerlingen zien je feedback als je die publiceert.')),
     ].filter(Boolean), 'Publish now', async (gegevens) => {
-      const body = { doelen: leesDoelen(), wanneer: gegevens.wanneer, start: gegevens.start, streef: gegevens.streef, sluit: gegevens.sluit, vrijgave: gegevens.vrijgave ?? 'direct', toonAntwoorden: vragen ? 'toonAntwoorden' in gegevens : true };
+      const body = { doelen: leesDoelen(), wanneer: gegevens.wanneer, start: gegevens.start, streef: gegevens.streef, sluit: gegevens.sluit, vrijgave: gegevens.vrijgave ?? 'direct', toets: 'toets' in gegevens, toonAntwoorden: vragen ? 'toonAntwoorden' in gegevens : true };
       let uit;
       try { uit = await vraag('POST', `/api/lessen/${les.id}/klaarzetten`, body); } catch (fout) {
         if (fout.code !== 'dubbel') throw fout;
@@ -264,7 +268,8 @@
       venster(later ? 'Your lesson is scheduled' : 'Your lesson is published', [maak('p', {}, later ? t(`Pupils see it from ${wanneer(uit.start)}. You do not have to be signed in then.`, 'Leerlingen zien de les vanaf dat moment. Je hoeft dan niet ingelogd te zijn.') : t('Pupils find it in their Student Hub now.', 'Leerlingen vinden de les nu in hun Student Hub.')),
         maak('ul', { class: 'groepenlijst' }, uit.uitgaven.map((u) => maak('li', {}, maak('div', {}, maak('b', {}, u.klas)), link(`klassen.html#les/${u.id}`, 'Open the overview', 'knop lijn'))))], { bijSluiten: () => { if (location.hash === `#les/${les?.id}`) route().catch(toonFout); } });
     });
-    form.addEventListener('change', ({ target }) => { if (target.name === 'wanneer') { start.hidden = target.value !== 'later'; form.querySelector('[type=submit]').textContent = target.value === 'later' ? 'Schedule' : 'Publish now'; } });
+    // Bij een toets geeft de docent de uitslag altijd zelf vrij. Dan hoef je daar niets te kiezen.
+    form.addEventListener('change', ({ target }) => { if (target.name === 'toets') { form.querySelector('#toetsuitleg').hidden = !target.checked; form.querySelector('#vrijgavekeuze').hidden = target.checked; } if (target.name === 'wanneer') { start.hidden = target.value !== 'later'; form.querySelector('[type=submit]').textContent = target.value === 'later' ? 'Schedule' : 'Publish now'; } });
     const vak = venster(`Assign: ${les.titel || 'Untitled lesson'}`, form, { breed: true });
   }
 

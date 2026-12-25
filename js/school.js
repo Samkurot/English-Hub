@@ -12,6 +12,8 @@
 //   js/beheer.js            School: collega's, accounts, opruimen en back-ups (beheerder)
 //   js/mijn-lessen.js       My lessons, My progress en Feedback (leerling)
 //   js/speler.js            de plek waar een leerling werkt, met automatisch opslaan
+//   js/aanbod.js            mededelingen, onderhoud en teksten die de eigenaar in het beheer instelt
+//   js/voorbeelden.js       verzonnen gegevens voor het voorbeeld in het beheer
 
 const School = (() => {
 
@@ -26,7 +28,11 @@ const School = (() => {
   const icoon = (naam) => maak('span', { class: `i i-${naam}`, 'aria-hidden': 'true' });
 
   // Een Engelse tekst met de Nederlandse uitleg eronder. Met "Nederlandse uitleg" zet je die regel aan of uit.
-  const t = (en, nl) => [maak('span', { lang: 'en' }, en), ...(nl ? [' ', maak('span', { class: 'vertaald', lang: 'nl' }, nl)] : [])];
+  // In het beheer (admin.html) is alles in het Nederlands. Daar staat alleen de Nederlandse zin.
+  // Ook op de prijspagina (prijzen.html) is alles in het Nederlands.
+  const BEHEER = document.body.dataset.admin !== undefined;
+  const NEDERLANDS = BEHEER || document.body.dataset.nederlands !== undefined;
+  const t = (en, nl) => NEDERLANDS ? [nl ?? en] : [maak('span', { lang: 'en' }, en), ...(nl ? [' ', maak('span', { class: 'vertaald', lang: 'nl' }, nl)] : [])];
 
   // Een knop. Is het werk nog bezig, dan kun je niet nog een keer klikken. Gaat het mis, dan zegt de pagina wat er aan de hand is.
   function knop(tekst, stijl, bijKlik, kenmerken = {}) {
@@ -51,9 +57,24 @@ const School = (() => {
       this.uit = uit;
     }
   }
+  // De eigenaar kan bekijken wat een docent of leerling ziet: student.html?voorbeeld=leerling. Dan zijn alle gegevens verzonnen.
+  // Er gaat niets naar de server. Zo hoeft niemand in te loggen als een ander, en telt het bekijken nergens mee.
+  const zoek = new URLSearchParams(location.search);
+  const VOORBEELD = !BEHEER && ['leerling', 'docent'].includes(zoek.get('voorbeeld')) ? zoek.get('voorbeeld') : null;
+  const OPENBAAR = ['/api/website', '/api/prijzen', '/api/gratis'];   // deze teksten ziet iedereen, dus die zijn in het voorbeeld ook echt
+  const ALLEEN_VOORBEELD = { code: 'voorbeeld', en: 'This is only an example. Nothing is started or saved.', nl: 'Dit is een voorbeeld. Er wordt niets gestart of opgeslagen.' };
+  let voorbeelden;
+  async function uitVoorbeeld(methode, pad) {
+    voorbeelden ??= new Promise((klaar, mis) => { const script = maak('script', { src: 'js/voorbeelden.js' }); script.onload = klaar; script.onerror = () => mis(new ServerFout(0, GEEN_NET)); document.head.append(script); });
+    await voorbeelden;
+    const uit = methode === 'GET' ? Voorbeelden.antwoord(VOORBEELD, pad) : null;
+    if (!uit) throw new ServerFout(400, ALLEEN_VOORBEELD);
+    return uit;
+  }
   const GEEN_NET = { code: 'offline', en: 'There is no connection to the server.', nl: 'Er is geen verbinding met de server.' };
 
   async function vraag(methode, pad, inhoud) {
+    if (VOORBEELD && !OPENBAAR.includes(pad)) return uitVoorbeeld(methode, pad);
     let antwoord;
     try {
       antwoord = await fetch(pad, {
@@ -111,7 +132,7 @@ const School = (() => {
   // Een venster boven op de pagina. Met Escape of de sluitknop gaat het weer dicht.
   function venster(kop, inhoud, { breed = false, bijSluiten } = {}) {
     const id = `venster-${Math.random().toString(36).slice(2, 8)}`;
-    const dicht = maak('button', { type: 'button', class: 'vensterdicht' }, icoon('sluit'), maak('span', { class: 'verborgen' }, 'Close'));
+    const dicht = maak('button', { type: 'button', class: 'vensterdicht' }, icoon('sluit'), maak('span', { class: 'verborgen' }, BEHEER ? 'Sluiten' : 'Close'));
     const vak = maak('dialog', { class: `venster ${breed ? 'breed-venster' : ''}`.trim(), 'aria-labelledby': id }, maak('div', { class: 'vensterkop' }, maak('h2', { id }, kop), dicht), maak('div', { class: 'vensterinhoud' }, inhoud));
     dicht.addEventListener('click', () => vak.close());
     vak.addEventListener('close', () => { vak.remove(); bijSluiten?.(); });
@@ -167,16 +188,24 @@ const School = (() => {
   ];
 
 
+  // ==================== BESTANDEN BIJ EEN LES ====================
+  // De server kijkt bij elke download opnieuw of je dit bestand mag hebben.
+
+  const grootte = (b) => (b < 1048576 ? `${Math.max(1, Math.round(b / 1024))} KB` : `${(b / 1048576).toFixed(1)} MB`);
+  const bestandenlijst = (bestanden) => maak('ul', { class: 'bestandenrij' }, bestanden.map((b) => maak('li', {}, maak('a', { class: 'link', href: `/api/bestand/${b.id}`, download: b.naam }, icoon('download'), b.naam),
+    maak('span', { class: 'zacht' }, `${b.soort.toUpperCase()}, ${grootte(b.grootte)}${b.doelgroep ? ` · ${b.doelgroep === 'leerling' ? 'for pupils' : 'for teachers'}` : ''}`))));
+
+
   // ==================== INLOGGEN EN UITLOGGEN ====================
 
   const PAGINA = /^[a-z-]+\.html$/;
   // Na het inloggen kom je terug op deze pagina. Wat achter het # staat, gaat mee, maar komt niet bij de server.
   function naarInloggen() {
-    const pagina = location.pathname.split('/').pop() || 'index.html';
+    const pagina = BEHEER ? 'admin.html' : location.pathname.split('/').pop() || 'index.html';
     location.replace(`/inloggen.html?terug=${pagina}${location.hash}`);
   }
   const terugAdres = () => { const pagina = new URLSearchParams(location.search).get('terug'); return PAGINA.test(pagina ?? '') && pagina !== 'inloggen.html' ? `/${pagina}${location.hash}` : null; };
-  const thuis = (rol) => (rol === 'docent' ? '/teacher.html' : '/student.html');
+  const thuis = (rol) => ({ docent: '/teacher.html', medewerker: '/admin.html', persoonlijk: '/gratis.html' }[rol] ?? '/student.html');
 
   // Alle tabbladen horen het als iemand uitlogt. Er blijft dan nergens werk in beeld.
   const omroep = 'BroadcastChannel' in window ? new BroadcastChannel('englishhub') : null;
@@ -184,7 +213,7 @@ const School = (() => {
   function wisScherm() {
     window.dispatchEvent(new Event('school-uit'));
     if (SCHOOLPAGINA || document.querySelector('[data-prive]')) document.body.replaceChildren();
-    location.replace(SCHOOLPAGINA ? '/inloggen.html' : location.href.split('#')[0]);
+    location.replace(BEHEER ? '/inloggen.html?terug=admin.html' : SCHOOLPAGINA ? '/inloggen.html' : location.href.split('#')[0]);
   }
   omroep?.addEventListener('message', ({ data }) => { if (data === 'uit') wisScherm(); });
   async function logUit() {
@@ -211,11 +240,12 @@ const School = (() => {
   // ==================== MENU EN TAAL ====================
 
   const NIEUW = {
-    docent: [['klassen.html', 'opdracht', 'My classes'], ['lesmaker.html', 'planner', 'My lessons']],
+    docent: [['klassen.html', 'opdracht', 'My classes'], ['lesmaker.html', 'planner', 'My lessons'], ['bibliotheek.html', 'download', 'Library'], ['help.html', 'mail', 'Help']],
     leerling: [['mijn-lessen.html', 'opdracht', 'My lessons'], ['mijn-lessen.html#voortgang', 'voortgang', 'My progress'], ['mijn-lessen.html#feedback', 'mail', 'Feedback']],
   };
 
   function zetMenu({ ik, fout }) {
+    if (BEHEER) return;   // het beheer heeft een eigen menu
     if (fout) return;   // de gewone website, zonder schoolserver: daar kun je niet inloggen
     // Op een telefoon heeft de Student Hub geen zijmenu. Daar staat inloggen en uitloggen in de balk bovenaan.
     document.querySelector('.telkop.licht > span')?.replaceWith(ik ? knop('Sign out', '', logUit) : maak('a', { class: 'link', href: '/inloggen.html', lang: 'en' }, 'Sign in'));
@@ -229,8 +259,10 @@ const School = (() => {
       markeerMenu();
       window.addEventListener('hashchange', markeerMenu);
     }
+    // Wie het platform mag beheren, ziet hier de weg naar het beheer
+    if (ik?.beheer) zij.querySelector('.wissel').before(maak('a', { class: 'beheerlink', href: '/admin.html' }, icoon('school'), 'Beheer'));
     zij.querySelector('.wissel').before(ik
-      ? maak('div', { class: 'account', 'data-prive': true }, maak('p', {}, maak('b', {}, ik.naam), maak('span', { lang: 'en' }, ik.rol === 'docent' ? 'Teacher' : 'Pupil')), knop([icoon('sluit'), maak('span', { lang: 'en' }, 'Sign out')], '', logUit))
+      ? maak('div', { class: 'account', 'data-prive': true }, maak('p', {}, maak('b', {}, ik.naam), ik.rol === 'persoonlijk' ? maak('a', { href: 'gratis-account.html' }, 'Gratis account') : maak('span', { lang: 'en' }, { docent: 'Teacher', leerling: 'Pupil' }[ik.rol] ?? 'English Hub')), knop([icoon('sluit'), maak('span', { lang: 'en' }, 'Sign out')], '', logUit))
       : maak('a', { class: 'account inlog', href: '/inloggen.html', lang: 'en' }, icoon('pijl'), 'Sign in'));
   }
 
@@ -264,7 +296,7 @@ const School = (() => {
       return;
     }
     if (rol && !ik) return naarInloggen();
-    if (rol && ik.rol !== rol) return location.replace(thuis(ik.rol));
+    if (rol && ik.rol !== rol) return location.replace(thuis(ik.rol));   // ook iemand met een gratis account komt hier dus niet in
     if (ik) { zone = ik.tijdzone; document.body.classList.toggle('zonder-nl', !ik.nl); }
     try { await bouw({ ik, inhoud, ...rest }); } catch (mis) {
       if (mis.status === 401) return naarInloggen();
@@ -281,7 +313,6 @@ const School = (() => {
   // Hier komen de extra knoppen op de pagina's die er al waren: "Assign" voor de docent, en verdergaan voor de leerling.
 
   const hier = location.pathname.split('/').pop() || 'index.html';
-  const zoek = new URLSearchParams(location.search);
   const klaarzetten = (doel, stijl = 'knop') => maak('a', { class: stijl, href: `lesmaker.html#toevoegen/${doel}`, lang: 'en', 'data-assign': doel }, icoon('opdracht'), 'Assign');
 
   // Zet een knop bij de andere knoppen, en houdt het adres goed als de docent iets anders kiest
@@ -318,10 +349,10 @@ const School = (() => {
     if (ik) zone = ik.tijdzone;
     // Op de schoolserver klopt "Je hebt geen account nodig" niet meer
     for (const p of document.querySelectorAll('footer p')) if (VOET.test(p.textContent)) p.textContent = ik ? 'Je bent ingelogd. Op deze oefenpagina wordt niets opgeslagen.' : 'Je kunt hier oefenen zonder account. Log in om je werk op te slaan.';
-    for (const p of document.querySelectorAll('.held .klein')) if (/zonder account/.test(p.textContent)) p.append(maak('br'), maak('a', { class: 'inlogregel', href: '/inloggen.html', lang: 'en' }, ik ? 'Go to your hub' : 'Sign in to your class'));
+    for (const p of document.querySelectorAll('.held .klein')) if (/zonder account/.test(p.textContent)) p.append(maak('br'), maak('a', { class: 'inlogregel', href: ik ? thuis(ik.rol) : '/inloggen.html', lang: 'en' }, ik ? (ik.rol === 'persoonlijk' ? 'Go to the free lessons' : 'Go to your hub') : 'Sign in to your class'));
 
     const doel = dezeLes();
-    if (ik && doel) document.querySelector('.lesbalk')?.after(maak('div', { class: 'schoolbalk' }, maak('div', {},
+    if (['docent', 'leerling'].includes(ik?.rol) && doel) document.querySelector('.lesbalk')?.after(maak('div', { class: 'schoolbalk' }, maak('div', {},
       ik.rol === 'docent'
         ? [maak('p', {}, t('Use this in a lesson for your class.', 'Gebruik dit in een les voor je klas.')), klaarzetten(doel)]
         : [maak('p', {}, t('This page does not save your answers.', 'Deze pagina bewaart je antwoorden niet.')), maak('a', { class: 'knop', href: `speler.html#kies/${doel}`, lang: 'en' }, 'Practise and save')])));
@@ -447,6 +478,6 @@ const School = (() => {
 
   wie.then((alles) => { zetMenu(alles); if (!SCHOOLPAGINA) return bestaandePagina(alles); }).catch((fout) => console.error(fout));
 
-  return { maak, icoon, t, knop, vraag, ServerFout, nieuwNummer, wie, datum, uur, wanneer, tel, briefje, toonFout, venster, zeker, formulier, veld, kiezer, vink, naarInloggen, terugAdres, thuis, logUit, taalknop, start, foutkaart, markeerMenu,
-    ACTIE, STAND, plaats, hoeveel, standTekst, naarDeel, verderkaart, label, termijn, lesrij, omroep, codelijst };
+  return { VOORBEELD, hier, maak, icoon, t, knop, vraag, ServerFout, nieuwNummer, wie, datum, uur, wanneer, tel, briefje, toonFout, venster, zeker, formulier, veld, kiezer, vink, naarInloggen, terugAdres, thuis, logUit, taalknop, start, foutkaart, markeerMenu,
+    ACTIE, STAND, plaats, hoeveel, standTekst, naarDeel, verderkaart, label, termijn, lesrij, omroep, codelijst, bestandenlijst };
 })();

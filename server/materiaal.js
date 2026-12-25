@@ -359,11 +359,11 @@ function schrijfopdracht({ opdracht: id, kader, controle }) {
 
 // ==================== DE VASTE KOPIE ====================
 
-const MAKERS = { reading: lezen, text: gemaakteTekst, grammar: grammatica, worksheet: werkblad, 'writing-practice': schrijfoefening, writing: schrijfopdracht };
-const VAARDIGHEID = { reading: 'Reading', text: 'Reading', grammar: 'Grammar', worksheet: 'Grammar', 'writing-practice': 'Writing', writing: 'Writing' };
+const MAKERS = { reading: lezen, text: gemaakteTekst, grammar: grammatica, worksheet: werkblad, 'writing-practice': schrijfoefening, writing: schrijfopdracht, library: (bron) => require('./admin/bibliotheek').materiaalVan(bron) };
+const VAARDIGHEID = { reading: 'Reading', text: 'Reading', grammar: 'Grammar', worksheet: 'Grammar', 'writing-practice': 'Writing', writing: 'Writing', library: 'Library' };
 
 // Alleen de gegevens die we kennen gaan mee. Zo kan niemand een vreemd bestand opvragen.
-const VELDEN = { reading: ['thema', 'niveau', 'delen'], text: ['code', 'delen'], grammar: ['les', 'oefening', 'slides'], worksheet: ['les', 'soort', 'code'], 'writing-practice': ['les', 'onderdeel'], writing: ['opdracht', 'kader', 'controle'] };
+const VELDEN = { reading: ['thema', 'niveau', 'delen'], text: ['code', 'delen'], grammar: ['les', 'oefening', 'slides'], worksheet: ['les', 'soort', 'code'], 'writing-practice': ['les', 'onderdeel'], writing: ['opdracht', 'kader', 'controle'], library: ['versie'] };
 
 function maak(bron) {
   const maker = MAKERS[bron?.module];
@@ -393,6 +393,14 @@ function haal(id) {
   const m = rij('SELECT * FROM materiaal WHERE id = ?', id);
   if (!m) throw nietGevonden();
   return { ...m, bron: JSON.parse(m.bron), inhoud: JSON.parse(m.inhoud), sleutel: JSON.parse(m.sleutel) };
+}
+
+// Mag een docent dit klaarzetten? Of mag een leerling hiermee zelf oefenen? De regels staan in admin/toegangsregels.js.
+function eisToegang(ik, bron) {
+  const Bibliotheek = require('./admin/bibliotheek'), Regels = require('./admin/toegangsregels'), leerling = ik.rol === 'leerling';
+  if (bron.module === 'library') return leerling ? Bibliotheek.eisOefenen(ik, bron.versie) : Bibliotheek.eisPakket(ik, bron.versie);
+  const sleutel = Regels.vanBron(bron, leerling);
+  if (sleutel) Regels.eis(ik, sleutel);
 }
 
 // Is de les op de website veranderd sinds deze kopie is gemaakt?
@@ -432,4 +440,4 @@ function keuzes({ module, id, niveau }) {
   throw nietGevonden();
 }
 
-module.exports = { maak, bewaar, haal, isVeranderd, keuzes, VAARDIGHEID, LEESDOEL };
+module.exports = { maak, bewaar, haal, eisToegang, isVeranderd, keuzes, VAARDIGHEID, LEESDOEL };

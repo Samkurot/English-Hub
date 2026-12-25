@@ -151,6 +151,10 @@ CREATE TABLE logboek (op INTEGER NOT NULL, wie TEXT, wat TEXT NOT NULL, over TEX
 -- Een beheerder is een docent die ook de school mag regelen: collega's toevoegen, accounts verwijderen en opruimen.
 ALTER TABLE profielen ADD COLUMN beheerder INTEGER NOT NULL DEFAULT 0;
 `];
+// Alles voor het Admin Dashboard staat in een eigen bestand. Die stappen kun je ook weer terugdraaien.
+const BEHEER = require('./admin/tabellen');
+const BASIS = STAPPEN.length;
+STAPPEN.push(...BEHEER.map((stap) => stap.heen));
 
 // Maakt de tabellen, of voegt toe wat er nog mist. De tabel "user" moet er dan al zijn.
 function werkBij() {
@@ -160,11 +164,22 @@ function werkBij() {
   }
 }
 
+// Haalt de laatste stappen weer weg, tot en met de versie die je kiest. Alleen de stappen van het beheer kunnen terug.
+const versieNu = () => db.prepare('PRAGMA user_version').get().user_version;
+function draaiTerug(naar) {
+  if (!Number.isInteger(naar) || naar < BASIS || naar >= versieNu()) throw new Error(`Kies een versie van ${BASIS} tot en met ${versieNu() - 1}. De database heeft nu versie ${versieNu()}.`);
+  samen(() => { for (let versie = versieNu(); versie > naar; versie--) db.exec(`${BEHEER[versie - BASIS - 1].terug} PRAGMA user_version = ${versie - 1};`); });
+}
+const stappenNa = (naar) => BEHEER.map((stap, i) => ({ versie: BASIS + i + 1, naam: stap.naam })).filter((stap) => stap.versie > naar && stap.versie <= versieNu());
+
 // ---------- Korte namen om de database te gebruiken ----------
 
 const bewaard = new Map();   // elke opdracht aan de database hoeft maar één keer gelezen te worden
 function zin(sql) {
-  if (!bewaard.has(sql)) bewaard.set(sql, db.prepare(sql));
+  if (!bewaard.has(sql)) {
+    if (bewaard.size >= 1500) bewaard.delete(bewaard.keys().next().value);   // lijsten met filters geven steeds een andere zin
+    bewaard.set(sql, db.prepare(sql));
+  }
   return bewaard.get(sql);
 }
 const rij = (sql, ...waarden) => zin(sql).get(...waarden);      // één rij, of niets
@@ -187,4 +202,4 @@ function samen(werk) {
 
 const noteer = (wie, wat, over = null) => doe('INSERT INTO logboek (op, wie, wat, over) VALUES (?, ?, ?, ?)', Date.now(), wie, wat, over);
 
-module.exports = { db, werkBij, rij, rijen, doe, samen, noteer };
+module.exports = { db, werkBij, draaiTerug, stappenNa, versieNu, rij, rijen, doe, samen, noteer };

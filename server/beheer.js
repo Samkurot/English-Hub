@@ -20,6 +20,11 @@
 //   node server/beheer.js microsoft <tenant-id>            de school koppelen aan Microsoft
 //   node server/beheer.js back-up                          nu een back-up maken
 //
+// Voor het Admin Dashboard:
+//   node server/beheer.js eigenaar <account>               een eenmalige code om dit account eigenaar te maken
+//   node server/beheer.js tweestap-uit <account>           telefoon en herstelcodes kwijt? Dan stel je de tweede stap opnieuw in.
+//   node server/beheer.js terugdraaien <versie>            de tabellen van het dashboard weghalen. Met --echt gebeurt het ook echt.
+//
 // <account> is de gebruikersnaam, of het id uit het overzicht.
 // Zet --school <id> erachter als er meer scholen zijn.
 
@@ -31,7 +36,7 @@ const instellingen = require('./instellingen');
 const Inloggen = require('./inloggen');
 const School = require('./school');
 const Kopie = require('./kopie');
-const { werkBij, rij, rijen, doe, samen, noteer } = require('./database');
+const { werkBij, versieNu, draaiTerug, stappenNa, rij, rijen, doe, samen, noteer } = require('./database');
 
 // Wat er achter de opdracht staat
 let echt, schoolKeuze, eerste, tweede;
@@ -45,7 +50,9 @@ function deSchool() {
   return stop(scholen.length ? 'Er zijn meer scholen. Zet --school <id> erachter.' : 'Er is nog geen school. Maak er eerst een: node server/beheer.js school "Naam"');
 }
 const account = (wie) => rij('SELECT u.id, u.name AS naam, u.username AS gebruikersnaam, p.rol, p.school_id FROM user u JOIN profielen p ON p.gebruiker_id = u.id WHERE u.username = ? OR u.id = ?', String(wie ?? '').toLowerCase(), String(wie ?? '')) ?? stop('Dit account bestaat niet.');
-const alsBeheer = (schoolId) => ({ id: 'beheer', schoolId });
+const alsBeheer = (schoolId) => ({ id: 'beheer', schoolId, platform: true });
+// Ook een medewerker van English Hub zonder school
+const elkAccount = (wie) => rij('SELECT id, name AS naam, username AS gebruikersnaam FROM user WHERE username = ? OR id = ?', String(wie ?? '').toLowerCase(), String(wie ?? '')) ?? stop('Dit account bestaat niet.');
 const toonCode = ({ code, verloopt }) => console.log(`Activatiecode: ${code}\nGeldig tot: ${new Date(verloopt).toLocaleString('nl-NL')}\nDeze code zie je maar één keer. Geef hem persoonlijk door.`);
 
 const OPDRACHTEN = {
@@ -93,6 +100,27 @@ const OPDRACHTEN = {
   },
   microsoft() { if (!/^[0-9a-f-]{36}$/i.test(eerste ?? '')) stop('Zet het tenant-id van de school erachter.'); doe('UPDATE scholen SET ms_tenant = ? WHERE id = ?', eerste, deSchool().id); console.log('De school is gekoppeld. Vul ook MS_CLIENT_ID, MS_CLIENT_SECRET en MS_TENANT_ID in bij de server.'); },
   'back-up'() { const kopie = Kopie.maakKopie(); console.log(kopie ? `Klaar: ${kopie.naam}` : 'Deze database staat alleen in het geheugen. Daar maken we geen back-up van.'); },
+  // De eerste eigenaar. Dit kan maar één keer, en de persoon moet daarna zelf inloggen met wachtwoord en tweede stap.
+  eigenaar() {
+    const a = elkAccount(eerste), { code, verloopt } = require('./admin/tweestap').maakEigenaarcode(a.id);
+    console.log(`Eenmalige code voor ${a.naam} (${a.gebruikersnaam}): ${code}\nGeldig tot: ${new Date(verloopt).toLocaleTimeString('nl-NL', { timeStyle: 'short' })}\n\n1. Log in met dit account op ${instellingen.adres}/inloggen.html\n2. Open ${instellingen.adres}/admin\n3. Stel de tweede stap in met een app op je telefoon.\n4. Typ daarna deze code.\n\nWie deze code heeft, heeft ook het wachtwoord van dit account nodig. Deel hem met niemand.`);
+  },
+  'tweestap-uit'() {
+    const a = elkAccount(eerste);
+    samen(() => { doe('DELETE FROM twoFactor WHERE userId = ?', a.id); doe('UPDATE user SET twoFactorEnabled = 0 WHERE id = ?', a.id); doe('DELETE FROM session WHERE userId = ?', a.id); doe('DELETE FROM beheersessies WHERE gebruiker_id = ?', a.id); require('./admin/logboek').leg(null, { handeling: 'tweede stap uitgezet op de server', soort: 'medewerker', id: a.id }); });
+    console.log(`De tweede stap van ${a.naam} staat uit. Bij het openen van /admin stel je hem opnieuw in.`);
+  },
+  // Haalt de tabellen van het dashboard weer weg. Scholen, schoolaccounts, klassen en werk van leerlingen blijven staan.
+  terugdraaien() {
+    const naar = Number(eerste), stappen = Number.isInteger(naar) ? stappenNa(naar) : [];
+    if (!stappen.length) stop(`De database heeft versie ${versieNu()}. Kies een lager nummer, minstens 2. Versie 2 is van voor het dashboard.`);
+    console.log(`Van versie ${versieNu()} terug naar ${naar}. Dit gaat weg:\n${stappen.map((s) => `  - ${s}`).join('\n')}\nScholen, schoolaccounts, klassen en werk van leerlingen blijven staan. Gratis persoonlijke accounts horen bij versie 7 en gaan dus ook weg.`);
+    if (!echt) return console.log('Er is nog niets veranderd. Sluit eerst de server. Zet dan --echt erachter om het echt te doen.');
+    const kopie = Kopie.maakKopie();
+    if (kopie) console.log(`Eerst is er een back-up gemaakt: ${kopie.naam}`);
+    draaiTerug(naar);
+    console.log('Klaar. Let op: start je deze versie van de server weer, dan komen de tabellen terug, maar leeg.');
+  },
 };
 
 async function voerUit(invoer) {

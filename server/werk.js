@@ -15,6 +15,7 @@ const { variantVan, tijdenVoor } = require('./lessen');
 const Materiaal = require('./materiaal');
 const Nakijken = require('./nakijken');
 const { telWoorden } = require('../js/briefcontrole.js');
+const Functies = require('./admin/functies');
 
 const LANGSTE_TEKST = 20000;
 
@@ -58,9 +59,11 @@ const laatste = (leerlingId, onderdeelId) => rij('SELECT * FROM pogingen WHERE l
 function begin(ik, onderdeelId) {
   const plaats = plaatsVan(ik, onderdeelId);
   const bestaand = laatste(ik.id, plaats.onderdeel.id);
-  if (bestaand) return { pogingId: bestaand.id };
+  if (bestaand) return { pogingId: bestaand.id };   // wat al begonnen is, gaat altijd door
   eisOpen(plaats);
-  return { pogingId: nieuwePoging({ leerlingId: ik.id, onderdeelId: plaats.onderdeel.id, materiaal: Materiaal.haal(plaats.onderdeel.materiaal_id), soort: 'eerste', nummer: 1 }) };
+  const materiaal = Materiaal.haal(plaats.onderdeel.materiaal_id);
+  Functies.eis(ik, Functies.VOOR_LEERLING[materiaal.module], { klaargezet: true });
+  return { pogingId: nieuwePoging({ leerlingId: ik.id, onderdeelId: plaats.onderdeel.id, materiaal, soort: 'eerste', nummer: 1 }) };
 }
 
 // Zelf oefenen: hetzelfde materiaal, maar buiten de klas. Alleen de leerling ziet dit.
@@ -68,20 +71,30 @@ function oefen(ik, bron) {
   const materiaalId = Materiaal.bewaar(bron);
   const bezig = rij("SELECT id FROM pogingen WHERE leerling_id = ? AND onderdeel_id IS NULL AND materiaal_id = ? AND status = 'bezig'", ik.id, materiaalId);
   if (bezig) return { pogingId: bezig.id };
+  Functies.eis(ik, Functies.VOOR_LEERLING[bron.module]);
+  Materiaal.eisToegang(ik, bron);
   const { hoogste } = rij('SELECT COALESCE(MAX(nummer), 0) AS hoogste FROM pogingen WHERE leerling_id = ? AND onderdeel_id IS NULL AND materiaal_id = ?', ik.id, materiaalId);
   return { pogingId: nieuwePoging({ leerlingId: ik.id, onderdeelId: null, materiaal: Materiaal.haal(materiaalId), soort: hoogste ? 'opnieuw' : 'eerste', nummer: hoogste + 1 }) };
+}
+
+// Zit je niet meer in deze klas? Dan blijft ingeleverd werk met feedback te lezen. Verder werken kan daar niet.
+function oudWerk(ik, poging) {
+  if (!poging.onderdeel_id || poging.status !== 'ingeleverd') return null;
+  const uitgave = rij(`SELECT u.*, k.naam AS klas FROM uitgaven u JOIN klassen k ON k.id = u.klas_id JOIN varianten v ON v.uitgave_id = u.id JOIN onderdelen o ON o.variant_id = v.id
+    JOIN klasleden l ON l.klas_id = k.id AND l.leerling_id = ? AND l.status = 'verwijderd' JOIN beoordelingen b ON b.poging_id = ? AND b.vrijgegeven_op IS NOT NULL WHERE o.id = ? AND u.ingetrokken_op IS NULL`, ik.id, poging.id, poging.onderdeel_id);
+  return uitgave ? { uitgave, tijden: { ...tijdenVoor(uitgave, ik.id), gesloten: true } } : null;
 }
 
 // Alles wat de leerling nodig heeft om verder te gaan
 function bekijk(ik, pogingId) {
   const poging = pogingVanLeerling(ik, pogingId);
-  const plaats = plaatsBij(ik, poging);
+  const plaats = oudWerk(ik, poging) ?? plaatsBij(ik, poging);
   const m = Materiaal.haal(poging.materiaal_id);
   const conflict = poging.status === 'bezig' ? rij('SELECT id, werk, gemaakt FROM conflicten WHERE poging_id = ? AND opgelost_op IS NULL ORDER BY gemaakt DESC', poging.id) : null;
   return {
     poging: { id: poging.id, nummer: poging.nummer, soort: poging.soort, status: poging.status, revisie: poging.revisie, opgeslagen: poging.opgeslagen_op, ingeleverd: poging.ingeleverd_op, gedeeld: Boolean(poging.gedeeld) },
     werk: JSON.parse(poging.werk),
-    materiaal: { soort: m.soort, module: m.module, titel: m.titel, ondertitel: m.ondertitel, niveau: m.niveau, aantal: m.aantal, inhoud: m.inhoud, ...(!plaats && { bron: m.bron }) },
+    materiaal: { soort: m.soort, module: m.module, titel: m.titel, ondertitel: m.ondertitel, niveau: m.niveau, aantal: m.aantal, inhoud: m.inhoud, ...(!plaats && { bron: m.bron }), ...(m.module === 'library' && { bestanden: require('./admin/bibliotheek').bestandenBij(ik, m.bron.versie, plaats?.uitgave.id) }) },
     les: plaats && { uitgaveId: plaats.uitgave.id, titel: plaats.uitgave.titel, instructie: plaats.uitgave.instructie, klas: plaats.uitgave.klas, streef: plaats.tijden.streef, sluit: plaats.tijden.sluit, gesloten: plaats.tijden.gesloten },
     conflict: conflict ? { id: conflict.id, werk: JSON.parse(conflict.werk), gemaakt: conflict.gemaakt } : null,
     feedback: feedbackVoor(poging, m, plaats?.uitgave),

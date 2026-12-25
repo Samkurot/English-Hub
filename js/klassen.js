@@ -279,7 +279,7 @@
 
     function tekenKop() {
       const vrij = les.leerlingen.some((l) => l.delen.some((d) => d.soort === 'vragen' && d.nakijken.length));
-      tekenOpnieuw(kop, [maak('div', {}, terugNaar(`#klas/${les.klas.id}`, les.klas.naam), maak('h1', {}, les.titel), maak('p', {}, tijdregel(les)), les.ingetrokken && maak('p', { class: 'telaat' }, 'Hidden: pupils cannot see this lesson.')),
+      tekenOpnieuw(kop, [maak('div', {}, terugNaar(`#klas/${les.klas.id}`, les.klas.naam), maak('h1', {}, les.titel), maak('p', {}, les.toets && 'Test · ', tijdregel(les)), les.ingetrokken && maak('p', { class: 'telaat' }, 'Hidden: pupils cannot see this lesson.')),
         maak('div', { class: 'knoppen' }, vrij && knop('Release results', 'knop', async () => { if (await zeker('Release the results?', t('Pupils who handed in their answers can then see their result.', 'Leerlingen die hun antwoorden hebben ingeleverd, kunnen dan hun uitslag zien.'), 'Release results')) { const { aantal } = await vraag('POST', `/api/uitgaven/${id}/vrijgeven`); briefje(`${tel(aantal, 'result')} released.`); await ververs(); } }, { 'data-sleutel': 'vrij' }),
           knop('Dates', 'knop lijn', () => wijzigDatums(les, ververs), { 'data-sleutel': 'datums' }), knop('See the lesson', 'knop lijn', () => toonOnderdelen(les), { 'data-sleutel': 'delen' }),
           knop(les.ingetrokken ? 'Show again' : 'Hide lesson', 'knop lijn', async () => {
@@ -419,11 +419,31 @@
         await stuur('terug'); await verder('The work is returned. The pupil can improve it now.', 'Het werk is teruggegeven. De leerling kan het nu verbeteren.');
       })));
     inhoud.replaceChildren(kop, maak('div', { class: 'nakijken' }, werkkant, formuliervak));
+    if (schrijven) { const aivak = maak('div', { class: 'aivak' }); opmerking.closest('.veld').before(aivak); toonVoorstel(aivak, id, opmerking).catch(() => aivak.remove()); }
 
     // Ga je weg? Dan bewaren we je feedback, maar de leerling ziet hem nog niet
     verlaat = async () => { if (!gewijzigd) return; if (vrij) { if (!(await zeker('Leave without saving?', 'You changed your feedback, but did not save it.', 'Leave', 'Stay here'))) throw new Error('blijf'); } else await stuur('bewaar'); };
     dicht = () => gewijzigd;
   }
+  // Een voorstel voor feedback. De docent leest het, past het aan en beslist. Er wordt nooit iets vanzelf verstuurd.
+  // Hoort AI niet bij het pakket, of is de limiet bereikt? Dan staat hier waarom. Zelf feedback schrijven kan altijd.
+  async function toonVoorstel(vak, id, opmerking) {
+    const uit = maak('div', { role: 'status' });
+    const zet = (stand) => {
+      const [en, nl] = stand.mag ? [`You can ask for ${tel(stand.over, 'more suggestion')} in this period.`, `Je kunt in deze periode nog ${stand.over} keer een voorstel vragen.`] : [stand.en, stand.nl];
+      vak.replaceChildren(maak('h3', {}, 'Suggestion by AI'), maak('p', { class: 'zacht' }, t(en, nl)), ...(stand.mag ? [maak('div', {}, vraagknop)] : []), uit);
+    };
+    const vraagknop = knop('Suggest feedback', 'knop lijn', async () => {
+      try {
+        const { voorstel, over, proef } = await vraag('POST', `/api/nakijken/${id}/ai`, { verzoekId: School.nieuwNummer() });
+        zet({ mag: over === null || over > 0, over, en: 'The limit for this period has been reached. You can still write your own feedback.', nl: 'De limiet voor deze periode is bereikt. Je kunt gewoon zelf feedback schrijven.' });
+        uit.replaceChildren(maak('div', { class: 'voorstel' }, voorstel), ...(proef ? [maak('p', { class: 'zacht' }, t('This is a test answer. No real AI was used, and nothing left this server.', 'Dit is een testantwoord. Er is geen echte AI gebruikt en er is niets verstuurd.'))] : []),
+          knop('Use this text', 'knop lijn', () => { opmerking.value = [opmerking.value.trim(), voorstel].filter(Boolean).join('\n\n').slice(0, 4000); opmerking.dispatchEvent(new Event('input')); opmerking.focus(); briefje('Added to your comment. Read it and change it first.', 'Toegevoegd aan je opmerking. Lees het eerst en pas het aan.'); }));
+      } catch (fout) { if (fout.status === 401) throw fout; uit.replaceChildren(maak('p', { class: 'foutmelding' }, t(fout.message, fout.nl))); }
+    });
+    zet(await vraag('GET', `/api/nakijken/${id}/ai`));
+  }
+
   let dicht = null;
   window.addEventListener('beforeunload', (gebeurtenis) => { if (dicht?.()) gebeurtenis.preventDefault(); });
   window.addEventListener('school-wil-uit', (gebeurtenis) => { if (!dicht?.()) return; gebeurtenis.preventDefault(); verlaat().then(() => { dicht = null; return School.logUit(); }).catch(toonFout); });

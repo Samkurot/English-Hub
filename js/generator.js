@@ -172,9 +172,9 @@ async function startGenerator(overzicht) {
       return true;
     } catch (fout) {
       console.error(fout);
-      pak('fout').textContent = oudeCode
+      pak('fout').textContent = fout.dicht ?? (oudeCode
         ? 'Met deze code lukt het niet. Kijk of het onderwerp, de soort en de code kloppen.'
-        : 'Het werkblad kon niet worden gemaakt. Controleer je internet en probeer het nog een keer.';
+        : 'Het werkblad kon niet worden gemaakt. Controleer je internet en probeer het nog een keer.');
       return false;
     }
   }

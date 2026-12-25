@@ -257,10 +257,13 @@
 .rondje { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--navy); color: #fff; }
 
 @media (min-width: 62rem) {
-  .poort { display: grid; grid-template-columns: minmax(24rem, 5fr) 7fr; }
-  .poortkop { display: flex; flex-direction: column; padding: 2rem 3rem 3rem; }
+  .poort { display: grid; grid-template-columns: minmax(24rem, 5fr) 7fr; grid-template-rows: auto 1fr; }
+  /* Een mededeling staat boven het formulier. Staat er geen, dan neemt dat vak ook geen plaats in. */
+  .poort > :is(.bovenmeldingen, main) { grid-column: 2; }
+  .poort > main { grid-row: 2; }
+  .poortkop { display: flex; grid-row: 1 / -1; flex-direction: column; padding: 2rem 3rem 3rem; }
   .poortkop .merk { align-self: flex-start; }
-  .poorttekst { margin-block: auto; }
+  .poorttekst { position: sticky; top: 34vh; margin-block: 24vh auto; }
   .poort main { display: grid; align-content: center; padding: 3rem 2rem; }
 }
 
@@ -559,3 +562,114 @@ div:has(> .volgtabel) + p { margin-top: 0.9rem; }
 .schoolwerk summary { min-height: 2.75rem; margin-top: 0.5rem; padding-block: 0.6rem; color: var(--blauw-donker); font-weight: 700; cursor: pointer; }
 .handleiding pre { margin-block: 0.9rem; padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: 10px; background: var(--mist); white-space: pre-wrap; overflow-wrap: anywhere; }
 .handleiding pre code { padding: 0; background: none; }
+
+
+/* ==================== WAT DE EIGENAAR INSTELT ==================== */
+/* Hier hoort js/aanbod.js bij: mededelingen, onderhoud, het voorbeeld en de kleur van het platform. */
+
+.bovenmeldingen { display: grid; gap: 0.75rem; max-width: 84rem; margin-inline: auto; padding-inline: max(1rem, env(safe-area-inset-left)); }
+.bovenmeldingen:not(:empty) { padding-top: 1rem; }
+.bovenmeldingen .waarschuwing { display: flex; gap: 0.75rem; }
+.bovenmeldingen .waarschuwing p { margin: 0; }
+.bovenmeldingen .i { flex: none; margin-top: 0.15rem; }
+.mededeling { flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.mededeling > div { flex: 1 1 18rem; }
+body > .bovenmeldingen { position: relative; z-index: 6; }
+body:has(> .top) > .bovenmeldingen:not(:empty) { padding-block: 5rem 0; margin-bottom: -4.5rem; color: var(--inkt); }
+.voorbeeldmelding { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; padding: 0.8rem 1rem; border: 2px dashed #c77a2a; border-radius: 12px; background: #fff6eb; }
+.voorbeeldmelding p { margin: 0; }
+.schoolbalk.los { display: flex; gap: 0.6rem; padding: 0.8rem 1rem; border-radius: 12px; background: var(--blauw-licht); }
+.schoolbalk.los .i { flex: none; margin-top: 0.15rem; }
+.zij .beheerlink { display: flex; align-items: center; gap: 0.75rem; min-height: 2.75rem; margin-top: auto; padding-inline: 0.75rem; border-radius: 10px; font-weight: 700; }
+.zij.donker .beheerlink { color: #fff; }
+.zij .beheerlink + .account { margin-top: 0.4rem; }
+
+/* De eigenaar kiest de kleur bij Instellingen. Witte letters blijven op al deze kleuren goed leesbaar. */
+[data-kleur="koningsblauw"] { --navy: #14286b; --navy-2: #1e3a8a; --navy-3: #2b4fae; }
+[data-kleur="staalblauw"] { --navy: #1a3142; --navy-2: #254658; --navy-3: #315a74; }
+
+@media (min-width: 62rem) { .bovenmeldingen { padding-inline: 2rem; } }
+@media (hover: hover) and (pointer: fine) { .zij.donker .beheerlink:hover { background: var(--navy-2); } .zij.licht .beheerlink:hover { background: var(--mist); } }
+@media print { .bovenmeldingen { display: none; } }
+
+
+/* ==================== DE PRIJSPAGINA ==================== */
+
+.prijsvlak { padding-bottom: 3rem; }
+.prijsvlak .sectie { padding-block: 2.25rem 0; scroll-margin-top: 1rem; }
+.prijsvlak .sectie > h2 { margin-bottom: 1rem; }
+.prijsvlak .sectie > .zacht { margin-top: 0.9rem; }
+.prijskaarten { display: grid; gap: 1rem; }
+.prijskaart { display: grid; align-content: start; gap: 0.7rem; }
+.prijskaart > * { margin: 0; }
+.prijskaart h3 { font-size: 1.4375rem; }
+.prijskaart .bedrag b { display: block; font-size: 2.1rem; line-height: 1.15; }
+.prijskaart .erbij { font-weight: 700; }
+.prijskaart ul { display: grid; gap: 0.45rem; padding: 0; list-style: none; }
+.prijskaart li { display: flex; gap: 0.6rem; }
+.prijskaart li .i { flex: none; margin-top: 0.15rem; color: var(--blauw); }
+.rekenaar > div:not(:empty) { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.rekenaar .veld input { max-width: 14rem; }
+.prijstabel th[scope="row"] { text-align: left; }
+.vraaglijst { display: grid; padding-block: 0.4rem; }
+.vraaglijst details + details { border-top: 1px solid var(--lijn); }
+.vraaglijst summary { min-height: 2.75rem; padding-block: 0.85rem; font-weight: 700; cursor: pointer; }
+.vraaglijst details p { max-width: 44rem; margin: 0 0 1rem; }
+.contactlijst { display: grid; gap: 0.75rem; margin: 0; }
+.contactlijst dt { font-weight: 700; }
+.contactlijst dd { margin: 0; white-space: pre-line; }
+@media (min-width: 62rem) { .prijskaarten { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+
+/* ==================== BIBLIOTHEEK EN HELP ==================== */
+
+.bestandenrij { display: grid; margin: 0.4rem 0 0; padding: 0; list-style: none; }
+.bestandenrij li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.75rem; }
+.bestandenrij .link { min-height: 2.75rem; overflow-wrap: anywhere; }
+.docenttekst, .berichttekst { white-space: pre-line; overflow-wrap: anywhere; }
+.leskaart-klas details { margin-top: 0.4rem; }
+.leskaart-klas summary, .gesprek + details summary { min-height: 2.75rem; padding-block: 0.6rem; color: var(--blauw-donker); font-weight: 700; cursor: pointer; }
+.gesprek { display: grid; gap: 0.75rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.gesprek li { max-width: 46rem; padding: 0.8rem 1rem; border-radius: 12px; background: var(--mist); }
+.gesprek li.team { background: var(--blauw-licht); }
+.gesprek p { margin: 0; }
+.aivak { display: grid; gap: 0.75rem; padding: 0.9rem 1rem; border-radius: 12px; background: var(--mist); }
+.aivak p { margin: 0; }
+.aivak .voorstel { padding: 0.8rem 1rem; border: 1px solid var(--lijn); border-radius: 10px; background: var(--wit); white-space: pre-line; }
+.proeflijst + h3 { margin-top: 1.25rem; }
+.prijstabel tbody th { background: none; color: var(--inkt); font-weight: 700; }
+
+
+/* ==================== GRATIS TOOLS & LESSEN ==================== */
+
+.vrijlijst { display: grid; gap: 1rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.vrijkaart { display: flex; flex-direction: column; gap: 0.7rem; }
+.vrijkaart > * { margin: 0; }
+.vrijkaart > .knoppen { align-items: center; margin-top: auto; padding-top: 0.35rem; }
+.vrijkop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 0.9rem; }
+.vrijkop h3 { font-size: 1.3125rem; line-height: 1.3; overflow-wrap: anywhere; }
+.vrijkop p { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0; }
+.vrijkaart .tijdelijk { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; }
+.vrijkaart .tijdelijk .i { flex: none; color: var(--blauw); }
+.ster { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0 0.9rem; border: 1.5px solid var(--rand); border-radius: 12px; background: var(--wit); color: var(--inkt); font: inherit; font-weight: 700; cursor: pointer; }
+.ster span { font-size: 1.35rem; line-height: 1; }
+.ster[aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw-licht); color: var(--blauw-donker); }
+.accountregel { margin: 1.5rem 0 0; }
+.keuzevakje { margin: 0; padding: 0; border: 0; }
+.keuzevakje legend { padding: 0; font-weight: 700; }
+.poort .uitlegvak { padding: 0.9rem 1rem; border-radius: 12px; background: var(--mist); }
+.poort .uitlegvak > * + * { margin-top: 0.5rem; }
+.poort .uitlegvak ul { display: grid; gap: 0.35rem; padding-left: 1.3rem; list-style: disc; }
+.favorieten { display: grid; gap: 0.25rem; margin: 0; padding: 0; list-style: none; }
+.favorieten li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
+.favorieten button.link { padding: 0; border: 0; background: none; font: inherit; font-weight: 700; cursor: pointer; }
+.filterkaart { display: grid; gap: 0.75rem; margin-top: 1.5rem; }
+.filterkaart > p { margin: 0; }
+.vrijeles { display: grid; gap: 1.25rem; }
+.vrijeles > div:empty { display: none; }
+.uitslagbalk { display: grid; gap: 0.3rem; }
+.uitslagbalk > * { margin: 0; }
+.herstelcode { padding: 0.9rem 1rem; border: 1.5px dashed var(--blauw); border-radius: 12px; background: var(--wit); font-size: 1.5rem; font-weight: 700; letter-spacing: 0.06em; text-align: center; overflow-wrap: anywhere; }
+@media (min-width: 44rem) { .vrijlijst { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 72rem) { .vrijlijst { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (hover: hover) and (pointer: fine) { .ster:hover { border-color: var(--blauw); background: var(--blauw-licht); } }

@@ -125,7 +125,7 @@ function mijnLes(ik, uitgaveId) {
 const UITSLAGEN = `SELECT p.id AS pogingId, p.nummer AS poging, p.soort AS versie, p.ingeleverd_op AS ingeleverd, u.id AS lesId, u.titel AS les, k.naam AS klas, m.module, m.soort, m.titel, m.ondertitel, m.niveau, m.bron,
     b.score, b.max, b.doelen, b.opmerking, b.volgende_stap AS volgendeStap, b.actie, b.vrijgegeven_op AS op
   FROM beoordelingen b JOIN pogingen p ON p.id = b.poging_id JOIN materiaal m ON m.id = p.materiaal_id JOIN onderdelen o ON o.id = p.onderdeel_id JOIN varianten v ON v.id = o.variant_id
-    JOIN uitgaven u ON u.id = v.uitgave_id JOIN klassen k ON k.id = u.klas_id JOIN klasleden l ON l.klas_id = k.id AND l.leerling_id = p.leerling_id AND l.status = 'lid'
+    JOIN uitgaven u ON u.id = v.uitgave_id JOIN klassen k ON k.id = u.klas_id JOIN klasleden l ON l.klas_id = k.id AND l.leerling_id = p.leerling_id AND l.status IN ('lid', 'verwijderd')
   WHERE p.leerling_id = ? AND b.vrijgegeven_op IS NOT NULL AND u.ingetrokken_op IS NULL ORDER BY b.vrijgegeven_op DESC`;
 
 const uitslagenVan = (ik) => rijen(UITSLAGEN, ik.id).map(({ bron, doelen, ...u }) => ({ ...u, vaardigheid: VAARDIGHEID[u.module], doelen: doelen ? JSON.parse(doelen) : {}, bron: JSON.parse(bron) }));
@@ -189,7 +189,7 @@ function lesOverzicht(ik, uitgaveId) {
   return {
     bijgewerkt: nu(), id: uitgave.id, lesId: uitgave.les_id, titel: uitgave.titel, instructie: uitgave.instructie, leerdoel: uitgave.leerdoel,
     klas: { id: uitgave.klas_id, naam: uitgave.klas.naam }, start: uitgave.start_op, streef: uitgave.streef_op, sluit: uitgave.sluit_op, lokaal: lokaleTijden(uitgave, ik.tijdzone),
-    vrijgave: uitgave.vrijgave, ingetrokken: Boolean(uitgave.ingetrokken_op), gepland: uitgave.start_op > nu(),
+    vrijgave: uitgave.vrijgave, toets: uitgave.toets === 1, ingetrokken: Boolean(uitgave.ingetrokken_op), gepland: uitgave.start_op > nu(),
     varianten: rijen('SELECT id, naam, niveau, voor FROM varianten WHERE uitgave_id = ? ORDER BY volgorde', uitgave.id).map((v) => ({ ...v, delen: rijen(DELEN, v.id).map((d) => ({ id: d.id, titel: d.titel, ondertitel: d.ondertitel, niveau: d.niveau, soort: d.soort, aantal: d.aantal, verplicht: Boolean(d.verplicht), materiaalId: d.materiaalId })) })),
     aantallen, nakijken: leerlingen.reduce((som, l) => som + l.delen.reduce((s, d) => s + d.nakijken.length, 0), 0),
     leerlingen, inzicht: inzicht(`v.uitgave_id = ?`, uitgave.klas_id, uitgave.id),

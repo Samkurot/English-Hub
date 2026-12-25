@@ -11,6 +11,8 @@ const { Fout, nietGevonden, ongeldig, nieuwId, nu, tekst, keuze, NIVEAUS } = req
 const { klasVanDocent, uitgaveVanDocent, lesVanDocent, leerlingVanDocent } = require('./toegang');
 const { naarGetal, naarLokaal } = require('./tijd');
 const Materiaal = require('./materiaal');
+const Functies = require('./admin/functies');
+const Generators = () => require('./admin/generators');   // pas laden als het nodig is: de bestanden verwijzen naar elkaar
 
 
 // ==================== DE LES VOORBEREIDEN ====================
@@ -19,7 +21,7 @@ const kort = 'id, soort, module, titel, ondertitel, niveau, aantal, punten';
 const materiaalKort = (id) => rij(`SELECT ${kort} FROM materiaal WHERE id = ?`, id);
 
 // Leest de varianten en onderdelen uit een aanvraag, en laat alleen door wat klopt
-function leesInhoud(body) {
+function leesInhoud(body, oud = null) {
   const varianten = (Array.isArray(body.varianten) ? body.varianten : []).slice(0, 6).map((v, i) => ({
     id: /^[a-z0-9-]{1,40}$/i.test(v.id ?? '') ? v.id : nieuwId(),
     naam: tekst(v.naam, { naam: 'variant name', max: 60, leeg: true }) || `Variant ${i + 1}`,
@@ -29,6 +31,8 @@ function leesInhoud(body) {
       return { id: /^[a-z0-9-]{1,40}$/i.test(o.id ?? '') ? o.id : nieuwId(), materiaalId: String(o.materiaalId), verplicht: o.verplicht !== false };
     }),
   }));
+  // De eigenaar van English Hub kiest hoeveel opdrachten uit één generator in een les passen
+  Generators().eisAantal(varianten.map((v) => v.onderdelen.map((o) => materiaalKort(o.materiaalId).module)), (oud?.varianten ?? []).map((v) => v.onderdelen.map((o) => materiaalKort(o.materiaalId)?.module)));
   return { varianten: varianten.length ? varianten : [{ id: nieuwId(), naam: 'Everyone', niveau: null, onderdelen: [] }] };
 }
 
@@ -49,7 +53,7 @@ function maak(ik, body) {
 function bewaar(ik, id, body) {
   const les = lesVanDocent(ik, id);
   if (body.revisie !== les.revisie) throw new Fout(409, 'les-veranderd', 'This lesson was changed in another window. Reload the page to see the newest version.', 'Deze les is in een ander venster veranderd. Laad de pagina opnieuw om de nieuwste versie te zien.');
-  doe('UPDATE lessen SET titel = ?, instructie = ?, leerdoel = ?, niveau = ?, inhoud = ?, revisie = revisie + 1, gewijzigd = ? WHERE id = ?', ...leesKop(body), JSON.stringify(leesInhoud(body)), nu(), les.id);
+  doe('UPDATE lessen SET titel = ?, instructie = ?, leerdoel = ?, niveau = ?, inhoud = ?, revisie = revisie + 1, gewijzigd = ? WHERE id = ?', ...leesKop(body), JSON.stringify(leesInhoud(body, JSON.parse(les.inhoud))), nu(), les.id);
   return { revisie: les.revisie + 1, gewijzigd: nu() };
 }
 
@@ -103,6 +107,10 @@ function leesTijden(ik, body, start) {
 function publiceer(ik, lesId, body) {
   const les = lesVanDocent(ik, lesId);
   const { varianten } = JSON.parse(les.inhoud);
+  // Hoort dit bij het pakket van de school? Een toets is een aparte functie.
+  const toets = body.toets === true;
+  for (const functie of new Set(['opdrachten', ...(toets ? ['toetsen'] : []), ...varianten.flatMap((v) => v.onderdelen.map((o) => Functies.VAN_MODULE[Materiaal.haal(o.materiaalId).module]))])) Functies.eis(ik, functie);
+  for (const v of varianten) for (const o of v.onderdelen) Materiaal.eisToegang(ik, Materiaal.haal(o.materiaalId).bron);
   const start = body.wanneer === 'later' ? naarGetal(tekst(body.start, { naam: 'start', max: 16 }), ik.tijdzone) : nu();
   if (body.wanneer === 'later' && start <= nu()) throw ongeldig('Choose a start time in the future, or choose “Publish now”.', 'Kies een starttijd in de toekomst, of kies “Publish now”.');
   const { streef, sluit } = leesTijden(ik, body, start);
@@ -152,16 +160,17 @@ function publiceer(ik, lesId, body) {
   }
   if (dubbel.length && body.bevestigd !== true) throw new Fout(409, 'dubbel', 'Some pupils would get this lesson twice.', 'Sommige leerlingen krijgen deze les dubbel.', { dubbel });
 
-  const vrijgave = keuze(body.vrijgave, ['direct', 'docent'], 'direct');
+  const vrijgave = toets ? 'docent' : keuze(body.vrijgave, ['direct', 'docent'], 'direct');   // bij een toets ziet niemand de uitslag voordat de docent hem vrijgeeft
   const uit = samen(() => [...perKlas.values()].map(({ klas, gekozen, heel, namen }) => {
     const id = nieuwId();
-    doe(`INSERT INTO uitgaven (id, les_id, klas_id, titel, instructie, leerdoel, start_op, streef_op, sluit_op, vrijgave, toon_antwoorden, gemaakt_door, gemaakt)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, id, les.id, klas.id, les.titel, les.instructie, les.leerdoel, start, streef, sluit, vrijgave, body.toonAntwoorden === false ? 0 : 1, ik.id, nu());
+    doe(`INSERT INTO uitgaven (id, les_id, klas_id, titel, instructie, leerdoel, start_op, streef_op, sluit_op, vrijgave, toon_antwoorden, gemaakt_door, gemaakt, toets)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, id, les.id, klas.id, les.titel, les.instructie, les.leerdoel, start, streef, sluit, vrijgave, body.toonAntwoorden === false ? 0 : 1, ik.id, nu(), toets ? 1 : 0);
     varianten.filter((v) => v === heel || [...gekozen.values()].includes(v)).forEach((variant, i) => {
       const variantId = nieuwId();
       const voor = [...(variant === heel ? ['Whole class'] : []), ...(namen.get(variant.id) ?? [])].join(', ').slice(0, 200);
       doe('INSERT INTO varianten (id, uitgave_id, volgorde, naam, niveau, hele_klas, voor) VALUES (?, ?, ?, ?, ?, ?, ?)', variantId, id, i, variant.naam, variant.niveau, variant === heel ? 1 : 0, voor);
       variant.onderdelen.forEach((o, n) => doe('INSERT INTO onderdelen (id, variant_id, volgorde, verplicht, materiaal_id) VALUES (?, ?, ?, ?, ?)', nieuwId(), variantId, n, o.verplicht ? 1 : 0, o.materiaalId));
+      for (const o of variant.onderdelen) { const m = Materiaal.haal(o.materiaalId); if (m.module === 'library') require('./admin/bibliotheek').geefMee(id, m.bron.versie); }
       for (const [leerlingId, v] of gekozen) if (v === variant) doe('INSERT INTO variant_leerlingen (uitgave_id, leerling_id, variant_id) VALUES (?, ?, ?)', id, leerlingId, variantId);
     });
     noteer(ik.id, 'les klaargezet', id);

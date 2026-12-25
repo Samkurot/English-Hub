@@ -4,8 +4,10 @@
 //   docent     alleen voor docenten
 //   beheerder  alleen voor een docent die ook de school regelt
 //   leerling   alleen voor leerlingen
-//   null       iedereen die is ingelogd
+//   null       iedereen die is ingelogd op een school
+//   account    een docent, of iemand met een gratis persoonlijk account
 //   open       ook zonder inloggen
+//   beheer     alleen voor het Admin Dashboard. Die lijst staat in admin/wegen.js.
 
 const { doe } = require('./database');
 const { Fout, tekst } = require('./hulp');
@@ -19,6 +21,16 @@ const Overzicht = require('./overzicht');
 const Materiaal = require('./materiaal');
 const School = require('./school');
 const Kopie = require('./kopie');
+const Admin = require('./admin/wegen');
+const Prijzen = require('./admin/prijzen');
+const Verkoop = require('./admin/verkoop');
+const Bibliotheek = require('./admin/bibliotheek');
+const Bestanden = require('./admin/bestanden');
+const Generators = require('./admin/generators');
+const Support = require('./admin/support');
+const Website = require('./admin/website');
+const Aanbod = require('./admin/aanbod');
+const Persoonlijk = require('./persoonlijk');
 
 // Voert iets uit, en telt mee als het mislukt. Na te veel fouten moet je even wachten.
 async function metGrens(sleutels, werk) {
@@ -35,12 +47,20 @@ async function metGrens(sleutels, werk) {
 
 const PAGINA = /^\/[a-z-]+\.html(#[\w/-]*)?$/;
 const terugNaar = (adres, standaard) => (PAGINA.test(adres ?? '') ? adres : standaard);
-const kortProfiel = (ik) => ik && { naam: ik.naam, gebruikersnaam: ik.gebruikersnaam, rol: ik.rol, school: ik.school, tijdzone: ik.tijdzone, nl: ik.nl, id: ik.id, beheerder: ik.beheerder };
+const kortProfiel = (ik) => ik && { naam: ik.naam, gebruikersnaam: ik.gebruikersnaam, rol: ik.rol, school: ik.school, tijdzone: ik.tijdzone, nl: ik.nl, id: ik.id, ...(ik.soort && { soort: ik.soort }), beheerder: ik.beheerder, beheer: Boolean(ik.beheer) };
+// Een openbaar formulier: van één internetadres komen er per kwartier niet meer dan dit aantal binnen
+const telMee = (sleutel, grens) => { magNog(sleutel, grens); telFout(sleutel); };
+
+function zetMateriaal(ik, body) {
+  if (body.module === 'library') Bibliotheek.eisOnline(String(body.versie ?? ''));
+  Materiaal.eisToegang(ik, body);
+  return Generators.metGenerator(ik, body, () => Lessen.materiaalKort(Materiaal.bewaar(body)));
+}
 
 const WEGEN = [
   // ---------- Inloggen ----------
   ['GET /api/ik', 'open', ({ ik }) => ({ ik: kortProfiel(ik), microsoft: Boolean(instellingen.microsoft), proef: instellingen.proef, begin: School.isLeeg(), nu: Date.now() })],
-  ['GET /api/proef', 'open', () => { if (!instellingen.proef) throw new Fout(404, 'niet-gevonden', 'Not found.', 'Niet gevonden.'); return require('./voorbeeld').accounts(); }],
+  ['GET /api/proef', 'open', () => { if (!instellingen.proef) throw new Fout(404, 'niet-gevonden', 'Not found.', 'Niet gevonden.'); return require('./voorbeeld').metCodes(); }],
   ['POST /api/inloggen', 'open', async ({ body, koppen, ip, zetCookies }) => {
     const naam = tekst(body.gebruikersnaam, { naam: 'username', max: 60 }).toLowerCase();
     const uit = await metGrens([[`inloggen:${naam}`, 8], [`inloggen-ip:${ip}`, 300]], async () => {
@@ -48,6 +68,12 @@ const WEGEN = [
       if (!gelukt) throw new Fout(401, 'inloggen', 'The username or password is not correct.', 'De gebruikersnaam of het wachtwoord klopt niet.');
       return gelukt;
     });
+    zetCookies(uit.cookies);
+    return uit.tweede ? { tweede: true } : { rol: uit.rol };
+  }],
+  // De tweede stap, voor wie dat heeft aangezet: de code uit de app
+  ['POST /api/inloggen/code', 'open', async ({ body, koppen, ip, zetCookies }) => {
+    const uit = await metGrens([[`tweede-ip:${ip}`, 40]], async () => { const gelukt = await Inloggen.logInMetCode(koppen, body); if (!gelukt) throw new Fout(400, 'code', 'This code is not correct. A code works for 30 seconds.', 'Deze code klopt niet. Een code werkt 30 seconden.'); return gelukt; });
     zetCookies(uit.cookies);
     return { rol: uit.rol };
   }],
@@ -61,15 +87,49 @@ const WEGEN = [
   ['POST /api/uitloggen', 'open', async ({ koppen, zetCookies }) => { zetCookies(await Inloggen.logUit(koppen)); return { ok: true }; }],
   ['POST /api/activeren', 'open', async ({ body, koppen, ip, zetCookies }) => {
     const naam = tekst(body.gebruikersnaam, { naam: 'username', max: 60 }).toLowerCase();
-    await metGrens([[`activeren:${naam}`, 8], [`activeren-ip:${ip}`, 200]], () => Inloggen.activeer(naam, body.code, body.wachtwoord).catch((fout) => { fout.telt = fout.code === 'code'; throw fout; }));
+    const wie = await metGrens([[`activeren:${naam}`, 8], [`activeren-ip:${ip}`, 200]], () => Inloggen.activeer(naam, body.code, body.wachtwoord).catch((fout) => { fout.telt = fout.code === 'code'; throw fout; }));
     vergeetFouten(`inloggen:${naam}`);
     const uit = await Inloggen.logIn(koppen, naam, body.wachtwoord, false);
     zetCookies(uit.cookies);
-    return { rol: uit.rol };
+    return { rol: uit.rol, ...(wie.rol === 'persoonlijk' && { code: Persoonlijk.herstelcode(wie.id) }) };   // een herstelcode werkt één keer, dus er komt meteen een nieuwe
   }],
   ['POST /api/microsoft', 'open', async ({ body, koppen, zetCookies }) => { const uit = await Inloggen.naarMicrosoft(koppen, terugNaar(body.terug, '/inloggen.html#klaar'), false); zetCookies(uit.cookies); return { url: uit.url }; }],
   ['POST /api/microsoft/koppelen', null, async ({ koppen, zetCookies }) => { const uit = await Inloggen.naarMicrosoft(koppen, '/inloggen.html#gekoppeld', true); zetCookies(uit.cookies); return { url: uit.url }; }],
   ['POST /api/taal', null, ({ ik, body }) => { doe('UPDATE profielen SET nl_uitleg = ? WHERE gebruiker_id = ?', body.nl ? 1 : 0, ik.id); return { nl: Boolean(body.nl) }; }],
+
+  // ---------- Voor iedereen: prijzen, aanvraag en teksten van de website ----------
+  ['GET /api/prijzen', 'open', () => Prijzen.openbaar()],
+  ['POST /api/prijzen/bereken', 'open', ({ body }) => Prijzen.rekenOpenbaar(body)],
+  ['POST /api/aanvraag', 'open', ({ body, ip }) => { telMee(`aanvraag-ip:${ip}`, 20); return Verkoop.vraagAan(body); }],
+  ['GET /api/website', 'open', () => Website.openbaar()],
+  ['GET /api/mededelingen', null, ({ ik }) => ({ mededelingen: Support.voorMij(ik) })],
+  // Een vrijgegeven bestand is er voor iedereen. Ben je niet ingelogd, dan is het antwoord bij al het andere hetzelfde: log eerst in.
+  ['GET /api/bestand/:id', 'open', ({ ik, deel }) => { try { return Bestanden.download(ik, deel.id); } catch (fout) { if (!ik && fout.status === 404) eisRol(null, null); throw fout; } }],
+
+  // ---------- Gratis tools en lessen, en het gratis account ----------
+  ['GET /api/gratis', 'open', ({ ik }) => ({ ...Aanbod.openbaar(ik), ik: ik && { rol: ik.rol, soort: ik.soort ?? null, gebruikersnaam: ik.gebruikersnaam }, account: Aanbod.accountHeeftZin() })],
+  ['GET /api/gratis/les/:id', 'open', ({ ik, deel }) => Aanbod.bekijkLes(ik, deel.id)],
+  ['POST /api/gratis/les/:id/nakijken', 'open', ({ ik, deel, body }) => Aanbod.kijkNa(ik, deel.id, body)],
+  ['POST /api/account', 'open', async ({ ik, body, koppen, ip, zetCookies }) => {
+    if (ik) throw new Fout(409, 'al-ingelogd', 'You are already signed in.', 'Je bent al ingelogd. Log eerst uit.');
+    telMee(`account-ip:${ip}`, 40);
+    const { naam, code } = await Persoonlijk.maak(body), uit = await Inloggen.logIn(koppen, naam, body.wachtwoord, false);
+    zetCookies(uit.cookies);
+    return { rol: uit.rol, code };
+  }],
+  ['GET /api/account', 'account', ({ ik }) => Persoonlijk.bekijk(ik)],
+  ['POST /api/account/code', 'persoonlijk', ({ ik, body }) => metGrens([[`wachtwoord:${ik.id}`, 8]], () => Persoonlijk.nieuweCode(ik, body))],
+  ['DELETE /api/account', 'persoonlijk', ({ ik, body }) => metGrens([[`wachtwoord:${ik.id}`, 8]], () => Persoonlijk.verwijder(ik, body))],
+  ['PUT /api/favorieten', 'account', ({ ik, body }) => Persoonlijk.favoriet(ik, body)],
+
+  // ---------- Docent: bibliotheek, generators en hulp ----------
+  ['GET /api/bibliotheek', 'docent', ({ ik }) => Bibliotheek.voorDocent(ik)],
+  ['GET /api/generator/:id', 'docent', ({ ik, deel }) => Generators.voorPagina(ik, deel.id)],
+  ['GET /api/nakijken/:id/ai', 'docent', ({ ik }) => Generators.knopVoor(ik)],
+  ['POST /api/nakijken/:id/ai', 'docent', ({ ik, deel, body }) => Generators.beoordeel(ik, deel.id, body)],
+  ['GET /api/vragen', 'docent', ({ ik }) => Support.mijn(ik)],
+  ['POST /api/vragen', 'docent', ({ ik, body }) => Support.vraag(ik, body)],
+  ['POST /api/vragen/:id', 'docent', ({ ik, deel, body }) => Support.reageer(ik, deel.id, body)],
 
   // ---------- Docent: klassen ----------
   ['GET /api/klassen', 'docent', ({ ik }) => ({ klassen: Klassen.lijst(ik), nakijken: Overzicht.nakijklijst(ik) })],
@@ -95,8 +155,8 @@ const WEGEN = [
   ['POST /api/lessen/:id/kopie', 'docent', ({ ik, deel }) => Lessen.kopieer(ik, deel.id)],
   ['POST /api/lessen/:id/klaarzetten', 'docent', ({ ik, deel, body }) => Lessen.publiceer(ik, deel.id, body)],
   ['GET /api/materiaal/keuzes', null, ({ zoek }) => Materiaal.keuzes({ module: zoek.get('module'), id: zoek.get('id'), niveau: zoek.get('niveau') })],
-  ['POST /api/materiaal', 'docent', ({ body }) => Lessen.materiaalKort(Materiaal.bewaar(body))],
-  ['GET /api/materiaal/:id', 'docent', ({ deel }) => { const { inhoud, soort, module, titel, ondertitel, niveau, aantal, sleutel } = Materiaal.haal(deel.id); return { materiaal: { inhoud, soort, module, titel, ondertitel, niveau, aantal }, sleutel }; }],
+  ['POST /api/materiaal', 'docent', ({ ik, body }) => zetMateriaal(ik, body)],
+  ['GET /api/materiaal/:id', 'docent', ({ ik, deel }) => { const { inhoud, soort, module, titel, ondertitel, niveau, aantal, sleutel, bron } = Materiaal.haal(deel.id); if (module === 'library') Bibliotheek.eisMateriaal(ik, bron.versie); return { materiaal: { inhoud, soort, module, titel, ondertitel, niveau, aantal }, sleutel }; }],
 
   // ---------- Docent: volgen en nakijken ----------
   ['GET /api/uitgaven/:id', 'docent', ({ ik, deel }) => Overzicht.lesOverzicht(ik, deel.id)],
@@ -136,9 +196,11 @@ const WEGEN = [
   ['POST /api/werk/:id/conflict', 'leerling', ({ ik, deel, body }) => Werk.losConflictOp(ik, deel.id, body)],
   ['POST /api/werk/:id/delen', 'leerling', ({ ik, deel, body }) => Werk.deel(ik, deel.id, body.aan === true)],
   ['POST /api/werk/:id/inleveren', 'leerling', ({ ik, deel, body }) => Werk.leverIn(ik, deel.id, body)],
-].map(([adres, rol, wat]) => {
+
+  ...Admin.WEGEN,
+].map(([adres, rol, wat, extra]) => {
   const [methode, pad] = adres.split(' ');
-  return { methode, pad, rol, doe: wat, patroon: new RegExp(`^${pad.replace(/:(\w+)/g, '(?<$1>[A-Za-z0-9-]{1,64})')}$`) };
+  return { methode, pad, rol, doe: wat, patroon: new RegExp(`^${pad.replace(/:(\w+)/g, '(?<$1>[A-Za-z0-9_-]{1,64})')}$`), ...extra };
 });
 
 function find(methode, pad) {
