@@ -9,6 +9,7 @@
 //   dit bestand             praat met de server, zet het menu goed en regelt het uitloggen
 //   js/klassen.js           My classes: klassen, uitnodigen, volgen en nakijken (docent)
 //   js/lesmaker.js          My lessons: een les maken en klaarzetten (docent)
+//   js/beheer.js            School: collega's, accounts, opruimen en back-ups (beheerder)
 //   js/mijn-lessen.js       My lessons, My progress en Feedback (leerling)
 //   js/speler.js            de plek waar een leerling werkt, met automatisch opslaan
 
@@ -155,6 +156,17 @@ const School = (() => {
   const vink = (en, nl, kenmerken = {}) => maak('label', { class: 'vinkrij' }, maak('input', { type: 'checkbox', autocomplete: 'off', ...kenmerken }), maak('span', {}, t(en, nl)));
 
 
+  // ==================== KAARTJES MET EEN CODE ====================
+
+  const codekaart = (l) => maak('li', {}, maak('b', {}, l.naam), maak('dl', {}, maak('div', {}, maak('dt', {}, 'Username'), maak('dd', {}, l.gebruikersnaam)), maak('div', {}, maak('dt', {}, 'Code'), maak('dd', { class: 'code' }, l.code))));
+  const codelijst = (accounts, docent = false) => [
+    maak('p', {}, docent ? t('Give this code to your colleague in person. You see it only now. It works once.', 'Geef deze code persoonlijk aan je collega. Je ziet hem alleen nu. Hij werkt één keer.') : t('Give each pupil their own code. You see the codes only now. A code works once.', 'Geef elke leerling de eigen code. Je ziet de codes alleen nu. Een code werkt één keer.')),
+    maak('p', { class: 'zacht' }, `${docent ? 'The code works' : 'The codes work'} until ${wanneer(accounts[0].verloopt)}. ${docent ? 'Your colleague chooses' : 'Pupils choose'} “First time” on ${location.host}/inloggen.html and ${docent ? 'makes a password of at least 12 characters' : 'make their own password'}. You never see that password.`),
+    maak('ul', { class: 'codekaarten' }, accounts.map(codekaart)),
+    maak('div', { class: 'knoppen' }, knop([icoon('print'), docent ? 'Print' : 'Print to cut out'], 'knop', () => window.print())),
+  ];
+
+
   // ==================== INLOGGEN EN UITLOGGEN ====================
 
   const PAGINA = /^[a-z-]+\.html$/;
@@ -213,7 +225,7 @@ const School = (() => {
     const lijst = zij.querySelector('nav ul');
     if (ik?.rol === kant) {
       for (const oud of zij.querySelectorAll('.nogniet')) if (/#(lesplanner|opdrachten|voortgang)$/.test(oud.getAttribute('href'))) oud.parentElement.remove();
-      lijst.append(...NIEUW[kant].map(([adres, tekening, naam]) => maak('li', {}, maak('a', { href: adres, lang: 'en', 'data-school-menu': adres }, icoon(tekening), naam))));
+      lijst.append(...[...NIEUW[kant], ...(ik.beheerder ? [['beheer.html', 'school', 'School']] : [])].map(([adres, tekening, naam]) => maak('li', {}, maak('a', { href: adres, lang: 'en', 'data-school-menu': adres }, icoon(tekening), naam))));
       markeerMenu();
       window.addEventListener('hashchange', markeerMenu);
     }
@@ -436,5 +448,5 @@ const School = (() => {
   wie.then((alles) => { zetMenu(alles); if (!SCHOOLPAGINA) return bestaandePagina(alles); }).catch((fout) => console.error(fout));
 
   return { maak, icoon, t, knop, vraag, ServerFout, nieuwNummer, wie, datum, uur, wanneer, tel, briefje, toonFout, venster, zeker, formulier, veld, kiezer, vink, naarInloggen, terugAdres, thuis, logUit, taalknop, start, foutkaart, markeerMenu,
-    ACTIE, STAND, plaats, hoeveel, standTekst, naarDeel, verderkaart, label, termijn, lesrij, omroep };
+    ACTIE, STAND, plaats, hoeveel, standTekst, naarDeel, verderkaart, label, termijn, lesrij, omroep, codelijst };
 })();

@@ -9,7 +9,7 @@
 //   klassen.html#na-te-kijken       alles wat je nog kunt nakijken
 
 (() => {
-  const { maak, icoon, t, knop, vraag, tel, wanneer, uur, datum, venster, zeker, formulier, veld, kiezer, vink, briefje, toonFout, label, STAND } = School;
+  const { maak, icoon, t, knop, vraag, tel, wanneer, uur, datum, venster, zeker, formulier, veld, kiezer, vink, briefje, toonFout, label, STAND, codelijst } = School;
   const inhoud = document.getElementById('inhoud');
   const VERVERS = 15000;   // zo vaak halen we tijdens de les nieuwe gegevens op
   const NIVEAUS = ['A1', 'A2', 'B1', 'B2'];
@@ -163,13 +163,6 @@
       })))) : leeg('There are no pupils in this class yet. Invite them, or add them by name.', 'Er zitten nog geen leerlingen in deze klas. Nodig ze uit, of voeg ze toe met hun naam.'));
   }
 
-  const codekaart = (l) => maak('li', {}, maak('b', {}, l.naam), maak('dl', {}, maak('div', {}, maak('dt', {}, 'Username'), maak('dd', {}, l.gebruikersnaam)), maak('div', {}, maak('dt', {}, 'Code'), maak('dd', { class: 'code' }, l.code))));
-  const codelijst = (leerlingen) => [
-    maak('p', {}, t('Give each pupil their own code. You see the codes only now. A code works once.', 'Geef elke leerling de eigen code. Je ziet de codes alleen nu. Een code werkt één keer.')),
-    maak('p', { class: 'zacht' }, `The codes work until ${wanneer(leerlingen[0].verloopt)}. Pupils choose “First time” on ${location.host}/inloggen.html and make their own password. You never see that password.`),
-    maak('ul', { class: 'codekaarten' }, leerlingen.map(codekaart)),
-    maak('div', { class: 'knoppen' }, knop([icoon('print'), 'Print to cut out'], 'knop', () => window.print())),
-  ];
 
   function voegToe(klas, ververs) {
     const vak = venster('Add pupils', [

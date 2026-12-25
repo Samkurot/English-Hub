@@ -330,6 +330,7 @@ test('7. rollen, accountherstel en veilige cookies', async () => {
   const oud = await docent.doe('POST', `/api/leerlingen/${noor.id}/code`);
   const nieuw = await docent.doe('POST', `/api/leerlingen/${noor.id}/code`);
   assert.ok(!('wachtwoord' in nieuw));
+  assert.equal((await noor.vraag('POST', '/api/inloggen', { gebruikersnaam: 'noor', wachtwoord: 'goed wachtwoord 1' })).status, 401);   // het oude wachtwoord stopt meteen
   const thuis = hub.maakBrowser();
   const activeer = (code, wachtwoord = 'een nieuw geheim 2') => thuis.vraag('POST', '/api/activeren', { gebruikersnaam: 'noor', code, wachtwoord });
   assert.equal((await activeer(oud.code)).status, 400);
@@ -345,6 +346,8 @@ test('7. rollen, accountherstel en veilige cookies', async () => {
   const verlopen = await docent.doe('POST', `/api/leerlingen/${yara.id}/code`);
   require('../database').doe('UPDATE activatiecodes SET verloopt = ? WHERE gebruikt_op IS NULL', Date.now() - 1);
   assert.equal((await hub.maakBrowser().vraag('POST', '/api/activeren', { gebruikersnaam: 'yara', code: verlopen.code, wachtwoord: 'een nieuw geheim 2' })).status, 400);
+  const vers = await docent.doe('POST', `/api/leerlingen/${yara.id}/code`);
+  await yara.doe('POST', '/api/activeren', { gebruikersnaam: 'yara', code: vers.code, wachtwoord: 'goed wachtwoord 1' });
 
   // In de database staan geen codes, links of wachtwoorden die je kunt lezen
   const { rijen } = require('../database');

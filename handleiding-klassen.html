@@ -95,7 +95,7 @@
           <p>Zo test je dit zelf: open een <b>privévenster</b> van je browser (Ctrl + Shift + N). Ga naar de inlogpagina en log in als Lio Proef. Die leerling zit nog in geen klas. Typ de klascode bij <b>127.0.0.1:3000/meedoen.html</b>.</p>
           <h3>Hebben je leerlingen geen schoolaccount?</h3>
           <p>Ga in je klas naar <b lang="en">Students</b> en klik op <b lang="en">Add pupils without a school account</b>. Typ de namen, op elke regel één. Elke leerling krijgt een gebruikersnaam en een eigen code. Je kunt ze printen en uitknippen. De leerling kiest op de inlogpagina <b lang="en">First time</b> en maakt een eigen wachtwoord. Jij kunt dat wachtwoord nooit zien.</p>
-          <p>Wachtwoord vergeten? Klik achter de naam op <b lang="en">New code</b>. Het account en al het werk blijven hetzelfde.</p>
+          <p>Wachtwoord vergeten? Klik achter de naam op <b lang="en">New code</b>. Het oude wachtwoord werkt dan meteen niet meer. Het account en al het werk blijven hetzelfde.</p>
         </section>
 
         <section class="kaart" id="les">
@@ -176,34 +176,29 @@
           <li>Alle nieuwe pagina's zijn bekeken op breedtes van 320 tot 1440 pixels.</li>
           </ul>
           <p>De server is ook zonder browser getest: uitnodigingen die verlopen of zijn ingetrokken, een andere klas, een andere school, geplande lessen, zomertijd en wintertijd, accountherstel en dertig leerlingen die tegelijk inloggen. Alle grammaticavragen, leesteksten en schrijfopdrachten zijn omgezet en nagekeken. De QR-codes zijn gelezen met een andere QR-lezer.</p>
-          <p><b>Nog niet getest:</b> een echte schoolserver, een echt Microsoft-account van een school, een iPad of Mac, en een hele klas met echte laptops.</p>
+          <p>Ook de echte stand van de server is getest, achter een beveiligde verbinding: de school instellen, een collega toevoegen, accounts sluiten en verwijderen, en een back-up maken en terugzetten.</p>
+          <p><b>Nog niet getest:</b> een server bij een hostingbedrijf, een echt Microsoft-account van een school, een iPad of Mac, en een hele klas met echte laptops.</p>
         </section>
 
         <section class="kaart" id="school">
           <h2>Wat is er nodig voor echte leerlingen?</h2>
-          <p>Gebruik nu nog <b>geen echte namen</b>. De testomgeving is daar niet voor bedoeld. Bespreek deze punten eerst met je school:</p>
-          <ul class="punten">
-          <li><b>Een eigen server.</b> GitHub Pages kan geen accounts bewaren. De school heeft een server nodig met Node, een veilig adres (https) en back-ups.</li>
-          <li><b>Inloggen met Microsoft.</b> De ICT-afdeling meldt English Hub aan bij Microsoft Entra en geeft drie gegevens door: het tenant-id, het client-id en een geheim. Daarna loggen leerlingen in met hun schoolaccount.</li>
-          <li><b>Privacy.</b> Laat de functionaris gegevensbescherming meekijken. Denk aan het doel, de grondslag, een verwerkersovereenkomst met de partij die de server beheert, en de vraag of een DPIA nodig is.</li>
-          <li><b>Bewaren.</b> Spreek af hoelang werk blijft staan. Standaard is dat 24 maanden. Opruimen gebeurt niet vanzelf: een beheerder doet dat met een opdracht.</li>
-          <li><b>Uitleg.</b> Vertel leerlingen en ouders welke gegevens je bewaart en waarom.</li>
-          </ul>
+          <p>Gebruik in de testomgeving <b>geen echte namen</b>. Voor echte leerlingen heb je een schoolserver op internet nodig, en afspraken met je school over privacy.</p>
+          <p>English Hub is daar klaar voor. In de <a href="handleiding-schoolserver.html">handleiding voor de schoolserver</a> staat stap voor stap wat je moet doen en wat het kost.</p>
           <p>Leerlingwerk gaat niet naar een AI-dienst of een analysedienst. English Hub is hiermee niet vanzelf AVG-proof. Dat oordeel is aan de school.</p>
         </section>
 
         <section class="kaart" id="gegevens">
           <h2>Gegevens inzien, verbeteren en verwijderen</h2>
-          <p>English Hub bewaart: de naam, de inloggegevens, de klas, het werk, de score en de feedback. Er is geen e-mailadres nodig. Alleen de beheerder van de server kan de opdrachten hieronder gebruiken. Ze beginnen met <code>node server/beheer.js</code>.</p>
+          <p>English Hub bewaart: de naam, de inloggegevens, de klas, het werk, de score en de feedback. Er is geen e-mailadres nodig. Een beheerder regelt dit in het menu bij <b lang="en">School</b>. In de testomgeving is Robin Proef de beheerder.</p>
           <div class="tabelvak"><table>
-          <thead><tr><th scope="col">Wat wil je?</th><th scope="col">Opdracht</th><th scope="col">Wat gebeurt er?</th></tr></thead>
+          <thead><tr><th scope="col">Wat wil je?</th><th scope="col">Waar?</th><th scope="col">Wat gebeurt er?</th></tr></thead>
           <tbody>
-          <tr><td data-kop="Wat wil je?">Een docent toevoegen</td><td data-kop="Opdracht"><code>docent j.jansen "J. Jansen"</code></td><td data-kop="Wat gebeurt er?">De docent krijgt een code. Op de website kan niemand zichzelf docent maken.</td></tr>
-          <tr><td data-kop="Wat wil je?">Inzage</td><td data-kop="Opdracht"><code>inzage j.jansen</code></td><td data-kop="Wat gebeurt er?">Alles over deze persoon komt in één bestand.</td></tr>
-          <tr><td data-kop="Wat wil je?">Een naam verbeteren</td><td data-kop="Opdracht"><code>naam j.jansen "Jo Jansen"</code></td><td data-kop="Wat gebeurt er?">Het werk blijft bij hetzelfde account.</td></tr>
-          <tr><td data-kop="Wat wil je?">De bewaartermijn kiezen</td><td data-kop="Opdracht"><code>bewaartermijn 12</code></td><td data-kop="Wat gebeurt er?">Twaalf maanden na het inleveren mag werk weg.</td></tr>
-          <tr><td data-kop="Wat wil je?">Oud werk opruimen</td><td data-kop="Opdracht"><code>opruimen</code></td><td data-kop="Wat gebeurt er?">Je ziet eerst wat er weggaat. Pas met <code>--echt</code> verdwijnt het.</td></tr>
-          <tr><td data-kop="Wat wil je?">Een account verwijderen</td><td data-kop="Opdracht"><code>verwijder j.jansen</code></td><td data-kop="Wat gebeurt er?">Ook hier zie je eerst wat er weggaat. Met <code>--echt</code> is het definitief.</td></tr>
+          <tr><td data-kop="Wat wil je?">Een docent toevoegen</td><td data-kop="Waar?"><b lang="en">Add a teacher</b></td><td data-kop="Wat gebeurt er?">De docent krijgt een code. Niemand kan zichzelf docent maken.</td></tr>
+          <tr><td data-kop="Wat wil je?">Inzage</td><td data-kop="Waar?">Zoek de leerling, dan <b lang="en">Download data</b></td><td data-kop="Wat gebeurt er?">Alles over deze persoon komt in één bestand.</td></tr>
+          <tr><td data-kop="Wat wil je?">Een naam verbeteren</td><td data-kop="Waar?">Zoek de leerling, dan <b lang="en">Change name</b></td><td data-kop="Wat gebeurt er?">Het werk blijft bij hetzelfde account.</td></tr>
+          <tr><td data-kop="Wat wil je?">De bewaartermijn kiezen</td><td data-kop="Waar?"><b lang="en">Keep and delete</b></td><td data-kop="Wat gebeurt er?">Na dat aantal maanden mag werk weg.</td></tr>
+          <tr><td data-kop="Wat wil je?">Oud werk opruimen</td><td data-kop="Waar?"><b lang="en">Delete old work</b></td><td data-kop="Wat gebeurt er?">Je ziet eerst hoeveel er weggaat. Daarna is het definitief.</td></tr>
+          <tr><td data-kop="Wat wil je?">Een account verwijderen</td><td data-kop="Waar?">Zoek de leerling, dan <b lang="en">Delete</b></td><td data-kop="Wat gebeurt er?">Je typt de naam over om het zeker te weten. Daarna is het definitief.</td></tr>
           </tbody>
           </table></div>
           <h3>Als een leerling de klas verlaat</h3>

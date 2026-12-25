@@ -6,9 +6,19 @@
 //   3. beantwoordt de aanvragen die met /api/ beginnen, zoals "sla dit op".
 
 const http = require('node:http');
+const zlib = require('node:zlib');
 const fs = require('node:fs');
 const path = require('node:path');
-const { exec } = require('node:child_process');
+const { exec, execFileSync } = require('node:child_process');
+
+// In een container start alles als hoofdgebruiker. Dat is meer dan nodig. We geven de map met gegevens aan
+// de gewone gebruiker "node", en gaan zelf ook als die gebruiker verder.
+if (require.main === module && process.env.ENGLISH_HUB_CONTAINER === '1' && process.getuid?.() === 0 && fs.existsSync(process.env.ENGLISH_HUB_DATA)) {
+  execFileSync('chown', ['-R', 'node:node', process.env.ENGLISH_HUB_DATA]);
+  process.setgroups([]);
+  process.setgid('node');
+  process.setuid('node');
+}
 const instellingen = require('./instellingen');
 
 const SOORTEN = {
@@ -21,11 +31,30 @@ const SOORTEN = {
 const VEILIG = {
   'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'same-origin', 'Cross-Origin-Opener-Policy': 'same-origin',
   'Content-Security-Policy': "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+  // Het echte adres begint met https. Dan mag de browser nooit meer zonder beveiliging verbinden.
+  ...(instellingen.adres.startsWith('https://') && { 'Strict-Transport-Security': 'max-age=31536000' }),
 };
 const { website, adres } = instellingen;
 
 
 // ==================== DE PAGINA'S ====================
+
+// Teksten sturen we ingepakt, als de browser dat kan. Dat scheelt veel als een hele klas tegelijk begint.
+// Een ingepakt bestand onthouden we. Verandert het bestand, dan verandert het merk en pakken we het opnieuw in.
+const ingepakt = new Map();
+const isTekst = (soort) => /^(text|application\/json|image\/svg)/.test(soort);
+function stuurTekst(vraag, antwoord, koppen, sleutel, inhoud) {
+  koppen.Vary = 'Accept-Encoding';
+  const verstuur = (blok, extra = {}) => { antwoord.writeHead(200, { ...koppen, ...extra, 'Content-Length': blok.length }); antwoord.end(vraag.method === 'HEAD' ? undefined : blok); };
+  if (inhoud.length < 1400 || !/\bgzip\b/.test(vraag.headers['accept-encoding'] ?? '')) return verstuur(inhoud);
+  if (ingepakt.has(sleutel)) return verstuur(ingepakt.get(sleutel), { 'Content-Encoding': 'gzip' });
+  zlib.gzip(inhoud, (fout, klein) => {
+    if (fout) return verstuur(inhoud);
+    if (ingepakt.size >= 300) ingepakt.delete(ingepakt.keys().next().value);
+    ingepakt.set(sleutel, klein);
+    verstuur(klein, { 'Content-Encoding': 'gzip' });
+  });
+}
 
 function stuurBestand(vraag, antwoord, pad) {
   const nietGevonden = () => { antwoord.writeHead(404, { ...VEILIG, 'Content-Type': 'text/plain; charset=utf-8' }); antwoord.end('Niet gevonden'); };
@@ -41,14 +70,15 @@ function stuurBestand(vraag, antwoord, pad) {
     // Een pagina bewaart de browser nooit. Zo zie je na het uitloggen niets meer terug.
     const koppen = { ...VEILIG, 'Content-Type': soort, 'Cache-Control': isPagina ? 'no-store' : 'no-cache', ...(!isPagina && { ETag: merk }) };
     if (!isPagina && vraag.headers['if-none-match'] === merk) { antwoord.writeHead(304, koppen); return antwoord.end(); }
-    if (!isPagina) { antwoord.writeHead(200, { ...koppen, 'Content-Length': info.size }); return vraag.method === 'HEAD' ? antwoord.end() : fs.createReadStream(bestand).pipe(antwoord); }
-    fs.readFile(bestand, 'utf8', (leesfout, html) => {
+    if (!isPagina && !isTekst(soort)) { antwoord.writeHead(200, { ...koppen, 'Content-Length': info.size }); return vraag.method === 'HEAD' ? antwoord.end() : fs.createReadStream(bestand).pipe(antwoord); }
+    fs.readFile(bestand, (leesfout, inhoud) => {
       if (leesfout) return nietGevonden();
+      if (!isPagina) return stuurTekst(vraag, antwoord, koppen, `${bestand} ${merk}`, inhoud);
+      const html = inhoud.toString('utf8');
       // Op de schoolserver krijgt elke gewone pagina er één bestand bij: js/school.js. Dat voegt de knoppen voor klassen toe.
       // Op de openbare website gebeurt dit niet. Daar staan dus geen knoppen die niets kunnen.
       const klaar = html.includes('js/school.js') ? html : html.replace('</head>', '  <link rel="stylesheet" href="/css/school.css">\n  <script src="/js/school.js" defer></script>\n</head>');
-      antwoord.writeHead(200, koppen);
-      antwoord.end(vraag.method === 'HEAD' ? undefined : klaar);
+      stuurTekst(vraag, antwoord, koppen, `${bestand} ${merk}`, Buffer.from(klaar));
     });
   });
 }
@@ -81,6 +111,13 @@ const stuurJson = (antwoord, status, inhoud, cookies = []) => {
   antwoord.end(JSON.stringify(inhoud));
 };
 
+// Vanaf welk internetadres komt iemand? Dat hebben we alleen nodig om te veel foute pogingen te tellen.
+// De computer van de hosting zet het echte adres achteraan in de rij. Wat ervoor staat, kan iemand zelf verzinnen.
+function internetadres(vraag) {
+  const rij = instellingen.viaProxy ? String(vraag.headers['x-forwarded-for'] ?? '').split(',').map((stuk) => stuk.trim()).filter(Boolean) : [];
+  return rij.at(-1) ?? vraag.socket.remoteAddress ?? '';
+}
+
 const alsKoppen = (vraag) => {
   const uit = new Headers();
   for (const [naam, waarde] of Object.entries(vraag.headers)) if (waarde !== undefined) uit.set(naam, Array.isArray(waarde) ? waarde.join(', ') : waarde);
@@ -107,7 +144,7 @@ async function beantwoord(vraag, antwoord, pad, { wegen, inloggen, db }) {
     cookies = wie.cookies;
     while (db.isTransaction) await new Promise(setImmediate);   // de inlogbibliotheek is nog even bezig met de database
     wegen.eis(wie.ik, weg.rol);
-    const uit = await weg.doe({ ik: wie.ik, body, deel: weg.deel, zoek: new URL(vraag.url, adres).searchParams, koppen, ip: vraag.socket.remoteAddress ?? '', zetCookies: (nieuwe) => { cookies = nieuwe; } });
+    const uit = await weg.doe({ ik: wie.ik, body, deel: weg.deel, zoek: new URL(vraag.url, adres).searchParams, koppen, ip: internetadres(vraag), zetCookies: (nieuwe) => { cookies = nieuwe; } });
     stuurJson(antwoord, 200, uit, cookies);
   } catch (fout) {
     if (fout.code && fout.status) return stuurJson(antwoord, fout.status, { code: fout.code, en: fout.message, nl: fout.nl, ...fout.extra }, cookies);
@@ -120,21 +157,54 @@ async function beantwoord(vraag, antwoord, pad, { wegen, inloggen, db }) {
 
 // ==================== STARTEN ====================
 
+// Klopt er iets niet in de instellingen? Dan laat de server alleen zien wat er nog moet gebeuren.
+function maakLijstje(problemen) {
+  for (const probleem of problemen) console.log(`Nog doen: ${probleem}`);
+  const html = `<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Bijna klaar - English Hub</title>
+<link rel="stylesheet" href="/css/huisstijl.css"><link rel="stylesheet" href="/css/school.css"></head>
+<body class="poort"><header class="poortkop donker"><p class="merk">English Hub</p><div class="poorttekst"><p class="groot">De server draait.</p><p>Er moeten nog een paar dingen worden ingevuld.</p></div></header>
+<main id="inhoud"><div class="poortvak"><section class="kaart"><h1>Bijna klaar</h1><p>Doe dit bij de instellingen van je hosting. Start de server daarna opnieuw.</p><ol class="handstappen">${problemen.map((p) => `<li>${p}</li>`).join('')}</ol></section></div></main></body></html>`;
+  const server = http.createServer((vraag, antwoord) => {
+    const pad = vraag.url.split('?')[0];
+    if (/^\/(css|lettertype)\/[\w.-]+$/.test(pad)) return stuurBestand(vraag, antwoord, pad);
+    if (pad === '/gezond') return stuurJson(antwoord, 200, { goed: false, nogDoen: problemen.length });
+    antwoord.writeHead(pad.startsWith('/api/') ? 503 : 200, { ...VEILIG, 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
+    antwoord.end(html);
+  });
+  server.alleenLijstje = true;
+  return server;
+}
+
 async function maakServer() {
+  if (instellingen.problemen.length) return maakLijstje(instellingen.problemen);
   require('./pakketten').zetKlaar();
   const inloggen = require('./inloggen');
   await inloggen.zetTabellenKlaar();
   const { db, werkBij } = require('./database');
   werkBij();
+  const School = require('./school');
+  School.koppelMicrosoft();
   const wegen = require('./wegen');
+  if (!instellingen.proef && School.isLeeg() && instellingen.startcode.length < 12) {
+    db.close();
+    return maakLijstje(['Vul ENGLISH_HUB_STARTCODE in: een eigen code van minstens 12 tekens. Daarmee maak je straks de school en je eigen account.']);
+  }
   if (instellingen.proef && !process.argv.includes('--zonder-voorbeeld')) await require('./voorbeeld').zetKlaar();
 
   const eigenHost = new URL(adres).host;
   return http.createServer((vraag, antwoord) => {
     let pad;
     try { pad = decodeURIComponent(new URL(vraag.url, adres).pathname); } catch { antwoord.writeHead(400); return antwoord.end(); }
+    // Hiermee kijkt de hosting elke minuut of de server het nog doet
+    if (pad === '/gezond') {
+      let goed = false;
+      try { goed = db.prepare('SELECT 1 AS n').get().n === 1; } catch { /* de database doet het niet */ }
+      return stuurJson(antwoord, goed ? 200 : 503, { goed });
+    }
     // Kom je binnen met een ander adres, zoals localhost? Dan sturen we je door naar het goede adres.
-    if (vraag.headers.host !== eigenHost) { antwoord.writeHead(pad.startsWith('/api/') ? 421 : 302, { Location: adres + vraag.url }); return antwoord.end(); }
+    const host = (instellingen.viaProxy && vraag.headers['x-forwarded-host']) || vraag.headers.host;
+    if (host !== eigenHost) { antwoord.writeHead(pad.startsWith('/api/') ? 421 : 302, { Location: adres + vraag.url }); return antwoord.end(); }
     if (pad.startsWith('/api/')) return beantwoord(vraag, antwoord, pad, { wegen, inloggen, db });
     if (!['GET', 'HEAD'].includes(vraag.method)) { antwoord.writeHead(405); return antwoord.end(); }
     stuurBestand(vraag, antwoord, pad);
@@ -147,6 +217,14 @@ async function start() {
     console.log(fout.code === 'EADDRINUSE' ? `Poort ${instellingen.poort} is al bezet. Staat de schoolserver misschien al aan in een ander venster?` : `De server kan niet starten: ${fout.message}`);
     process.exitCode = 1;
   });
+  if (!server.alleenLijstje) require('./kopie').houdBij();
+
+  // Zet de hosting de server uit? Dan ronden we de laatste aanvragen af en sluiten we de database netjes.
+  for (const sein of ['SIGTERM', 'SIGINT']) process.once(sein, () => {
+    server.close(() => { try { require('./database').db.close(); } catch { /* al dicht */ } process.exit(0); });
+    server.closeIdleConnections();
+    setTimeout(() => process.exit(0), 5000).unref();
+  });
   server.listen(instellingen.poort, instellingen.luisterOp, () => {
     console.log(`\nDe schoolserver van English Hub draait. Adres: ${adres}/`);
     if (instellingen.proef) {
@@ -154,7 +232,7 @@ async function start() {
       console.log('Alleen deze computer kan erbij. De testaccounts staan op de inlogpagina.');
     }
     console.log(`De database staat in: ${instellingen.datamap}`);
-    console.log('\nLaat dit venster open. Klaar? Sluit dan dit venster.');
+    if (instellingen.proef) console.log('\nLaat dit venster open. Klaar? Sluit dan dit venster.');
     if (instellingen.proef && !process.argv.includes('--geen-browser') && process.platform === 'win32') exec(`start "" "${adres}/inloggen.html"`);
   });
 }

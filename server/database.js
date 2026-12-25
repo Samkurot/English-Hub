@@ -10,6 +10,7 @@
 const { DatabaseSync } = require('node:sqlite');
 const { database } = require('./instellingen');
 
+require('./herstel').zetTerug();   // alleen als iemand om een back-up heeft gevraagd
 const db = new DatabaseSync(database);
 db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000; PRAGMA synchronous = NORMAL;');
 
@@ -146,6 +147,9 @@ CREATE TABLE beoordelingen (
 
 -- Wie deed wat, en wanneer? Zonder wachtwoorden, codes of teksten van leerlingen.
 CREATE TABLE logboek (op INTEGER NOT NULL, wie TEXT, wat TEXT NOT NULL, over TEXT) STRICT;
+`, `
+-- Een beheerder is een docent die ook de school mag regelen: collega's toevoegen, accounts verwijderen en opruimen.
+ALTER TABLE profielen ADD COLUMN beheerder INTEGER NOT NULL DEFAULT 0;
 `];
 
 // Maakt de tabellen, of voegt toe wat er nog mist. De tabel "user" moet er dan al zijn.

@@ -124,6 +124,8 @@ test('beheer: docent maken, rechten intrekken, bewaren en verwijderen', async ()
   await jan.logIn('jan.proef', 'mijn eigen geheim 4');
   assert.equal((await jan.vraag('GET', '/api/klassen')).status, 404);
   await lees('maak-docent', 'jan.proef');
+  assert.equal((await jan.doe('GET', '/api/ik')).ik, null);   // nieuwe rechten: eerst opnieuw inloggen
+  await jan.logIn('jan.proef', 'mijn eigen geheim 4');
   assert.equal((await jan.vraag('GET', '/api/klassen')).status, 200);
 
   // Een andere naam verandert niets aan het werk

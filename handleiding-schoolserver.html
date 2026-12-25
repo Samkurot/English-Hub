@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handleiding schoolserver - English Hub</title>
+  <meta name="description" content="Zo zet je English Hub met accounts online voor je eigen school.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="stylesheet" href="css/school.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+</head>
+<body class="hub" data-hub="handleiding">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak: gewone tekst, zonder JavaScript -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <div class="werkkop">
+        <div>
+          <a class="link terug" href="handleiding-klassen.html"><span class="i i-pijl" aria-hidden="true"></span>Handleiding voor klassen</a>
+          <h1>Handleiding voor de schoolserver</h1>
+          <p>English Hub met accounts online zetten voor je eigen school. Stap voor stap.</p>
+        </div>
+      </div>
+
+      <div class="deel lezenvak handleiding">
+        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#kort">In het kort</a></li><li><a href="#overleg">Eerst overleggen met je school</a></li><li><a href="#maken">De server maken</a></li><li><a href="#eerste">De eerste keer openen</a></li><li><a href="#microsoft">Inloggen met Microsoft</a></li><li><a href="#bijwerken">Een nieuwe versie plaatsen</a></li><li><a href="#terugzetten">Back-ups en terugzetten</a></li><li><a href="#gegevens">Welke gegevens worden bewaard?</a></li><li><a href="#stoppen">Stoppen met de server</a></li><li><a href="#ict">Voor de ICT-afdeling</a></li></ol></nav>
+
+        <section class="kaart" id="kort">
+          <h2>In het kort</h2>
+          <p>Een schoolserver is English Hub op internet, met accounts voor je eigen school. Leerlingen kunnen dan op school beginnen en thuis verdergaan. De openbare website blijft gewoon bestaan.</p>
+          <ul class="punten">
+          <li><b>Wat heb je nodig?</b> Toestemming van je school en een hosting. Dat is een bedrijf dat de server voor je laat draaien.</li>
+          <li><b>Wat kost het?</b> Bij Sliplane kost de kleinste server € 9 per maand, zonder btw. Dat is ongeveer € 10,89 met btw. Deze prijs is bekeken op 25 december 2026.</li>
+          <li><b>Eerst proberen?</b> Een proefserver is 48 uur gratis. Daarna wordt hij vanzelf verwijderd, met alles wat erop staat. Gebruik daarbij alleen verzonnen namen.</li>
+          </ul>
+          <p>We kozen Sliplane als voorbeeld, omdat het een Duits bedrijf is dat de server zelf bijhoudt. Jij hoeft geen opdrachten te typen. Een andere hosting kan ook. Heeft je school een eigen ICT-afdeling? Laat die dan het laatste deel van deze pagina lezen.</p>
+        </section>
+
+        <section class="kaart" id="overleg">
+          <h2>Eerst overleggen met je school</h2>
+          <p>De school is verantwoordelijk voor de gegevens van leerlingen. Zet er dus geen echte leerlingen in voordat dit is geregeld:</p>
+          <ol class="handstappen">
+          <li>Vraag je leidinggevende of je English Hub met je klassen mag gebruiken, en wie de server betaalt.</li>
+          <li>Laat de functionaris gegevensbescherming meekijken. Geef de tabel <a href="#gegevens">Welke gegevens worden bewaard?</a> mee. Die persoon bepaalt ook of er een DPIA nodig is.</li>
+          <li>Laat iemand die dat voor de school mag, de verwerkersovereenkomst met de hosting afsluiten. Bij Sliplane staat die in het scherm <span lang="en">Compliance</span>.</li>
+          <li>Spreek af hoelang werk bewaard blijft. English Hub begint met 24 maanden.</li>
+          <li>Vertel leerlingen en ouders welke gegevens je bewaart en waarom.</li>
+          </ol>
+          <p>English Hub is met deze stappen niet vanzelf AVG-proof. Dat oordeel is aan de school.</p>
+        </section>
+
+        <section class="kaart" id="maken">
+          <h2>De server maken</h2>
+          <p>Dit doe je één keer. De knoppen bij Sliplane kunnen net iets anders heten dan hier.</p>
+          <ol class="handstappen">
+          <li>Maak een account op <b>sliplane.io</b>. Gebruik liever een adres van school dan een privéadres.</li>
+          <li>Maak een server. Kies als plek <b>Germany</b> of <b>Finland</b>, zodat de gegevens in de Europese Unie blijven. De kleinste server is genoeg om te beginnen.</li>
+          <li>Open bij de server het tabblad <b lang="en">Volumes</b> en klik op <b lang="en">Add Volume</b>. Noem het <b>englishhub</b>. Dit is de vaste schijf waar al het werk op komt.</li>
+          <li>Maak op deze server een <b lang="en">service</b> en kies voor <b>GitHub</b>. Geef toegang tot het project English-Hub en kies <b>main</b>. Sliplane vindt zelf het bestand waarmee de server wordt gebouwd.</li>
+          <li>Vul in: poort <b>3000</b>, <span lang="en">health check</span> <b>/gezond</b>, en maak de service openbaar bereikbaar (<span lang="en">public</span>, HTTP).</li>
+          <li>Koppel het volume <b>englishhub</b> aan de map <b>/data</b>. Sla deze stap niet over. Zonder volume is al het werk weg als de server opnieuw start.</li>
+          <li>Zet <b lang="en">Automatically deploy new commits</b> uit. Anders start de server opnieuw als er iets aan de website verandert, ook midden in een les.</li>
+          <li>Vul bij <b lang="en">Environment variables</b> de twee regels hieronder in. Zet de startcode op <b lang="en">secret</b>. Klik daarna op <b lang="en">Deploy</b>.</li>
+          </ol>
+<pre><code>ENGLISH_HUB_ADRES=https://jouw-naam.sliplane.app
+ENGLISH_HUB_STARTCODE=bedenk zelf een lange zin</code></pre>
+          <p>Het adres is het adres dat Sliplane aan je service geeft. Neem het precies over, met https:// ervoor. De startcode bedenk je zelf, met minstens 12 tekens. Stuur hem aan niemand.</p>
+        </section>
+
+        <section class="kaart" id="eerste">
+          <h2>De eerste keer openen</h2>
+          <ol class="handstappen">
+          <li>Open het adres van je server. Staat er <b>Bijna klaar</b>? Dan zegt de pagina precies wat je nog moet invullen. Start de service daarna opnieuw.</li>
+          <li>Zie je de website? Ga naar het adres met <b>/inloggen.html</b> erachter.</li>
+          <li>Bij <b lang="en">Set up your school</b> vul je de startcode, de naam van de school en je eigen gegevens in. Kies een sterk wachtwoord van minstens 12 tekens.</li>
+          <li>Je bent nu docent en beheerder. Dit scherm komt nooit meer terug. De startcode mag je bij Sliplane weghalen.</li>
+          <li>Ga in het menu naar <b lang="en">School</b>. Kies hoeveel maanden werk bewaard blijft, en maak één collega ook beheerder. Dan kan de school verder als jij er niet bent.</li>
+          <li>Test eerst een week met verzonnen leerlingen, op de laptops en het netwerk van school.</li>
+          </ol>
+        </section>
+
+        <section class="kaart" id="microsoft">
+          <h2>Inloggen met Microsoft</h2>
+          <p>Dit is de beste keuze als je leerlingen een schoolaccount hebben. Zij hoeven dan geen nieuw wachtwoord te onthouden, en de school regelt de beveiliging. Vraag de ICT-afdeling om dit te doen:</p>
+          <ol class="handstappen">
+          <li>Maak in Microsoft Entra een nieuwe app-registratie, alleen voor accounts van de eigen school.</li>
+          <li>Kies bij <span lang="en">Redirect URI</span> voor <b>Web</b> en vul in: <code>https://jouw-adres/api/auth/callback/microsoft</code></li>
+          <li>Maak een <span lang="en">client secret</span>. Zo'n geheim verloopt na een tijd. Zet die datum in de agenda.</li>
+          <li>English Hub vraagt alleen <code>openid</code> en <code>profile</code>. Er is geen toegang nodig tot mail, bestanden of Teams.</li>
+          <li>Vul daarna drie regels in bij de instellingen van de server, en start hem opnieuw. Zet de middelste op <b lang="en">secret</b>.</li>
+          </ol>
+<pre><code>MS_CLIENT_ID=...
+MS_CLIENT_SECRET=...
+MS_TENANT_ID=...</code></pre>
+          <p>Wie voor het eerst met Microsoft inlogt, wordt leerling. Is het een collega? Zoek die dan bij <b lang="en">School</b> en klik op <b lang="en">Make teacher</b>.</p>
+          <p>Deze koppeling is getest met een nagemaakte Microsoft-server, nog niet met een echte school.</p>
+        </section>
+
+        <section class="kaart" id="bijwerken">
+          <h2>Een nieuwe versie plaatsen</h2>
+          <p>Verandert er iets aan English Hub op GitHub? Dan verandert je schoolserver niet vanzelf. Klik bij Sliplane op <b lang="en">Deploy</b> als je de nieuwe versie wilt. De server is dan heel even weg. Doe dit dus niet tijdens een les.</p>
+          <p>Klaargezette lessen en werk van leerlingen veranderen niet door een nieuwe versie.</p>
+        </section>
+
+        <section class="kaart" id="terugzetten">
+          <h2>Back-ups en terugzetten</h2>
+          <p>De server maakt elke dag zelf een back-up en bewaart de laatste 14. Die staan op hetzelfde volume. Sliplane maakt daarnaast elke dag een kopie van het hele volume op een andere plek, en bewaart die 7 dagen.</p>
+          <h3>Er is iets misgegaan met de gegevens</h3>
+          <ol class="handstappen">
+          <li>Ga naar <b lang="en">School</b> en kijk bij <b lang="en">Back-ups</b> hoe de goede back-up heet.</li>
+          <li>Voeg bij de instellingen van de server deze regel toe, met de goede naam: <code>ENGLISH_HUB_HERSTEL=englishhub-2027-01-15.db</code></li>
+          <li>Start de service opnieuw. De database van die dag staat er nu weer. Werk van daarna zie je niet meer.</li>
+          <li>Haal de regel weer weg. Vergeet je dat, dan gebeurt er niets: dezelfde back-up wordt geen tweede keer teruggezet.</li>
+          </ol>
+          <p>De database van vlak voor het terugzetten blijft nog 30 dagen bewaard, met <b>voor-herstel</b> in de naam.</p>
+          <h3>De hele server is weg</h3>
+          <p>Zet dan bij Sliplane een kopie van het volume terug, en koppel dat volume aan <b>/data</b>. Klopt de database daarin niet, gebruik dan ook de stappen hierboven.</p>
+        </section>
+
+        <section class="kaart" id="gegevens">
+          <h2>Welke gegevens worden bewaard?</h2>
+          <p>Deze tabel kun je aan de functionaris gegevensbescherming geven.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Gegevens</th><th scope="col">Waarom?</th><th scope="col">Hoelang?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Gegevens">Naam en gebruikersnaam</td><td data-kop="Waarom?">Om werk aan de goede leerling te geven</td><td data-kop="Hoelang?">Tot de beheerder het account verwijdert</td></tr>
+          <tr><td data-kop="Gegevens">Wachtwoord, onleesbaar gemaakt</td><td data-kop="Waarom?">Om in te loggen zonder schoolaccount</td><td data-kop="Hoelang?">Tot er een nieuw wachtwoord of een nieuwe code komt</td></tr>
+          <tr><td data-kop="Gegevens">Het vaste nummer van het Microsoft-account</td><td data-kop="Waarom?">Om in te loggen met het schoolaccount. Het e-mailadres wordt niet bewaard</td><td data-kop="Hoelang?">Tot het account wordt verwijderd</td></tr>
+          <tr><td data-kop="Gegevens">Klas, groep en niveau</td><td data-kop="Waarom?">Om de goede les te laten zien</td><td data-kop="Hoelang?">Tot het account wordt verwijderd</td></tr>
+          <tr><td data-kop="Gegevens">Antwoorden, teksten, scores en feedback</td><td data-kop="Waarom?">Om verder te werken, na te kijken en te leren</td><td data-kop="Hoelang?">Tot de beheerder oud werk opruimt. De school kiest na hoeveel maanden dat mag</td></tr>
+          <tr><td data-kop="Gegevens">Sessie: wanneer ingelogd en met welke browser</td><td data-kop="Waarom?">Om ingelogd te blijven</td><td data-kop="Hoelang?">Hoogstens 7 dagen na het laatste gebruik</td></tr>
+          <tr><td data-kop="Gegevens">Internetadres bij een foute inlogpoging</td><td data-kop="Waarom?">Om het raden van wachtwoorden te stoppen</td><td data-kop="Hoelang?">Een kwartier, en daarna binnen een uur gewist</td></tr>
+          <tr><td data-kop="Gegevens">Verslag van beheer: wie deed wat</td><td data-kop="Waarom?">Om te controleren wie accounts heeft veranderd</td><td data-kop="Hoelang?">Tot de beheerder oud werk opruimt</td></tr>
+          <tr><td data-kop="Gegevens">Back-ups van dit alles</td><td data-kop="Waarom?">Om fouten te herstellen</td><td data-kop="Hoelang?">14 dagen op de server, en 7 dagen bij Sliplane. Na het terugzetten van een back-up 30 dagen</td></tr>
+          </tbody>
+          </table></div>
+          <ul class="punten">
+          <li>English Hub vraagt niet om een geboortedatum, adres, telefoonnummer of privé-e-mailadres.</li>
+          <li>Leerlingwerk gaat niet naar een AI-dienst, een analysedienst of een advertentiebedrijf.</li>
+          <li>Een docent ziet alleen de eigen klassen. Een beheerder kan daarnaast van iedere leerling van de school alle gegevens downloaden, bijvoorbeeld als ouders daarom vragen.</li>
+          <li>De gegevens staan versleuteld op de schijf van Sliplane. De verbinding is ook versleuteld.</li>
+          <li>Sliplane gebruikt voor servers in Duitsland en Finland het Duitse bedrijf Hetzner, en voor back-ups het Duitse bedrijf Impossible Cloud. Dat staat in hun verwerkersovereenkomst.</li>
+          </ul>
+        </section>
+
+        <section class="kaart" id="stoppen">
+          <h2>Stoppen met de server</h2>
+          <ol class="handstappen">
+          <li>Laat leerlingen hun werk bekijken of overnemen als zij dat nog nodig hebben.</li>
+          <li>Verwijder bij Sliplane eerst de service, dan het volume en dan de server. Alle accounts en al het werk zijn dan weg. Dit kun je niet terugdraaien.</li>
+          <li>Laat ICT ook de app-registratie bij Microsoft verwijderen.</li>
+          </ol>
+          <p>De openbare website op GitHub blijft gewoon bestaan.</p>
+        </section>
+
+        <section class="kaart" id="ict">
+          <h2>Voor de ICT-afdeling</h2>
+          <p>De server is een Node-programma met een SQLite-database in één bestand. Er is één exemplaar nodig, geen cluster. In het project staat een <code>Dockerfile</code>.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Onderdeel</th><th scope="col">Waarde</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Onderdeel">Node</td><td data-kop="Waarde">Versie 26 of hoger</td></tr>
+          <tr><td data-kop="Onderdeel">Poort</td><td data-kop="Waarde">3000, of de waarde van <code>PORT</code></td></tr>
+          <tr><td data-kop="Onderdeel">Vaste opslag</td><td data-kop="Waarde">Eén volume op <code>/data</code></td></tr>
+          <tr><td data-kop="Onderdeel">Controle</td><td data-kop="Waarde"><code>GET /gezond</code> geeft 200 en <code>{"goed":true}</code></td></tr>
+          <tr><td data-kop="Onderdeel">Verplicht</td><td data-kop="Waarde"><code>ENGLISH_HUB_ADRES</code> (https) en bij de eerste start <code>ENGLISH_HUB_STARTCODE</code></td></tr>
+          <tr><td data-kop="Onderdeel">Als het nodig is</td><td data-kop="Waarde"><code>MS_CLIENT_ID</code>, <code>MS_CLIENT_SECRET</code>, <code>MS_TENANT_ID</code>, <code>ENGLISH_HUB_HERSTEL</code>, <code>ENGLISH_HUB_GEHEIM</code> (anders maakt de server zelf een geheim op het volume)</td></tr>
+          <tr><td data-kop="Onderdeel">Reverse proxy</td><td data-kop="Waarde">Regelt https, geeft <code>Host</code> door en zet het adres van de bezoeker achteraan in <code>X-Forwarded-For</code></td></tr>
+          <tr><td data-kop="Onderdeel">Beheer op de server</td><td data-kop="Waarde"><code>node server/beheer.js</code> laat alle opdrachten zien</td></tr>
+          <tr><td data-kop="Onderdeel">Inlogbibliotheek</td><td data-kop="Waarde">Better Auth 1.7.32. Wachtwoorden met scrypt, cookies met HttpOnly, Secure en SameSite=Lax</td></tr>
+          </tbody>
+          </table></div>
+          <ul class="punten">
+          <li>Inloggen in twee stappen zit niet in de accounts van English Hub zelf. Gebruik daarvoor inloggen met Microsoft.</li>
+          <li>Updates van de inlogbibliotheek komen niet vanzelf. Spreek af wie dat in de gaten houdt.</li>
+          <li>De testen staan in <code>server/proef</code> en draaien met <code>node --test</code>.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. English Hub slaat geen gegevens van leerlingen op een server op.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

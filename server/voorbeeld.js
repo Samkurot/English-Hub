@@ -8,12 +8,12 @@ const path = require('node:path');
 const crypto = require('node:crypto');
 const instellingen = require('./instellingen');
 const { rij, doe } = require('./database');
-const { nieuwId, nu } = require('./hulp');
 const Inloggen = require('./inloggen');
 const Klassen = require('./klassen');
 const Lessen = require('./lessen');
 const Werk = require('./werk');
 const Materiaal = require('./materiaal');
+const { maakSchool } = require('./school');
 
 const LIJST = path.join(instellingen.datamap, 'testaccounts.json');
 let gemaakt = null;   // de accounts die deze server net zelf heeft gemaakt
@@ -25,14 +25,10 @@ My name is Noor and I am fourteen, like you. I live in Zwolle, a town in the eas
 
 In my free time I play the drums. My neighbours do not like it, but I still practise every single day! You like drawing comics. That is so cool. What are your comics about? I would love to`;
 
-async function maakSchool(naam) {
-  const id = nieuwId();
-  doe('INSERT INTO scholen (id, naam, tijdzone, gemaakt) VALUES (?, ?, ?, ?)', id, naam, instellingen.tijdzone, nu());
-  return id;
-}
-
 async function zetKlaar() {
-  if (rij('SELECT 1 FROM scholen')) return;
+  // De docent van de testomgeving mag ook de school regelen, zodat je die pagina kunt bekijken
+  const beheerder = () => doe("UPDATE profielen SET beheerder = 1 WHERE rol = 'docent' AND NOT EXISTS (SELECT 1 FROM profielen WHERE beheerder = 1)");
+  if (rij('SELECT 1 FROM scholen')) return beheerder();
   const wachtwoord = `proef-${crypto.randomInt(1000, 10000)}`;
   const schoolId = await maakSchool('Testschool (verzonnen)');
   const accounts = [];
@@ -43,6 +39,7 @@ async function zetKlaar() {
     return { ...account, schoolId, tijdzone: instellingen.tijdzone };
   };
   const docent = await maak('Robin Proef', 'docent.proef', 'docent', 'docent, met een voorbeeldklas');
+  beheerder();
   const noor = await maak('Noor Proef', 'noor.proef', 'leerling', 'is bezig: vraag 7 en een brief van 72 woorden');
   const sem = await maak('Sem Proef', 'sem.proef', 'leerling', 'heeft alles ingeleverd');
   const yara = await maak('Yara Proef', 'yara.proef', 'leerling', 'is nog niet begonnen');

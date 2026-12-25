@@ -6,7 +6,7 @@ const crypto = require('node:crypto');
 const { rij, rijen, doe, samen, noteer } = require('./database');
 const { Fout, nietGevonden, ongeldig, nieuwId, nu, stempel, maakCode, leesCode, tekst, NIVEAUS } = require('./hulp');
 const { klasVanDocent, leerlingVanDocent, magNog, telFout } = require('./toegang');
-const { maakAccount, maakActivatiecode } = require('./inloggen');
+const { maakAccount, maakActivatiecode, nieuweToegang } = require('./inloggen');
 const { adres } = require('./instellingen');
 
 const niveauOf = (waarde) => (NIVEAUS.includes(waarde) ? waarde : null);
@@ -121,7 +121,7 @@ function nieuweCode(ik, leerlingId) {
   if (rij("SELECT 1 FROM account WHERE userId = ? AND providerId = 'microsoft'", leerling.id)) {
     throw new Fout(409, 'schoollogin', 'This pupil signs in with a school account. The school can reset that password.', 'Deze leerling logt in met een schoolaccount. De school kan dat wachtwoord herstellen.');
   }
-  return { ...leerling, ...maakActivatiecode(leerling.id, ik.id) };
+  return { ...leerling, ...nieuweToegang(leerling.id, ik.id) };
 }
 
 

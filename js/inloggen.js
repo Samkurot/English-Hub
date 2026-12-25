@@ -1,6 +1,7 @@
 'use strict';
 
 // English Hub: inloggen, en de eerste keer je eigen wachtwoord kiezen (inloggen.html).
+// Is de server net nieuw? Dan maak je hier eerst de school en je eigen account.
 // Na het inloggen ga je terug naar de pagina waar je vandaan kwam. Dat staat in het adres: inloggen.html?terug=meedoen.html#...
 
 (() => {
@@ -11,7 +12,8 @@
   const naarBinnen = (rol) => location.replace(terug ?? thuis(rol));
   const WACHTWOORD = { type: 'password', name: 'wachtwoord', required: true, maxlength: 128 };
 
-  start(null, async ({ ik, inhoud, microsoft, proef }) => {
+  start(null, async ({ ik, inhoud, microsoft, proef, begin }) => {
+    if (begin && !proef) return inhoud.replaceChildren(maak('div', { class: 'poortvak' }, beginvak()));
     if (ik && location.hash === '#klaar') return naarBinnen(ik.rol);   // net terug van Microsoft
     inhoud.replaceChildren(maak('div', { class: 'poortvak' },
       melding && maak('p', { class: 'waarschuwing', role: 'alert' }, t('Signing in with Microsoft did not work. Use your own school account, or ask your teacher for help.', 'Inloggen met Microsoft is niet gelukt. Gebruik je eigen schoolaccount, of vraag je docent om hulp.')),
@@ -28,6 +30,19 @@
     microsoft && location.hash !== '#gekoppeld' && maak('div', { class: 'koppelvak' }, maak('p', {}, t('You can link your school account from Microsoft. Your work stays the same.', 'Je kunt je schoolaccount van Microsoft koppelen. Je werk blijft hetzelfde.')),
       knop('Link Microsoft', 'knop lijn', async () => { location.href = (await vraag('POST', '/api/microsoft/koppelen')).url; })),
     taalknop(ik));
+
+  // Alleen op een nieuwe server: de school en de eerste beheerder maken
+  const beginvak = () => maak('section', { class: 'kaart' }, maak('h1', {}, t('Set up your school', 'Je school instellen')),
+    maak('p', {}, t('You do this once. After this you can add classes, pupils and colleagues.', 'Dit doe je één keer. Daarna kun je klassen, leerlingen en collega’s toevoegen.')),
+    formulier([
+      veld('Start code', 'Startcode', maak('input', { type: 'password', name: 'startcode', autocomplete: 'off', maxlength: 200, required: true }), t('You chose this code in the settings of your hosting.', 'Deze code heb je zelf gekozen bij de instellingen van je hosting.')),
+      veld('Name of the school', 'Naam van de school', maak('input', { name: 'school', autocomplete: 'organization', maxlength: 80, required: true })),
+      veld('Your name', 'Jouw naam', maak('input', { name: 'naam', autocomplete: 'name', maxlength: 60, required: true })),
+      veld('Choose a username', 'Kies een gebruikersnaam', maak('input', { name: 'gebruikersnaam', autocomplete: 'username', autocapitalize: 'off', spellcheck: 'false', maxlength: 40, required: true })),
+      veld('Choose a password', 'Kies een wachtwoord', maak('input', { ...WACHTWOORD, autocomplete: 'new-password' }), t('At least 12 characters. Tip: use four words.', 'Minstens 12 tekens. Tip: gebruik vier woorden.')),
+      veld('Type your password again', 'Typ je wachtwoord nog een keer', maak('input', { ...WACHTWOORD, name: 'nogmaals', autocomplete: 'new-password' })),
+    ], 'Start', async ({ nogmaals, ...gegevens }) => { zelfde(nogmaals, gegevens.wachtwoord); const { rol } = await vraag('POST', '/api/begin', gegevens); naarBinnen(rol); }));
+  const zelfde = (een, twee) => { if (een !== twee) throw new School.ServerFout(400, { en: 'The two passwords are not the same.', nl: 'De twee wachtwoorden zijn niet hetzelfde.' }); };
 
   function inlogvak(microsoft) {
     const vak = maak('div');
@@ -58,10 +73,10 @@
     maak('p', {}, t('Your teacher gives you a username and a code. The code works once.', 'Je krijgt van je docent een gebruikersnaam en een code. De code werkt één keer.')),
     gebruikersnaam(),
     veld('Code from your teacher', 'Code van je docent', maak('input', { name: 'code', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: 20, required: true })),
-    veld('Choose your own password', 'Kies je eigen wachtwoord', maak('input', { ...WACHTWOORD, autocomplete: 'new-password' }), t('At least 8 characters. Tip: use three words, such as a colour, an animal and a place.', 'Minstens 8 tekens. Tip: gebruik drie woorden, zoals een kleur, een dier en een plaats.')),
+    veld('Choose your own password', 'Kies je eigen wachtwoord', maak('input', { ...WACHTWOORD, autocomplete: 'new-password' }), t('At least 8 characters. Teachers: at least 12. Tip: use three words, such as a colour, an animal and a place.', 'Minstens 8 tekens. Docenten: minstens 12. Tip: gebruik drie woorden, zoals een kleur, een dier en een plaats.')),
     veld('Type your password again', 'Typ je wachtwoord nog een keer', maak('input', { ...WACHTWOORD, name: 'nogmaals', autocomplete: 'new-password' })),
   ], 'Save my password', async ({ nogmaals, ...gegevens }) => {
-    if (nogmaals !== gegevens.wachtwoord) throw new School.ServerFout(400, { en: 'The two passwords are not the same.', nl: 'De twee wachtwoorden zijn niet hetzelfde.' });
+    zelfde(nogmaals, gegevens.wachtwoord);
     const { rol } = await vraag('POST', '/api/activeren', gegevens);
     naarBinnen(rol);
   });

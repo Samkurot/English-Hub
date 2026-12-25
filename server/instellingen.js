@@ -4,7 +4,14 @@
 //
 // De server kan op twee manieren draaien:
 //   proef    om te testen op je eigen computer. Er zijn verzonnen accounts. Alleen deze computer kan erbij.
-//   school   voor het echt. Dan moeten het adres en het geheim zijn ingevuld, anders start de server niet.
+//   school   voor het echt. Dan moet het adres zijn ingevuld. Klopt er iets niet, dan zegt de server wat er mist.
+//
+// Voor de echte stand vul je deze regels in bij de hosting (zie handleiding-schoolserver.html):
+//   ENGLISH_HUB_ADRES       het adres van de server, bijvoorbeeld https://engels.jouwschool.nl
+//   ENGLISH_HUB_STARTCODE   een eigen code van minstens 12 tekens. Daarmee maak je één keer de school en de beheerder.
+// Alleen als het nodig is:
+//   MS_CLIENT_ID, MS_CLIENT_SECRET, MS_TENANT_ID   voor inloggen met Microsoft
+//   ENGLISH_HUB_HERSTEL     de naam van een back-up die je wilt terugzetten (zie herstel.js)
 //
 // De database staat NOOIT in de map van de website. Die map staat namelijk in OneDrive en op GitHub.
 // Op Windows is de plek: C:\Users\<jouw naam>\AppData\Local\EnglishHub
@@ -19,15 +26,25 @@ const stand = env.ENGLISH_HUB_STAND === 'school' ? 'school' : 'proef';
 const website = path.join(__dirname, '..');
 const hoofdmap = env.ENGLISH_HUB_DATA || path.join(env.LOCALAPPDATA || path.join(os.homedir(), '.local', 'share'), 'EnglishHub');
 const datamap = path.join(hoofdmap, stand);
-const poort = Number(env.ENGLISH_HUB_POORT || 3000);
-const adres = env.ENGLISH_HUB_ADRES || `http://127.0.0.1:${poort}`;
+const poort = Number(env.ENGLISH_HUB_POORT || env.PORT || 3000);
+const adres = (env.ENGLISH_HUB_ADRES || `http://127.0.0.1:${poort}`).trim().replace(/\/+$/, '');
+const inContainer = env.ENGLISH_HUB_CONTAINER === '1';   // dat zet het bestand Dockerfile aan
 
+// Wat klopt er nog niet? Met een probleem start de server wel, maar laat hij alleen deze lijst zien.
+const problemen = [];
 if (stand === 'school') {
-  if (!adres.startsWith('https://')) throw new Error('Zet ENGLISH_HUB_ADRES op het echte adres van de school. Dat begint met https://');
-  if ((env.ENGLISH_HUB_GEHEIM ?? '').length < 32) throw new Error('Zet ENGLISH_HUB_GEHEIM op een lang, willekeurig geheim van minstens 32 tekens.');
+  if (!/^https:\/\/[^/\s]+$/.test(adres)) problemen.push('Vul ENGLISH_HUB_ADRES in: het echte adres van deze server. Het begint met https:// en er staat niets achter, bijvoorbeeld https://engels.jouwschool.nl');
+  if (env.ENGLISH_HUB_GEHEIM && env.ENGLISH_HUB_GEHEIM.length < 32) problemen.push('ENGLISH_HUB_GEHEIM is te kort. Maak het minstens 32 tekens lang, of laat het weg. Dan maakt de server zelf een geheim.');
+  if (inContainer && !isVasteOpslag()) problemen.push(`Er is nog geen vaste opslag. Maak bij de hosting een volume en koppel het aan de map ${hoofdmap}. Anders is al het werk weg als de server opnieuw start.`);
 }
 
-// Het geheim waarmee de server cookies en uitnodigingen maakt. Bij het testen maakt de server er zelf een.
+// Een container begint elke keer leeg. Alleen een gekoppeld volume blijft bestaan. Dat herken je aan een ander schijfnummer.
+function isVasteOpslag() {
+  try { return fs.statSync(hoofdmap).dev !== fs.statSync('/').dev; } catch { return false; }
+}
+
+// Het geheim waarmee de server cookies en uitnodigingen maakt. Vul je niets in, dan maakt de server er zelf een.
+// Het staat naast de database, dus nooit in de map van de website en nooit op GitHub.
 function haalGeheim() {
   if (env.ENGLISH_HUB_GEHEIM) return env.ENGLISH_HUB_GEHEIM;
   fs.mkdirSync(datamap, { recursive: true });
@@ -44,7 +61,10 @@ function haalDatabase() {
 }
 
 module.exports = {
-  stand, proef: stand === 'proef', website, hoofdmap, datamap, poort, adres,
+  stand, proef: stand === 'proef', website, hoofdmap, datamap, poort, adres, problemen,
+  startcode: (env.ENGLISH_HUB_STARTCODE ?? '').trim(),
+  // Staat er een andere computer voor deze server, zoals bij een hosting? Die geeft dan door vanaf welk adres iemand komt.
+  viaProxy: env.ENGLISH_HUB_PROXY === '1',
   // Tijdens het testen luistert de server alleen naar deze computer
   luisterOp: stand === 'proef' ? '127.0.0.1' : (env.ENGLISH_HUB_LUISTER || '127.0.0.1'),
   geheim: haalGeheim(),

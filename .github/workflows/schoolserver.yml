@@ -1,0 +1,58 @@
+# Test de schoolserver op een Linux-computer van GitHub. Dat is hetzelfde soort computer als bij een hosting.
+# Er worden alleen verzonnen accounts gebruikt. Er wordt niets online gezet.
+name: Schoolserver testen
+
+on:
+  push:
+    branches: [main]
+    paths: ['server/**', 'Dockerfile', '.dockerignore', '.github/workflows/schoolserver.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Alle servertests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: npm ci --prefix server --ignore-scripts --no-audit --no-fund
+      - run: node --test "server/proef/*.test.js"
+
+  hosting:
+    name: Bouwen en starten zoals bij een hosting
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build --tag english-hub .
+      - name: Zonder instellingen zegt de server wat er mist
+        run: |
+          docker run --detach --name leeg --publish 3001:3000 english-hub
+          timeout 30 sh -c 'until curl --silent --fail http://localhost:3001/gezond; do sleep 1; done'
+          curl --silent http://localhost:3001/ > leeg.html
+          grep --quiet 'ENGLISH_HUB_ADRES' leeg.html
+          grep --quiet 'vaste opslag' leeg.html
+      - name: Met instellingen start de server, en blijft alles bewaard
+        run: |
+          docker volume create gegevens
+          start() { docker run --detach --name "$1" --publish 3002:3000 --volume gegevens:/data --env ENGLISH_HUB_ADRES=https://engels.school.example --env ENGLISH_HUB_STARTCODE='blauwe fiets in Zwolle' english-hub; timeout 30 sh -c 'until curl --silent http://localhost:3002/gezond | grep --quiet "\"goed\":true"; do sleep 1; done'; }
+          vraag() { curl --silent --header 'Host: engels.school.example' "$@"; }
+          start eerste
+          docker exec eerste grep --quiet '^Uid:.1000' /proc/1/status
+          vraag http://localhost:3002/api/ik | grep --quiet '"begin":true'
+          vraag --request POST --header 'Origin: https://engels.school.example' --header 'X-English-Hub: 1' --json '{"startcode":"blauwe fiets in Zwolle","school":"Proefschool","naam":"Kim Proef","gebruikersnaam":"kim.proef","wachtwoord":"een lang geheim 5"}' http://localhost:3002/api/begin | grep --quiet '"rol":"docent"'
+          begin=$(date +%s); docker stop eerste; test $(( $(date +%s) - begin )) -lt 8
+          docker rm eerste
+          start tweede
+          vraag http://localhost:3002/api/ik | grep --quiet '"begin":false'
+          sleep 12
+          docker exec tweede sh -c 'ls /data/school/back-ups/englishhub-*.db'
+      - name: Verslag van de server
+        if: always()
+        run: docker logs leeg; docker logs tweede

@@ -97,7 +97,7 @@ async function wieIsDit(koppen) {
   if (!profiel) return { ik: null, cookies };
   return { cookies, ik: {
     id: profiel.gebruiker_id, naam: profiel.naam, gebruikersnaam: profiel.gebruikersnaam, rol: profiel.rol,
-    schoolId: profiel.school_id, school: profiel.school, tijdzone: profiel.tijdzone, nl: Boolean(profiel.nl_uitleg),
+    schoolId: profiel.school_id, school: profiel.school, tijdzone: profiel.tijdzone, nl: Boolean(profiel.nl_uitleg), beheerder: profiel.beheerder === 1,
   } };
 }
 
@@ -176,9 +176,20 @@ function maakActivatiecode(gebruikerId, doorWie) {
   return { code: `${code.slice(0, 5)}-${code.slice(5)}`, verloopt };
 }
 
+// Wachtwoord vergeten, of weet iemand anders het? Dan stopt het oude wachtwoord meteen, en is er overal uitgelogd.
+// Met de nieuwe code maakt de leerling of docent een nieuw wachtwoord. Het werk blijft in hetzelfde account.
+const nieuweToegang = (gebruikerId, doorWie) => samen(() => {
+  doe("DELETE FROM account WHERE userId = ? AND providerId = 'credential'", gebruikerId);
+  doe('DELETE FROM session WHERE userId = ?', gebruikerId);
+  return maakActivatiecode(gebruikerId, doorWie);
+});
+
 const MAKKELIJK = ['12345678', '123456789', '1234567890', 'password', 'wachtwoord', 'qwertyui', 'welkom01', 'welkom123', 'englishhub', 'password1'];
-function keurWachtwoord(wachtwoord, gebruikersnaam) {
-  if (typeof wachtwoord !== 'string' || wachtwoord.length < 8) throw ongeldig('Use at least 8 characters.', 'Gebruik minstens 8 tekens.');
+// Een docent kan bij het werk van de hele klas. Daarom moet dat wachtwoord langer zijn.
+const LENGTE = { leerling: 8, docent: 12 };
+function keurWachtwoord(wachtwoord, gebruikersnaam, rol = 'leerling') {
+  const minstens = LENGTE[rol];
+  if (typeof wachtwoord !== 'string' || wachtwoord.length < minstens) throw ongeldig(`Use at least ${minstens} characters.`, `Gebruik minstens ${minstens} tekens.`);
   if (wachtwoord.length > 128) throw ongeldig('Use fewer than 128 characters.', 'Gebruik minder dan 128 tekens.');
   const klein = wachtwoord.toLowerCase();
   if (MAKKELIJK.includes(klein) || /^(.)\1+$/.test(klein) || klein.includes(gebruikersnaam.toLowerCase())) throw ongeldig('This password is too easy to guess. Choose another one.', 'Dit wachtwoord is te makkelijk te raden. Kies een ander wachtwoord.');
@@ -188,16 +199,16 @@ const codeFout = () => new Fout(400, 'code', 'This username and code do not matc
 
 // De leerling kiest zelf een wachtwoord. Het account blijft hetzelfde, dus het werk blijft bewaard.
 async function activeer(gebruikersnaam, code, wachtwoord) {
-  const gebruiker = rij('SELECT id, username FROM user WHERE username = ?', String(gebruikersnaam).toLowerCase());
+  const gebruiker = rij('SELECT u.id, u.username, p.rol FROM user u JOIN profielen p ON p.gebruiker_id = u.id AND p.actief = 1 WHERE u.username = ?', String(gebruikersnaam).toLowerCase());
   const rauw = leesCode(code);
   if (!gebruiker || !rauw) throw codeFout();
   const gevonden = rij('SELECT id, afdruk, verloopt FROM activatiecodes WHERE gebruiker_id = ? AND gebruikt_op IS NULL AND ingetrokken_op IS NULL ORDER BY gemaakt DESC', gebruiker.id);
   if (!gevonden || gevonden.verloopt < nu() || !crypto.timingSafeEqual(gevonden.afdruk, codeAfdruk(gebruiker.id, rauw))) throw codeFout();
-  keurWachtwoord(wachtwoord, gebruiker.username);
+  keurWachtwoord(wachtwoord, gebruiker.username, gebruiker.rol);
   if (!doe('UPDATE activatiecodes SET gebruikt_op = ? WHERE id = ? AND gebruikt_op IS NULL AND ingetrokken_op IS NULL', nu(), gevonden.id)) throw codeFout();   // een code werkt één keer
   await zetWachtwoord(gebruiker.id, wachtwoord);
   doe('DELETE FROM session WHERE userId = ?', gebruiker.id);   // op andere apparaten moet je opnieuw inloggen
   noteer(gebruiker.id, 'wachtwoord gekozen met activatiecode');
 }
 
-module.exports = { auth, zetTabellenKlaar, wieIsDit, logIn, logUit, naarMicrosoft, maakAccount, maakProfiel, zetWachtwoord, keurWachtwoord, maakActivatiecode, activeer };
+module.exports = { auth, zetTabellenKlaar, wieIsDit, logIn, logUit, naarMicrosoft, maakAccount, maakProfiel, zetWachtwoord, keurWachtwoord, maakActivatiecode, nieuweToegang, activeer };

@@ -2,6 +2,7 @@
 
 // Schoolserver: de lijst met alle aanvragen. Links staat het adres, dan wie erbij mag, dan wat er gebeurt.
 //   docent     alleen voor docenten
+//   beheerder  alleen voor een docent die ook de school regelt
 //   leerling   alleen voor leerlingen
 //   null       iedereen die is ingelogd
 //   open       ook zonder inloggen
@@ -16,6 +17,8 @@ const Lessen = require('./lessen');
 const Werk = require('./werk');
 const Overzicht = require('./overzicht');
 const Materiaal = require('./materiaal');
+const School = require('./school');
+const Kopie = require('./kopie');
 
 // Voert iets uit, en telt mee als het mislukt. Na te veel fouten moet je even wachten.
 async function metGrens(sleutels, werk) {
@@ -32,11 +35,11 @@ async function metGrens(sleutels, werk) {
 
 const PAGINA = /^\/[a-z-]+\.html(#[\w/-]*)?$/;
 const terugNaar = (adres, standaard) => (PAGINA.test(adres ?? '') ? adres : standaard);
-const kortProfiel = (ik) => ik && { naam: ik.naam, gebruikersnaam: ik.gebruikersnaam, rol: ik.rol, school: ik.school, tijdzone: ik.tijdzone, nl: ik.nl, id: ik.id };
+const kortProfiel = (ik) => ik && { naam: ik.naam, gebruikersnaam: ik.gebruikersnaam, rol: ik.rol, school: ik.school, tijdzone: ik.tijdzone, nl: ik.nl, id: ik.id, beheerder: ik.beheerder };
 
 const WEGEN = [
   // ---------- Inloggen ----------
-  ['GET /api/ik', 'open', ({ ik }) => ({ ik: kortProfiel(ik), microsoft: Boolean(instellingen.microsoft), proef: instellingen.proef, nu: Date.now() })],
+  ['GET /api/ik', 'open', ({ ik }) => ({ ik: kortProfiel(ik), microsoft: Boolean(instellingen.microsoft), proef: instellingen.proef, begin: School.isLeeg(), nu: Date.now() })],
   ['GET /api/proef', 'open', () => { if (!instellingen.proef) throw new Fout(404, 'niet-gevonden', 'Not found.', 'Niet gevonden.'); return require('./voorbeeld').accounts(); }],
   ['POST /api/inloggen', 'open', async ({ body, koppen, ip, zetCookies }) => {
     const naam = tekst(body.gebruikersnaam, { naam: 'username', max: 60 }).toLowerCase();
@@ -45,6 +48,13 @@ const WEGEN = [
       if (!gelukt) throw new Fout(401, 'inloggen', 'The username or password is not correct.', 'De gebruikersnaam of het wachtwoord klopt niet.');
       return gelukt;
     });
+    zetCookies(uit.cookies);
+    return { rol: uit.rol };
+  }],
+  // De eerste keer: de school en de beheerder maken, met de startcode uit de instellingen van de server
+  ['POST /api/begin', 'open', async ({ body, koppen, ip, zetCookies }) => {
+    const naam = await metGrens([[`begin-ip:${ip}`, 10], ['begin', 50]], () => School.begin(body).catch((fout) => { fout.telt = fout.code === 'startcode'; throw fout; }));
+    const uit = await Inloggen.logIn(koppen, naam, body.wachtwoord, false);
     zetCookies(uit.cookies);
     return { rol: uit.rol };
   }],
@@ -96,6 +106,21 @@ const WEGEN = [
   ['POST /api/uitgaven/:id/vrijgeven', 'docent', ({ ik, deel }) => Werk.geefVrij(ik, deel.id)],
   ['GET /api/nakijken/:id', 'docent', ({ ik, deel }) => Werk.bekijkAlsDocent(ik, deel.id)],
   ['POST /api/nakijken/:id', 'docent', ({ ik, deel, body }) => Werk.beoordeel(ik, deel.id, body)],
+
+  // ---------- Beheerder: de school regelen ----------
+  ['GET /api/school', 'beheerder', ({ ik }) => School.bekijk(ik)],
+  ['PUT /api/school', 'beheerder', ({ ik, body }) => School.wijzig(ik, body)],
+  ['POST /api/school/opruimen', 'beheerder', ({ ik }) => School.ruimOp(ik)],
+  ['POST /api/school/back-up', 'beheerder', () => ({ kopie: Kopie.maakKopie() })],
+  ['POST /api/school/docenten', 'beheerder', ({ ik, body }) => School.voegDocentToe(ik, body)],
+  ['POST /api/school/zoeken', 'beheerder', ({ ik, body }) => ({ accounts: School.zoek(ik, body.woord) })],
+  ['PUT /api/school/accounts/:id', 'beheerder', ({ ik, deel, body }) => School.hernoem(ik, deel.id, body.naam)],
+  ['POST /api/school/accounts/:id/code', 'beheerder', ({ ik, deel }) => School.nieuweCode(ik, deel.id)],
+  ['POST /api/school/accounts/:id/docent', 'beheerder', ({ ik, deel }) => School.maakDocent(ik, deel.id)],
+  ['POST /api/school/accounts/:id/beheerder', 'beheerder', ({ ik, deel, body }) => School.zetBeheerder(ik, deel.id, body.aan === true)],
+  ['POST /api/school/accounts/:id/stop', 'beheerder', ({ ik, deel, body }) => School.stopDocent(ik, deel.id, body.naar)],
+  ['POST /api/school/accounts/:id/inzage', 'beheerder', ({ ik, deel }) => School.inzage(ik, deel.id)],
+  ['DELETE /api/school/accounts/:id', 'beheerder', ({ ik, deel }) => School.verwijder(ik, deel.id)],
 
   // ---------- Leerling ----------
   ['POST /api/uitnodiging', 'leerling', ({ ik, body, ip }) => Klassen.bekijkUitnodiging(ik, body, ip)],
