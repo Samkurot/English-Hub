@@ -1,0 +1,549 @@
+/* English Hub: de opmaak van alles wat bij de schoolserver hoort: klassen, lessen klaarzetten, verdergaan en feedback.
+   De kleuren, letters, knoppen en kaarten komen uit huisstijl.css.
+   De schoolserver laadt dit bestand op elke pagina. Op de openbare website wordt het niet geladen.
+   Blauw betekent goed en oranje betekent fout of let op. Er staat altijd ook een woord bij. */
+
+:root {
+  --goed: var(--blauw-donker);
+  --goed-licht: var(--blauw-licht);
+  --fout: #8a4300;
+  --fout-licht: #fce7cf;
+}
+
+/* De Nederlandse uitleg onder een Engelse regel */
+.vertaald { display: block; color: var(--zacht); font-size: 0.9375em; font-weight: 400; line-height: 1.45; letter-spacing: 0.005em; }
+.donker .vertaald { color: var(--op-navy); }
+.zonder-nl .vertaald { display: none; }
+
+
+/* ==================== VENSTERS EN FORMULIEREN ==================== */
+
+.venster { width: min(34rem, calc(100vw - 2rem)); max-width: none; max-height: calc(100dvh - 2rem); margin: auto; padding: 0; overflow-y: auto; border: 0; border-radius: 20px; background: var(--wit); color: var(--inkt); box-shadow: 0 24px 70px rgb(12 35 64 / 0.4); overscroll-behavior: contain; }
+.venster.breed-venster { width: min(60rem, calc(100vw - 2rem)); }
+.venster::backdrop { background: rgb(12 35 64 / 0.55); }
+.vensterkop { position: sticky; z-index: 2; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1rem 0.75rem 1.4rem; border-bottom: 1px solid var(--lijn); background: var(--wit); }
+.vensterkop h2 { font-size: 1.375rem; line-height: 1.25; }
+.vensterdicht { display: grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; border-radius: 10px; }
+.vensterinhoud { padding: 1.1rem 1.4rem 1.5rem; }
+.vensterinhoud > * + * { margin-top: 0.9rem; }
+
+.formulier { display: grid; gap: 1rem; }
+.formulier .veld > span:first-child, .formulier legend { color: var(--inkt); font-weight: 700; }
+.velduitleg, .velduitleg .vertaald { font-size: 1rem; line-height: 1.4; }
+.velden-rij { display: grid; gap: 1rem; }
+.formulier textarea, .kaart textarea:not(.invoer) { width: 100%; padding: 0.6rem 0.9rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); color: var(--inkt); line-height: 1.5; resize: vertical; }
+.formulier .foutmelding { margin: 0; padding: 0.7rem 1rem; border: 1.5px solid var(--fout); border-radius: 10px; background: var(--fout-licht); color: var(--inkt); }
+.formulier .foutmelding:empty { display: none; }
+.formulier .foutmelding .vertaald { color: var(--inkt); }
+.groepje { margin: 0; padding: 0; border: 0; }
+.formulier .knoppen { margin-top: 0.25rem; }
+
+.vinkrij { display: flex; align-items: center; gap: 0.8rem; min-height: 3rem; padding-block: 0.4rem; line-height: 1.4; cursor: pointer; }
+.vinkrij input { flex: none; width: 1.5rem; height: 1.5rem; min-height: 0; margin: 0; accent-color: var(--blauw); cursor: inherit; }
+[aria-disabled="true"] { opacity: 0.6; cursor: progress; }
+
+
+/* ==================== DE EXTRA'S OP DE BESTAANDE PAGINA'S ==================== */
+
+/* Wie is er ingelogd? Dit staat onder in het zijmenu. */
+.zij .account { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem 0.75rem; margin: auto 0 0.6rem; padding: 0.55rem 0.75rem; border: 1px solid var(--lijn); border-radius: 10px; line-height: 1.3; }
+.zij .account p { margin: 0; overflow-wrap: anywhere; }
+.zij .account b, .zij .account b + span { display: block; }
+.zij .account b + span { font-size: 1rem; }
+.zij .account button { display: grid; place-items: center; flex: none; min-height: 2.75rem; padding-inline: 0.6rem; border-radius: 8px; font-size: 1rem; font-weight: 700; }
+.zij .account button .i { display: none; }
+.zij .account + .wissel { margin-top: 0; }
+.zij .inlog { justify-content: flex-start; min-height: 2.75rem; font-weight: 700; }
+.zij.donker .account { border-color: var(--navy-3); }
+.zij.donker .account b + span { color: var(--op-navy); }
+.zij.licht .account b + span { color: var(--zacht); }
+
+/* De balk op een lespagina: opslaan (leerling) of klaarzetten (docent) */
+.schoolbalk { border-bottom: 1px solid var(--lijn); background: var(--blauw-licht); }
+.schoolbalk > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; max-width: 78rem; margin-inline: auto; padding: 0.6rem 1rem; }
+.schoolbalk p { flex: 1 1 14rem; margin: 0; font-size: 1.0625rem; line-height: 1.4; }
+.schoolbalk .vertaald { color: var(--inkt); }
+.schoolbalk .knop { min-height: 2.75rem; padding-block: 0.35rem; }
+.inlogregel { display: inline-flex; align-items: center; min-height: 2.75rem; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* Mijn klassen op het dashboard */
+.klaslijst { margin-top: 0.75rem; }
+.klaslijst a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1rem; min-height: 3.25rem; padding-block: 0.5rem; border-top: 1px solid var(--lijn); line-height: 1.35; }
+.klaslijst a > * { grid-column: 1; }
+.klaslijst a > span:not(.i) { color: var(--zacht); }
+.klaslijst .i { grid-area: 1 / 2 / span 2; width: 1.2rem; height: 1.2rem; color: var(--blauw); }
+#lesplanner .knoppen { margin-top: 1rem; }
+
+
+/* ==================== WERK VAN DE LEERLING ==================== */
+
+.mijnstart { display: grid; gap: 1.25rem; }
+
+/* "Continue where you left off": de belangrijkste kaart van de Student Hub */
+.verderkaart { display: grid; gap: 1.1rem; padding: 1.4rem 1.35rem 1.5rem; border-radius: 20px; background: radial-gradient(40rem 24rem at 100% 0, #1d4a85 0, transparent 72%), var(--navy); color: #fff; }
+.verderkaart p { margin: 0; color: var(--op-navy); }
+.verderkaart h2 { margin-block: 0.4rem 0.35rem; font-size: 1.6rem; line-height: 1.2; }
+
+.takenlijst > li { display: grid; gap: 0.75rem 1.25rem; padding-block: 1.1rem; border-top: 1px solid var(--lijn); }
+.takenlijst > li:first-child { border-top: 0; }
+.takenlijst > li:last-child { padding-bottom: 0.25rem; }
+.takenlijst .taak p { margin: 0; }
+.takenlijst .taak h3 { margin-block: 0.1rem 0; font-size: 1.25rem; line-height: 1.25; }
+.takenlijst .taak h3 a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.taakkop { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; color: var(--zacht); }
+
+/* De stand van een les: altijd een teken en een woord, dus niet alleen een kleur */
+.stand-label { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 1.85rem; padding: 0 0.7rem 0 0.5rem; border: 1.5px solid var(--lijn); border-radius: 99px; background: var(--wit); color: var(--inkt); font-size: 1rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+.stand-label .i { width: 1.1rem; height: 1.1rem; }
+.stand-label.progress { border-color: var(--blauw-midden); background: var(--blauw-licht); color: var(--blauw-donker); }
+.stand-label.submitted { border-color: var(--navy); }
+.stand-label.revision { border-color: #c77a2a; background: #fff6eb; color: var(--fout); }
+.stand-label.completed { border-color: var(--navy); background: var(--navy); color: #fff; }
+
+/* De onderdelen van één les */
+.delenrij { display: grid; gap: 1rem; }
+.delenrij > li { display: grid; grid-template-columns: 2.75rem 1fr; align-items: start; gap: 0.75rem 1rem; margin: 0; }
+.delenrij h2, .delenrij h3 { font-size: 1.25rem; line-height: 1.3; }
+.delenrij p { margin: 0.15rem 0 0; }
+.delenrij .knop { grid-column: 1 / -1; }
+.delenrij .score-regel { margin-top: 0.4rem; font-weight: 700; }
+
+/* Een balk met hoeveel er af is */
+.vulbalk { height: 0.6rem; margin-top: 0.5rem; border-radius: 1rem; background: var(--lijn); overflow: hidden; }
+.vulbalk span { display: block; height: 100%; border-radius: inherit; background: var(--blauw); }
+
+.opmerking, .leerlingtekst .briefdeel { white-space: pre-wrap; overflow-wrap: anywhere; }
+.volgendestap { margin-top: 0.9rem; padding: 0.75rem 1rem; border-radius: 12px; background: var(--blauw-licht); }
+.volgendestap p { margin: 0.15rem 0 0; white-space: pre-wrap; }
+.volgendestap .vertaald { display: inline; color: var(--inkt); }
+
+.rubricuitslag { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.rubricuitslag > li { display: grid; grid-template-columns: 2.1rem 1fr; gap: 0.9rem; padding-top: 0.75rem; border-top: 1px solid var(--lijn); }
+.rubricuitslag p { margin: 0; line-height: 1.45; }
+.rubricuitslag .letter { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 8px; background: var(--navy); color: #fff; font-weight: 700; }
+
+
+/* ==================== DE SPELER: HIER WERKT DE LEERLING (speler.html) ==================== */
+
+.bewaarbalk { display: flex; flex: 1 1 auto; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.35rem 1rem; padding-block: 0.25rem 0.35rem; }
+.bewaarbalk .knop { flex: none; min-height: 2.75rem; padding: 0.3rem 1rem; }
+.bewaarstand { display: flex; align-items: center; gap: 0.45rem; margin: 0; font-size: 1.0625rem; line-height: 1.3; }
+.bewaarstand .i { width: 1.2rem; height: 1.2rem; }
+.bewaarstand.saved { color: var(--blauw-donker); }
+.bewaarstand:is(.saving, .leeg) { color: var(--zacht); }
+.bewaarstand:is(.saving, .leeg) b { font-weight: 400; }
+.bewaarstand:is(.offline, .error) { padding: 0.3rem 0.7rem; border-radius: 8px; background: var(--fout-licht); color: var(--fout); }
+.tijdstip { color: var(--zacht); }
+.opslaguitleg { padding: 1rem 1.1rem 1.1rem; border: 2px solid var(--fout); border-radius: var(--hoek); background: var(--wit); }
+.opslaguitleg p { margin: 0 0 0.5rem; }
+.opslaguitleg .knoppen { margin-top: 0.5rem; }
+.voorbeeldbalk { display: flex; align-items: center; gap: 0.75rem; margin: 0; padding: 0.7rem 1rem; border: 2px dashed var(--blauw); border-radius: 12px; background: var(--wit); }
+.spelervoet { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; }
+.spelervoet .taalknop { margin: 0; }
+.speler .kaart { margin: 0; }
+.speler .knoppen { margin-top: 1.1rem; }
+.speler [aria-disabled="true"] { cursor: progress; }
+
+/* De stappen Read, Plan, Write en Check */
+.stappen button { position: relative; display: grid; justify-items: center; gap: 0.1rem; width: 100%; padding-block: 0.3rem; color: var(--zacht); font-size: 1rem; line-height: 1.25; }
+
+/* De nummers van de vragen. Een vraag met een antwoord heeft een vinkje. */
+.vraagnummers { display: grid; gap: 0.5rem; }
+.vraagnummers ol { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.vraagnummers button { position: relative; display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); font-weight: 700; line-height: 1; letter-spacing: 0; }
+.vraagnummers .klaar { border-color: var(--blauw); background: var(--blauw-licht); color: var(--blauw-donker); }
+.vraagnummers .klaar::after { content: "\2713"; content: "\2713" / ""; position: absolute; right: 0.2rem; bottom: 0.15rem; font-size: 0.75rem; }
+.vraagnummers [aria-current] { border-color: var(--navy); background: var(--navy); color: #fff; }
+.vraagnummers p { margin: 0; font-size: 1.0625rem; }
+
+.vraagvlak { display: grid; gap: 1rem; }
+.vraagkant .vraagnr { font-size: 1.25rem; }
+.vraagkant .vraagkop > * { margin-block: 0 0.6rem; }
+.vraagkant .vraagtekst { font-size: 1.25rem; }
+.vraagkant .leestip b { color: var(--blauw-donker); }
+.vraagkant .vraagvak .invoer.ruim { width: min(100%, 24rem); min-height: 3rem; margin: 0.4rem 0 0; text-align: left; }
+.vraagkant .vraagvak .keuzerij { margin-top: 0.9rem; }
+.overzicht h1 { font-size: 1.6rem; }
+.overzicht .groot { font-size: 1.25rem; }
+.openvragen { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-block: 0.5rem 1rem; }
+
+/* Een lege plek in de tekst. Je kunt erop klikken om naar die vraag te gaan. */
+.leesgat { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.75rem; margin-inline: 0.15rem; padding: 0.1rem 0.6rem 0.1rem 0.35rem; border: 1.5px dashed var(--rand); border-radius: 8px; background: var(--mist); color: var(--zacht); font-weight: 400; line-height: 1.35; text-align: left; vertical-align: middle; }
+.leesgat.vol { border-style: solid; border-color: var(--blauw-midden); background: var(--blauw-licht); color: var(--blauw-donker); font-weight: 700; }
+.leesgat.nu { outline: 3px solid var(--navy); outline-offset: 1px; }
+.alineas p:has(.leesgat), .briefdeel:has(.leesgat) { line-height: 2.75; }
+
+/* Woorden op volgorde */
+.zinregel { min-height: 4rem; padding: 0.6rem; border: 2px dashed var(--rand); border-radius: 12px; background: var(--mist); }
+.zinregel .klein { margin: 0; }
+
+/* Een lijst die je kunt slepen, of met de knoppen kunt verplaatsen */
+.sorteerlijst { display: grid; gap: 0.6rem; margin-top: 0.75rem; }
+.sorteerlijst > li { display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: 0.6rem; padding: 0.6rem 0.6rem 0.6rem 0.4rem; border: 1.5px solid var(--rand); border-radius: 12px; background: var(--wit); }
+.sorteerlijst > .sleept { border-color: var(--blauw); background: var(--blauw-licht); box-shadow: 0 8px 24px rgb(12 35 64 / 0.2); }
+.sorteertekst { line-height: 1.45; }
+.greep { display: grid; place-items: center; align-self: stretch; min-height: 2.75rem; border-radius: 8px; color: var(--zacht); cursor: grab; touch-action: none; }
+.sleept .greep { cursor: grabbing; }
+.sorteerknoppen { display: flex; gap: 0.35rem; }
+.sorteerknoppen button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); }
+.sorteerknoppen button:disabled { border-color: var(--lijn); color: var(--rand); cursor: default; }
+.sorteerknoppen .omhoog .i { transform: rotate(-90deg); }
+.sorteerknoppen .omlaag .i { transform: rotate(90deg); }
+
+/* De uitslag: alle vragen onder elkaar */
+.uitslagdelen { display: grid; gap: 1.25rem; }
+.uitslaglijst > li:first-child { border-top: 0; }
+.uitslaglijst .vraag > div > p { margin-block: 0 0.35rem; }
+.uitslagdeel > h3 { font-size: 1.25rem; }
+.uitslagdeel > p { margin: 0.2rem 0 0; }
+.kortevraag .zin { font-size: inherit; line-height: 1.5; }
+.antwoordregel { margin: 0.2rem 0; white-space: pre-line; }
+.uitslaglijst .is-goed > .nr { border-color: var(--goed); background: var(--goed); color: #fff; }
+.uitslaglijst .is-fout > .nr { border-color: var(--fout); color: var(--fout); }
+.speler details.kaart > summary { margin: -0.4rem 0; }
+.beoordeellijst { display: grid; gap: 0.6rem; margin-top: 0.75rem; }
+.beoordeellijst dt { font-weight: 700; }
+.versielijst li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; min-height: 3rem; border-top: 1px solid var(--lijn); }
+.versielijst li:first-child { border-top: 0; }
+
+/* Twee versies naast elkaar */
+.versie .brief { max-height: 60vh; overflow-y: auto; margin-top: 0.75rem; }
+.versie .vraagvak { margin-block: 0.25rem 1.25rem; }
+.versie .keuzerij { margin-top: 0.5rem; }
+.meldkaart .brief { margin-top: 0.75rem; }
+
+.delen.vinkrij { padding: 0.6rem 1rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); font-size: 1.0625rem; }
+.uitkomst { margin-top: 1rem; }
+.uitkomst:empty { margin: 0; }
+
+/* Kiezen wat je gaat oefenen of klaarzetten */
+.keuzetekst { display: grid; line-height: 1.4; }
+.nummerrij { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.6rem; }
+.nummerrij .keuze { justify-content: center; width: 2.9rem; min-height: 2.9rem; padding: 0; font-weight: 700; }
+.keuzevak h3 { margin-block: 1.2rem 0; font-size: 1.1875rem; }
+.keuzevak h3:first-child { margin-top: 0; }
+
+
+/* ==================== INLOGGEN EN MEEDOEN (inloggen.html en meedoen.html) ==================== */
+
+.poort { min-height: 100vh; }
+.poortkop { padding: 1rem 1.25rem 1.5rem; background: radial-gradient(44rem 30rem at 100% 0, #1d4a85 0, transparent 72%), var(--navy); color: #fff; }
+.poorttekst { margin-top: 1rem; }
+.poorttekst p { max-width: 28rem; color: var(--op-navy); }
+.poorttekst .groot { margin-bottom: 0.4rem; color: #fff; font-size: clamp(1.6rem, 1.2rem + 1.8vw, 2.75rem); font-weight: 700; line-height: 1.12; letter-spacing: -0.015em; }
+.poort main { padding: 1.25rem 1rem 2.5rem; }
+.poortvak { display: grid; gap: 1.25rem; width: min(100%, 32rem); margin-inline: auto; }
+.poort .kaart { display: grid; gap: 1.1rem; }
+.poort h1 { font-size: 1.85rem; }
+.poort .schakel { margin: 0; }
+.breedknop { width: 100%; }
+.microsoft { display: grid; gap: 0.6rem; }
+.of { display: flex; align-items: center; gap: 1rem; color: var(--zacht); }
+.of::before, .of::after { content: ""; flex: 1; height: 1px; background: var(--lijn); }
+.koppelvak { display: grid; gap: 0.75rem; padding-top: 1.1rem; border-top: 1px solid var(--lijn); }
+.waarschuwing { padding: 0.8rem 1rem; border: 1.5px solid #c77a2a; border-radius: 12px; background: #fff6eb; }
+.waarschuwing .vertaald { color: var(--inkt); }
+.poort details { margin: 0; }
+.poort summary { min-height: 2.75rem; padding-block: 0.55rem; color: var(--blauw); font-weight: 700; cursor: pointer; }
+.poort summary .vertaald { padding-left: 1.05rem; }
+.proefvak { border-style: dashed; border-color: var(--blauw); }
+.proefvak h2 { font-size: 1.25rem; }
+.proeflijst li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.6rem; border-top: 1px solid var(--lijn); line-height: 1.35; }
+.proeflijst li div > * { display: block; }
+.proeflijst .knop { flex: none; min-height: 2.75rem; padding: 0.3rem 1rem; }
+.codeveld { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.codeveld::placeholder { font-weight: 400; }
+.wiebenje { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.6rem; }
+.rondje { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--navy); color: #fff; }
+
+@media (min-width: 62rem) {
+  .poort { display: grid; grid-template-columns: minmax(24rem, 5fr) 7fr; }
+  .poortkop { display: flex; flex-direction: column; padding: 2rem 3rem 3rem; }
+  .poortkop .merk { align-self: flex-start; }
+  .poorttekst { margin-block: auto; }
+  .poort main { display: grid; align-content: center; padding: 3rem 2rem; }
+}
+
+
+/* ==================== MIJN LESSEN, VOORTGANG EN FEEDBACK (mijn-lessen.html) ==================== */
+
+.hub .punten { padding-left: 0; list-style: none; }
+.zij .wissel { position: static; box-shadow: none; }
+.hub[data-hub="school"] .werk { align-content: start; min-height: 100vh; }
+.hub .taalknop { justify-content: flex-start; margin: 0; }
+.schakel.tabs, .hulpkant .schakel, .mijnstart .schakel { display: flex; flex-wrap: wrap; }
+.werkkop .schakel.tabs a { flex: 1 1 auto; white-space: nowrap; }
+.werkkop .taakkop { margin-top: 0.6rem; }
+.terug .i { width: 1.2rem; height: 1.2rem; transform: scaleX(-1); }
+.onderregel { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 2rem; }
+.leegvak { display: grid; gap: 0.75rem; }
+.mijnklassen { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; color: var(--zacht); }
+.telaat { color: var(--fout); font-weight: 700; }
+.telkaarten { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.75rem; }
+.telkaarten li { padding: 0.9rem 1rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); line-height: 1.35; }
+.telkaarten b { display: block; font-size: 1.85rem; line-height: 1.15; }
+.doelen { display: grid; gap: 1rem; margin-top: 0.9rem; }
+.doelkaart { display: grid; align-content: start; gap: 0.6rem; padding: 1rem 1.1rem 1.1rem; border: 1px solid var(--lijn); border-radius: 12px; }
+.doelkaart h3 { font-size: 1.1875rem; line-height: 1.35; }
+.doelkaart .volgendestap { margin-top: 0.25rem; }
+.doelkaart .balkjes { margin-top: 0; }
+.doelkaart .balkjes a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: underline; text-decoration-color: var(--blauw-midden); text-underline-offset: 0.2em; }
+.feedbackkaart { display: grid; justify-items: start; gap: 0.45rem; }
+.feedbackkaart .volgendestap { justify-self: stretch; margin-top: 0.4rem; }
+.feedbackkaart .knoppen { align-items: center; margin-top: 0.5rem; }
+.score-regel { font-weight: 700; }
+.delenrij .niveau, .doelkaart .niveau, .feedbackkaart .niveau { vertical-align: 0.1em; }
+
+@media (min-width: 62rem) { .doelen { grid-template-columns: 1fr 1fr; } }
+
+/* De speler: de stappen staan op een eigen regel, onder de opslagbalk */
+.schrijfvlak { display: grid; gap: 1.5rem; }
+.speler .stappen { flex: 1 0 100%; }
+.speler .stappen ol { max-width: 36rem; }
+
+
+/* ==================== MIJN KLASSEN (klassen.html) ==================== */
+
+.kleine { min-height: 2.75rem; padding: 0.35rem 0.9rem; font-size: 1rem; }
+.blok { display: block; }
+.klaskaarten { display: grid; gap: 1rem; }
+.klaskaart { display: grid; align-content: start; gap: 0.3rem; height: 100%; padding: 1.2rem 1.35rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); color: var(--inkt); line-height: 1.4; text-decoration: none; box-shadow: var(--schaduw); }
+.klaskop { display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: 1.375rem; line-height: 1.25; overflow-wrap: anywhere; }
+.klaskop .niveau { font-size: 1rem; }
+.archief > summary { min-height: 2.75rem; padding-block: 0.5rem; font-weight: 700; cursor: pointer; }
+.archief[open] > summary { margin-bottom: 0.75rem; }
+.archief .leslijst .kaart, .archief .klaskaart { box-shadow: none; }
+.klasdeel { display: grid; gap: 1.25rem; }
+.werk > div:empty { display: none; }
+
+.tabrij { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1.5rem; }
+.tabrij .tabs { flex: 1 1 20rem; max-width: 40rem; }
+.tabrij .tabs a { flex: 1 1 auto; padding-inline: 0.6rem; white-space: nowrap; }
+.bijgewerkt { display: flex; align-items: center; gap: 0.4rem; margin: 0; color: var(--zacht); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.bijgewerkt .i { width: 1.1rem; height: 1.1rem; }
+.bijgewerkt.mis { color: var(--fout); font-weight: 700; }
+
+.wachtkaart { border-color: var(--blauw-midden); background: var(--blauw-licht); }
+.wachtkaart .zacht { color: var(--inkt); }
+.wachtlijst, .groepenlijst { margin-top: 0.75rem; }
+.wachtlijst li, .groepenlijst li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.25rem; padding-block: 0.7rem; border-top: 1px solid var(--lijn); line-height: 1.4; }
+.wachtlijst li { border-color: var(--blauw-midden); }
+.groepenlijst li:first-child { border-top: 0; }
+.wachtlijst li > div:first-child, .groepenlijst li > div:first-child { flex: 1 1 14rem; }
+.wachtlijst li > div:first-child > *, .groepenlijst li > div:first-child > * { display: block; }
+.wachtlijst .knoppen, .groepenlijst .knoppen { margin: 0; }
+.acties { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.acties .link { min-height: 2.75rem; }
+.kaart > .tabelvak { margin-top: 0.9rem; }
+.tabelvak select { min-height: 2.75rem; }
+
+.leslijst { display: grid; gap: 1rem; }
+.leskaart-klas { display: grid; gap: 0.9rem; }
+.leskaart-klas h2 { font-size: 1.25rem; line-height: 1.35; }
+.leskaart-klas h2 a { display: inline-flex; align-items: center; min-height: 2.75rem; color: inherit; text-decoration: underline; text-decoration-color: var(--blauw-midden); text-underline-offset: 0.2em; }
+.leskaart-klas p { line-height: 1.45; }
+.leskaart-klas .knoppen { margin: 0; }
+.standen { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; margin-top: 0.4rem; }
+
+.inzicht { display: grid; gap: 1.1rem; margin-top: 1rem; }
+.inzicht > li { display: grid; gap: 0.4rem; }
+.inzichtkop { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.8rem; line-height: 1.4; }
+.inzicht p { margin: 0; }
+.aandacht { padding: 0.15rem 0.6rem; border-radius: 8px; background: var(--fout-licht); color: var(--inkt); font-size: 1rem; font-weight: 700; }
+
+.randvak { display: grid; justify-items: start; gap: 0.6rem; padding-top: 1.1rem; border-top: 1px solid var(--lijn); }
+
+
+/* ---------- Leerlingen uitnodigen ---------- */
+
+.uitnodigen { display: grid; gap: 1rem; }
+.uitnodigen .knoppen { margin: 0; }
+.uitnodiging { display: grid; justify-items: center; gap: 1rem; }
+.uitnodiging .qr { width: min(15rem, 100%); height: auto; border: 1px solid var(--lijn); border-radius: 12px; }
+.uitnodiging > div { display: grid; gap: 0.35rem; min-width: 0; line-height: 1.4; }
+.klascode { font-size: 2.1rem; font-weight: 700; line-height: 1.15; letter-spacing: 0.08em; white-space: nowrap; }
+.linkvak { padding: 0.6rem 0.8rem; border: 1px solid var(--lijn); border-radius: 10px; background: var(--mist); font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; user-select: all; }
+.nieuweuitnodiging { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.75rem 1rem; padding-top: 1rem; border-top: 1px solid var(--lijn); }
+.nieuweuitnodiging .veld { flex: 1 1 14rem; }
+
+/* Voor het digibord: groot, rustig en zonder namen van leerlingen */
+.projectie { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; overflow-y: auto; border: 0; background: var(--wit); color: var(--inkt); }
+.projectievlak { display: grid; align-content: center; justify-items: center; gap: 2rem; min-height: 100%; padding: 1.5rem; }
+.projectie .qr { width: min(26rem, 78vw); height: auto; }
+.projectietekst { display: grid; gap: 1.1rem; font-size: 1.375rem; line-height: 1.45; }
+.projectieklas { margin: 0; font-size: 2.2rem; line-height: 1.2; }
+.projectietekst ol { display: grid; gap: 0.7rem; margin: 0; padding-left: 1.6rem; list-style: decimal; }
+.projectietekst .klascode { display: block; margin-top: 0.3rem; font-size: 3.2rem; }
+.projectietijd { margin: 0; color: var(--zacht); }
+
+/* De codes voor nieuwe accounts. Je kunt ze printen en uitknippen. */
+.codekaarten { display: grid; gap: 0.75rem; }
+.codekaarten li { padding: 0.85rem 1rem; border: 1.5px dashed var(--rand); border-radius: 10px; line-height: 1.4; }
+.codekaarten dl { margin: 0.3rem 0 0; }
+.codekaarten dl div { display: flex; flex-wrap: wrap; gap: 0 0.6rem; }
+.codekaarten dt { min-width: 6rem; color: var(--zacht); }
+.codekaarten dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+.codekaarten .code { font-size: 1.25rem; letter-spacing: 0.06em; }
+
+
+/* ---------- Een les volgen ---------- */
+
+.telknoppen { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+.telknoppen button { padding: 0.65rem 0.9rem; border: 1px solid var(--rand); border-radius: 12px; background: var(--wit); color: var(--inkt); line-height: 1.3; text-align: left; }
+.telknoppen b { display: block; font-size: 1.7rem; line-height: 1.15; }
+.telknoppen [aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw-licht); box-shadow: inset 0 0 0 1.5px var(--blauw); }
+.telknoppen .aandachtknop:not([aria-pressed="true"]) { border-color: var(--fout); background: var(--fout-licht); }
+.filterrij { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+.filterrij .zoek { flex: 1 1 14rem; max-width: 24rem; }
+.filterrij select { width: auto; flex: 0 1 14rem; }
+.filterrij .bijgewerkt { margin-left: auto; }
+.filterrij + p { margin-top: 0.75rem; }
+.volgtabel { margin-top: 0.6rem; }
+.volgtabel .naamknop { min-height: 2.75rem; padding-block: 0; text-align: left; }
+div:has(> .volgtabel) + p { margin-top: 0.9rem; }
+
+
+/* ---------- Nakijken ---------- */
+
+.nakijken { display: grid; gap: 1.25rem; align-items: start; }
+.nakijkwerk { display: grid; gap: 1.25rem; min-width: 0; }
+.nakijkwerk .kaart > summary { min-height: 2.75rem; padding-block: 0.5rem; font-weight: 700; cursor: pointer; }
+.nakijkwerk .kaart[open] > summary { margin-bottom: 0.75rem; }
+.nakijkvak { display: grid; gap: 1rem; min-width: 0; }
+.nakijkvak .knoppen { margin: 0; }
+.nakijkvak .veld > span:first-child { color: var(--inkt); font-weight: 700; }
+.nakijkvak .rubric { margin: 0; }
+.nakijken .nakijkvak .keuzerij { grid-template-columns: 1fr; }
+.totaal { margin: 0; font-size: 1.1875rem; }
+.totaal:empty { display: none; }
+
+@media (min-width: 42rem) {
+  .klaskaarten { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+  .leskaart-klas { grid-template-columns: 1fr auto; align-items: center; }
+  .uitnodiging { grid-template-columns: 15rem 1fr; justify-items: stretch; align-items: center; gap: 1.75rem; }
+  .codekaarten { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+  .telknoppen { grid-template-columns: repeat(auto-fit, minmax(8.25rem, 1fr)); }
+}
+@media (min-width: 62rem) {
+  .projectievlak { grid-template-columns: auto minmax(0, 36rem); justify-content: center; align-items: center; gap: 4rem; padding: 3rem; }
+  .projectie .qr { width: min(36rem, 42vw, 78vh); }
+  .projectietekst { font-size: 1.625rem; }
+  .projectieklas { font-size: 3rem; }
+}
+@media (min-width: 78rem) {
+  .nakijken { grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); }
+}
+
+/* Tussen telefoon en groot scherm wordt de volgtabel een rij kaarten. Dan hoef je niet opzij te schuiven. */
+@media (max-width: 87.99rem) {
+  .volgtabel table, .volgtabel tbody, .volgtabel tr, .volgtabel td { display: block; }
+  .volgtabel thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .volgtabel tbody tr { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); padding: 0.6rem 0.25rem; }
+  .volgtabel td { padding: 0.35rem 0.85rem; }
+  .volgtabel td + td { border-left: 0; }
+  .volgtabel td::before { content: attr(data-kop); display: block; color: var(--zacht); font-size: 1rem; }
+}
+
+/* Alleen de codes op papier */
+@media print {
+  body:has(.printvenster) > :not(.printvenster) { display: none !important; }
+  .printvenster { position: static; width: 100%; max-height: none; overflow: visible; box-shadow: none; }
+  .printvenster .vensterkop, .printvenster .knoppen, .printvenster .vensterinhoud > p:first-child { display: none; }
+  .printvenster .codekaarten { grid-template-columns: 1fr 1fr; }
+  .printvenster .codekaarten li { break-inside: avoid; }
+}
+
+
+/* ==================== LESSEN MAKEN (lesmaker.html) ==================== */
+
+.delenkaart { display: grid; gap: 1rem; }
+.delenkaart > * { margin: 0; }
+.onderdelen > li { grid-template-columns: 1.75rem minmax(0, 1fr); }
+.onderdelen .sorteertekst p { margin: 0; }
+.onderdelen .sorteerknoppen { grid-column: 2; }
+.onderdelen .acties { align-items: center; margin-top: 0.4rem; }
+.onderdelen .acties select { width: auto; min-height: 2.75rem; }
+.variantrij { align-items: end; }
+.onderdeelkiezer { display: grid; gap: 1rem; min-height: 24rem; align-content: start; }
+.onderdeelkiezer > * { margin: 0; }
+.onderdeelkiezer > .terug { justify-self: start; }
+.onderdeelkiezer h3 { font-size: 1.1875rem; }
+.onderdeelkiezer .filterrij .schakel > * { min-width: 2.75rem; }
+.keuzelijst { display: grid; gap: 0.5rem; }
+.keuzelijst button { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; min-height: 3.5rem; padding: 0.6rem 1rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); color: var(--inkt); line-height: 1.4; text-align: left; }
+.keuzelijst b, .keuzelijst b + span { display: block; }
+.keuzelijst .niveau { flex: none; }
+.tweekeuzes { display: grid; gap: 1rem; margin-top: 1rem; }
+.keuzeblok { display: grid; align-content: start; justify-items: start; gap: 0.7rem; padding: 1.1rem 1.2rem 1.25rem; border: 1px solid var(--lijn); border-radius: 12px; }
+.keuzeblok h3 { margin: 0; font-size: 1.1875rem; }
+.keuzeblok p { margin: 0; }
+.keuzeblok .nieuweuitnodiging { justify-self: stretch; }
+.klaskeuze { padding: 0.25rem 0; border-top: 1px solid var(--lijn); }
+.klaskeuze:first-of-type { border-top: 0; }
+.klaskeuze > .vinkrij { font-weight: 700; }
+.klaskeuze details { margin-left: 2.3rem; }
+.klaskeuze summary { min-height: 2.75rem; padding-block: 0.5rem; color: var(--blauw-donker); cursor: pointer; }
+.formulier .keuzerij { margin-top: 0.5rem; }
+.formulier [hidden] { display: none; }
+.groepje > div[class=""], .groepje > div:not([class]) { margin-top: 0.75rem; }
+
+@media (min-width: 42rem) {
+  .onderdelen > li { grid-template-columns: 2rem minmax(0, 1fr) auto; }
+  .onderdelen .sorteerknoppen { grid-column: auto; }
+  .velden-rij.titelrij { grid-template-columns: 1fr 12rem; }
+  .keuzelijst { grid-template-columns: 1fr 1fr; }
+  .tweekeuzes { grid-template-columns: 1fr 1fr; }
+}
+
+
+/* ==================== DE HANDLEIDING (handleiding-klassen.html) ==================== */
+
+.handleiding { display: grid; gap: 1.25rem; }
+.handleiding section { scroll-margin-top: 1.5rem; }
+.handleiding h3 { margin-top: 1.4rem; font-size: 1.1875rem; }
+.handleiding h3 + p, .handleiding h3 + ul { margin-top: 0.4rem; }
+.handstappen { display: grid; gap: 0.7rem; margin: 0.9rem 0; padding: 0; list-style: none; counter-reset: stap; }
+.handstappen li { position: relative; min-height: 2rem; padding: 0.15rem 0 0 2.75rem; counter-increment: stap; }
+.handstappen li::before { content: counter(stap); position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.handleiding .punten { margin-block: 0.75rem; }
+.handleiding code { padding: 0.1rem 0.35rem; border-radius: 6px; background: var(--mist); font-size: 1rem; overflow-wrap: anywhere; }
+.handinhoud { display: grid; margin-top: 0.4rem; }
+.handinhoud a { display: flex; align-items: center; min-height: 2.75rem; color: var(--blauw-donker); text-decoration: underline; text-decoration-color: var(--blauw-midden); text-underline-offset: 0.2em; }
+
+
+/* ==================== GROTERE SCHERMEN ==================== */
+
+@media (min-width: 42rem) {
+  .velden-rij { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+  .verderkaart { grid-template-columns: 1fr auto; align-items: center; padding: 1.75rem 2rem; }
+  .takenlijst > li { grid-template-columns: 1fr auto; align-items: center; }
+  .delenrij > li { grid-template-columns: 2.75rem 1fr auto; align-items: center; }
+  .delenrij .knop { grid-column: auto; }
+  .schoolbalk > div { padding-inline: 1.5rem; }
+  .bewaarbalk { flex: 0 1 auto; margin-left: auto; }
+}
+
+
+/* ==================== ALS JE ER MET DE MUIS OP STAAT ==================== */
+
+@media (hover: hover) and (pointer: fine) {
+  .vraagnummers button:not([aria-current]):hover, .sorteerknoppen button:not(:disabled):hover { border-color: var(--blauw); background: var(--blauw-licht); }
+  .stappen button:not([aria-current]):hover .nummer { border-color: var(--blauw); background: var(--blauw-licht); }
+  button.leesgat:hover { border-color: var(--blauw); }
+  .zij.donker .account button:hover { background: var(--navy-2); }
+  .zij.licht .account button:hover, .vensterdicht:hover { background: var(--mist); }
+  .takenlijst .taak h3 a:hover, .klaslijst a:hover b, .leskaart-klas h2 a:hover { color: var(--blauw); }
+  .klaskaart:hover, .keuzelijst button:hover, .telknoppen button:hover { border-color: var(--blauw); }
+}
+
+
+/* ==================== WINDOWS MET HOOG CONTRAST ==================== */
+
+@media (forced-colors: active) {
+  .stand-label, .verderkaart, .volgendestap, .leesgat, .venster, .rubricuitslag .letter { border: 1px solid; }
+  .vraagnummers [aria-current] { outline: 3px solid Highlight; }
+  .vulbalk { outline: 1px solid CanvasText; }
+  .vulbalk span { forced-color-adjust: none; background: Highlight; }
+}
+
+.foutvak .knoppen { margin-top: 1.1rem; }

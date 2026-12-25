@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handleiding klassen - English Hub</title>
+  <meta name="description" content="Zo werk je met klassen, lessen klaarzetten en voortgang in English Hub.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="stylesheet" href="css/school.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+</head>
+<body class="hub" data-hub="handleiding">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak: gewone tekst, zonder JavaScript -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <div class="werkkop">
+        <div>
+          <a class="link terug" href="klassen.html"><span class="i i-pijl" aria-hidden="true"></span><span lang="en">My classes</span></a>
+          <h1>Handleiding voor klassen</h1>
+          <p>Klassen maken, lessen klaarzetten en de voortgang volgen. Stap voor stap.</p>
+        </div>
+      </div>
+
+      <div class="deel lezenvak handleiding">
+        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#starten">Starten op je eigen computer</a></li><li><a href="#klas">Een klas maken en leerlingen toevoegen</a></li><li><a href="#les">Een les maken en plannen</a></li><li><a href="#verder">Zelf testen: verdergaan op een ander apparaat</a></li><li><a href="#nakijken">De les volgen en werk nakijken</a></li><li><a href="#werkt">Wat is aangesloten, en wat nog niet?</a></li><li><a href="#getest">Wat is er echt getest?</a></li><li><a href="#school">Wat is er nodig voor echte leerlingen?</a></li><li><a href="#gegevens">Gegevens inzien, verbeteren en verwijderen</a></li></ol></nav>
+
+        <section class="kaart" id="starten">
+          <h2>Starten op je eigen computer</h2>
+          <p>Klassen en opgeslagen werk hebben een server nodig. Dat is een programma dat onthoudt wie wat heeft gemaakt. Je test die server nu op je eigen computer, met verzonnen leerlingen.</p>
+          <ol class="handstappen">
+          <li>Dubbelklik in de map English Hub op <b>klas-starten.cmd</b>. De eerste keer haalt het programma de inlogbibliotheek op. Daar is internet voor nodig.</li>
+          <li>Er gaat een zwart venster open. Laat dat openstaan zolang je test.</li>
+          <li>Je browser opent de inlogpagina. Onderaan staan de testaccounts.</li>
+          <li>Klik op <b lang="en">Log in</b> bij Robin Proef. Dat is de docent.</li>
+          <li>Klaar met testen? Sluit het zwarte venster. Alles wat je hebt gemaakt, blijft bewaard.</li>
+          </ol>
+          <p><b>test-starten.cmd</b> blijft bestaan. Daarmee test je de gewone website, zonder accounts.</p>
+        </section>
+
+        <section class="kaart" id="klas">
+          <h2>Een klas maken en leerlingen toevoegen</h2>
+          <ol class="handstappen">
+          <li>Klik in het menu op <b lang="en">My classes</b> en dan op <b lang="en">Create class</b>. Kies een naam, een schooljaar en eventueel een niveau.</li>
+          <li>Klik op <b lang="en">Invite students</b>. Kies hoelang de uitnodiging werkt, bijvoorbeeld 30 minuten.</li>
+          <li>Je krijgt een QR-code, een link en een korte code. Met <b lang="en">Show on the board</b> zet je ze groot op het digibord. Er staan geen namen van leerlingen bij.</li>
+          <li>Een leerling opent de link of typt de code, logt in en klikt op <b lang="en">Join class</b>.</li>
+          <li>Bij jou staat dan: 1 pupil wants to join. Klik op <b lang="en">Let in</b>. Pas daarna ziet de leerling de lessen.</li>
+          </ol>
+          <p>Zo test je dit zelf: open een <b>privévenster</b> van je browser (Ctrl + Shift + N). Ga naar de inlogpagina en log in als Lio Proef. Die leerling zit nog in geen klas. Typ de klascode bij <b>127.0.0.1:3000/meedoen.html</b>.</p>
+          <h3>Hebben je leerlingen geen schoolaccount?</h3>
+          <p>Ga in je klas naar <b lang="en">Students</b> en klik op <b lang="en">Add pupils without a school account</b>. Typ de namen, op elke regel één. Elke leerling krijgt een gebruikersnaam en een eigen code. Je kunt ze printen en uitknippen. De leerling kiest op de inlogpagina <b lang="en">First time</b> en maakt een eigen wachtwoord. Jij kunt dat wachtwoord nooit zien.</p>
+          <p>Wachtwoord vergeten? Klik achter de naam op <b lang="en">New code</b>. Het account en al het werk blijven hetzelfde.</p>
+        </section>
+
+        <section class="kaart" id="les">
+          <h2>Een les maken en plannen</h2>
+          <ol class="handstappen">
+          <li>Klik op <b lang="en">My lessons</b> en dan op <b lang="en">Create lesson</b>. Vul een titel, een leerdoel en een korte uitleg in.</li>
+          <li>Klik op <b lang="en">Add a part</b>. Kies grammatica, lezen, schrijven of een tekst uit de generator. Je kunt ook bij een oefening zelf op <b lang="en">Assign</b> klikken.</li>
+          <li>Zet de onderdelen op volgorde. Sleep ze aan de drie streepjes, of gebruik de pijlen. Kies per onderdeel of het verplicht is.</li>
+          <li>Heeft een deel van de klas een ander niveau of meer hulp nodig? Klik op <b lang="en">Add a variant</b>. Zo krijgt de ene groep een A2-brief met schrijfkader, en de andere groep een B1-brief zonder.</li>
+          <li>Klik op <b lang="en">Preview the lesson</b>. Je ziet dan wat een leerling ziet. Er wordt niets opgeslagen.</li>
+          <li>Klik op <b lang="en">Save draft</b> om later verder te gaan, ook op een andere computer. Klik op <b lang="en">Assign</b> om de les klaar te zetten.</li>
+          <li>Kies wie de les krijgt: een klas, een groep of losse leerlingen. Kies <b lang="en">Publish now</b> of <b lang="en">Schedule</b>. Bij <b lang="en">Schedule</b> verschijnt de les vanzelf op het moment dat je kiest.</li>
+          </ol>
+          <p>Bij <span lang="en">Due date</span> staat werk na die tijd als <b lang="en">Late</b>, maar inleveren kan nog. Bij <span lang="en">Closing time</span> gaat de les dicht. Het werk blijft dan te lezen. Er wordt niets weggegooid.</p>
+          <p>Een klaargezette les ligt vast. Verander je daarna je eigen les, dan verandert het werk van de leerlingen niet.</p>
+        </section>
+
+        <section class="kaart" id="verder">
+          <h2>Zelf testen: verdergaan op een ander apparaat</h2>
+          <p>Een tweede apparaat doe je na met een tweede browser, of met een privévenster. Die delen niets met elkaar. De link werkt in deze testomgeving alleen op deze computer.</p>
+          <ol class="handstappen">
+          <li>Open een privévenster en log in als Noor Proef. Noor heeft zes van de tien vragen gemaakt en een brief van 72 woorden geschreven.</li>
+          <li>Bovenaan staat <b lang="en">Continue where you left off</b>. Klik op <b lang="en">Continue</b>. De brief staat er precies zoals Noor hem achterliet.</li>
+          <li>Typ er een zin bij. Wacht tot er <b lang="en">Saved</b> staat, met de tijd erachter.</li>
+          <li>Open nu een andere browser, bijvoorbeeld Firefox of Chrome. Log daar ook in als Noor. Je nieuwe zin staat er.</li>
+          <li>Ga in <b lang="en">My lessons</b> naar Windrush Day. Je komt meteen bij vraag zeven uit, met alle zes antwoorden.</li>
+          </ol>
+          <p>Wil je testen zonder internet? Sluit het zwarte venster van de server terwijl je typt. Er komt <b lang="en">Offline – changes not yet saved</b> te staan, en je tekst blijft in beeld. Start de server weer, dan wordt alles alsnog opgeslagen. Laat de pagina intussen open.</p>
+        </section>
+
+        <section class="kaart" id="nakijken">
+          <h2>De les volgen en werk nakijken</h2>
+          <ol class="handstappen">
+          <li>Klik in je klas op de les. Bovenaan staan de aantallen: <b lang="en">Not started</b>, <b lang="en">In progress</b>, <b lang="en">Submitted</b>, <b lang="en">Needs revision</b> en <b lang="en">Completed</b>. Klik op een aantal om alleen die leerlingen te zien.</li>
+          <li>Het overzicht werkt zichzelf elke 15 seconden bij. Rechts staat de laatste tijd.</li>
+          <li>Klik op <b lang="en">Review</b> om werk na te kijken. Kies de punten in de rubric en schrijf een opmerking.</li>
+          <li>Met <b lang="en">Publish feedback</b> ziet de leerling je feedback. Met <b lang="en">Return for improvement</b> krijgt de leerling ook een nieuwe versie, die begint met de oude tekst.</li>
+          <li>De eerste versie en je feedback blijven allebei bewaard.</li>
+          <li>Klik op de naam van een leerling voor extra tijd (<b lang="en">Give extra time</b>), een nieuwe poging (<b lang="en">New attempt</b>) of een vervolgles.</li>
+          </ol>
+          <p>Je ziet hoeveel woorden een leerling heeft geschreven, maar niet wat er in het concept staat. Dat lees je pas na het inleveren, of als de leerling het zelf deelt.</p>
+        </section>
+
+        <section class="kaart" id="werkt">
+          <h2>Wat is aangesloten, en wat nog niet?</h2>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Onderdeel</th><th scope="col">Klaarzetten en opslaan</th><th scope="col">Nakijken</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Onderdeel">Grammatica, A1 tot en met B2</td><td data-kop="Klaarzetten en opslaan">Ja</td><td data-kop="Nakijken">De computer</td></tr>
+          <tr><td data-kop="Onderdeel">Leesteksten en teksten uit de generator</td><td data-kop="Klaarzetten en opslaan">Ja</td><td data-kop="Nakijken">De computer</td></tr>
+          <tr><td data-kop="Onderdeel">Oefeningen bij de schrijflessen</td><td data-kop="Klaarzetten en opslaan">Ja</td><td data-kop="Nakijken">De computer. Open schrijfoefeningen kijk je zelf na</td></tr>
+          <tr><td data-kop="Onderdeel">Schrijfopdrachten</td><td data-kop="Klaarzetten en opslaan">Ja, met of zonder schrijfkader</td><td data-kop="Nakijken">Jij, met de rubric</td></tr>
+          <tr><td data-kop="Onderdeel">Werkbladen uit de generator: vijf soorten oefeningen</td><td data-kop="Klaarzetten en opslaan">Ja</td><td data-kop="Nakijken">De computer</td></tr>
+          <tr><td data-kop="Onderdeel">Werkbladen uit de generator: puzzels en spellen</td><td data-kop="Klaarzetten en opslaan">Nee, alleen op papier</td><td data-kop="Nakijken">Met het antwoordblad</td></tr>
+          <tr><td data-kop="Onderdeel">PowerPoints en gewone werkbladen</td><td data-kop="Klaarzetten en opslaan">Nee, die open of print je zelf</td><td data-kop="Nakijken">–</td></tr>
+          <tr><td data-kop="Onderdeel">Toetsen, luisteren en spreken</td><td data-kop="Klaarzetten en opslaan">Nee, die bestaan nog niet</td><td data-kop="Nakijken">–</td></tr>
+          </tbody>
+          </table></div>
+          <h3>Goed om te weten</h3>
+          <ul class="punten">
+          <li>De openbare oefeningen op de website blijven vrij toegankelijk. Een handige leerling kan daar dezelfde oefening vinden, met de antwoorden. Gebruik dit dus om te oefenen, en niet als toets voor een cijfer.</li>
+          <li>De controle bij schrijven kijkt naar vaste dingen, zoals de aanhef en de lengte. Een score voor een brief komt altijd van jou.</li>
+          <li>De Student Hub toont resultaten per leerdoel. Uit één opdracht volgt geen ERK-niveau.</li>
+          </ul>
+        </section>
+
+        <section class="kaart" id="getest">
+          <h2>Wat is er echt getest?</h2>
+          <p>Deze proeven zijn op 25 december 2026 uitgevoerd met verzonnen accounts. De eerste groep draaide in echte browservensters die niets met elkaar delen.</p>
+          <ul class="punten">
+          <li>Zes vragen gemaakt, gestopt bij vraag zeven en op een tweede apparaat precies daar verdergegaan.</li>
+          <li>Een brief van 72 woorden kwam op een ander apparaat precies hetzelfde terug.</li>
+          <li>De verbinding viel weg tijdens het typen. De tekst bleef staan en werd later alsnog opgeslagen.</li>
+          <li>Dezelfde brief stond in twee vensters open. Oud werk verving nieuw werk niet, en de leerling kon kiezen.</li>
+          <li>Dubbel inleveren gaf één inzending. Na het teruggeven bleven beide versies en de feedback bewaard.</li>
+          <li>Na het uitloggen was met de terugknop geen werk te zien. Een medeleerling kwam er ook met een directe link niet bij.</li>
+          <li>Een les maken, op volgorde zetten, plannen en klaarzetten. De uitnodiging, de wachtlijst en het toelaten.</li>
+          <li>Alle nieuwe pagina's zijn bekeken op breedtes van 320 tot 1440 pixels.</li>
+          </ul>
+          <p>De server is ook zonder browser getest: uitnodigingen die verlopen of zijn ingetrokken, een andere klas, een andere school, geplande lessen, zomertijd en wintertijd, accountherstel en dertig leerlingen die tegelijk inloggen. Alle grammaticavragen, leesteksten en schrijfopdrachten zijn omgezet en nagekeken. De QR-codes zijn gelezen met een andere QR-lezer.</p>
+          <p><b>Nog niet getest:</b> een echte schoolserver, een echt Microsoft-account van een school, een iPad of Mac, en een hele klas met echte laptops.</p>
+        </section>
+
+        <section class="kaart" id="school">
+          <h2>Wat is er nodig voor echte leerlingen?</h2>
+          <p>Gebruik nu nog <b>geen echte namen</b>. De testomgeving is daar niet voor bedoeld. Bespreek deze punten eerst met je school:</p>
+          <ul class="punten">
+          <li><b>Een eigen server.</b> GitHub Pages kan geen accounts bewaren. De school heeft een server nodig met Node, een veilig adres (https) en back-ups.</li>
+          <li><b>Inloggen met Microsoft.</b> De ICT-afdeling meldt English Hub aan bij Microsoft Entra en geeft drie gegevens door: het tenant-id, het client-id en een geheim. Daarna loggen leerlingen in met hun schoolaccount.</li>
+          <li><b>Privacy.</b> Laat de functionaris gegevensbescherming meekijken. Denk aan het doel, de grondslag, een verwerkersovereenkomst met de partij die de server beheert, en de vraag of een DPIA nodig is.</li>
+          <li><b>Bewaren.</b> Spreek af hoelang werk blijft staan. Standaard is dat 24 maanden. Opruimen gebeurt niet vanzelf: een beheerder doet dat met een opdracht.</li>
+          <li><b>Uitleg.</b> Vertel leerlingen en ouders welke gegevens je bewaart en waarom.</li>
+          </ul>
+          <p>Leerlingwerk gaat niet naar een AI-dienst of een analysedienst. English Hub is hiermee niet vanzelf AVG-proof. Dat oordeel is aan de school.</p>
+        </section>
+
+        <section class="kaart" id="gegevens">
+          <h2>Gegevens inzien, verbeteren en verwijderen</h2>
+          <p>English Hub bewaart: de naam, de inloggegevens, de klas, het werk, de score en de feedback. Er is geen e-mailadres nodig. Alleen de beheerder van de server kan de opdrachten hieronder gebruiken. Ze beginnen met <code>node server/beheer.js</code>.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Wat wil je?</th><th scope="col">Opdracht</th><th scope="col">Wat gebeurt er?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Wat wil je?">Een docent toevoegen</td><td data-kop="Opdracht"><code>docent j.jansen "J. Jansen"</code></td><td data-kop="Wat gebeurt er?">De docent krijgt een code. Op de website kan niemand zichzelf docent maken.</td></tr>
+          <tr><td data-kop="Wat wil je?">Inzage</td><td data-kop="Opdracht"><code>inzage j.jansen</code></td><td data-kop="Wat gebeurt er?">Alles over deze persoon komt in één bestand.</td></tr>
+          <tr><td data-kop="Wat wil je?">Een naam verbeteren</td><td data-kop="Opdracht"><code>naam j.jansen "Jo Jansen"</code></td><td data-kop="Wat gebeurt er?">Het werk blijft bij hetzelfde account.</td></tr>
+          <tr><td data-kop="Wat wil je?">De bewaartermijn kiezen</td><td data-kop="Opdracht"><code>bewaartermijn 12</code></td><td data-kop="Wat gebeurt er?">Twaalf maanden na het inleveren mag werk weg.</td></tr>
+          <tr><td data-kop="Wat wil je?">Oud werk opruimen</td><td data-kop="Opdracht"><code>opruimen</code></td><td data-kop="Wat gebeurt er?">Je ziet eerst wat er weggaat. Pas met <code>--echt</code> verdwijnt het.</td></tr>
+          <tr><td data-kop="Wat wil je?">Een account verwijderen</td><td data-kop="Opdracht"><code>verwijder j.jansen</code></td><td data-kop="Wat gebeurt er?">Ook hier zie je eerst wat er weggaat. Met <code>--echt</code> is het definitief.</td></tr>
+          </tbody>
+          </table></div>
+          <h3>Als een leerling de klas verlaat</h3>
+          <p>Klik bij <b lang="en">Students</b> op <b lang="en">Remove</b>. De leerling kan de lessen van die klas dan niet meer openen, en jij ziet het werk niet meer in het overzicht. Het werk blijft in de database staan tot de bewaartermijn voorbij is. Met de oude uitnodiging komt de leerling niet terug.</p>
+          <p>Met <b lang="en">Archive class</b> bewaar je een hele klas. Leerlingen kunnen er dan niet meer in werken. Jij kunt alles nog lezen en de klas later terughalen.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. English Hub slaat geen gegevens van leerlingen op een server op.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

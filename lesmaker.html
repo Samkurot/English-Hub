@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My lessons - Teacher Hub - English Hub</title>
+  <meta name="description" content="Een les maken met oefeningen uit English Hub en klaarzetten voor een klas.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/leesles.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/school.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <script src="js/school.js" defer></script>
+  <script src="js/sorteer.js" defer></script>
+  <script src="js/materiaalkiezer.js" defer></script>
+  <script src="js/lesmaker.js" defer></script>
+</head>
+<body class="hub" data-hub="school" data-school>
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. js/lesmaker.js vult het. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>This page needs JavaScript</h1>
+        <p lang="nl">Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+    </main>
+  </div>
+</body>
+</html>

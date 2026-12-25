@@ -134,6 +134,7 @@ const Werkbladmaker = (() => {
           opties: /kiezen$/.test(slide.soort) ? [...new Set(vraag.opties ?? [vraag.antwoord, ...Object.keys(vraag.fout)])] : undefined,
           ookGoed: vraag.ookGoed && (Array.isArray(vraag.ookGoed) ? vraag.ookGoed : Object.keys(vraag.ookGoed)),
           waarom: typeof vraag.waarom === 'number' ? data.teksten[vraag.waarom] : vraag.waarom,
+          scherm: { opdracht: slide.opdracht, woordUitleg: oefening.woordUitleg },   // voor als de docent dit werkblad digitaal klaarzet
           // Moet je het Nederlands eerst lezen om te kunnen kiezen? Dan staat het erbij, net als op de website.
           eerstNl: vraag.vertalingVooraf ?? slide.vertalingVooraf ?? oefening.vertalingVooraf ?? false,
         }, ruil)),
@@ -367,6 +368,7 @@ const Werkbladmaker = (() => {
           + kop(kleur(vragen.bouwen.opdracht), 'C') + bouwLijst(bouw, a + b)
           + kop(`${d === 1 ? 'In deze zin' : 'In elke zin'} zit één fout. Streep hem door en schrijf wat er moet staan.`, 'D') + foutLijst(fout, a + b + c)],
         antwoorden: `<h2>A</h2>${antwoorden(kies.map(gatAntwoord))}<h2>B</h2>${antwoorden(vul.map(gatAntwoord), a)}<h2>C</h2>${antwoorden(bouw.map(bouwAntwoord), a + b)}<h2>D</h2>${antwoorden(fout.map(foutAntwoord), a + b + c)}`,
+        vragen: { kiezen: kies, typen: vul, ordenen: bouw, 'fout-zoeken': fout },
       };
     },
 
@@ -381,6 +383,7 @@ const Werkbladmaker = (() => {
         bladen: [`${kop(vragen.kiesOpdracht, 'A')}${kiesLijst(k.kiesRijen(a))}${kop('Welke zin is goed? Zet een kruisje.', 'B')}
           <div class="drie n${extra}">${b.map((v, i) => `<div class="kaart"><b class="klein">${aantal + i + 1}</b>${hulpzin(v)}${zinnen(v)}</div>`).join('')}</div>`],
         antwoorden: antwoorden([...a, ...b].map(gatAntwoord)),
+        vragen: { kiezen: a, 'zin-kiezen': b },
       };
     },
 
@@ -391,6 +394,7 @@ const Werkbladmaker = (() => {
         stappen: ['Lees de zin.', gekozen[0].woord ? 'Vul de open plek in. Het blauwe vakje en het Nederlands helpen je.' : 'Lees ook het Nederlands. Vul de open plek in.', 'Lees de hele zin nog een keer.'],
         bladen: [kop(kleur(vragen.typen.opdracht)) + vulLijst(gekozen)],
         antwoorden: antwoorden(gekozen.map(gatAntwoord)),
+        vragen: { typen: gekozen },
       };
     },
 
@@ -405,6 +409,7 @@ const Werkbladmaker = (() => {
         stappen: ['Lees de Nederlandse zin.', 'Maak dezelfde zin met de Engelse woorden.', 'Schrijf de zin op. Denk aan de hoofdletter en de punt of het vraagteken.'],
         bladen: [kop(kleur(bouwen.opdracht), metB ? 'A' : '') + bouwLijst(a) + (metB ? kop(kleur(extra.opdracht), 'B') + bouwLijst(b, aantal) : '')],
         antwoorden: antwoorden([...a, ...b].map(bouwAntwoord)),
+        vragen: { ordenen: [...a, ...b] },
       };
     },
 
@@ -415,6 +420,7 @@ const Werkbladmaker = (() => {
         stappen: ['In elke zin zit één fout. Het Nederlands helpt je.', 'Streep het foute stukje door.', 'Schrijf achter het pijltje wat er wél moet staan.'],
         bladen: [foutLijst(gekozen)],
         antwoorden: antwoorden(gekozen.map(foutAntwoord)),
+        vragen: { 'fout-zoeken': gekozen },
       };
     },
 
@@ -661,6 +667,7 @@ const Werkbladmaker = (() => {
   //   data   het lesbestand, zoals lessen/a2/will.json
   //   id     de soort, zoals woordzoeker
   //   code   de code van het werkblad
+  // Bij de gewone oefeningen krijg je ook de vragen zelf. De schoolserver maakt daar een digitale opdracht van.
   function maakWerkblad({ les, data, id, code }) {
     const { basis, nummer, ruimte } = leesCode(code);
     const soort = SOORTEN.find((s) => s.id === id);
@@ -676,7 +683,7 @@ const Werkbladmaker = (() => {
       ...(blad.kaartbladen ?? []).map((inhoud) => ({ klasse: 'leerling', html: `<section class="vel kaal"><div class="inhoud">${inhoud}</div></section>` })),
       ...(blad.antwoorden ? [vel('antw', blad.antwoorden, 'Antwoorden')] : []),
     ];
-    return { soort, vellen, controle: blad.controle };
+    return { soort, vellen, controle: blad.controle, vragen: blad.vragen };
   }
 
   return { SOORTEN, maakBasis, maakCode, leesCode, maakWerkblad, hoogsteRuimte: RUIMTE.length - 1 };

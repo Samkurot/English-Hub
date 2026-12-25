@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your work - English Hub</title>
+  <meta name="description" content="Hier maakt een leerling een opdracht. Het werk wordt vanzelf opgeslagen.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/les.css">
+  <link rel="stylesheet" href="css/tekst.css">
+  <link rel="stylesheet" href="css/leesles.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="stylesheet" href="css/school.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/schrijfhulp.js" defer></script>
+  <script src="js/briefcontrole.js" defer></script>
+  <script src="js/school.js" defer></script>
+  <script src="js/sorteer.js" defer></script>
+  <script src="js/weergave.js" defer></script>
+  <script src="js/bewaarder.js" defer></script>
+  <script src="js/materiaalkiezer.js" defer></script>
+  <script src="js/speler.js" defer></script>
+</head>
+<body class="leesles schrijfplek speler" data-school>
+  <!-- De balk bovenaan. js/speler.js zet hier neer of je werk is opgeslagen, en de stappen bij schrijven. -->
+  <header class="lesbalk">
+    <div>
+      <a class="merk" href="index.html"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+      <a class="link" id="terug" href="mijn-lessen.html">My lessons</a>
+      <div class="bewaarbalk" id="bewaarbalk"></div>
+      <nav class="stappen" id="stappen" aria-label="Steps" hidden></nav>
+    </div>
+  </header>
+
+  <!-- js/speler.js vult dit deel met de vragen of met het schrijfvak -->
+  <main id="inhoud">
+    <noscript>
+      <h1>This page needs JavaScript</h1>
+      <p lang="nl">Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+  </main>
+</body>
+</html>

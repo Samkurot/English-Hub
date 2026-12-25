@@ -1,0 +1,15 @@
+{
+  "name": "english-hub-schoolserver",
+  "version": "1.0.0",
+  "description": "De schoolserver van English Hub: inloggen, klassen, lessen klaarzetten en werk opslaan.",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node start.js",
+    "test": "node --test proef/"
+  },
+  "dependencies": {
+    "better-auth": "1.7.32"
+  }
+}
