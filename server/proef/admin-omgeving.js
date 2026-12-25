@@ -25,8 +25,8 @@ function metBeheer(mens) {
   });
 }
 
-async function start() {
-  const omgeving = await hub.startServer();
+async function start(opties) {
+  const omgeving = await hub.startServer(opties);
   const Inloggen = require('../inloggen'), Tweestap = require('../admin/tweestap'), Rechten = require('../admin/rechten'), { doe } = require('../database');
   // Een medewerker van het platform, met tweestapsverificatie
   async function maakMedewerker(gebruikersnaam, functie, rechten, { eigenaar = false, school = null } = {}) {

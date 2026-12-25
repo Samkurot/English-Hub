@@ -134,6 +134,7 @@ const Beheer = (() => {
 
   const MENU = [
     ['Overzicht en actielijst', 'dashboard', [['overzicht', 'Overzicht']]],
+    ['Docentenbibliotheek', 'werkblad', [['winkel', 'Overzicht'], ['lespakketten', 'Lespakketten'], ['gratis-lessen', 'Gratis en prijzen'], ['losse-bestellingen', 'Losse bestellingen'], ['abonnementen', 'Abonnementen'], ['winkelcijfers', 'Cijfers'], ['winkelservice', 'Homepage en service'], ['openbare-weergave', 'Openbare weergave'], ['bestaand-materiaal', 'Bestaand materiaal'], ['testomgeving', 'Testen zonder geld']]],
     ['Scholen, gebruikers en klassen', 'school', [['scholen', 'Scholen'], ['gebruikers', 'Gebruikers'], ['toegang', 'Controleer toegang'], ['klassen', 'Klassen'], ['importeren', 'Klassenlijst importeren'], ['schooljaarwissel', 'Nieuw schooljaar']]],
     ['Lesmateriaal, bestanden en generators', 'lezen', [['bibliotheek', 'Bibliotheek'], ['bestanden', 'Bestanden'], ['generators', 'Generators'], ['casussen', 'Schrijfcasussen']]],
     ['Toegang & aanbod', 'link', [['aanbod', 'Alle onderdelen'], ['startindeling', 'Voorgestelde indeling'], ['gratis-accounts', 'Gratis accounts']]],
@@ -146,7 +147,7 @@ const Beheer = (() => {
 
   function maakMenu() {
     const groepen = MENU.map(([naam, tekening, regels]) => {
-      const goed = regels.filter(([p]) => PAGINAS[p] && (!PAGINAS[p].recht || mag(...PAGINAS[p].recht)));
+      const goed = regels.filter(([p]) => PAGINAS[p] && (!PAGINAS[p].proef || info.proef) && (!PAGINAS[p].recht || mag(...PAGINAS[p].recht)));
       if (!goed.length) return null;
       const regel = ([p, tekst]) => maak('li', {}, maak('a', { href: '#', 'data-pagina': p }, tekst));
       if (goed.length === 1 && naam.startsWith('Overzicht')) return maak('li', {}, maak('a', { href: '#', 'data-pagina': 'overzicht', class: 'los' }, icoon(tekening), naam));

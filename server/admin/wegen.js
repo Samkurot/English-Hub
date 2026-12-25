@@ -38,6 +38,8 @@ const Rapporten = require('./rapporten');
 const Signalen = require('./signalen');
 const { zoek } = require('./zoeken');
 const Uitvoer = require('./uitvoer');
+const Winkel = require('../winkel/beheer');
+const Lespakketten = require('../winkel/materiaal');
 
 // Geplande prijzen, contracten en lessen die vandaag ingaan
 function bijwerken() { Verkoop.werkBij(); Bibliotheek.werkBij(); }
@@ -226,6 +228,40 @@ const BEHEER = [
   ['PUT afspraken/:id', ({ ik, deel, body }) => Privacy.bewaarAfspraak(ik, deel.id, body)],
   ['GET inzage/:id', ({ ik, deel }) => Privacy.inzage(ik, deel.id)],
   ['GET logboek', ({ ik, vraag }) => { const g = Rechten.grens(ik, 'logboek'); if (g.leeg) throw nietGevonden(); return Logboek.lijst(g, vraag); }],
+
+  // Docentenbibliotheek: het materiaal
+  ['GET lespakketten', lijst(Lespakketten.lijst)],
+  ['POST lespakketten', ({ ik, body }) => Lespakketten.maak(ik, body)],
+  ['GET lespakketten-keuzes', ({ ik }) => { Rechten.eisEen(ik, Lespakketten.RECHT); return { ...Lespakketten.keuzes(), startcollectie: Lespakketten.startcollectie() }; }],
+  ['POST lespakketten-startcollectie', ({ ik }) => Lespakketten.leesAlles(ik)],
+  ['GET lespakketten-bestaand', lijst(Lespakketten.bestaand)],
+  ['POST lespakketten-bestaand', ({ ik, body }) => Lespakketten.maakConcept(ik, body)],
+  ['GET lespakketten/:id', ({ ik, deel }) => Lespakketten.bekijk(ik, deel.id)],
+  ['PUT lespakketten/:id', ({ ik, deel, body }) => Lespakketten.bewaar(ik, deel.id, body)],
+  ['POST lespakketten/:id/kopie', ({ ik, deel }) => Lespakketten.kopieer(ik, deel.id)],
+  ['PUT lespakketten/:id/adres', ({ ik, deel, body }) => Lespakketten.zetAdres(ik, deel.id, body)],
+  ['GET lespakketten/:id/zip', ({ ik, deel, vraag }) => Lespakketten.zip(ik, deel.id, vraag)],
+  ['POST lespakketten-bestand/:id', ({ ik, deel, body }) => Lespakketten.zetDoelgroep(ik, deel.id, body)],
+
+  // Docentenbibliotheek: aanbod, verkoop en instellingen
+  ['GET winkel', ({ ik }) => Winkel.overzicht(ik)],
+  ['GET winkel/aanbod', ({ ik }) => Winkel.aanbod(ik)],
+  ['GET winkel/bestellingen', lijst(Winkel.bestellingen)],
+  ['GET winkel/bestellingen/:id', ({ ik, deel }) => Winkel.bestelling(ik, deel.id)],
+  ['POST winkel/bestellingen/:id/controleer', ({ ik, deel }) => Winkel.controleer(ik, deel.id)],
+  ['GET winkel/abonnementen', lijst(Winkel.abonnementen)],
+  ['POST winkel/post/:id', ({ ik, deel }) => Winkel.postOpnieuw(ik, deel.id)],
+  ['GET winkel/cijfers', ({ ik, vraag }) => Winkel.cijfers(ik, vraag)],
+  ['GET winkel/instellingen', ({ ik }) => Winkel.instellingen(ik)],
+  ['PUT winkel/instellingen/:id', ({ ik, deel, body }) => Winkel.bewaar(ik, deel.id, body)],
+  ['GET winkel/weergave', ({ ik }) => Winkel.weergave(ik)],
+  ...(instellingen.proef ? [
+    ['GET winkel/test', ({ ik }) => Winkel.testomgeving(ik)],
+    ['POST winkel/test/klok', ({ ik, body }) => Winkel.testKlok(ik, body)],
+    ['POST winkel/test/betaling', ({ ik, body }) => Winkel.testBetaling(ik, body)],
+    ['POST winkel/test/scenario', ({ ik, body }) => Winkel.testScenario(ik, body)],
+    ['POST winkel/test/storing', ({ ik, body }) => Winkel.testStoring(ik, body)],
+  ] : []),
 
   // Medewerkers: alleen de eigenaar
   ['GET medewerkers', ({ ik }) => Medewerkers.lijst(ik)],

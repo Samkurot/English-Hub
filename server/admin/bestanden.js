@@ -20,7 +20,7 @@ const { voegToe } = require('./handelingen');
 
 const GROOTST = 20 * 1024 * 1024;
 const SOORTEN = {
-  pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg',
+  mp3: 'audio/mpeg', pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg',
   docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
 };
 
@@ -34,6 +34,7 @@ function zet(merk, inhoud) {
   const doel = path.join(map, merk);
   if (!fs.existsSync(doel)) { fs.writeFileSync(`${doel}.nieuw`, inhoud); fs.renameSync(`${doel}.nieuw`, doel); }
 }
+const staatEr = (merk) => (geheugen ? geheugen.has(merk) : fs.existsSync(path.join(map, merk)));
 const lees = (merk) => { if (geheugen) return geheugen.get(merk) ?? null; try { return fs.readFileSync(path.join(map, merk)); } catch { return null; } };
 
 
@@ -83,6 +84,7 @@ function opent(inhoud, soort) {
       if (soort === 'pptx' && !paginas) throw new Error('er staan geen dia’s in');
       return { goed: true, uitleg: `Alle ${delen.size} onderdelen zijn uitgepakt en kloppen${paginas ? `. Er zijn ${tel(paginas, 'dia', 'dia’s')}` : ''}.` };
     }
+    if (soort === 'mp3') { if (inhoud.toString('latin1', 0, 3) !== 'ID3' && !(inhoud[0] === 0xff && (inhoud[1] & 0xe0) === 0xe0)) throw new Error('dit is geen mp3'); return { goed: true, uitleg: 'Het begin van de audio klopt. Luister zelf of het geluid goed is.' }; }
     const beeld = soort === 'png' ? inhoud.toString('latin1', 1, 4) === 'PNG' && inhoud.toString('latin1', inhoud.length - 8, inhoud.length - 4) === 'IEND' : inhoud.readUInt16BE(0) === 0xffd8 && inhoud.readUInt16BE(inhoud.length - 2) === 0xffd9;
     if (!beeld) throw new Error('de afbeelding is niet compleet');
     return { goed: true, uitleg: 'De afbeelding is compleet.' };
@@ -95,8 +97,8 @@ function opent(inhoud, soort) {
 const RECHT = ['redactie', 'publicatie'];
 // Waar wordt dit bestand gebruikt? In een concept, of in een gepubliceerde versie.
 function gebruikVan(id) {
-  const inWerk = rijen("SELECT b.id, b.titel FROM bibliotheek b WHERE EXISTS (SELECT 1 FROM json_each(b.werk, '$.bestanden') x WHERE x.value = ?)", id).map((b) => ({ id: b.id, titel: b.titel, waar: 'werkversie' }));
-  const inVersie = rijen("SELECT b.id, b.titel, v.nummer, b.versie_id = v.id AS nu FROM bibliotheekversies v JOIN bibliotheek b ON b.id = v.les_id WHERE EXISTS (SELECT 1 FROM json_each(v.gegevens, '$.bestanden') x WHERE x.value = ?)", id).map((v) => ({ id: v.id, titel: v.titel, waar: `versie ${v.nummer}${v.nu ? ', nu gepubliceerd' : ''}` }));
+  const inWerk = rijen("SELECT b.id, b.titel FROM bibliotheek b WHERE EXISTS (SELECT 1 FROM json_each(b.werk, '$.bestanden') x WHERE x.value = ?) OR EXISTS (SELECT 1 FROM json_each(b.werk, '$.pakket.voorbeelden') x WHERE json_extract(x.value, '$.id') = ?)", id, id).map((b) => ({ id: b.id, titel: b.titel, waar: 'werkversie' }));
+  const inVersie = rijen("SELECT b.id, b.titel, v.nummer, b.versie_id = v.id AS nu FROM bibliotheekversies v JOIN bibliotheek b ON b.id = v.les_id WHERE EXISTS (SELECT 1 FROM json_each(v.gegevens, '$.bestanden') x WHERE x.value = ?) OR EXISTS (SELECT 1 FROM json_each(v.gegevens, '$.pakket.voorbeelden') x WHERE json_extract(x.value, '$.id') = ?)", id, id).map((v) => ({ id: v.id, titel: v.titel, waar: `versie ${v.nummer}${v.nu ? ', nu gepubliceerd' : ''}` }));
   return [...inWerk, ...inVersie];
 }
 const netjes = (b) => ({ id: b.id, groep: b.groep_id, versie: b.versie, naam: b.naam, soort: b.soort, grootte: b.grootte, doelgroep: b.doelgroep, controle: JSON.parse(b.controle), archief: b.gearchiveerd_op, gemaakt: b.gemaakt, gebruik: gebruikVan(b.id) });
@@ -118,7 +120,7 @@ function bekijk(ik, id) {
 function upload(ik, zoek, inhoud) {
   eisEen(ik, RECHT);
   const naam = schoon(zoek.get('naam')).replace(/[\\/:*?"<>|]/g, '-').slice(0, 120), soort = naam.toLowerCase().split('.').pop().replace('jpeg', 'jpg');
-  if (!Object.hasOwn(SOORTEN, soort) || naam.length < 5) throw mis('Dit soort bestand kan niet. Kies een pdf, docx, pptx, png of jpg.');
+  if (!Object.hasOwn(SOORTEN, soort) || naam.length < 5) throw mis('Dit soort bestand kan niet. Kies een pdf, docx, pptx, mp3, png of jpg.');
   const doelgroep = kies(zoek.get('doelgroep'), ['docent', 'leerling'], 'voor wie dit bestand is');
   if (!inhoud.length) throw mis('Dit bestand is leeg.');
   if (inhoud.length > GROOTST) throw weiger(413, 'te-groot', 'Dit bestand is te groot. Er past maximaal 20 MB in.');
@@ -165,4 +167,4 @@ function download(ik, id) {
   return stuur(b);
 }
 
-module.exports = { SOORTEN, GROOTST, opent, lijst, bekijk, upload, controleer, alles, download, gebruikVan, lees };
+module.exports = { leesZip, stuur, SOORTEN, GROOTST, opent, lijst, bekijk, upload, controleer, alles, download, gebruikVan, lees, staatEr };

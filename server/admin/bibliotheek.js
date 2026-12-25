@@ -25,7 +25,9 @@ const Bestanden = require('./bestanden');
 
 const NIVEAUS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const STATUS = { concept: 'Concept', controle: 'Ter controle', ingepland: 'Ingepland', gepubliceerd: 'Gepubliceerd', gearchiveerd: 'Gearchiveerd' };
-const VORMEN = { lezen: 'Tekst met vragen', vragen: 'Alleen vragen', schrijven: 'Schrijfopdracht', bestanden: 'Presentatie, hand-out of ander bestand' };
+const VORMEN = { lezen: 'Tekst met vragen', vragen: 'Alleen vragen', schrijven: 'Schrijfopdracht', bestanden: 'Presentatie, hand-out of ander bestand', pakket: 'Lespakket voor de docentenbibliotheek' };
+// Een lespakket heeft een eigen plek in het beheer (server/winkel). Hier komt het alleen langs voor versies en publiceren.
+const IS_PAKKET = "json_extract(b.werk, '$.vorm') = 'pakket'", Pakket = () => require('../winkel/pakket');
 const VAARDIGHEDEN = ['Lezen', 'Schrijven', 'Luisteren', 'Spreken', 'Grammatica', 'Woordenschat'];
 const DOELEN = ['Main idea', 'Finding information', 'Understanding details', 'Words in context', 'Reference words', 'Reading between the lines', 'Opinion and tone', 'Purpose of a text', 'Text structure', 'Grammar in a text'];
 const EERSTE = ['Reading & Citizenship', 'Writing Academy', 'Listening', 'Speaking', 'Grammar', 'Vocabulary', 'Exam preparation', 'Themes', 'Presentations', 'Hand-outs', 'Worksheets', 'Tests', 'Rubrics'];
@@ -46,6 +48,7 @@ function leesVraag(v, i) {
 }
 function leesWerk(w = {}) {
   const lijst = (x, max) => (Array.isArray(x) ? x : []).slice(0, max);
+  if (w.vorm === 'pakket') { const bestanden = [...new Set(lijst(w.bestanden, 40).map(String))].filter((id) => rij('SELECT 1 FROM bestanden WHERE id = ?', id)); return { ...LEEG, vorm: 'pakket', bestanden, pakket: Pakket().lees(w.pakket, bestanden) }; }
   return {
     vorm: kies(w.vorm ?? 'lezen', Object.keys(VORMEN), 'soort les'), leerdoel: lang(w.leerdoel, 'leerdoel', 400), instructie: lang(w.instructie, 'instructie', 1500), onderwijssoort: lang(w.onderwijssoort, 'onderwijssoort', 60), leerjaar: lang(w.leerjaar, 'leerjaar', 40),
     duur: w.duur === null || w.duur === undefined || w.duur === '' ? null : getal(w.duur, 'Tijdsduur', { min: 1, max: 600 }), vaardigheden: VAARDIGHEDEN.filter((v) => lijst(w.vaardigheden, 10).includes(v)), onderwerp: lang(w.onderwerp, 'onderwerp', 120), land: lang(w.land, 'land', 60), datum: dag(w.datum, 'datum', true),
@@ -64,6 +67,7 @@ const kaal = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,
 const alineas = (tekst) => tekst.split(/\n\s*\n/).map((a) => a.trim()).filter(Boolean);
 const totaalVan = (w) => w.vragen.reduce((som, v) => som + v.punten, 0);
 function keur(titel, w, lesId = null) {
+  if (w.vorm === 'pakket') return { ...Pakket().keur(titel, w, lesId), lijkt: rijen(`SELECT b.id, b.titel FROM bibliotheek b WHERE ${IS_PAKKET} AND b.id <> ? AND b.status <> 'gearchiveerd'`, lesId ?? '').filter((b) => kaal(b.titel) === kaal(titel)).map((b) => ({ ...b, waarom: 'dezelfde titel' })) };
   const fout = [], let_op = [];
   if (!titel) fout.push('De titel ontbreekt.');
   if (!w.leerdoel) fout.push('Het leerdoel ontbreekt.');
@@ -116,7 +120,7 @@ const drietallen = (t) => { const w = kaal(t).split(' '); return new Set(w.slice
 const inhoudVan = (w) => [w.tekst.inhoud, ...w.vragen.map((v) => v.vraag), w.schrijf.situatie, w.schrijf.taak].join(' ');
 function lijktOp(titel, w, lesId) {
   const mijn = drietallen(inhoudVan(w)), uit = [];
-  for (const b of rijen('SELECT id, titel, werk FROM bibliotheek WHERE id <> ?', lesId ?? '')) {
+  for (const b of rijen(`SELECT b.id, b.titel, b.werk FROM bibliotheek b WHERE b.id <> ? AND NOT ${IS_PAKKET}`, lesId ?? '')) {
     const ander = drietallen(inhoudVan(JSON.parse(b.werk))), samenN = [...mijn].filter((x) => ander.has(x)).length, deel = mijn.size ? samenN / Math.min(mijn.size, ander.size || 1) : 0;
     if (kaal(b.titel) === kaal(titel) || deel > 0.4) uit.push({ id: b.id, titel: b.titel, waarom: deel > 0.4 ? `${Math.round(Math.min(1, deel) * 100)}% van de tekst is gelijk` : 'dezelfde titel' });
   }
@@ -170,14 +174,15 @@ const eersteCategorie = (naam) => (rij('SELECT id FROM categorieen WHERE naam = 
 const magBewerken = (ik, b) => mag(ik, 'publicatie') || (mag(ik, 'redactie') && [b.toegewezen_aan, b.gemaakt_door].includes(ik.id));
 function haal(ik, id) { const b = rij('SELECT * FROM bibliotheek WHERE id = ?', String(id ?? '')); if (!b || !magBewerken(ik, b)) throw nietGevonden(); return b; }
 const versieRij = (id) => (id ? rij('SELECT * FROM bibliotheekversies WHERE id = ?', id) : null);
-// In oude versies stond het pakket nog bij de les zelf. Dat staat nu in de toegangsregels, dus we tellen het niet als verschil.
-const zonderPakket = ({ pakket: _p, gratis: _g, ...werk }) => werk;
+// In oude versies stond de naam van het licentiepakket nog bij de les zelf. Dat staat nu in de toegangsregels, dus we tellen het
+// niet als verschil. De gegevens van een lespakket voor de docentenbibliotheek heten ook "pakket". Die horen er juist wel bij.
+const zonderPakket = ({ pakket, gratis: _g, ...werk }) => (pakket && typeof pakket === 'object' ? { ...werk, pakket } : werk);
 const isVeranderd = (b) => { const v = versieRij(b.versie_id); return Boolean(v) && JSON.stringify(zonderPakket(JSON.parse(v.gegevens))) !== alsVersie(b); };
 const alsVersie = (b) => JSON.stringify({ titel: b.titel, niveau: b.niveau, ...zonderPakket(JSON.parse(b.werk)) });
 
 function lijst(ik, vraag) {
   eisEen(ik, ['redactie', 'publicatie']);
-  const waar = [], waarden = [], filter = (sql, ...w) => { waar.push(sql); waarden.push(...w); };
+  const waar = [`${vraag.pakketten ? '' : 'NOT '}${IS_PAKKET}`], waarden = [], filter = (sql, ...w) => { waar.push(sql); waarden.push(...w); };
   if (!mag(ik, 'publicatie')) filter('(b.toegewezen_aan = ? OR b.gemaakt_door = ?)', ik.id, ik.id);
   if (Object.hasOwn(STATUS, vraag.status ?? '')) filter('b.status = ?', vraag.status); else if (vraag.status !== 'alle') filter("b.status <> 'gearchiveerd'");
   if (vraag.categorie) filter('b.categorie_id = ?', vraag.categorie);
@@ -186,7 +191,7 @@ function lijst(ik, vraag) {
   const uit = blader(vraag, { kies: 'b.*, c.naam AS categorie, u.name AS voor, v.nummer AS versie', van: 'bibliotheek b JOIN categorieen c ON c.id = b.categorie_id LEFT JOIN user u ON u.id = b.toegewezen_aan LEFT JOIN bibliotheekversies v ON v.id = b.versie_id', waar, waarden, zoekIn: ['b.titel', "json_extract(b.werk, '$.onderwerp')", 'b.id'], sorteer: { titel: 'b.titel COLLATE NOCASE', gewijzigd: 'b.gewijzigd', niveau: 'b.niveau', volgorde: 'b.volgorde' }, standaard: 'gewijzigd af' });
   return { ...uit, rijen: uit.rijen.map((b) => { const w = JSON.parse(b.werk); return { id: b.id, titel: b.titel, categorie: b.categorie, niveau: b.niveau, vorm: VORMEN[w.vorm], toegang: Regels.standVan(`les:${b.id}`), status: b.status, versie: b.versie, veranderd: isVeranderd(b), gepland: b.gepland_op, voor: b.voor, gewijzigd: b.gewijzigd, volgorde: b.volgorde }; }) };
 }
-const keuzes = (ik) => ({ categorieen: categorieen(), niveaus: NIVEAUS, vormen: Object.entries(VORMEN), vaardigheden: VAARDIGHEDEN, doelen: DOELEN, toegang: Object.entries(Regels.STANDEN), redacteuren: rijen("SELECT DISTINCT u.id, u.name AS naam FROM medewerkers m JOIN user u ON u.id = m.gebruiker_id LEFT JOIN medewerker_rechten r ON r.gebruiker_id = u.id WHERE m.actief = 1 AND (m.eigenaar = 1 OR r.recht IN ('redactie', 'publicatie')) ORDER BY u.name"), magPubliceren: mag(ik, 'publicatie') });
+const keuzes = (ik) => ({ categorieen: categorieen(), niveaus: NIVEAUS, vormen: Object.entries(VORMEN).filter(([v]) => v !== 'pakket'), vaardigheden: VAARDIGHEDEN, doelen: DOELEN, toegang: Object.entries(Regels.STANDEN), redacteuren: rijen("SELECT DISTINCT u.id, u.name AS naam FROM medewerkers m JOIN user u ON u.id = m.gebruiker_id LEFT JOIN medewerker_rechten r ON r.gebruiker_id = u.id WHERE m.actief = 1 AND (m.eigenaar = 1 OR r.recht IN ('redactie', 'publicatie')) ORDER BY u.name"), magPubliceren: mag(ik, 'publicatie') });
 function bekijk(ik, id) {
   const b = haal(ik, id), werk = { ...LEEG, ...JSON.parse(b.werk) };
   return {
@@ -236,6 +241,7 @@ function maakVersie(b, wie, notitie, gegevens = alsVersie(b)) {
   const vorige = rij('SELECT * FROM bibliotheekversies WHERE les_id = ? ORDER BY nummer DESC', b.id), id = nieuwId();
   doe('INSERT INTO bibliotheekversies (id, les_id, nummer, gegevens, notitie, gemaakt, gemaakt_door) VALUES (?, ?, ?, ?, ?, ?, ?)', id, b.id, (vorige?.nummer ?? 0) + 1, gegevens, notitie, nu(), wie);
   doe("UPDATE bibliotheek SET versie_id = ?, status = 'gepubliceerd', gepland_op = NULL, gewijzigd = ?, revisie = revisie + 1 WHERE id = ?", id, nu(), b.id);
+  if (isPakket(b.id)) require('../winkel/catalogus').naPublicatie(b.id);
   return { id, nummer: (vorige?.nummer ?? 0) + 1 };
 }
 // Hoe vaak is deze versie klaargezet, en hoeveel leerlingen zijn ermee bezig?
@@ -252,11 +258,12 @@ function geraakt(b) {
     WHERE m.module = 'library' AND x.les_id = ? AND x.id <> ? AND u.ingetrokken_op IS NULL AND k.gearchiveerd_op IS NULL ORDER BY s.naam, k.naam`, b.id, b.versie_id);
 }
 const lesactie = (titel, knop, kijken, uitvoer) => ({
-  kijk(ik, gegevens) { eis(ik, 'publicatie'); const b = haal(ik, gegevens.les); return { titel, knop, object: { soort: 'les', id: b.id, naam: b.titel }, ...kijken(b, ik, gegevens) }; },
+  kijk(ik, gegevens) { eis(ik, 'publicatie'); const b = haal(ik, gegevens.les); return { titel, knop, object: { soort: 'les', id: b.id, naam: b.titel }, ...kijken(b, ik, gegevens), ...(isPakket(b.id) && require('../winkel/materiaal').gevolgen(titel, b, gegevens)) }; },
   doe(ik, gegevens, reden) { return uitvoer(rij('SELECT * FROM bibliotheek WHERE id = ?', gegevens.les), ik, gegevens, reden); },
 });
 // Publiceren en toegang zijn twee dingen. Daarom staat er bij het publiceren altijd bij wie de les straks kan openen.
 function wieZietDit(id) {
+  if (isPakket(id)) return require('../winkel/catalogus').wieZietDit(id);
   const { stand, tot } = Regels.standVan(`les:${id}`), eind = tot ? ' Dat is een tijdelijke actie.' : '';
   return stand === 'open' ? `Let op: deze les staat op “Gratis zonder account”. Iedereen op internet kan hem straks openen.${eind}` : stand === 'account' ? `Deze les staat op “Gratis met account”. Iedereen met een account kan hem straks openen.${eind}` : `Docenten met het goede pakket kunnen deze les kiezen in de centrale bibliotheek (${Regels.STANDEN[stand].toLowerCase().replace(/essential|professional|premium/, (p) => Functies.PAKKETNAAM[p])}).`;
 }
@@ -337,15 +344,18 @@ function alsMateriaal(g) {
 }
 function materiaalVan({ versie }) {
   const v = versieRij(String(versie ?? '')), g = v && JSON.parse(v.gegevens);
-  if (!g || g.vorm === 'bestanden') throw nietGevonden();
+  if (!g || ['bestanden', 'pakket'].includes(g.vorm)) throw nietGevonden();
   return alsMateriaal(g);
 }
 // Een voorbeeld van de werkversie, voor wie eraan werkt. "leerling" laat precies zien wat een leerling krijgt.
 function voorbeeld(ik, id, wie) { const b = haal(ik, id), m = alsMateriaal(JSON.parse(alsVersie(b))); return { titel: b.titel, soort: m.soort, inhoud: m.inhoud, ...(wie === 'docent' && { sleutel: m.sleutel }) }; }
 
 // Wie een les of bestand mag gebruiken, staat in toegangsregels.js. Hier staat alleen wat er bij een les hoort.
+const isPakket = (id) => Boolean(rij(`SELECT 1 FROM bibliotheek b WHERE b.id = ? AND ${IS_PAKKET}`, String(id)));
+// Hoort dit bestand bij een lespakket? Dan gaat elke download via de docentenbibliotheek, en nooit langs de regels voor scholen.
+const inPakket = (bestandId) => Boolean(rij(`SELECT 1 FROM bibliotheek b WHERE ${IS_PAKKET} AND (EXISTS (SELECT 1 FROM json_each(b.werk, '$.bestanden') x WHERE x.value = ?) OR EXISTS (SELECT 1 FROM bibliotheekversies v, json_each(v.gegevens, '$.bestanden') x WHERE v.les_id = b.id AND x.value = ?))`, bestandId, bestandId));
 const lesVan = (versieId) => rij('SELECT les_id AS id FROM bibliotheekversies WHERE id = ?', String(versieId ?? ''))?.id ?? null;
-const online = () => rijen("SELECT b.id AS les, v.id AS versie, v.gegevens, c.naam AS categorie FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id JOIN categorieen c ON c.id = b.categorie_id WHERE b.status <> 'gearchiveerd' AND c.uit = 0 ORDER BY c.volgorde, b.volgorde, b.titel");
+const online = () => rijen(`SELECT b.id AS les, v.id AS versie, v.gegevens, c.naam AS categorie FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id JOIN categorieen c ON c.id = b.categorie_id WHERE b.status <> 'gearchiveerd' AND c.uit = 0 AND NOT ${IS_PAKKET} ORDER BY c.volgorde, b.volgorde, b.titel`);
 const kortBestand = (id) => rij('SELECT id, naam, soort, grootte, doelgroep, groep_id AS groep FROM bestanden WHERE id = ?', id);
 const zonderGroep = ({ doelgroep: _d, groep: _g, ...b }) => b;
 function voorDocent(ik) {
@@ -392,7 +402,7 @@ function vrijeVersies(groep) {
 //   3. het ging mee toen de les in de eigen klas werd klaargezet
 function eisBestand(ik, bestand) {
   const uit = Regels.beoordeel(ik, `bestand:${bestand.groep_id}`);
-  if (uit.mag && Regels.plek(uit.stand) < Regels.PAKKET && bestand.doelgroep === 'leerling' && vrijeVersies(bestand.groep_id).includes(bestand.id)) return;
+  if (uit.mag && Regels.plek(uit.stand) < Regels.PAKKET && bestand.doelgroep === 'leerling' && !inPakket(bestand.id) && vrijeVersies(bestand.groep_id).includes(bestand.id)) return;
   if (!ik || !['docent', 'leerling'].includes(ik.rol)) throw nietGevonden();
   if (ik.rol === 'docent' && uit.mag) {
     const kijker = Regels.kijkerVan(ik);
@@ -415,4 +425,4 @@ function bestandenBij(ik, versieId, uitgaveId = null) {
   return v ? JSON.parse(v.gegevens).bestanden.map(kortBestand).filter((b) => { if (b?.doelgroep !== 'leerling') return false; if (mee.has(b.id)) return true; try { eisBestand(ik, { ...b, groep_id: b.groep }); return true; } catch { return false; } }).map(zonderGroep) : [];
 }
 
-module.exports = { zetEerste, STATUS, VORMEN, NIVEAUS, lijst, keuzes, bekijk, maak, bewaar, kopieer, terControle, vergelijk, categorieen, bewaarCategorieen, websitelijst, websitelessen, kopieVanWebsite, vanLeesles, zetNieuw, eersteCategorie, werkBij, voorbeeld, materiaalVan, voorDocent, eisPakket, eisOnline, eisMateriaal, eisOefenen, eisBestand, geefMee, vrijeVersies, bestandenBij, online, lesVan, alsMateriaal, kortBestand, keur, leesWerk, heeft, toonDag, dagVan };
+module.exports = { isPakket, inPakket, IS_PAKKET, LEEG, isVeranderd, zetEerste, STATUS, VORMEN, NIVEAUS, lijst, keuzes, bekijk, maak, bewaar, kopieer, terControle, vergelijk, categorieen, bewaarCategorieen, websitelijst, websitelessen, kopieVanWebsite, vanLeesles, zetNieuw, eersteCategorie, werkBij, voorbeeld, materiaalVan, voorDocent, eisPakket, eisOnline, eisMateriaal, eisOefenen, eisBestand, geefMee, vrijeVersies, bestandenBij, online, lesVan, alsMateriaal, kortBestand, keur, leesWerk, maakVersie, heeft, toonDag, dagVan };

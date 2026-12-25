@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handleiding docentenbibliotheek - English Hub</title>
+  <meta name="description" content="Zo beheer je de docentenbibliotheek: lessen, gratis en betaald, prijzen en verkoop.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/schrijven.css">
+  <link rel="stylesheet" href="css/school.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+</head>
+<body class="hub" data-hub="handleiding">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak: gewone tekst, zonder JavaScript -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <div class="werkkop">
+        <div>
+          <a class="link terug" href="admin.html#winkel"><span class="i i-pijl" aria-hidden="true"></span>Docentenbibliotheek</a>
+          <h1>Handleiding voor de docentenbibliotheek</h1>
+          <p>Voor de eigenaar van English Hub. Je hoeft niet te kunnen programmeren.</p>
+          <p>Al het andere staat in de <a href="handleiding-beheer.html">handleiding voor het hele beheer</a>.</p>
+        </div>
+      </div>
+
+      <div class="deel lezenvak handleiding">
+        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#starten">De website starten</a></li><li><a href="#beheer">Het beheer openen</a></li><li><a href="#les">Een nieuwe les toevoegen</a></li><li><a href="#bestand">Een bestand vervangen</a></li><li><a href="#gratis">De gratis lessen kiezen</a></li><li><a href="#prijs">De prijzen veranderen</a></li><li><a href="#service">Een klant helpen</a></li><li><a href="#testen">Testen zonder geld</a></li><li><a href="#terug">De vorige weergave terugzetten</a></li><li><a href="#aanbod">Welke lessen zijn er?</a></li><li><a href="#live">Voordat je echt gaat verkopen</a></li><li><a href="#techniek">Hoe zit het in elkaar?</a></li></ol></nav>
+
+        <section class="kaart" id="starten">
+          <h2>De website starten</h2>
+          <p>Je bekijkt alles op je eigen computer. Er staat nog niets online en er kan geen echt geld worden betaald.</p>
+          <ol class="handstappen">
+          <li>Dubbelklik in de map English Hub op <b>klas-starten.cmd</b>. Laat het zwarte venster open.</li>
+          <li>Je browser opent de nieuwe homepage: <b>http://127.0.0.1:3000</b>.</li>
+          <li>Klaar? Sluit het zwarte venster.</li>
+          </ol>
+          <h3>Liever via VS Code?</h3>
+          <p>Open de map English Hub in VS Code. Kies <b><span lang="en">Terminal</span></b> en <b><span lang="en">New Terminal</span></b>. Typ dan de regel hieronder. Stoppen doe je met Ctrl + C.</p>
+          <pre><code>node server/start.js</code></pre><p>Let op: met <b>test-starten.cmd</b> en op de openbare website zie je nog de vorige English Hub. De docentenbibliotheek heeft de server nodig, omdat die de betaalde bestanden afschermt.</p>
+        </section>
+
+        <section class="kaart" id="beheer">
+          <h2>Het beheer openen</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>127.0.0.1:3000/inloggen.html</b>. Op de homepage staat bewust geen link naar het beheer.</li>
+          <li>Klik onderaan bij <b>Alex Eigenaar</b> op <b><span lang="en">Log in</span></b>. De code is in de testomgeving al ingevuld. Klik op <b><span lang="en">Continue</span></b>.</li>
+          <li>Klik links op <b>Beheer</b> en dan op <b>Docentenbibliotheek</b>.</li>
+          </ol>
+          <p>Alex is een verzonnen testaccount. Het bestaat alleen op je eigen computer. Op een echte server is er geen testaccount en geen standaardwachtwoord.</p>
+          <h3>Je eigen toegang</h3>
+          <p>Je maakt je eigen account eigenaar met een code die je alleen op je eigen computer kunt maken. Daarna stel je een tweede stap in met een app op je telefoon. De stappen staan in de <a href="handleiding-beheer.html#eigenaar">handleiding voor het hele beheer</a>.</p>
+        </section>
+
+        <section class="kaart" id="les">
+          <h2>Een nieuwe les toevoegen</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Lespakketten</b> en klik op <b>Nieuwe les</b>. Typ de titel. De les begint als concept. Niemand anders ziet hem.</li>
+          <li>Vul het tabblad <b>Over de les</b> in: voor wie, hoe lang, wat de leerling leert en de les stap voor stap. Klik op <b>Opslaan</b>.</li>
+          <li>Zet je naam bij <b>Inhoud nagekeken door</b>, met de datum. Zonder die controle kun je niet publiceren.</li>
+          <li>Kies op het tabblad <b>Bestanden</b> een of meer bestanden. Zeg per bestand wat het is, bijvoorbeeld werkblad of antwoordmodel. Klik op <b>Upload</b>.</li>
+          <li>Zet er ook een of meer <b>voorbeeldplaatjes</b> bij. Die ziet iedereen, dus zet er geen antwoorden op.</li>
+          <li>Kies op het tabblad <b>Gratis of betaald</b> wat het wordt.</li>
+          <li>Open <b>Controleren en publiceren</b>. Je ziet wat er nog mist. Klik op <b>Bekijk de voorvertoning</b> en kijk zelf.</li>
+          <li>Klik op <b>Publiceer nu</b>. Met <b>Plan in</b> verschijnt de les later vanzelf.</li>
+          </ol>
+          <p>Een volledig pakket heeft een werkblad in pdf en in Word, een PowerPoint, een docentenhandleiding en een antwoordmodel nodig. Heb je iets kleiners, bijvoorbeeld alleen een spel? Kies dan bij “Soort materiaal” voor “Los materiaal”.</p>
+        </section>
+
+        <section class="kaart" id="bestand">
+          <h2>Een bestand vervangen</h2>
+          <ol class="handstappen">
+          <li>Open de les bij <b>Lespakketten</b> en ga naar het tabblad <b>Bestanden</b>.</li>
+          <li>Klik achter het bestand op <b>Vervang</b>. Kies het nieuwe bestand en klik op <b>Upload en vervang</b>.</li>
+          <li>Klik op <b>Download de proefzip</b> en open de bestanden. Klopt alles?</li>
+          <li>Klik bij <b>Controleren en publiceren</b> op <b>Publiceer de nieuwe versie</b>.</li>
+          </ol>
+          <p>De oude versie blijft bewaard bij <b>Versies</b>. Daar kun je hem terugzetten. Wie de les al had gekocht, houdt ook de versie van toen.</p>
+        </section>
+
+        <section class="kaart" id="gratis">
+          <h2>De gratis lessen kiezen</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Gratis en prijzen</b>.</li>
+          <li>Klik bij een les op <b>Maak betaald</b>. Kies daarna bij <b>Voeg een gratis les toe</b> een andere les.</li>
+          <li>Wil je er meer of minder dan drie? Verander dan het aantal.</li>
+          <li>Klik op <b>Bekijk wat er verandert</b>. Je ziet wat er op de homepage, de kaart, de lespagina en de betaalpagina verandert, en wie het merkt.</li>
+          <li>Klopt het? Bevestig het.</li>
+          </ol>
+          <p>Wie een les al had gekocht, houdt hem altijd. Terugdraaien kan onderaan, bij <b>Geschiedenis van gratis en betaald</b>.</p>
+        </section>
+
+        <section class="kaart" id="prijs">
+          <h2>De prijzen veranderen</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Gratis en prijzen</b>. Bij <b>De prijzen</b> staan de losse les en het maandabonnement.</li>
+          <li>Klik op <b>Verander de prijs</b>. Vul de nieuwe prijs in en de dag waarop hij ingaat.</li>
+          <li>Lees wat er gebeurt en bevestig het.</li>
+          </ol>
+          <p>De nieuwe prijs geldt alleen voor nieuwe bestellingen. Oude bestellingen en lopende abonnementen houden hun eigen bedrag. Moet één les een andere prijs hebben? Dat kan bij die les, op het tabblad “Gratis of betaald”.</p>
+        </section>
+
+        <section class="kaart" id="service">
+          <h2>Een klant helpen</h2>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Vraag van de klant</th><th scope="col">Wat doe jij?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Vraag van de klant">Ik kan er niet meer bij</td><td data-kop="Wat doe jij?">Zoek bij <b>Losse bestellingen</b> of <b>Abonnementen</b> op het bestelnummer of het e-mailadres. Klik op <b>Stuur een nieuwe toegangslink</b>. De link gaat naar het adres van de bestelling. Jij ziet hem zelf niet.</td></tr>
+          <tr><td data-kop="Vraag van de klant">Ik wil opzeggen</td><td data-kop="Wat doe jij?">Dat kan de klant zelf, bij <b>Abonnement beheren</b> onderaan de website. Lukt het niet? Open de bestelling en klik op <b>Zeg op voor de klant</b>.</td></tr>
+          <tr><td data-kop="Vraag van de klant">Ik wil mijn geld terug</td><td data-kop="Wat doe jij?">Open de bestelling en klik bij de betaling op <b>Betaal terug</b>. Je ziet eerst wat er gebeurt.</td></tr>
+          <tr><td data-kop="Vraag van de klant">Ik heb betaald, maar ik zie niets</td><td data-kop="Wat doe jij?">Open de bestelling en klik op <b>Vraag de betaling opnieuw na</b>.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Teksten, veelgestelde vragen en contactgegevens verander je bij <b>Homepage en service</b>.</p>
+        </section>
+
+        <section class="kaart" id="testen">
+          <h2>Testen zonder geld</h2>
+          <p>In de testomgeving is er een <b>testbank</b> en een <b>testpostbus</b>. Er gaat niets naar buiten. Gebruik een verzonnen adres, zoals docent@voorbeeld.test.</p>
+          <h3>Een losse les kopen</h3>
+          <ol class="handstappen">
+          <li>Open op de website <span lang="en">My First Job Interview</span> en klik op <b>Koop deze les</b>.</li>
+          <li>Vul het adres in, zet de vinkjes en ga naar de betaling.</li>
+          <li>Kies op de testbank <b>Betaald</b>. Probeer later ook <b>Geannuleerd</b> en <b>Mislukt</b>. Je krijgt dan geen toegang.</li>
+          <li>Download de les.</li>
+          </ol>
+          <h3>Een abonnement en de volgende maand</h3>
+          <ol class="handstappen">
+          <li>Kies bij <b>Prijzen</b> het maandabonnement en betaal bij de testbank.</li>
+          <li>Ga in het beheer naar <b>Testen zonder geld</b>. Klik op <b>31 dagen verder</b>. Je ziet dat er een nieuwe maand is betaald.</li>
+          <li>Zet daar de volgende betaling op <b>Mislukt</b> en klik nog een keer. De toegang stopt.</li>
+          <li>Klik aan het eind op <b>Terug naar vandaag</b>.</li>
+          </ol>
+          <h3>Een nieuwe toegangslink</h3>
+          <ol class="handstappen">
+          <li>Open een privévenster (Ctrl + Shift + N) en ga naar <b>127.0.0.1:3000/open</b>. Vul hetzelfde adres in.</li>
+          <li>Open de testpostbus: <b>127.0.0.1:3000/proefpost</b>. Klik op de link in de mail.</li>
+          <li>Je kunt je les nu ook in dit venster downloaden. Klik je nog een keer op dezelfde link? Dan werkt hij niet meer.</li>
+          </ol>
+          <h3>Opzeggen</h3>
+          <ol class="handstappen">
+          <li>Klik onderaan de website op <b>Abonnement beheren</b>. Klik op <b>Abonnement opzeggen</b> en bevestig het.</li>
+          <li>Je ziet tot welke dag je nog kunt downloaden. In de testpostbus staat de bevestiging.</li>
+          </ol>
+        </section>
+
+        <section class="kaart" id="terug">
+          <h2>De vorige weergave terugzetten</h2>
+          <ol class="handstappen">
+          <li>Ga naar <b>Openbare weergave</b> en klik op <b>Terug naar de vorige weergave</b>.</li>
+          <li>Lees wat er gebeurt en bevestig het. Bezoekers zien meteen weer de vorige website.</li>
+          </ol>
+          <p>Er wordt niets weggegooid. Lessen, bestellingen, scholen, klassen en accounts blijven staan. Kopers kunnen hun lessen blijven downloaden. Met dezelfde knop zet je de bibliotheek weer aan.</p>
+          <h3>Het herstelpunt</h3>
+          <p>Vóór de ombouw is een kopie van het hele project gemaakt. Die staat in <b>English Hub herstelpunten</b>, in je eigen gebruikersmap op de C-schijf. In het bestand LEES-MIJ.txt staat hoe je iets terugzet. Met de regel hieronder kijk je na of het herstelpunt compleet is. Er verandert dan niets.</p>
+          <pre><code>node hulp/herstelpunt.js</code></pre>
+        </section>
+
+        <section class="kaart" id="aanbod">
+          <h2>Welke lessen zijn er?</h2>
+          <p>Dit zijn de vijf startlessen van 26 december 2026. De actuele lijst staat altijd in het beheer bij “Lespakketten”.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Les</th><th scope="col">Voor wie?</th><th scope="col">Wat?</th><th scope="col">Toegang</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Les"><span lang="en">The Missing School Bag</span></td><td data-kop="Voor wie?">vmbo-kb, klas 3, A2, 45 minuten</td><td data-kop="Wat?"><span lang="en">Past simple</span>: lezen, vragen stellen en een raadsel oplossen. 10 bestanden</td><td data-kop="Toegang">Gratis</td></tr>
+          <tr><td data-kop="Les"><span lang="en">Should Our Town Have a Car-Free Saturday?</span></td><td data-kop="Voor wie?">vmbo-gl/tl en havo, klas 3 en 4, B1, 50 minuten</td><td data-kop="Wat?">Lezen: hoofdzaak, argumenten, feit en mening. 9 bestanden</td><td data-kop="Toegang">Gratis</td></tr>
+          <tr><td data-kop="Les"><span lang="en">Come to Our School Fair!</span></td><td data-kop="Voor wie?">ISK en vmbo, klas 1 en 2, A1 tot A2, 30 minuten</td><td data-kop="Wat?">Schrijven: een uitnodiging. 9 bestanden</td><td data-kop="Toegang">Gratis</td></tr>
+          <tr><td data-kop="Les"><span lang="en">My First Job Interview</span></td><td data-kop="Voor wie?">vmbo-bb en vmbo-kb, klas 3 en 4, A2 tot B1, 2 lessen van 45 minuten</td><td data-kop="Wat?">Spreken en schrijven: solliciteren. 10 bestanden</td><td data-kop="Toegang">Betaald</td></tr>
+          <tr><td data-kop="Les"><span lang="en">The Wrong Order</span></td><td data-kop="Voor wie?">vmbo-gl/tl en havo, klas 3 en 4, B1, 50 minuten</td><td data-kop="Wat?">Schrijven: een formele klachtmail. 9 bestanden</td><td data-kop="Toegang">Betaald</td></tr>
+          </tbody>
+          </table></div>
+          <p>Er staat nu “Voorlopige controle” bij deze lessen. Kijk ze zelf na en zet daarna je eigen naam erbij. Op een echte server komen ze eerst als concept binnen.</p>
+          <h3>Het materiaal dat er al was</h3>
+          <p>De 301 grammaticalessen, 40 leeslessen en 13 schrijfopdrachten zijn bewaard. Ze staan bij <b>Bestaand materiaal</b> en zijn niet te koop. De bestanden staan namelijk al gratis op de openbare website, en een compleet pakket met handleiding ontbreekt nog. Met <b>Maak een concept</b> begin je met zo’n les een nieuw pakket.</p>
+        </section>
+
+        <section class="kaart" id="live">
+          <h2>Voordat je echt gaat verkopen</h2>
+          <p>De verkoop blijft op een echte server dicht totdat dit allemaal klopt. De lijst staat ook in het beheer, bij <b>Homepage en service</b>, tabblad <b>Bedrijf en verkoop</b>. Gratis lessen werken wel al.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Wat?</th><th scope="col">Waar vul je het in?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Wat?">Server met vaste opslag</td><td data-kop="Waar vul je het in?"><p>Bij een hostingbedrijf. Zie de <a href="handleiding-schoolserver.html">handleiding voor de schoolserver</a>.</p>
+          </td></tr>
+          <tr><td data-kop="Wat?">Betaaldienst</td><td data-kop="Waar vul je het in?">Maak een account bij Mollie. Zet de sleutel bij de hosting onder de naam <code>MOLLIE_KEY</code></td></tr>
+          <tr><td data-kop="Wat?">E-mail versturen</td><td data-kop="Waar vul je het in?">Bij de hosting: <code>MAIL_SERVER</code>, <code>MAIL_POORT</code>, <code>MAIL_NAAM</code>, <code>MAIL_WACHTWOORD</code> en <code>MAIL_AFZENDER</code></td></tr>
+          <tr><td data-kop="Wat?">Contactadres voor klanten</td><td data-kop="Waar vul je het in?">In het beheer, bij Instellingen</td></tr>
+          <tr><td data-kop="Wat?">Prijzen, bedrijfsgegevens, btw, verkoopvoorwaarden, gebruiksvoorwaarden en privacytekst</td><td data-kop="Waar vul je het in?">In het beheer. Je keurt ze één voor één goed. De teksten zijn een voorstel. Laat ze nakijken door iemand die er verstand van heeft</td></tr>
+          </tbody>
+          </table></div>
+          <p>Een sleutel is geheim. Zet hem alleen bij de geheime instellingen van je hosting. Dus niet in een bestand van het project, niet op GitHub en niet in een chat.</p>
+          <p>Mollie en de mail zijn getest met een nagemaakte dienst. Met een echt account is dat nog niet gedaan. Doe dat eerst met een testsleutel van Mollie. Die begint met <code>test_</code>.</p>
+        </section>
+
+        <section class="kaart" id="techniek">
+          <h2>Hoe zit het in elkaar?</h2>
+          <p>Dit hoef je niet te weten om het te gebruiken. Het helpt wel als je wilt begrijpen wat we bouwen.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Deel</th><th scope="col">Waar?</th><th scope="col">Wat doet het?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Deel">De pagina’s voor bezoekers</td><td data-kop="Waar?"><code>server/winkel/paginas.js</code></td><td data-kop="Wat doet het?">De server maakt elke pagina. Daardoor staan gratis, betaald en prijs overal gelijk.</td></tr>
+          <tr><td data-kop="Deel">De toegang</td><td data-kop="Waar?"><code>server/winkel/toegang.js</code></td><td data-kop="Wat doet het?">Beslist bij elke download opnieuw of het mag.</td></tr>
+          <tr><td data-kop="Deel">Bestellen en betalen</td><td data-kop="Waar?"><code>server/winkel/betalen.js</code></td><td data-kop="Wat doet het?">Vraagt zelf bij de betaaldienst na of er echt is betaald. Pas dan gaat de les open.</td></tr>
+          <tr><td data-kop="Deel">De schermen voor het beheer</td><td data-kop="Waar?"><code>js/admin/lespakketten.js</code> en <code>js/admin/winkel.js</code></td><td data-kop="Wat doet het?">Laten zien wat er is. Ze beslissen niets.</td></tr>
+          <tr><td data-kop="Deel">De lesbestanden</td><td data-kop="Waar?"><code>AppData\Local\EnglishHub</code></td><td data-kop="Wat doet het?">Betaalde bestanden staan buiten de website en buiten GitHub.</td></tr>
+          <tr><td data-kop="Deel">De testen</td><td data-kop="Waar?"><code>server/proef/winkel*.test.js</code></td><td data-kop="Wat doet het?">Lopen een aankoop en een abonnement automatisch na.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Zelf de testen draaien? Typ de regel hieronder in de terminal van VS Code. Je eigen gegevens blijven gelijk.</p>
+          <pre><code>node --test server/proef/winkel.test.js</code></pre>
+        </section>
+      </div>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Deze handleiding is voor het beheer. Bezoekers zien hem niet in de docentenbibliotheek.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

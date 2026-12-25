@@ -17,12 +17,14 @@ function maakOmgeving() {
 }
 
 // Start de server en geeft een paar hulpjes terug
-async function startServer() {
+// De tests van de scholen en de accounts gaan over de vorige weergave. De tests van de docentenbibliotheek kiezen zelf de nieuwe.
+async function startServer({ weergave = 'vorig' } = {}) {
   process.argv.push('--zonder-voorbeeld');
   const { maakServer } = require('../start');
   const { adres, poort, database } = require('../instellingen');
   if (database !== ':memory:') throw new Error('De test gebruikt niet de lege database');
   const server = await maakServer();
+  require('../winkel/instel').zet('weergave', { keuze: weergave });
   await new Promise((klaar) => server.listen(poort, '127.0.0.1', klaar));
   const Inloggen = require('../inloggen');
   const { maakSchool } = require('../voorbeeld');

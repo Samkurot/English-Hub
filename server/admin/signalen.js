@@ -19,11 +19,13 @@ const Bibliotheek = require('./bibliotheek');
 const Generators = require('./generators');
 const Systeem = require('./systeem');
 const Privacy = require('./privacy');
+const Winkel = require('../winkel/beheer');
 
 const een = (...rechten) => (ik) => rechten.some((r) => heeft(ik, r));
 const CONTRACT = een('licenties', 'financien', 'schoolzicht', 'scholen');
 // Elke tegel: naam, wie hem ziet, welke pagina met welk filter, en de lijst zelf
 const TEGELS = [
+  { sleutel: 'winkel', naam: 'Docenten\u00ADbibliotheek: aandacht nodig', mag: een('winkel'), pagina: 'winkel', filter: {}, lijst: Winkel.signaallijst },
   { sleutel: 'aanvragen', naam: 'Nieuwe aanvragen', mag: een('financien', 'licenties'), pagina: 'aanvragen', filter: { status: 'nieuw' }, lijst: Verkoop.aanvragen },
   { sleutel: 'support', naam: 'Onbeantwoorde vragen', mag: een('support'), pagina: 'meldingen', filter: { status: 'onbeantwoord' }, lijst: Support.lijst },
   { sleutel: 'eind7', naam: 'Loopt af binnen 7 dagen', mag: CONTRACT, pagina: 'contracten', filter: { aflopend: '7' }, lijst: Verkoop.contracten },
@@ -38,7 +40,7 @@ const TEGELS = [
 ];
 function tegels(ik, vraag) {
   const school = vraag.school ? { school: vraag.school } : {};
-  const uit = TEGELS.filter((t) => t.mag(ik)).map((t) => { const filter = { ...t.filter, ...(['controle', 'taken'].includes(t.sleutel) ? {} : school) }, aantal = t.lijst(ik, filter).totaal; return { sleutel: t.sleutel, naam: t.naam, aantal, stand: 'bekend', naar: { pagina: t.pagina, filter }, uitleg: t.sleutel === 'limieten' && !rij('SELECT 1 FROM limieten') ? 'Er is nog geen limiet ingesteld.' : '' }; });
+  const uit = TEGELS.filter((t) => t.mag(ik)).map((t) => { const filter = { ...t.filter, ...(ZONDER_SCHOOL.includes(t.sleutel) ? {} : school) }, aantal = t.lijst(ik, filter).totaal; return { sleutel: t.sleutel, naam: t.naam, aantal, stand: 'bekend', naar: { pagina: t.pagina, filter }, uitleg: t.sleutel === 'limieten' && !rij('SELECT 1 FROM limieten') ? 'Er is nog geen limiet ingesteld.' : '' }; });
   // De downloads tellen we niet bij elke klik. Daar is een taak voor.
   if (heeft(ik, 'instellingen')) { const d = Systeem.laatste('downloads'); uit.push({ sleutel: 'downloads', naam: 'Gebroken downloads', aantal: d?.uitkomst ? d.uitkomst.kapot.length : null, stand: d?.uitkomst ? 'bekend' : 'onbekend', naar: { pagina: 'downloads-controle' }, uitleg: d ? `Gecontroleerd op ${toonDag(dagVan(d.klaar_op))}.` : 'Nog niet gecontroleerd.' }); }
   return uit;
@@ -47,7 +49,9 @@ function tegels(ik, vraag) {
 // ---------- De actielijst ----------
 // De sleutel verandert mee met de gegevens. Handel je iets af en verandert het later weer? Dan komt het terug.
 
+const ZONDER_SCHOOL = ['winkel', 'controle', 'taken'];   // deze lijsten horen niet bij een school
 const STAP = {
+  winkel: (s) => ({ sleutel: s.sleutel, soort: s.soort, school: null, reden: s.tekst, datum: null, actie: s.actie, naar: s.naar }),
   aanvragen: (a) => ({ sleutel: `aanvraag:${a.id}:${a.status}:${a.vervolg ?? ''}`, soort: 'Aanvraag', school: a.schoolNaam, reden: `${a.nummer}: nieuwe aanvraag voor ${{ pilot: 'een pilot', offerte: 'een offerte', uitbreiding: 'meer plaatsen', vraag: 'informatie' }[a.soort]}`, datum: a.vervolg ?? plusDagen(dagVan(a.gemaakt), 3), actie: a.actie || 'Neem contact op', naar: { pagina: 'aanvraag', id: a.id } }),
   support: (t) => ({ sleutel: `ticket:${t.id}:${t.gewijzigd}`, soort: 'Vraag', school: t.school, reden: `${t.nummer}: ${t.onderwerp}`, datum: t.vervolg ?? plusDagen(dagVan(t.gemaakt), 2), actie: 'Geef antwoord', naar: { pagina: 'melding', id: t.id } }),
   eind60: (c) => ({ sleutel: `contract-eind:${c.id}:${c.eind}`, soort: c.soort === 'pilot' ? 'Pilot' : 'Contract', school: c.school, reden: `${c.nummer} loopt af ${c.dagen === 0 ? 'vandaag' : `over ${tel(c.dagen, 'dag', 'dagen')}`}`, datum: c.eind, actie: c.soort === 'pilot' ? 'Bespreek de pilot en maak een offerte' : 'Leg een verlenging vast', naar: { pagina: 'contract', id: c.id } }),
@@ -68,7 +72,7 @@ const BIJ_SCHOOL = {
 const ruimte = (ik) => (ik.beheer.alleenSchool ? 'school|' : '');
 function alleActies(ik, vraag) {
   const school = vraag.school ? { school: vraag.school } : {}, uit = [];
-  for (const t of TEGELS) if (STAP[t.sleutel] && t.mag(ik)) for (const r of t.lijst(ik, { ...t.filter, ...(['controle', 'taken'].includes(t.sleutel) ? {} : school), alles: true }).rijen.slice(0, 300)) uit.push({ ...STAP[t.sleutel](r), ...(ik.beheer.alleenSchool && BIJ_SCHOOL[t.sleutel] && { actie: BIJ_SCHOOL[t.sleutel](r) }) });
+  for (const t of TEGELS) if (STAP[t.sleutel] && t.mag(ik)) for (const r of t.lijst(ik, { ...t.filter, ...(ZONDER_SCHOOL.includes(t.sleutel) ? {} : school), alles: true }).rijen.slice(0, 300)) uit.push({ ...STAP[t.sleutel](r), ...(ik.beheer.alleenSchool && BIJ_SCHOOL[t.sleutel] && { actie: BIJ_SCHOOL[t.sleutel](r) }) });
   // Een wijziging of pilot die vastloopt, zie je niet in een gewone lijst
   if (heeft(ik, 'licenties')) for (const w of rijen("SELECT w.id, w.melding, w.ingang, c.id AS contract, c.nummer, c.school_id, s.naam AS school FROM contractwijzigingen w JOIN contracten c ON c.id = w.contract_id JOIN scholen s ON s.id = c.school_id WHERE w.status = 'vastgelopen'").filter((x) => require('./rechten').mag(ik, 'licenties', x.school_id) && (!vraag.school || x.school_id === vraag.school))) uit.push({ sleutel: `wijziging:${w.id}`, soort: 'Contract', school: w.school, reden: `${w.nummer}: een geplande wijziging lukte niet. ${w.melding}`, datum: w.ingang, actie: 'Los het op en plan de wijziging opnieuw', naar: { pagina: 'contract', id: w.contract } });
   return uit;

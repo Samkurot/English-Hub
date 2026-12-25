@@ -64,6 +64,7 @@
           <a class="link terug" href="admin.html"><span class="i i-pijl" aria-hidden="true"></span>Beheer</a>
           <h1>Handleiding voor het beheer</h1>
           <p>Voor de eigenaar van English Hub. Je hoeft niet te kunnen programmeren.</p>
+          <p>Gaat het om gratis lessen, prijzen of kopers? Kijk dan in de <a href="handleiding-bibliotheek.html">handleiding voor de docentenbibliotheek</a>.</p>
         </div>
       </div>
 
@@ -75,7 +76,7 @@
           <p>Je opent het dashboard op je eigen computer, met verzonnen scholen en leerlingen. Er kan niets misgaan met echte gegevens.</p>
           <ol class="handstappen">
           <li>Dubbelklik in de map English Hub op <b>klas-starten.cmd</b>. Laat het zwarte venster open.</li>
-          <li>Je browser opent de inlogpagina. Kijk onderaan bij <b>Beheer van het platform</b>.</li>
+          <li>Je browser opent de nieuwe homepage. Ga daarna naar <b>127.0.0.1:3000/inloggen.html</b>. Kijk onderaan bij <b>Beheer van het platform</b>.</li>
           <li>Klik bij <b>Alex Eigenaar</b> op <b lang="en">Log in</b>. In de testomgeving is de code al ingevuld. Klik op <b lang="en">Continue</b>.</li>
           <li>Alex is ook docent. Je komt dus eerst in de Teacher Hub. Klik links op <b>Beheer</b>.</li>
           <li>Je bent nu in het dashboard. Het adres is <b>127.0.0.1:3000/admin</b>. Links onderaan staat <b>Naar mijn Teacher Hub</b>. Zo wissel je heen en weer.</li>
@@ -311,7 +312,7 @@ node server/start.js</code></pre>
 
         <section class="kaart" id="terug">
           <h2>Het dashboard weer weghalen</h2>
-          <p>Het dashboard heeft nieuwe tabellen in de database gezet. Dat heet een <b>migratie</b>. Er zijn er vijf, met de nummers 3 tot en met 7. Je kunt ze terugdraaien. Scholen, accounts van scholen, klassen en leerlingwerk blijven dan staan. Contracten, facturen, bibliotheeklessen, toegangsregels, gratis accounts en het logboek gaan weg.</p>
+          <p>Het dashboard heeft nieuwe tabellen in de database gezet. Dat heet een <b>migratie</b>. Er zijn er zes, met de nummers 3 tot en met 8. Je kunt ze terugdraaien. Scholen, accounts van scholen, klassen en leerlingwerk blijven dan staan. Contracten, facturen, bibliotheeklessen, toegangsregels, gratis accounts en het logboek gaan weg. Ook alle bestellingen en abonnementen van de docentenbibliotheek gaan dan weg. Wil je alleen de vorige website terug? Doe dit dan niet, maar kies in het beheer <a href="handleiding-bibliotheek.html#terug">de vorige weergave</a>.</p>
           <ol class="handstappen">
           <li>Typ de eerste regel hieronder. Je ziet alleen wat er weg zou gaan. Er verandert niets.</li>
           <li>Weet je het zeker? Sluit het zwarte venster van de server. Typ dan de tweede regel. Er wordt eerst een back-up gemaakt.</li>
@@ -347,9 +348,9 @@ node server/beheer.js terugdraaien 2 --echt</code></pre>
           <tbody>
           <tr><td data-kop="Onderdeel">Cijfers berekenen in Grade Studio</td><td data-kop="Hoe is het nu?">De naam, de pagina en de toegang staan klaar. De rekenmodule bestaat nog niet</td><td data-kop="Wat is er nodig?">De rekenregels, en jouw akkoord om hem te bouwen</td></tr>
           <tr><td data-kop="Onderdeel">Normeringen bewaren, een toets becijferen en cijfers exporteren</td><td data-kop="Hoe is het nu?">Een toets geeft alleen punten</td><td data-kop="Wat is er nodig?">Eerst de rekenmodule</td></tr>
-          <tr><td data-kop="Onderdeel">E-mail versturen</td><td data-kop="Hoe is het nu?">Het dashboard maakt teksten en codes, maar verstuurt niets</td><td data-kop="Wat is er nodig?">Een maildienst en jouw akkoord</td></tr>
+          <tr><td data-kop="Onderdeel">E-mail versturen</td><td data-kop="Hoe is het nu?">Kopers in de docentenbibliotheek krijgen mail, in de testomgeving alleen in de testpostbus. Voor scholen maakt het dashboard teksten en codes, maar verstuurt het niets</td><td data-kop="Wat is er nodig?">Een maildienst en jouw akkoord</td></tr>
           <tr><td data-kop="Onderdeel">Facturen maken</td><td data-kop="Hoe is het nu?">Je registreert facturen die je ergens anders maakt</td><td data-kop="Wat is er nodig?">Een boekhoudprogramma met een koppeling</td></tr>
-          <tr><td data-kop="Onderdeel">Betalingen</td><td data-kop="Hoe is het nu?">Je voert ze met de hand in. Dat staat er ook bij</td><td data-kop="Wat is er nodig?">Een betaaldienst</td></tr>
+          <tr><td data-kop="Onderdeel">Betalingen</td><td data-kop="Hoe is het nu?">Van scholen voer je ze met de hand in. In de docentenbibliotheek werkt een testbank</td><td data-kop="Wat is er nodig?">Een account bij Mollie</td></tr>
           <tr><td data-kop="Onderdeel">AI</td><td data-kop="Hoe is het nu?">Een vast testantwoord</td><td data-kop="Wat is er nodig?">Een AI-dienst, een verwerkersovereenkomst en een budget</td></tr>
           <tr><td data-kop="Onderdeel">Entree Federatie</td><td data-kop="Hoe is het nu?">Niet gekoppeld</td><td data-kop="Wat is er nodig?">Een aansluiting bij Kennisnet</td></tr>
           <tr><td data-kop="Onderdeel">Microsoft</td><td data-kop="Hoe is het nu?">Gebouwd en getest met een nagemaakte Microsoft-server</td><td data-kop="Wat is er nodig?">Een test met een echte school</td></tr>

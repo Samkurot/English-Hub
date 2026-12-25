@@ -22,6 +22,7 @@ const RECHTEN = {
   financien: ['Offertes en betalingen', 'Aanvragen, offertes, contractbedragen, facturen, betalingen en het financieel overzicht.'],
   prijzen: ['Prijzen en pakketten', 'De prijslijst voorbereiden en vastleggen, en een afwijkende prijs goedkeuren.'],
   aanbod: ['Toegang & aanbod', 'Kiezen wat gratis is en wat bij een pakket hoort, met tijdelijke acties en gratis accounts. Dit geldt voor iedereen.'],
+  winkel: ['Docentenbibliotheek', 'Gratis lessen, prijzen, bestellingen, abonnementen en de openbare weergave.'],
   redactie: ['Lessen bewerken', 'Lessen maken, en lessen bewerken die aan deze persoon zijn toegewezen.'],
   publicatie: ['Lessen publiceren', 'Alle lessen controleren, publiceren, inplannen, terugtrekken en herstellen.'],
   generators: ['Generators en AI', 'Instellingen, limieten, pauzes en verbruik van generators en AI.'],
@@ -32,7 +33,7 @@ const RECHTEN = {
   logboek: ['Logboek en privacy', 'Het logboek bekijken en privacyverzoeken behandelen.'],
 };
 // Deze rechten gaan over het hele platform. Ze zijn niet te beperken tot één school.
-const ALLEEN_PLATFORM = ['prijzen', 'aanbod', 'redactie', 'publicatie', 'website', 'instellingen'];
+const ALLEEN_PLATFORM = ['prijzen', 'aanbod', 'winkel', 'redactie', 'publicatie', 'website', 'instellingen'];
 const FUNCTIES = {
   beheerder: { naam: 'Platformbeheerder', rechten: ['scholen', 'gebruikers'] },
   redacteur: { naam: 'Redacteur', rechten: ['redactie'] },

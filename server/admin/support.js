@@ -7,7 +7,7 @@
 
 const { rij, rijen, doe, samen } = require('../database');
 const { nieuwId, nu, nietGevonden, tekst } = require('../hulp');
-const { mis, veld, kies, dag, eisRevisie, blader, volgNummer, beginVan, eindVan, tel, toonDag } = require('./basis');
+const { mis, veld, kies, dag, eisRevisie, blader, volgNummer, beginVan, eindVan, tel, toonDag, vandaag } = require('./basis');
 const { mag, heeft, grens, eis } = require('./rechten');
 const { leg } = require('./logboek');
 const { voegToe } = require('./handelingen');
@@ -94,8 +94,8 @@ function reageer(ik, id, body) { const t = mijnTicket(ik, id); samen(() => { zet
 
 const SOORT = { les: 'Lesmelding', service: 'Servicemelding', aanbod: 'Aanbod (alleen docenten)' };
 const VOOR = `FROM profielen p JOIN scholen s ON s.id = p.school_id WHERE p.actief = 1 AND p.geblokkeerd_op IS NULL AND s.geblokkeerd_op IS NULL AND s.gearchiveerd_op IS NULL AND (? = 'iedereen' OR p.rol = CASE ? WHEN 'docenten' THEN 'docent' ELSE 'leerling' END) AND (? IS NULL OR p.school_id = ?)
-  AND (? IS NULL OR EXISTS (SELECT 1 FROM contracten c WHERE c.school_id = p.school_id AND c.status = 'actief' AND c.pakket = ? AND date('now') BETWEEN c.start_op AND c.eind_op AND (c.vestiging_id IS NULL OR c.vestiging_id = p.vestiging_id)))`;
-const waardenVoor = (m) => [m.voor, m.voor, m.school_id, m.school_id, m.pakket, m.pakket];
+  AND (? IS NULL OR EXISTS (SELECT 1 FROM contracten c WHERE c.school_id = p.school_id AND c.status = 'actief' AND c.pakket = ? AND ? BETWEEN c.start_op AND c.eind_op AND (c.vestiging_id IS NULL OR c.vestiging_id = p.vestiging_id)))`;
+const waardenVoor = (m) => [m.voor, m.voor, m.school_id, m.school_id, m.pakket, m.pakket, vandaag()];   // vandaag in Nederland
 const ontvangers = (m) => rij(`SELECT COUNT(*) AS n, COUNT(DISTINCT p.school_id) AS scholen ${VOOR}`, ...waardenVoor(m));
 const mededeling = (ik, id) => { eis(ik, 'website'); return rij('SELECT m.*, s.naam AS school FROM mededelingen m LEFT JOIN scholen s ON s.id = m.school_id WHERE m.id = ?', String(id ?? '')) ?? (() => { throw nietGevonden(); })(); };
 const standVan = (m) => (m.status !== 'geplaatst' ? m.status : m.eind_op < nu() ? 'afgelopen' : m.start_op > nu() ? 'ingepland' : 'zichtbaar');

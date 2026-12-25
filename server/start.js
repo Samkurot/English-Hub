@@ -245,14 +245,17 @@ async function maakServer() {
   School.koppelMicrosoft();
   const wegen = require('./wegen');
   require('./admin/wegen').zetKlaar();
+  require('./winkel/wegen').zetKlaar();
   zetEigenaar();
   if (!instellingen.proef && School.isLeeg() && instellingen.startcode.length < 12) {
     db.close();
     return maakLijstje(['Vul ENGLISH_HUB_STARTCODE in: een eigen code van minstens 12 tekens. Daarmee maak je straks de school en je eigen account.']);
   }
-  if (instellingen.proef && !process.argv.includes('--zonder-voorbeeld')) await require('./voorbeeld').zetKlaar();
+  if (instellingen.proef && !process.argv.includes('--zonder-voorbeeld')) { await require('./voorbeeld').zetKlaar(); require('./winkel/inlezen').zetKlaar(); }
 
-  const eigenHost = new URL(adres).host;
+  const eigenHost = new URL(adres).host, Winkel = require('./winkel/wegen');
+  // De docentenbibliotheek kijkt eerst. Is een adres niet van haar, dan gaat alles verder zoals het altijd ging.
+  const winkel = (vraag, antwoord, pad) => Winkel.behandel(vraag, antwoord, pad, { VEILIG, leesBytes, wieIsDit: async () => { const wie = await inloggen.wieIsDit(alsKoppen(vraag)); while (db.isTransaction) await new Promise(setImmediate); return wie; } });
   return http.createServer((vraag, antwoord) => {
     let pad;
     try { pad = decodeURIComponent(new URL(vraag.url, adres).pathname); } catch { antwoord.writeHead(400); return antwoord.end(); }
@@ -265,7 +268,16 @@ async function maakServer() {
     // Kom je binnen met een ander adres, zoals localhost? Dan sturen we je door naar het goede adres.
     const host = (instellingen.viaProxy && vraag.headers['x-forwarded-host']) || vraag.headers.host;
     if (host !== eigenHost) { antwoord.writeHead(pad.startsWith('/api/') ? 421 : 302, { Location: adres + vraag.url }); return antwoord.end(); }
-    if (pad.startsWith('/api/')) return beantwoord(vraag, antwoord, pad, { wegen, inloggen, db });
+    if (pad.startsWith('/api/') && pad !== '/api/winkel/melding') return beantwoord(vraag, antwoord, pad, { wegen, inloggen, db });
+    winkel(vraag, antwoord, pad).then((klaar) => { if (!klaar) stuurOud(vraag, antwoord, pad); }).catch((fout) => {
+      if (antwoord.headersSent || antwoord.destroyed) return antwoord.end();
+      if (!fout.status) console.error(`${vraag.method} pagina: ${fout.stack}`);
+      antwoord.writeHead(fout.status ?? 500, { ...VEILIG, 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
+      antwoord.end('Er ging iets mis. Probeer het nog een keer.');
+    });
+  });
+  // De vorige website en alle pagina's voor wie is ingelogd
+  function stuurOud(vraag, antwoord, pad) {
     if (pad === '/admin/') { antwoord.writeHead(302, { Location: '/admin' }); return antwoord.end(); }
     if (pad === '/admin') pad = '/admin.html';
     if (/^\/tools\/grade-studio\/?$/.test(pad)) { antwoord.writeHead(302, { Location: '/grade-studio.html' }); return antwoord.end(); }   // het korte adres
@@ -275,7 +287,7 @@ async function maakServer() {
       if (!antwoord.headersSent) antwoord.writeHead(500, { ...VEILIG, 'Content-Type': 'text/plain; charset=utf-8' });
       antwoord.end();
     });
-  });
+  }
 }
 
 async function start() {
@@ -288,6 +300,10 @@ async function start() {
     require('./kopie').houdBij();
     // Elk uur: ingeplande prijzen, contracten en lessen laten ingaan
     setInterval(() => { try { require('./admin/wegen').bijwerken(); require('./admin/systeem').ruimOp(); } catch (fout) { console.error(`Bijwerken is niet gelukt: ${fout.message}`); } }, UUR).unref();
+    // De winkel: gemiste meldingen, betalingen van een nieuwe maand en mails die nog weg moeten
+    const winkel = () => require('./winkel/betalen').bijwerken().catch((fout) => console.error(`De winkel bijwerken is niet gelukt: ${fout.message}`));
+    setTimeout(winkel, 5000).unref();
+    setInterval(winkel, UUR / 4).unref();
   }
 
   // Zet de hosting de server uit? Dan ronden we de laatste aanvragen af en sluiten we de database netjes.
@@ -300,11 +316,12 @@ async function start() {
     console.log(`\nDe schoolserver van English Hub draait. Adres: ${adres}/`);
     if (instellingen.proef) {
       console.log('Dit is de TESTOMGEVING, met verzonnen accounts. Gebruik hier geen echte namen van leerlingen.');
-      console.log('Alleen deze computer kan erbij. De testaccounts staan op de inlogpagina.');
+      console.log('Alleen deze computer kan erbij.');
+      console.log(`Het beheer staat op: ${adres}/admin. De testaccounts staan op: ${adres}/inloggen.html`);
     }
     console.log(`De database staat in: ${instellingen.datamap}`);
     if (instellingen.proef) console.log('\nLaat dit venster open. Klaar? Sluit dan dit venster.');
-    if (instellingen.proef && !process.argv.includes('--geen-browser') && process.platform === 'win32') exec(`start "" "${adres}/inloggen.html"`);
+    if (instellingen.proef && !process.argv.includes('--geen-browser') && process.platform === 'win32') exec(`start "" "${adres}/${require('./winkel/instel').isBibliotheek() ? '' : 'inloggen.html'}"`);
   });
 }
 

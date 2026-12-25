@@ -285,4 +285,65 @@ UPDATE bibliotheekversies SET gegevens = json_set(gegevens, '$.gratis', json('fa
 DELETE FROM user WHERE id IN (SELECT gebruiker_id FROM persoonlijk);
 DROP TABLE favorieten; DROP TABLE persoonlijk; DROP TABLE uitgavebestanden; DROP TABLE toegangswijzigingen; DROP TABLE toegangsregels;
 ` },
+
+  // ==================== STAP 8: DE DOCENTENBIBLIOTHEEK ====================
+  // Alles van de verkoop begint met "winkel_". Zo loopt het nooit door de offertes, contracten en facturen van scholen heen.
+  // Een koper is alleen een e-mailadres. Het is geen account, en het heeft niets te maken met de tabel "user".
+  { naam: 'Docentenbibliotheek: aanbod, prijzen, bestellingen, abonnementen en toegang', heen: `
+-- Per lespakket: is het gratis, en heeft het een eigen prijs? Zonder eigen prijs geldt de standaardprijs.
+CREATE TABLE winkel_aanbod (
+  les_id TEXT PRIMARY KEY REFERENCES bibliotheek(id) ON DELETE CASCADE, slug TEXT NOT NULL UNIQUE, gratis INTEGER NOT NULL DEFAULT 0, plek INTEGER NOT NULL DEFAULT 0, prijs INTEGER,
+  online_op INTEGER, ingetrokken_op INTEGER, intrekreden TEXT NOT NULL DEFAULT '', revisie INTEGER NOT NULL DEFAULT 1, gewijzigd INTEGER NOT NULL, door TEXT
+) STRICT;
+-- Oude webadressen blijven werken, ook als de titel verandert
+CREATE TABLE winkel_adressen (slug TEXT PRIMARY KEY, les_id TEXT NOT NULL REFERENCES bibliotheek(id) ON DELETE CASCADE) STRICT;
+-- De standaardprijzen. Een nieuwe prijs geldt vanaf een moment, en verandert nooit een oude bestelling.
+CREATE TABLE winkel_prijzen (id TEXT PRIMARY KEY, soort TEXT NOT NULL CHECK (soort IN ('los', 'maand')), bedrag INTEGER NOT NULL CHECK (bedrag > 0), vanaf INTEGER NOT NULL, gemaakt INTEGER NOT NULL, door TEXT, vervallen_op INTEGER) STRICT;
+CREATE TABLE winkel_wijzigingen (nr INTEGER PRIMARY KEY, sleutel TEXT NOT NULL, wat TEXT NOT NULL, voor TEXT NOT NULL, na TEXT NOT NULL, gemaakt INTEGER NOT NULL, door TEXT) STRICT;
+
+CREATE TABLE winkel_kopers (id TEXT PRIMARY KEY, email TEXT NOT NULL UNIQUE, gemaakt INTEGER NOT NULL) STRICT;
+-- De prijs, de titel en de voorwaarden van het moment van bestellen. Die veranderen daarna niet meer.
+CREATE TABLE winkel_bestellingen (
+  id TEXT PRIMARY KEY, nummer TEXT NOT NULL UNIQUE, koper_id TEXT NOT NULL REFERENCES winkel_kopers(id), soort TEXT NOT NULL CHECK (soort IN ('los', 'maand')),
+  les_id TEXT REFERENCES bibliotheek(id), versie_id TEXT REFERENCES bibliotheekversies(id), titel TEXT NOT NULL, bedrag INTEGER NOT NULL, valuta TEXT NOT NULL, afspraken TEXT NOT NULL,
+  status TEXT NOT NULL CHECK (status IN ('open', 'betaald', 'geannuleerd', 'mislukt', 'verlopen')), aanbieder TEXT NOT NULL, verzoek TEXT NOT NULL UNIQUE, betaal_ref TEXT, betaal_adres TEXT,
+  proef INTEGER NOT NULL, terug TEXT NOT NULL DEFAULT '', gemaakt INTEGER NOT NULL, betaald_op INTEGER, nagekeken_op INTEGER
+) STRICT;
+CREATE INDEX winkel_bestellingen_koper ON winkel_bestellingen (koper_id, gemaakt);
+CREATE TABLE winkel_abonnementen (
+  id TEXT PRIMARY KEY, koper_id TEXT NOT NULL REFERENCES winkel_kopers(id), bestelling_id TEXT NOT NULL UNIQUE REFERENCES winkel_bestellingen(id), bedrag INTEGER NOT NULL, valuta TEXT NOT NULL, aanbieder TEXT NOT NULL,
+  klant_ref TEXT, abonnement_ref TEXT, begin INTEGER NOT NULL, status TEXT NOT NULL CHECK (status IN ('loopt', 'opgezegd', 'gestopt')), opgezegd_op INTEGER, stop_nodig INTEGER NOT NULL DEFAULT 0, reden TEXT NOT NULL DEFAULT '', gemaakt INTEGER NOT NULL
+) STRICT;
+-- Elke betaling staat hier één keer, met het nummer van de betaaldienst. Komt een melding twee keer binnen, dan verandert er niets.
+CREATE TABLE winkel_betalingen (
+  ref TEXT PRIMARY KEY, bestelling_id TEXT NOT NULL REFERENCES winkel_bestellingen(id), abonnement_id TEXT REFERENCES winkel_abonnementen(id), status TEXT NOT NULL, bedrag INTEGER NOT NULL, valuta TEXT NOT NULL,
+  van INTEGER, tot INTEGER, terugbetaald INTEGER NOT NULL DEFAULT 0, teruggeboekt INTEGER NOT NULL DEFAULT 0, proef INTEGER NOT NULL, gemaakt INTEGER NOT NULL, betaald_op INTEGER, gewijzigd INTEGER NOT NULL
+) STRICT;
+CREATE INDEX winkel_betalingen_abonnement ON winkel_betalingen (abonnement_id, van);
+-- Geld dat terugging, met de dag erbij. Zo klopt een overzicht per maand ook als het later gebeurde dan de betaling zelf.
+CREATE TABLE winkel_terug (nr INTEGER PRIMARY KEY, ref TEXT NOT NULL REFERENCES winkel_betalingen(ref), soort TEXT NOT NULL CHECK (soort IN ('terugbetaling', 'terugboeking')), bedrag INTEGER NOT NULL, op INTEGER NOT NULL) STRICT;
+-- Van een toegangslink en van een apparaat bewaren we alleen een afdruk. Met de database alleen kom je dus nergens binnen.
+CREATE TABLE winkel_links (merk TEXT PRIMARY KEY, koper_id TEXT NOT NULL REFERENCES winkel_kopers(id) ON DELETE CASCADE, terug TEXT NOT NULL DEFAULT '', gemaakt INTEGER NOT NULL, verloopt INTEGER NOT NULL, gebruikt_op INTEGER) STRICT;
+CREATE TABLE winkel_apparaten (merk TEXT PRIMARY KEY, koper_id TEXT REFERENCES winkel_kopers(id) ON DELETE CASCADE, gemaakt INTEGER NOT NULL, verloopt INTEGER NOT NULL) STRICT;
+CREATE TABLE winkel_apparaat_bestellingen (apparaat TEXT NOT NULL REFERENCES winkel_apparaten(merk) ON DELETE CASCADE, bestelling_id TEXT NOT NULL REFERENCES winkel_bestellingen(id) ON DELETE CASCADE, PRIMARY KEY (apparaat, bestelling_id)) STRICT;
+-- Berichten die nog weg moeten. "sleutel" zorgt dat een bericht nooit dubbel gaat. De geheime link maken we pas bij het versturen.
+CREATE TABLE winkel_post (
+  id TEXT PRIMARY KEY, sleutel TEXT NOT NULL UNIQUE, koper_id TEXT NOT NULL REFERENCES winkel_kopers(id) ON DELETE CASCADE, soort TEXT NOT NULL, gegevens TEXT NOT NULL, status TEXT NOT NULL CHECK (status IN ('wacht', 'bezig', 'verstuurd', 'mislukt')),
+  pogingen INTEGER NOT NULL DEFAULT 0, melding TEXT NOT NULL DEFAULT '', proefbericht TEXT, gemaakt INTEGER NOT NULL, verstuurd_op INTEGER
+) STRICT;
+CREATE TABLE winkel_pogingen (wat TEXT NOT NULL, wie TEXT NOT NULL, op INTEGER NOT NULL) STRICT;
+CREATE INDEX winkel_pogingen_wie ON winkel_pogingen (wat, wie, op);
+CREATE TABLE winkel_herroepingen (id TEXT PRIMARY KEY, nummer TEXT NOT NULL UNIQUE, bestelling_id TEXT NOT NULL REFERENCES winkel_bestellingen(id), naam TEXT NOT NULL, status TEXT NOT NULL CHECK (status IN ('nieuw', 'afgehandeld')), uitkomst TEXT NOT NULL DEFAULT '', gemaakt INTEGER NOT NULL, klaar_op INTEGER, door TEXT) STRICT;
+-- Alleen aantallen per dag. Hier staat nooit wie iets heeft gedaan.
+CREATE TABLE winkel_tellingen (dag TEXT NOT NULL, soort TEXT NOT NULL, sleutel TEXT NOT NULL, aantal INTEGER NOT NULL, PRIMARY KEY (dag, soort, sleutel)) STRICT;
+CREATE TABLE winkel_zoekmissers (woorden TEXT PRIMARY KEY, aantal INTEGER NOT NULL, laatst TEXT NOT NULL) STRICT;
+-- De testbank: verzonnen betalingen, alleen in de testomgeving
+CREATE TABLE winkel_testbank (ref TEXT PRIMARY KEY, soort TEXT NOT NULL CHECK (soort IN ('betaling', 'abonnement')), gegevens TEXT NOT NULL, gemaakt INTEGER NOT NULL) STRICT;
+`, terug: `
+DROP TABLE winkel_testbank; DROP TABLE winkel_zoekmissers; DROP TABLE winkel_tellingen; DROP TABLE winkel_herroepingen; DROP TABLE winkel_pogingen; DROP TABLE winkel_post; DROP TABLE winkel_apparaat_bestellingen; DROP TABLE winkel_apparaten; DROP TABLE winkel_links;
+DROP TABLE winkel_terug; DROP TABLE winkel_betalingen; DROP TABLE winkel_abonnementen; DROP TABLE winkel_bestellingen; DROP TABLE winkel_kopers; DROP TABLE winkel_wijzigingen; DROP TABLE winkel_prijzen; DROP TABLE winkel_adressen; DROP TABLE winkel_aanbod;
+DELETE FROM instellingen WHERE sleutel IN ('winkel', 'weergave', 'testklok');
+-- De lespakketten zelf blijven als les in de bibliotheek staan. Het oude beheer kent deze vorm niet, daarom worden het lessen met bestanden.
+UPDATE bibliotheek SET werk = json_set(werk, '$.vorm', 'bestanden'), status = CASE status WHEN 'gearchiveerd' THEN 'gearchiveerd' ELSE 'concept' END, versie_id = NULL, gepland_op = NULL WHERE json_extract(werk, '$.vorm') = 'pakket';
+` },
 ];

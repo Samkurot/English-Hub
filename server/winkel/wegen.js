@@ -1,0 +1,132 @@
+'use strict';
+
+// Docentenbibliotheek: welk adres geeft welke pagina?
+//
+//   weergave "bibliotheek"   Bezoekers zien de nieuwe website. De vorige pagina's en hun bestanden zijn alleen nog open voor wie is
+//                            ingelogd met een bestaand account. Er wordt niets verwijderd.
+//   weergave "vorig"         Bezoekers zien de vorige website. Wie al iets heeft gekocht, kan er nog steeds bij.
+
+const zlib = require('node:zlib');
+const instellingen = require('../instellingen');
+const { rij } = require('../database');
+const { weiger } = require('../admin/basis');
+const Instel = require('./instel');
+const C = require('./catalogus');
+const T = require('./toegang');
+const D = require('./downloads');
+const Post = require('./post');
+const Betalen = require('./betalen');
+const Proefbank = require('./proefbank');
+const P = require('./paginas');
+const Pakket = require('./pakket');
+const Zoeken = require('./zoeken');
+const Rechten = require('../admin/rechten');
+
+const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
+// [pagina, mag ook in de vorige weergave, bewaren mag niet]
+const PAGINAS = {
+  '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/gratis': [(r) => P.gratis(r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
+  '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-aankopen': [(r) => P.mijn(r), true, true], '/abonnement': [(r) => P.abonnement(r), true, true],
+  '/herroepen': [(r) => P.herroepen(r), true, true], '/vragen': [(r) => P.vragen(r), true], '/contact': [(r) => P.contact(r), true], '/gebruiksvoorwaarden': [(r) => P.gebruiksvoorwaarden(r), true], '/verkoopvoorwaarden': [(r) => P.verkoopvoorwaarden(r), true], '/privacy': [(r) => P.privacy(r), true],
+};
+
+function sitemap() {
+  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', '/gratis', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
+  const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?vaardigheid=${encodeURIComponent(v).replace(/%20/g, '+')}`);
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
+}
+const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
+
+// Geeft true als deze aanvraag klaar is. Geeft false als de gewone website het bestand moet sturen.
+async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
+  const kop = vraag.method === 'HEAD', nieuw = Instel.isBibliotheek(), url = new URL(vraag.url, instellingen.adres);
+  const stuur = (status, soort, inhoud, extra = {}) => {
+    let blok = Buffer.isBuffer(inhoud) ? inhoud : Buffer.from(inhoud);
+    const koppen = { ...VEILIG, 'Content-Type': soort, ...extra };
+    if (/^text|xml/.test(soort)) { koppen.Vary = 'Accept-Encoding, Cookie'; if (blok.length > 1400 && /\bgzip\b/.test(vraag.headers['accept-encoding'] ?? '')) { blok = zlib.gzipSync(blok); koppen['Content-Encoding'] = 'gzip'; } }
+    antwoord.writeHead(status, { ...koppen, 'Content-Length': blok.length }); antwoord.end(kop ? undefined : blok);
+    return true;
+  };
+  const html = (status, tekst, dicht = false) => stuur(status, 'text/html; charset=utf-8', tekst, { 'Cache-Control': dicht ? 'private, no-store' : 'private, no-cache', ...((dicht || status !== 200) && { 'X-Robots-Tag': 'noindex' }), ...(pad === '/open' && { 'Referrer-Policy': 'no-referrer' }) });
+  const ga = (naar, status = 302) => { antwoord.writeHead(status, { ...VEILIG, Location: naar, 'Cache-Control': 'no-store' }); antwoord.end(); return true; };
+
+  // De betaaldienst meldt dat er iets is veranderd. Er staat alleen een nummer in, en we vragen zelf na wat er klopt.
+  if (pad === '/api/winkel/melding') {
+    if (vraag.method !== 'POST') return stuur(405, 'text/plain; charset=utf-8', '');
+    const ref = new URLSearchParams((await leesBytes(vraag, 4096)).toString('utf8')).get('id') ?? '';
+    if (/^tr_\w{4,40}$/.test(ref)) try { await Betalen.verwerk(ref); } catch (fout) { console.error(`Melding verwerken is niet gelukt: ${fout.message}`); return stuur(503, 'text/plain; charset=utf-8', 'later'); }   // dan probeert de betaaldienst het nog een keer
+    return stuur(200, 'text/plain; charset=utf-8', 'ok');
+  }
+  if (pad.startsWith('/api/')) return false;
+  if (!['GET', 'HEAD'].includes(vraag.method)) return false;
+  if (KLEDING.test(pad)) return false;
+  if (pad.length > 1 && pad.endsWith('/') && Object.hasOwn(PAGINAS, pad.slice(0, -1))) return ga(pad.slice(0, -1) + url.search);
+  const rechten = () => T.rechtenVan(vraag.headers);
+
+  // Wie aan de lessen werkt, mag ook zien wat nog niet online staat. Dezelfde controle als in het beheer: ingelogd en met de code uit de app.
+  const redacteur = async () => { const { ik } = await wieIsDit(); try { Rechten.eisBeheer(ik); Rechten.eisEen(ik, ['redactie', 'publicatie']); return ik; } catch { return null; } };
+  if (pad.startsWith('/voorvertoning/')) {
+    const ik = await redacteur();
+    if (!ik) return html(404, P.nietGevonden(rechten()), true);
+    try { const id = pad.slice(15); return html(200, P.les(require('./materiaal').alsNu(ik, id), rechten(), { terug: `/admin.html#lespakket/${id}/publiceren` }), true); } catch (fout) { if (fout.status !== 404) throw fout; return html(404, P.nietGevonden(rechten()), true); }
+  }
+  if (pad.startsWith('/voorbeeld/')) {
+    const v = D.voorbeeld(pad.slice(11));
+    if (!v && vraag.headers.cookie && await redacteur()) { const p = D.plaat(pad.slice(11)); if (p) return stuur(200, p.soort, p.inhoud, { 'Cache-Control': 'private, no-store' }); }
+    if (!v) return stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden');
+    if (vraag.headers['if-none-match'] === v.merk) { antwoord.writeHead(304, { ...VEILIG, ETag: v.merk, 'Cache-Control': 'no-cache' }); antwoord.end(); return true; }
+    return stuur(200, v.soort, v.inhoud, { ETag: v.merk, 'Cache-Control': 'no-cache' });
+  }
+  if (pad.startsWith('/download/')) {
+    const [, , versie, wat = ''] = pad.split('/'), r = rechten();
+    try {
+      const { naam, soort, inhoud } = D.haal(r, versie, wat, !kop);
+      return stuur(200, soort, inhoud, { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex', 'Content-Security-Policy': "default-src 'none'; sandbox", 'Content-Disposition': `attachment; filename="${naam.replace(/[^\w. -]/g, '_')}"; filename*=UTF-8''${encodeURIComponent(naam)}` });
+    } catch (fout) {
+      if (!fout.status) throw fout;
+      if (fout.status === 404) return html(404, P.nietGevonden(r), true);
+      return html(fout.status, P.melding(r, { titel: fout.code === 'betaald' ? 'Dit lespakket is betaald' : 'Downloaden kan niet', tekst: fout.nl, knop: fout.code === 'betaald' ? 'Bekijk de les' : 'Contact', naar: fout.code === 'betaald' && nieuw ? `/lesmateriaal/${fout.extra.slug}` : '/contact' }), true);
+    }
+  }
+  if (pad.startsWith('/bestelling/')) { const id = pad.slice(12), r = rechten(); return html(200, P.bestelling(id, r.bestellingen.find((b) => b.id === id), r), true); }
+  if (instellingen.proef && pad === '/proefpost') return html(200, P.proefpost(Post.testbus()), true);
+  if (instellingen.proef && pad.startsWith('/proefbank/')) { const b = Proefbank.bekijk(pad.slice(11)); return b ? html(200, P.proefbank(b, Proefbank.KEUZES), true) : html(404, P.nietGevonden(rechten()), true); }
+
+  const p = Object.hasOwn(PAGINAS, pad) ? PAGINAS[pad] : null;
+  if (p && (nieuw || p[1])) return html(200, p[0](rechten(), url.searchParams), Boolean(p[2]));
+  if (!nieuw) { if (pad.startsWith('/lesmateriaal') || (p && pad !== '/')) return ga('/'); return false; }
+
+  // ---- Alleen in de nieuwe weergave ----
+  if (pad === '/index.html') return ga('/');
+  if (pad.startsWith('/lesmateriaal/')) {
+    const slug = pad.slice(14), item = C.opSlug(slug), r = rechten();
+    if (item) return html(200, P.les(item, r));
+    const ander = C.nieuwAdres(slug);
+    if (ander) return ga(`/lesmateriaal/${ander}`, 301);
+    const weg = rij('SELECT * FROM winkel_aanbod WHERE slug = ? AND ingetrokken_op IS NOT NULL', slug);
+    return html(weg ? 410 : 404, P.nietGevonden(r, weg?.intrekreden || (weg && 'Deze les is niet meer beschikbaar.')));
+  }
+  if (pad === '/sitemap.xml') return stuur(200, 'application/xml; charset=utf-8', sitemap(), { 'Cache-Control': 'no-cache' });
+  if (pad === '/robots.txt') return stuur(200, 'text/plain; charset=utf-8', robots(), { 'Cache-Control': 'no-cache' });
+  if (DEUREN.has(pad)) { antwoord.setHeader('X-Robots-Tag', 'noindex'); return false; }
+
+  // De vorige website: alleen voor wie is ingelogd met een bestaand account
+  const { ik } = await wieIsDit();
+  if (ik) { antwoord.setHeader('X-Robots-Tag', 'noindex'); return false; }
+  return /\.(?!html$)[a-z0-9]+$/i.test(pad) ? stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }) : html(404, /\.html$/.test(pad) || pad === '/tools/grade-studio' ? P.oudeLink(rechten()) : P.nietGevonden(rechten()), true);
+}
+
+const metCookie = (zetCookies, { uit, cookie }) => { if (cookie) zetCookies([cookie]); return uit; };
+const WEGEN = [
+  ['POST /api/winkel/bestel', 'open', async ({ body, koppen, ip, zetCookies }) => { if (!Instel.isBibliotheek()) throw weiger(409, 'dicht', 'Online kopen kan op dit moment niet. Er is niets besteld.'); return metCookie(zetCookies, await Betalen.bestel(body, koppen, ip)); }],
+  ['GET /api/winkel/bestelling/:id', 'open', ({ deel, koppen }) => Betalen.kijk(deel.id, koppen)],
+  ['POST /api/winkel/link', 'open', ({ body, ip }) => T.vraagLink(body, ip)],
+  ['POST /api/winkel/open', 'open', ({ body, koppen, ip, zetCookies }) => metCookie(zetCookies, T.openLink(body, koppen, ip))],
+  ['POST /api/winkel/vergeet', 'open', ({ koppen, zetCookies }) => { zetCookies([T.vergeet(koppen)]); return { ok: true }; }],
+  ['POST /api/winkel/opzeggen', 'open', ({ body, koppen }) => Betalen.zegOp(body.id, T.rechtenVan(koppen))],
+  ['POST /api/winkel/herroep', 'open', ({ body, koppen, ip }) => Betalen.herroep(body, koppen, ip)],
+  ...(instellingen.proef ? [['POST /api/winkel/proefbank/:ref', 'open', async ({ deel, body }) => { Proefbank.kies(deel.ref, String(body.keuze)); await Betalen.verwerk(deel.ref, 'proefbank'); return { ok: true }; }]] : []),
+];
+
+function zetKlaar() { Instel.zetEerste(); Post.herstelNaStart(); }
+module.exports = { behandel, WEGEN, zetKlaar, Zoeken };

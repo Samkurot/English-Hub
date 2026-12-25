@@ -117,9 +117,9 @@ test('de eerste eigenaar: alleen met een code van de server, een wachtwoord en e
 
   // Terugdraaien: eerst alleen kijken, dan echt. Scholen, klassen en accounts blijven staan.
   const lees = (sql) => { const db = new DatabaseSync(path.join(map, 'echt', 'school', 'englishhub.db'), { readOnly: true }); try { return db.prepare(sql).get(); } finally { db.close(); } };
-  assert.equal(lees('PRAGMA user_version').user_version, 7);
+  assert.equal(lees('PRAGMA user_version').user_version, 8);
   assert.match((await typ('echt', ['terugdraaien', '2'], instellingen)).tekst, /nog niets veranderd/);
-  assert.equal(lees('PRAGMA user_version').user_version, 7);
+  assert.equal(lees('PRAGMA user_version').user_version, 8);
   const terug = await typ('echt', ['terugdraaien', '2', '--echt'], instellingen);
   assert.ok(terug.gelukt && /back-up gemaakt/.test(terug.tekst), terug.tekst);
   assert.equal(lees('PRAGMA user_version').user_version, 2);

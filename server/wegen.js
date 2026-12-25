@@ -51,6 +51,9 @@ const kortProfiel = (ik) => ik && { naam: ik.naam, gebruikersnaam: ik.gebruikers
 // Een openbaar formulier: van één internetadres komen er per kwartier niet meer dan dit aantal binnen
 const telMee = (sleutel, grens) => { magNog(sleutel, grens); telFout(sleutel); };
 
+// In de docentenbibliotheek maakt niemand een nieuw account of een aanvraag voor een school. Bestaande accounts blijven werken.
+const alleenVorig = () => { if (require('./winkel/instel').isBibliotheek()) throw new Fout(409, 'dicht', 'New accounts are closed at the moment.', 'Dit kan op dit moment niet. Voor het lesmateriaal heb je geen account nodig.'); };
+
 function zetMateriaal(ik, body) {
   if (body.module === 'library') Bibliotheek.eisOnline(String(body.versie ?? ''));
   Materiaal.eisToegang(ik, body);
@@ -100,7 +103,7 @@ const WEGEN = [
   // ---------- Voor iedereen: prijzen, aanvraag en teksten van de website ----------
   ['GET /api/prijzen', 'open', () => Prijzen.openbaar()],
   ['POST /api/prijzen/bereken', 'open', ({ body }) => Prijzen.rekenOpenbaar(body)],
-  ['POST /api/aanvraag', 'open', ({ body, ip }) => { telMee(`aanvraag-ip:${ip}`, 20); return Verkoop.vraagAan(body); }],
+  ['POST /api/aanvraag', 'open', ({ body, ip }) => { alleenVorig(); telMee(`aanvraag-ip:${ip}`, 20); return Verkoop.vraagAan(body); }],
   ['GET /api/website', 'open', () => Website.openbaar()],
   ['GET /api/mededelingen', null, ({ ik }) => ({ mededelingen: Support.voorMij(ik) })],
   // Een vrijgegeven bestand is er voor iedereen. Ben je niet ingelogd, dan is het antwoord bij al het andere hetzelfde: log eerst in.
@@ -111,6 +114,7 @@ const WEGEN = [
   ['GET /api/gratis/les/:id', 'open', ({ ik, deel }) => Aanbod.bekijkLes(ik, deel.id)],
   ['POST /api/gratis/les/:id/nakijken', 'open', ({ ik, deel, body }) => Aanbod.kijkNa(ik, deel.id, body)],
   ['POST /api/account', 'open', async ({ ik, body, koppen, ip, zetCookies }) => {
+    alleenVorig();
     if (ik) throw new Fout(409, 'al-ingelogd', 'You are already signed in.', 'Je bent al ingelogd. Log eerst uit.');
     telMee(`account-ip:${ip}`, 40);
     const { naam, code } = await Persoonlijk.maak(body), uit = await Inloggen.logIn(koppen, naam, body.wachtwoord, false);
@@ -198,6 +202,7 @@ const WEGEN = [
   ['POST /api/werk/:id/inleveren', 'leerling', ({ ik, deel, body }) => Werk.leverIn(ik, deel.id, body)],
 
   ...Admin.WEGEN,
+  ...require('./winkel/wegen').WEGEN,
 ].map(([adres, rol, wat, extra]) => {
   const [methode, pad] = adres.split(' ');
   return { methode, pad, rol, doe: wat, patroon: new RegExp(`^${pad.replace(/:(\w+)/g, '(?<$1>[A-Za-z0-9_-]{1,64})')}$`), ...extra };

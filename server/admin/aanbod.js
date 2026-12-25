@@ -61,14 +61,15 @@ function lesItem(b) {
   const w = JSON.parse(b.gegevens ?? b.werk);
   return { sleutel: `les:${b.id}`, soort: 'les', type: LESTYPE[w.vorm], naam: b.gegevens ? w.titel : b.titel, extra: w.onderwerp, niveau: b.niveau, vaardigheid: w.vaardigheden.join(', '), status: Bibliotheek.STATUS[b.status], online: Boolean(b.versie_id) && b.status !== 'gearchiveerd' && !b.uit, les: b.id, vorm: w.vorm, links: [], bijlagen: w.bestanden.map((id) => rij('SELECT groep_id AS g FROM bestanden WHERE id = ?', id)?.g).filter(Boolean).map((g) => `bestand:${g}`), notities: Boolean(w.docent), vragen: w.vragen.length > 0 };
 }
-const LESSEN = 'SELECT b.*, v.gegevens, c.uit FROM bibliotheek b JOIN categorieen c ON c.id = b.categorie_id LEFT JOIN bibliotheekversies v ON v.id = b.versie_id';
+// Lespakketten en hun bestanden staan hier niet bij. Die stel je in bij de docentenbibliotheek.
+const LESSEN = `SELECT b.*, v.gegevens, c.uit FROM bibliotheek b JOIN categorieen c ON c.id = b.categorie_id AND NOT ${Bibliotheek.IS_PAKKET} LEFT JOIN bibliotheekversies v ON v.id = b.versie_id`;
 const bestandItem = (b) => ({ sleutel: `bestand:${b.groep_id}`, soort: 'bestand', type: `Bestand (${b.soort})`, naam: b.naam, extra: b.doelgroep === 'docent' ? 'Alleen voor docenten' : 'Voor leerlingen', niveau: '', vaardigheid: '', status: b.gearchiveerd_op ? 'Gearchiveerd' : 'In gebruik', online: !b.gearchiveerd_op, bestand: b.id, docent: b.doelgroep === 'docent', links: [], bijlagen: [] });
 const BESTANDEN = 'SELECT b.* FROM bestanden b WHERE b.versie = (SELECT MAX(x.versie) FROM bestanden x WHERE x.groep_id = b.groep_id)';
 // Eén onderdeel. Bestaat de sleutel niet, dan is er ook niets in te stellen.
 function item(sleutel) {
   const [soort] = String(sleutel ?? '').split(':'), id = String(sleutel ?? '').slice(soort.length + 1);
   if (R.vast.has(sleutel)) return vastItem(R.vast.get(sleutel));
-  const uit = soort === 'website' ? websiteitems().get(sleutel) : soort === 'les' ? (() => { const b = rij(`${LESSEN} WHERE b.id = ?`, id); return b && lesItem(b); })() : soort === 'bestand' ? (() => { const b = rij(`${BESTANDEN} AND b.groep_id = ?`, id); return b && bestandItem(b); })() : null;
+  const uit = soort === 'website' ? websiteitems().get(sleutel) : soort === 'les' ? (() => { const b = rij(`${LESSEN} WHERE b.id = ?`, id); return b && lesItem(b); })() : soort === 'bestand' ? (() => { const b = rij(`${BESTANDEN} AND b.groep_id = ?`, id); return b && !Bibliotheek.inPakket(b.id) && bestandItem(b); })() : null;
   if (!uit) throw nietGevonden();
   return uit;
 }
@@ -90,7 +91,7 @@ function lijst(ik, vraag) {
   const zoek = kaal(String(vraag.zoek ?? '').trim()).slice(0, 80), regels = R.alles(), soort = Object.hasOwn(SOORTEN, vraag.soort ?? '') ? vraag.soort : '';
   // De ruim 1300 losse onderdelen van de website zie je als je daarop filtert, als je zoekt, of als je er een eigen regel voor hebt gemaakt
   const bron = [
-    ...(!soort || ['tool', 'verzameling'].includes(soort) ? R.VAST.map(vastItem) : []), ...(!soort || soort === 'les' ? rijen(`${LESSEN} ORDER BY b.titel COLLATE NOCASE`).map(lesItem) : []), ...(!soort || soort === 'bestand' ? rijen(`${BESTANDEN} ORDER BY b.naam COLLATE NOCASE`).map(bestandItem) : []),
+    ...(!soort || ['tool', 'verzameling'].includes(soort) ? R.VAST.map(vastItem) : []), ...(!soort || soort === 'les' ? rijen(`${LESSEN} ORDER BY b.titel COLLATE NOCASE`).map(lesItem) : []), ...(!soort || soort === 'bestand' ? rijen(`${BESTANDEN} ORDER BY b.naam COLLATE NOCASE`).filter((b) => !Bibliotheek.inPakket(b.id)).map(bestandItem) : []),
     ...(!soort || soort === 'website' ? [...websiteitems().values()].filter((i) => soort || zoek || regels.has(i.sleutel)) : []), ...(!soort || soort === 'functie' ? functieitems() : []),
   ];
   const alle = bron.filter((i) => (!soort || i.soort === soort) && (!zoek || kaal(`${i.naam} ${i.extra} ${i.type}`).includes(zoek)) && (vraag.status === 'archief' ? i.status === 'Gearchiveerd' : i.status !== 'Gearchiveerd')).map((i) => alsRij(i, i.soort === 'functie' ? null : regels.get(i.sleutel) ?? R.standaard(i.sleutel)))
