@@ -87,7 +87,7 @@ function open(buffer) {
     const mee = { ...geerfd }; for (const k of ERFT) if (d.has(k)) mee[k] = d.get(k);
     if (d.has('Kids')) for (const kind of vast(d.get('Kids'))) loop(kind, mee, diep + 1); else paginas.push({ d, mee });
   }(vast(slot.get('Root')).get('Pages'), {}, 0));
-  return { haal, vast, paginas };
+  return { haal, vast, paginas, slot, nummers: [...plek].filter(([, w]) => w).map(([nr]) => nr) };
 }
 // Pakt een stukje uit. We kennen alleen de gewone manier van inpakken; een plaatje pakken we nooit uit.
 function pakUit(d, inhoud) {
@@ -172,4 +172,5 @@ function knip(pdf, welke, titel) {
   return Buffer.concat(delen);
 }
 
-module.exports = { open, tekstVan, knip };
+// pdfkeur.js leest met hetzelfde gereedschap
+module.exports = { open, tekstVan, knip, lezer, pakUit, letters, bytesVan, getal, Naam, Ref, Rauw };

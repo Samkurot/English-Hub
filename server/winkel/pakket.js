@@ -7,7 +7,7 @@
 // Alles wat alleen bij een lespakket hoort, staat in werk.pakket.
 
 const zlib = require('node:zlib');
-const { rij } = require('../database');
+const { rij, rijen } = require('../database');
 const { veld, kies, getal, dag, tel } = require('../admin/basis');
 const Bestanden = require('../admin/bestanden');
 const Openbaar = require('./openbaar');
@@ -26,6 +26,8 @@ const ROLLEN = {
   'dias-leerling': ['PowerPoint voor leerlingen', 'leerling', 'pptx'], steun: ['Versie met extra steun', 'leerling', null], uitdaging: ['Extra uitdaging', 'leerling', null], kaarten: ['Kaartjes', 'leerling', null], audio: ['Audio', 'leerling', 'mp3'], transcriptie: ['Uitgeschreven tekst van de audio', 'docent', null],
   'extra-leerling': ['Extra voor leerlingen', 'leerling', null], 'extra-docent': ['Extra voor de docent', 'docent', null],
 };
+// Alleen voor leerlingen? Dan moeten het bestand én de rol dat allebei zeggen. Een verkeerd ingedeeld antwoordmodel valt zo altijd af.
+const isVeilig = (b) => (b.voor ?? b.doelgroep) === 'leerling' && ROLLEN[b.rol]?.[1] === 'leerling';
 const REGISTERS = ['Formeel', 'Semiformeel', 'Informeel', 'Neutraal'];
 const KERN = ['werkblad-pdf', 'werkblad-docx', 'dias', 'handleiding', 'antwoorden'];
 
@@ -38,7 +40,7 @@ const LEEG = { soort: 'pakket', samenvatting: '', doelen: [], schoolsoorten: [],
 
 // Een compleet pakket of een reeks is een lespakket. Al het andere is een losse les. Dat bepaalt de prijs en de woorden op de knoppen.
 const isLespakket = (p) => ['pakket', 'reeks'].includes(p?.soort);
-const woorden = (p) => (isLespakket(p) ? { naam: 'lespakket', deze: 'dit pakket', Deze: 'Dit lespakket', al: 'Alle lespakketten', plek: '/lespakketten', prijs: 'los' } : { naam: 'les', deze: 'deze les', Deze: 'Deze les', al: 'Alle losse lessen', plek: '/losse-lessen', prijs: 'les' });
+const woorden = (p) => (isLespakket(p) ? { naam: 'lespakket', deze: 'dit pakket', Deze: 'Dit lespakket', al: 'Alle lespakketten', plek: '/lespakketten', prijs: 'los' } : { naam: 'les', deze: 'deze les', Deze: 'Deze les', al: 'Al het lesmateriaal', plek: '/lesmateriaal', prijs: 'les' });
 
 const rij_ = (x, max) => (Array.isArray(x) ? x : []).slice(0, max);
 const uit = (x, lijst) => lijst.filter((v) => rij_(x, 40).includes(v));
@@ -148,6 +150,8 @@ function keur(titel, w, lesId = null) {
   const bestanden = w.bestanden.map(bestandRij), rolVan = (b) => p.rollen[b.id];
   if (!bestanden.length) mis('Er zitten nog geen bestanden bij.');
   const gratis = Boolean(lesId && rij('SELECT gratis FROM winkel_aanbod WHERE les_id = ?', lesId)?.gratis); let openbaar = 0;
+  // Een werkblad dat jij gratis hebt gemaakt, mag best ook ergens anders openbaar staan
+  const vrij = new Set(lesId ? rijen("SELECT bestand_id FROM winkel_bestandstoegang WHERE les_id = ? AND toegang = 'gratis'", lesId).map((r) => r.bestand_id) : []);
   // De titel van de les staat vaak in de bestandsnaam. Een les over "Short answers" mag dus best zo heten.
   const zonderTitel = titel ? titel.replace(/\s*:\s*/g, ', ').replace(/[?*"<>|“”]/g, '').trim() : '-';
   for (const b of bestanden) {
@@ -158,7 +162,7 @@ function keur(titel, w, lesId = null) {
     const { verborgen, links } = kijkIn(b), open = Openbaar.plekVan(b), kapot = links.filter((l) => !isLink(l));
     if (b.doelgroep === 'leerling' && verborgen.length) mis(`${b.naam} is voor leerlingen, maar er zit iets verborgen in: ${verborgen.join(', ')}.`);
     if (b.doelgroep === 'leerling' && /antwoord|answer|\bkey\b|[-_ ]key[-_ .]|teacher|docent|nakijk|solution/i.test(b.naam.replace(zonderTitel, ''))) mis(`${b.naam} is voor leerlingen, maar de naam lijkt op een antwoordmodel of docentbestand.`);
-    if (open && Openbaar.telt(p)) (gratis ? let_op : fout).push(`${b.naam} staat ook in een openbare map van de website (${open}). ${gratis ? 'Dat kan, want dit is gratis.' : 'Iedereen kan het daar gratis ophalen. Haal het daar eerst weg, of maak dit materiaal gratis.'}`); else if (open) openbaar++;
+    if (open && vrij.has(b.id)) { /* dit bestand is al gratis */ } else if (open && Openbaar.telt(p)) (gratis ? let_op : fout).push(`${b.naam} staat ook in een openbare map van de website (${open}). ${gratis ? 'Dat kan, want dit is gratis.' : 'Iedereen kan het daar gratis ophalen. Haal het daar eerst weg, of maak dit materiaal gratis.'}`); else if (open) openbaar++;
     if (kapot.length) mis(`In ${b.naam} staat een kapotte link: ${kapot[0].slice(0, 80) || 'een lege link'}.`);
     if (links.length > kapot.length) let_op.push(`In ${b.naam} ${links.length - kapot.length === 1 ? 'staat een link' : `staan ${links.length - kapot.length} links`} naar een andere website. Klik daar zelf een keer op: de server controleert dat niet.`);
     if (b.gearchiveerd_op) let_op.push(`Het bestand ${b.naam} staat in het archief.`);
@@ -190,4 +194,4 @@ function keur(titel, w, lesId = null) {
   return { fout, let_op };
 }
 
-module.exports = { SOORTEN, VAARDIGHEDEN, SCHOOLSOORTEN, KORT, ERK, THEMAS, WERKVORMEN, ROLLEN, KERN, REGISTERS, LEEG, isLespakket, woorden, lees, keur, kijkIn, kijkInInhoud, totaleDuur, bestandRij };
+module.exports = { SOORTEN, VAARDIGHEDEN, SCHOOLSOORTEN, KORT, ERK, THEMAS, WERKVORMEN, ROLLEN, KERN, REGISTERS, LEEG, isLespakket, isVeilig, woorden, lees, keur, kijkIn, kijkInInhoud, totaleDuur, bestandRij };

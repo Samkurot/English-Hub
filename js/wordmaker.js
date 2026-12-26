@@ -113,6 +113,8 @@ const Wordmaker = (() => {
         vakje(alinea(stukken(deel.kop, { vet: true, kleur: '1B4A9C', maat: 9.5 }), '<w:keepNext/><w:spacing w:after="20"/>') + alinea(stukken(deel[noten], { taal: noten, maat: 9.5 }), '<w:spacing w:after="0"/>'), breed[1], { kleur: 'F5F8FC' })] })));
     },
     pagina: () => alinea('<w:r><w:br w:type="page"/></w:r>'),
+    // Een blok dat al helemaal is opgemaakt, bijvoorbeeld door de Grammaticagenerator op de server. Zulke blokken mogen één doorlopende nummering delen.
+    klaar: ({ xml, nummers }, boek) => { if (nummers) boek.lijsten = Math.max(boek.lijsten, 1); return xml; },
   };
 
   const tekstVan = (item) => (item && typeof item === 'object' ? item.t : item);

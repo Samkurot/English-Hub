@@ -134,7 +134,7 @@ const Beheer = (() => {
 
   const MENU = [
     ['Overzicht en actielijst', 'dashboard', [['overzicht', 'Overzicht']]],
-    ['Docentenbibliotheek', 'werkblad', [['winkel', 'Overzicht'], ['lespakketten', 'Lessen en pakketten'], ['collectie', 'Collectie controleren'], ['gratis-lessen', 'Gratis en prijzen'], ['losse-bestellingen', 'Losse bestellingen'], ['abonnementen', 'Abonnementen'], ['winkelcijfers', 'Cijfers'], ['winkelservice', 'Homepage en service'], ['openbare-weergave', 'Openbare weergave'], ['bestaand-materiaal', 'Bestaand materiaal'], ['testomgeving', 'Testen zonder geld']]],
+    ['Docentenbibliotheek', 'werkblad', [['winkel', 'Overzicht'], ['lespakketten', 'Lessen en pakketten'], ['collectie', 'Collectie controleren'], ['gratis-werkbladen', 'Gratis werkbladen'], ['gratis-lessen', 'Gratis en prijzen'], ['oefenbladen', 'Grammaticagenerator'], ['losse-bestellingen', 'Losse bestellingen'], ['abonnementen', 'Abonnementen'], ['winkelcijfers', 'Cijfers'], ['winkelservice', 'Homepage en service'], ['openbare-weergave', 'Openbare weergave'], ['bestaand-materiaal', 'Bestaand materiaal'], ['testomgeving', 'Testen zonder geld']]],
     ['Scholen, gebruikers en klassen', 'school', [['scholen', 'Scholen'], ['gebruikers', 'Gebruikers'], ['toegang', 'Controleer toegang'], ['klassen', 'Klassen'], ['importeren', 'Klassenlijst importeren'], ['schooljaarwissel', 'Nieuw schooljaar']]],
     ['Lesmateriaal, bestanden en generators', 'lezen', [['bibliotheek', 'Bibliotheek'], ['bestanden', 'Bestanden'], ['generators', 'Generators'], ['casussen', 'Schrijfcasussen']]],
     ['Toegang & aanbod', 'link', [['aanbod', 'Alle onderdelen'], ['startindeling', 'Voorgestelde indeling'], ['gratis-accounts', 'Gratis accounts']]],

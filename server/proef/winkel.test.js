@@ -42,13 +42,16 @@ test('A. Een bezoeker ziet de slogan, vindt de les met een gewone zin en downloa
 
 test('B. Een betaald pakket laat echte voorbeelden en twee prijzen zien, maar geeft nergens het bestand', async () => {
   const b = hub.bezoeker(), { tekst } = await b.pagina(`/lesmateriaal/${slug(ids.baan)}`), item = C.opId(ids.baan);
-  assert.match(tekst, /Koop dit pakket voor €\u00a03,95/);
-  assert.match(tekst, /Alle lessen voor €\u00a09,95 per maand/);
+  assert.match(tekst, /Koop dit lespakket voor €\u00a03,95/);
+  assert.match(tekst, /Neem het abonnement voor €\u00a09,95 per maand/);
   assert.match(tekst, /Al betaald\?/);
   assert.equal((await b.pak(`/voorbeeld/${item.voorbeelden[0].id}`)).status, 200);
   // Elk adres dat iemand kan proberen: de zip, losse bestanden, het beheer, een map, en een ander nummer
   const paden = [zipVan(ids.baan), zipVan(ids.baan, 'leerling'), ...item.bestanden.flatMap((x) => [`/download/${item.versie}/${x.id}`, `/voorbeeld/${x.id}`, `/api/bestanden/${x.id}`, `/api/beheer/bestanden/${x.id}/download`, `/bestanden/${x.id}`, `/startcollectie/${x.naam}`, `/server/${x.naam}`]), `/download/${item.versie}/..%2fpakket.zip`, `/download/niets/pakket.zip`, `/voorvertoning/${ids.baan}`, `/api/beheer/lespakketten/${ids.baan}/zip`];
   for (const pad of paden) { const a = await b.pak(pad); assert.ok([401, 403, 404].includes(a.status), `${pad} geeft ${a.status}`); assert.ok(!a.inhoud.includes('GEHEIM'), pad); }
+  // De scripts waarmee de vorige website materiaal maakt: ook niet met een hoofdletter of een extra streepje
+  for (const pad of ['/js/werkbladmaker.js', '/js/Werkbladmaker.js', '/js//generator.js', '/js/%5Cwordmaker.js', '/JS/puzzels.js', '/server/winkel/generator/maker.js']) assert.equal((await b.pak(pad)).status, 404, pad);
+  for (const pad of ['/js/winkel.js', '/js/oefenblad.js', '/js/cijfer.js']) assert.equal((await b.pak(pad)).status, 200, pad);
   // De drie gratis lessen blijven voor iedereen werken
   for (const id of [ids.tas, ids.stad, ids.feest]) assert.equal((await b.pak(zipVan(id))).status, 200);
 });
@@ -63,7 +66,7 @@ test('C. Los kopen geeft alleen die les, en werkt later ook op een ander apparaa
   const b1 = D.rij('SELECT * FROM winkel_bestellingen WHERE id = ?', id);
   assert.deepEqual([b1.bedrag, b1.valuta, b1.soort, b1.status], [395, 'EUR', 'los', 'betaald']);
   const [mail] = await hub.post('docent.een@voorbeeld.nl');
-  assert.match(mail.tekst, new RegExp(b1.nummer)); assert.match(mail.tekst, /My First Shift/); assert.match(mail.tekst, /3,95/); assert.match(mail.tekst, /al-betaald/);
+  assert.match(mail.tekst, new RegExp(b1.nummer)); assert.match(mail.tekst, /My First Shift/); assert.match(mail.tekst, /3,95/); assert.match(mail.tekst, /mijn-toegang/);
   // Een ander apparaat: alleen het adres typen geeft niets
   const ander = hub.bezoeker(), a = await ander.doe('POST', '/api/winkel/link', { email: 'Docent.Een@voorbeeld.nl ' });
   assert.match(a.tekst, /Hoort er een aankoop/);
@@ -71,7 +74,7 @@ test('C. Los kopen geeft alleen die les, en werkt later ook op een ander apparaa
   const code = await hub.codeUit('docent.een@voorbeeld.nl');
   await ander.doe('POST', '/api/winkel/open', { code, onthoud: true });
   assert.equal((await ander.pak(zipVan(ids.baan))).status, 200);
-  assert.match((await ander.pagina('/mijn-aankopen')).tekst, /My First Shift/);
+  assert.match((await ander.pagina('/mijn-toegang')).tekst, /My First Shift/);
   // Nog een keer bestellen kan niet, en kost dus ook niets
   const nog = await ander.bestel('los', slug(ids.baan), 'docent.een@voorbeeld.nl');
   assert.deepEqual([nog.status, nog.uit.code], [409, 'al-toegang']);
@@ -180,7 +183,7 @@ test('G. Een oude link werkt niet, en niemand ziet de bestelling van een ander',
   assert.equal((await c.vraag('GET', `/api/winkel/bestelling/${id}`)).status, 404);
   const pagina = (await c.pagina(`/bestelling/${id}`)).tekst;
   assert.ok(!pagina.includes(nummer) && !pagina.includes(mail) && !pagina.includes('My First Shift'));
-  assert.doesNotMatch((await c.pagina('/mijn-aankopen')).tekst, new RegExp(nummer));
+  assert.doesNotMatch((await c.pagina('/mijn-toegang')).tekst, new RegExp(nummer));
   const h = await c.doe('POST', '/api/winkel/herroep', { naam: 'Iemand', nummer, email: 'verkeerd@voorbeeld.nl' }), goed = await c.doe('POST', '/api/winkel/herroep', { naam: 'Iemand', nummer: 'EH-2026-9999', email: mail });
   assert.deepEqual(h, goed); assert.equal(aantal('winkel_herroepingen'), 0);
   // Te vaak proberen stopt vanzelf

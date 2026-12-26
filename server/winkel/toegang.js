@@ -64,7 +64,9 @@ function rechtenVan(koppen) {
   if (!apparaat) return { ...NIETS, los: new Map() };
   const bestellingen = rijen('SELECT * FROM winkel_bestellingen b WHERE (b.koper_id = ? OR b.id IN (SELECT bestelling_id FROM winkel_apparaat_bestellingen WHERE apparaat = ?)) AND b.proef = ? ORDER BY b.gemaakt DESC', apparaat.koper_id, apparaat.merk, PROEF);
   const los = new Map();
-  for (const b of bestellingen) if (b.soort === 'los' && losGeldig(b.id)) los.set(b.versie_id, b);
+  // Bij een koop staat vast welke bestanden erbij horen. Een oude bestelling zonder die lijst houdt alle bestanden.
+  const inhoudVan = (id) => { const r = rij('SELECT bestanden FROM winkel_bestelinhoud WHERE bestelling_id = ?', id); return r ? JSON.parse(r.bestanden) : null; };
+  for (const b of bestellingen) if (b.soort === 'los' && losGeldig(b.id)) los.set(b.versie_id, { ...b, inhoud: inhoudVan(b.id) });
   // Wie een lespakket kocht, heeft ook recht op de losse lessen die erin zitten. Precies op de versies van toen.
   for (const b of [...los.values()]) for (const les of inPakket(b.versie_id)) if (!los.has(les.versie)) los.set(les.versie, { ...b, versie_id: les.versie, les_id: les.id, via: b.versie_id });
   const lopend = bestellingen.filter((b) => b.soort === 'maand').map((b) => rij('SELECT * FROM winkel_abonnementen WHERE bestelling_id = ?', b.id)).filter(Boolean).map((a) => ({ ...a, stand: abonnementStand(a) }));
@@ -83,6 +85,21 @@ function beoordeel(rechten, item) {
   if (rechten.los.has(item.versie)) return { mag: true, reden: rechten.los.get(item.versie).via ? 'pakket' : 'los' };
   if (isNu && rechten.abonnement) return { mag: true, reden: 'abonnement' };
   return { mag: false, reden: isNu ? 'betaald' : 'onbekend' };
+}
+// Welke bestanden van deze versie mag deze bezoeker openen? Geeft een lijst met bij elk bestand de reden. Staat een bestand er niet in, dan
+// blijft het dicht. Dit is de enige plek waar we dat beslissen: voor elke download, elke zip en elke knop.
+//   alsDeel   de reden van het lespakket, als deze les in een pakket zit dat iemand mag openen
+function bestandenVoor(rechten, item, alsDeel = null) {
+  const uit = new Map();
+  if (!item || item.ingetrokken) return uit;
+  const isNu = alsDeel !== null || require('./catalogus').opId(item.id)?.versie === item.versie, koop = rechten.los.get(item.versie), inhoud = koop?.inhoud ? koop.inhoud[item.versie] ?? [] : null;
+  const vrij = alsDeel ? alsDeel === 'gratis' : item.gratis, abonnee = alsDeel ? alsDeel === 'abonnement' : Boolean(rechten.abonnement);
+  for (const b of item.bestanden) {
+    if (isNu && (b.toegang === 'gratis' || (vrij && b.toegang === 'los'))) uit.set(b.id, 'gratis');
+    else if (koop && (!inhoud || inhoud.includes(b.id))) uit.set(b.id, koop.via ? 'pakket' : 'los');
+    else if (isNu && abonnee && b.toegang !== 'intern') uit.set(b.id, 'abonnement');
+  }
+  return uit;
 }
 // Kocht iemand een oudere versie? Dan geven we die, tenzij de nieuwe versie ook mag.
 function besteVersie(rechten, item) {
@@ -110,7 +127,7 @@ const teVaak = () => weiger(429, 'te-vaak', 'Dit is te vaak geprobeerd. Wacht ee
 
 // Het antwoord is altijd hetzelfde, ook als we dit adres niet kennen. Zo kan niemand uitzoeken wie hier klant is.
 const NEUTRAAL = 'Hoort er een aankoop bij dit e-mailadres? Dan krijg je binnen een paar minuten een mail met een link. Kijk ook bij de ongewenste mail.';
-const padTerug = (pad) => (/^\/(lesmateriaal(\/[a-z0-9-]{1,80})?|losse-lessen|lespakketten|c1-c2(\/[a-z0-9-]{1,20})?)$/.test(String(pad ?? '')) ? String(pad) : '');
+const padTerug = (pad) => (/^\/(lesmateriaal(\/[a-z0-9-]{1,80})?|lespakketten|grammaticagenerator|grade-studio|mijn-toegang|c1-c2(\/[a-z0-9-]{1,20})?)$/.test(String(pad ?? '')) ? String(pad) : '');
 const heeftBetaald = (koperId) => Boolean(rij("SELECT 1 FROM winkel_bestellingen WHERE koper_id = ? AND status = 'betaald' AND proef = ?", koperId, PROEF));
 function vraagLink({ email, terug }, ip) {
   const adres = netEmail(email);
@@ -139,9 +156,9 @@ function openLink({ code, onthoud }, koppen, ip) {
     const oud = apparaatVan(koppen), geheim = nieuwGeheim(), merk = afdruk(geheim), duur = onthoud === true ? LANG : KORT;
     doe('INSERT INTO winkel_apparaten (merk, koper_id, gemaakt, verloopt) VALUES (?, ?, ?, ?)', merk, link.koper_id, tijd(), tijd() + duur);
     if (oud) { doe('INSERT OR IGNORE INTO winkel_apparaat_bestellingen (apparaat, bestelling_id) SELECT ?, bestelling_id FROM winkel_apparaat_bestellingen WHERE apparaat = ?', merk, oud.merk); doe('DELETE FROM winkel_apparaten WHERE merk = ?', oud.merk); }
-    return { uit: { ok: true, naar: link.terug || '/mijn-aankopen' }, cookie: maakCookie(geheim, onthoud === true ? LANG / 1000 : null) };
+    return { uit: { ok: true, naar: link.terug || '/mijn-toegang' }, cookie: maakCookie(geheim, onthoud === true ? LANG / 1000 : null) };
   });
 }
-function ruimOp() { doe('DELETE FROM winkel_apparaten WHERE verloopt < ?', tijd()); }
+function ruimOp() { doe('DELETE FROM winkel_apparaten WHERE verloopt < ?', tijd()); require('./generator/bladen').ruimOp(); }
 
-module.exports = { PROEF, DAG, GELDT, COOKIE, afdruk, apparaatVan, maakApparaat, koppelBestelling, vergeet, losGeldig, inPakket, abonnementStand, rechtenVan, beoordeel, besteVersie, netEmail, telPoging, teVaak, NEUTRAAL, padTerug, heeftBetaald, vraagLink, maakLink, openLink, ruimOp };
+module.exports = { PROEF, DAG, GELDT, COOKIE, afdruk, apparaatVan, maakApparaat, koppelBestelling, vergeet, losGeldig, inPakket, abonnementStand, rechtenVan, beoordeel, bestandenVoor, besteVersie, netEmail, telPoging, teVaak, NEUTRAAL, padTerug, heeftBetaald, vraagLink, maakLink, openLink, ruimOp };

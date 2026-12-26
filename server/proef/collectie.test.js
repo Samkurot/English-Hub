@@ -47,18 +47,18 @@ test('K2. Twee keer inlezen geeft geen dubbele lessen, versies of bestanden', ()
   assert.equal(telling(), eerst);
   const b = hub.bezoeker();
   assert.ok(C.lessen().length === KEUZE.length && C.pakketten().length === 0);
-  return b.pagina('/losse-lessen').then(({ tekst }) => { assert.equal(new Set(kaarten(tekst)).size, KEUZE.length); assert.equal(kaarten(tekst).length, KEUZE.length, 'elke les staat er één keer'); });
+  return b.pagina('/lesmateriaal').then(({ tekst }) => { assert.equal(new Set(kaarten(tekst)).size, KEUZE.length); assert.equal(kaarten(tekst).length, KEUZE.length, 'elke les staat er één keer'); });
 });
 
 test('K3. Zoeken en filteren: grammaticanamen, Nederlands, niveau en soort. Een filter dat niet past, geeft nul en een tip', async () => {
-  const b = hub.bezoeker(), zoek = async (vraag) => kaarten((await b.pagina(`/losse-lessen?${new URLSearchParams(vraag)}`)).tekst);
+  const b = hub.bezoeker(), zoek = async (vraag) => kaarten((await b.pagina(`/lesmateriaal?${new URLSearchParams(vraag)}`)).tekst);
   const s = (sleutel) => slug(van(sleutel));
   assert.equal((await zoek({ zoek: 'state verbs' }))[0], s('grammar/a2/state-verbs'));
   assert.equal((await zoek({ zoek: 'lidwoorden' }))[0], s('grammar/a2/the-or-nothing'));
   assert.equal((await zoek({ zoek: 'formele brief B1' }))[0], s('writing/b1-formeel'));
   assert.deepEqual(await zoek({ vaardigheid: 'Reading' }), [s('reading/usa/halloween/a2')]);
   assert.deepEqual((await zoek({ vaardigheid: 'Writing', erk: 'B2' })).sort(), [s('writing/b2-formeel'), s('writing/b2-uitdaging')].sort());
-  const niets = await b.pagina('/losse-lessen?zoek=vliegende+pannenkoek'); assert.equal(niets.status, 200); assert.equal(kaarten(niets.tekst).length, 0); assert.match(niets.tekst, /Geen lesmateriaal/);
+  const niets = await b.pagina('/lesmateriaal?zoek=vliegende+pannenkoek'); assert.equal(niets.status, 200); assert.equal(kaarten(niets.tekst).length, 0); assert.match(niets.tekst, /Geen lesmateriaal/);
   assert.equal(kaarten((await b.pagina('/lespakketten')).tekst).length, 0, 'een losse les staat niet bij de pakketten');
 });
 
@@ -72,7 +72,7 @@ test('K4. Een oude link gaat naar de les in de bibliotheek. Een onbekende link g
 
 test('K5. Zonder aankoop komt er niets mee: geen bestand, geen vragen, geen antwoorden en geen adres', async () => {
   const b = hub.bezoeker(), id = van('grammar/a2/state-verbs'), v = versie(id), item = C.opId(id), les = await b.pagina(`/lesmateriaal/${slug(id)}`);
-  assert.equal(les.status, 200); assert.match(les.tekst, /Koop deze les voor €\u00a01,95/); assert.doesNotMatch(les.tekst, /\/download\/|\/oefening\//);
+  assert.equal(les.status, 200); assert.match(les.tekst, /Koop dit docentpakket voor €\u00a01,95/); assert.doesNotMatch(les.tekst, /\/download\/|\/oefening\//);
   const vraag = Bronnen.leesJson('lessen/a2/state-verbs.json').oefeningen[0].slides[0].vragen[0]; assert.ok(!les.tekst.includes(vraag.zin ?? vraag.antwoord), 'de vragen staan niet in de pagina');
   for (const pad of [zipVan(v), zipVan(v, 'leerling'), ...item.bestanden.map((x) => `/download/${v}/${x.id}`), `/oefening/${v}/lessen/a2/state-verbs.json`]) assert.ok([403, 404].includes((await b.pak(pad)).status), pad);
   assert.equal((await b.pagina(`/oefening/${v}/les.html?les=a2/state-verbs`)).naar, `/lesmateriaal/${slug(id)}`);
@@ -93,7 +93,7 @@ test('M2. Een pakket geeft ook de losse lessen die erin zitten, in precies die v
   const les = van('writing/b1-formeel'), oud = versie(les), pakket = await hub.maakConcept('Letter Week', { vaardigheden: ['Writing'] });
   const l = await ik.haal(`lespakketten/${pakket}`), gevonden = (await ik.haal('lespakketten-losse-lessen?zoek=formal+letters+b1')).rijen; assert.ok(gevonden.some((x) => x.id === oud));
   await ik.zet(`lespakketten/${pakket}`, { titel: l.titel, revisie: l.revisie, bestanden: l.bestanden.map((x) => x.id), pakket: { ...l.pakket, bevat: [oud] } }); await ik.handel('les-publiceren', { les: pakket });
-  const b = hub.bezoeker(), pagina = await b.pagina(`/lesmateriaal/${slug(pakket)}`); assert.match(pagina.tekst, /Koop dit pakket voor €\u00a03,95/); assert.match(pagina.tekst, /Formal Letters/);
+  const b = hub.bezoeker(), pagina = await b.pagina(`/lesmateriaal/${slug(pakket)}`); assert.match(pagina.tekst, /Koop dit lespakket voor €\u00a03,95/); assert.match(pagina.tekst, /Formal Letters/);
   assert.equal((await b.pak(zipVan(oud))).status, 403); await b.koop('los', slug(pakket), 'pakket@voorbeeld.nl');
   assert.deepEqual([(await b.pak(zipVan(versie(pakket)))).status, (await b.pak(zipVan(oud))).status], [200, 200]);
   assert.ok(inZip((await b.pak(zipVan(versie(pakket)))).inhoud).some((n) => /Losse lessen\/Formal Letters/.test(n)), 'de losse les zit in de zip');
@@ -162,8 +162,8 @@ test('L3. Na jouw controle online: zoeken op CPE geeft de drie C2-lessen, Writin
   for (const r of rijtjes()) { const l = await ik.haal(`lespakketten/${r.id}`), plaat = await hub.upload(`voorbeeld-${r.id}.png`, 'docent', png()); await ik.zet(`lespakketten/${r.id}`, { titel: l.titel, revisie: l.revisie, bestanden: l.bestanden.map((x) => x.id), pakket: { ...l.pakket, voorbeelden: [{ id: plaat.id, tekst: 'Bladzijde 1' }] } }); }
   await ik.handel('collectie-nakijken', { collectie: 'c1c2', door: 'Robin Proef', op: '2026-01-05', akkoord: true }); await ik.handel('collectie-publiceren', { collectie: 'c1c2' });
   const zoek = async (pad) => kaarten((await b.pagina(pad)).tekst).map((s) => C.opSlug(s).titel).sort();
-  assert.deepEqual(await zoek('/losse-lessen?zoek=CPE'), ['Can a city be too quiet?', 'The unsigned report', 'What the archive keeps']);
-  assert.deepEqual(await zoek('/losse-lessen?vaardigheid=Writing&erk=C1'), ['Who gets a say?']);
+  assert.deepEqual(await zoek('/lesmateriaal?zoek=CPE'), ['Can a city be too quiet?', 'The unsigned report', 'What the archive keeps']);
+  assert.deepEqual(await zoek('/lesmateriaal?vaardigheid=Writing&erk=C1'), ['Who gets a say?']);
   assert.equal((await zoek('/c1-c2')).length, 6); assert.equal((await zoek('/c1-c2/c1-advanced')).length, 3); assert.equal((await zoek('/c1-c2/c2-proficiency')).length, 3);
   for (const [id, l] of Object.entries(Startset.LESSEN)) {
     const s = slug(van(`c1c2/${id}`)), { tekst } = await b.pagina(`/lesmateriaal/${s}`); assert.match(tekst, new RegExp(`href="/grade-studio\\?les=${s}"`), id);
@@ -189,9 +189,9 @@ test('Drie prijzen: een losse les, een pakket en een maand veranderen los van el
   const b = hub.bezoeker(), les = `/lesmateriaal/${slug(van('grammar/a2/the-or-nothing'))}`, pakket = `/lesmateriaal/${slug(D.rij("SELECT id FROM bibliotheek WHERE titel = 'Letter Week'").id)}`, vandaag = new Date(Instel.tijd()).toISOString().slice(0, 10);
   assert.deepEqual([Instel.prijs('les'), Instel.prijs('los'), Instel.prijs('maand')], [195, 395, 995]);
   await ik.handel('winkel-prijs', { soort: 'les', bedrag: '2,25', vanaf: vandaag });
-  assert.match((await b.pagina(les)).tekst, /Koop deze les voor €\u00a02,25/); assert.match((await b.pagina(pakket)).tekst, /Koop dit pakket voor €\u00a03,95/);
-  await ik.handel('collectie-prijs', { collectie: 'grammar', prijs: '1,50' }); assert.match((await b.pagina(les)).tekst, /Koop deze les voor €\u00a01,50/);
-  const { historie } = await ik.haal('winkel/collectie'); await ik.handel('collectie-herstellen', { nr: historie.find((h) => h.terug).nr }); assert.match((await b.pagina(les)).tekst, /Koop deze les voor €\u00a02,25/);
+  assert.match((await b.pagina(les)).tekst, /Koop dit docentpakket voor €\u00a02,25/); assert.match((await b.pagina(pakket)).tekst, /Koop dit lespakket voor €\u00a03,95/);
+  await ik.handel('collectie-prijs', { collectie: 'grammar', prijs: '1,50' }); assert.match((await b.pagina(les)).tekst, /Koop dit docentpakket voor €\u00a01,50/);
+  const { historie } = await ik.haal('winkel/collectie'); await ik.handel('collectie-herstellen', { nr: historie.find((h) => h.terug).nr }); assert.match((await b.pagina(les)).tekst, /Koop dit docentpakket voor €\u00a02,25/);
   // Een nieuwe losse les en een nieuw pakket maak je allebei zelf
   const { id } = await ik.maak('lespakketten', { titel: 'Loose One', soort: 'les' }); assert.equal((await ik.haal(`lespakketten/${id}`)).pakket.soort, 'les');
   assert.equal((await ik.probeer.POST('lespakketten', { titel: 'Loose Two', soort: 'gek' })).status, 400);

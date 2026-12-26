@@ -3,7 +3,7 @@
 // Docentenbibliotheek: de downloads. Elke keer kijkt de server opnieuw of het mag.
 //
 // De bestanden staan naast de database, nooit in een map van de website. Een adres van een download is dus geen sleutel:
-// zonder gratis les, bevestigde koop of lopend abonnement komt er niets.
+// zonder gratis bestand, bevestigde koop of lopend abonnement komt er niets. Welk bestand mag, staat in toegang.js.
 
 const zlib = require('node:zlib');
 const { rij, rijen, doe } = require('../database');
@@ -45,34 +45,57 @@ const leesMij = (item, alleenLeerling, alleenDocent = false) => Buffer.from([
 
 const inhoudVan = (b) => { const r = Pakket.bestandRij(b.id), inhoud = r && Bestanden.lees(r.afdruk); if (!inhoud) throw weiger(410, 'weg', 'Dit bestand ontbreekt op de server. Neem contact met ons op, dan lossen we het op.'); return inhoud; };
 // "leerling" bevat alleen wat voor leerlingen is. Ook als iemand een bestand verkeerd heeft ingedeeld: antwoorden gaan nooit mee.
-const isVeilig = (b) => b.voor === 'leerling' && Pakket.ROLLEN[b.rol]?.[1] === 'leerling';
+const { isVeilig } = Pakket;
 //   soort   pakket (alles), leerling (alleen voor leerlingen) of docent (alleen de docentversie)
-function maakPakketzip(item, soort) {
-  const leerling = item.bestanden.filter(isVeilig), alleen = soort === 'leerling', docent = item.bestanden.filter((b) => !isVeilig(b));
+//   mag     welke bestanden erin mogen: (les, bestand) => true of false. In het beheer is dat alles behalve "intern".
+const NIET_INTERN = (_, b) => b.toegang !== 'intern';
+function maakPakketzip(item, soort, mag = NIET_INTERN) {
+  const hier = item.bestanden.filter((b) => mag(item, b)), leerling = hier.filter(isVeilig), alleen = soort === 'leerling', docent = hier.filter((b) => !isVeilig(b));
   if (soort === 'docent') return { naam: `${naamVan(item)}_docent_v${item.nummer}.zip`, soort: 'application/zip', inhoud: maakZip([{ naam: 'LEES-MIJ.txt', inhoud: leesMij(item, false, true) }, ...docent.map((b) => ({ naam: b.naam, inhoud: inhoudVan(b) }))], item.gewijzigd) };
   const delen = alleen ? leerling.map((b) => ({ naam: b.naam, inhoud: inhoudVan(b) })) : [...leerling.map((b) => ({ naam: `Voor leerlingen/${b.naam}`, inhoud: inhoudVan(b) })), ...docent.map((b) => ({ naam: `Voor de docent/${b.naam}`, inhoud: inhoudVan(b) }))];
   // Zitten er losse lessen in dit pakket? Dan komen die er helemaal bij, elk in een eigen map. Ook hier: geen antwoorden in de leerlingzip.
-  for (const les of C.bevat(item)) for (const b of les.bestanden) { const goed = isVeilig(b), basis = `Losse lessen/${les.naam.replace(/[\\/:*?"<>|]/g, '-')}`; if (goed || !alleen) delen.push({ naam: alleen ? `${basis}/${b.naam}` : `${basis}/${goed ? 'Voor leerlingen' : 'Voor de docent'}/${b.naam}`, inhoud: inhoudVan(b) }); }
+  for (const les of C.bevat(item)) for (const b of les.bestanden.filter((x) => mag(les, x))) { const goed = isVeilig(b), basis = `Losse lessen/${les.naam.replace(/[\\/:*?"<>|]/g, '-')}`; if (goed || !alleen) delen.push({ naam: alleen ? `${basis}/${b.naam}` : `${basis}/${goed ? 'Voor leerlingen' : 'Voor de docent'}/${b.naam}`, inhoud: inhoudVan(b) }); }
   return { naam: `${naamVan(item)}${alleen ? '_leerlingen' : ''}_v${item.nummer}.zip`, soort: 'application/zip', inhoud: maakZip([{ naam: 'LEES-MIJ.txt', inhoud: leesMij(item, alleen) }, ...delen], item.gewijzigd) };
 }
 const grootteVan = (bestanden) => bestanden.reduce((n, b) => n + b.grootte, 0);
-const alleBestanden = (item) => [...item.bestanden, ...C.bevat(item).flatMap((x) => x.bestanden)], heeftLeerling = (item) => alleBestanden(item).some(isVeilig), heeftDocent = (item) => heeftLeerling(item) && item.bestanden.some((b) => !isVeilig(b));
+// Wat krijgt deze bezoeker in de zip? Van dit materiaal, en van de losse lessen die in een pakket zitten.
+function voorBezoeker(rechten, item) {
+  const { mag, reden } = Toegang.beoordeel(rechten, item), leeg = new Set(), hier = mag ? Toegang.bestandenVoor(rechten, item) : leeg, delen = new Map(mag ? C.bevat(item).map((les) => [les.versie, Toegang.bestandenVoor(rechten, les, reden)]) : []);
+  const kan = (x, b) => (x.versie === item.versie ? hier : delen.get(x.versie) ?? leeg).has(b.id), bestanden = mag ? [...item.bestanden.filter((b) => kan(item, b)), ...C.bevat(item).flatMap((x) => x.bestanden.filter((b) => kan(x, b)))] : [];
+  return { mag, reden, kan, bestanden, leerling: bestanden.some(isVeilig), docent: bestanden.some(isVeilig) && item.bestanden.some((b) => kan(item, b) && !isVeilig(b)) };
+}
 
 
 // ==================== OPHALEN ====================
 
 // Adres: /download/<versie>/pakket.zip, leerling.zip of docent.zip, of /download/<versie>/<bestand>
 function haal(rechten, versieId, wat, tellen = true) {
-  const item = C.versie(versieId), uit = Toegang.beoordeel(rechten, item);
+  const item = C.versie(versieId), b = item?.bestanden.find((x) => x.id === wat);
+  // Een gratis werkblad mag iedereen openen. Verder komt er niets mee: geen antwoorden, geen Word en geen zip.
+  if (b && !item.ingetrokken && Toegang.bestandenVoor(rechten, item).get(b.id) === 'gratis') { const uit = { naam: b.naam, soort: Bestanden.SOORTEN[b.soort], inhoud: inhoudVan(b) }; if (tellen) tel(item.gratis ? 'download-gratis' : 'download-werkblad', item.id); return uit; }
+  const uit = Toegang.beoordeel(rechten, item);
   if (uit.reden === 'onbekend') throw nietGevonden();
   if (uit.reden === 'ingetrokken') throw weiger(410, 'ingetrokken', `Deze les is teruggehaald. ${item.intrekreden} Heb je hem gekocht? Neem dan contact met ons op.`, { slug: item.slug });
   if (!uit.mag) throw weiger(403, 'betaald', item.pakket ? 'Dit lespakket is betaald. Koop het pakket, of neem het maandabonnement.' : 'Deze les is betaald. Koop de les, of neem het maandabonnement.', { slug: item.slug });
-  const b = item.bestanden.find((x) => x.id === wat);
-  const bestand = ['pakket.zip', 'leerling.zip', 'docent.zip'].includes(wat) ? maakPakketzip(item, wat.slice(0, -4)) : b ? { naam: b.naam, soort: Bestanden.SOORTEN[b.soort], inhoud: inhoudVan(b) } : null;
-  if (!bestand || (wat === 'leerling.zip' && !heeftLeerling(item)) || (wat === 'docent.zip' && !heeftDocent(item))) throw nietGevonden();
+  // De les mag, maar dit ene bestand misschien niet
+  if (b?.toegang === 'intern' && !Toegang.bestandenVoor(rechten, item).has(b.id)) throw nietGevonden();
+  const v = voorBezoeker(rechten, item);
+  if (b && !v.kan(item, b)) throw weiger(403, 'betaald', b.toegang === 'abonnement' ? 'Dit bestand hoort bij het maandabonnement. Het zit niet in je losse aankoop.' : 'Dit bestand zit niet in je aankoop.', { slug: item.slug });
+  const bestand = ['pakket.zip', 'leerling.zip', 'docent.zip'].includes(wat) ? maakPakketzip(item, wat.slice(0, -4), v.kan) : b ? { naam: b.naam, soort: Bestanden.SOORTEN[b.soort], inhoud: inhoudVan(b) } : null;
+  if (!bestand || !v.bestanden.length || (wat === 'leerling.zip' && !v.leerling) || (wat === 'docent.zip' && !v.docent)) throw nietGevonden();
   if (tellen) tel(`download-${uit.reden}`, item.id);
   return bestand;
 }
+// Het gratis werkblad, op een adres dat je mag delen: /werkblad/<les>.pdf. Zijn er meer gratis pdf's bij, dan hebben die een eigen adres.
+// Hier kijken we niet naar rechten. Alleen wat voor iedereen open is, heeft hier een adres. Al het andere bestaat hier niet.
+function werkblad(slug, bestandId = null, tellen = true) {
+  const item = C.opSlug(slug), b = bestandId ? item?.open.find((x) => x.id === bestandId) : item?.werkblad;
+  if (!b) return null;
+  const inhoud = inhoudVan(b);
+  if (tellen) tel('download-werkblad', item.id);
+  return { naam: b.naam, soort: Bestanden.SOORTEN.pdf, inhoud, merk: `"${b.afdruk.slice(0, 24)}"` };
+}
+const werkbladAdres = (item, b = item.werkblad) => (b.id === item.werkblad?.id ? `/werkblad/${item.slug}.pdf` : `/werkblad/${item.slug}/${b.id}.pdf`);
 // Alleen aantallen per dag. We bewaren niet wie iets heeft gedownload.
 const tel = (soort, sleutel) => doe('INSERT INTO winkel_tellingen (dag, soort, sleutel, aantal) VALUES (?, ?, ?, 1) ON CONFLICT (dag, soort, sleutel) DO UPDATE SET aantal = aantal + 1', vandaag(), soort, sleutel);
 const tellingen = (van, tot) => rijen('SELECT soort, sleutel, SUM(aantal) AS aantal FROM winkel_tellingen WHERE dag BETWEEN ? AND ? GROUP BY soort, sleutel', van, tot);
@@ -84,4 +107,4 @@ function plaat(id) {
 }
 const voorbeeld = (id) => (C.isVoorbeeld(id) ? plaat(id) : null);
 
-module.exports = { maakZip, maakPakketzip, naamVan, isVeilig, grootteVan, alleBestanden, heeftLeerling, heeftDocent, haal, tel, tellingen, voorbeeld, plaat };
+module.exports = { maakZip, maakPakketzip, naamVan, isVeilig, grootteVan, voorBezoeker, werkblad, werkbladAdres, haal, tel, tellingen, voorbeeld, plaat };

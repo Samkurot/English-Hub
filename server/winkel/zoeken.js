@@ -72,12 +72,15 @@ function ontleed(vraag) {
 
 const THEMA = { burgerschap: 'citizenship', brits: 'british culture', amerikaans: 'american culture', feestdagen: 'holidays', actualiteit: 'news', school: 'school', werk: 'work' };
 const index = new Map();   // per versie één keer uitrekenen
+// Een intern bestand is voor niemand op de website. Dus ook de naam ervan telt niet mee.
+const zichtbaar = (item) => item.bestanden.filter((b) => b.toegang !== 'intern');
 function indexVan(item) {
-  if (index.has(item.versie)) return index.get(item.versie);
-  const { p } = item, velden = [[12, item.titel], [9, p.onderwerpen.join(' | ')], [9, p.taalonderdeel], [6, p.vaardigheden.join(' | ')], [6, p.themas.map((t) => `${THEMA[t]} | ${Pakket.THEMAS[t]}`).join(' | ')], [4, p.doelen.join(' | ')], [4, p.samenvatting], [7, p.zoekwoorden.join(' | ')], [6, [p.genre, p.register, p.examen, p.onderdeel, ...p.tekstsoorten].filter(Boolean).join(' | ')], [4, [...p.strategieen, p.publiek, p.taak].filter(Boolean).join(' | ')], [3, p.werkvormen.join(' | ')], [2, p.fasen.map((f) => `${f.naam} ${f.wat}`).join(' | ')], [2, `${p.steun} ${p.uitdaging}`], [2, item.bestanden.map((b) => `${b.wat} ${b.naam}`).join(' | ')]];
+  const sleutel = `${item.versie}:${zichtbaar(item).length}`;
+  if (index.has(sleutel)) return index.get(sleutel);
+  const { p } = item, velden = [[12, item.titel], [9, p.onderwerpen.join(' | ')], [9, p.taalonderdeel], [6, p.vaardigheden.join(' | ')], [6, p.themas.map((t) => `${THEMA[t]} | ${Pakket.THEMAS[t]}`).join(' | ')], [4, p.doelen.join(' | ')], [4, p.samenvatting], [7, p.zoekwoorden.join(' | ')], [6, [p.genre, p.register, p.examen, p.onderdeel, ...p.tekstsoorten].filter(Boolean).join(' | ')], [4, [...p.strategieen, p.publiek, p.taak].filter(Boolean).join(' | ')], [3, p.werkvormen.join(' | ')], [2, p.fasen.map((f) => `${f.naam} ${f.wat}`).join(' | ')], [2, `${p.steun} ${p.uitdaging}`], [2, zichtbaar(item).map((b) => `${b.wat} ${b.naam}`).join(' | ')]];
   const uit = velden.filter(([, t]) => t).map(([weeg, t]) => { const tekst = ` ${kaal(t)} `, groepen = new Set(); for (const [woord, groep] of TAAL) if (tekst.includes(` ${woord} `)) groepen.add(groep); return { weeg, tekst, woorden: tekst.trim().split(' '), groepen }; });
   if (index.size > 5000) index.clear();
-  index.set(item.versie, uit);
+  index.set(sleutel, uit);
   return uit;
 }
 // Eén typefout mag, in woorden van vijf letters of meer
@@ -108,41 +111,44 @@ const VORM = { pdf: 'Pdf', docx: 'Word (bewerkbaar)', pptx: 'PowerPoint (bewerkb
 const eigen = (lijst) => Object.fromEntries(lijst.map((x) => [x, x]));
 const uitAanbod = (veld) => (alle) => eigen([...new Set(alle.flatMap((i) => i.p[veld]))].filter(Boolean).sort((a, b) => a.localeCompare(b)));
 // Per filter: de naam, de keuzes, en welke waarden een les heeft. Weten we iets niet van een les, dan heeft hij daar geen waarde.
-// Sommige filters horen "bij" een vaardigheid. Die staan er pas als je die vaardigheid kiest. Zo blijft de lijst kort.
+// Op de pagina staan alleen het ERK-niveau en "Meer filters". De andere filters werken nog in oude links. Ze staan dan als gekozen filter
+// boven de lijst, en je kunt ze daar weghalen.
 const FILTERS = {
   vaardigheid: { naam: 'Vaardigheid', keuzes: () => eigen(Pakket.VAARDIGHEDEN), van: (i) => i.p.vaardigheden },
   erk: { naam: 'ERK-niveau', keuzes: () => eigen(Pakket.ERK), van: (i) => i.p.erk },
   examen: { naam: 'Examen', keuzes: uitAanbod('examen'), van: (i) => [i.p.examen] },
-  taalonderdeel: { naam: 'Taalonderdeel', bij: ['Grammar', 'Use of English'], keuzes: uitAanbod('taalonderdeel'), van: (i) => [i.p.taalonderdeel] },
+  taalonderdeel: { naam: 'Taalonderdeel', keuzes: uitAanbod('taalonderdeel'), van: (i) => [i.p.taalonderdeel] },
   schoolsoort: { naam: 'Schoolsoort en leerweg', keuzes: () => Pakket.SCHOOLSOORTEN, van: (i) => i.p.schoolsoorten },
   leerjaar: { naam: 'Leerjaar', keuzes: () => Object.fromEntries([1, 2, 3, 4, 5, 6].map((n) => [n, `Klas ${n}`])), van: (i) => i.p.leerjaren },
   duur: { naam: 'Beschikbare lestijd', een: true, keuzes: () => DUUR, van: (i) => [...(i.duur === null ? [] : Object.keys(DUUR).filter((n) => i.duur <= Number(n))), ...(i.p.lessen > 1 ? ['meer'] : [])] },
   onderwerp: { naam: 'Onderwerp', keuzes: uitAanbod('onderwerpen'), van: (i) => i.p.onderwerpen },
   thema: { naam: 'Thema', keuzes: () => Pakket.THEMAS, van: (i) => i.p.themas },
-  tekstsoort: { naam: 'Tekstsoort', bij: ['Reading'], keuzes: uitAanbod('tekstsoorten'), van: (i) => i.p.tekstsoorten },
-  strategie: { naam: 'Leesstrategie', bij: ['Reading'], keuzes: uitAanbod('strategieen'), van: (i) => i.p.strategieen },
-  genre: { naam: 'Soort tekst om te schrijven', bij: ['Writing'], keuzes: uitAanbod('genre'), van: (i) => [i.p.genre] },
-  register: { naam: 'Formeel of informeel', bij: ['Writing'], keuzes: () => eigen(Pakket.REGISTERS), van: (i) => [i.p.register] },
+  tekstsoort: { naam: 'Tekstsoort', keuzes: uitAanbod('tekstsoorten'), van: (i) => i.p.tekstsoorten },
+  strategie: { naam: 'Leesstrategie', keuzes: uitAanbod('strategieen'), van: (i) => i.p.strategieen },
+  genre: { naam: 'Soort tekst om te schrijven', keuzes: uitAanbod('genre'), van: (i) => [i.p.genre] },
+  register: { naam: 'Formeel of informeel', keuzes: () => eigen(Pakket.REGISTERS), van: (i) => [i.p.register] },
   werkvorm: { naam: 'Werkvorm', keuzes: () => eigen(Pakket.WERKVORMEN), van: (i) => i.p.werkvormen },
   soort: { naam: 'Soort materiaal', keuzes: () => Pakket.SOORTEN, van: (i) => [i.p.soort] },
-  type: { naam: 'Bestandstype', keuzes: () => VORM, van: (i) => i.bestanden.map((b) => b.soort) },
-  toegang: { naam: 'Gratis of betaald', keuzes: () => TOEGANG, van: (i, mag) => [...(i.gratis ? ['gratis'] : ['los', 'abonnement']), ...(mag(i) ? ['mijn'] : [])] },
+  type: { naam: 'Bestandstype', keuzes: () => VORM, van: (i) => zichtbaar(i).map((b) => b.soort) },
+  werkblad: { naam: 'Gratis werkblad', keuzes: () => ({ gratis: 'Alleen met een gratis werkblad' }), van: (i) => (i.werkblad ? ['gratis'] : []) },
+  toegang: { naam: 'Gratis of betaald', keuzes: () => TOEGANG, van: (i, mag) => [...(i.gratis || i.werkblad ? ['gratis'] : []), ...(i.teKoop ? ['los'] : []), ...(i.gratis ? [] : ['abonnement']), ...(mag(i) ? ['mijn'] : [])] },
 };
 const SORTEER = { beste: 'Beste overeenkomst', nieuw: 'Nieuwste eerst', titel: 'Titel A–Z', kort: 'Kortste les eerst' };
 const dagNr = (i) => Math.floor(i.sinds / 86400000), opTitel = (a, b) => a.item.titel.localeCompare(b.item.titel) || (a.item.p.erk[0] ?? '').localeCompare(b.item.p.erk[0] ?? '');
 const VOLGORDE = { nieuw: (a, b) => dagNr(b.item) - dagNr(a.item) || opTitel(a, b), titel: opTitel, kort: (a, b) => (a.item.duur ?? 9999) - (b.item.duur ?? 9999) || opTitel(a, b) };
 
 // ==================== DE PLEKKEN ====================
-// Losse lessen, lespakketten en C1 & C2 zijn geen aparte databases. Het zijn drie manieren om naar dezelfde bibliotheek te kijken.
+// Lesmateriaal, lespakketten, de gratis selectie en C1 & C2 zijn geen aparte databases. Het zijn manieren om naar dezelfde bibliotheek te kijken.
 const hoog = (i) => i.p.erk.some((n) => n === 'C1' || n === 'C2');
 const PLEKKEN = {
-  '/lesmateriaal': { naam: 'Lesmateriaal', past: () => true },
-  '/losse-lessen': { naam: 'Losse lessen', uitleg: 'Zoek één uitleg, oefening, leestekst of schrijfopdracht voor je klas.', past: (i) => !i.pakket },
+  '/lesmateriaal': { naam: 'Lesmateriaal', uitleg: 'Zoek één uitleg, oefening, leestekst of schrijfopdracht voor je klas.', past: (i) => !i.pakket },
   '/lespakketten': { naam: 'Lespakketten', uitleg: 'Download een complete les of lessenreeks met alles wat erbij hoort.', past: (i) => i.pakket },
+  '/gratis': { naam: 'Gratis lesmateriaal', uitleg: 'Alles waar een gratis werkblad of een gratis pakket bij zit.', past: (i) => i.gratis || Boolean(i.werkblad) },
   '/c1-c2': { naam: 'C1 & C2', uitleg: 'Oefenmateriaal voor de hoogste niveaus: Use of English, Reading en Writing.', past: hoog },
   '/c1-c2/c1-advanced': { naam: 'C1 Advanced', past: (i) => i.p.erk.includes('C1') },
   '/c1-c2/c2-proficiency': { naam: 'C2 Proficiency', past: (i) => i.p.erk.includes('C2') },
 };
+const TABS = ['Grammar', 'Reading', 'Writing', 'Use of English'];
 const opPlek = (plek) => C.online().filter(PLEKKEN[plek]?.past ?? (() => true));
 
 // Leest het adres van de pagina. Wat we niet kennen, slaan we over.
@@ -170,8 +176,8 @@ function verschil(item, o) {
   if (!p.schoolsoorten.includes('isk') || p.leerjaren.length) kijk(o.leerjaar.length, p.leerjaren, () => o.leerjaar.some((l) => p.leerjaren.includes(l)), () => `voor klas ${C.lijstje(p.leerjaren.map(String))}`, 'leerjaar');
   if (o.erk.length && !o.erk.some((n) => p.erk.includes(n))) uit.push(`niveau ${C.niveauVan(p)}`);
   if (o.duur) { if (item.duur === null) leeg.push('lestijd'); else if (item.duur > o.duur) uit.push(`duurt ${C.hoeLang(p)}`); }
-  if (o.type.length && !o.type.every((t) => item.bestanden.some((b) => b.soort === t))) uit.push(`bevat ${C.lijstje(C.types(item.bestanden))}`);
-  if (o.gratis && !item.gratis) uit.push('niet gratis');
+  if (o.type.length && !o.type.every((t) => zichtbaar(item).some((b) => b.soort === t))) uit.push(`bevat ${C.lijstje(C.types(zichtbaar(item)))}`);
+  if (o.gratis && !item.gratis && !item.werkblad) uit.push('niet gratis');
   return { uit, leeg };
 }
 function zoekIn(items, tekst) {
@@ -202,17 +208,18 @@ function zoek(vraag, mag = () => false) {
   const facetten = Object.entries(FILTERS).map(([sleutel, f]) => {
     const er = tel(alle, f), nu = tel(gevonden.filter(({ item }) => past(item, vraag.filters, mag, sleutel)).map((x) => x.item), f);
     const keuzes = Object.entries(f.keuzes(alle)).map(([w, naam]) => ({ w: String(w), naam, aantal: nu.get(String(w)) ?? 0, aan: vraag.filters[sleutel]?.includes(String(w)) ?? false })).filter((x) => er.has(x.w) || x.aan);
-    return { sleutel, bij: f.bij, naam: f.naam, een: Boolean(f.een), keuzes: sleutel === 'leerjaar' ? keuzes.sort((a, b) => a.w - b.w) : keuzes };
-  }).filter((f) => f.keuzes.length > 1 || vraag.filters[f.sleutel]);
-  const vaardig = vraag.filters.vaardigheid ?? [...new Set(alle.map((x) => x.p.vaardigheden[0]))], zie = (f) => !f.bij || Boolean(vraag.filters[f.sleutel]) || (vaardig.length <= 2 && f.bij.some((v) => vaardig.includes(v)));
-  const zichtbaar = facetten.filter(zie), meerFilters = [...new Set(facetten.filter((f) => !zie(f)).map((f) => f.bij[0]))].filter((v) => !vaardig.includes(v) || vaardig.length > 2);
+    return { sleutel, naam: f.naam, een: Boolean(f.een), keuzes: sleutel === 'leerjaar' ? keuzes.sort((a, b) => a.w - b.w) : keuzes };
+  }).filter((f) => f.keuzes.length || vraag.filters[f.sleutel]);
+  // De tabs: hoeveel past er bij je andere keuzes, per vaardigheid? Dit zijn de enige aantallen op de pagina.
+  const zonder = gevonden.filter(({ item }) => past(item, vraag.filters, mag, 'vaardigheid')), telVan = (rij, v) => rij.filter((x) => x.p.vaardigheden.includes(v)).length;
+  const tabs = [{ naam: 'Alles', w: null, aantal: zonder.length }, ...TABS.filter((v) => telVan(alle, v)).map((v) => ({ naam: v, w: v, aantal: telVan(zonder.map((x) => x.item), v) }))];
   // Niets gevonden? Dan zeggen we welk filter je kunt weghalen, en hoeveel dat oplevert.
   const ruimer = goed.length ? [] : [
     ...Object.keys(vraag.filters).map((k) => ({ wat: `${FILTERS[k].naam}: ${vraag.filters[k].map((w) => FILTERS[k].keuzes(alle)[w]).join(', ')}`, aantal: gevonden.filter(({ item }) => past(item, vraag.filters, mag, k)).length, adres: alsAdres(vraag, { filters: { [k]: [] } }) })),
     ...(vraag.tekst && Object.keys(vraag.filters).length ? [{ wat: `Zoekwoorden: ${vraag.tekst}`, aantal: alle.filter((i) => past(i, vraag.filters, mag)).length, adres: alsAdres(vraag, { tekst: '' }) }] : []),
-    ...(vraag.plek !== '/lesmateriaal' && vraag.tekst ? [{ wat: `Alleen in ${PLEKKEN[vraag.plek].naam}`, aantal: zoekIn(C.online(), vraag.tekst).length, adres: alsAdres({ ...vraag, filters: {} }, { plek: '/lesmateriaal' }) }] : []),
+    ...(vraag.plek !== '/lesmateriaal' && vraag.tekst ? [{ wat: `Alleen in ${PLEKKEN[vraag.plek].naam}`, aantal: zoekIn(opPlek('/lesmateriaal'), vraag.tekst).length, adres: alsAdres({ ...vraag, filters: {} }, { plek: '/lesmateriaal' }) }] : []),
   ].filter((x) => x.aantal).sort((a, b) => b.aantal - a.aantal);
-  return { rijen: goed, totaal: goed.length, precies: goed.filter((x) => !x.anders.length && !x.leeg.length).length, gevonden: gevonden.length, facetten: zichtbaar, meerFilters, ruimer, alles: alle.length };
+  return { rijen: goed, totaal: goed.length, precies: goed.filter((x) => !x.anders.length && !x.leeg.length).length, gevonden: gevonden.length, facetten, tabs, ruimer, alles: alle.length };
 }
 
 // ---------- Waar zoeken docenten naar, zonder dat wij iets hebben? ----------
@@ -228,7 +235,7 @@ const missers = () => rijen('SELECT * FROM winkel_zoekmissers ORDER BY aantal DE
 // Voorbeelden onder het zoekveld. We tonen alleen wat echt iets oplevert. We rekenen dit pas opnieuw uit als het aanbod verandert.
 let laatste = { merk: null, uit: [] };
 function voorbeelden() {
-  const alle = C.online(), merk = alle.map((x) => x.versie).join();
+  const alle = C.lessen().length ? C.lessen() : C.online(), merk = alle.map((x) => x.versie).join();
   if (laatste.merk === merk) return laatste.uit;
   const kandidaten = ['klas 3 kader past simple', 'lijdende vorm', 'Halloween A2', 'formele brief B1', 'burgerschap B1', 'informele uitnodiging ISK', 'sollicitatiegesprek', 'klachtenmail havo', ...alle.slice(0, 6).map((i) => `${i.p.taalonderdeel || i.p.onderwerpen[0] || i.p.vaardigheden[0]} ${i.p.erk[0]}`)], uit = [];
   for (const t of new Set(kandidaten)) { if (uit.length === 4) break; if (zoekIn(alle, t).some((x) => !x.anders.length && !x.leeg.length)) uit.push(t); }

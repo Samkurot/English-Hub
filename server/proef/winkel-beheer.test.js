@@ -95,9 +95,9 @@ test('Inplannen, filteren en het webadres', async () => {
 
 test('H. Gratis en betaald wisselen: kaart, filter, zip en betaalpagina veranderen samen, en een koper houdt zijn les', async () => {
   const koper = hub.bezoeker(), b = hub.bezoeker(); await koper.koop('los', slug(ids.vijf), 'wissel@voorbeeld.nl');
-  const kijk = async () => ({ zip: await status(b, zipVan(ids.vijf)), koper: await status(koper, zipVan(ids.vijf)), gratisfilter: (await b.pagina('/lesmateriaal?toegang=gratis')).tekst.includes('Lesson Five'), home: (await b.pagina('/gratis')).tekst.includes('Lesson Five'), kopen: (await b.pagina(`/lesmateriaal/${slug(ids.vijf)}`)).tekst.includes('Koop dit pakket'), bestel: (await b.bestel('los', slug(ids.vijf), 'nieuw@voorbeeld.nl')).uit.code ?? 'kan' });
+  const kijk = async () => ({ zip: await status(b, zipVan(ids.vijf)), koper: await status(koper, zipVan(ids.vijf)), gratisfilter: (await b.pagina('/lesmateriaal?toegang=gratis')).tekst.includes('Lesson Five'), home: (await b.pagina('/gratis')).tekst.includes('Lesson Five'), kopen: (await b.pagina(`/lesmateriaal/${slug(ids.vijf)}`)).tekst.includes('Koop dit lespakket'), bestel: (await b.bestel('los', slug(ids.vijf), 'nieuw@voorbeeld.nl')).uit.code ?? 'kan' });
   assert.deepEqual(await kijk(), { zip: 403, koper: 200, gratisfilter: false, home: false, kopen: true, bestel: 'kan' });
-  const v = await ik.kijk('winkel-toegang', { les: ids.vijf, gratis: true }); assert.match(v.gevolgen.join(' '), /Homepage.*Leskaart.*Lespagina.*Zip.*Betaalpagina.*1 koper houdt.*Er zijn dan 4 gratis lessen\. Je wilde er 3/);
+  const v = await ik.kijk('winkel-toegang', { les: ids.vijf, gratis: true }); assert.match(v.gevolgen.join(' '), /Homepage.*In de lijst en op de lespagina.*Zip.*Betaalpagina.*1 koper houdt.*Er zijn dan 4 gratis lessen\. Je wilde er 3/);
   await ik.handel('winkel-toegang', { les: ids.vijf, gratis: true });
   assert.deepEqual(await kijk(), { zip: 200, koper: 200, gratisfilter: true, home: true, kopen: false, bestel: 'gratis' });
   await ik.handel('winkel-toegang', { les: ids.vijf, gratis: false });
@@ -118,7 +118,7 @@ test('Een nieuwe prijs geldt alleen voor nieuwe bestellingen, vanaf de dag die j
   await ik.handel('winkel-toegang', { les: ids.vijf, gratis: false, prijs: '6,25' });
   assert.deepEqual(bedragen(), voor);
   const p = await hub.bezoeker().pagina(`/lesmateriaal/${slug(ids.vier)}`), q = await hub.bezoeker().pagina(`/lesmateriaal/${slug(ids.vijf)}`);
-  assert.match(p.tekst, /Koop dit pakket voor €\u00a04,50/); assert.match(q.tekst, /Koop dit pakket voor €\u00a06,25/); assert.match(p.tekst, /€\u00a09,95 per maand/);
+  assert.match(p.tekst, /Koop dit lespakket voor €\u00a04,50/); assert.match(q.tekst, /Koop dit lespakket voor €\u00a06,25/); assert.match(p.tekst, /€\u00a09,95 per maand/);
   await ik.maak('winkel/test/klok', { dagen: 32 });
   assert.match((await hub.bezoeker().pagina('/prijzen')).tekst, /€\u00a012,95/);
   const [laatste] = D.rijen('SELECT * FROM winkel_betalingen WHERE abonnement_id = ? ORDER BY van DESC', a.id); assert.equal(laatste.bedrag, 995, 'een lopend abonnement houdt zijn prijs');

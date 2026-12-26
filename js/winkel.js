@@ -27,23 +27,38 @@
   async function metKnop(knop, bezig, werk) { const oud = knop.innerHTML; knop.disabled = true; knop.textContent = bezig; try { return await werk(); } finally { knop.disabled = false; knop.innerHTML = oud; } }
 
 
+  // ==================== HET MENU OP EEN TELEFOON ====================
+
+  const menuknop = $('.menuknop'), menu = $('#hoofdmenu');
+  if (menuknop) {
+    const zetMenu = (open) => { menu.classList.toggle('open', open); menuknop.setAttribute('aria-expanded', String(open)); };
+    menuknop.addEventListener('click', () => zetMenu(menuknop.getAttribute('aria-expanded') !== 'true'));
+    $('.wtop').addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('open')) { zetMenu(false); menuknop.focus(); } });
+  }
+
+
   // ==================== FILTEREN ====================
 
+  // Breed scherm: ERK-niveau en Meer filters klappen open onder hun knop, en er staat er hooguit één open.
+  // Smal scherm: één knop "Filters" opent alles samen in één scherm.
+  const smal = matchMedia('(max-width: 59.99rem)');
   const pasOp = () => {
-    const paneel = $('#filters'), knop = $('.openfilters'), sluitknop = $('.sluitfilters');
+    const paneel = $('#filters'), knop = $('.openfilters'), sluitknop = $('.sluitfilters'), panelen = $$('details', paneel);
     if (!paneel) return;
-    knop.hidden = false; sluitknop.hidden = false;
-    const rest = () => [$('.wtop'), $('.wvoet'), $('.proefstrook'), $('#zoekform'), $('main h1'), $('.wuitslag')].filter(Boolean);
-    const zetOpen = (open) => { paneel.classList.toggle('open', open); knop.setAttribute('aria-expanded', String(open)); document.body.style.overflow = open ? 'hidden' : ''; for (const x of rest()) x.inert = open; if (open) { paneel.setAttribute('role', 'dialog'); paneel.setAttribute('aria-modal', 'true'); sluitknop.focus(); } else { paneel.removeAttribute('role'); paneel.removeAttribute('aria-modal'); } };
+    const rest = () => [$('.wtop'), $('.wvoet'), $('.proefstrook'), $('#zoekform'), $('.wlijstkop'), $('.wtabs'), $('.wuitslag'), $('.wexamen'), knop].filter(Boolean);
+    const zetOpen = (open) => { paneel.classList.toggle('open', open); knop.setAttribute('aria-expanded', String(open)); document.body.style.overflow = open ? 'hidden' : ''; for (const x of rest()) x.inert = open; if (open) { for (const d of panelen) d.open = true; paneel.setAttribute('role', 'dialog'); paneel.setAttribute('aria-modal', 'true'); paneel.setAttribute('aria-label', 'Filters'); sluitknop.focus(); } else for (const x of ['role', 'aria-modal', 'aria-label']) paneel.removeAttribute(x); };
     knop.addEventListener('click', () => zetOpen(true));
-    const dicht = () => { if (!paneel.classList.contains('open')) return; zetOpen(false); $('.openfilters').focus(); };
+    const dicht = () => { if (!paneel.classList.contains('open')) return; zetOpen(false); for (const d of panelen) d.open = false; $('.openfilters').focus(); };
     sluitknop.addEventListener('click', dicht);
-    paneel.addEventListener('keydown', (e) => { if (e.key === 'Escape') dicht(); });
+    paneel.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; if (paneel.classList.contains('open')) return dicht(); const d = panelen.find((x) => x.open); if (d) { d.open = false; $('summary', d).focus(); } });
+    for (const d of panelen) d.addEventListener('toggle', () => { if (d.open && !smal.matches) for (const ander of panelen) if (ander !== d) ander.open = false; });
     $('.wfiltervoet .knop').addEventListener('click', (e) => { if (paneel.classList.contains('open')) { e.preventDefault(); dicht(); } });
-    matchMedia('(min-width: 60rem)').addEventListener('change', (e) => { if (e.matches && paneel.classList.contains('open')) zetOpen(false); });
   };
+  // Klik je ergens anders? Dan klapt het paneel weer dicht.
+  document.addEventListener('click', (e) => { if (!smal.matches) for (const d of $$('#filters details[open]')) if (!d.contains(e.target)) d.open = false; });
+  smal.addEventListener('change', () => { const p = $('#filters'); if (!p) return; if (p.classList.contains('open')) $('.sluitfilters').click(); for (const d of $$('details', p)) d.open = false; });
   const formulier = $('#zoekform');
-  let laatste = 0;
+  let laatste = 0, vorigeTekst = $('#zoek')?.value.trim() ?? '';
   // Haalt de nieuwe lijst op en zet alleen dat stuk opnieuw neer. Duurt het lang of lukt het niet? Dan gaat de browser er gewoon heen.
   async function ververs(adres, { terug = false, focus = null } = {}) {
     const beurt = ++laatste, uitslag = $('.wuitslag'), status = $('.wgevonden'), wasOpen = $('#filters').classList.contains('open'), schuif = $('.wfilterlijst').scrollTop, open = $$('#filters details').filter((d) => d.open).map((d) => d.dataset.facet);
@@ -58,28 +73,28 @@
       $('#resultaat').replaceWith(document.adoptNode($('#resultaat', nieuw)));
       document.title = nieuw.title;
       if (terug) $('#zoek').value = $('#zoek', nieuw).value;
-      for (const d of $$('#filters details')) d.open = open.includes(d.dataset.facet) || d.open;
-      const paneel = $('#filters');
+      vorigeTekst = $('#zoek').value.trim();
+      for (const d of $$('#filters details')) d.open = open.includes(d.dataset.facet);
       klaarzetten();
       if (wasOpen) { $('.openfilters').click(); $('.wfilterlijst').scrollTop = schuif; }
       if (focus) document.getElementById(focus)?.focus({ preventScroll: true });
-      paneel.dataset.klaar = '1';
     } catch { if (beurt === laatste) location.assign(adres); } finally { clearTimeout(traag); }
   }
-  const alsAdres = () => { const q = new URLSearchParams(); for (const [k, w] of new FormData(formulier)) if (String(w).trim()) q.append(k, String(w).trim()); const s = $('#sorteer'); if (s && s.value === (q.get('zoek') ? 'beste' : 'nieuw')) q.delete('sorteer'); return `${new URL(formulier.action).pathname}${q.size ? `?${q}` : ''}`; };
+  // Het adres bij wat er nu is ingevuld. De gewone volgorde laten we weg: met een zoekwoord is dat "beste", zonder zoekwoord "nieuw".
+  const alsAdres = () => { const q = new URLSearchParams(); for (const [k, w] of new FormData(formulier)) if (String(w).trim()) q.append(k, String(w).trim()); const tekst = q.get('zoek') ?? '', gewoon = tekst ? 'beste' : 'nieuw'; if (q.get('sorteer') === gewoon || (tekst !== vorigeTekst && (!tekst || !vorigeTekst))) q.delete('sorteer'); return `${new URL(formulier.action).pathname}${q.size ? `?${q}` : ''}`; };
   function klaarzetten() {
     pasOp(); bewaarknoppen(document); onthoudPlek();
-    for (const x of $$('#filters input, #sorteer')) x.addEventListener('change', () => ververs(alsAdres(), { focus: x.id }));
+    for (const x of $$('#filters input')) x.addEventListener('change', () => ververs(alsAdres(), { focus: x.id }));
   }
   if (formulier) {
-    formulier.addEventListener('submit', (e) => { e.preventDefault(); const s = $('#sorteer'); if (s && $('#zoek').value.trim()) { if (![...s.options].some((o) => o.value === 'beste')) s.add(new Option('Beste overeenkomst', 'beste')); s.value = 'beste'; } ververs(alsAdres(), { focus: 'zoek' }); });
+    formulier.addEventListener('submit', (e) => { e.preventDefault(); ververs(alsAdres(), { focus: 'zoek' }); });
     addEventListener('popstate', () => ververs(location.pathname + location.search, { terug: true }));
   }
 
   // ---------- Terug naar dezelfde plek in de lijst ----------
   // Alleen in dit tabblad: het adres van de lijst en hoe ver je naar beneden was. Verder niets.
-  const LIJST = /^\/(lesmateriaal|losse-lessen|lespakketten|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
-  function onthoudPlek() { for (const a of $$('.wuitslag .wkaart a[href^="/lesmateriaal/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
+  const LIJST = /^\/(lesmateriaal|lespakketten|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
+  function onthoudPlek() { for (const a of $$('.wuitslag a[href^="/lesmateriaal/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
   const terug = $('a[data-terug]');
   if (terug) { const l = lees(sessionStorage, 'eh-lijst'); if (l && LIJST.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet(sessionStorage, 'eh-terug', l)); } }
   if ($('.wlijst') || document.body.classList.contains('wlijst')) { const l = lees(sessionStorage, 'eh-terug'); if (l && l.adres === location.pathname + location.search) requestAnimationFrame(() => scrollTo(0, l.plek)); try { sessionStorage.removeItem('eh-terug'); } catch { /* mag */ } }
@@ -96,7 +111,8 @@
       knop.addEventListener('click', () => { const nu = bewaard(); zet(localStorage, BAK, nu.includes(slug) ? nu.filter((s) => s !== slug) : [slug, ...nu].slice(0, 60)); for (const k of $$(`[data-bewaar="${slug}"]`)) { const aan = bewaard().includes(slug); k.setAttribute('aria-pressed', String(aan)); } teken(); toonBewaardlink(); });
     }
   }
-  function toonBewaardlink() { const n = bewaard().length, lijst = $('.wtop nav ul'); let li = $('#bewaardlink'); if (!n) { li?.remove(); return; } if (!li) { li = document.createElement('li'); li.id = 'bewaardlink'; li.innerHTML = '<a href="/bewaard"></a>'; if (location.pathname === '/bewaard') li.firstChild.setAttribute('aria-current', 'page'); lijst.append(li); } li.firstChild.textContent = `Bewaard (${n})`; }
+  // Alleen op de lijst zelf, en alleen als er iets is bewaard. Het menu blijft altijd hetzelfde.
+  function toonBewaardlink() { const n = bewaard().length, a = $('#bewaardlink'); if (a) { a.hidden = !n; a.textContent = `Bewaard (${n})`; } }
   if ($('#bewaard') && !location.search && bewaard().length) { const q = bewaard().map((s) => `les=${s}`).join('&'); fetch(`/bewaard?${q}`).then((r) => r.text()).then((t) => { const nieuw = $('#bewaard', new DOMParser().parseFromString(t, 'text/html')); if (nieuw) { $('#bewaard').replaceWith(document.adoptNode(nieuw)); bewaarknoppen(document); } }).catch(() => {}); }
 
   if (formulier) klaarzetten(); else bewaarknoppen(document);
@@ -115,7 +131,7 @@
     sluit.addEventListener('click', () => d.close()); d.addEventListener('click', (x) => { if (x.target === d) d.close(); }); d.addEventListener('close', () => { d.remove(); a.focus(); });
     d.showModal();
   });
-  for (const knop of $$('[data-vergeet]')) knop.addEventListener('click', () => metKnop(knop, 'Even geduld…', async () => { try { await stuur('vergeet', {}); location.assign('/al-betaald'); } catch (fout) { alert(fout.message); } }));
+  for (const knop of $$('[data-vergeet]')) knop.addEventListener('click', () => metKnop(knop, 'Even geduld…', async () => { try { await stuur('vergeet', {}); location.assign('/mijn-toegang?beeindigd=1'); } catch (fout) { alert(fout.message); } }));
 
 
   // ==================== AFREKENEN ====================
@@ -185,6 +201,9 @@
     knop.addEventListener('click', () => metKnop(knop, 'Even geduld…', async () => { try { const uit = await stuur('open', { code, onthoud: $('#onthoud').checked }); location.replace(uit.naar); } catch (fout) { if (fout.status === 410) nieuw(fout.message); else toonFout(vak, fout.message); } }));
   }
   for (const knop of $$('[data-opzeggen]')) knop.addEventListener('click', () => metKnop(knop, 'Even geduld…', async () => { try { await stuur('opzeggen', { id: knop.dataset.opzeggen }); location.reload(); await new Promise((r) => setTimeout(r, 5000)); } catch (fout) { toonFout($('.melding.fout', knop.parentElement), fout.message); } }));
+
+  // Voor js/oefenblad.js, dat na dit bestand laadt
+  window.Winkel = { stuur, metKnop, toonFout };
 
   // ---------- De testbank (alleen in de testomgeving) ----------
   const bank = $('.wbankknoppen');

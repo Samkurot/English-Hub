@@ -6,6 +6,7 @@
 //                            ingelogd met een bestaand account. Er wordt niets verwijderd.
 //   weergave "vorig"         Bezoekers zien de vorige website. Wie al iets heeft gekocht, kan er nog steeds bij.
 
+const path = require('node:path');
 const zlib = require('node:zlib');
 const instellingen = require('../instellingen');
 const { rij } = require('../database');
@@ -22,24 +23,36 @@ const Pakket = require('./pakket');
 const Zoeken = require('./zoeken');
 const Oefening = require('./oefening');
 const Rechten = require('../admin/rechten');
+const Generator = require('./generator/wegen');
 
-const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
+// Wat iedereen mag ophalen: opmaak, letters en de kleine foto's in de lijst. Nooit een lesbestand.
+const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$|^\/fotos\/klein\/[\w-]+\.webp$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
+// De scripts waarmee de vorige website lesmateriaal maakt. In de docentenbibliotheek krijgt alleen iemand die is ingelogd ze.
+const MAKERS = new Set(['generator', 'werkbladmaker', 'wordmaker', 'tekstgenerator', 'tekstmaker', 'schrijfbladen', 'schrijfdias', 'puzzels', 'lesmaker'].map((n) => `${n}.js`));
 // [pagina, mag ook in de vorige weergave, bewaren mag niet]
 const PAGINAS = {
-  // Losse lessen, lespakketten en C1 & C2: dezelfde bibliotheek, met een andere ingang
+  // Lesmateriaal, lespakketten, C1 & C2 en gratis: dezelfde bibliotheek, met een andere ingang
   ...Object.fromEntries(Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal').map((plek) => [plek, [(r, z) => P.lijst(z, r, plek)]])),
   '/grade-studio': [(r, z) => P.gradeStudio(z, r)],
-  '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/gratis': [(r) => P.gratis(r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
-  '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-aankopen': [(r) => P.mijn(r), true, true], '/abonnement': [(r) => P.abonnement(r), true, true],
+  '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
+  '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-toegang': [(r, z) => P.mijn(z, r), true, true], '/fotos': [(r) => P.fotos(r)], '/grammaticagenerator': [(r, z) => Generator.pagina(r, z), true, true], '/abonnement': [(r) => P.abonnement(r), true, true],
   '/herroepen': [(r) => P.herroepen(r), true, true], '/vragen': [(r) => P.vragen(r), true], '/contact': [(r) => P.contact(r), true], '/gebruiksvoorwaarden': [(r) => P.gebruiksvoorwaarden(r), true], '/verkoopvoorwaarden': [(r) => P.verkoopvoorwaarden(r), true], '/privacy': [(r) => P.privacy(r), true],
 };
 
 function sitemap() {
-  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && Zoeken.opPlek(plek).length), '/grade-studio', '/gratis', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
+  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && Zoeken.opPlek(plek).length), '/grammaticagenerator', '/grade-studio', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
   const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?${new URLSearchParams([['vaardigheid', v]])}`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
 const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nDisallow: /oefening/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
+
+// Namen die zijn veranderd. Een oude link of een favoriet blijft werken, met dezelfde filters.
+const VERHUISD = { '/losse-lessen': '/lesmateriaal', '/mijn-aankopen': '/mijn-toegang' };
+function verhuisd(pad, zoek) {
+  const q = new URLSearchParams(zoek), soort = q.get('soort');
+  if (pad === '/lesmateriaal' && ['pakket', 'reeks'].includes(soort)) { q.delete('soort'); return `/lespakketten${q.size ? `?${q}` : ''}`; }   // lespakketten hebben nu een eigen lijst
+  return Object.hasOwn(VERHUISD, pad) ? `${VERHUISD[pad]}${q.size ? `?${q}` : ''}` : null;
+}
 
 // Hoort dit oude adres bij een les die nu in de bibliotheek staat? Bijvoorbeeld /les.html?les=a2/state-verbs
 const OUD = { '/les.html': (z) => `grammar/${z.get('les')}`, '/werkbladen.html': (z) => `grammar/${z.get('les')}`, '/leesles.html': (z) => `reading/${z.get('thema')}/${z.get('niveau')}`, '/schrijfles.html': (z) => `writing/${z.get('les')}` };
@@ -67,6 +80,8 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
   }
   if (pad.startsWith('/api/')) return false;
   if (!['GET', 'HEAD'].includes(vraag.method)) return false;
+  // We kijken naar de naam zoals Windows hem leest. Een hoofdletter of een extra streepje helpt dus niet.
+  if (nieuw && MAKERS.has(path.win32.basename(pad).toLowerCase()) && !(await wieIsDit()).ik) return stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' });
   if (KLEDING.test(pad)) return false;
   if (pad.length > 1 && pad.endsWith('/') && Object.hasOwn(PAGINAS, pad.slice(0, -1))) return ga(pad.slice(0, -1) + url.search);
   const rechten = () => T.rechtenVan(vraag.headers);
@@ -96,6 +111,18 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
       return html(fout.status, P.melding(r, { titel: fout.code === 'betaald' ? 'Dit materiaal is betaald' : 'Downloaden kan niet', tekst: fout.nl, knop: fout.code === 'betaald' ? 'Bekijk het materiaal' : 'Contact', naar: fout.code === 'betaald' && nieuw ? `/lesmateriaal/${fout.extra.slug}` : '/contact' }), true);
     }
   }
+  // Het gratis werkblad. Het opent in de browser, en je kunt het printen of bewaren. Dit adres geeft nooit iets anders dan één gratis leerling-pdf.
+  const blad = nieuw && /^\/werkblad\/([a-z0-9-]{1,80})(?:\/([\w-]{1,40}))?\.pdf$/.exec(pad);
+  if (blad) {
+    const slug = C.nieuwAdres(blad[1]);
+    if (slug && !C.opSlug(blad[1])) return ga(`/werkblad/${slug}${blad[2] ? `/${blad[2]}` : ''}.pdf`, 301);
+    const w = D.werkblad(blad[1], blad[2], !kop && !vraag.headers['if-none-match'] && !vraag.headers.range);
+    if (!w) return html(404, P.nietGevonden(rechten(), 'Dit werkblad is niet gratis, of het bestaat niet meer. Zoek de les op bij het lesmateriaal.'), true);
+    const koppen = { ETag: w.merk, 'Cache-Control': 'no-cache', 'X-Robots-Tag': 'noindex' };
+    if (vraag.headers['if-none-match'] === w.merk) { antwoord.writeHead(304, { ...VEILIG, ...koppen }); antwoord.end(); return true; }
+    return stuur(200, w.soort, w.inhoud, { ...koppen, 'Content-Disposition': `inline; filename="${w.naam.replace(/[^\w. -]/g, '_')}"; filename*=UTF-8''${encodeURIComponent(w.naam)}` });
+  }
+  if (pad.startsWith('/grammaticagenerator/') || pad.startsWith('/oefenblad/')) { const uit = Generator.toon(pad, rechten(), url.searchParams); if (!uit) return html(404, P.nietGevonden(rechten()), true); if (uit.bestand) return stuur(200, uit.bestand.soort, uit.bestand.inhoud, { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex', ...(!uit.bestand.inline && { 'Content-Security-Policy': "default-src 'none'; sandbox" }), 'Content-Disposition': `${uit.bestand.inline ? 'inline' : 'attachment'}; filename="${uit.bestand.naam.replace(/[^\w. -]/g, '_')}"; filename*=UTF-8''${encodeURIComponent(uit.bestand.naam)}` }); return html(uit.status ?? 200, uit.html, true); }
   // De les op het scherm. Wie geen toegang heeft, gaat naar de lespagina.
   if (pad.startsWith('/oefening/')) {
     const [, , versie, ...delen] = pad.split('/'), uit = Oefening.haal(rechten(), versie, delen.join('/'));
@@ -108,6 +135,8 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
   if (instellingen.proef && pad === '/proefpost') return html(200, P.proefpost(Post.testbus()), true);
   if (instellingen.proef && pad.startsWith('/proefbank/')) { const b = Proefbank.bekijk(pad.slice(11)); return b ? html(200, P.proefbank(b, Proefbank.KEUZES), true) : html(404, P.nietGevonden(rechten()), true); }
 
+  const elders = verhuisd(pad, url.searchParams);
+  if (elders && (nieuw || elders.startsWith('/mijn-toegang'))) return ga(elders, 301);
   const p = Object.hasOwn(PAGINAS, pad) ? PAGINAS[pad] : null;
   if (p && (nieuw || p[1])) { const tekst = p[0](rechten(), url.searchParams); return tekst ? html(200, tekst, Boolean(p[2])) : html(404, P.nietGevonden(rechten()), true); }
   if (!nieuw) { if (pad === '/grade-studio') return ga('/grade-studio.html'); if (pad.startsWith('/lesmateriaal') || (p && pad !== '/')) return ga('/'); return false; }
@@ -145,6 +174,7 @@ const WEGEN = [
   ['POST /api/winkel/vergeet', 'open', ({ koppen, zetCookies }) => { zetCookies([T.vergeet(koppen)]); return { ok: true }; }],
   ['POST /api/winkel/opzeggen', 'open', ({ body, koppen }) => Betalen.zegOp(body.id, T.rechtenVan(koppen))],
   ['POST /api/winkel/herroep', 'open', ({ body, koppen, ip }) => Betalen.herroep(body, koppen, ip)],
+  ...Generator.WEGEN,
   ...(instellingen.proef ? [['POST /api/winkel/proefbank/:ref', 'open', async ({ deel, body }) => { Proefbank.kies(deel.ref, String(body.keuze)); await Betalen.verwerk(deel.ref, 'proefbank'); return { ok: true }; }]] : []),
 ];
 

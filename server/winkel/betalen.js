@@ -12,7 +12,7 @@
 const { rij, rijen, doe, samen } = require('../database');
 const { nieuwId, nietGevonden } = require('../hulp');
 const instellingen = require('../instellingen');
-const { weiger, mis, kies, veld, dagVan, toonDag, volgNummer } = require('../admin/basis');
+const { weiger, mis, kies, veld, dagVan, toonDag, volgNummer, tel } = require('../admin/basis');
 const Instel = require('./instel');
 const C = require('./catalogus');
 const T = require('./toegang');
@@ -20,6 +20,7 @@ const Post = require('./post');
 const Mollie = require('./mollie');
 const Proefbank = require('./proefbank');
 const Openbaar = require('./openbaar');
+const Gebruik = require('./generator/gebruik');
 const { bestandRij } = require('./pakket');
 
 const { tijd, euro } = Instel, { PROEF, DAG } = T;
@@ -47,11 +48,22 @@ function verkoop() {
 
 // ==================== WAT SPREKEN WE AF? ====================
 
+// Precies welke bestanden je koopt. Dit staat op de betaalpagina, in de mail en bij de bestelling.
+const soortNaam = (b) => `${b.wat || b.naam} (${C.NAAM[b.soort] ?? b.soort})`;
+function watKrijgJe(item) {
+  const vrij = item.bestanden.filter((b) => b.toegang === 'gratis'), abo = item.bestanden.filter((b) => b.toegang === 'abonnement'), n = C.bevat(item).length;
+  return [
+    `Je krijgt van versie ${item.nummer}: ${C.lijstje([...item.extra.map(soortNaam), ...(item.p.oefening ? ['de oefening op het scherm'] : []), ...(n ? [`${tel(n, 'losse les', 'losse lessen')} met de bestanden die daarbij horen`] : [])])}. Die versie kun je opnieuw downloaden.`,
+    ...(vrij.length ? [`${C.lijstje(vrij.map(soortNaam))} ${vrij.length === 1 ? 'is' : 'zijn'} al gratis. Daar betaal je dus niet voor.`] : []), ...(abo.length ? [`Niet in deze aankoop, wel in het abonnement: ${C.lijstje(abo.map(soortNaam))}.`] : []),
+  ];
+}
+// De bestanden die bij deze koop horen, per versie. Verandert er later iets aan de toegang, dan houdt de koper deze lijst.
+const inhoudNu = (item) => Object.fromEntries([item, ...C.bevat(item)].map((x) => [x.versie, x.bestanden.filter((b) => ['gratis', 'los'].includes(b.toegang)).map((b) => b.id)]));
 function aanbod(soort, item) {
   const w = Instel.winkel(), bedrag = soort === 'los' ? item.prijs : Instel.prijs('maand'), volgende = maandVerder(tijd(), 1);
   const regels = soort === 'los'
-    ? [`Je betaalt één keer ${euro(bedrag)}. Er volgt nooit vanzelf een nieuwe betaling.`, `Je krijgt alle bestanden van versie ${item.nummer}${C.bevat(item).length ? `, met ${C.bevat(item).length === 1 ? 'de losse les die' : `de ${C.bevat(item).length} losse lessen die`} erin ${C.bevat(item).length === 1 ? 'zit' : 'zitten'}` : ''}. Die versie kun je opnieuw downloaden.`, 'Je kunt meteen na de betaling downloaden.', 'Je vraagt ons om meteen te leveren. Daarom heb je na het downloaden geen 14 dagen bedenktijd meer.']
-    : [`Je betaalt ${euro(bedrag)} per maand. De eerste maand betaal je nu.`, `Het abonnement wordt elke maand vanzelf verlengd. De volgende betaling is op ${toonDag(dagVan(volgende))}.`, 'Je kunt alle gepubliceerde losse lessen en lespakketten downloaden, ook nieuwe.', 'Opzeggen kan elke dag, online, via “Abonnement beheren”. Je houdt toegang tot het einde van de maand die je hebt betaald.', 'Je hebt 14 dagen bedenktijd. Herroepen kan online, via “Koop ongedaan maken”.', 'Bestanden die je hebt gedownload, blijven van jou als het abonnement stopt.'];
+    ? [`Je betaalt één keer ${euro(bedrag)}. Er volgt nooit vanzelf een nieuwe betaling.`, ...watKrijgJe(item), 'Je kunt meteen na de betaling downloaden.', 'Je vraagt ons om meteen te leveren. Daarom heb je na het downloaden geen 14 dagen bedenktijd meer.']
+    : [`Je betaalt ${euro(bedrag)} per maand. De eerste maand betaal je nu.`, `Het abonnement wordt elke maand vanzelf verlengd. De volgende betaling is op ${toonDag(dagVan(volgende))}.`, 'Je kunt alle gepubliceerde lessen en lespakketten downloaden, ook nieuwe.', Gebruik.regel(), 'Opzeggen kan elke dag, online, via “Abonnement beheren”. Je houdt toegang tot het einde van de maand die je hebt betaald.', 'Je hebt 14 dagen bedenktijd. Herroepen kan online, via “Koop ongedaan maken”.', 'Bestanden die je hebt gedownload, blijven van jou als het abonnement stopt.'];
   return { soort, bedrag, titel: soort === 'los' ? item.naam : 'Maandabonnement: alle lessen en lespakketten', regels, volgende, btw: w.btw.bevestigd ? w.btw.tekst : '' };
 }
 // De vinkjes op de controlepagina. Ze staan nooit van tevoren aan.
@@ -69,7 +81,7 @@ const DUBBEL = 'Kijk eerst in je mail. We hebben een bericht gestuurd waarmee je
 
 async function bestel(body, koppen, ip) {
   const v = verkoop();
-  if (!v.open) throw weiger(409, 'dicht', 'Online kopen kan op dit moment niet. Er is niets besteld. De gratis lessen kun je gewoon downloaden.');
+  if (!v.open) throw weiger(409, 'dicht', 'Online kopen kan op dit moment niet. Er is niets besteld. Het gratis lesmateriaal kun je gewoon openen.');
   if (!/^[0-9a-f]{32}$/.test(String(body.verzoek ?? ''))) throw mis('Deze bestelling mist een nummer. Laad de pagina opnieuw.');
   const soort = kies(body.soort, ['los', 'maand'], 'wat je wilt kopen'), item = body.les ? C.opSlug(String(body.les)) : null;
   if (soort === 'los' && !item) throw nietGevonden();
@@ -82,9 +94,10 @@ async function bestel(body, koppen, ip) {
   const email = T.netEmail(body.email);
   for (const k of Object.keys(VINKJES[soort])) if (body.akkoord?.[k] !== true) throw mis('Zet eerst de twee vinkjes. Zonder die vinkjes kunnen we je bestelling niet uitvoeren.');
   if (soort === 'los' && item.gratis) throw weiger(409, 'gratis', 'Dit materiaal is gratis. Je kunt het meteen downloaden.', { naar: `/lesmateriaal/${item.slug}` });
-  // Staat een bestand ook gratis op een openbare plek? Dan vragen we er geen geld voor.
-  if (soort === 'los' && Openbaar.telt(item.p) && item.bestanden.some((x) => Openbaar.plekVan(bestandRij(x.id)))) throw weiger(409, 'openbaar', 'Dit materiaal is nu niet te koop. Er is niets besteld.', { naar: `/lesmateriaal/${item.slug}` });
-  if (soort === 'los' ? T.beoordeel(rechten, item).mag : rechten.abonnement) throw weiger(409, 'al-toegang', 'Je hebt hier al toegang toe. Je hoeft niet nog een keer te betalen.', { naar: item ? `/lesmateriaal/${item.slug}` : '/mijn-aankopen' });
+  if (soort === 'los' && !item.teKoop) throw weiger(409, 'niet-los', 'Dit materiaal is niet los te koop. Er is niets besteld.', { naar: `/lesmateriaal/${item.slug}` });
+  // Staat een betaald bestand ook gratis op een openbare plek? Dan vragen we er geen geld voor.
+  if (soort === 'los' && Openbaar.telt(item.p) && item.extra.some((x) => Openbaar.plekVan(bestandRij(x.id)))) throw weiger(409, 'openbaar', 'Dit materiaal is nu niet te koop. Er is niets besteld.', { naar: `/lesmateriaal/${item.slug}` });
+  if (soort === 'los' ? T.beoordeel(rechten, item).mag : rechten.abonnement) throw weiger(409, 'al-toegang', 'Je hebt hier al toegang toe. Je hoeft niet nog een keer te betalen.', { naar: item ? `/lesmateriaal/${item.slug}` : '/mijn-toegang' });
   if (!T.telPoging('bestel-ip', ip, 20)) throw T.teVaak();
   const wat = aanbod(soort, item);
   if (Number(body.verwacht) !== wat.bedrag) throw weiger(409, 'prijs', 'De prijs is net veranderd. Er is niets besteld. Laad de pagina opnieuw en bekijk de nieuwe prijs.');
@@ -104,8 +117,9 @@ async function bestel(body, koppen, ip) {
   const b = samen(() => {
     doe('INSERT OR IGNORE INTO winkel_kopers (id, email, gemaakt) VALUES (?, ?, ?)', nieuwId(), email, tijd());
     const koper = rij('SELECT id FROM winkel_kopers WHERE email = ?', email), nummer = volgNummer('EH');
-    const afspraken = { regels: wat.regels, btw: wat.btw, vinkjes: VINKJES[soort], voorwaarden: Instel.winkel().voorwaarden, akkoordOp: tijd() };
+    const afspraken = { regels: wat.regels, btw: wat.btw, vinkjes: VINKJES[soort], voorwaarden: Instel.winkel().voorwaarden, akkoordOp: tijd(), ...(soort === 'maand' && { generator: Gebruik.afspraak() }) };
     doe("INSERT INTO winkel_bestellingen (id, nummer, koper_id, soort, les_id, versie_id, titel, bedrag, valuta, afspraken, status, aanbieder, verzoek, proef, terug, gemaakt) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'EUR', ?, 'open', ?, ?, ?, ?, ?)", id, nummer, koper.id, soort, soort === 'los' ? item.id : null, soort === 'los' ? item.versie : null, wat.titel, wat.bedrag, JSON.stringify(afspraken), D.naam, body.verzoek, PROEF, item ? `/lesmateriaal/${item.slug}` : '', tijd());
+    if (soort === 'los') doe('INSERT INTO winkel_bestelinhoud (bestelling_id, bestanden) VALUES (?, ?)', id, JSON.stringify(inhoudNu(item)));
     T.koppelBestelling(apparaat, id);
     return bestellingVan(id);
   });

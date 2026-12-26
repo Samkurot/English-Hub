@@ -41,6 +41,8 @@ const Uitvoer = require('./uitvoer');
 const Winkel = require('../winkel/beheer');
 const Lespakketten = require('../winkel/materiaal');
 const Collectie = require('../winkel/collectiebeheer');
+const Werkbladen = require('../winkel/werkbladbeheer');
+const Generatorbeheer = require('../winkel/generator/beheer');
 
 // Geplande prijzen, contracten en lessen die vandaag ingaan
 function bijwerken() { Verkoop.werkBij(); Bibliotheek.werkBij(); }
@@ -244,6 +246,18 @@ const BEHEER = [
   ['PUT lespakketten/:id/adres', ({ ik, deel, body }) => Lespakketten.zetAdres(ik, deel.id, body)],
   ['GET lespakketten/:id/zip', ({ ik, deel, vraag }) => Lespakketten.zip(ik, deel.id, vraag)],
   ['POST lespakketten-bestand/:id', ({ ik, deel, body }) => Lespakketten.zetDoelgroep(ik, deel.id, body)],
+
+  ['PUT lespakketten/:id/voorbeeld', ({ ik, deel, body }) => Werkbladen.zetVoorbeeld(ik, deel.id, body)],
+
+  // Docentenbibliotheek: gratis werkbladen, en de generator
+  ['GET winkel/werkbladen', ({ ik }) => Werkbladen.overzicht(ik)],
+  ['GET winkel/werkbladen/lijst', lijst(Werkbladen.lijst)],
+  ['GET winkel/werkbladen/csv', lijst(Werkbladen.csv)],
+  ['GET winkel/werkbladen/stand', ({ ik }) => Werkbladen.stand(ik)],
+  ['POST winkel/werkbladen/nakijken', ({ ik }) => Werkbladen.kijkNa(ik)],
+  ['GET winkel/generator', ({ ik }) => Generatorbeheer.overzicht(ik)],
+  ['POST winkel/generator/kostentest', ({ ik }) => Generatorbeheer.test(ik)],
+  ['POST winkel/generator/licentie', ({ ik, body }) => Generatorbeheer.zoekLicentie(ik, body)],
 
   // Docentenbibliotheek: aanbod, verkoop en instellingen
   ['GET winkel', ({ ik }) => Winkel.overzicht(ik)],

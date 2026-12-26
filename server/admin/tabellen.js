@@ -358,4 +358,21 @@ CREATE TABLE winkel_lesprijzen (id TEXT PRIMARY KEY, soort TEXT NOT NULL DEFAULT
 `, terug: `
 DROP TABLE winkel_lesprijzen; DROP TABLE winkel_doublures; DROP TABLE winkel_bronnen;
 ` },
+  // Eén les kan een gratis werkblad en betaalde bestanden hebben. Ook hier komt er alleen iets bij.
+  { naam: 'Docentenbibliotheek: toegang per bestand, en de grammaticagenerator', heen: `
+-- Wie mag welk bestand? Staat een bestand hier niet in, of is de toegang leeg, dan is het betaald. Een nieuw of vervangen bestand is dus nooit vanzelf openbaar.
+CREATE TABLE winkel_bestandstoegang (les_id TEXT NOT NULL REFERENCES bibliotheek(id) ON DELETE CASCADE, bestand_id TEXT NOT NULL REFERENCES bestanden(id) ON DELETE CASCADE, toegang TEXT CHECK (toegang IN ('gratis', 'los', 'abonnement', 'intern')), voorbeeld TEXT, gewijzigd INTEGER NOT NULL, door TEXT, PRIMARY KEY (les_id, bestand_id)) STRICT;
+-- Welke bestanden hoorden bij een losse bestelling? Per versie een lijst. Een oude bestelling zonder regel houdt alle bestanden.
+CREATE TABLE winkel_bestelinhoud (bestelling_id TEXT PRIMARY KEY REFERENCES winkel_bestellingen(id), bestanden TEXT NOT NULL) STRICT;
+-- De controle van een pdf op verborgen inhoud. Dezelfde inhoud hoeft maar één keer.
+CREATE TABLE winkel_pdfkeuring (afdruk TEXT PRIMARY KEY, regels INTEGER NOT NULL, goed INTEGER NOT NULL, uitslag TEXT NOT NULL, op INTEGER NOT NULL) STRICT;
+-- Oefenbladen uit de grammaticagenerator. Ze horen bij één koper en komen nooit in de bibliotheek.
+CREATE TABLE winkel_oefenbladen (id TEXT PRIMARY KEY, koper_id TEXT NOT NULL REFERENCES winkel_kopers(id) ON DELETE CASCADE, keuzes TEXT NOT NULL, inhoud TEXT NOT NULL, bevestigd INTEGER, revisie INTEGER NOT NULL DEFAULT 1, gemaakt INTEGER NOT NULL, gewijzigd INTEGER NOT NULL) STRICT;
+CREATE INDEX winkel_oefenbladen_koper ON winkel_oefenbladen (koper_id, gewijzigd);
+-- Elke gelukte opdracht staat hier één keer. Het nummer van de opdracht komt uit de browser, dus dubbel verzonden telt niet dubbel.
+CREATE TABLE winkel_generaties (verzoek TEXT PRIMARY KEY, koper_id TEXT NOT NULL REFERENCES winkel_kopers(id) ON DELETE CASCADE, abonnement_id TEXT NOT NULL, soort TEXT NOT NULL, telt INTEGER NOT NULL, blad_id TEXT, periode INTEGER NOT NULL, op INTEGER NOT NULL) STRICT;
+CREATE INDEX winkel_generaties_periode ON winkel_generaties (abonnement_id, periode);
+`, terug: `
+DROP TABLE winkel_generaties; DROP TABLE winkel_oefenbladen; DROP TABLE winkel_pdfkeuring; DROP TABLE winkel_bestelinhoud; DROP TABLE winkel_bestandstoegang;
+` },
 ];

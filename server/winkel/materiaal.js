@@ -21,6 +21,8 @@ const C = require('./catalogus');
 const D = require('./downloads');
 const T = require('./toegang');
 const Inlezen = require('./inlezen');
+const Keuring = require('./keuring');
+const Werkbladen = require('./werkbladbeheer');
 
 const { IS_PAKKET } = Bibliotheek, RECHT = ['redactie', 'publicatie'];
 const werkVan = (b) => ({ ...Bibliotheek.LEEG, ...JSON.parse(b.werk) }), pakketVan = (w) => ({ ...Pakket.LEEG, ...w.pakket });
@@ -67,7 +69,7 @@ const inPakket = (p) => p.bevat.map((id) => { const x = C.versie(id), nu = x && 
 // Zoeken naar een losse les om in een pakket te doen
 function losseLessen(ik, { zoek = '' }) {
   Rechten.eisEen(ik, RECHT);
-  const tekst = String(zoek).trim().slice(0, 100), { rijen: gevonden } = require('./zoeken').zoek({ plek: '/losse-lessen', tekst, filters: {}, sorteer: tekst ? 'beste' : 'titel' });
+  const tekst = String(zoek).trim().slice(0, 100), { rijen: gevonden } = require('./zoeken').zoek({ plek: '/lesmateriaal', tekst, filters: {}, sorteer: tekst ? 'beste' : 'titel' });
   return { rijen: gevonden.slice(0, 12).map(({ item: x }) => ({ id: x.versie, les: x.id, titel: x.naam, nummer: x.nummer, wat: [x.p.vaardigheden[0], C.niveauVan(x.p)].filter(Boolean).join(', ') })) };
 }
 
@@ -79,12 +81,12 @@ function bestandMeer(id) {
   return { id: b.id, groep: r.groep, naam: b.naam, soort: b.soort, grootte: b.grootte, versie: b.versie, doelgroep: b.doelgroep, controle: JSON.parse(r.controle), paginas, dias, verborgen, links, openbaar: Openbaar.plekVan(b), nieuwer: rij('SELECT id FROM bestanden WHERE groep_id = ? AND versie > ? ORDER BY versie DESC', r.groep, b.versie)?.id ?? null };
 }
 function bekijk(ik, id) {
-  const les = haal(ik, id), a = C.aanbodVan(id), p = pakketVan(les.werk), kopers = kopersVan(id);
+  const les = haal(ik, id), a = C.aanbodVan(id), p = pakketVan(les.werk), kopers = kopersVan(id), open = Werkbladen.vanLes(id, les.werk, p);
   return {
-    id: les.id, titel: les.titel, status: les.status, revisie: les.revisie, gepland: les.gepland, toegewezen: les.toegewezen, herkomst: les.herkomst, veranderd: les.veranderd, keur: les.keur, pakket: p, bestanden: les.werk.bestanden.map(bestandMeer).filter(Boolean), voorbeelden: p.voorbeelden.map((v) => ({ ...v, naam: Pakket.bestandRij(v.id)?.naam ?? '' })), bevat: inPakket(p), ookIn: C.opId(id) ? C.ookIn(C.opId(id)).map((x) => ({ id: x.id, titel: x.titel })) : [],
+    id: les.id, titel: les.titel, status: les.status, revisie: les.revisie, gepland: les.gepland, toegewezen: les.toegewezen, herkomst: les.herkomst, veranderd: les.veranderd, keur: les.keur, pakket: p, bestanden: les.werk.bestanden.map((b) => { const m = bestandMeer(b); return m && { ...m, ...open(b) }; }).filter(Boolean), voorbeelden: p.voorbeelden.map((v) => ({ ...v, naam: Pakket.bestandRij(v.id)?.naam ?? '' })), bevat: inPakket(p), ookIn: C.opId(id) ? C.ookIn(C.opId(id)).map((x) => ({ id: x.id, titel: x.titel })) : [],
     versies: les.versies.map((v) => ({ ...v, gebruik: undefined, kopers: kopers.filter((k) => k.versie_id === v.id).length, bestanden: JSON.parse(rij('SELECT gegevens FROM bibliotheekversies WHERE id = ?', v.id).gegevens).bestanden.length })),
     aanbod: { gratis: a.gratis === 1, prijs: a.prijs, geldt: a.gratis ? 0 : a.prijs ?? Instel.standaard(p), standaard: Instel.standaard(p), maand: Instel.prijs('maand'), slug: a.slug, vast: Boolean(a.online_op), ingetrokken: a.ingetrokken_op, intrekreden: a.intrekreden },
-    kopers: kopers.length, abonnees: lopend().length, bibliotheek: Instel.isBibliotheek(), zip: D.naamVan({ titel: les.titel }), keuzes: { ...keuzes(), redacteuren: les.keuzes.redacteuren, magPubliceren: les.keuzes.magPubliceren, magAanbod: Rechten.mag(ik, 'winkel') },
+    kopers: kopers.length, abonnees: lopend().length, bibliotheek: Instel.isBibliotheek(), zip: D.naamVan({ titel: les.titel }), keuzes: { ...keuzes(), redacteuren: les.keuzes.redacteuren, magPubliceren: les.keuzes.magPubliceren, magAanbod: Rechten.mag(ik, 'winkel'), toegang: Object.entries(Keuring.TOEGANG) },
   };
 }
 function maak(ik, body) {
