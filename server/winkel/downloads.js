@@ -34,36 +34,42 @@ function maakZip(delen, moment) {
   return Buffer.concat([...stukken, opgave, eind]);
 }
 
-const naamVan = (item) => C.alsSlug(item.titel).split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join('_');
-const leesMij = (item, alleenLeerling) => Buffer.from([
-  item.titel, 'English Hub. Plan less. Teach more.', '',
-  `Voor: ${C.voorWie(item.p)}. Niveau: ${C.niveauVan(item.p)}. Tijd: ${C.hoeLang(item.p) || 'zelf te kiezen'}.`, `Versie ${item.nummer} van ${toonDag(Temporal.Instant.fromEpochMilliseconds(item.gewijzigd).toZonedDateTimeISO('Europe/Amsterdam').toPlainDate().toString())}.`, '',
-  ...(alleenLeerling ? ['Deze map bevat alleen materiaal voor leerlingen. Er zitten geen antwoorden of notities voor de docent bij.'] : ['Voor leerlingen: deze bestanden kun je printen of delen met je klas.', 'Voor de docent: hierin staan de handleiding, de antwoorden en de PowerPoint met notities.', 'Begin met de docentenhandleiding. Daarin staat de les stap voor stap.']), '',
+const naamVan = (item) => C.alsSlug(item.naam ?? item.titel).split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join('_');
+const heeftRol = (item, rol) => item.bestanden.some((b) => b.rol === rol);
+const leesMij = (item, alleenLeerling, alleenDocent = false) => Buffer.from([
+  item.naam, 'English Hub. Plan less. Teach more.', '',
+  [C.voorWie(item.p) && `Voor: ${C.voorWie(item.p)}.`, `Niveau: ${C.niveauVan(item.p)}.`, `Tijd: ${C.hoeLang(item.p) || 'zelf te kiezen'}.`].filter(Boolean).join(' '), `Versie ${item.nummer} van ${toonDag(Temporal.Instant.fromEpochMilliseconds(item.gewijzigd).toZonedDateTimeISO('Europe/Amsterdam').toPlainDate().toString())}.`, '',
+  ...(alleenLeerling ? ['Deze map bevat alleen materiaal voor leerlingen. Er zitten geen antwoorden of notities voor de docent bij.'] : alleenDocent ? ['Deze map is alleen voor de docent. De bestanden voor leerlingen zitten er niet bij.'] : ['Voor leerlingen: deze bestanden kun je printen of delen met je klas.', ...(heeftRol(item, 'handleiding') ? ['Voor de docent: hierin staan de handleiding, de antwoorden en de PowerPoint met notities.', 'Begin met de docentenhandleiding. Daarin staat de les stap voor stap.'] : ['Voor de docent: hierin staan de antwoorden en het andere materiaal voor jezelf.']), ...(C.bevat(item).length ? ['Losse lessen: deze lessen horen bij het pakket. Elke les heeft een eigen map.'] : [])]), '',
   'Je mag dit materiaal aanpassen en gebruiken in je eigen lessen. Zet het niet openbaar op internet.', `Gemaakt door: ${item.p.rechten.maker}.`, ...(item.p.rechten.bron ? [`Bronnen: ${item.p.rechten.bron}`] : []), '',
 ].join('\r\n'), 'utf8');
 
 const inhoudVan = (b) => { const r = Pakket.bestandRij(b.id), inhoud = r && Bestanden.lees(r.afdruk); if (!inhoud) throw weiger(410, 'weg', 'Dit bestand ontbreekt op de server. Neem contact met ons op, dan lossen we het op.'); return inhoud; };
 // "leerling" bevat alleen wat voor leerlingen is. Ook als iemand een bestand verkeerd heeft ingedeeld: antwoorden gaan nooit mee.
 const isVeilig = (b) => b.voor === 'leerling' && Pakket.ROLLEN[b.rol]?.[1] === 'leerling';
+//   soort   pakket (alles), leerling (alleen voor leerlingen) of docent (alleen de docentversie)
 function maakPakketzip(item, soort) {
   const leerling = item.bestanden.filter(isVeilig), alleen = soort === 'leerling', docent = item.bestanden.filter((b) => !isVeilig(b));
+  if (soort === 'docent') return { naam: `${naamVan(item)}_docent_v${item.nummer}.zip`, soort: 'application/zip', inhoud: maakZip([{ naam: 'LEES-MIJ.txt', inhoud: leesMij(item, false, true) }, ...docent.map((b) => ({ naam: b.naam, inhoud: inhoudVan(b) }))], item.gewijzigd) };
   const delen = alleen ? leerling.map((b) => ({ naam: b.naam, inhoud: inhoudVan(b) })) : [...leerling.map((b) => ({ naam: `Voor leerlingen/${b.naam}`, inhoud: inhoudVan(b) })), ...docent.map((b) => ({ naam: `Voor de docent/${b.naam}`, inhoud: inhoudVan(b) }))];
+  // Zitten er losse lessen in dit pakket? Dan komen die er helemaal bij, elk in een eigen map. Ook hier: geen antwoorden in de leerlingzip.
+  for (const les of C.bevat(item)) for (const b of les.bestanden) { const goed = isVeilig(b), basis = `Losse lessen/${les.naam.replace(/[\\/:*?"<>|]/g, '-')}`; if (goed || !alleen) delen.push({ naam: alleen ? `${basis}/${b.naam}` : `${basis}/${goed ? 'Voor leerlingen' : 'Voor de docent'}/${b.naam}`, inhoud: inhoudVan(b) }); }
   return { naam: `${naamVan(item)}${alleen ? '_leerlingen' : ''}_v${item.nummer}.zip`, soort: 'application/zip', inhoud: maakZip([{ naam: 'LEES-MIJ.txt', inhoud: leesMij(item, alleen) }, ...delen], item.gewijzigd) };
 }
 const grootteVan = (bestanden) => bestanden.reduce((n, b) => n + b.grootte, 0);
+const alleBestanden = (item) => [...item.bestanden, ...C.bevat(item).flatMap((x) => x.bestanden)], heeftLeerling = (item) => alleBestanden(item).some(isVeilig), heeftDocent = (item) => heeftLeerling(item) && item.bestanden.some((b) => !isVeilig(b));
 
 
 // ==================== OPHALEN ====================
 
-// Adres: /download/<versie>/pakket.zip, /download/<versie>/leerling.zip of /download/<versie>/<bestand>
+// Adres: /download/<versie>/pakket.zip, leerling.zip of docent.zip, of /download/<versie>/<bestand>
 function haal(rechten, versieId, wat, tellen = true) {
   const item = C.versie(versieId), uit = Toegang.beoordeel(rechten, item);
   if (uit.reden === 'onbekend') throw nietGevonden();
   if (uit.reden === 'ingetrokken') throw weiger(410, 'ingetrokken', `Deze les is teruggehaald. ${item.intrekreden} Heb je hem gekocht? Neem dan contact met ons op.`, { slug: item.slug });
-  if (!uit.mag) throw weiger(403, 'betaald', 'Dit lespakket is betaald. Koop de les, of neem het maandabonnement.', { slug: item.slug });
+  if (!uit.mag) throw weiger(403, 'betaald', item.pakket ? 'Dit lespakket is betaald. Koop het pakket, of neem het maandabonnement.' : 'Deze les is betaald. Koop de les, of neem het maandabonnement.', { slug: item.slug });
   const b = item.bestanden.find((x) => x.id === wat);
-  const bestand = wat === 'pakket.zip' || wat === 'leerling.zip' ? maakPakketzip(item, wat.slice(0, -4)) : b ? { naam: b.naam, soort: Bestanden.SOORTEN[b.soort], inhoud: inhoudVan(b) } : null;
-  if (!bestand || (wat === 'leerling.zip' && !item.bestanden.some(isVeilig))) throw nietGevonden();
+  const bestand = ['pakket.zip', 'leerling.zip', 'docent.zip'].includes(wat) ? maakPakketzip(item, wat.slice(0, -4)) : b ? { naam: b.naam, soort: Bestanden.SOORTEN[b.soort], inhoud: inhoudVan(b) } : null;
+  if (!bestand || (wat === 'leerling.zip' && !heeftLeerling(item)) || (wat === 'docent.zip' && !heeftDocent(item))) throw nietGevonden();
   if (tellen) tel(`download-${uit.reden}`, item.id);
   return bestand;
 }
@@ -76,6 +82,6 @@ function plaat(id) {
   const b = rij("SELECT soort, afdruk FROM bestanden WHERE id = ? AND soort IN ('png', 'jpg')", id), inhoud = b && Bestanden.lees(b.afdruk);
   return inhoud ? { soort: Bestanden.SOORTEN[b.soort], inhoud, merk: `"${b.afdruk.slice(0, 24)}"` } : null;
 }
-const voorbeeld = (id) => (C.online().some((x) => x.p.voorbeelden.some((v) => v.id === id)) ? plaat(id) : null);
+const voorbeeld = (id) => (C.isVoorbeeld(id) ? plaat(id) : null);
 
-module.exports = { maakZip, maakPakketzip, naamVan, isVeilig, grootteVan, haal, tel, tellingen, voorbeeld, plaat };
+module.exports = { maakZip, maakPakketzip, naamVan, isVeilig, grootteVan, alleBestanden, heeftLeerling, heeftDocent, haal, tel, tellingen, voorbeeld, plaat };

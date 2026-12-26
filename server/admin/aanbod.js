@@ -187,7 +187,7 @@ function afspraken(sleutel, normaal) {
 const waarschuwing = (i) => [
   ...(['website', 'verzameling'].includes(i.soort) || i.sleutel.startsWith('tool:generator') ? ['Deze instelling werkt op de schoolserver. Dezelfde bestanden staan ook op je openbare website op GitHub Pages. Daar zijn ze voor iedereen te downloaden, wat je hier ook kiest. Wil je ze echt afschermen, dan moeten ze daar eerst weg.'] : []),
   ...(i.type === 'Websiteles' || ['verzameling:grammar', 'verzameling:reading', 'verzameling:writing'].includes(i.sleutel) ? ['Een websiteles kijkt zichzelf na in de browser. De antwoorden zitten daarom in het lesbestand.'] : []),
-  ...(i.nog ? ['De rekenmodule bestaat nog niet. Je kunt de naam en de toegang alvast instellen. Er staat nog geen werkende knop op de website.'] : []),
+  ...(i.nog ? ['Dit onderdeel bestaat nog niet. Je kunt de naam en de toegang alvast instellen. Er staat nog geen werkende knop op de website.'] : []),
 ];
 
 function bekijk(ik, sleutel) {
@@ -319,7 +319,7 @@ const VOORSTEL = {
   'verzameling:powerpoint': 'professional', 'verzameling:werkbladen': 'professional', 'verzameling:leesbladen': 'professional', 'verzameling:schrijfbladen': 'professional', 'verzameling:antwoorden': 'professional',
 };
 const VOORSTEL_FUNCTIES = { klasbeheer: 'essential', lessen: 'essential', opdrachten: 'essential', opslaan: 'essential', feedback: 'essential', voortgang: 'essential', toetsen: 'professional', rubrics: 'professional', generators: 'professional', werkbladen: 'professional', handouts: 'professional', powerpoints: 'professional', ai_schrijven: 'premium', ai_differentiatie: 'premium', analyses: 'premium' };
-const ONTBREEKT = [['Een toets becijferen', 'professional', 'Een toets geeft nu punten. Voor een cijfer is de rekenmodule van Grade Studio nodig.'], ['Cijferexport', 'professional', 'Deze komt na de rekenmodule.'], ['Resultatenoverzicht', 'professional', 'Er is nu een voortgangsoverzicht per klas. Dat hoort bij basisvoortgang (Essential).']];
+const ONTBREEKT = [['Een toets becijferen', 'professional', 'Een toets geeft nu punten. Die reken je zelf om in Grade Studio. Het cijfer staat nog niet vanzelf bij de toets.'], ['Cijferexport', 'professional', 'De cijfertabel uit Grade Studio kun je al bewaren. Een lijst met de cijfers van een klas is er nog niet.'], ['Resultatenoverzicht', 'professional', 'Er is nu een voortgangsoverzicht per klas. Dat hoort bij basisvoortgang (Essential).']];
 function startindeling(ik) {
   eis(ik, 'aanbod');
   const functies = new Map(functieitems().map((f) => [f.sleutel.slice(8), f]));

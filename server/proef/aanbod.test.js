@@ -1,7 +1,7 @@
 'use strict';
 
 // Tests voor "Toegang & aanbod": gratis lessen, pakketten, tijdelijke acties, gratis accounts en de controle op de server.
-// De nummers 2 tot en met 6 zijn de situaties uit de opdracht. Situatie 1 (een cijfer berekenen) kan nog niet: de rekenmodule bestaat niet.
+// De nummers 2 tot en met 6 zijn de situaties uit de opdracht. Situatie 1 (een cijfer berekenen) staat in cijfer.test.js.
 
 const { start } = require('./admin-omgeving');
 const { test, before, after } = require('node:test');
@@ -67,9 +67,10 @@ before(async () => {
 });
 after(() => { Date.now = echt; return hub.sluit(); });
 
-test('A1. Grade Studio: de naam is te veranderen, en zonder rekenmodule staat er geen werkende knop', async () => {
+test('A1. Grade Studio: de naam is te veranderen, rekenen kan zonder account, en wat er nog niet is, krijgt geen knop', async () => {
   const [g] = await gratis();
-  assert.deepEqual([g.sleutel, g.naam, g.toegang, g.nog, g.knop], ['tool:grade-berekenen', 'Grade Studio', 'open', true, 'Bereken je cijfer']);
+  assert.deepEqual([g.sleutel, g.naam, g.toegang, g.nog, g.knop], ['tool:grade-berekenen', 'Grade Studio', 'open', false, 'Bereken je cijfer']);
+  assert.equal((await gratis()).find((x) => x.sleutel === 'tool:grade-normering')?.nog, true);
   await wijzig('tool:grade-berekenen', { naam: 'Cijferstudio' });
   assert.equal((await gratis())[0].naam, 'Cijferstudio');
   assert.equal((await bezoeker.doe('GET', '/api/website')).gradeStudio, 'Cijferstudio');

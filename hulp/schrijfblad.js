@@ -23,7 +23,7 @@ begin(async (overzicht) => {
 
   let nl = adres.has('nl') ? adres.get('nl') !== 'uit' : ['a1', 'a2'].includes(niveau);
   const maakBlad = () => ({
-    handout: () => Schrijfbladen.handout(leer, { nl }),
+    handout: () => Schrijfbladen.handout(leer, { nl, antwoorden: adres.get('antwoorden') !== 'uit' }),
     leerling: () => Schrijfbladen.leerling(opdracht, { nl }),
     steun: () => Schrijfbladen.steun(opdracht, wijzer, { nl }),
     model: () => Schrijfbladen.model(opdracht, extra, { nl }),

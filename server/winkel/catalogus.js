@@ -1,6 +1,6 @@
 'use strict';
 
-// Docentenbibliotheek: welke lespakketten staan er online, en wat laten we ervan zien?
+// Docentenbibliotheek: welke losse lessen en lespakketten staan er online, en wat laten we ervan zien?
 //
 // Alles op de website komt hiervandaan: de homepage, de kaarten, de filters, de lespagina, de prijzen en de zip.
 // Verandert er iets in het beheer, dan klopt het dus overal tegelijk.
@@ -18,19 +18,22 @@ const alsSlug = (titel) => String(titel).normalize('NFD').replace(/[\u0300-\u036
 const bezet = (slug, lesId) => Boolean(rij('SELECT 1 FROM winkel_aanbod WHERE slug = ? AND les_id <> ? UNION SELECT 1 FROM winkel_adressen WHERE slug = ? AND les_id <> ?', slug, lesId, slug, lesId));
 function vrijeSlug(titel, lesId) { const basis = alsSlug(titel); for (let i = 1; ; i++) { const slug = i === 1 ? basis : `${basis}-${i}`; if (!bezet(slug, lesId)) return slug; } }
 
-// Elk lespakket krijgt één rij in het aanbod. Nieuw materiaal is altijd betaald, tot jij het gratis maakt.
+// Bij een losse les staat het niveau in het webadres, want sommige titels bestaan op meer niveaus: formal-letters-b1
+const basisVoorSlug = (les) => { const p = JSON.parse(les.werk).pakket ?? {}, n = p.erk?.[0]; return Pakket.isLespakket(p) || !n || new RegExp(`\\b${n}\\b`, 'i').test(les.titel) ? les.titel : `${les.titel} ${n}`; };
+
+// Elk materiaal krijgt één rij in het aanbod. Nieuw materiaal is altijd betaald, tot jij het gratis maakt.
 function aanbodVan(lesId) {
   const er = rij('SELECT * FROM winkel_aanbod WHERE les_id = ?', lesId);
   if (er) return er;
-  const les = rij(`SELECT b.titel FROM bibliotheek b WHERE b.id = ? AND ${IS_PAKKET}`, lesId);
+  const les = rij(`SELECT b.titel, b.werk FROM bibliotheek b WHERE b.id = ? AND ${IS_PAKKET}`, lesId);
   if (!les) throw nietGevonden();
-  doe('INSERT INTO winkel_aanbod (les_id, slug, gewijzigd) VALUES (?, ?, ?)', lesId, vrijeSlug(les.titel, lesId), Date.now());
+  doe('INSERT INTO winkel_aanbod (les_id, slug, gewijzigd) VALUES (?, ?, ?)', lesId, vrijeSlug(basisVoorSlug(les), lesId), Date.now());
   return rij('SELECT * FROM winkel_aanbod WHERE les_id = ?', lesId);
 }
 // Is de les nog nooit online geweest, dan mag het webadres nog mee veranderen met de titel. Daarna staat het vast.
 function naPublicatie(lesId) {
   const a = aanbodVan(lesId);
-  if (!a.online_op) doe('UPDATE winkel_aanbod SET online_op = ?, slug = ? WHERE les_id = ?', Instel.tijd(), vrijeSlug(rij('SELECT titel FROM bibliotheek WHERE id = ?', lesId).titel, lesId), lesId);
+  if (!a.online_op) doe('UPDATE winkel_aanbod SET online_op = ?, slug = ? WHERE les_id = ?', Instel.tijd(), vrijeSlug(basisVoorSlug(rij('SELECT titel, werk FROM bibliotheek WHERE id = ?', lesId)), lesId), lesId);
 }
 function zetSlug(lesId, slug) {
   const oud = aanbodVan(lesId), nieuw = alsSlug(slug);
@@ -51,35 +54,41 @@ const bestandInfo = (id, rollen) => {
   const { paginas, dias } = Pakket.kijkIn(b);
   return { id: b.id, naam: b.naam, soort: b.soort, grootte: b.grootte, voor: b.doelgroep, rol: rollen[id] ?? null, wat: Pakket.ROLLEN[rollen[id]]?.[0] ?? '', paginas, dias, bewerkbaar: ['docx', 'pptx'].includes(b.soort) };
 };
-// Hoe groot is een plaatje? Dan houdt de pagina alvast ruimte vrij en verspringt er niets.
-const maten = new Map();
-function maat(id) {
-  if (maten.has(id)) return maten.get(id);
-  const r = Pakket.bestandRij(id), b = r && require('../admin/bestanden').lees(r.afdruk);
-  let uit = { breed: 800, hoog: 600 };
-  if (b && r.soort === 'png') uit = { breed: b.readUInt32BE(16), hoog: b.readUInt32BE(20) };
-  else if (b) for (let i = 2; i < b.length - 9;) { if (b[i] !== 0xff) break; if (b[i + 1] >= 0xc0 && b[i + 1] <= 0xc3) { uit = { breed: b.readUInt16BE(i + 7), hoog: b.readUInt16BE(i + 5) }; break; } i += 2 + b.readUInt16BE(i + 2); }
-  maten.set(id, uit);
+const maat = (id) => { const b = Pakket.bestandRij(id); return { breed: 800, hoog: 600, ...(b && Pakket.kijkIn(b).maat) }; };
+// Wat in een versie zit, verandert nooit meer. Dat rekenen we dus één keer uit. De prijs en het webadres kunnen wel veranderen.
+const vaste = new Map();
+function vast(v) {
+  if (vaste.has(v.id)) return vaste.get(v.id);
+  const g = JSON.parse(v.gegevens), p = { ...Pakket.LEEG, ...g.pakket };
+  const uit = { id: v.les_id, versie: v.id, nummer: v.nummer, titel: g.titel, p, bestanden: g.bestanden.map((id) => bestandInfo(id, p.rollen)).filter(Boolean), voorbeelden: p.voorbeelden.map((x) => ({ ...x, ...maat(x.id) })), gewijzigd: v.gemaakt, duur: Pakket.totaleDuur(p), pakket: Pakket.isLespakket(p) };
+  // Sommige titels bestaan op meer niveaus. Op een bestelling en in een bestandsnaam staat het niveau er daarom bij.
+  uit.naam = uit.pakket || !p.erk.length || new RegExp(`\\b${p.erk[0]}\\b`).test(uit.titel) ? uit.titel : `${uit.titel} (${niveauVan(p)})`;
+  if (v.id !== 'werk') { if (vaste.size > 5000) vaste.clear(); vaste.set(v.id, uit); }   // een werkversie verandert juist wel
   return uit;
 }
-function alsItem(v, aanbod) {
-  const g = JSON.parse(v.gegevens), p = { ...Pakket.LEEG, ...g.pakket };
-  return {
-    id: v.les_id, versie: v.id, nummer: v.nummer, titel: g.titel, p, bestanden: g.bestanden.map((id) => bestandInfo(id, p.rollen)).filter(Boolean), slug: aanbod.slug, gratis: aanbod.gratis === 1, plek: aanbod.plek,
-    prijs: aanbod.gratis ? 0 : aanbod.prijs ?? Instel.prijs('los'), eigenPrijs: aanbod.prijs, ingetrokken: Boolean(aanbod.ingetrokken_op), intrekreden: aanbod.intrekreden, sinds: aanbod.online_op, voorbeelden: p.voorbeelden.map((x) => ({ ...x, ...maat(x.id) })), gewijzigd: v.gemaakt, duur: Pakket.totaleDuur(p),
-  };
+function alsItem(v, aanbod, prijzen = Instel.standaard) {
+  const g = vast(v);
+  return { ...g, slug: aanbod.slug, gratis: aanbod.gratis === 1, plek: aanbod.plek, prijs: aanbod.gratis ? 0 : aanbod.prijs ?? prijzen(g.p), eigenPrijs: aanbod.prijs, ingetrokken: Boolean(aanbod.ingetrokken_op), intrekreden: aanbod.intrekreden, sinds: aanbod.online_op };
 }
 // Alles wat nu gepubliceerd is. We rekenen het pas opnieuw uit als er iets in de database is veranderd.
-let bewaard = { merk: null, items: [] };
+let bewaard = { merk: null, items: [], slug: new Map(), id: new Map(), versie: new Map(), plaat: new Set() };
 function online() {
   const merk = `${rij('SELECT total_changes() AS n').n}-${Math.floor(Instel.tijd() / 60000)}`;
   if (bewaard.merk === merk) return bewaard.items;
-  const items = rijen(`SELECT v.*, a.slug, a.gratis, a.plek, a.prijs, a.online_op, a.ingetrokken_op, a.intrekreden FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id JOIN winkel_aanbod a ON a.les_id = b.id WHERE ${IS_PAKKET} AND b.status <> 'gearchiveerd' AND a.ingetrokken_op IS NULL ORDER BY a.online_op DESC, b.titel`).map((r) => alsItem(r, r));
-  bewaard = { merk, items };
-  return items;
+  const items = rijen(`SELECT v.*, a.slug, a.gratis, a.plek, a.prijs, a.online_op, a.ingetrokken_op, a.intrekreden FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id JOIN winkel_aanbod a ON a.les_id = b.id WHERE ${IS_PAKKET} AND b.status <> 'gearchiveerd' AND a.ingetrokken_op IS NULL ORDER BY a.online_op DESC, b.titel`);
+  const les = Instel.prijs('les'), los = Instel.prijs('los'), alle = items.map((r) => alsItem(r, r, (p) => (Pakket.isLespakket(p) ? los : les)));
+  bewaard = { merk, items: alle, slug: new Map(alle.map((x) => [x.slug, x])), id: new Map(alle.map((x) => [x.id, x])), versie: new Map(alle.map((x) => [x.versie, x])), plaat: new Set(alle.flatMap((x) => x.p.voorbeelden.map((v) => v.id))) };
+  return alle;
 }
-const opSlug = (slug) => online().find((x) => x.slug === slug) ?? null;
-const opId = (id) => online().find((x) => x.id === id) ?? null;
+const opSlug = (slug) => (online(), bewaard.slug.get(slug) ?? null);
+const opId = (id) => (online(), bewaard.id.get(id) ?? null);
+const isVoorbeeld = (id) => (online(), bewaard.plaat.has(id));
+const lessen = () => online().filter((x) => !x.pakket), pakketten = () => online().filter((x) => x.pakket);
+// De les die bij een bron hoort, bijvoorbeeld grammar/a2/state-verbs. Zo blijven oude links naar een les werken.
+const opBron = (sleutel) => { const r = rij('SELECT les_id FROM winkel_bronnen WHERE sleutel = ?', sleutel); return r ? opId(r.les_id) : null; };
+// Welke losse lessen zitten er in een pakket, en in welke pakketten zit een losse les?
+const bevat = (item) => (online(), item.p.bevat).map((id) => bewaard.versie.get(id) ?? versie(id)).filter(Boolean);
+const ookIn = (item) => pakketten().filter((x) => x.p.bevat.some((id) => id === item.versie || versie(id)?.id === item.id));
 const gratisLessen = () => online().filter((x) => x.gratis).sort((a, b) => a.plek - b.plek || a.titel.localeCompare(b.titel));
 // Een versie die iemand kocht. Die blijft te downloaden, ook als er een nieuwe versie is of als de les uit de winkel is.
 function versie(id) { const v = rij('SELECT * FROM bibliotheekversies WHERE id = ?', String(id ?? '')), a = v && rij('SELECT * FROM winkel_aanbod WHERE les_id = ?', v.les_id); return v && a ? alsItem(v, a) : null; }
@@ -95,8 +104,8 @@ const mb = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} MB` : `
 
 // Voor het venster "Les publiceren" in het beheer
 function wieZietDit(lesId) {
-  const a = aanbodVan(lesId), geld = Instel.euro(a.prijs ?? Instel.prijs('los')), zicht = Instel.isBibliotheek() ? 'Iedereen op internet ziet de lespagina en de voorbeeldplaatjes.' : 'De docentenbibliotheek staat nu uit. Bezoekers zien dit pas als je die aanzet.';
-  return a.gratis ? `${zicht} Dit pakket is gratis: iedereen kan alle bestanden downloaden, ook het antwoordmodel.` : `${zicht} De bestanden zelf kosten ${geld}, of horen bij het maandabonnement van ${Instel.euro(Instel.prijs('maand'))}.`;
+  const a = aanbodVan(lesId), p = JSON.parse(rij('SELECT werk FROM bibliotheek WHERE id = ?', lesId).werk).pakket, geld = Instel.euro(a.prijs ?? Instel.standaard(p)), wat = Pakket.woorden(p), zicht = Instel.isBibliotheek() ? 'Iedereen op internet ziet de lespagina en de voorbeeldplaatjes.' : 'De docentenbibliotheek staat nu uit. Bezoekers zien dit pas als je die aanzet.';
+  return a.gratis ? `${zicht} ${wat.Deze} is gratis: iedereen kan alle bestanden downloaden, ook het antwoordmodel.` : `${zicht} De bestanden zelf kosten ${geld}, of horen bij het maandabonnement van ${Instel.euro(Instel.prijs('maand'))}.`;
 }
 
-module.exports = { alsItem, alsSlug, aanbodVan, naPublicatie, zetSlug, nieuwAdres, online, opSlug, opId, gratisLessen, versie, voorWie, hoeLang, niveauVan, types, NAAM, mb, wieZietDit, lijstje };
+module.exports = { alsItem, alsSlug, aanbodVan, naPublicatie, zetSlug, nieuwAdres, online, opSlug, opId, opBron, isVoorbeeld, lessen, pakketten, bevat, ookIn, gratisLessen, versie, voorWie, hoeLang, niveauVan, types, NAAM, mb, wieZietDit, lijstje };

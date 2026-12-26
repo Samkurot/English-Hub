@@ -346,4 +346,16 @@ DELETE FROM instellingen WHERE sleutel IN ('winkel', 'weergave', 'testklok');
 -- De lespakketten zelf blijven als les in de bibliotheek staan. Het oude beheer kent deze vorm niet, daarom worden het lessen met bestanden.
 UPDATE bibliotheek SET werk = json_set(werk, '$.vorm', 'bestanden'), status = CASE status WHEN 'gearchiveerd' THEN 'gearchiveerd' ELSE 'concept' END, versie_id = NULL, gepland_op = NULL WHERE json_extract(werk, '$.vorm') = 'pakket';
 ` },
+  // Losse lessen naast de lespakketten. Er komt alleen iets bij: aan de tabellen hierboven verandert niets.
+  { naam: 'Docentenbibliotheek: losse lessen uit een bron, en hun eigen prijs', heen: `
+-- Waar komt een les vandaan? De sleutel van de bron verandert nooit. Daarom komt een les er bij een tweede keer inlezen niet nog een keer in.
+CREATE TABLE winkel_bronnen (sleutel TEXT PRIMARY KEY, collectie TEXT NOT NULL, les_id TEXT NOT NULL UNIQUE REFERENCES bibliotheek(id) ON DELETE CASCADE, afdruk TEXT NOT NULL, bestanden TEXT NOT NULL, gemaakt INTEGER NOT NULL, gezien INTEGER NOT NULL) STRICT;
+CREATE INDEX winkel_bronnen_collectie ON winkel_bronnen (collectie);
+-- Wat de eigenaar zegt over twee lessen die op elkaar lijken
+CREATE TABLE winkel_doublures (paar TEXT PRIMARY KEY, oordeel TEXT NOT NULL CHECK (oordeel IN ('verschillend', 'dubbel')), op INTEGER NOT NULL, door TEXT) STRICT;
+-- De standaardprijs van een losse les. Die van een compleet lespakket en het abonnement staan in winkel_prijzen.
+CREATE TABLE winkel_lesprijzen (id TEXT PRIMARY KEY, soort TEXT NOT NULL DEFAULT 'les' CHECK (soort = 'les'), bedrag INTEGER NOT NULL CHECK (bedrag > 0), vanaf INTEGER NOT NULL, gemaakt INTEGER NOT NULL, door TEXT, vervallen_op INTEGER) STRICT;
+`, terug: `
+DROP TABLE winkel_lesprijzen; DROP TABLE winkel_doublures; DROP TABLE winkel_bronnen;
+` },
 ];

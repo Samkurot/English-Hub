@@ -7,7 +7,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { website } = require('../instellingen');
+const { website, proef } = require('../instellingen');
 const Bestanden = require('../admin/bestanden');
 
 const SOORT = /\.(pdf|docx|pptx|mp3|zip)$/i, NIET = new Set(['server', 'node_modules']), GELDIG = 10 * 60 * 1000;
@@ -40,6 +40,9 @@ function plekVan(b) {
   }
   return gezien.get(sleutel);
 }
+// Een les die uit de oude website komt, staat daar altijd ook. In de testomgeving is dat geen probleem: daar gaat geen echt geld om.
+// Op een echte server telt het wel, tot de eigenaar bevestigt dat het oude materiaal daar weg is.
+const telt = (p) => (p?.oefening ? !proef && !require('./instel').winkel().goedgekeurd.openbaar : true);
 const vergeet = () => { lijst = null; gezien.clear(); };
 
-module.exports = { plekVan, vergeet };
+module.exports = { plekVan, telt, vergeet };

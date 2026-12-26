@@ -1,9 +1,9 @@
 'use strict';
 
-// Docentenbibliotheek, beheer: de lespakketten maken, nakijken en publiceren.
+// Docentenbibliotheek, beheer: de losse lessen en lespakketten maken, nakijken en publiceren.
 //
-// Een lespakket is een gewone les in de bibliotheek. Bewaren, versies, inplannen en het logboek komen dus uit
-// server/admin/bibliotheek.js. Hier staat alleen wat er voor een lespakket bij komt.
+// Een losse les of lespakket is een gewone les in de bibliotheek. Bewaren, versies, inplannen en het logboek komen dus uit
+// server/admin/bibliotheek.js. Hier staat alleen wat er voor de docentenbibliotheek bij komt.
 
 const fs = require('node:fs');
 const path = require('node:path');
@@ -40,24 +40,36 @@ function lijst(ik, vraag) {
   if (Object.hasOwn(Bibliotheek.STATUS, vraag.status ?? '')) filter('b.status = ?', vraag.status); else if (vraag.status !== 'alle') filter("b.status <> 'gearchiveerd'");
   const woord = String(vraag.zoek ?? '').trim().slice(0, 80);
   if (woord) filter("(b.titel LIKE ? ESCAPE '\\' OR json_extract(b.werk, '$.pakket.onderwerpen') LIKE ? ESCAPE '\\' OR json_extract(b.werk, '$.pakket.taalonderdeel') LIKE ? ESCAPE '\\')", ...Array(3).fill(alsPatroon(woord)));
+  // Is een les compleet? Dat nakijken kost tijd. We doen het alleen voor de lessen die je ook echt ziet, of als je erop filtert.
+  const nakijken = (r) => { const b = r.b, k = Bibliotheek.keur(b.titel, werkVan(b), b.id); return { ...r, fouten: k.fout.length, letop: k.let_op.length }; };
   let alle = rijen(`SELECT b.*, v.nummer AS versie, u.name AS voor FROM bibliotheek b LEFT JOIN bibliotheekversies v ON v.id = b.versie_id LEFT JOIN user u ON u.id = b.toegewezen_aan WHERE ${waar.join(' AND ')} ORDER BY b.gewijzigd DESC`, ...waarden).map((b) => {
-    const w = werkVan(b), p = pakketVan(w), a = C.aanbodVan(b.id), k = Bibliotheek.keur(b.titel, w, b.id);
-    return { id: b.id, titel: b.titel, soort: Pakket.SOORTEN[p.soort], status: b.status, versie: b.versie, veranderd: Bibliotheek.isVeranderd(b), gepland: b.gepland_op, wie: b.voor, gewijzigd: b.gewijzigd, voor: C.voorWie(p), scholen: p.schoolsoorten, leerjaren: p.leerjaren, erk: p.erk, niveau: C.niveauVan(p), vaardigheden: p.vaardigheden, duur: C.hoeLang(p), bestanden: w.bestanden.length, gratis: a.gratis === 1, prijs: a.gratis ? 0 : a.prijs ?? Instel.prijs('los'), ingetrokken: a.ingetrokken_op, fouten: k.fout.length, letop: k.let_op.length };
+    const w = werkVan(b), p = pakketVan(w), a = C.aanbodVan(b.id);
+    return { b, id: b.id, titel: b.titel, pakket: Pakket.isLespakket(p), soort: Pakket.SOORTEN[p.soort], status: b.status, versie: b.versie, veranderd: Bibliotheek.isVeranderd(b), gepland: b.gepland_op, wie: b.voor, gewijzigd: b.gewijzigd, voor: C.voorWie(p), scholen: p.schoolsoorten, leerjaren: p.leerjaren, erk: p.erk, niveau: C.niveauVan(p), vaardigheden: p.vaardigheden, duur: C.hoeLang(p), bestanden: w.bestanden.length, gratis: a.gratis === 1, prijs: a.gratis ? 0 : a.prijs ?? Instel.standaard(p), ingetrokken: a.ingetrokken_op };
   });
+  if (['les', 'pakket'].includes(vraag.soort)) alle = alle.filter((r) => r.pakket === (vraag.soort === 'pakket'));
   if (vraag.niveau) alle = alle.filter((r) => r.erk.includes(vraag.niveau) || r.scholen.includes(vraag.niveau));
   if (vraag.leerjaar) alle = alle.filter((r) => r.leerjaren.includes(Number(vraag.leerjaar)));
   if (vraag.vaardigheid) alle = alle.filter((r) => r.vaardigheden.includes(vraag.vaardigheid));
   if (Object.hasOwn(TOEGANG, vraag.toegang ?? '')) alle = alle.filter(TOEGANG[vraag.toegang]);
-  if (vraag.compleet) alle = alle.filter((r) => (vraag.compleet === 'nee' ? r.fouten > 0 : !r.fouten));
+  if (vraag.compleet) alle = alle.map(nakijken).filter((r) => (vraag.compleet === 'nee' ? r.fouten > 0 : !r.fouten));
   const [, sleutel, af] = String(vraag.sorteer ?? '').match(/^(titel|gewijzigd)(-af)?$/) ?? [];
   if (sleutel) alle.sort((a, b) => (sleutel === 'titel' ? a.titel.localeCompare(b.titel) : a.gewijzigd - b.gewijzigd) * (af ? -1 : 1));
   const per = 25, blad = Math.min(Math.max(Number(vraag.blad) || 1, 1), Math.max(1, Math.ceil(alle.length / per)));
-  return { rijen: alle.slice((blad - 1) * per, blad * per), totaal: alle.length, blad, per };
+  return { rijen: alle.slice((blad - 1) * per, blad * per).map((r) => { const { b, ...uit } = r.fouten === undefined ? nakijken(r) : r; return uit; }), totaal: alle.length, blad, per };
 }
-const keuzes = () => ({ soorten: Object.entries(Pakket.SOORTEN), vaardigheden: Pakket.VAARDIGHEDEN, schoolsoorten: Object.entries(Pakket.SCHOOLSOORTEN), leerjaren: [1, 2, 3, 4, 5, 6], erk: Pakket.ERK, themas: Object.entries(Pakket.THEMAS), werkvormen: Pakket.WERKVORMEN, kern: Pakket.KERN, rollen: Object.entries(Pakket.ROLLEN).map(([sleutel, [naam, voor, soort]]) => ({ sleutel, naam, voor, soort })) });
+const keuzes = () => ({ soorten: Object.entries(Pakket.SOORTEN), vaardigheden: Pakket.VAARDIGHEDEN, schoolsoorten: Object.entries(Pakket.SCHOOLSOORTEN), leerjaren: [1, 2, 3, 4, 5, 6], erk: Pakket.ERK, themas: Object.entries(Pakket.THEMAS), werkvormen: Pakket.WERKVORMEN, kern: Pakket.KERN, registers: Pakket.REGISTERS, rollen: Object.entries(Pakket.ROLLEN).map(([sleutel, [naam, voor, soort]]) => ({ sleutel, naam, voor, soort })) });
 
 
-// ==================== EEN LESPAKKET ====================
+// ==================== EEN LES OF LESPAKKET ====================
+
+// Welke losse lessen zitten er in dit pakket? Een pakket verwijst naar een versie. Zo verandert het niet vanzelf mee.
+const inPakket = (p) => p.bevat.map((id) => { const x = C.versie(id), nu = x && C.opId(x.id); return x && { id, les: x.id, titel: x.naam, nummer: x.nummer, nieuwer: nu && nu.nummer > x.nummer ? { id: nu.versie, nummer: nu.nummer } : null }; }).filter(Boolean);
+// Zoeken naar een losse les om in een pakket te doen
+function losseLessen(ik, { zoek = '' }) {
+  Rechten.eisEen(ik, RECHT);
+  const tekst = String(zoek).trim().slice(0, 100), { rijen: gevonden } = require('./zoeken').zoek({ plek: '/losse-lessen', tekst, filters: {}, sorteer: tekst ? 'beste' : 'titel' });
+  return { rijen: gevonden.slice(0, 12).map(({ item: x }) => ({ id: x.versie, les: x.id, titel: x.naam, nummer: x.nummer, wat: [x.p.vaardigheden[0], C.niveauVan(x.p)].filter(Boolean).join(', ') })) };
+}
 
 const haal = (ik, id) => { const les = Bibliotheek.bekijk(ik, id); if (les.werk.vorm !== 'pakket') throw nietGevonden(); return les; };
 function bestandMeer(id) {
@@ -69,21 +81,24 @@ function bestandMeer(id) {
 function bekijk(ik, id) {
   const les = haal(ik, id), a = C.aanbodVan(id), p = pakketVan(les.werk), kopers = kopersVan(id);
   return {
-    id: les.id, titel: les.titel, status: les.status, revisie: les.revisie, gepland: les.gepland, toegewezen: les.toegewezen, herkomst: les.herkomst, veranderd: les.veranderd, keur: les.keur, pakket: p, bestanden: les.werk.bestanden.map(bestandMeer).filter(Boolean), voorbeelden: p.voorbeelden.map((v) => ({ ...v, naam: Pakket.bestandRij(v.id)?.naam ?? '' })),
+    id: les.id, titel: les.titel, status: les.status, revisie: les.revisie, gepland: les.gepland, toegewezen: les.toegewezen, herkomst: les.herkomst, veranderd: les.veranderd, keur: les.keur, pakket: p, bestanden: les.werk.bestanden.map(bestandMeer).filter(Boolean), voorbeelden: p.voorbeelden.map((v) => ({ ...v, naam: Pakket.bestandRij(v.id)?.naam ?? '' })), bevat: inPakket(p), ookIn: C.opId(id) ? C.ookIn(C.opId(id)).map((x) => ({ id: x.id, titel: x.titel })) : [],
     versies: les.versies.map((v) => ({ ...v, gebruik: undefined, kopers: kopers.filter((k) => k.versie_id === v.id).length, bestanden: JSON.parse(rij('SELECT gegevens FROM bibliotheekversies WHERE id = ?', v.id).gegevens).bestanden.length })),
-    aanbod: { gratis: a.gratis === 1, prijs: a.prijs, geldt: a.gratis ? 0 : a.prijs ?? Instel.prijs('los'), standaard: Instel.prijs('los'), maand: Instel.prijs('maand'), slug: a.slug, vast: Boolean(a.online_op), ingetrokken: a.ingetrokken_op, intrekreden: a.intrekreden },
+    aanbod: { gratis: a.gratis === 1, prijs: a.prijs, geldt: a.gratis ? 0 : a.prijs ?? Instel.standaard(p), standaard: Instel.standaard(p), maand: Instel.prijs('maand'), slug: a.slug, vast: Boolean(a.online_op), ingetrokken: a.ingetrokken_op, intrekreden: a.intrekreden },
     kopers: kopers.length, abonnees: lopend().length, bibliotheek: Instel.isBibliotheek(), zip: D.naamVan({ titel: les.titel }), keuzes: { ...keuzes(), redacteuren: les.keuzes.redacteuren, magPubliceren: les.keuzes.magPubliceren, magAanbod: Rechten.mag(ik, 'winkel') },
   };
 }
 function maak(ik, body) {
   Rechten.eisEen(ik, RECHT);
-  const { id } = Bibliotheek.maak(ik, { titel: body.titel, vorm: 'pakket', categorie: Bibliotheek.eersteCategorie('Worksheets'), niveau: 'A2' });
+  const soort = kies(body.soort ?? 'pakket', Object.keys(Pakket.SOORTEN), 'soort materiaal'), { id } = Bibliotheek.maak(ik, { titel: body.titel, vorm: 'pakket', categorie: Bibliotheek.eersteCategorie('Worksheets'), niveau: 'A2' });
+  if (soort !== 'pakket') { const w = werkVan(rij('SELECT werk FROM bibliotheek WHERE id = ?', id)); require('../database').doe('UPDATE bibliotheek SET werk = ? WHERE id = ?', JSON.stringify({ ...w, pakket: { ...pakketVan(w), soort } }), id); }
   C.aanbodVan(id);
   return { id };
 }
 function bewaar(ik, id, body) {
   const oud = haal(ik, id), p = body.pakket ?? {}, erk = Pakket.ERK.find((n) => (Array.isArray(p.erk) ? p.erk : []).includes(n));
   const b = rij('SELECT categorie_id, volgorde, niveau FROM bibliotheek WHERE id = ?', oud.id);
+  // De les op het scherm komt uit de bron. Die kan niemand vanuit de browser veranderen, dus we houden wat er al stond.
+  p.oefening = pakketVan(oud.werk).oefening;
   return Bibliotheek.bewaar(ik, id, { revisie: body.revisie, titel: body.titel, categorie: b.categorie_id, volgorde: b.volgorde, niveau: erk ?? b.niveau, toegewezen: body.toegewezen, werk: { vorm: 'pakket', bestanden: body.bestanden, pakket: p } });
 }
 function kopieer(ik, id) {
@@ -176,4 +191,4 @@ function maakConcept(ik, { sleutel }) {
   return { id };
 }
 
-module.exports = { RECHT, lijst, keuzes, bekijk, maak, bewaar, kopieer, zetDoelgroep, alsNu, zip, zetAdres, gevolgen, bestaand, maakConcept, kopersVan, lopend, startcollectie: Inlezen.stand, leesAlles: (ik) => { Rechten.eisEen(ik, RECHT); return Inlezen.leesAlles(ik); } };
+module.exports = { RECHT, lijst, keuzes, losseLessen, bekijk, maak, bewaar, kopieer, zetDoelgroep, alsNu, zip, zetAdres, gevolgen, bestaand, maakConcept, kopersVan, lopend, startcollectie: Inlezen.stand, leesAlles: (ik) => { Rechten.eisEen(ik, RECHT); return Inlezen.leesAlles(ik); } };

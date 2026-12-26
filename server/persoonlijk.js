@@ -2,7 +2,7 @@
 
 // Schoolserver: het gratis persoonlijke account.
 //
-// Zo'n account is alleen voor wat gratis is: favoriete lessen, en straks eigen instellingen van Grade Studio.
+// Zo'n account is alleen voor wat gratis is: favoriete lessen, en later misschien eigen instellingen van Grade Studio.
 //   - Het gebruikt dezelfde inlogbibliotheek als alle andere accounts. Er is dus geen tweede inlogsysteem.
 //   - Het hoort niet bij een school, en krijgt nooit rechten van een docent of beheerder.
 //     Iemand kan zelf "docent" kiezen. Dat bepaalt alleen welke gratis onderdelen erbij passen.

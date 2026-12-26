@@ -40,6 +40,7 @@ const { zoek } = require('./zoeken');
 const Uitvoer = require('./uitvoer');
 const Winkel = require('../winkel/beheer');
 const Lespakketten = require('../winkel/materiaal');
+const Collectie = require('../winkel/collectiebeheer');
 
 // Geplande prijzen, contracten en lessen die vandaag ingaan
 function bijwerken() { Verkoop.werkBij(); Bibliotheek.werkBij(); }
@@ -234,6 +235,7 @@ const BEHEER = [
   ['POST lespakketten', ({ ik, body }) => Lespakketten.maak(ik, body)],
   ['GET lespakketten-keuzes', ({ ik }) => { Rechten.eisEen(ik, Lespakketten.RECHT); return { ...Lespakketten.keuzes(), startcollectie: Lespakketten.startcollectie() }; }],
   ['POST lespakketten-startcollectie', ({ ik }) => Lespakketten.leesAlles(ik)],
+  ['GET lespakketten-losse-lessen', lijst(Lespakketten.losseLessen)],
   ['GET lespakketten-bestaand', lijst(Lespakketten.bestaand)],
   ['POST lespakketten-bestaand', ({ ik, body }) => Lespakketten.maakConcept(ik, body)],
   ['GET lespakketten/:id', ({ ik, deel }) => Lespakketten.bekijk(ik, deel.id)],
@@ -255,6 +257,16 @@ const BEHEER = [
   ['GET winkel/instellingen', ({ ik }) => Winkel.instellingen(ik)],
   ['PUT winkel/instellingen/:id', ({ ik, deel, body }) => Winkel.bewaar(ik, deel.id, body)],
   ['GET winkel/weergave', ({ ik }) => Winkel.weergave(ik)],
+
+  // Docentenbibliotheek: klopt de verzameling losse lessen?
+  ['GET winkel/collectie', ({ ik }) => Collectie.overzicht(ik)],
+  ['GET winkel/collectie/lijst', lijst(Collectie.lijst)],
+  ['GET winkel/collectie/csv', lijst(Collectie.csv)],
+  ['GET winkel/collectie/stand', ({ ik }) => Collectie.stand(ik)],
+  ['POST winkel/collectie/inlezen', ({ ik, body }) => Collectie.leesIn(ik, body)],
+  ['POST winkel/collectie/doublure', ({ ik, body }) => Collectie.oordeel(ik, body)],
+  ['POST winkel/startset/kijk', ({ ik, body }) => Collectie.kijkStartset(ik, body)],
+  ['POST winkel/startset', ({ ik, body }) => Collectie.leesStartset(ik, body)],
   ...(instellingen.proef ? [
     ['GET winkel/test', ({ ik }) => Winkel.testomgeving(ik)],
     ['POST winkel/test/klok', ({ ik, body }) => Winkel.testKlok(ik, body)],

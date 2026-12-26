@@ -4,13 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grade Studio - English Hub</title>
-  <meta name="description" content="Grade Studio is het onderdeel van English Hub waarmee docenten straks cijfers berekenen.">
+  <meta name="description" content="Reken punten gratis om naar een cijfer. Lineair of niet-lineair, met een cijfertabel om te printen. Zonder account.">
   <meta name="theme-color" content="#0c2340">
   <link rel="icon" href="icoon.svg">
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/huisstijl.css">
   <link rel="stylesheet" href="css/hub.css">
   <link rel="stylesheet" href="css/school.css">
+  <link rel="stylesheet" href="css/cijfer.css">
+  <script src="js/cijfer.js" defer></script>
+  <script src="js/cijferstudio.js" defer></script>
 </head>
 <body data-nederlands>
   <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
@@ -29,23 +32,25 @@
     </div>
   </header>
 
-  <!-- De rekenmodule bestaat nog niet. Daarom staan hier geen invulvakken en geen knop om te rekenen.
+  <!-- js/cijferstudio.js zet de rekenaar in het vak met id "cijferstudio". Het rekenen zelf staat in js/cijfer.js.
        De naam "Grade Studio" kan de eigenaar in het beheer veranderen. js/aanbod.js zet hem dan op elke plek met data-gradestudio. -->
   <main id="inhoud" tabindex="-1">
     <section class="held laag donker">
       <div class="breed">
         <h1 data-gradestudio>Grade Studio</h1>
-        <p>Hier kunnen docenten straks cijfers berekenen.</p>
+        <p>Reken punten om naar een cijfer. Gratis, zonder account en zonder namen van leerlingen.</p>
       </div>
     </section>
     <div class="breed prijsvlak">
+      <div class="sectie crekenen" id="cijferstudio"><noscript><p class="kaart">De rekenaar heeft JavaScript nodig. Zet het aan in je browser en laad de pagina opnieuw.</p></noscript></div>
       <section class="sectie">
-        <div class="kaart prijskaart">
-          <p><span class="straks">Komt later</span></p>
-          <h2>Je kunt hier nog geen cijfer berekenen</h2>
-          <p>We zijn <span data-gradestudio>Grade Studio</span> nog aan het maken. Straks kun je hier cijfers berekenen, normeringen vergelijken en een cijfertabel maken.</p>
-          <div class="knoppen"><a class="knop" href="gratis.html">Bekijk wat je nu al kunt gebruiken</a></div>
-        </div>
+        <h2>Goed om te weten</h2>
+        <ul class="punten">
+          <li>Dit is een cijfer voor jouw les. Het is geen officiële examenscore, geen certificaat en geen ERK-niveau.</li>
+          <li>Jij kiest de norm. Het niveau van het materiaal, zoals A2 of B2, verandert daar niets aan.</li>
+          <li>Open vragen en schrijfopdrachten kijk je eerst zelf na. Daarna vul je de punten in.</li>
+          <li>Er wordt niets bewaard. Wat je invult, blijft in je eigen browser en is weg als je de pagina sluit.</li>
+        </ul>
       </section>
       <section class="sectie" id="voor-docenten">
         <h2>Een hele klas nakijken</h2>

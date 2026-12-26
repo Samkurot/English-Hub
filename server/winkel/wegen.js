@@ -20,22 +20,30 @@ const Proefbank = require('./proefbank');
 const P = require('./paginas');
 const Pakket = require('./pakket');
 const Zoeken = require('./zoeken');
+const Oefening = require('./oefening');
 const Rechten = require('../admin/rechten');
 
 const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
 // [pagina, mag ook in de vorige weergave, bewaren mag niet]
 const PAGINAS = {
+  // Losse lessen, lespakketten en C1 & C2: dezelfde bibliotheek, met een andere ingang
+  ...Object.fromEntries(Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal').map((plek) => [plek, [(r, z) => P.lijst(z, r, plek)]])),
+  '/grade-studio': [(r, z) => P.gradeStudio(z, r)],
   '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/gratis': [(r) => P.gratis(r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
   '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-aankopen': [(r) => P.mijn(r), true, true], '/abonnement': [(r) => P.abonnement(r), true, true],
   '/herroepen': [(r) => P.herroepen(r), true, true], '/vragen': [(r) => P.vragen(r), true], '/contact': [(r) => P.contact(r), true], '/gebruiksvoorwaarden': [(r) => P.gebruiksvoorwaarden(r), true], '/verkoopvoorwaarden': [(r) => P.verkoopvoorwaarden(r), true], '/privacy': [(r) => P.privacy(r), true],
 };
 
 function sitemap() {
-  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', '/gratis', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
-  const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?vaardigheid=${encodeURIComponent(v).replace(/%20/g, '+')}`);
+  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && Zoeken.opPlek(plek).length), '/grade-studio', '/gratis', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
+  const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?${new URLSearchParams([['vaardigheid', v]])}`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
-const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
+const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nDisallow: /oefening/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
+
+// Hoort dit oude adres bij een les die nu in de bibliotheek staat? Bijvoorbeeld /les.html?les=a2/state-verbs
+const OUD = { '/les.html': (z) => `grammar/${z.get('les')}`, '/werkbladen.html': (z) => `grammar/${z.get('les')}`, '/leesles.html': (z) => `reading/${z.get('thema')}/${z.get('niveau')}`, '/schrijfles.html': (z) => `writing/${z.get('les')}` };
+const oudeLes = (pad, zoek) => (Object.hasOwn(OUD, pad) ? C.opBron(OUD[pad](zoek)) : null);
 
 // Geeft true als deze aanvraag klaar is. Geeft false als de gewone website het bestand moet sturen.
 async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
@@ -85,16 +93,24 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
     } catch (fout) {
       if (!fout.status) throw fout;
       if (fout.status === 404) return html(404, P.nietGevonden(r), true);
-      return html(fout.status, P.melding(r, { titel: fout.code === 'betaald' ? 'Dit lespakket is betaald' : 'Downloaden kan niet', tekst: fout.nl, knop: fout.code === 'betaald' ? 'Bekijk de les' : 'Contact', naar: fout.code === 'betaald' && nieuw ? `/lesmateriaal/${fout.extra.slug}` : '/contact' }), true);
+      return html(fout.status, P.melding(r, { titel: fout.code === 'betaald' ? 'Dit materiaal is betaald' : 'Downloaden kan niet', tekst: fout.nl, knop: fout.code === 'betaald' ? 'Bekijk het materiaal' : 'Contact', naar: fout.code === 'betaald' && nieuw ? `/lesmateriaal/${fout.extra.slug}` : '/contact' }), true);
     }
+  }
+  // De les op het scherm. Wie geen toegang heeft, gaat naar de lespagina.
+  if (pad.startsWith('/oefening/')) {
+    const [, , versie, ...delen] = pad.split('/'), uit = Oefening.haal(rechten(), versie, delen.join('/'));
+    if (!uit) return /\.(json|js|css|webp|png|woff2)$/.test(pad) ? stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store' }) : html(404, P.nietGevonden(rechten()), true);
+    if (uit.dicht) return stuur(403, 'application/json; charset=utf-8', JSON.stringify({ code: 'betaald', nl: 'Deze oefening is betaald. Open de les in de bibliotheek.' }), { 'Cache-Control': 'no-store' });
+    if (uit.ga) return ga(nieuw ? uit.ga : '/');
+    return stuur(200, uit.soort, uit.inhoud, { 'Cache-Control': uit.vast ? 'private, max-age=600' : 'private, no-store', 'X-Robots-Tag': 'noindex' });
   }
   if (pad.startsWith('/bestelling/')) { const id = pad.slice(12), r = rechten(); return html(200, P.bestelling(id, r.bestellingen.find((b) => b.id === id), r), true); }
   if (instellingen.proef && pad === '/proefpost') return html(200, P.proefpost(Post.testbus()), true);
   if (instellingen.proef && pad.startsWith('/proefbank/')) { const b = Proefbank.bekijk(pad.slice(11)); return b ? html(200, P.proefbank(b, Proefbank.KEUZES), true) : html(404, P.nietGevonden(rechten()), true); }
 
   const p = Object.hasOwn(PAGINAS, pad) ? PAGINAS[pad] : null;
-  if (p && (nieuw || p[1])) return html(200, p[0](rechten(), url.searchParams), Boolean(p[2]));
-  if (!nieuw) { if (pad.startsWith('/lesmateriaal') || (p && pad !== '/')) return ga('/'); return false; }
+  if (p && (nieuw || p[1])) { const tekst = p[0](rechten(), url.searchParams); return tekst ? html(200, tekst, Boolean(p[2])) : html(404, P.nietGevonden(rechten()), true); }
+  if (!nieuw) { if (pad === '/grade-studio') return ga('/grade-studio.html'); if (pad.startsWith('/lesmateriaal') || (p && pad !== '/')) return ga('/'); return false; }
 
   // ---- Alleen in de nieuwe weergave ----
   if (pad === '/index.html') return ga('/');
@@ -113,7 +129,11 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
   // De vorige website: alleen voor wie is ingelogd met een bestaand account
   const { ik } = await wieIsDit();
   if (ik) { antwoord.setHeader('X-Robots-Tag', 'noindex'); return false; }
-  return /\.(?!html$)[a-z0-9]+$/i.test(pad) ? stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }) : html(404, /\.html$/.test(pad) || pad === '/tools/grade-studio' ? P.oudeLink(rechten()) : P.nietGevonden(rechten()), true);
+  // Een oude link naar een les gaat naar dezelfde les in de bibliotheek
+  if (['/grade-studio.html', '/tools/grade-studio.html', '/tools/grade-studio'].includes(pad)) return ga('/grade-studio', 301);
+  const oud = oudeLes(pad, url.searchParams);
+  if (oud) return ga(`/lesmateriaal/${oud.slug}`);
+  return /\.(?!html$)[a-z0-9]+$/i.test(pad) ? stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }) : html(404, /\.html$/.test(pad) ? P.oudeLink(rechten()) : P.nietGevonden(rechten()), true);
 }
 
 const metCookie = (zetCookies, { uit, cookie }) => { if (cookie) zetCookies([cookie]); return uit; };

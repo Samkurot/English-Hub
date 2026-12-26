@@ -35,6 +35,8 @@ function zet(merk, inhoud) {
   if (!fs.existsSync(doel)) { fs.writeFileSync(`${doel}.nieuw`, inhoud); fs.renameSync(`${doel}.nieuw`, doel); }
 }
 const staatEr = (merk) => (geheugen ? geheugen.has(merk) : fs.existsSync(path.join(map, merk)));
+// Voor gegevens die bij een les horen maar geen download zijn, zoals de vragen van een oefening op het scherm
+const bewaarInhoud = (inhoud) => { const merk = afdruk(inhoud.toString('base64')); zet(merk, inhoud); return merk; };
 const lees = (merk) => { if (geheugen) return geheugen.get(merk) ?? null; try { return fs.readFileSync(path.join(map, merk)); } catch { return null; } };
 
 
@@ -133,15 +135,27 @@ function upload(ik, zoek, inhoud) {
   const zelfde = rij('SELECT naam FROM bestanden WHERE afdruk = ? AND gearchiveerd_op IS NULL', merk);
   zet(merk, inhoud);
   samen(() => {
-    doe('INSERT INTO bestanden (id, groep_id, versie, naam, soort, grootte, afdruk, doelgroep, controle, gemaakt, gemaakt_door) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', id, oud?.groep_id ?? id, (oud?.versie ?? 0) + 1, naam, soort, inhoud.length, merk, doelgroep, JSON.stringify({ ...controle, op: nu() }), nu(), ik.id);
+    doe('INSERT INTO bestanden (id, groep_id, versie, naam, soort, grootte, afdruk, doelgroep, controle, gemaakt, gemaakt_door) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', id, oud?.groep_id ?? id, (oud?.versie ?? 0) + 1, naam, soort, inhoud.length, merk, doelgroep, JSON.stringify({ ...controle, op: nu(), info: require('../winkel/pakket').kijkInInhoud(inhoud, soort) }), nu(), ik.id);
     leg(ik, { handeling: oud ? 'nieuwe versie van bestand geüpload' : 'bestand geüpload', soort: 'bestand', id, na: { naam, doelgroep } });
   });
   return { id, groep: oud?.groep_id ?? id, versie: (oud?.versie ?? 0) + 1, controle, dubbel: zelfde?.naam ?? null };
 }
+// Hetzelfde als uploaden, maar dan voor een hele collectie tegelijk. In het logboek komt één regel per les, niet één per bestand.
+// "groep" is het bestand dat er al was: dan wordt dit een nieuwe versie daarvan.
+function neem(ik, { naam, doelgroep, inhoud, groep = null }) {
+  const soort = naam.toLowerCase().split('.').pop(), oud = groep ? rij('SELECT * FROM bestanden WHERE groep_id = ? ORDER BY versie DESC', groep) : null, merk = afdruk(inhoud.toString('base64'));
+  if (!Object.hasOwn(SOORTEN, soort)) throw mis('Dit soort bestand kan niet.');
+  if (oud?.afdruk === merk && oud.doelgroep === doelgroep && oud.naam === naam) return { id: oud.id, groep: oud.groep_id, zelfde: true };
+  const controle = opent(inhoud, soort), id = nieuwId();
+  if (!controle.goed) throw mis(`${naam}: ${controle.uitleg}`);
+  zet(merk, inhoud);
+  doe('INSERT INTO bestanden (id, groep_id, versie, naam, soort, grootte, afdruk, doelgroep, controle, gemaakt, gemaakt_door) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', id, oud?.groep_id ?? id, (oud?.versie ?? 0) + 1, naam, soort, inhoud.length, merk, doelgroep, JSON.stringify({ ...controle, op: nu(), info: require('../winkel/pakket').kijkInInhoud(inhoud, soort) }), nu(), ik.id);
+  return { id, groep: oud?.groep_id ?? id, zelfde: false };
+}
 // Kijkt een bestand opnieuw na, bijvoorbeeld als iemand zegt dat het niet opent
 function controleer(b) {
   const inhoud = lees(b.afdruk), uit = !inhoud ? { goed: false, uitleg: 'Het bestand staat niet meer op de schijf van de server.' } : afdruk(inhoud.toString('base64')) !== b.afdruk ? { goed: false, uitleg: 'Het bestand op de schijf is veranderd of beschadigd.' } : opent(inhoud, b.soort);
-  doe('UPDATE bestanden SET controle = ? WHERE id = ?', JSON.stringify({ ...uit, op: nu() }), b.id);
+  doe('UPDATE bestanden SET controle = ? WHERE id = ?', JSON.stringify({ ...uit, op: nu(), info: JSON.parse(b.controle).info }), b.id);
   return uit;
 }
 const alles = () => rijen('SELECT * FROM bestanden');
@@ -167,4 +181,4 @@ function download(ik, id) {
   return stuur(b);
 }
 
-module.exports = { leesZip, stuur, SOORTEN, GROOTST, opent, lijst, bekijk, upload, controleer, alles, download, gebruikVan, lees, staatEr };
+module.exports = { leesZip, stuur, SOORTEN, GROOTST, opent, lijst, bekijk, upload, controleer, alles, download, gebruikVan, lees, staatEr, bewaarInhoud, neem };

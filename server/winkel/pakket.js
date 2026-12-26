@@ -13,7 +13,7 @@ const Bestanden = require('../admin/bestanden');
 const Openbaar = require('./openbaar');
 
 const SOORTEN = { pakket: 'Compleet lespakket', reeks: 'Lessenreeks', les: 'Losse les', los: 'Los materiaal' };
-const VAARDIGHEDEN = ['Reading', 'Writing', 'Listening', 'Speaking', 'Grammar', 'Vocabulary', 'Literature', 'Projects', 'Exam Preparation', 'Classroom Activities', 'Teacher Tools'];
+const VAARDIGHEDEN = ['Reading', 'Writing', 'Listening', 'Speaking', 'Grammar', 'Use of English', 'Vocabulary', 'Literature', 'Projects', 'Exam Preparation', 'Classroom Activities', 'Teacher Tools'];
 const SCHOOLSOORTEN = { 'vmbo-bb': 'vmbo-bb (basis)', 'vmbo-kb': 'vmbo-kb (kader)', 'vmbo-gt': 'vmbo-gl/tl', havo: 'havo', vwo: 'vwo', isk: 'ISK' };
 const KORT = { 'vmbo-bb': 'vmbo-bb', 'vmbo-kb': 'vmbo-kb', 'vmbo-gt': 'vmbo-gl/tl', havo: 'havo', vwo: 'vwo', isk: 'ISK' };
 const ERK = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -22,17 +22,33 @@ const WERKVORMEN = ['Zelfstandig', 'Tweetallen', 'Groepjes', 'Klassikaal', 'Roll
 // Welke bestanden horen erbij? Bij een compleet pakket zijn de eerste vijf verplicht.
 const ROLLEN = {
   'werkblad-pdf': ['Werkblad om te printen', 'leerling', 'pdf'], 'werkblad-docx': ['Werkblad om aan te passen', 'leerling', 'docx'], dias: ['PowerPoint met notities', 'docent', 'pptx'],
-  handleiding: ['Docentenhandleiding', 'docent', null], antwoorden: ['Antwoordmodel', 'docent', null],
+  handleiding: ['Docentenhandleiding', 'docent', null], antwoorden: ['Antwoordmodel', 'docent', null], tekst: ['Alleen de teksten', 'leerling', 'pdf'], opdrachten: ['Alleen de opdrachten', 'leerling', 'pdf'], 'antwoorden-docx': ['Antwoordmodel om aan te passen', 'docent', 'docx'],
   'dias-leerling': ['PowerPoint voor leerlingen', 'leerling', 'pptx'], steun: ['Versie met extra steun', 'leerling', null], uitdaging: ['Extra uitdaging', 'leerling', null], kaarten: ['Kaartjes', 'leerling', null], audio: ['Audio', 'leerling', 'mp3'], transcriptie: ['Uitgeschreven tekst van de audio', 'docent', null],
   'extra-leerling': ['Extra voor leerlingen', 'leerling', null], 'extra-docent': ['Extra voor de docent', 'docent', null],
 };
+const REGISTERS = ['Formeel', 'Semiformeel', 'Informeel', 'Neutraal'];
 const KERN = ['werkblad-pdf', 'werkblad-docx', 'dias', 'handleiding', 'antwoorden'];
 
-const LEEG = { soort: 'pakket', samenvatting: '', doelen: [], schoolsoorten: [], leerjaren: [], erk: [], vaardigheden: [], onderwerpen: [], taalonderdeel: '', themas: [], werkvormen: [], lessen: 1, duur: null, voorbereiding: '', nodig: '', fasen: [], steun: '', uitdaging: '', rollen: {}, voorbeelden: [], rechten: { maker: '', bron: '', akkoord: false }, nagekeken: { op: null, door: '' }, uitzondering: '' };
+const LEEG = { soort: 'pakket', samenvatting: '', doelen: [], schoolsoorten: [], leerjaren: [], erk: [], vaardigheden: [], onderwerpen: [], taalonderdeel: '', themas: [], werkvormen: [], lessen: 1, duur: null, voorbereiding: '', nodig: '', fasen: [], steun: '', uitdaging: '', rollen: {}, voorbeelden: [], rechten: { maker: '', bron: '', akkoord: false }, nagekeken: { op: null, door: '' }, uitzondering: '',
+  // Extra gegevens. Ze staan alleen op de website als ze zijn ingevuld.
+  //   punten     het gecontroleerde totaal, voor de knop "Bereken cijfer"
+  //   oefening   de les op het scherm. Die komt altijd uit de bron, je kunt hem niet zelf typen.
+  //   bevat      losse lessen die in dit pakket zitten: de nummers van hun versies
+  zoekwoorden: [], tekstsoorten: [], strategieen: [], genre: '', register: '', publiek: '', taak: '', woorden: null, punten: null, examen: '', onderdeel: '', oefening: null, bevat: [] };
+
+// Een compleet pakket of een reeks is een lespakket. Al het andere is een losse les. Dat bepaalt de prijs en de woorden op de knoppen.
+const isLespakket = (p) => ['pakket', 'reeks'].includes(p?.soort);
+const woorden = (p) => (isLespakket(p) ? { naam: 'lespakket', deze: 'dit pakket', Deze: 'Dit lespakket', al: 'Alle lespakketten', plek: '/lespakketten', prijs: 'los' } : { naam: 'les', deze: 'deze les', Deze: 'Deze les', al: 'Alle losse lessen', plek: '/losse-lessen', prijs: 'les' });
 
 const rij_ = (x, max) => (Array.isArray(x) ? x : []).slice(0, max);
 const uit = (x, lijst) => lijst.filter((v) => rij_(x, 40).includes(v));
 const regels = (x, naam, max, lengte) => rij_(typeof x === 'string' ? x.split('\n') : x, max).map((r) => veld(r, naam, { max: lengte, leeg: true })).filter(Boolean);
+
+// De les op het scherm: welke pagina, en welke lesbestanden horen daarbij? Van elk bestand bewaren we de afdruk, dus elke versie houdt haar eigen inhoud.
+function leesOefening(o) {
+  if (!o || typeof o !== 'object' || !/^[a-z0-9/-]{3,120}$/.test(o.sleutel ?? '') || !/^(les|leesles|schrijfles)\.html\?[\w=&/-]{3,120}$/.test(o.start ?? '')) return null;
+  return { sleutel: o.sleutel, start: o.start, data: Object.fromEntries(Object.entries(o.data ?? {}).filter(([pad, merk]) => /^[a-z0-9/-]+\.json$/.test(pad) && /^[\w-]{20,64}$/.test(merk)).slice(0, 12)) };
+}
 
 // Leest wat er is ingevuld. Alleen wat we kennen, komt in de database.
 function lees(p = {}, bestanden = []) {
@@ -47,11 +63,14 @@ function lees(p = {}, bestanden = []) {
     rollen: Object.fromEntries(Object.entries(p.rollen ?? {}).filter(([id, rol]) => bestanden.includes(id) && Object.hasOwn(ROLLEN, rol))),
     voorbeelden: rij_(p.voorbeelden, 8).map((v) => ({ id: String(v?.id ?? ''), tekst: t(v?.tekst, 'uitleg bij het voorbeeld', 120) })).filter((v) => rij("SELECT 1 FROM bestanden WHERE id = ? AND soort IN ('png', 'jpg')", v.id)),
     rechten: { maker: t(p.rechten?.maker, 'maker', 120), bron: t(p.rechten?.bron, 'bron', 600), akkoord: p.rechten?.akkoord === true }, nagekeken: { op: dag(p.nagekeken?.op, 'datum van de controle', true), door: t(p.nagekeken?.door, 'wie heeft het nagekeken', 80) }, uitzondering: t(p.uitzondering, 'reden van de uitzondering', 300),
+    zoekwoorden: regels(p.zoekwoorden, 'zoekwoord', 20, 200), tekstsoorten: regels(p.tekstsoorten, 'tekstsoort', 8, 60), strategieen: regels(p.strategieen, 'leesstrategie', 12, 60), genre: t(p.genre, 'genre', 60), register: REGISTERS.includes(p.register) ? p.register : '', publiek: t(p.publiek, 'voor wie de tekst is', 160), taak: t(p.taak, 'taak', 200),
+    woorden: Array.isArray(p.woorden) && p.woorden.length === 2 && p.woorden.every((n) => n !== '' && n !== null) ? p.woorden.map((n) => getal(n, 'Aantal woorden', { min: 1, max: 5000 })) : null, punten: p.punten === null || p.punten === undefined || p.punten === '' ? null : getal(p.punten, 'Puntentotaal', { min: 1, max: 1000 }), examen: t(p.examen, 'examen', 60), onderdeel: t(p.onderdeel, 'onderdeel', 80),
+    oefening: leesOefening(p.oefening), bevat: [...new Set(rij_(p.bevat, 30).map(String))].filter((id) => rij("SELECT 1 FROM bibliotheekversies WHERE id = ? AND json_extract(gegevens, '$.vorm') = 'pakket' AND json_extract(gegevens, '$.pakket.soort') IN ('les', 'los')", id)),
   };
 }
 
 const totaleDuur = (p) => (p.duur ? p.duur * p.lessen : null);
-const bestandRij = (id) => rij('SELECT id, naam, soort, grootte, afdruk, doelgroep, versie, gearchiveerd_op FROM bestanden WHERE id = ?', id);
+const bestandRij = (id) => rij('SELECT id, naam, soort, grootte, afdruk, doelgroep, versie, gearchiveerd_op, controle FROM bestanden WHERE id = ?', id);
 
 
 // ==================== HOE GROOT IS HET, EN ZIT ER IETS VERBORGEN IN? ====================
@@ -59,10 +78,21 @@ const bestandRij = (id) => rij('SELECT id, naam, soort, grootte, afdruk, doelgro
 const onthouden = new Map();   // een bestand verandert nooit, dus één keer kijken is genoeg
 function kijkIn(b) {
   if (onthouden.has(b.afdruk)) return onthouden.get(b.afdruk);
-  const inhoud = Bestanden.lees(b.afdruk), info = { paginas: null, dias: null, verborgen: [], links: [] };
-  if (inhoud) try { Object.assign(info, b.soort === 'pdf' ? kijkInPdf(inhoud) : ['docx', 'pptx'].includes(b.soort) ? kijkInOffice(inhoud, b.soort) : {}); } catch { info.verborgen.push('dit bestand kon niet helemaal worden nagekeken'); }
+  // Bij het inlezen van een collectie hebben we dit al opgeschreven. Dan hoeven we het bestand niet nog een keer te openen.
+  const alGezien = b.controle ? JSON.parse(b.controle).info : null, inhoud = alGezien ? null : Bestanden.lees(b.afdruk), info = alGezien ?? kijkInInhoud(inhoud, b.soort);
   onthouden.set(b.afdruk, info);
   return info;
+}
+function kijkInInhoud(inhoud, soort) {
+  const info = { paginas: null, dias: null, verborgen: [], links: [] };
+  if (inhoud) try { Object.assign(info, soort === 'pdf' ? kijkInPdf(inhoud) : ['docx', 'pptx'].includes(soort) ? kijkInOffice(inhoud, soort) : ['png', 'jpg'].includes(soort) ? { maat: maatVan(inhoud, soort) } : {}); } catch { info.verborgen.push('dit bestand kon niet helemaal worden nagekeken'); }
+  return info;
+}
+// Hoe groot is een plaatje? Dan houdt de pagina alvast ruimte vrij en verspringt er niets.
+function maatVan(b, soort) {
+  if (soort === 'png') return { breed: b.readUInt32BE(16), hoog: b.readUInt32BE(20) };
+  for (let i = 2; i < b.length - 9;) { if (b[i] !== 0xff) break; if (b[i + 1] >= 0xc0 && b[i + 1] <= 0xc3) return { breed: b.readUInt16BE(i + 7), hoog: b.readUInt16BE(i + 5) }; i += 2 + b.readUInt16BE(i + 2); }
+  return { breed: 800, hoog: 600 };
 }
 function kijkInPdf(inhoud) {
   const tekst = inhoud.toString('latin1'), delen = [tekst];
@@ -76,7 +106,7 @@ const zonderXml = (x) => x.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 function kijkInOffice(inhoud, soort) {
   const delen = Bestanden.leesZip(inhoud), lees_ = (naam) => (delen.has(naam) ? delen.get(naam)().toString('utf8') : ''), namen = [...delen.keys()], verborgen = [], links = namen.filter((n) => /\.rels$/.test(n)).flatMap((n) => [...lees_(n).matchAll(/<Relationship\b[^>]*>/g)].filter(([r]) => /\/hyperlink"/.test(r) && /TargetMode="External"/.test(r)).map(([r]) => (r.match(/Target="([^"]*)"/)?.[1] ?? '').replaceAll('&amp;', '&')));
   const kern = lees_('docProps/core.xml'), app = lees_('docProps/app.xml');
-  for (const [veldnaam, naam] of [['dc:description', 'opmerkingen'], ['cp:keywords', 'trefwoorden'], ['cp:lastModifiedBy', 'de naam van wie het bewaarde']]) { const w = kern.match(new RegExp(`<${veldnaam}[^>]*>([^<]+)<`))?.[1]; if (w && !/^(English Hub|PptxGenJS)$/.test(w.trim())) verborgen.push(`de eigenschappen bevatten ${naam}: “${w.trim().slice(0, 40)}”`); }
+  for (const [veldnaam, naam] of [['dc:description', 'opmerkingen'], ['cp:keywords', 'trefwoorden'], ['cp:lastModifiedBy', 'de naam van wie het bewaarde']]) { const w = kern.match(new RegExp(`<${veldnaam}[^>]*>([^<]+)<`))?.[1]; if (w && !/^(English Hub|PptxGenJS|python-docx|generated by python-docx)$/i.test(w.trim())) verborgen.push(`de eigenschappen bevatten ${naam}: “${w.trim().slice(0, 40)}”`); }
   if (soort === 'pptx') {
     const dias = namen.filter((n) => /^ppt\/slides\/slide\d+\.xml$/.test(n));
     const dicht = dias.filter((n) => /<p:sld\b[^>]*\bshow="0"/.test(lees_(n))).length;
@@ -103,10 +133,12 @@ function keur(titel, w, lesId = null) {
   if (p.samenvatting.length < 40) mis('Schrijf een korte beschrijving van minstens 40 tekens. Die staat op de kaart en in zoekmachines.');
   if (!p.doelen.length) mis('Er staat nog geen leerdoel bij.');
   if (!p.vaardigheden.length) mis('Kies minstens één vaardigheid.');
-  if (!p.schoolsoorten.length) mis('Kies voor welke schoolsoort dit is.');
-  if (!p.leerjaren.length && !p.schoolsoorten.includes('isk')) mis('Kies minstens één leerjaar.');
+  // Bij een losse les weten we de schoolsoort of de klas soms niet. Dan zeggen we dat eerlijk, en verzinnen we niets.
+  const groot = isLespakket(p), klas = groot ? mis : (n) => let_op.push(n);
+  if (!p.schoolsoorten.length) klas(groot ? 'Kies voor welke schoolsoort dit is.' : 'De schoolsoort is niet ingevuld. Op de kaart staat dan alleen het niveau.');
+  if (!p.leerjaren.length && !p.schoolsoorten.includes('isk')) klas(groot ? 'Kies minstens één leerjaar.' : 'Het leerjaar is niet ingevuld.');
   if (!p.erk.length) mis('Kies minstens één ERK-niveau.');
-  if (p.soort !== 'los') {
+  if (groot) {
     if (!p.duur) mis('Vul in hoeveel minuten een les duurt.');
     if (!p.fasen.length) mis('De lesfasen met de tijd per fase ontbreken.');
     else for (let les = 1; les <= p.lessen; les++) { const som = p.fasen.filter((f) => f.les === les).reduce((n, f) => n + f.min, 0); if (p.duur && som !== p.duur) mis(`De fasen van les ${les} zijn samen ${som} minuten, maar de les duurt ${p.duur} minuten.`); }
@@ -115,7 +147,9 @@ function keur(titel, w, lesId = null) {
   // ---- Bestanden ----
   const bestanden = w.bestanden.map(bestandRij), rolVan = (b) => p.rollen[b.id];
   if (!bestanden.length) mis('Er zitten nog geen bestanden bij.');
-  const gratis = Boolean(lesId && rij('SELECT gratis FROM winkel_aanbod WHERE les_id = ?', lesId)?.gratis);
+  const gratis = Boolean(lesId && rij('SELECT gratis FROM winkel_aanbod WHERE les_id = ?', lesId)?.gratis); let openbaar = 0;
+  // De titel van de les staat vaak in de bestandsnaam. Een les over "Short answers" mag dus best zo heten.
+  const zonderTitel = titel ? titel.replace(/\s*:\s*/g, ', ').replace(/[?*"<>|“”]/g, '').trim() : '-';
   for (const b of bestanden) {
     if (!b || !Bestanden.staatEr(b.afdruk)) { mis(`Het bestand ${b?.naam ?? 'zonder naam'} ontbreekt op de server.`); continue; }
     const rol = rolVan(b);
@@ -123,12 +157,13 @@ function keur(titel, w, lesId = null) {
     else { const [naam, voor, soort] = ROLLEN[rol]; if (voor !== b.doelgroep) mis(`${b.naam}: “${naam}” hoort ${voor === 'docent' ? 'alleen voor docenten' : 'voor leerlingen'} te zijn.`); if (soort && soort !== b.soort) mis(`${b.naam}: “${naam}” moet een ${soort}-bestand zijn.`); }
     const { verborgen, links } = kijkIn(b), open = Openbaar.plekVan(b), kapot = links.filter((l) => !isLink(l));
     if (b.doelgroep === 'leerling' && verborgen.length) mis(`${b.naam} is voor leerlingen, maar er zit iets verborgen in: ${verborgen.join(', ')}.`);
-    if (b.doelgroep === 'leerling' && /antwoord|answer|key|teacher|docent|nakijk|solution/i.test(b.naam)) mis(`${b.naam} is voor leerlingen, maar de naam lijkt op een antwoordmodel of docentbestand.`);
-    if (open) (gratis ? let_op : fout).push(`${b.naam} staat ook in een openbare map van de website (${open}). ${gratis ? 'Dat kan, want dit pakket is gratis.' : 'Iedereen kan het daar gratis ophalen. Haal het daar eerst weg, of maak dit pakket gratis.'}`);
+    if (b.doelgroep === 'leerling' && /antwoord|answer|\bkey\b|[-_ ]key[-_ .]|teacher|docent|nakijk|solution/i.test(b.naam.replace(zonderTitel, ''))) mis(`${b.naam} is voor leerlingen, maar de naam lijkt op een antwoordmodel of docentbestand.`);
+    if (open && Openbaar.telt(p)) (gratis ? let_op : fout).push(`${b.naam} staat ook in een openbare map van de website (${open}). ${gratis ? 'Dat kan, want dit is gratis.' : 'Iedereen kan het daar gratis ophalen. Haal het daar eerst weg, of maak dit materiaal gratis.'}`); else if (open) openbaar++;
     if (kapot.length) mis(`In ${b.naam} staat een kapotte link: ${kapot[0].slice(0, 80) || 'een lege link'}.`);
     if (links.length > kapot.length) let_op.push(`In ${b.naam} ${links.length - kapot.length === 1 ? 'staat een link' : `staan ${links.length - kapot.length} links`} naar een andere website. Klik daar zelf een keer op: de server controleert dat niet.`);
     if (b.gearchiveerd_op) let_op.push(`Het bestand ${b.naam} staat in het archief.`);
   }
+  if (openbaar && !gratis) let_op.push('Dit materiaal staat ook nog gratis op de oude openbare website. In de testomgeving mag je het proefverkopen. Op een echte server blijft de verkoop dicht tot jij bevestigt dat het daar weg is.');
   if (new Set(bestanden.map((b) => b?.naam.toLowerCase())).size < bestanden.length) mis('Twee bestanden hebben dezelfde naam. In een zip kan dat niet.');
   if (['pakket', 'reeks'].includes(p.soort)) {
     const mist = KERN.filter((rol) => !Object.values(p.rollen).includes(rol)).map((rol) => ROLLEN[rol][0].toLowerCase());
@@ -136,19 +171,23 @@ function keur(titel, w, lesId = null) {
     if (mist.length && p.uitzondering) let_op.push(`Er ontbreekt: ${mist.join(', ')}. Je reden: ${p.uitzondering}`);
   }
   if (!bestanden.some((b) => b?.doelgroep === 'leerling') && p.soort !== 'los') mis('Er zit geen bestand voor leerlingen bij.');
+  // ---- Losse lessen in dit pakket ----
+  if (p.bevat.length && !groot) mis('Alleen in een lespakket kunnen losse lessen zitten.');
+  for (const id of p.bevat) { const v = rij('SELECT v.les_id, v.nummer, b.titel, b.versie_id FROM bibliotheekversies v JOIN bibliotheek b ON b.id = v.les_id WHERE v.id = ?', id); if (!v) mis('Een losse les in dit pakket bestaat niet meer.'); else if (v.versie_id !== id) let_op.push(`In dit pakket zit versie ${v.nummer} van “${v.titel}”. Er is een nieuwere. Kies hem opnieuw als je die wilt.`); if (v && gratis && !rij('SELECT gratis FROM winkel_aanbod WHERE les_id = ?', v.les_id)?.gratis) let_op.push(`Dit pakket is gratis. Iedereen krijgt dus ook “${v.titel}”, terwijl die les los geld kost.`); }
   // ---- Voorbeelden ----
   if (!p.voorbeelden.length) mis('Er is nog geen voorbeeldplaatje. Bezoekers moeten het echte materiaal kunnen bekijken.');
   for (const v of p.voorbeelden) { const b = bestandRij(v.id); if (!b || !Bestanden.staatEr(b.afdruk)) mis('Een voorbeeldplaatje ontbreekt op de server.'); if (!v.tekst) mis('Schrijf bij elk voorbeeldplaatje wat erop staat. Dat leest een schermlezer voor.'); }
   // ---- Rechten en controle ----
   if (!p.rechten.maker) mis('Vul in wie dit materiaal heeft gemaakt.');
   if (!p.rechten.akkoord) mis('Bevestig dat je dit materiaal mag verspreiden en verkopen.');
+  if (p.punten === null && !groot) let_op.push('Er staat geen puntentotaal bij. De knop “Bereken cijfer” komt dan niet bij deze les.');
   if (!p.nagekeken.op || !p.nagekeken.door) mis('Vul in wie de inhoud heeft nagekeken, en wanneer.');
   // Is er na de laatste controle een ander bestand in gezet? Dan zegt die controle niets over het nieuwe bestand.
   const nuOnline = lesId && rij('SELECT v.gegevens FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id WHERE b.id = ?', lesId), toen = nuOnline && JSON.parse(nuOnline.gegevens);
   if (toen && p.nagekeken.op && JSON.stringify(toen.pakket?.nagekeken) === JSON.stringify(p.nagekeken) && JSON.stringify(toen.bestanden) !== JSON.stringify(w.bestanden)) let_op.push('De bestanden zijn veranderd, maar de datum van de controle nog niet. Kijk de nieuwe bestanden na en pas de datum aan.');
-  if (!p.steun && p.soort !== 'los') let_op.push('Er staat niet bij welke extra steun er is.');
-  if (!p.uitdaging && p.soort !== 'los') let_op.push('Er staat niet bij welke extra uitdaging er is.');
+  if (!p.steun && groot) let_op.push('Er staat niet bij welke extra steun er is.');
+  if (!p.uitdaging && groot) let_op.push('Er staat niet bij welke extra uitdaging er is.');
   return { fout, let_op };
 }
 
-module.exports = { SOORTEN, VAARDIGHEDEN, SCHOOLSOORTEN, KORT, ERK, THEMAS, WERKVORMEN, ROLLEN, KERN, LEEG, lees, keur, kijkIn, totaleDuur, bestandRij };
+module.exports = { SOORTEN, VAARDIGHEDEN, SCHOOLSOORTEN, KORT, ERK, THEMAS, WERKVORMEN, ROLLEN, KERN, REGISTERS, LEEG, isLespakket, woorden, lees, keur, kijkIn, kijkInInhoud, totaleDuur, bestandRij };

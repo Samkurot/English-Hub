@@ -1,6 +1,6 @@
 'use strict';
 
-// Beheer van de docentenbibliotheek: de lespakketten. Een pakket heeft vijf tabbladen:
+// Beheer van de docentenbibliotheek: de losse lessen en de lespakketten. Elke les heeft vijf tabbladen:
 //   Over de les, Bestanden, Controleren en publiceren, Gratis of betaald, Versies
 // Alles wat je hier verandert, is de werkversie. Bezoekers zien pas iets als je publiceert.
 
@@ -17,16 +17,17 @@
 
   // ==================== DE LIJST ====================
 
-  const nieuweLes = () => formVenster('Nieuwe les', [veld('Titel', invoer('titel', '', { required: true, maxlength: 140, lang: 'en' }), 'Schrijf de titel in het Engels. Je kunt hem later nog veranderen.')], 'Begin', async (g, { nummer }) => { const { id } = await stuur('POST', 'lespakketten', g, nummer); ga('lespakket', id); }, { uitleg: 'De les begint als concept. Niemand anders ziet hem.' });
+  const nieuweLes = () => formVenster('Nieuwe les', [veld('Wat wil je maken?', kies('soort', [['les', 'Een losse les'], ['pakket', 'Een compleet lespakket'], ['reeks', 'Een lessenreeks']], 'les'), 'Een losse les is één uitleg, oefening, tekst of opdracht. Bij een lespakket horen ook een PowerPoint en een docentenhandleiding.'), veld('Titel', invoer('titel', '', { required: true, maxlength: 140, lang: 'en' }), 'Schrijf de titel in het Engels. Je kunt hem later nog veranderen.')], 'Begin', async (g, { nummer }) => { const { id } = await stuur('POST', 'lespakketten', g, nummer); ga('lespakket', id); }, { uitleg: 'De les begint als concept. Niemand anders ziet hem.' });
   const leesIn = (pakketten) => knop('Lees de startlessen in', 'knop lijn', async () => { const uit = await stuur('POST', 'lespakketten-startcollectie'); meld(`${tel(uit.nieuw.length, 'les staat', 'lessen staan')} klaar als concept.`); await Beheer.ververs(); }, { title: pakketten.map((p) => p.titel).join(', ') });
 
-  pagina('lespakketten', { titel: 'Lespakketten', recht: RECHT, school: false }, async (ctx) => {
+  pagina('lespakketten', { titel: 'Lessen en pakketten', recht: RECHT, school: false }, async (ctx) => {
     const k = await haal('lespakketten-keuzes'), nog = k.startcollectie.filter((p) => !p.les);
     const veel = (soort, titel) => (ids, rijen) => doeVeel(soort, titel, rijen.map((r) => ({ naam: r.titel, gegevens: { les: r.id } })));
     return [
-      kop('Lespakketten', { onder: 'Alles voor de docentenbibliotheek. Een concept ziet alleen het beheer.', acties: [knop('Nieuwe les', 'knop', nieuweLes), nog.length > 0 && leesIn(nog), link('Bestaand materiaal', 'bestaand-materiaal', null, {}, { class: 'knop lijn' })] }),
-      lijst(ctx, { pad: 'lespakketten', titel: 'Lespakketten', school: false, zoek: 'Zoek op titel of onderwerp',
+      kop('Lessen en pakketten', { onder: 'Alles voor de docentenbibliotheek. Een concept ziet alleen het beheer.', acties: [knop('Nieuwe les', 'knop', nieuweLes), nog.length > 0 && leesIn(nog), link('Bestaand materiaal', 'bestaand-materiaal', null, {}, { class: 'knop lijn' })] }),
+      lijst(ctx, { pad: 'lespakketten', titel: 'Lessen en pakketten', school: false, zoek: 'Zoek op titel of onderwerp',
         filters: [
+          { naam: 'soort', label: 'Soort', keuzes: [['', 'Lessen en pakketten'], ['les', 'Losse lessen'], ['pakket', 'Lespakketten']] },
           { naam: 'status', label: 'Status', keuzes: [['', 'Niet in het archief'], ...Object.entries(STATUS).map(([s, [n]]) => [s, n]), ['alle', 'Alles']] },
           { naam: 'toegang', label: 'Toegang', keuzes: [['', 'Gratis en betaald'], ['gratis', 'Gratis'], ['betaald', 'Betaald'], ['intrek', 'Ingetrokken']] },
           { naam: 'niveau', label: 'Schoolsoort of ERK', keuzes: [['', 'Alles'], ...k.schoolsoorten, ...k.erk.map((n) => [n, n])] },
@@ -36,24 +37,24 @@
         ],
         bulk: mag('publicatie') ? [{ naam: 'Publiceer', doe: veel('les-publiceren', 'Lessen publiceren') }, { naam: 'Trek terug', doe: veel('les-terugtrekken', 'Lessen terugtrekken') }, { naam: 'Zet in het archief', doe: veel('les-archiveren', 'Lessen archiveren') }] : [],
         kolommen: [
-          { naam: 'Les', sorteer: 'titel', cel: (r) => maak('div', {}, link(maak('span', { lang: 'en' }, r.titel), 'lespakket', r.id), maak('p', {}, [r.voor, r.niveau, r.duur].filter(Boolean).join(', ') || 'Nog niet ingevuld')) },
+          { naam: 'Les', sorteer: 'titel', cel: (r) => maak('div', {}, link(maak('span', { lang: 'en' }, r.titel), 'lespakket', r.id), maak('p', {}, [r.soort, r.voor, r.niveau, r.duur].filter(Boolean).join(', '))) },
           { naam: 'Vaardigheid', cel: (r) => maak('span', { lang: 'en' }, r.vaardigheden.join(', ') || '–') },
           { naam: 'Toegang', cel: toegangTekst },
           { naam: 'Bestanden', cel: (r) => (r.fouten ? maak('div', {}, stand(tel(r.fouten, 'punt open', 'punten open'), 'let'), maak('p', {}, tel(r.bestanden, 'bestand', 'bestanden'))) : tel(r.bestanden, 'bestand', 'bestanden')) },
           { naam: 'Status', cel: (r) => maak('div', {}, stand(...STATUS[r.status]), r.versie && maak('p', {}, `Versie ${r.versie}${r.veranderd ? ', met nieuwe wijzigingen' : ''}`), r.gepland && maak('p', {}, moment(r.gepland))) },
           { naam: 'Gewijzigd', sorteer: 'gewijzigd', cel: (r) => dag(r.gewijzigd) },
         ],
-        leeg: 'Er zijn nog geen lespakketten.', leegActie: maak('div', { class: 'knoppen' }, knop('Maak de eerste les', 'knop', nieuweLes), nog.length > 0 && leesIn(nog)) }),
+        leeg: 'Er zijn nog geen lessen.', leegActie: maak('div', { class: 'knoppen' }, knop('Maak de eerste les', 'knop', nieuweLes), nog.length > 0 && leesIn(nog)) }),
     ];
   });
 
   // ==================== EEN LESPAKKET ====================
 
   const TABS = [['inhoud', 'Over de les'], ['bestanden', 'Bestanden'], ['publiceren', 'Controleren en publiceren'], ['toegang', 'Gratis of betaald'], ['versies', 'Versies']];
-  pagina('lespakket', { titel: 'Lespakket', menu: 'lespakketten', recht: RECHT, school: false }, async (ctx) => {
+  pagina('lespakket', { titel: 'Les of lespakket', menu: 'lespakketten', recht: RECHT, school: false }, async (ctx) => {
     const les = await haal(`lespakketten/${ctx.id}`), TAB = TABS.filter(([t]) => t !== 'toegang' || les.keuzes.magAanbod), tab = TAB.some(([t]) => t === ctx.tab) ? ctx.tab : les.status === 'gearchiveerd' ? 'versies' : 'inhoud', actief = les.versies.find((v) => v.nu);
     return [
-      kop(maak('span', { lang: 'en' }, les.titel), { terug: ['Alle lespakketten', adres('lespakketten')], onder: maak('span', { class: 'standrij' }, stand(...STATUS[les.status]), toegangTekst({ ...les.aanbod, prijs: les.aanbod.geldt }), maak('span', {}, [actief && `versie ${actief.nummer}`, les.veranderd && 'met wijzigingen die nog niet online staan', les.gepland && `verschijnt op ${moment(les.gepland)}`].filter(Boolean).join(', '))),
+      kop(maak('span', { lang: 'en' }, les.titel), { terug: ['Alle lessen en pakketten', adres('lespakketten')], onder: maak('span', { class: 'standrij' }, stand(...STATUS[les.status]), toegangTekst({ ...les.aanbod, prijs: les.aanbod.geldt }), maak('span', {}, [actief && `versie ${actief.nummer}`, les.veranderd && 'met wijzigingen die nog niet online staan', les.gepland && `verschijnt op ${moment(les.gepland)}`].filter(Boolean).join(', '))),
         acties: [maak('a', { class: 'knop lijn', href: `/voorvertoning/${les.id}`, target: '_blank', rel: 'noopener' }, 'Bekijk de voorvertoning'), knop('Maak een kopie', 'knop lijn', async () => { const { id } = await stuur('POST', `lespakketten/${les.id}/kopie`); meld('De kopie staat klaar als concept.'); ga('lespakket', id); })] }),
       tabs(ctx, TAB.map(([s, n]) => [s, n, s === 'bestanden' ? les.bestanden.length : s === 'versies' ? les.versies.length : undefined]), tab),
       les.status === 'gearchiveerd' && tab !== 'versies' && tab !== 'publiceren' ? letOp('Deze les staat in het archief. Haal hem eerst terug bij “Controleren en publiceren”.') : { inhoud, bestanden, publiceren, toegang, versies }[tab](les, ctx),
@@ -96,15 +97,38 @@
     lessen.addEventListener('change', () => tekenFasen()); duur.addEventListener('input', telSom);
     tekenFasen();
 
+    // Welke losse lessen zitten er in dit pakket? Een pakket verwijst naar een versie, dus het verandert niet vanzelf mee.
+    const inPakket = new Map(les.bevat.map((x) => [x.id, x])), bevatvak = maak('div', { class: 'delenkaart' }), groot = () => ['pakket', 'reeks'].includes(p.soort);
+    function tekenBevat() {
+      const zoekveld = invoer('zoekles', '', { type: 'search', maxlength: 80, placeholder: 'past simple A2' }), treffers = maak('ul', { class: 'plekkenlijst', 'aria-live': 'polite' });
+      const zoek = async () => { const { rijen } = await haal('lespakketten-losse-lessen', { zoek: zoekveld.value }); treffers.replaceChildren(...(rijen.length ? rijen.map((x) => maak('li', {}, maak('div', {}, maak('b', { lang: 'en' }, x.titel), maak('span', {}, x.wat)), p.bevat.includes(x.id) ? stand('Zit erin', 'goed') : knop('Voeg toe', 'link', () => { p.bevat.push(x.id); inPakket.set(x.id, x); raak(); tekenBevat(); }, { 'aria-label': `Voeg ${x.titel} toe` }))) : [maak('li', {}, 'Geen losse les gevonden die online staat.')])); };
+      zoekveld.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); zoek().catch(Beheer.toonFout); } });
+      bevatvak.replaceChildren(...[
+        !groot() && letOp('Alleen in een lespakket kunnen losse lessen zitten.'),
+        p.bevat.length ? maak('ol', { class: 'plekkenlijst' }, p.bevat.map((id, i) => { const x = inPakket.get(id); return maak('li', {}, maak('div', {}, maak('b', { lang: 'en' }, x?.titel ?? 'Deze les bestaat niet meer'), maak('span', {}, x ? `Versie ${x.nummer}` : '')), maak('div', { class: 'acties' }, x?.nieuwer && knop(`Neem versie ${x.nieuwer.nummer}`, 'link', () => { p.bevat[i] = x.nieuwer.id; inPakket.set(x.nieuwer.id, { ...x, id: x.nieuwer.id, nummer: x.nieuwer.nummer, nieuwer: null }); raak(); tekenBevat(); }), knop('Haal weg', 'link', () => { p.bevat.splice(i, 1); raak(); tekenBevat(); }, { 'aria-label': `Haal ${x?.titel ?? 'deze les'} weg` }))); })) : maak('p', {}, 'Er zitten nog geen losse lessen in.'),
+        groot() && maak('div', { class: 'formulier' }, veld('Zoek een losse les', zoekveld), maak('div', { class: 'knoppen' }, knop('Zoek', 'knop lijn', zoek))), groot() && treffers,
+      ].filter(Boolean));
+    }
+    tekenBevat();
+    // Het aantal woorden is een paar: van en tot. Is er maar één ingevuld, dan slaan we het nog niet op.
+    const woordveld = (i, naam) => bij(getalveld(naam, p.woorden?.[i] ?? '', { min: 1, max: 5000 }), (x) => { const w = [...(p.woorden ?? ['', ''])]; w[i] = x === '' ? '' : Number(x); p.woorden = w.every((n) => n === '') ? null : w; });
+
     const TIP = { lang: 'nl', spellcheck: 'true' };
     doos.append(
       deel('Dit ziet een docent op de kaart', veld('Titel', tekst(over, 'titel', { lang: 'en', spellcheck: 'true', maxlength: 140, required: true })), veld('Korte beschrijving', vlak(p, 'samenvatting', { ...TIP, rows: 2, maxlength: 220 }), 'Eén of twee zinnen. Dit staat ook in zoekmachines.'),
-        rij(veld('Soort materiaal', bij(kies('soort', k.soorten, p.soort), (x) => { p.soort = x; }), 'Kies “Los materiaal” als het geen hele les is. Dan zijn minder bestanden verplicht.'), veld('Taalonderdeel', tekst(p, 'taalonderdeel', { lang: 'en', maxlength: 60, placeholder: 'Past simple' }))),
+        rij(veld('Soort materiaal', bij(kies('soort', k.soorten, p.soort), (x) => { p.soort = x; tekenBevat(); }), 'Dit bepaalt de prijs. Bij een losse les zijn minder bestanden verplicht.'), veld('Taalonderdeel', tekst(p, 'taalonderdeel', { lang: 'en', maxlength: 60, placeholder: 'Past simple' }))),
         veld('Onderwerpen', regels('onderwerpen', { rows: 3 }), 'Zet elk onderwerp op een eigen regel. Een docent kan hierop zoeken.')),
       deel('Voor welke klas?', groep('schoolsoorten', 'Schoolsoort', k.schoolsoorten), groep('leerjaren', 'Leerjaar', k.leerjaren.map((n) => [n, `Klas ${n}`])), groep('erk', 'Niveau (ERK)', k.erk.map((n) => [n, n])), groep('vaardigheden', 'Vaardigheden', k.vaardigheden.map((v) => [v, v]), 'en'), groep('themas', 'Thema', k.themas), groep('werkvormen', 'Werkvorm', k.werkvormen.map((v) => [v, v]))),
       deel('Doel en voorbereiding', veld('Wat kan de leerling na de les?', regels('doelen', { ...TIP, rows: 3 }), 'Zet elk doel op een eigen regel. Bijvoorbeeld: Leerlingen schrijven een kort bericht.'), veld('Voorbereiding', vlak(p, 'voorbereiding', { ...TIP, rows: 2, maxlength: 600 })), veld('Wat heb je nodig?', vlak(p, 'nodig', { ...TIP, rows: 2, maxlength: 400 }))),
       kaart('De les stap voor stap', [maak('div', { class: 'velden-rij twee-kolom' }, veld('Aantal lessen', lessen), veld('Minuten per les', duur)), som, fasevak]),
       deel('Steun en uitdaging', veld('Extra steun', vlak(p, 'steun', { ...TIP, rows: 2, maxlength: 500 })), veld('Extra uitdaging', vlak(p, 'uitdaging', { ...TIP, rows: 2, maxlength: 500 }))),
+      (groot() || p.bevat.length > 0) && kaart('Losse lessen in dit pakket', [uitleg('Wie het pakket koopt, krijgt deze lessen erbij. Een koper van één losse les krijgt alleen die les.'), bevatvak]),
+      kaart('Extra gegevens', maak('details', { open: Boolean(p.genre || p.examen || p.punten || p.taak) }, maak('summary', {}, 'Punten, examen, woorden en meer'), maak('div', { class: 'formulier' }, uitleg('Vul alleen in wat je zeker weet. Wat leeg blijft, staat niet op de website.'),
+        rij(veld('Totaal aantal punten', nummer(p, 'punten', { min: 1, max: 1000 }), 'Met een totaal komt de knop “Bereken cijfer” bij deze les.'), veld('Soort tekst', tekst(p, 'genre', { lang: 'en', maxlength: 60, placeholder: 'formal letter' }))),
+        rij(veld('Toon', bij(kies('register', [['', 'Niet ingevuld'], ...k.registers.map((r) => [r, r])], p.register), (x) => { p.register = x; })), veld('Voor wie is de tekst?', tekst(p, 'publiek', { maxlength: 160 }))),
+        veld('Taak', tekst(p, 'taak', { maxlength: 200 }), 'Bijvoorbeeld: een klacht schrijven aan een winkel.'), rij(veld('Woorden, vanaf', woordveld(0, 'woorden-van')), veld('Woorden, tot', woordveld(1, 'woorden-tot'))),
+        rij(veld('Examen', tekst(p, 'examen', { lang: 'en', maxlength: 60, placeholder: 'C1 Advanced' })), veld('Onderdeel van het examen', tekst(p, 'onderdeel', { maxlength: 80, placeholder: 'Reading, deel 6' }))),
+        veld('Soorten teksten', regels('tekstsoorten', { rows: 2, lang: 'en' }), 'Zet elke soort op een eigen regel.'), veld('Leesstrategieën', regels('strategieen', { rows: 2 }), 'Zet elke strategie op een eigen regel.'), veld('Extra zoekwoorden', regels('zoekwoorden', { rows: 3 }), 'Een docent ziet deze woorden niet, maar vindt er de les wel mee.')))),
       deel('Rechten en controle', rij(veld('Wie heeft dit gemaakt?', tekst(p.rechten, 'maker', { maxlength: 120 })), veld('Bronnen', vlak(p.rechten, 'bron', { rows: 2, maxlength: 600 }), 'Bijvoorbeeld van een foto. Of: zelf geschreven.')), vinkje(p.rechten, 'akkoord', 'Ik mag dit materiaal verspreiden en verkopen. Er zit niets in van een uitgever, een examen of een andere maker zonder toestemming.'),
         rij(veld('Inhoud nagekeken door', bij(invoer('nagekekenDoor', p.nagekeken.door, { maxlength: 80 }), (x) => { p.nagekeken.door = x; })), veld('Nagekeken op', bij(datumveld('nagekekenOp', p.nagekeken.op, { max: Beheer.info.vandaag }), (x) => { p.nagekeken.op = x || null; }))),
         veld('Uitzondering', tekst(p, 'uitzondering', { maxlength: 300 }), 'Mist er met opzet een vast onderdeel? Leg hier uit waarom. Anders kun je niet publiceren.')),
@@ -253,11 +277,11 @@
   // ==================== BESTAAND MATERIAAL ====================
 
   pagina('bestaand-materiaal', { titel: 'Bestaand materiaal', menu: 'lespakketten', recht: RECHT, school: false }, (ctx) => [
-    kop('Bestaand materiaal', { terug: ['Alle lespakketten', adres('lespakketten')], onder: 'De lessen van de vorige website. Er is niets verwijderd.' }),
-    kaart('Waarom staan deze lessen niet te koop?', opsomming(['De bestanden staan openbaar op internet. Iedereen kan ze daar gratis ophalen.', 'Er is nog niet per les vastgelegd wie de inhoud heeft nagekeken.', 'Bijna overal ontbreekt een docentenhandleiding, een werkblad in Word of een antwoordmodel.'])),
-    kaart(null, uitleg('Met “Maak een concept” neem je de bestanden over in een nieuw lespakket. Het origineel blijft staan. Je vult aan wat ontbreekt. Betaald publiceren kan pas als het bestand uit de openbare map is.')),
+    kop('Bestaand materiaal', { terug: ['Alle lessen en pakketten', adres('lespakketten')], onder: 'De lessen van de vorige website. Er is niets verwijderd.' }),
+    kaart('Let op voordat je echt gaat verkopen', opsomming(['De originelen staan ook op de openbare website. Iedereen kan ze daar gratis ophalen.', 'Op een echte server blijft de verkoop daarom dicht, tot jij bevestigt dat ze daar weg zijn. In deze testomgeving kun je alles proberen.'])),
+    kaart('Zo komen deze lessen in de bibliotheek', [maak('p', {}, 'Bij ', link('Collectie controleren', 'collectie'), ' worden ze ingelezen als losse les, met een eigen kopie van de bestanden. Het origineel blijft staan.'), uitleg('Wil je er een compleet lespakket van maken? Dan zie je hieronder wat er nog ontbreekt.')]),
     lijst(ctx, { pad: 'lespakketten-bestaand', titel: 'Bestaand materiaal', school: false, zoek: 'Zoek op titel of onderwerp',
       filters: [{ naam: 'soort', label: 'Soort', keuzes: [['', 'Alles'], ['Lezen', 'Lezen'], ['Grammatica', 'Grammatica'], ['Schrijven', 'Schrijven']] }, { naam: 'niveau', label: 'Niveau', keuzes: [['', 'Alle niveaus'], ...['A1', 'A2', 'B1', 'B2'].map((n) => [n, n])] }],
-      kolommen: [{ naam: 'Les', cel: (l) => maak('div', {}, maak('a', { href: l.adres, target: '_blank', rel: 'noopener', lang: 'en' }, l.titel), maak('p', {}, l.extra)) }, { naam: 'Soort', cel: (l) => `${l.soort}, ${l.niveau}` }, { naam: 'Bestanden', cel: (l) => tel(l.bestanden, 'bestand', 'bestanden') }, { naam: 'Dit ontbreekt', cel: (l) => l.mist.join(', ') || 'Niets' }, { naam: 'Actie', cel: (l) => (l.les ? link('Bekijk het concept', 'lespakket', l.les) : l.bestanden ? knop('Maak een concept', 'link', async () => { const { id } = await stuur('POST', 'lespakketten-bestaand', { sleutel: l.sleutel }); meld('Het concept staat klaar.'); ga('lespakket', id); }, { 'aria-label': `Maak een concept van ${l.titel}` }) : 'Geen bestanden') }] }),
+      kolommen: [{ naam: 'Les', cel: (l) => maak('div', {}, maak('a', { href: l.adres, target: '_blank', rel: 'noopener', lang: 'en' }, l.titel), maak('p', {}, l.extra)) }, { naam: 'Soort', cel: (l) => `${l.soort}, ${l.niveau}` }, { naam: 'Bestanden', cel: (l) => tel(l.bestanden, 'bestand', 'bestanden') }, { naam: 'Nodig voor een pakket', cel: (l) => l.mist.join(', ') || 'Niets' }, { naam: 'Actie', cel: (l) => (l.les ? link('Bekijk in de bibliotheek', 'lespakket', l.les) : l.bestanden ? knop('Maak een concept', 'link', async () => { const { id } = await stuur('POST', 'lespakketten-bestaand', { sleutel: l.sleutel }); meld('Het concept staat klaar.'); ga('lespakket', id); }, { 'aria-label': `Maak een concept van ${l.titel}` }) : 'Geen bestanden') }] }),
   ]);
 })();

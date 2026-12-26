@@ -48,10 +48,14 @@ function leesAlles(ik) {
 
 // Alleen in de testomgeving, en alleen de eerste keer: vijf lessen online, waarvan drie gratis.
 function zetKlaar() {
-  if (!instellingen.proef || rij(`SELECT 1 FROM bibliotheek b WHERE ${Bibliotheek.IS_PAKKET}`)) return 0;
-  const [eigenaar] = Rechten.eigenaren(), alle = pakketten();
-  if (!eigenaar || !alle.length) return 0;
-  const ik = { id: eigenaar, beheer: Rechten.laad({ id: eigenaar }) };
+  const [eigenaar] = instellingen.proef ? Rechten.eigenaren() : [], ik = eigenaar && { id: eigenaar, beheer: Rechten.laad({ id: eigenaar }) };
+  if (!ik) return 0;
+  const n = rij(`SELECT 1 FROM bibliotheek b WHERE ${Bibliotheek.IS_PAKKET}`) ? 0 : zetPakketten(ik);
+  require('./collectie').zetKlaar(ik);   // de losse lessen van de website, op de achtergrond
+  return n;
+}
+function zetPakketten(ik) {
+  const alle = pakketten();
   for (const p of alle) {
     const id = leesIn(ik, p), b = rij('SELECT * FROM bibliotheek WHERE id = ?', id), werk = JSON.parse(b.werk);
     // Eerlijk erbij: dit is nog niet door de eigenaar nagekeken

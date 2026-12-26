@@ -1,0 +1,60 @@
+/* English Hub: Grade Studio. De kleuren, letters en knoppen komen uit huisstijl.css. */
+
+.cstudio { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.cstudio .kaart, .ctabel { padding: 1.4rem; }
+.cnorm, .cscore { display: grid; gap: 1.1rem; align-content: start; }
+.cstudio h2, .ctabel h2 { font-size: 1.35rem; }
+#cijferstudio .kaart > * + * { margin-top: 0; }
+
+.cveld label, .ckeuze legend { display: block; margin-bottom: 0.35rem; padding: 0; color: var(--navy); font-weight: 700; }
+.cveld .zacht { margin-top: 0.35rem; line-height: 1.4; }
+.cinvoer { display: flex; align-items: center; gap: 0.6rem; font-weight: 700; }
+.cinvoer input { width: 9rem; min-height: 3.1rem; font-size: 1.25rem; font-weight: 700; }
+.cinvoer input[aria-invalid="true"] { border-color: #b3261e; box-shadow: 0 0 0 1px #b3261e; }
+.cfout { color: #8c1d14; font-weight: 700; }
+.cfout:empty { display: none; }
+
+.ckeuze { display: grid; gap: 0.5rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.ckeuze label { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: start; min-height: 2.9rem; padding: 0.6rem 0.8rem; border: 1px solid var(--rand); border-radius: 10px; background: var(--wit); cursor: pointer; }
+.ckeuze label:has(input:checked) { border-color: var(--blauw); background: var(--blauw-licht); }
+.ckeuze input { width: 1.3rem; height: 1.3rem; min-height: 0; margin: 0.12rem 0 0; padding: 0; accent-color: var(--blauw); }
+.ckeuze b, .ckeuze .zacht { display: block; line-height: 1.35; }
+.cnorm .ckeuze:first-of-type { grid-template-columns: 1fr 1fr; }
+.cnorm .ckeuze legend { grid-column: 1 / -1; }
+
+.cscore .cinvoer input { width: 11rem; min-height: 4rem; font-size: 1.9rem; }
+.cuitslag { display: grid; gap: 0.6rem; align-content: center; min-height: 11.5rem; padding: 1.2rem; border-radius: var(--hoek); background: var(--mist); }
+.cuitslag.goed { background: #e1f4ec; color: #0b4a3d; }
+.cuitslag.nog-niet { background: #fff3cf; color: #4d3a00; }
+.ccijfers { display: flex; flex-wrap: wrap; gap: 0.5rem 2.5rem; }
+.ccijfers b { display: block; color: var(--navy); font-size: 4rem; line-height: 1; letter-spacing: -0.02em; }
+.coordeel { font-size: 1.1875rem; font-weight: 700; }
+.cgrens { font-weight: 700; }
+.cscore .knop { justify-self: start; }
+
+.ctabel { margin-top: 1.25rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+.ctabelkop { display: grid; gap: 1rem; }
+.ctabel .ckeuze { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 34rem; }
+.ctabel .ckeuze legend { grid-column: 1 / -1; }
+.cknoppen { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.cprintkop { margin-top: 1.1rem; }
+.ctabelvak { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.500rem, 1fr)); gap: 0 1.5rem; align-items: start; max-height: 36rem; overflow: auto; margin-top: 0.9rem; }
+.ccijfertabel { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.ccijfertabel :is(th, td) { padding: 0.32rem 0.6rem; border-bottom: 1px solid var(--lijn); text-align: right; }
+.ccijfertabel thead th { position: sticky; top: 0; background: var(--wit); color: var(--zacht); }
+.ccijfertabel tbody th { font-weight: 400; }
+.ccijfertabel .goed :is(th, td) { background: #e9f6f0; }
+.ccijfertabel .goed td { font-weight: 700; }
+
+@media (max-width: 40rem) { .ctabel .ckeuze { grid-template-columns: 1fr; } .cknoppen .knop { width: 100%; } }
+@media (min-width: 52rem) { .cstudio { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
+
+/* Op papier alleen de tabel */
+@media print {
+  .cstudio, .ctabelkop .ckeuze, .cknoppen, .wterug, .cintro, .cuitleg, .held, .sectie:not(.crekenen) { display: none !important; }
+  .ctabel { margin: 0; padding: 0; border: 0; }
+  .ctabelvak { display: flex; gap: 1.2rem; max-height: none; overflow: visible; }
+  .ccijfertabel { font-size: 11pt; }
+  .ccijfertabel :is(th, td) { padding: 0.12rem 0.4rem; }
+  .ccijfertabel tr { break-inside: avoid; }
+}

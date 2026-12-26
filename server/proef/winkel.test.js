@@ -42,7 +42,7 @@ test('A. Een bezoeker ziet de slogan, vindt de les met een gewone zin en downloa
 
 test('B. Een betaald pakket laat echte voorbeelden en twee prijzen zien, maar geeft nergens het bestand', async () => {
   const b = hub.bezoeker(), { tekst } = await b.pagina(`/lesmateriaal/${slug(ids.baan)}`), item = C.opId(ids.baan);
-  assert.match(tekst, /Koop deze les voor €\u00a03,95/);
+  assert.match(tekst, /Koop dit pakket voor €\u00a03,95/);
   assert.match(tekst, /Alle lessen voor €\u00a09,95 per maand/);
   assert.match(tekst, /Al betaald\?/);
   assert.equal((await b.pak(`/voorbeeld/${item.voorbeelden[0].id}`)).status, 200);

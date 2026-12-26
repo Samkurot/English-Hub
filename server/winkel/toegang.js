@@ -57,6 +57,7 @@ function abonnementStand(a, moment = tijd()) {
   return { actief: a.status !== 'gestopt' && Boolean(nu || uitstel), uitstel, tot, volgende: a.status === 'loopt' ? tot : null, mislukt: a.status === 'loopt' && laatste?.status === 'mislukt' && laatste.van >= (tot ?? 0) };
 }
 
+const inPakket = (versieId) => { const C = require('./catalogus'), item = C.versie(versieId); return item ? C.bevat(item) : []; };
 const NIETS = { apparaat: null, koper: null, los: new Map(), abonnement: null, bestellingen: [] };
 function rechtenVan(koppen) {
   const apparaat = apparaatVan(koppen);
@@ -64,6 +65,8 @@ function rechtenVan(koppen) {
   const bestellingen = rijen('SELECT * FROM winkel_bestellingen b WHERE (b.koper_id = ? OR b.id IN (SELECT bestelling_id FROM winkel_apparaat_bestellingen WHERE apparaat = ?)) AND b.proef = ? ORDER BY b.gemaakt DESC', apparaat.koper_id, apparaat.merk, PROEF);
   const los = new Map();
   for (const b of bestellingen) if (b.soort === 'los' && losGeldig(b.id)) los.set(b.versie_id, b);
+  // Wie een lespakket kocht, heeft ook recht op de losse lessen die erin zitten. Precies op de versies van toen.
+  for (const b of [...los.values()]) for (const les of inPakket(b.versie_id)) if (!los.has(les.versie)) los.set(les.versie, { ...b, versie_id: les.versie, les_id: les.id, via: b.versie_id });
   const lopend = bestellingen.filter((b) => b.soort === 'maand').map((b) => rij('SELECT * FROM winkel_abonnementen WHERE bestelling_id = ?', b.id)).filter(Boolean).map((a) => ({ ...a, stand: abonnementStand(a) }));
   return { apparaat, koper: apparaat.koper_id ? rij('SELECT * FROM winkel_kopers WHERE id = ?', apparaat.koper_id) : null, los, abonnement: lopend.find((a) => a.stand.actief) ?? null, abonnementen: lopend, bestellingen };
 }
@@ -77,7 +80,7 @@ function beoordeel(rechten, item) {
   if (item.ingetrokken) return { mag: false, reden: 'ingetrokken' };
   const nu = require('./catalogus').opId(item.id), isNu = nu?.versie === item.versie;
   if (isNu && item.gratis) return { mag: true, reden: 'gratis' };
-  if (rechten.los.has(item.versie)) return { mag: true, reden: 'los' };
+  if (rechten.los.has(item.versie)) return { mag: true, reden: rechten.los.get(item.versie).via ? 'pakket' : 'los' };
   if (isNu && rechten.abonnement) return { mag: true, reden: 'abonnement' };
   return { mag: false, reden: isNu ? 'betaald' : 'onbekend' };
 }
@@ -107,7 +110,7 @@ const teVaak = () => weiger(429, 'te-vaak', 'Dit is te vaak geprobeerd. Wacht ee
 
 // Het antwoord is altijd hetzelfde, ook als we dit adres niet kennen. Zo kan niemand uitzoeken wie hier klant is.
 const NEUTRAAL = 'Hoort er een aankoop bij dit e-mailadres? Dan krijg je binnen een paar minuten een mail met een link. Kijk ook bij de ongewenste mail.';
-const padTerug = (pad) => (/^\/lesmateriaal(\/[a-z0-9-]{1,80})?$/.test(String(pad ?? '')) ? String(pad) : '');
+const padTerug = (pad) => (/^\/(lesmateriaal(\/[a-z0-9-]{1,80})?|losse-lessen|lespakketten|c1-c2(\/[a-z0-9-]{1,20})?)$/.test(String(pad ?? '')) ? String(pad) : '');
 const heeftBetaald = (koperId) => Boolean(rij("SELECT 1 FROM winkel_bestellingen WHERE koper_id = ? AND status = 'betaald' AND proef = ?", koperId, PROEF));
 function vraagLink({ email, terug }, ip) {
   const adres = netEmail(email);
@@ -141,4 +144,4 @@ function openLink({ code, onthoud }, koppen, ip) {
 }
 function ruimOp() { doe('DELETE FROM winkel_apparaten WHERE verloopt < ?', tijd()); }
 
-module.exports = { PROEF, DAG, GELDT, COOKIE, afdruk, apparaatVan, maakApparaat, koppelBestelling, vergeet, losGeldig, abonnementStand, rechtenVan, beoordeel, besteVersie, netEmail, telPoging, teVaak, NEUTRAAL, padTerug, heeftBetaald, vraagLink, maakLink, openLink, ruimOp };
+module.exports = { PROEF, DAG, GELDT, COOKIE, afdruk, apparaatVan, maakApparaat, koppelBestelling, vergeet, losGeldig, inPakket, abonnementStand, rechtenVan, beoordeel, besteVersie, netEmail, telPoging, teVaak, NEUTRAAL, padTerug, heeftBetaald, vraagLink, maakLink, openLink, ruimOp };

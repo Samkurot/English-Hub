@@ -20,7 +20,8 @@ const Schrijfbladen = (() => {
   // Op A1 en A2 staat er Nederlands bij
   const metHulp = (niveau) => ['a1', 'a2'].includes(niveau);
 
-  function handout(les, { nl = metHulp(les.niveau) } = {}) {
+  // Met antwoorden: false blijven de antwoorden op het laatste blokje weg. Zo is er ook een handout om uit te delen.
+  function handout(les, { nl = metHulp(les.niveau), antwoorden = true } = {}) {
     // Eén stuk uitleg: de kop, de tekst en daarna een tabel of voorbeeldzinnen
     const stukUitleg = (stuk, kop) => [
       { b: kop ? 'h2' : 'h3', t: kop ?? stuk.kop, nl: met(nl, stuk.nl) },
@@ -54,7 +55,7 @@ const Schrijfbladen = (() => {
       ...les.handoutOefening.vragen.flatMap((vraag, i) => [{ b: 'p', t: `*${i + 1}.* ${vraag}`, bijeen: true }, { b: 'lijnen', n: metHulp(les.niveau) ? 1 : 2 }]),
       { b: 'h2', t: '9. Checklist', nl: met(nl, 'Controleer je eigen brief') },
       { b: 'vink', items: paar(les.checklist, nl) },
-      { b: 'vak', kop: 'Possible answers to part 8', blokken: [{ b: 'ol', items: les.handoutOefening.antwoorden }] },
+      ...(antwoorden ? [{ b: 'vak', kop: 'Possible answers to part 8', blokken: [{ b: 'ol', items: les.handoutOefening.antwoorden }] }] : []),
     ];
   }
 

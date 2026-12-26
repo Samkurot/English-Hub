@@ -34,7 +34,8 @@ function nogDoen() {
   if (instellingen.proef || !Mollie.past()) uit.push({ wat: 'betaaldienst', tekst: 'Zet bij de instellingen van de server de sleutel MOLLIE_KEY. Voor echte betalingen begint hij met live_.' });
   if (Post.mist().length) uit.push({ wat: 'mail', tekst: `Zet bij de instellingen van de server: ${Post.mist().join(', ')}.` });
   if (!Instel.contact().mail) uit.push({ wat: 'contact', tekst: 'Vul bij Instellingen een e-mailadres in waar klanten je kunnen bereiken.' });
-  for (const [k, naam] of Object.entries(Instel.GOED)) if (!w.goedgekeurd[k]) uit.push({ wat: k, tekst: `Controleer en keur goed: ${naam.toLowerCase()}.` });
+  const vanWebsite = C.online().some((x) => !x.gratis && x.p.oefening);
+  for (const [k, naam] of Object.entries(Instel.GOED)) if (!w.goedgekeurd[k] && (k !== 'openbaar' || vanWebsite)) uit.push({ wat: k, tekst: `Controleer en keur goed: ${naam.toLowerCase()}.` });
   return uit;
 }
 const dienst = () => (instellingen.proef && !Mollie.past() ? Proefbank : Mollie), dienstVan = (naam) => (naam === 'mollie' ? Mollie : Proefbank);
@@ -49,13 +50,13 @@ function verkoop() {
 function aanbod(soort, item) {
   const w = Instel.winkel(), bedrag = soort === 'los' ? item.prijs : Instel.prijs('maand'), volgende = maandVerder(tijd(), 1);
   const regels = soort === 'los'
-    ? [`Je betaalt één keer ${euro(bedrag)}. Er volgt nooit vanzelf een nieuwe betaling.`, `Je krijgt alle bestanden van versie ${item.nummer}. Die versie kun je opnieuw downloaden.`, 'Je kunt meteen na de betaling downloaden.', 'Je vraagt ons om meteen te leveren. Daarom heb je na het downloaden geen 14 dagen bedenktijd meer.']
-    : [`Je betaalt ${euro(bedrag)} per maand. De eerste maand betaal je nu.`, `Het abonnement wordt elke maand vanzelf verlengd. De volgende betaling is op ${toonDag(dagVan(volgende))}.`, 'Je kunt alle gepubliceerde lespakketten downloaden, ook nieuwe.', 'Opzeggen kan elke dag, online, via “Abonnement beheren”. Je houdt toegang tot het einde van de maand die je hebt betaald.', 'Je hebt 14 dagen bedenktijd. Herroepen kan online, via “Koop ongedaan maken”.', 'Bestanden die je hebt gedownload, blijven van jou als het abonnement stopt.'];
-  return { soort, bedrag, titel: soort === 'los' ? item.titel : 'Maandabonnement: alle lespakketten', regels, volgende, btw: w.btw.bevestigd ? w.btw.tekst : '' };
+    ? [`Je betaalt één keer ${euro(bedrag)}. Er volgt nooit vanzelf een nieuwe betaling.`, `Je krijgt alle bestanden van versie ${item.nummer}${C.bevat(item).length ? `, met ${C.bevat(item).length === 1 ? 'de losse les die' : `de ${C.bevat(item).length} losse lessen die`} erin ${C.bevat(item).length === 1 ? 'zit' : 'zitten'}` : ''}. Die versie kun je opnieuw downloaden.`, 'Je kunt meteen na de betaling downloaden.', 'Je vraagt ons om meteen te leveren. Daarom heb je na het downloaden geen 14 dagen bedenktijd meer.']
+    : [`Je betaalt ${euro(bedrag)} per maand. De eerste maand betaal je nu.`, `Het abonnement wordt elke maand vanzelf verlengd. De volgende betaling is op ${toonDag(dagVan(volgende))}.`, 'Je kunt alle gepubliceerde losse lessen en lespakketten downloaden, ook nieuwe.', 'Opzeggen kan elke dag, online, via “Abonnement beheren”. Je houdt toegang tot het einde van de maand die je hebt betaald.', 'Je hebt 14 dagen bedenktijd. Herroepen kan online, via “Koop ongedaan maken”.', 'Bestanden die je hebt gedownload, blijven van jou als het abonnement stopt.'];
+  return { soort, bedrag, titel: soort === 'los' ? item.naam : 'Maandabonnement: alle lessen en lespakketten', regels, volgende, btw: w.btw.bevestigd ? w.btw.tekst : '' };
 }
 // De vinkjes op de controlepagina. Ze staan nooit van tevoren aan.
 const VINKJES = {
-  los: { voorwaarden: 'Ik ga akkoord met de verkoopvoorwaarden.', direct: 'Ik wil het lespakket meteen krijgen. Ik weet dat ik daarna geen 14 dagen bedenktijd meer heb.' },
+  los: { voorwaarden: 'Ik ga akkoord met de verkoopvoorwaarden.', direct: 'Ik wil de bestanden meteen krijgen. Ik weet dat ik daarna geen 14 dagen bedenktijd meer heb.' },
   maand: { voorwaarden: 'Ik ga akkoord met de verkoopvoorwaarden en met een betaling elke maand, tot ik opzeg.', direct: 'Ik wil meteen beginnen. Ik kan het abonnement 14 dagen lang herroepen.' },
 };
 
@@ -80,9 +81,9 @@ async function bestel(body, koppen, ip) {
 
   const email = T.netEmail(body.email);
   for (const k of Object.keys(VINKJES[soort])) if (body.akkoord?.[k] !== true) throw mis('Zet eerst de twee vinkjes. Zonder die vinkjes kunnen we je bestelling niet uitvoeren.');
-  if (soort === 'los' && item.gratis) throw weiger(409, 'gratis', 'Deze les is gratis. Je kunt hem meteen downloaden.', { naar: `/lesmateriaal/${item.slug}` });
+  if (soort === 'los' && item.gratis) throw weiger(409, 'gratis', 'Dit materiaal is gratis. Je kunt het meteen downloaden.', { naar: `/lesmateriaal/${item.slug}` });
   // Staat een bestand ook gratis op een openbare plek? Dan vragen we er geen geld voor.
-  if (soort === 'los' && item.bestanden.some((x) => Openbaar.plekVan(bestandRij(x.id)))) throw weiger(409, 'openbaar', 'Dit lespakket is nu niet te koop. Er is niets besteld.', { naar: `/lesmateriaal/${item.slug}` });
+  if (soort === 'los' && Openbaar.telt(item.p) && item.bestanden.some((x) => Openbaar.plekVan(bestandRij(x.id)))) throw weiger(409, 'openbaar', 'Dit materiaal is nu niet te koop. Er is niets besteld.', { naar: `/lesmateriaal/${item.slug}` });
   if (soort === 'los' ? T.beoordeel(rechten, item).mag : rechten.abonnement) throw weiger(409, 'al-toegang', 'Je hebt hier al toegang toe. Je hoeft niet nog een keer te betalen.', { naar: item ? `/lesmateriaal/${item.slug}` : '/mijn-aankopen' });
   if (!T.telPoging('bestel-ip', ip, 20)) throw T.teVaak();
   const wat = aanbod(soort, item);
@@ -92,7 +93,7 @@ async function bestel(body, koppen, ip) {
   const oudeKoper = rij('SELECT * FROM winkel_kopers WHERE email = ?', email);
   if (oudeKoper) {
     const eerder = rijen("SELECT * FROM winkel_bestellingen WHERE koper_id = ? AND proef = ? AND soort = ? AND status = 'betaald'", oudeKoper.id, PROEF, soort);
-    const heeft = soort === 'los' ? eerder.some((b) => b.versie_id === item.versie && T.losGeldig(b.id)) : eerder.some((b) => { const a = rij('SELECT * FROM winkel_abonnementen WHERE bestelling_id = ?', b.id); return a && T.abonnementStand(a).actief; });
+    const heeft = soort === 'los' ? eerder.some((b) => (b.versie_id === item.versie || T.inPakket(b.versie_id).some((x) => x.versie === item.versie)) && T.losGeldig(b.id)) : eerder.some((b) => { const a = rij('SELECT * FROM winkel_abonnementen WHERE bestelling_id = ?', b.id); return a && T.abonnementStand(a).actief; });
     if (heeft) { if (T.telPoging('link-mail', email, 3)) Post.zetKlaar(oudeKoper.id, 'dubbel', { titel: wat.titel, terug: item ? `/lesmateriaal/${item.slug}` : '' }); return { uit: { dubbel: true, tekst: DUBBEL }, cookie: null }; }
     // Nog bezig met dezelfde bestelling, op ditzelfde apparaat? Dan gaan we daarmee verder.
     const open = rijen("SELECT * FROM winkel_bestellingen WHERE koper_id = ? AND proef = ? AND soort = ? AND status = 'open' AND bedrag = ? AND (versie_id IS ?) AND betaal_ref IS NOT NULL ORDER BY gemaakt DESC", oudeKoper.id, PROEF, soort, wat.bedrag, soort === 'los' ? item.versie : null).find((b) => opApparaat(rechten.apparaat, b.id));

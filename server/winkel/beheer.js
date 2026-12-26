@@ -6,7 +6,7 @@
 // Een geheime toegangslink komt hier nooit in beeld. Je kunt alleen een nieuwe laten sturen naar het adres van de bestelling.
 
 const { rij, rijen, doe } = require('../database');
-const { nieuwId, nietGevonden, nu } = require('../hulp');
+const { nietGevonden, nu } = require('../hulp');
 const { proef } = require('../instellingen');
 const { mis, weiger, veld, kies, centen, getal, dag, vandaag, plusDagen, beginVan, eindVan, dagVan, toonDag, tel, blader } = require('../admin/basis');
 const Rechten = require('../admin/rechten');
@@ -34,7 +34,7 @@ const eigenBedrag = (waarde) => (waarde === null || waarde === undefined || Stri
 
 // ==================== GRATIS EN BETAALD ====================
 
-const kort = (x) => ({ id: x.id, titel: x.titel, slug: x.slug, gratis: x.gratis, prijs: x.prijs, eigenPrijs: x.eigenPrijs, voor: C.voorWie(x.p), niveau: C.niveauVan(x.p), vaardigheden: x.p.vaardigheden, kopers: Materiaal.kopersVan(x.id).length });
+const kort = (x) => ({ id: x.id, titel: x.naam, slug: x.slug, pakket: x.pakket, soort: x.p.soort === 'les' ? 'Losse les' : 'Lespakket', gratis: x.gratis, prijs: x.prijs, eigenPrijs: x.eigenPrijs, voor: C.voorWie(x.p), niveau: C.niveauVan(x.p), vaardigheden: x.p.vaardigheden, kopers: Materiaal.kopersVan(x.id).length });
 const titelVan = (id) => rij('SELECT titel FROM bibliotheek WHERE id = ?', id)?.titel ?? 'een les die niet meer bestaat';
 function aanbod(ik) {
   eis(ik);
@@ -45,25 +45,25 @@ function aanbod(ik) {
     return { nr: w.nr, op: w.gemaakt, wie: w.wie, wat: isLijst ? 'Gratis lessen' : titelVan(w.sleutel.slice(4)), voor: zeg(voor), na: zeg(na), herstel: isLijst ? { soort: 'winkel-gratis', gegevens: voor } : { soort: 'winkel-toegang', gegevens: { les: w.sleutel.slice(4), ...voor } } };
   });
   return {
-    prijzen: { los: nuPrijs('los'), maand: nuPrijs('maand') }, aantal: Instel.winkel().gratisAantal, gratis: C.gratisLessen().map(kort), betaald: online.filter((x) => !x.gratis).map(kort).sort((a, b) => a.titel.localeCompare(b.titel)),
+    prijzen: { les: nuPrijs('les'), los: nuPrijs('los'), maand: nuPrijs('maand') }, aantal: Instel.winkel().gratisAantal, gratis: C.gratisLessen().map(kort), betaald: online.filter((x) => !x.gratis).map(kort).sort((a, b) => a.titel.localeCompare(b.titel)),
     prijslijst: lijst.map((p) => ({ id: p.id, soort: p.soort, bedrag: p.bedrag, vanaf: p.vanaf, gemaakt: p.gemaakt, wie: p.wie, stand: p.vervallen_op ? 'vervallen' : p.vanaf > tijd() ? 'gepland' : p.id === lijst.find((x) => x.soort === p.soort && !x.vervallen_op && x.vanaf <= tijd())?.id ? 'nu' : 'eerder' })),
     wijzigingen, abonnees: Materiaal.lopend().length, bibliotheek: Instel.isBibliotheek(), nu: dagVan(tijd()),
   };
 }
-const staatBuiten = (id) => { const x = C.opId(id); return x?.bestanden.find((b) => Openbaar.plekVan(Pakket.bestandRij(b.id))) ?? null; };
-// Eén les: gratis of betaald, met een eigen prijs of de standaardprijs
+const staatBuiten = (id) => { const x = C.opId(id); return x && Openbaar.telt(x.p) ? x.bestanden.find((b) => Openbaar.plekVan(Pakket.bestandRij(b.id))) ?? null : null; };
+// Eén les of pakket: gratis of betaald, met een eigen prijs of de standaardprijs
 function leesToegang(gegevens) {
-  const les = rij(`SELECT b.id, b.titel, b.versie_id, b.status FROM bibliotheek b WHERE b.id = ? AND ${Bibliotheek.IS_PAKKET}`, String(gegevens.les ?? ''));
+  const les = rij(`SELECT b.id, b.titel, b.versie_id, b.status, b.werk FROM bibliotheek b WHERE b.id = ? AND ${Bibliotheek.IS_PAKKET}`, String(gegevens.les ?? ''));
   if (!les) throw nietGevonden();
-  const a = C.aanbodVan(les.id), gratis = gegevens.gratis === true || gegevens.gratis === 1, prijs = gratis ? a.prijs : eigenBedrag(gegevens.prijs);
-  return { les, a, gratis, prijs, oud: a.gratis ? 0 : a.prijs ?? Instel.prijs('los'), nieuw: gratis ? 0 : prijs ?? Instel.prijs('los') };
+  const standaard = Instel.standaard(JSON.parse(les.werk).pakket), a = C.aanbodVan(les.id), gratis = gegevens.gratis === true || gegevens.gratis === 1, prijs = gratis ? a.prijs : eigenBedrag(gegevens.prijs);
+  return { les, a, gratis, prijs, wat: Pakket.woorden(JSON.parse(les.werk).pakket), oud: a.gratis ? 0 : a.prijs ?? standaard, nieuw: gratis ? 0 : prijs ?? standaard };
 }
 // Wat verandert er op elke plek? De website, de zip en de betaalpagina rekenen allemaal met dezelfde gegevens.
-function watVerandert(titel, gratis, geld, online) {
+function watVerandert(titel, gratis, geld, online, wat) {
   if (!online) return [`“${titel}” staat nog niet online. De keuze geldt vanaf het moment dat je hem publiceert.`];
   return gratis
     ? ['Homepage en “Gratis lessen”: de les staat er meteen bij.', 'Leskaart en filters: er staat “Gratis” op.', 'Lespagina: de knop wordt “Gratis downloaden”.', 'Zip: iedereen kan hem downloaden, ook het antwoordmodel. Zonder e-mailadres.', 'Betaalpagina: je kunt deze les niet meer kopen.']
-    : ['Homepage en “Gratis lessen”: de les verdwijnt daar meteen.', `Leskaart en filters: er staat ${geld} op.`, `Lespagina: de knoppen worden “Koop deze les voor ${geld}” en “Alle lessen voor ${euro(Instel.prijs('maand'))} per maand”.`, 'Zip: alleen nog voor kopers en abonnees. Een gedeelde downloadlink stopt meteen.', `Betaalpagina: je kunt de les kopen voor ${geld}.`];
+    : ['Homepage en “Gratis lessen”: de les verdwijnt daar meteen.', `Leskaart en filters: er staat ${geld} op.`, `Lespagina: de knoppen worden “Koop ${wat.deze} voor ${geld}” en “Alle lessen voor ${euro(Instel.prijs('maand'))} per maand”.`, 'Zip: alleen nog voor kopers en abonnees. Een gedeelde downloadlink stopt meteen.', `Betaalpagina: je kunt de les kopen voor ${geld}.`];
 }
 const bestaandeKopers = (id) => { const n = Materiaal.kopersVan(id).length; return n ? `${tel(n, 'koper houdt', 'kopers houden')} toegang tot de versie die is gekocht. Oude bestellingen en bedragen veranderen niet.` : 'Niemand heeft deze les los gekocht.'; };
 function voorGratis(gegevens) {
@@ -75,9 +75,9 @@ const zelfdeRij = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 // ==================== PRIJZEN ====================
 
-const NAAM = { los: 'Los lespakket', maand: 'Maandabonnement' };
+const NAAM = { les: 'Losse les', los: 'Compleet lespakket', maand: 'Maandabonnement' };
 function voorPrijs(gegevens) {
-  const soort = kies(gegevens.soort, ['los', 'maand'], 'soort prijs'), nieuw = typeof gegevens.bedrag === 'number' ? getal(gegevens.bedrag, 'Prijs', { min: 50, max: 50000 }) : bedrag(gegevens.bedrag, 'Prijs'), d = dag(gegevens.vanaf, 'Gaat in op', true), later = d !== null && d > dagVan(tijd());
+  const soort = kies(gegevens.soort, Object.keys(NAAM), 'soort prijs'), nieuw = typeof gegevens.bedrag === 'number' ? getal(gegevens.bedrag, 'Prijs', { min: 50, max: 50000 }) : bedrag(gegevens.bedrag, 'Prijs'), d = dag(gegevens.vanaf, 'Gaat in op', true), later = d !== null && d > dagVan(tijd());
   if (d !== null && d < dagVan(tijd())) throw mis('Kies vandaag of een dag in de toekomst.');
   return { soort, nieuw, later, d, oud: Instel.prijs(soort) };
 }
@@ -167,7 +167,7 @@ function overzicht(ik) {
   const online = C.online(), [concept] = [rij(`SELECT COUNT(*) AS n FROM bibliotheek b WHERE ${Bibliotheek.IS_PAKKET} AND b.status IN ('concept', 'controle', 'ingepland')`).n], van = plusDagen(vandaag(), -29);
   return {
     weergave: Instel.weergave(), verkoop: Betalen.verkoop(), nogDoen: Betalen.nogDoen(), dienst: Betalen.dienst().naam, pauze: Instel.winkel().verkoopPauze, signalen: signalen(), startcollectie: Materiaal.startcollectie().filter((p) => !p.les),
-    aantallen: { online: online.length, gratis: online.filter((x) => x.gratis).length, betaald: online.filter((x) => !x.gratis).length, concept, abonnees: Materiaal.lopend().length }, maand: cijfers(ik, { van, tot: vandaag() }).totaal, prijzen: { los: Instel.prijs('los'), maand: Instel.prijs('maand') }, gratisAantal: Instel.winkel().gratisAantal,
+    aantallen: { online: online.length, gratis: online.filter((x) => x.gratis).length, betaald: online.filter((x) => !x.gratis).length, concept, abonnees: Materiaal.lopend().length }, maand: cijfers(ik, { van, tot: vandaag() }).totaal, prijzen: { les: Instel.prijs('les'), los: Instel.prijs('los'), maand: Instel.prijs('maand') }, gratisAantal: Instel.winkel().gratisAantal,
   };
 }
 // Alles per periode. Eén betaling heeft één nummer, dus die telt nooit dubbel. Test en echt staan nooit door elkaar.
@@ -195,7 +195,7 @@ function cijfers(ik, vraag) {
 function instellingen(ik) {
   eis(ik);
   const { revisie, ...w } = Instel.winkel(), online = C.online();
-  return { ...w, revisie, keuren: Object.entries(Instel.GOED).map(([sleutel, naam]) => ({ sleutel, naam, op: w.goedgekeurd[sleutel] })), nogDoen: Betalen.nogDoen(), verkoop: Betalen.verkoop(), contact: Instel.contact(), lessen: online.map((x) => ({ id: x.id, titel: x.titel })), vaardigheden: Pakket.VAARDIGHEDEN.map((v) => ({ naam: v, aantal: online.filter((x) => x.p.vaardigheden.includes(v)).length })), prijzen: { los: Instel.prijs('los'), maand: Instel.prijs('maand') }, leeg: Instel.LEEG, magContact: Rechten.mag(ik, 'instellingen') };
+  return { ...w, revisie, keuren: Object.entries(Instel.GOED).map(([sleutel, naam]) => ({ sleutel, naam, op: w.goedgekeurd[sleutel] })), nogDoen: Betalen.nogDoen(), verkoop: Betalen.verkoop(), contact: Instel.contact(), lessen: online.map((x) => ({ id: x.id, titel: x.titel })), vaardigheden: Pakket.VAARDIGHEDEN.map((v) => ({ naam: v, aantal: online.filter((x) => x.p.vaardigheden.includes(v)).length })), prijzen: { les: Instel.prijs('les'), los: Instel.prijs('los'), maand: Instel.prijs('maand') }, leeg: Instel.LEEG, magContact: Rechten.mag(ik, 'instellingen') };
 }
 function bewaar(ik, soort, body) { eis(ik); const { voor, na } = Instel.bewaar(ik, soort, body); leg(ik, { handeling: `docentenbibliotheek: ${soort} aangepast`, soort: 'winkel', id: soort, voor: { velden: Object.keys(voor) }, na: { velden: Object.keys(na) } }); return { revisie: Instel.winkel().revisie }; }
 // Wie merkt er iets van als we van weergave wisselen? Alleen aantallen.
@@ -218,9 +218,9 @@ async function stuurTerug(p, cent) {
 
 voegToe({
   'winkel-toegang': actie((g) => {
-    const { les, a, gratis, prijs, oud, nieuw } = leesToegang(g), online = Boolean(C.opId(les.id)), wissel = Boolean(a.gratis) !== gratis, buiten = !gratis && staatBuiten(les.id), straks = C.gratisLessen().filter((x) => x.id !== les.id).length + (gratis && online ? 1 : 0), doel = Instel.winkel().gratisAantal;
+    const { les, a, gratis, prijs, oud, nieuw, wat } = leesToegang(g), online = Boolean(C.opId(les.id)), wissel = Boolean(a.gratis) !== gratis, buiten = !gratis && staatBuiten(les.id), straks = C.gratisLessen().filter((x) => x.id !== les.id).length + (gratis && online ? 1 : 0), doel = Instel.winkel().gratisAantal;
     return { titel: wissel ? (gratis ? 'Les gratis maken' : 'Les betaald maken') : 'Prijs van de les veranderen', knop: 'Sla op', object: { soort: 'les', id: les.id, naam: les.titel },
-      gevolgen: [...(wissel ? watVerandert(les.titel, gratis, euro(nieuw), online) : [`De prijs wordt ${euro(nieuw)}. Nu is dat ${euro(oud)}. Dit geldt voor nieuwe bestellingen.`]), bestaandeKopers(les.id), 'Lopende abonnementen veranderen niet.', ...(wissel && online && straks !== doel ? [`Er zijn dan ${tel(straks, 'gratis les', 'gratis lessen')}. Je wilde er ${doel}.`] : []), ...(!gratis && nieuw >= Instel.prijs('maand') ? ['Let op: deze ene les is dan duurder dan een hele maand abonnement.'] : [])],
+      gevolgen: [...(wissel ? watVerandert(les.titel, gratis, euro(nieuw), online, wat) : [`De prijs wordt ${euro(nieuw)}. Nu is dat ${euro(oud)}. Dit geldt voor nieuwe bestellingen.`]), bestaandeKopers(les.id), 'Lopende abonnementen veranderen niet.', ...(wissel && online && straks !== doel ? [`Er zijn dan ${tel(straks, 'gratis les', 'gratis lessen')}. Je wilde er ${doel}.`] : []), ...(!gratis && nieuw >= Instel.prijs('maand') ? ['Let op: deze ene les is dan duurder dan een hele maand abonnement.'] : [])],
       aantallen: [['Kopers van deze les', Materiaal.kopersVan(les.id).length], ['Lopende abonnementen', Materiaal.lopend().length], ['Gratis lessen straks', straks]], herstel: 'Ja. In de geschiedenis staat een knop om dit terug te zetten.', kan: (wissel || prijs !== a.prijs) && !buiten, waarom: buiten ? `${buiten.naam} staat ook in een openbare map van de website. Haal het daar eerst weg. Anders betaalt iemand voor iets dat gratis op internet staat.` : 'Er verandert niets.' };
   }, (ik, g) => {
     const { les, a, gratis, prijs } = leesToegang(g), plek = gratis ? (a.gratis ? a.plek : (rij('SELECT MAX(plek) AS n FROM winkel_aanbod WHERE gratis = 1').n ?? 0) + 1) : 0, voor = { gratis: a.gratis === 1, prijs: a.prijs }, na = { gratis, prijs };
@@ -231,7 +231,7 @@ voegToe({
   'winkel-gratis': actie((g) => {
     const { ids, aantal, nuGratis, gekozen, weg, erbij } = voorGratis(g), mist = ids.filter((_, i) => !gekozen[i]), kopers = weg.reduce((n, x) => n + Materiaal.kopersVan(x.id).length, 0), buiten = weg.find((x) => staatBuiten(x.id)), maand = euro(Instel.prijs('maand'));
     return { titel: 'Gratis lessen veranderen', knop: 'Sla de keuze op', object: { soort: 'winkel', id: 'gratis', naam: 'Gratis lessen' },
-      gevolgen: [`Homepage en “Gratis lessen”: ${gekozen.filter(Boolean).map((x) => `“${x.titel}”`).join(', ') || 'geen lessen'}. In deze volgorde.`, ...erbij.map((x) => `“${x.titel}” wordt gratis. Iedereen kan de zip downloaden, ook het antwoordmodel. Kopen kan niet meer.`), ...weg.map((x) => `“${x.titel}” wordt betaald. Op de kaart en de lespagina staat ${euro(x.eigenPrijs ?? Instel.prijs('los'))} of ${maand} per maand. Een gedeelde downloadlink stopt meteen.`), 'Wie eerder iets kocht, houdt toegang. Lopende abonnementen veranderen niet.'],
+      gevolgen: [`Homepage en “Gratis lessen”: ${gekozen.filter(Boolean).map((x) => `“${x.titel}”`).join(', ') || 'geen lessen'}. In deze volgorde.`, ...erbij.map((x) => `“${x.titel}” wordt gratis. Iedereen kan de zip downloaden, ook het antwoordmodel. Kopen kan niet meer.`), ...weg.map((x) => `“${x.titel}” wordt betaald. Op de kaart en de lespagina staat ${euro(x.eigenPrijs ?? Instel.standaard(x.p))} of ${maand} per maand. Een gedeelde downloadlink stopt meteen.`), 'Wie eerder iets kocht, houdt toegang. Lopende abonnementen veranderen niet.'],
       aantallen: [['Gratis lessen nu', nuGratis.length], ['Gratis lessen straks', ids.length], ['Eerdere kopers van een les die betaald wordt', kopers]], herstel: 'Ja. In de geschiedenis staat een knop om de vorige keuze terug te zetten.',
       kan: !mist.length && ids.length === aantal && !buiten && !(zelfdeRij(ids, nuGratis.map((x) => x.id)) && aantal === Instel.winkel().gratisAantal), waarom: mist.length ? `“${titelVan(mist[0])}” staat nu niet online. Publiceer die les eerst, of kies een andere.` : ids.length !== aantal ? `Je koos ${tel(ids.length, 'les', 'lessen')}, maar je wilt er ${aantal}. Kies er meer of minder, of verander het aantal.` : buiten ? `Een bestand van “${buiten.titel}” staat ook in een openbare map van de website. Die les kun je daarom nu niet betaald maken.` : 'Er verandert niets.' };
   }, (ik, g) => {
@@ -250,19 +250,19 @@ voegToe({
   'winkel-vrijgeven': actie((g) => { const { les, a } = leesToegang({ ...g, gratis: false, prijs: null }); return { titel: 'Les weer vrijgeven', knop: 'Geef vrij', object: { soort: 'les', id: les.id, naam: les.titel }, gevolgen: ['Kopers en abonnees kunnen de les weer downloaden.', les.versie_id ? 'De les staat meteen weer in de bibliotheek.' : 'De les staat nog niet in de bibliotheek. Publiceer hem daarna opnieuw.'], herstel: 'Ja.', kan: Boolean(a.ingetrokken_op), waarom: 'Deze les is niet ingetrokken.' }; },
     (ik, g) => { const { les } = leesToegang({ ...g, gratis: false, prijs: null }); doe("UPDATE winkel_aanbod SET ingetrokken_op = NULL, intrekreden = '', gewijzigd = ?, door = ?, revisie = revisie + 1 WHERE les_id = ?", nu(), ik.id, les.id); return { na: { ingetrokken: false } }; }, { reden: true }),
   'winkel-prijs': actie((g) => {
-    const { soort, nieuw, later, d, oud } = voorPrijs(g), eigen = C.online().filter((x) => !x.gratis && x.eigenPrijs !== null).length, abonnees = Materiaal.lopend().length;
+    const { soort, nieuw, later, d, oud } = voorPrijs(g), eigen = C.online().filter((x) => !x.gratis && x.eigenPrijs !== null && x.pakket === (soort === 'los')).length, abonnees = Materiaal.lopend().length;
     return { titel: `${NAAM[soort]}: prijs veranderen`, knop: later ? 'Plan de prijs in' : 'Verander de prijs', object: { soort: 'winkel', id: `prijs-${soort}`, naam: NAAM[soort] },
-      gevolgen: [`De prijs wordt ${euro(nieuw)}${soort === 'maand' ? ' per maand' : ''}. Nu is dat ${euro(oud)}.`, later ? `Dit gaat in op ${toonDag(d)}. Tot die dag verandert er niets.` : 'Dit geldt meteen, op elke plek van de website.', 'Het geldt alleen voor nieuwe bestellingen. Eerdere bestellingen houden hun eigen bedrag.', ...(soort === 'maand' ? [abonnees ? `${tel(abonnees, 'lopend abonnement houdt', 'lopende abonnementen houden')} de oude prijs.` : 'Er lopen nu geen abonnementen.'] : eigen ? [`${tel(eigen, 'les heeft', 'lessen hebben')} een eigen prijs. Die verandert niet mee.`] : []), ...(soort === 'los' && nieuw >= Instel.prijs('maand') ? ['Let op: één les is dan duurder dan een hele maand abonnement.'] : [])],
+      gevolgen: [`De prijs wordt ${euro(nieuw)}${soort === 'maand' ? ' per maand' : ''}. Nu is dat ${euro(oud)}.`, later ? `Dit gaat in op ${toonDag(d)}. Tot die dag verandert er niets.` : 'Dit geldt meteen, op elke plek van de website.', 'Het geldt alleen voor nieuwe bestellingen. Eerdere bestellingen houden hun eigen bedrag.', ...(soort === 'maand' ? [abonnees ? `${tel(abonnees, 'lopend abonnement houdt', 'lopende abonnementen houden')} de oude prijs.` : 'Er lopen nu geen abonnementen.'] : eigen ? [`${soort === 'los' ? tel(eigen, 'lespakket heeft', 'lespakketten hebben') : tel(eigen, 'losse les heeft', 'losse lessen hebben')} een eigen prijs. Die verandert niet mee.`] : []), ...(soort !== 'maand' && nieuw >= Instel.prijs('maand') ? [`Let op: ${soort === 'los' ? 'één lespakket' : 'één losse les'} is dan duurder dan een hele maand abonnement.`] : [])],
       aantallen: [['Lopende abonnementen', abonnees]], herstel: 'Ja. In de prijsgeschiedenis kun je een oude prijs weer kiezen.', kan: later || nieuw !== oud, waarom: 'Dit is al de prijs van nu.' };
-  }, (ik, g) => { const { soort, nieuw, later, d, oud } = voorPrijs(g); doe('INSERT INTO winkel_prijzen (id, soort, bedrag, vanaf, gemaakt, door) VALUES (?, ?, ?, ?, ?, ?)', nieuwId(), soort, nieuw, later ? beginVan(d) : tijd(), nu(), ik.id); return { voor: { prijs: oud }, na: { prijs: nieuw, vanaf: later ? d : 'meteen' } }; }),
-  'winkel-prijs-weg': actie((g) => { const p = rij('SELECT * FROM winkel_prijzen WHERE id = ?', String(g.prijs ?? '')); if (!p) throw nietGevonden(); return { titel: 'Geplande prijs weghalen', knop: 'Haal weg', object: { soort: 'winkel', id: `prijs-${p.soort}`, naam: NAAM[p.soort] }, gevolgen: [`De prijs van ${euro(p.bedrag)} gaat niet in. De prijs van nu blijft gelden.`], herstel: 'Ja, je kunt de prijs opnieuw inplannen.', kan: p.vanaf > tijd() && !p.vervallen_op, waarom: 'Deze prijs is al ingegaan of al weggehaald.' }; },
-    (ik, g) => { doe('UPDATE winkel_prijzen SET vervallen_op = ? WHERE id = ?', nu(), String(g.prijs)); return { na: { vervallen: true } }; }),
+  }, (ik, g) => { const { soort, nieuw, later, d, oud } = voorPrijs(g); Instel.zetPrijs(soort, nieuw, later ? beginVan(d) : tijd(), ik.id); return { voor: { prijs: oud }, na: { prijs: nieuw, vanaf: later ? d : 'meteen' } }; }),
+  'winkel-prijs-weg': actie((g) => { const p = Instel.prijsRij(g.prijs); if (!p) throw nietGevonden(); return { titel: 'Geplande prijs weghalen', knop: 'Haal weg', object: { soort: 'winkel', id: `prijs-${p.soort}`, naam: NAAM[p.soort] }, gevolgen: [`De prijs van ${euro(p.bedrag)} gaat niet in. De prijs van nu blijft gelden.`], herstel: 'Ja, je kunt de prijs opnieuw inplannen.', kan: p.vanaf > tijd() && !p.vervallen_op, waarom: 'Deze prijs is al ingegaan of al weggehaald.' }; },
+    (ik, g) => { Instel.vervalPrijs(Instel.prijsRij(g.prijs)); return { na: { vervallen: true } }; }),
 
   'winkel-link': actie((g) => { const b = Betalen.bestellingVan(g.bestelling), k = b && rij('SELECT * FROM winkel_kopers WHERE id = ?', b.koper_id); if (!b) throw nietGevonden(); return { titel: 'Nieuwe toegangslink sturen', knop: 'Stuur de link', object: bestelObject(b), gevolgen: [`Er gaat een mail naar ${k.email}. Dat is het adres van de bestelling. Je kunt hier geen ander adres kiezen.`, 'De link werkt 30 minuten en één keer. Jij ziet de link zelf niet.'], herstel: 'Niet nodig. Zonder de link gebeurt er niets.', kan: T.heeftBetaald(b.koper_id), waarom: 'Bij dit adres hoort nog geen betaalde bestelling.' }; },
     (ik, g) => { const b = Betalen.bestellingVan(g.bestelling); Post.zetKlaar(b.koper_id, 'toegangslink', { terug: '' }); return { na: { verstuurd: true } }; }),
   'winkel-terugbetalen': actie((g) => {
     const p = haalBetaling(g.betaling), rest = kanTerug(p), cent = g.bedrag === undefined || String(g.bedrag).trim() === '' ? rest : centen(g.bedrag, 'Bedrag', { min: 1, max: 1e7 }), alles = cent >= rest;
-    return { titel: 'Geld terugbetalen', knop: `Betaal ${euro(cent)} terug`, object: { soort: 'bestelling', id: p.bestelling_id, naam: p.nummer }, gevolgen: [`${euro(cent)} gaat terug naar de koper, via de betaaldienst.${PROEF ? ' Dit is de testomgeving: er gaat geen echt geld om.' : ''}`, alles ? (p.soort === 'los' ? 'Alles is dan terugbetaald. De toegang tot dit lespakket stopt.' : 'De maand van deze betaling is dan terugbetaald. De toegang van die maand stopt.') : 'De koper houdt toegang, want je betaalt maar een deel terug.', 'De koper krijgt hier een mail over.', ...(p.soort === 'maand' ? ['Het abonnement zelf stopt hier niet mee. Zeg het ook op als dat de bedoeling is.'] : [])], aantallen: [['Betaald', euro(p.bedrag)], ['Al terugbetaald', euro(p.terugbetaald)]], herstel: 'Nee. Een terugbetaling kun je niet ongedaan maken.', kan: rest > 0 && cent <= rest, waarom: rest <= 0 ? 'Van deze betaling kan niets meer terug.' : `Er kan nog hoogstens ${euro(rest)} terug.` };
+    return { titel: 'Geld terugbetalen', knop: `Betaal ${euro(cent)} terug`, object: { soort: 'bestelling', id: p.bestelling_id, naam: p.nummer }, gevolgen: [`${euro(cent)} gaat terug naar de koper, via de betaaldienst.${PROEF ? ' Dit is de testomgeving: er gaat geen echt geld om.' : ''}`, alles ? (p.soort === 'los' ? 'Alles is dan terugbetaald. De toegang tot dit materiaal stopt.' : 'De maand van deze betaling is dan terugbetaald. De toegang van die maand stopt.') : 'De koper houdt toegang, want je betaalt maar een deel terug.', 'De koper krijgt hier een mail over.', ...(p.soort === 'maand' ? ['Het abonnement zelf stopt hier niet mee. Zeg het ook op als dat de bedoeling is.'] : [])], aantallen: [['Betaald', euro(p.bedrag)], ['Al terugbetaald', euro(p.terugbetaald)]], herstel: 'Nee. Een terugbetaling kun je niet ongedaan maken.', kan: rest > 0 && cent <= rest, waarom: rest <= 0 ? 'Van deze betaling kan niets meer terug.' : `Er kan nog hoogstens ${euro(rest)} terug.` };
   }, async (ik, g) => { const p = haalBetaling(g.betaling), cent = g.bedrag === undefined || String(g.bedrag).trim() === '' ? kanTerug(p) : centen(g.bedrag, 'Bedrag'); await stuurTerug(p, cent); return { voor: { terugbetaald: p.terugbetaald }, na: { terugbetaald: p.terugbetaald + cent } }; }, { wacht: true, opnieuw: true, reden: true }),
   'winkel-stop': actie((g) => {
     const a = haalAbonnement(g.abonnement), s = T.abonnementStand(a), meteen = g.meteen === true;
@@ -272,7 +272,7 @@ voegToe({
   'winkel-herroeping': actie((g) => {
     const h = haalHerroeping(g.herroeping), ja = kies(g.keuze, ['ja', 'nee'], 'uitkomst') === 'ja', p = rij('SELECT * FROM winkel_betalingen WHERE ref = ?', h.betaal_ref), rest = p ? kanTerug(p) : 0;
     veld(g.tekst, 'bericht aan de koper', { max: 1000 });
-    return { titel: ja ? 'Herroeping toekennen' : 'Herroeping afwijzen', knop: ja ? 'Ken toe' : 'Wijs af', object: { soort: 'bestelling', id: h.bestelling_id, naam: h.bestelnummer }, gevolgen: [...(ja ? [rest ? `De eerste betaling gaat terug: ${euro(rest)}.${PROEF ? ' Dit is de testomgeving: er gaat geen echt geld om.' : ''}` : 'Er is niets meer om terug te betalen.', h.soort === 'maand' ? 'Het abonnement en de toegang stoppen meteen.' : 'De toegang tot dit lespakket stopt.'] : ['Er verandert niets aan de bestelling en de toegang.']), 'De koper krijgt jouw bericht per mail.'], herstel: ja ? 'Nee. Een terugbetaling kun je niet ongedaan maken.' : 'Nee, het bericht is dan verstuurd. Je kunt later nog wel geld terugbetalen.', opnieuw: ja && rest > 0, kan: h.status === 'nieuw', waarom: 'Dit verzoek is al afgehandeld.' };
+    return { titel: ja ? 'Herroeping toekennen' : 'Herroeping afwijzen', knop: ja ? 'Ken toe' : 'Wijs af', object: { soort: 'bestelling', id: h.bestelling_id, naam: h.bestelnummer }, gevolgen: [...(ja ? [rest ? `De eerste betaling gaat terug: ${euro(rest)}.${PROEF ? ' Dit is de testomgeving: er gaat geen echt geld om.' : ''}` : 'Er is niets meer om terug te betalen.', h.soort === 'maand' ? 'Het abonnement en de toegang stoppen meteen.' : 'De toegang tot dit materiaal stopt.'] : ['Er verandert niets aan de bestelling en de toegang.']), 'De koper krijgt jouw bericht per mail.'], herstel: ja ? 'Nee. Een terugbetaling kun je niet ongedaan maken.' : 'Nee, het bericht is dan verstuurd. Je kunt later nog wel geld terugbetalen.', opnieuw: ja && rest > 0, kan: h.status === 'nieuw', waarom: 'Dit verzoek is al afgehandeld.' };
   }, async (ik, g) => {
     const h = haalHerroeping(g.herroeping), ja = g.keuze === 'ja', tekst = veld(g.tekst, 'bericht aan de koper', { max: 1000 });
     if (ja) {
@@ -292,8 +292,8 @@ voegToe({
   'winkel-weergave': actie((g) => {
     const naar = kies(g.keuze, ['bibliotheek', 'vorig'], 'weergave'), k = klanten(), n = C.online().length;
     return { titel: naar === 'bibliotheek' ? 'Docentenbibliotheek openen voor bezoekers' : 'Terug naar de vorige weergave', knop: naar === 'bibliotheek' ? 'Open de docentenbibliotheek' : 'Zet de vorige weergave terug', object: { soort: 'winkel', id: 'weergave', naam: 'Openbare weergave' },
-      gevolgen: naar === 'bibliotheek' ? ['Bezoekers zien de docentenbibliotheek: zoeken, bekijken, gratis downloaden en kopen.', 'De vorige pagina’s verdwijnen voor bezoekers zonder account. Ook links die je eerder deelde, zoals naar een les of een werkblad, geven dan een uitlegpagina.', `Wie een account heeft, kan gewoon inloggen. Klassen, QR-codes, resultaten en contracten blijven werken: ${tel(k.docenten, 'docent', 'docenten')} en ${tel(k.leerlingen, 'leerling', 'leerlingen')} in ${tel(k.klassen, 'klas', 'klassen')}.`, ...(k.contracten ? [`${tel(k.contracten, 'school heeft', 'scholen hebben')} een lopend contract. Vertel hun vooraf dat de homepage verandert, en dat ze inloggen via /inloggen.html.`] : []), 'Er wordt niets verwijderd.'] : ['Bezoekers zien weer de vorige homepage, met Grammar, Reading en Writing.', 'De docentenbibliotheek is niet meer te zien. Nieuwe aankopen kunnen dan niet.', 'Wie al iets kocht, kan er nog bij via “Al betaald?”. Lopende abonnementen lopen door.', 'Er wordt niets verwijderd. Lessen, prijzen en bestellingen blijven bewaard.'],
-      aantallen: [['Lespakketten online', n], ['Scholen met een lopend contract', k.contracten], ['Klassen', k.klassen]], herstel: 'Ja, met dezelfde schakelaar. Dat werkt meteen.', kan: naar !== Instel.weergave() && (naar === 'vorig' || n > 0), waarom: naar === Instel.weergave() ? 'Deze weergave staat al aan.' : 'Er staat nog geen lespakket online. Publiceer er eerst een.' };
+      gevolgen: naar === 'bibliotheek' ? ['Bezoekers zien de docentenbibliotheek met losse lessen en lespakketten: zoeken, bekijken, gratis downloaden en kopen.', 'De vorige pagina’s verdwijnen voor bezoekers zonder account. Een oude link naar een les gaat naar dezelfde les in de bibliotheek. Een oude link naar een werkblad geeft een uitlegpagina.', `Wie een account heeft, kan gewoon inloggen. Klassen, QR-codes, resultaten en contracten blijven werken: ${tel(k.docenten, 'docent', 'docenten')} en ${tel(k.leerlingen, 'leerling', 'leerlingen')} in ${tel(k.klassen, 'klas', 'klassen')}.`, ...(k.contracten ? [`${tel(k.contracten, 'school heeft', 'scholen hebben')} een lopend contract. Vertel hun vooraf dat de homepage verandert, en dat ze inloggen via /inloggen.html.`] : []), 'Er wordt niets verwijderd.'] : ['Bezoekers zien weer de vorige homepage, met Grammar, Reading en Writing.', 'De docentenbibliotheek is niet meer te zien. Nieuwe aankopen kunnen dan niet.', 'Wie al iets kocht, kan er nog bij via “Al betaald?”. Lopende abonnementen lopen door.', 'Er wordt niets verwijderd. Lessen, prijzen en bestellingen blijven bewaard.'],
+      aantallen: [['Lessen en pakketten online', n], ['Scholen met een lopend contract', k.contracten], ['Klassen', k.klassen]], herstel: 'Ja, met dezelfde schakelaar. Dat werkt meteen.', kan: naar !== Instel.weergave() && (naar === 'vorig' || n > 0), waarom: naar === Instel.weergave() ? 'Deze weergave staat al aan.' : 'Er staat nog geen les of lespakket online. Publiceer er eerst een.' };
   }, (ik, g) => { const oud = Instel.weergave(); Instel.zet('weergave', { keuze: g.keuze }, ik.id); schrijf(ik, 'weergave', 'openbare weergave', { keuze: oud }, { keuze: g.keuze }); return { voor: { weergave: oud }, na: { weergave: g.keuze } }; }, { reden: true }),
 });
 

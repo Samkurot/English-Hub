@@ -66,7 +66,7 @@
       paneel.dataset.klaar = '1';
     } catch { if (beurt === laatste) location.assign(adres); } finally { clearTimeout(traag); }
   }
-  const alsAdres = () => { const q = new URLSearchParams(); for (const [k, w] of new FormData(formulier)) if (String(w).trim()) q.append(k, String(w).trim()); const s = $('#sorteer'); if (s && s.value === (q.get('zoek') ? 'beste' : 'nieuw')) q.delete('sorteer'); return `/lesmateriaal${q.size ? `?${q}` : ''}`; };
+  const alsAdres = () => { const q = new URLSearchParams(); for (const [k, w] of new FormData(formulier)) if (String(w).trim()) q.append(k, String(w).trim()); const s = $('#sorteer'); if (s && s.value === (q.get('zoek') ? 'beste' : 'nieuw')) q.delete('sorteer'); return `${new URL(formulier.action).pathname}${q.size ? `?${q}` : ''}`; };
   function klaarzetten() {
     pasOp(); bewaarknoppen(document); onthoudPlek();
     for (const x of $$('#filters input, #sorteer')) x.addEventListener('change', () => ververs(alsAdres(), { focus: x.id }));
@@ -78,9 +78,10 @@
 
   // ---------- Terug naar dezelfde plek in de lijst ----------
   // Alleen in dit tabblad: het adres van de lijst en hoe ver je naar beneden was. Verder niets.
-  function onthoudPlek() { for (const a of $$('.wuitslag .wkaart a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
-  const terug = $('[data-terug]');
-  if (terug) { const l = lees(sessionStorage, 'eh-lijst'); if (l && /^\/lesmateriaal(\?|$)/.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet(sessionStorage, 'eh-terug', l)); } }
+  const LIJST = /^\/(lesmateriaal|losse-lessen|lespakketten|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
+  function onthoudPlek() { for (const a of $$('.wuitslag .wkaart a[href^="/lesmateriaal/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
+  const terug = $('a[data-terug]');
+  if (terug) { const l = lees(sessionStorage, 'eh-lijst'); if (l && LIJST.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet(sessionStorage, 'eh-terug', l)); } }
   if ($('.wlijst') || document.body.classList.contains('wlijst')) { const l = lees(sessionStorage, 'eh-terug'); if (l && l.adres === location.pathname + location.search) requestAnimationFrame(() => scrollTo(0, l.plek)); try { sessionStorage.removeItem('eh-terug'); } catch { /* mag */ } }
 
 

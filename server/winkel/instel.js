@@ -16,7 +16,7 @@ const { mis, veld, email, getal, schoon, eisRevisie, toonGeld } = require('../ad
 const LEEG = '[Nog in te vullen door de eigenaar]';
 const EERSTE = {
   gratisAantal: 3, uitstelDagen: 5, categorieen: [], uitgelicht: [],
-  over: 'English Hub is een bibliotheek met lesmateriaal voor docenten Engels in het voortgezet onderwijs. Je zoekt een les, bekijkt hem van tevoren en downloadt wat je nodig hebt.\n\nAlle lessen worden voor English Hub zelf geschreven. De uitleg is in het Nederlands. Het lesmateriaal is in Brits Engels.',
+  over: 'English Hub is een bibliotheek met lesmateriaal voor docenten Engels in het voortgezet onderwijs. Je zoekt een losse les of een compleet lespakket, bekijkt het van tevoren en downloadt wat je nodig hebt.\n\nAlle lessen worden voor English Hub zelf geschreven. De uitleg is in het Nederlands. Het lesmateriaal is in Brits Engels.',
   vragen: [
     { vraag: 'Heb ik een account nodig?', antwoord: 'Nee. Je kunt alles bekijken en de gratis lessen meteen downloaden. Ook als je iets koopt, maak je geen account en geen wachtwoord.' },
     { vraag: 'Ik heb al betaald, maar ik zit nu op een andere computer. Wat nu?', antwoord: 'Klik bovenaan op “Al betaald?”. Vul het e-mailadres in dat je bij de bestelling gebruikte. Je krijgt dan een link waarmee je materiaal weer opengaat.' },
@@ -27,16 +27,16 @@ const EERSTE = {
   ],
   bedrijf: { naam: '', adres: '', kvk: '', btwnummer: '' }, btw: { bevestigd: false, tekst: '' },
   gebruik: `CONCEPT. Deze tekst is nog niet gecontroleerd.\n\nWat mag je met het materiaal?\n- Je mag het gebruiken in je eigen lessen, op papier en op het digibord.\n- Je mag het aanpassen voor je eigen klassen.\n- Je mag kopieën maken voor je eigen leerlingen.\n\nWat mag niet?\n- Je mag de bestanden niet openbaar op internet zetten.\n- Je mag het materiaal niet verkopen of onder een andere naam verspreiden.\n\nGekocht of met een abonnement gedownload? Dan zijn de bestanden voor één docent. ${LEEG}`,
-  voorwaarden: `CONCEPT. Deze tekst is nog niet gecontroleerd.\n\nWie verkoopt?\n${LEEG}\n\nLos lespakket\n- Je betaalt één keer. Er volgt nooit vanzelf een nieuwe betaling.\n- Je krijgt alle bestanden van de versie die je kocht. Die kun je opnieuw downloaden.\n- Je krijgt de bestanden meteen na de betaling.\n\nMaandabonnement\n- Je betaalt elke maand vooruit. Het abonnement wordt elke maand verlengd, tot je het opzegt.\n- Opzeggen kan elke dag, online. Je houdt toegang tot het einde van de betaalde maand.\n- Tijdens het abonnement kun je alle gepubliceerde lespakketten downloaden.\n- Verandert de prijs? Een lopend abonnement houdt de prijs die je hebt afgesproken. ${LEEG}\n\nBedenktijd\n- Bij een aankoop op internet heb je 14 dagen bedenktijd.\n- Bij een los lespakket vervalt de bedenktijd zodra je de download krijgt. Daar vragen we voor de betaling je toestemming voor.\n- Bij het maandabonnement kun je binnen 14 dagen herroepen. ${LEEG}\n\nKlachten\n${LEEG}`,
+  voorwaarden: `CONCEPT. Deze tekst is nog niet gecontroleerd.\n\nWie verkoopt?\n${LEEG}\n\nLosse les of compleet lespakket\n- Je betaalt één keer. Er volgt nooit vanzelf een nieuwe betaling.\n- Je krijgt alle bestanden van de versie die je kocht. Die kun je opnieuw downloaden.\n- Je krijgt de bestanden meteen na de betaling.\n\nMaandabonnement\n- Je betaalt elke maand vooruit. Het abonnement wordt elke maand verlengd, tot je het opzegt.\n- Opzeggen kan elke dag, online. Je houdt toegang tot het einde van de betaalde maand.\n- Tijdens het abonnement kun je alle gepubliceerde losse lessen en lespakketten downloaden.\n- Verandert de prijs? Een lopend abonnement houdt de prijs die je hebt afgesproken. ${LEEG}\n\nBedenktijd\n- Bij een aankoop op internet heb je 14 dagen bedenktijd.\n- Bij een losse les of een lespakket vervalt de bedenktijd zodra je de download krijgt. Daar vragen we voor de betaling je toestemming voor.\n- Bij het maandabonnement kun je binnen 14 dagen herroepen. ${LEEG}\n\nKlachten\n${LEEG}`,
   privacy: `CONCEPT. Deze tekst is nog niet gecontroleerd.\n\nRondkijken en gratis downloaden\n- Je hoeft niets in te vullen. We houden alleen aantallen bij, zoals hoe vaak een les is gedownload. Daar staat niet bij wie dat deed.\n- We plaatsen geen cookies voor reclame.\n\nAls je iets koopt\n- We bewaren je e-mailadres, je bestellingen en of er is betaald. Dat is nodig om je materiaal te geven en voor de administratie.\n- Je betaalt bij een betaaldienst. Wij zien en bewaren je bankgegevens of kaartgegevens niet.\n- Op je apparaat staat één cookie. Die zorgt dat je je aankopen kunt openen. Je kunt hem zelf verwijderen met “Toegang op dit apparaat beëindigen”.\n\nBewaartermijnen, je rechten en contact\n${LEEG}`,
   verkoopPauze: false,
-  goedgekeurd: { prijzen: null, bedrijf: null, btw: null, voorwaarden: null, gebruik: null, privacy: null },
+  goedgekeurd: { prijzen: null, bedrijf: null, btw: null, voorwaarden: null, gebruik: null, privacy: null, openbaar: null },
 };
-const GOED = { prijzen: 'De prijzen die een klant betaalt', bedrijf: 'De bedrijfsgegevens', btw: 'De btw-instelling', voorwaarden: 'De verkoopvoorwaarden, met bedenktijd en opzeggen', gebruik: 'De gebruiksvoorwaarden', privacy: 'De privacytekst' };
+const GOED = { prijzen: 'De prijzen die een klant betaalt', bedrijf: 'De bedrijfsgegevens', btw: 'De btw-instelling', voorwaarden: 'De verkoopvoorwaarden, met bedenktijd en opzeggen', gebruik: 'De gebruiksvoorwaarden', privacy: 'De privacytekst', openbaar: 'Het betaalde materiaal staat niet meer gratis op de oude website' };
 
 const haal = (sleutel) => { const r = rij('SELECT waarde, revisie FROM instellingen WHERE sleutel = ?', sleutel); return r ? { waarde: JSON.parse(r.waarde), revisie: r.revisie } : { waarde: null, revisie: 0 }; };
 function zet(sleutel, waarde, door = null) { doe('INSERT INTO instellingen (sleutel, waarde, gewijzigd, door) VALUES (?, ?, ?, ?) ON CONFLICT (sleutel) DO UPDATE SET waarde = excluded.waarde, revisie = revisie + 1, gewijzigd = excluded.gewijzigd, door = excluded.door', sleutel, JSON.stringify(waarde), Date.now(), door); }
-const winkel = () => { const { waarde, revisie } = haal('winkel'); return { ...EERSTE, ...waarde, revisie }; };
+const winkel = () => { const { waarde, revisie } = haal('winkel'); return { ...EERSTE, ...waarde, goedgekeurd: { ...EERSTE.goedgekeurd, ...waarde?.goedgekeurd }, revisie }; };
 
 // De openbare weergave. In de testomgeving begint die op de nieuwe bibliotheek, op een bestaande schoolserver blijft alles zoals het was.
 const weergave = () => haal('weergave').waarde?.keuze ?? (proef ? 'bibliotheek' : 'vorig');
@@ -49,10 +49,18 @@ function zetKlok(ms) { if (!proef) throw mis('De testklok bestaat alleen in de t
 
 // ---------- Prijzen ----------
 
-const START = { los: 395, maand: 995 };
-function zetEerste() { for (const [soort, bedrag] of Object.entries(START)) if (!rij('SELECT 1 FROM winkel_prijzen WHERE soort = ?', soort)) doe('INSERT INTO winkel_prijzen (id, soort, bedrag, vanaf, gemaakt) VALUES (?, ?, ?, 0, ?)', nieuwId(), soort, bedrag, Date.now()); }
-const prijs = (soort, moment = tijd()) => rij('SELECT bedrag FROM winkel_prijzen WHERE soort = ? AND vanaf <= ? AND vervallen_op IS NULL ORDER BY vanaf DESC, gemaakt DESC LIMIT 1', soort, moment)?.bedrag ?? START[soort];
-const prijslijst = () => rijen('SELECT p.*, u.name AS wie FROM winkel_prijzen p LEFT JOIN user u ON u.id = p.door ORDER BY p.vanaf DESC, p.gemaakt DESC');
+//   les     een losse les. Dit is een voorstel voor de testomgeving. De eigenaar kiest de echte prijs.
+//   los     een compleet lespakket
+//   maand   het abonnement voor alles
+const START = { les: 195, los: 395, maand: 995 }, tabel = (soort) => (soort === 'les' ? 'winkel_lesprijzen' : 'winkel_prijzen');
+function zetEerste() { for (const [soort, bedrag] of Object.entries(START)) if (!rij(`SELECT 1 FROM ${tabel(soort)} WHERE soort = ?`, soort)) doe(`INSERT INTO ${tabel(soort)} (id, soort, bedrag, vanaf, gemaakt) VALUES (?, ?, ?, 0, ?)`, nieuwId(), soort, bedrag, Date.now()); }
+const prijs = (soort, moment = tijd()) => rij(`SELECT bedrag FROM ${tabel(soort)} WHERE soort = ? AND vanaf <= ? AND vervallen_op IS NULL ORDER BY vanaf DESC, gemaakt DESC LIMIT 1`, soort, moment)?.bedrag ?? START[soort];
+const prijslijst = () => rijen('SELECT p.*, u.name AS wie FROM (SELECT * FROM winkel_prijzen UNION ALL SELECT * FROM winkel_lesprijzen) p LEFT JOIN user u ON u.id = p.door ORDER BY p.vanaf DESC, p.gemaakt DESC');
+const zetPrijs = (soort, bedrag, vanaf, door) => doe(`INSERT INTO ${tabel(soort)} (id, soort, bedrag, vanaf, gemaakt, door) VALUES (?, ?, ?, ?, ?, ?)`, nieuwId(), soort, bedrag, vanaf, Date.now(), door);
+const prijsRij = (id) => rij('SELECT * FROM (SELECT * FROM winkel_prijzen UNION ALL SELECT * FROM winkel_lesprijzen) WHERE id = ?', String(id ?? ''));
+const vervalPrijs = (p) => doe(`UPDATE ${tabel(p.soort)} SET vervallen_op = ? WHERE id = ?`, Date.now(), p.id);
+// Een losse les heeft een andere standaardprijs dan een compleet lespakket
+const standaard = (p) => prijs(['pakket', 'reeks'].includes(p?.soort) ? 'los' : 'les');
 const euro = (cent) => toonGeld(cent).replace(' ', '\u00a0');
 
 // ---------- Teksten bewaren ----------
@@ -85,4 +93,4 @@ function keurGoed(ik, wat, aan) {
 }
 const contact = () => { const a = require('../admin/instellen').lees('algemeen'); return { mail: a.contactmail, telefoon: a.contacttelefoon, adres: a.contactadres }; };
 
-module.exports = { LEEG, GOED, winkel, weergave, isBibliotheek, haal, zet, tijd, vooruit, zetKlok, zetEerste, prijs, prijslijst, euro, bewaar, keurGoed, contact, email };
+module.exports = { LEEG, GOED, winkel, weergave, isBibliotheek, haal, zet, tijd, vooruit, zetKlok, zetEerste, prijs, prijslijst, prijsRij, zetPrijs, vervalPrijs, standaard, euro, bewaar, keurGoed, contact, email };

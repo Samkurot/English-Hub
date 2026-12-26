@@ -69,7 +69,7 @@
       </div>
 
       <div class="deel lezenvak handleiding">
-        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#starten">De website starten</a></li><li><a href="#beheer">Het beheer openen</a></li><li><a href="#les">Een nieuwe les toevoegen</a></li><li><a href="#bestand">Een bestand vervangen</a></li><li><a href="#gratis">De gratis lessen kiezen</a></li><li><a href="#prijs">De prijzen veranderen</a></li><li><a href="#service">Een klant helpen</a></li><li><a href="#testen">Testen zonder geld</a></li><li><a href="#terug">De vorige weergave terugzetten</a></li><li><a href="#aanbod">Welke lessen zijn er?</a></li><li><a href="#live">Voordat je echt gaat verkopen</a></li><li><a href="#techniek">Hoe zit het in elkaar?</a></li></ol></nav>
+        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#starten">De website starten</a></li><li><a href="#beheer">Het beheer openen</a></li><li><a href="#les">Een nieuwe les toevoegen</a></li><li><a href="#bestand">Een bestand vervangen</a></li><li><a href="#gratis">De gratis lessen kiezen</a></li><li><a href="#prijs">De prijzen veranderen</a></li><li><a href="#collectie">De losse lessen controleren</a></li><li><a href="#c1c2">De C1- en C2-lessen inlezen</a></li><li><a href="#cijfer">Grade Studio gebruiken</a></li><li><a href="#service">Een klant helpen</a></li><li><a href="#testen">Testen zonder geld</a></li><li><a href="#terug">De vorige weergave terugzetten</a></li><li><a href="#aanbod">Welke lessen zijn er?</a></li><li><a href="#live">Voordat je echt gaat verkopen</a></li><li><a href="#techniek">Hoe zit het in elkaar?</a></li></ol></nav>
 
         <section class="kaart" id="starten">
           <h2>De website starten</h2>
@@ -79,6 +79,7 @@
           <li>Je browser opent de nieuwe homepage: <b>http://127.0.0.1:3000</b>.</li>
           <li>Klaar? Sluit het zwarte venster.</li>
           </ol>
+          <p>De eerste keer leest de computer alle 354 losse lessen in. Dat duurt een paar minuten. Je kunt intussen gewoon rondkijken.</p>
           <h3>Liever via VS Code?</h3>
           <p>Open de map English Hub in VS Code. Kies <b><span lang="en">Terminal</span></b> en <b><span lang="en">New Terminal</span></b>. Typ dan de regel hieronder. Stoppen doe je met Ctrl + C.</p>
           <pre><code>node server/start.js</code></pre><p>Let op: met <b>test-starten.cmd</b> en op de openbare website zie je nog de vorige English Hub. De docentenbibliotheek heeft de server nodig, omdat die de betaalde bestanden afschermt.</p>
@@ -99,7 +100,7 @@
         <section class="kaart" id="les">
           <h2>Een nieuwe les toevoegen</h2>
           <ol class="handstappen">
-          <li>Ga naar <b>Lespakketten</b> en klik op <b>Nieuwe les</b>. Typ de titel. De les begint als concept. Niemand anders ziet hem.</li>
+          <li>Ga naar <b>Lessen en pakketten</b> en klik op <b>Nieuwe les</b>. Kies of je een losse les of een compleet lespakket maakt. Typ de titel. De les begint als concept. Niemand anders ziet hem.</li>
           <li>Vul het tabblad <b>Over de les</b> in: voor wie, hoe lang, wat de leerling leert en de les stap voor stap. Klik op <b>Opslaan</b>.</li>
           <li>Zet je naam bij <b>Inhoud nagekeken door</b>, met de datum. Zonder die controle kun je niet publiceren.</li>
           <li>Kies op het tabblad <b>Bestanden</b> een of meer bestanden. Zeg per bestand wat het is, bijvoorbeeld werkblad of antwoordmodel. Klik op <b>Upload</b>.</li>
@@ -108,13 +109,20 @@
           <li>Open <b>Controleren en publiceren</b>. Je ziet wat er nog mist. Klik op <b>Bekijk de voorvertoning</b> en kijk zelf.</li>
           <li>Klik op <b>Publiceer nu</b>. Met <b>Plan in</b> verschijnt de les later vanzelf.</li>
           </ol>
-          <p>Een volledig pakket heeft een werkblad in pdf en in Word, een PowerPoint, een docentenhandleiding en een antwoordmodel nodig. Heb je iets kleiners, bijvoorbeeld alleen een spel? Kies dan bij “Soort materiaal” voor “Los materiaal”.</p>
+          <p>Een volledig pakket heeft een werkblad in pdf en in Word, een PowerPoint, een docentenhandleiding en een antwoordmodel nodig. Voor een losse les is een bestand voor de leerling genoeg.</p>
+          <h3>Losse lessen in een pakket zetten</h3>
+          <ol class="handstappen">
+          <li>Open het pakket en ga op het tabblad <b>Over de les</b> naar <b>Losse lessen in dit pakket</b>.</li>
+          <li>Zoek de les en klik op <b>Voeg toe</b>. Klik daarna op <b>Opslaan</b>.</li>
+          <li>Publiceer de nieuwe versie van het pakket.</li>
+          </ol>
+          <p>Wie het pakket koopt, krijgt deze lessen erbij. Wie alleen de losse les koopt, krijgt alleen die les. Verandert de losse les later? Dan blijft in het pakket de oude versie zitten, tot jij de nieuwe kiest.</p>
         </section>
 
         <section class="kaart" id="bestand">
           <h2>Een bestand vervangen</h2>
           <ol class="handstappen">
-          <li>Open de les bij <b>Lespakketten</b> en ga naar het tabblad <b>Bestanden</b>.</li>
+          <li>Open de les bij <b>Lessen en pakketten</b> en ga naar het tabblad <b>Bestanden</b>.</li>
           <li>Klik achter het bestand op <b>Vervang</b>. Kies het nieuwe bestand en klik op <b>Upload en vervang</b>.</li>
           <li>Klik op <b>Download de proefzip</b> en open de bestanden. Klopt alles?</li>
           <li>Klik bij <b>Controleren en publiceren</b> op <b>Publiceer de nieuwe versie</b>.</li>
@@ -126,7 +134,7 @@
           <h2>De gratis lessen kiezen</h2>
           <ol class="handstappen">
           <li>Ga naar <b>Gratis en prijzen</b>.</li>
-          <li>Klik bij een les op <b>Maak betaald</b>. Kies daarna bij <b>Voeg een gratis les toe</b> een andere les.</li>
+          <li>Klik bij een les op <b>Maak betaald</b>. Zoek daarna bij <b>Zoek een les om gratis te maken</b> een andere les. Klik op <b>Maak gratis</b>.</li>
           <li>Wil je er meer of minder dan drie? Verander dan het aantal.</li>
           <li>Klik op <b>Bekijk wat er verandert</b>. Je ziet wat er op de homepage, de kaart, de lespagina en de betaalpagina verandert, en wie het merkt.</li>
           <li>Klopt het? Bevestig het.</li>
@@ -137,11 +145,57 @@
         <section class="kaart" id="prijs">
           <h2>De prijzen veranderen</h2>
           <ol class="handstappen">
-          <li>Ga naar <b>Gratis en prijzen</b>. Bij <b>De prijzen</b> staan de losse les en het maandabonnement.</li>
+          <li>Ga naar <b>Gratis en prijzen</b>. Bij <b>De prijzen</b> staan drie prijzen: een losse les, een compleet lespakket en het maandabonnement.</li>
           <li>Klik op <b>Verander de prijs</b>. Vul de nieuwe prijs in en de dag waarop hij ingaat.</li>
           <li>Lees wat er gebeurt en bevestig het.</li>
           </ol>
           <p>De nieuwe prijs geldt alleen voor nieuwe bestellingen. Oude bestellingen en lopende abonnementen houden hun eigen bedrag. Moet één les een andere prijs hebben? Dat kan bij die les, op het tabblad “Gratis of betaald”.</p>
+          <p>Wil je een hele collectie één prijs geven, bijvoorbeeld alle leeslessen? Dat kan bij <b>Collectie controleren</b>, met de knop <b>Verander de prijs</b>.</p>
+          <p>De prijs van € 1,95 voor een losse les is een voorstel om mee te testen.</p>
+        </section>
+
+        <section class="kaart" id="collectie">
+          <h2>De losse lessen controleren</h2>
+          <p>Bij <b>Collectie controleren</b> zie je of alle lessen er zijn. De computer telt ze elke keer opnieuw.</p>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Wat zie je?</th><th scope="col">Wat doe je ermee?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Wat zie je?">Klopt het aantal?</td><td data-kop="Wat doe je ermee?">Je verwacht 301 grammaticalessen, 40 leeslessen en 13 schrijflessen. Klopt een getal niet, dan zie je het verschil.</td></tr>
+          <tr><td data-kop="Wat zie je?">Dit vraagt aandacht</td><td data-kop="Wat doe je ermee?">Klik op een regel. Je ziet dan welke lessen het zijn, bijvoorbeeld lessen waarvan jij de rechten nog niet hebt bevestigd.</td></tr>
+          <tr><td data-kop="Wat zie je?">Een hele collectie tegelijk</td><td data-kop="Wat doe je ermee?">Zet lessen online, haal ze offline, verander de prijs of bevestig de rechten. Je ziet eerst wat er gebeurt. Bij <b>Geschiedenis</b> staat <b>Zet terug</b>.</td></tr>
+          <tr><td data-kop="Wat zie je?">Lijken er lessen op elkaar?</td><td data-kop="Wat doe je ermee?">De computer vergelijkt de zinnen. Jij kiest of het dezelfde les is. Er wordt nooit iets vanzelf samengevoegd.</td></tr>
+          <tr><td data-kop="Wat zie je?">Alle losse lessen</td><td data-kop="Wat doe je ermee?">Met <b>Download deze lijst (csv voor Excel)</b> krijg je alles in één lijst.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Heb je een les op de website veranderd? Klik op <b>Lees de website opnieuw in</b>. De les krijgt dan een nieuwe werkversie. Er komt nooit een les dubbel in. Wat al is verkocht, blijft hetzelfde.</p>
+          <p>Bevestig de rechten pas als je de lessen echt hebt bekeken. De computer kan dat niet voor je doen.</p>
+        </section>
+
+        <section class="kaart" id="c1c2">
+          <h2>De C1- en C2-lessen inlezen</h2>
+          <p>De map English-Hub-Startset staat nog niet op deze computer. Daarom zijn de zes lessen nog niet ingelezen. De pagina C1 & C2 verschijnt vanzelf als er zo’n les online staat.</p>
+          <ol class="handstappen">
+          <li>Pak de zip English-Hub-Startset uit.</li>
+          <li>Zet de map in Documenten, naast de map English Hub. Dus niet erin. In de map van de website zou iedereen bij de antwoorden kunnen.</li>
+          <li>Ga in het beheer naar <b>Collectie controleren</b>. Bij <b>C1- en C2-lessen inlezen</b> zie je de map staan. Zo niet? Typ dan zelf waar hij staat.</li>
+          <li>Klik op <b>Controleer deze map</b>. Je ziet per les of de vier bestanden er zijn en of leerling en docent goed gescheiden zijn.</li>
+          <li>Klik op de knop om ze in te lezen. Ze komen binnen als concept. Niemand anders ziet ze.</li>
+          <li>Bekijk de lessen. Klopt alles? Kies <b>C1 & C2</b> bij <b>Een hele collectie tegelijk</b>. Bevestig eerst de rechten en zet ze daarna online.</li>
+          </ol>
+          <p>Liever met een regel in de terminal van VS Code? Dat kan ook:</p>
+          <pre><code>node hulp/startset-lezen.js</code></pre><p>Het bestand Start.html in die map is alleen voor jou. Daar staan ook alle antwoorden in. Deel het niet.</p>
+        </section>
+
+        <section class="kaart" id="cijfer">
+          <h2>Grade Studio gebruiken</h2>
+          <ol class="handstappen">
+          <li>Klik boven op de website op <b>Grade Studio</b>. Je hebt geen account nodig.</li>
+          <li>Vul in hoeveel punten je kunt halen, en hoeveel procent er nodig is voor een voldoende.</li>
+          <li>Kies of je lineair of niet-lineair rekent. Je kunt ze ook vergelijken.</li>
+          <li>Typ de punten van een leerling. Je ziet meteen het cijfer. Druk op Enter voor de volgende leerling. Je norm blijft staan.</li>
+          <li>Onderaan staat de tabel met alle cijfers. Die kun je printen, bewaren als pdf of openen in Excel.</li>
+          </ol>
+          <p>Er wordt niets bewaard en er gaat niets naar de server. Bij lessen waarvan het puntentotaal vaststaat, zie je de knop “Bereken cijfer”. Dan is het maximum al ingevuld.</p>
         </section>
 
         <section class="kaart" id="service">
@@ -161,12 +215,12 @@
         <section class="kaart" id="testen">
           <h2>Testen zonder geld</h2>
           <p>In de testomgeving is er een <b>testbank</b> en een <b>testpostbus</b>. Er gaat niets naar buiten. Gebruik een verzonnen adres, zoals docent@voorbeeld.test.</p>
-          <h3>Een losse les kopen</h3>
+          <h3>Een les of een pakket kopen</h3>
           <ol class="handstappen">
-          <li>Open op de website <span lang="en">My First Job Interview</span> en klik op <b>Koop deze les</b>.</li>
+          <li>Zoek op de website een losse les, bijvoorbeeld <span lang="en">State verbs</span>. Klik op <b>Koop deze les</b>. Bij een lespakket, zoals <span lang="en">My First Job Interview</span>, heet de knop <b>Koop dit pakket</b>.</li>
           <li>Vul het adres in, zet de vinkjes en ga naar de betaling.</li>
           <li>Kies op de testbank <b>Betaald</b>. Probeer later ook <b>Geannuleerd</b> en <b>Mislukt</b>. Je krijgt dan geen toegang.</li>
-          <li>Download de les.</li>
+          <li>Download de les. Bij een losse les staat er ook een knop <b>Open oefening</b>.</li>
           </ol>
           <h3>Een abonnement en de volgende maand</h3>
           <ol class="handstappen">
@@ -202,7 +256,20 @@
 
         <section class="kaart" id="aanbod">
           <h2>Welke lessen zijn er?</h2>
-          <p>Dit zijn de vijf startlessen van 26 december 2026. De actuele lijst staat altijd in het beheer bij “Lespakketten”.</p>
+          <p>Dit is het aanbod van 26 december 2026. De actuele lijst staat altijd in het beheer bij “Lessen en pakketten”.</p>
+          <h3>De losse lessen</h3>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Collectie</th><th scope="col">Hoeveel?</th><th scope="col">Wat zit erin?</th><th scope="col">Niveaus</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Collectie">Grammar</td><td data-kop="Hoeveel?">301</td><td data-kop="Wat zit erin?">Werkbladen, antwoorden en een PowerPoint, plus een oefening op het scherm</td><td data-kop="Niveaus">A1, A2, B1 en B2</td></tr>
+          <tr><td data-kop="Collectie">Reading</td><td data-kop="Hoeveel?">40</td><td data-kop="Wat zit erin?">Een blad met teksten, een blad met vragen en een antwoordblad, plus een oefening op het scherm</td><td data-kop="Niveaus">A1, A2, B1 en B2</td></tr>
+          <tr><td data-kop="Collectie">Writing</td><td data-kop="Hoeveel?">13</td><td data-kop="Wat zit erin?">Een handout, antwoorden en een PowerPoint, plus een oefening en schrijfopdrachten</td><td data-kop="Niveaus">A1, A2, B1 en B2</td></tr>
+          <tr><td data-kop="Collectie">C1 & C2</td><td data-kop="Hoeveel?">Nog 0</td><td data-kop="Wat zit erin?">De zes lessen komen erbij als je de map hebt ingelezen</td><td data-kop="Niveaus">C1 en C2</td></tr>
+          </tbody>
+          </table></div>
+          <p>Deze lessen stonden al op de website. De originelen staan daar nog. De bibliotheek gebruikt een eigen kopie. Bij Grammar is geen puntentotaal bekend. Daarom staat daar geen knop “Bereken cijfer”.</p>
+          <p>Er zijn ook 21 schrijfopdrachten die bij geen enkele les horen, zoals examenopdrachten. Die staan alleen op de vorige website. Je vindt de lijst bij “Collectie controleren”.</p>
+          <h3>De vijf lespakketten</h3>
           <div class="tabelvak"><table>
           <thead><tr><th scope="col">Les</th><th scope="col">Voor wie?</th><th scope="col">Wat?</th><th scope="col">Toegang</th></tr></thead>
           <tbody>
@@ -214,8 +281,6 @@
           </tbody>
           </table></div>
           <p>Er staat nu “Voorlopige controle” bij deze lessen. Kijk ze zelf na en zet daarna je eigen naam erbij. Op een echte server komen ze eerst als concept binnen.</p>
-          <h3>Het materiaal dat er al was</h3>
-          <p>De 301 grammaticalessen, 40 leeslessen en 13 schrijfopdrachten zijn bewaard. Ze staan bij <b>Bestaand materiaal</b> en zijn niet te koop. De bestanden staan namelijk al gratis op de openbare website, en een compleet pakket met handleiding ontbreekt nog. Met <b>Maak een concept</b> begin je met zo’n les een nieuw pakket.</p>
         </section>
 
         <section class="kaart" id="live">
@@ -229,6 +294,7 @@
           <tr><td data-kop="Wat?">Betaaldienst</td><td data-kop="Waar vul je het in?">Maak een account bij Mollie. Zet de sleutel bij de hosting onder de naam <code>MOLLIE_KEY</code></td></tr>
           <tr><td data-kop="Wat?">E-mail versturen</td><td data-kop="Waar vul je het in?">Bij de hosting: <code>MAIL_SERVER</code>, <code>MAIL_POORT</code>, <code>MAIL_NAAM</code>, <code>MAIL_WACHTWOORD</code> en <code>MAIL_AFZENDER</code></td></tr>
           <tr><td data-kop="Wat?">Contactadres voor klanten</td><td data-kop="Waar vul je het in?">In het beheer, bij Instellingen</td></tr>
+          <tr><td data-kop="Wat?">Dezelfde bestanden staan nog gratis op GitHub</td><td data-kop="Waar vul je het in?">De PowerPoints en werkbladen van de oude website zijn openbaar. Ze moeten daar weg voordat je ze verkoopt. Dat is een aparte stap, met jouw akkoord. Daarna bevestig je het in het beheer</td></tr>
           <tr><td data-kop="Wat?">Prijzen, bedrijfsgegevens, btw, verkoopvoorwaarden, gebruiksvoorwaarden en privacytekst</td><td data-kop="Waar vul je het in?">In het beheer. Je keurt ze één voor één goed. De teksten zijn een voorstel. Laat ze nakijken door iemand die er verstand van heeft</td></tr>
           </tbody>
           </table></div>
@@ -245,9 +311,12 @@
           <tr><td data-kop="Deel">De pagina’s voor bezoekers</td><td data-kop="Waar?"><code>server/winkel/paginas.js</code></td><td data-kop="Wat doet het?">De server maakt elke pagina. Daardoor staan gratis, betaald en prijs overal gelijk.</td></tr>
           <tr><td data-kop="Deel">De toegang</td><td data-kop="Waar?"><code>server/winkel/toegang.js</code></td><td data-kop="Wat doet het?">Beslist bij elke download opnieuw of het mag.</td></tr>
           <tr><td data-kop="Deel">Bestellen en betalen</td><td data-kop="Waar?"><code>server/winkel/betalen.js</code></td><td data-kop="Wat doet het?">Vraagt zelf bij de betaaldienst na of er echt is betaald. Pas dan gaat de les open.</td></tr>
-          <tr><td data-kop="Deel">De schermen voor het beheer</td><td data-kop="Waar?"><code>js/admin/lespakketten.js</code> en <code>js/admin/winkel.js</code></td><td data-kop="Wat doet het?">Laten zien wat er is. Ze beslissen niets.</td></tr>
+          <tr><td data-kop="Deel">De losse lessen</td><td data-kop="Waar?"><code>server/winkel/bronnen.js</code> en <code>collectie.js</code></td><td data-kop="Wat doet het?">Vinden de lessen van de website en zetten er een kopie van in de bibliotheek.</td></tr>
+          <tr><td data-kop="Deel">De C1- en C2-map</td><td data-kop="Waar?"><code>server/winkel/startset.js</code></td><td data-kop="Wat doet het?">Controleert de map en leest hem in.</td></tr>
+          <tr><td data-kop="Deel">Grade Studio</td><td data-kop="Waar?"><code>js/cijfer.js</code> en <code>js/cijferstudio.js</code></td><td data-kop="Wat doet het?">Het eerste bestand rekent. Het tweede laat het zien.</td></tr>
+          <tr><td data-kop="Deel">De schermen voor het beheer</td><td data-kop="Waar?"><code>js/admin/lespakketten.js</code>, <code>collectie.js</code> en <code>winkel.js</code></td><td data-kop="Wat doet het?">Laten zien wat er is. Ze beslissen niets.</td></tr>
           <tr><td data-kop="Deel">De lesbestanden</td><td data-kop="Waar?"><code>AppData\Local\EnglishHub</code></td><td data-kop="Wat doet het?">Betaalde bestanden staan buiten de website en buiten GitHub.</td></tr>
-          <tr><td data-kop="Deel">De testen</td><td data-kop="Waar?"><code>server/proef/winkel*.test.js</code></td><td data-kop="Wat doet het?">Lopen een aankoop en een abonnement automatisch na.</td></tr>
+          <tr><td data-kop="Deel">De testen</td><td data-kop="Waar?"><code>server/proef/winkel*.test.js</code>, <code>collectie.test.js</code> en <code>cijfer.test.js</code></td><td data-kop="Wat doet het?">Lopen kopen, inlezen en rekenen automatisch na.</td></tr>
           </tbody>
           </table></div>
           <p>Zelf de testen draaien? Typ de regel hieronder in de terminal van VS Code. Je eigen gegevens blijven gelijk.</p>
