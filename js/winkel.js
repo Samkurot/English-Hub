@@ -102,8 +102,8 @@
 
   // ---------- Terug naar dezelfde plek in de lijst ----------
   // Alleen in dit tabblad: het adres van de lijst en hoe ver je naar beneden was. Verder niets.
-  const LIJST = /^\/(lesmateriaal|lespakketten|powerpoints|werkbladen|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
-  function onthoudPlek() { for (const a of $$('.wuitslag a[href^="/lesmateriaal/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
+  const LIJST = /^\/(voorvertoning\/lesmateriaal|lesmateriaal|lespakketten|powerpoints|werkbladen|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
+  function onthoudPlek() { for (const a of $$('.wuitslag a[href^="/lesmateriaal/"], .wuitslag a[href^="/voorvertoning/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
   const terug = $('a[data-terug]');
   if (terug) { const l = lees(sessionStorage, 'eh-lijst'); if (l && LIJST.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet(sessionStorage, 'eh-terug', l)); } }
   if ($('.wlijst') || document.body.classList.contains('wlijst')) { const l = lees(sessionStorage, 'eh-terug'); if (l && l.adres === location.pathname + location.search) requestAnimationFrame(() => scrollTo(0, l.plek)); try { sessionStorage.removeItem('eh-terug'); } catch { /* mag */ } }

@@ -3,12 +3,12 @@
 // Beheer van de docentenbibliotheek: Collectie controleren.
 // Hier zie je of alle lessen van de website in de bibliotheek staan, en wat er per les nog aandacht vraagt.
 // Je kunt een hele collectie in één keer online zetten, offline halen, bevestigen of een andere prijs geven.
-// Ook lees je hier de lesmap met de C1- en C2-lessen in.
+// Ook lees je hier de lesmappen in: de luisterlessen, en de C1- en C2-lessen.
 
 (() => {
   const { maak, icoon, knop, haal, stuur, pagina, adres, link, kop, kaart, stand, leeg, uitleg, letOp, opsomming, tabel, veld, invoer, datumveld, kies, formVenster, doe, meld, lijst, geld, moment, tel, getal } = Beheer;
   const KLEUR = { online: 'goed', wijziging: 'let', concept: 'rustig', ingepland: 'bezig', ingetrokken: 'fout', archief: 'rustig', geen: 'let' }, INFO = ['punten'];
-  const en = (titel) => maak('span', { lang: 'en' }, titel), lesLink = (l, tekst = l.titel) => (l.les ? link(en(tekst), 'lespakket', l.les) : en(tekst));
+  const en = (titel, taal) => maak('span', { lang: taal }, titel), lesLink = (l, tekst = l.titel) => { const t = en(tekst, l.collectie === 'Listening' ? 'nl' : 'en'); return l.les ? link(t, 'lespakket', l.les) : t; };
   const alleen = (filter) => adres('collectie', null, filter);
 
   // ---------- Klopt het aantal? ----------
@@ -18,7 +18,7 @@
     const oudGoed = t.oud === t.oudVerwacht, zin = oudGoed ? `Alle ${t.oud} lessen van de website zijn gevonden. ` : `Er zijn ${t.oud} lessen van de website gevonden. Je verwachtte er ${t.oudVerwacht}. `;
     return kaart('Klopt het aantal?', [
       tabel('Aantal lessen per collectie', ['Collectie', 'Jij verwacht', 'Gevonden', 'Klopt het?', 'In de bibliotheek', 'Online', 'Concept'], o.collecties.map((c) => [link(c.naam, 'collectie', null, { collectie: c.sleutel }), getal(c.verwacht), getal(c.gevonden), verschil(c), getal(c.ingelezen), getal(c.online), getal(c.concept)])),
-      maak('p', {}, zin, t.klopt ? `Met de ${t.nieuw} nieuwe C1- en C2-lessen zijn het er ${t.totaal}.` : t.nieuw < t.nieuwVerwacht ? `Van de ${t.nieuwVerwacht} C1- en C2-lessen ${t.nieuw === 1 ? 'is er 1' : `zijn er ${t.nieuw}`} ingelezen.` : '', ` De ${tel(t.pakketten, 'lespakket telt', 'lespakketten tellen')} hier niet mee.`),
+      maak('p', {}, zin, t.nieuw > 0 && `Met de ${tel(t.nieuw, 'les', 'lessen')} uit een lesmap ${t.oud + t.nieuw === 1 ? 'is het er' : 'zijn het er'} ${t.oud + t.nieuw}. `, t.los.filter((c) => c.er < c.verwacht).map((c) => `Van ${c.naam} ${c.er === 1 ? 'is er 1' : `zijn er ${c.er}`} van de ${c.verwacht} ingelezen. `), `De ${tel(t.pakketten, 'lespakket telt', 'lespakketten tellen')} hier niet mee.`),
       uitleg('Deze aantallen komen uit de mappen en de database van nu. Bezoekers zien alleen wat online staat.'),
     ]);
   }
@@ -78,6 +78,26 @@
       maak('div', { class: 'formulier' }, veld('Waar staat de lesmap?', pad, 'De map met het bestand catalogus.json. De map mag niet in de map van de website staan.')), maak('div', { class: 'knoppen' }, knop('Controleer deze map', 'knop lijn', kijk)), uitslag]);
   }
 
+  // ---------- De lesmap met de luisterlessen ----------
+
+  function luistermap(o, ctx) {
+    if (!o.luisterlessen) return null;
+    const st = o.luisterlessen, pad = invoer('luistermap', st.plekken[0] ?? '', { maxlength: 400, spellcheck: 'false', placeholder: st.advies }), uitslag = maak('div', { class: 'delenkaart', 'aria-live': 'polite' });
+    const NAAM = { nieuw: ['Nieuw', 'bezig'], aanvullen: ['Er ontbreekt iets', 'let'], veranderd: ['Bron is veranderd', 'let'], zelfde: ['Staat er al', 'goed'], dubbel: ['Lijkt op een andere les', 'let'], fout: ['Klopt niet', 'fout'] };
+    const kijk = async () => {
+      uitslag.replaceChildren(maak('p', {}, 'Even kijken…'));
+      let k; try { k = await stuur('POST', 'winkel/luisterlessen/kijk', { map: pad.value }); } catch (fout) { uitslag.replaceChildren(letOp(fout.nl ?? 'Dit is niet gelukt. Probeer het nog een keer.')); return; }
+      const nieuw = k.rijen.filter((r) => r.stand === 'nieuw').length, aan = k.rijen.filter((r) => r.stand === 'aanvullen').length;
+      const lees = knop(nieuw ? `Lees ${tel(nieuw, 'les', 'lessen')} in als concept` : 'Zet erbij wat ontbreekt', 'knop', async () => { lees.textContent = 'Bezig. Dit duurt ongeveer een halve minuut…'; const uit = await stuur('POST', 'winkel/luisterlessen', { map: k.map }); meld(uit.tekst); await ctx.ververs(); });
+      uitslag.replaceChildren(tabel('Luisterlessen in deze map', ['Les', 'Voor wie', 'Opname', 'Bestanden', 'Uitslag'], k.rijen.map((r) => [r.les ? link(r.titel, 'lespakket', r.les) : r.titel, r.voor, r.opname || '–', tel(r.bestanden, 'bestand', 'bestanden'), maak('div', {}, stand(...NAAM[r.stand]), [...r.fout, ...r.let_op].map((t) => maak('p', {}, t)))])),
+        nieuw || aan ? maak('div', { class: 'knoppen' }, lees) : maak('p', {}, k.goed ? 'Alle goede lessen staan al in de bibliotheek.' : 'Er is geen les die we kunnen inlezen.'));
+    };
+    return kaart('Luisterlessen inlezen', [
+      maak('p', {}, st.aantal ? `Er ${st.aantal === 1 ? 'is' : 'zijn'} ${st.aantal} van de ${st.verwacht} luisterlessen ingelezen.` : 'Er zijn nog geen luisterlessen ingelezen.', st.plekken.length ? ' We hebben een lesmap gevonden op deze computer.' : ' We hebben geen lesmap gevonden op deze computer.', st.aantal > 0 && ' De lessen werken ook zonder die map.'),
+      uitleg('De lessen komen binnen als concept. Lees je de map nog een keer in? Dan blijft alles wat je zelf hebt veranderd staan.'),
+      maak('div', { class: 'formulier' }, veld('Waar staat de lesmap?', pad, 'De map met het bestand manifest.json. De map mag niet in de map van de website staan.')), maak('div', { class: 'knoppen' }, knop('Controleer deze map', 'knop lijn', kijk), st.aantal > 0 && link('Naar de luisterlessen', 'collectie', null, { collectie: 'listening' }, { class: 'knop lijn' })), uitslag]);
+  }
+
   // ---------- Lijken er lessen op elkaar? ----------
 
   function dubbel(o, ctx) {
@@ -92,7 +112,7 @@
     const o = await haal('winkel/collectie');
     return [
       kop('Collectie controleren', { onder: 'Staan alle losse lessen in de bibliotheek, en klopt alles?', acties: link('Naar alle lessen', 'lespakketten', null, { soort: 'les' }, { class: 'knop lijn' }) }),
-      telkaart(o), aandacht(o), bulk(o), lesmap(o, ctx), dubbel(o, ctx),
+      telkaart(o), aandacht(o), bulk(o), luistermap(o, ctx), lesmap(o, ctx), dubbel(o, ctx),
       kaart('Alle losse lessen', maak('div', { class: 'knoppen' }, knop([icoon('download'), 'Download deze lijst (csv voor Excel)'], 'knop lijn', alsCsv))),
       lijst(ctx, { pad: 'winkel/collectie/lijst', titel: 'Losse lessen', school: false, zoek: 'Zoek op titel',
         filters: [

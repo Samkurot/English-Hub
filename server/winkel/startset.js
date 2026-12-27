@@ -55,10 +55,13 @@ const inMap = (kind, ouder) => { const r = path.relative(ouder, kind); return r 
 // Uitpakken in Windows geeft soms een map in een map met dezelfde naam
 const echteMap = (map) => [map, path.join(map, NAAM)].find(heeftLijst) ?? null;
 // Hier zoeken we vanzelf: naast de projectmap, bij de gegevens van English Hub, en op de gewone plekken in Windows
-function plekken() {
+function gewonePlekken() {
   const thuis = os.homedir(), wolk = [process.env.OneDrive, path.join(thuis, 'OneDrive')].filter(Boolean);
-  const mappen = [path.dirname(website), hoofdmap, path.join(thuis, 'Downloads'), ...[thuis, ...wolk].flatMap((m) => ['Documents', 'Documenten', 'Desktop', 'Bureaublad'].map((n) => path.join(m, n)))], uit = new Set();
-  for (const map of new Set(mappen)) { let namen = []; try { namen = fs.readdirSync(map, { withFileTypes: true }).filter((d) => d.isDirectory() && /^English-Hub-Startset/i.test(d.name)).map((d) => d.name); } catch { continue; } for (const n of namen) { const m = echteMap(path.join(map, n)); if (m && !inMap(m, website)) uit.add(m); } }
+  return [...new Set([path.dirname(website), hoofdmap, path.join(thuis, 'Downloads'), ...[thuis, ...wolk].flatMap((m) => ['Documents', 'Documenten', 'Desktop', 'Bureaublad'].map((n) => path.join(m, n)))])];
+}
+function plekken() {
+  const uit = new Set();
+  for (const map of gewonePlekken()) { let namen = []; try { namen = fs.readdirSync(map, { withFileTypes: true }).filter((d) => d.isDirectory() && /^English-Hub-Startset/i.test(d.name)).map((d) => d.name); } catch { continue; } for (const n of namen) { const m = echteMap(path.join(map, n)); if (m && !inMap(m, website)) uit.add(m); } }
   return [...uit];
 }
 const advies = () => path.join(path.dirname(website), NAAM);
@@ -199,4 +202,4 @@ const voorVoorbeelden = (invoer) => leesLijst(leesMap(invoer)).filter((l) => !l.
 const stand = () => ({ plekken: plekken(), advies: advies(), aantal: rij("SELECT COUNT(*) AS n FROM winkel_bronnen WHERE collectie = 'c1c2'").n, verwacht: Object.keys(LESSEN).length });
 const zin = (uit) => [uit.nieuw.length && `${tel(uit.nieuw.length, 'les', 'lessen')} erbij als concept`, uit.veranderd.length && `${tel(uit.veranderd.length, 'les', 'lessen')} met een nieuwe werkversie`, uit.zelfde.length && `${tel(uit.zelfde.length, 'les was', 'lessen waren')} er al`, uit.fouten.length && `${tel(uit.fouten.length, 'les', 'lessen')} niet ingelezen`].filter(Boolean).join(', ');
 
-module.exports = { NAAM, LIJST, LESSEN, stand, kijk, lees, voorVoorbeelden, zin };
+module.exports = { NAAM, LIJST, LESSEN, inMap, gewonePlekken, kap, stand, kijk, lees, voorVoorbeelden, zin };

@@ -36,7 +36,8 @@ function zet(merk, inhoud) {
 }
 const staatEr = (merk) => (geheugen ? geheugen.has(merk) : fs.existsSync(path.join(map, merk)));
 // Voor gegevens die bij een les horen maar geen download zijn, zoals de vragen van een oefening op het scherm
-const bewaarInhoud = (inhoud) => { const merk = afdruk(inhoud.toString('base64')); zet(merk, inhoud); return merk; };
+const merkVan = (inhoud) => afdruk(inhoud.toString('base64'));
+const bewaarInhoud = (inhoud) => { const merk = merkVan(inhoud); zet(merk, inhoud); return merk; };
 const lees = (merk) => { if (geheugen) return geheugen.get(merk) ?? null; try { return fs.readFileSync(path.join(map, merk)); } catch { return null; } };
 
 
@@ -181,4 +182,4 @@ function download(ik, id) {
   return stuur(b);
 }
 
-module.exports = { leesZip, stuur, SOORTEN, GROOTST, opent, lijst, bekijk, upload, controleer, alles, download, gebruikVan, lees, staatEr, bewaarInhoud, neem };
+module.exports = { leesZip, stuur, SOORTEN, GROOTST, opent, lijst, bekijk, upload, controleer, alles, download, gebruikVan, lees, staatEr, merkVan, bewaarInhoud, neem };

@@ -22,7 +22,7 @@ const WERKVORMEN = ['Zelfstandig', 'Tweetallen', 'Groepjes', 'Klassikaal', 'Roll
 // Welke bestanden horen erbij? Bij een compleet pakket zijn de eerste vijf verplicht.
 const ROLLEN = {
   'werkblad-pdf': ['Werkblad om te printen', 'leerling', 'pdf'], 'werkblad-docx': ['Werkblad om aan te passen', 'leerling', 'docx'], dias: ['PowerPoint met notities', 'docent', 'pptx'],
-  handleiding: ['Docentenhandleiding', 'docent', null], antwoorden: ['Antwoordmodel', 'docent', null], tekst: ['Alleen de teksten', 'leerling', 'pdf'], opdrachten: ['Alleen de opdrachten', 'leerling', 'pdf'], 'antwoorden-docx': ['Antwoordmodel om aan te passen', 'docent', 'docx'],
+  handleiding: ['Docentenhandleiding', 'docent', null], 'handleiding-docx': ['Docentenhandleiding om aan te passen', 'docent', 'docx'], antwoorden: ['Antwoordmodel', 'docent', null], tekst: ['Alleen de teksten', 'leerling', 'pdf'], opdrachten: ['Alleen de opdrachten', 'leerling', 'pdf'], 'antwoorden-docx': ['Antwoordmodel om aan te passen', 'docent', 'docx'],
   'dias-leerling': ['PowerPoint voor leerlingen', 'leerling', 'pptx'], steun: ['Versie met extra steun', 'leerling', null], uitdaging: ['Extra uitdaging', 'leerling', null], kaarten: ['Kaartjes', 'leerling', null], audio: ['Audio', 'leerling', 'mp3'], transcriptie: ['Uitgeschreven tekst van de audio', 'docent', null],
   'extra-leerling': ['Extra voor leerlingen', 'leerling', null], 'extra-docent': ['Extra voor de docent', 'docent', null],
 };
@@ -35,8 +35,9 @@ const LEEG = { soort: 'pakket', samenvatting: '', doelen: [], schoolsoorten: [],
   // Extra gegevens. Ze staan alleen op de website als ze zijn ingevuld.
   //   punten     het gecontroleerde totaal, voor de knop "Bereken cijfer"
   //   oefening   de les op het scherm. Die komt altijd uit de bron, je kunt hem niet zelf typen.
+  //   luister    de luisterles op het scherm: de vragen, en apart daarvan de gegevens voor de docent. Ook die komen altijd uit de bron.
   //   bevat      losse lessen die in dit pakket zitten: de nummers van hun versies
-  zoekwoorden: [], tekstsoorten: [], strategieen: [], genre: '', register: '', publiek: '', taak: '', woorden: null, punten: null, examen: '', onderdeel: '', oefening: null, bevat: [] };
+  zoekwoorden: [], tekstsoorten: [], strategieen: [], genre: '', register: '', publiek: '', taak: '', woorden: null, punten: null, examen: '', onderdeel: '', oefening: null, luister: null, bevat: [] };
 
 // Een compleet pakket of een reeks is een lespakket. Al het andere is een losse les. Dat bepaalt de prijs en de woorden op de knoppen.
 const isLespakket = (p) => ['pakket', 'reeks'].includes(p?.soort);
@@ -50,6 +51,13 @@ const regels = (x, naam, max, lengte) => rij_(typeof x === 'string' ? x.split('\
 function leesOefening(o) {
   if (!o || typeof o !== 'object' || !/^[a-z0-9/-]{3,120}$/.test(o.sleutel ?? '') || !/^(les|leesles|schrijfles)\.html\?[\w=&/-]{3,120}$/.test(o.start ?? '')) return null;
   return { sleutel: o.sleutel, start: o.start, data: Object.fromEntries(Object.entries(o.data ?? {}).filter(([pad, merk]) => /^[a-z0-9/-]+\.json$/.test(pad) && /^[\w-]{20,64}$/.test(merk)).slice(0, 12)) };
+}
+
+// De luisterles op het scherm. De vragen en de antwoorden staan in twee aparte bestanden: zo kunnen de antwoorden nooit per ongeluk meegaan.
+function leesLuister(l) {
+  const afdruk = (x) => /^[\w-]{20,64}$/.test(x ?? '');
+  if (!l || typeof l !== 'object' || !/^[a-z0-9-]{3,120}$/.test(l.id ?? '') || !afdruk(l.leerling) || !afdruk(l.docent) || !Number.isInteger(l.duur) || l.duur < 1000 || l.duur > 3600000) return null;
+  return { id: l.id, leerling: l.leerling, docent: l.docent, duur: l.duur, accent: veld(l.accent, 'accent', { max: 80, leeg: true }) };
 }
 
 // Leest wat er is ingevuld. Alleen wat we kennen, komt in de database.
@@ -67,7 +75,7 @@ function lees(p = {}, bestanden = []) {
     rechten: { maker: t(p.rechten?.maker, 'maker', 120), bron: t(p.rechten?.bron, 'bron', 600), akkoord: p.rechten?.akkoord === true }, nagekeken: { op: dag(p.nagekeken?.op, 'datum van de controle', true), door: t(p.nagekeken?.door, 'wie heeft het nagekeken', 80) }, uitzondering: t(p.uitzondering, 'reden van de uitzondering', 300),
     zoekwoorden: regels(p.zoekwoorden, 'zoekwoord', 20, 200), tekstsoorten: regels(p.tekstsoorten, 'tekstsoort', 8, 60), strategieen: regels(p.strategieen, 'leesstrategie', 12, 60), genre: t(p.genre, 'genre', 60), register: REGISTERS.includes(p.register) ? p.register : '', publiek: t(p.publiek, 'voor wie de tekst is', 160), taak: t(p.taak, 'taak', 200),
     woorden: Array.isArray(p.woorden) && p.woorden.length === 2 && p.woorden.every((n) => n !== '' && n !== null) ? p.woorden.map((n) => getal(n, 'Aantal woorden', { min: 1, max: 5000 })) : null, punten: p.punten === null || p.punten === undefined || p.punten === '' ? null : getal(p.punten, 'Puntentotaal', { min: 1, max: 1000 }), examen: t(p.examen, 'examen', 60), onderdeel: t(p.onderdeel, 'onderdeel', 80),
-    oefening: leesOefening(p.oefening), bevat: [...new Set(rij_(p.bevat, 30).map(String))].filter((id) => rij("SELECT 1 FROM bibliotheekversies WHERE id = ? AND json_extract(gegevens, '$.vorm') = 'pakket' AND json_extract(gegevens, '$.pakket.soort') IN ('les', 'los')", id)),
+    oefening: leesOefening(p.oefening), luister: leesLuister(p.luister), bevat: [...new Set(rij_(p.bevat, 30).map(String))].filter((id) => rij("SELECT 1 FROM bibliotheekversies WHERE id = ? AND json_extract(gegevens, '$.vorm') = 'pakket' AND json_extract(gegevens, '$.pakket.soort') IN ('les', 'los')", id)),
   };
 }
 
@@ -122,7 +130,8 @@ function kijkInOffice(inhoud, soort) {
   if (namen.some((n) => /^word\/comments/.test(n)) && /<w:comment\b/.test(lees_('word/comments.xml'))) verborgen.push('opmerkingen in de kantlijn');
   if (/<w:vanish\s*\/>/.test(tekst)) verborgen.push('verborgen tekst');
   if (/<w:(ins|del)\s/.test(tekst)) verborgen.push('wijzigingen die nog worden bijgehouden');
-  return { paginas: Number(app.match(/<Pages>(\d+)</)?.[1]) || null, verborgen, links };
+  // Staat er dat er nul woorden in zitten? Dan is dit blok nooit ingevuld, en klopt het aantal pagina's ook niet.
+  return { paginas: /<Words>0</.test(app) ? null : Number(app.match(/<Pages>(\d+)</)?.[1]) || null, verborgen, links };
 }
 
 

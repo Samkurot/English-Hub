@@ -1,0 +1,149 @@
+/* English Hub: de luisterles op het scherm. De basis komt uit huisstijl.css en winkel.css. */
+
+#luisterles { max-width: 62rem; }
+#luisterles > .wterug + h1 { margin-top: 0.3rem; }
+#luisterles .wintro { margin-top: 0.4rem; }
+#luisterles [hidden] { display: none; }
+
+.lfeiten { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; margin-top: 0.9rem; color: var(--zacht); }
+.lfeiten strong { color: var(--navy); }
+.lvooraf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 1.5rem; padding: 1.25rem 1.4rem; }
+.lvooraf > div { flex: 1 1 22rem; }
+.lvooraf h2 { font-size: 1.2rem; }
+.lvooraf p { margin-top: 0.3rem; font-size: 1.125rem; }
+.lvooraf.kaart > * + * { margin-top: 0; }
+
+
+/* ---------- De speler: blijft in beeld terwijl je de vragen maakt ---------- */
+
+.lspeler { position: sticky; z-index: 5; top: 0.5rem; margin-top: 1.25rem; padding: 0.9rem 1.2rem; border-radius: var(--hoek); background: var(--navy); color: #fff; box-shadow: 0 12px 32px rgb(12 35 64 / 0.28); }
+.lspeler audio { display: block; width: 100%; }
+.lspeler:has(.lbediening:not([hidden])) audio { display: none; }
+.lbediening { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 0.6rem 1.1rem; }
+.lspeel { display: grid; place-items: center; width: 3.75rem; height: 3.75rem; border-radius: 50%; background: #fff; color: var(--navy); }
+.lspeel svg { width: 2.1rem; height: 2.1rem; fill: currentColor; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.lspeel .pauze, .speelt .lspeel .speel { display: none; }
+.speelt .lspeel .pauze { display: block; stroke-width: 4; }
+.lterug10 { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.9rem; padding: 0 0.9rem; border: 1px solid rgb(255 255 255 / 0.55); border-radius: 10px; color: #fff; font-weight: 700; }
+.lbalk { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 1rem; }
+.lbalk input { --ver: 0%; grid-column: 1 / -1; appearance: none; width: 100%; height: 2.75rem; min-height: 0; margin: 0; padding: 0; border: 0; border-radius: 10px; background: none; cursor: pointer; }
+.lbalk input::-webkit-slider-runnable-track { height: 0.6rem; border-radius: 99px; background: linear-gradient(to right, #fff var(--ver), rgb(255 255 255 / 0.42) var(--ver)); }
+.lbalk input::-webkit-slider-thumb { appearance: none; width: 1.6rem; height: 1.6rem; margin-top: -0.5rem; border: 4px solid var(--navy); border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px #fff; }
+.lbalk input::-moz-range-track { height: 0.6rem; border-radius: 99px; background: rgb(255 255 255 / 0.42); }
+.lbalk input::-moz-range-progress { height: 0.6rem; border-radius: 99px; background: #fff; }
+.lbalk input::-moz-range-thumb { width: 1.1rem; height: 1.1rem; border: 4px solid var(--navy); border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px #fff; }
+.ltijd { margin-top: -0.35rem; color: var(--op-navy); font-variant-numeric: tabular-nums; }
+.lnu { color: #fff; font-weight: 700; }
+.ltempo { display: flex; gap: 0.3rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.ltempo legend { float: left; margin-right: 0.6rem; padding: 0; line-height: 2.75rem; color: var(--op-navy); }
+.ltempo label { position: relative; display: grid; place-items: center; min-width: 3.3rem; min-height: 2.75rem; padding: 0 0.5rem; border: 1px solid rgb(255 255 255 / 0.55); border-radius: 10px; font-weight: 700; cursor: pointer; }
+.ltempo input { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; opacity: 0; cursor: pointer; }
+.ltempo label:has(:checked) { border-color: #fff; background: #fff; color: var(--navy); }
+.ltempo label:has(:focus-visible) { outline: 3px solid #fff; outline-offset: 3px; }
+.lstand { margin-top: -0.35rem; color: var(--op-navy); }
+.lklein { display: none; }
+.lstand.fout { color: #ffd9d5; font-weight: 700; }
+
+
+/* ---------- De stappen ---------- */
+
+.lstappen { margin-top: 1.5rem; }
+.lstappen ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+.lstappen button { display: flex; align-items: center; gap: 0.7rem; width: 100%; height: 100%; min-height: 3.4rem; padding: 0.4rem 0.8rem; border: 1px solid var(--rand); border-radius: 12px; background: var(--wit); color: var(--navy); font-weight: 700; line-height: 1.2; text-align: left; }
+.lstapnr { display: grid; flex: none; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--blauw-licht); color: var(--blauw-donker); }
+.lstappen button[aria-current] { border-color: var(--navy); background: var(--navy); color: #fff; }
+.lstappen button[aria-current] .lstapnr { background: #fff; color: var(--navy); }
+.lstap { margin-top: 2rem; }
+.lstap > h2 { outline-offset: 6px; }
+.lstap > h3 { margin-top: 1.4rem; }
+.lstap > ul { margin-top: 0.6rem; font-size: 1.125rem; }
+.londer { margin-top: 0.1rem; color: var(--zacht); font-size: 1.125rem; }
+.lopdracht { margin-block: 0.9rem; font-size: 1.125rem; }
+.lverder { margin-top: 1.75rem; }
+
+.lvragen { display: grid; gap: 0.9rem; margin-top: 1.25rem; padding: 0; list-style: none; }
+.lvraag { padding: 1.1rem 1.25rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+.lvraag fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.lvraag legend, .lkort { display: flex; align-items: baseline; gap: 0.7rem; padding: 0; color: var(--navy); font-size: 1.125rem; font-weight: 700; line-height: 1.4; }
+.lnr { flex: none; min-width: 1.6rem; color: var(--blauw-donker); font-variant-numeric: tabular-nums; }
+.lvraag .wkeuze { margin-top: 0.25rem; margin-left: 1.9rem; font-size: 1.0625rem; }
+.lvraag .wkeuze b { display: inline-block; min-width: 1.4rem; }
+.lvraag .wkeuze:has(:checked) { background: var(--blauw-licht); }
+.lvraag > input[type="text"] { max-width: 24rem; margin: 0.6rem 0 0 2.3rem; }
+.lnabespreken, .lantwoord { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1.5rem; }
+.lnabespreken > div, .lantwoord > div:first-child { flex: 1 1 22rem; }
+.ljij, .lgoed, .look, .lantwoord .zacht { margin: 0.2rem 0 0 2.3rem; }
+.ljij.leeg { color: var(--zacht); }
+.knop.lijn.bezig, .knop.lijn.bezig:hover { border-color: var(--navy); background: var(--navy); color: #fff; }
+.loefen { display: grid; gap: 1rem; margin-top: 0.8rem; }
+.loefen .kaart { padding: 1.2rem 1.4rem; font-size: 1.125rem; }
+.loefen p { margin-top: 0.4rem; }
+.lstemmen { max-width: 46rem; margin-top: 2.5rem; color: var(--zacht); }
+.ldocentlink { margin-top: 0.8rem; }
+
+
+/* ---------- Voor de docent ---------- */
+
+.lspring { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 0.6rem; }
+main .lspring a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+#luisterles .wsectie { padding-top: 2.5rem; scroll-margin-top: 8rem; }
+#luisterles .wsectie > * + * { margin-top: 0.9rem; }
+.lgoed { color: var(--navy); font-size: 1.125rem; }
+.look span { font-weight: 700; }
+.lnakijk { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.lvraag .lnakijk .wkeuze { margin: 0; padding-inline: 0.7rem 0.9rem; border: 1px solid var(--rand); border-radius: 10px; font-weight: 700; }
+.lvraag .lnakijk .wkeuze > span { flex: none; }
+.ltelling { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1rem; padding: 1.1rem 1.25rem; }
+.ltelling.kaart > * + * { margin-top: 0; }
+.ltelling p:first-child { margin-right: auto; font-size: 1.25rem; }
+.ltelling .lscore { color: var(--navy); font-size: 1.6rem; }
+.ltelling .zacht { flex: 1 1 100%; }
+.ltips { display: grid; border-bottom: 1px solid var(--lijn); }
+.ltips > div { display: grid; gap: 0.2rem 1.5rem; padding: 0.9rem 0; border-top: 1px solid var(--lijn); }
+.ltips dt { color: var(--navy); font-weight: 700; }
+.ltips dd { margin: 0; }
+.ltips .knop { margin-top: 0.6rem; }
+.ltekst { display: grid; max-width: 50rem; padding: 0; list-style: none; }
+.ltekst li { display: grid; grid-template-columns: 3rem 4rem minmax(0, 1fr); gap: 0 0.8rem; padding: 0.45rem 0; line-height: 1.5; }
+.ltekst li + li { border-top: 1px solid var(--lijn); }
+.ltekst-tijd { color: var(--zacht); font-variant-numeric: tabular-nums; }
+
+@media (min-width: 44rem) {
+  .loefen { grid-template-columns: 1.4fr 1fr; }
+  .ltips > div { grid-template-columns: 13rem 1fr; }
+}
+@media (max-width: 62rem) {
+  .lbediening { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .lbalk { grid-column: 1 / -1; grid-row: 1; }
+  .ltempo { justify-self: end; }
+}
+@media (max-width: 47.99rem) {
+  .lstappen ol { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 40rem) {
+  .lspeler { top: 0; margin-inline: -0.75rem; padding: 0.4rem 0.8rem 0.6rem; }
+  .lbediening { gap: 0.2rem 0.7rem; }
+  .lspeel { width: 3rem; height: 3rem; }
+  .lterug10 { justify-self: start; min-height: 2.75rem; padding: 0 0.7rem; }
+  .ltempo legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ltempo label { min-width: 2.9rem; padding: 0 0.3rem; }
+  .lvol { display: none; }
+  .lklein { display: inline; }
+  .lbalk { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 0.7rem; }
+  .lbalk input { grid-column: auto; }
+  .ltijd { margin: 0; }
+  /* Op een telefoon is de ruimte klein. De knop zelf laat al zien wat er speelt, dus deze regel is dan alleen voor een schermlezer. Een fout zie je wel. */
+  .lstand { grid-column: 1 / -1; margin: 0; }
+  .lstand:not(.fout) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lvraag { padding: 0.9rem; }
+  .lvraag .wkeuze, .lvraag > input[type="text"], .ljij, .lgoed, .look, .lantwoord .zacht { margin-left: 0; }
+  .lstappen button { gap: 0.5rem; padding-inline: 0.6rem; }
+  .ltekst li { grid-template-columns: 3rem minmax(0, 1fr); }
+  .ltekst li span:last-child { grid-column: 1 / -1; }
+}
+/* Een laag scherm, zoals een telefoon die op zijn kant ligt: dan schuift de speler gewoon mee */
+@media (max-height: 26rem) { .lspeler { position: static; } }
+/* Het digibord: alles een maat groter */
+@media (min-width: 110rem) { .wluister main { font-size: 1.25rem; } #luisterles { max-width: 74rem; } .lvraag legend, .lkort, .lopdracht, .lvooraf p { font-size: 1.4rem; } .lvraag .wkeuze { font-size: 1.3rem; } }
+@media (forced-colors: active) { .lspeel, .lspeler, .lstappen button[aria-current], .ltempo label:has(:checked) { border: 2px solid Highlight; } .lspeel svg { fill: ButtonText; stroke: ButtonText; } }
+@media print { .lspeler, .lstappen, .lverder, .lvraag .knop, .lspring, .ltelling, .lnakijk { display: none; } .lvraag { break-inside: avoid; border: 0; padding: 0.4rem 0; } }

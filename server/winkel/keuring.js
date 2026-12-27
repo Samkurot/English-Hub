@@ -2,7 +2,7 @@
 
 // Docentenbibliotheek: de uitslagen van de pdf-controle (pdfkeur.js), en de keuze per bestand wie het mag openen.
 //
-//   gratis       iedereen mag deze leerling-pdf openen. Dat kan alleen bij een pdf voor leerlingen die door de controle komt.
+//   gratis       iedereen mag dit openen. Dat kan alleen bij een pdf voor leerlingen die door de controle komt, en bij de opname van een luisterles.
 //   los          voor wie de les of het pakket kocht, en voor abonnees
 //   abonnement   alleen voor abonnees
 //   intern       voor niemand op de website, bijvoorbeeld een toets die geheim moet blijven
@@ -14,6 +14,11 @@ const Pakket = require('./pakket');
 const Keur = require('./pdfkeur');
 
 const TOEGANG = { gratis: 'Gratis leerling-pdf', los: 'Los gekocht of abonnement', abonnement: 'Alleen abonnement', intern: 'Intern' };
+
+// De opname van een luisterles is geluid voor leerlingen. Daar hoeft geen pdf-controle bij, dus de eigenaar mag hem zelf gratis maken.
+const isOpname = (b) => b.soort === 'mp3' && b.rol === 'audio' && Pakket.isVeilig(b);
+// Wat geldt er zolang de eigenaar niets koos? Een bestand hoort dan bij het docentpakket. Alleen de opname van een luisterles blijft intern.
+const standaard = (b, p) => (p?.luister && b.soort === 'mp3' && b.rol === 'audio' ? 'intern' : 'los');
 
 const uitslag = (afdruk) => { const r = rij('SELECT * FROM winkel_pdfkeuring WHERE afdruk = ? AND regels = ?', afdruk, Keur.REGELS); return r ? { ...JSON.parse(r.uitslag), op: r.op } : null; };
 const goede = () => new Set(rijen('SELECT afdruk FROM winkel_pdfkeuring WHERE goed = 1 AND regels = ?', Keur.REGELS).map((r) => r.afdruk));
@@ -53,7 +58,7 @@ function start() {
 
 // ---------- De keuze per bestand ----------
 
-// Een lege toegang betekent: de eigenaar koos nog niets. Dan is het bestand betaald, en mag een handeling voor een hele collectie het veranderen.
+// Een lege toegang betekent: de eigenaar koos nog niets. Dan geldt "standaard" van hierboven, en mag een handeling voor een hele collectie het veranderen.
 
 const regelsVan = (lesId) => new Map(rijen('SELECT * FROM winkel_bestandstoegang WHERE les_id = ?', lesId).map((r) => [r.bestand_id, r]));
 const alleRegels = () => { const uit = new Map(); for (const r of rijen('SELECT * FROM winkel_bestandstoegang')) { if (!uit.has(r.les_id)) uit.set(r.les_id, new Map()); uit.get(r.les_id).set(r.bestand_id, r); } return uit; };
@@ -63,10 +68,11 @@ function zet(lesId, bestandId, { toegang, voorbeeld }, door) {
 }
 // Kan dit bestand gratis? Geeft een lege tekst als het kan, en anders de reden.
 function waaromNiet(b, les) {
+  if (isOpname({ soort: b.soort, voor: b.doelgroep, rol: les.rollen[b.id] })) return les.p?.luister ? '' : 'Alleen de opname van een luisterles kan gratis.';
   if (b.soort !== 'pdf') return 'Alleen een pdf kan gratis. Een Word- of PowerPoint-bestand hoort bij het docentpakket.';
   if (!Pakket.isVeilig({ voor: b.doelgroep, rol: les.rollen[b.id] })) return 'Dit bestand is voor de docent. Alleen een leerling-pdf kan gratis.';
   const u = kijk(b, les);
   return u.goed ? '' : redenen(u).join(' ') || 'De controle van deze pdf is niet goed.';
 }
 
-module.exports = { TOEGANG, uitslag, goede, isGoed, kijk, redenen, stand, start, teDoen, regelsVan, alleRegels, zet, waaromNiet };
+module.exports = { TOEGANG, isOpname, standaard, uitslag, goede, isGoed, kijk, redenen, stand, start, teDoen, regelsVan, alleRegels, zet, waaromNiet };

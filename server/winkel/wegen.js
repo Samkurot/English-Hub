@@ -22,6 +22,8 @@ const P = require('./paginas');
 const Pakket = require('./pakket');
 const Zoeken = require('./zoeken');
 const Oefening = require('./oefening');
+const Luister = require('./luister');
+const Luisterpagina = require('./luisterpagina');
 const Rechten = require('../admin/rechten');
 const Generator = require('./generator/wegen');
 
@@ -32,7 +34,7 @@ const MAKERS = new Set(['generator', 'werkbladmaker', 'wordmaker', 'tekstgenerat
 // [pagina, mag ook in de vorige weergave, bewaren mag niet]
 const PAGINAS = {
   // Lesmateriaal, lespakketten, C1 & C2 en gratis: dezelfde bibliotheek, met een andere ingang
-  ...Object.fromEntries(Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal').map((plek) => [plek, [(r, z) => P.lijst(z, r, plek)]])),
+  ...Object.fromEntries(Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern).map((plek) => [plek, [(r, z) => P.lijst(z, r, plek)]])),
   '/grade-studio': [(r, z) => P.gradeStudio(z, r)],
   '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
   '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-toegang': [(r, z) => P.mijn(z, r), true, true], '/fotos': [(r) => P.fotos(r)], '/grammaticagenerator': [(r, z) => Generator.pagina(r, z), true, true], '/abonnement': [(r) => P.abonnement(r), true, true],
@@ -40,11 +42,11 @@ const PAGINAS = {
 };
 
 function sitemap() {
-  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && Zoeken.opPlek(plek).length), '/grammaticagenerator', '/grade-studio', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
+  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern && Zoeken.opPlek(plek).length), '/grammaticagenerator', '/grade-studio', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
   const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?${new URLSearchParams([['vaardigheid', v]])}`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
-const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nDisallow: /oefening/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
+const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nDisallow: /oefening/\nDisallow: /luisterles/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
 
 // Namen die zijn veranderd. Een oude link of een favoriet blijft werken, met dezelfde filters.
 const VERHUISD = { '/losse-lessen': '/lesmateriaal', '/mijn-aankopen': '/mijn-toegang' };
@@ -91,7 +93,23 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
   if (pad.startsWith('/voorvertoning/')) {
     const ik = await redacteur();
     if (!ik) return html(404, P.nietGevonden(rechten()), true);
-    try { const id = pad.slice(15); return html(200, P.les(require('./materiaal').alsNu(ik, id), rechten(), { terug: `/admin.html#lespakket/${id}/publiceren` }), true); } catch (fout) { if (fout.status !== 404) throw fout; return html(404, P.nietGevonden(rechten()), true); }
+    const Materiaal = require('./materiaal'), r = rechten(), [id, ...rest] = pad.slice(15).split('/'), wat = rest.join('/');
+    // De pagina's zijn dezelfde als voor een bezoeker, maar dan tellen de concepten mee
+    const toon = (bouw) => html(200, C.metConcepten(Materiaal.concepten(ik), bouw), true);
+    if (pad === '/voorvertoning/lesmateriaal') return toon(() => P.lijst(url.searchParams, r, pad));
+    try {
+      const item = Materiaal.alsNu(ik, id);
+      if (!wat) return toon(() => P.les(item, r, { terug: `/admin.html#lespakket/${id}/publiceren` }));
+      if (item.p.luister) {
+        const mag = { opname: Boolean(Luister.opnameVan(item)), opdracht: true, docent: true }, waar = Luisterpagina.vanConcept(item);
+        if (wat === 'luisterles') return toon(() => Luisterpagina.les(item, mag, r, waar));
+        if (wat === 'luisterles/docent') return toon(() => Luisterpagina.docent(item, mag, r, waar));
+        if (wat === 'grade-studio') return toon(() => P.gradeStudio(new URLSearchParams(), r, item));
+        const geluid = wat === 'luisterles/opname.mp3' ? Luister.geluid(item) : null;
+        if (geluid) return Luister.stuurGeluid(vraag, antwoord, geluid, VEILIG);
+      }
+    } catch (fout) { if (fout.status !== 404) throw fout; }
+    return html(404, P.nietGevonden(r), true);
   }
   if (pad.startsWith('/voorbeeld/')) {
     const v = D.voorbeeld(pad.slice(11));
@@ -130,6 +148,15 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
     if (uit.dicht) return stuur(403, 'application/json; charset=utf-8', JSON.stringify({ code: 'betaald', nl: 'Deze oefening is betaald. Open de les in de bibliotheek.' }), { 'Cache-Control': 'no-store' });
     if (uit.ga) return ga(nieuw ? uit.ga : '/');
     return stuur(200, uit.soort, uit.inhoud, { 'Cache-Control': uit.vast ? 'private, max-age=600' : 'private, no-store', 'X-Robots-Tag': 'noindex' });
+  }
+  // De luisterles op het scherm: de les, het docentgedeelte en de opname hebben elk een eigen controle (luister.js).
+  if (pad.startsWith('/luisterles/')) {
+    const [, , naam, ...rest] = pad.split('/'), wat = rest.join('/'), deel = { '': 'opname', 'opname.mp3': 'opname', docent: 'docent' }[wat] ?? null, r = rechten(), gevonden = deel && Luister.vind(r, naam, deel);
+    if (wat === 'opname.mp3') { const geluid = gevonden && Luister.geluid(gevonden.item); return geluid ? Luister.stuurGeluid(vraag, antwoord, geluid, VEILIG) : stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }); }
+    if (gevonden) return html(200, Luisterpagina[wat === 'docent' ? 'docent' : 'les'](gevonden.item, gevonden.mag, r, Luisterpagina.vanBuiten(gevonden.item)), true);
+    const item = deel && C.opSlug(naam), ander = deel && !item && C.nieuwAdres(naam);
+    if (ander) return ga(`/luisterles/${ander}${wat ? `/${wat}` : ''}`, 301);
+    return item?.p.luister && nieuw ? ga(`/lesmateriaal/${item.slug}#docentpakket`) : html(404, P.nietGevonden(r), true);
   }
   if (pad.startsWith('/bestelling/')) { const id = pad.slice(12), r = rechten(); return html(200, P.bestelling(id, r.bestellingen.find((b) => b.id === id), r), true); }
   if (instellingen.proef && pad === '/proefpost') return html(200, P.proefpost(Post.testbus()), true);

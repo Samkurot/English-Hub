@@ -142,6 +142,8 @@ const VOLGORDE = { nieuw: (a, b) => dagNr(b.item) - dagNr(a.item) || opTitel(a, 
 const hoog = (i) => i.p.erk.some((n) => n === 'C1' || n === 'C2');
 const PLEKKEN = {
   '/lesmateriaal': { naam: 'Lesmateriaal', uitleg: 'Zoek één uitleg, oefening, leestekst of schrijfopdracht voor je klas.', past: (i) => !i.pakket },
+  // Alleen voor wie aan de lessen werkt. Hier tellen de concepten mee.
+  '/voorvertoning/lesmateriaal': { naam: 'Lesmateriaal', uitleg: 'Al het lesmateriaal, met je concepten erbij.', past: (i) => !i.pakket, intern: true },
   '/lespakketten': { naam: 'Lespakketten', uitleg: 'Download een complete les of lessenreeks met alles wat erbij hoort.', past: (i) => i.pakket },
   '/powerpoints': { naam: 'PowerPoints', uitleg: 'Alle lessen met een PowerPoint voor op het bord.', past: (i) => zichtbaar(i).some((b) => b.soort === 'pptx') },
   '/werkbladen': { naam: 'Werkbladen', uitleg: 'Alle lessen met een werkblad om te printen.', past: (i) => zichtbaar(i).some((b) => b.rol === 'werkblad-pdf') },
@@ -150,7 +152,7 @@ const PLEKKEN = {
   '/c1-c2/c1-advanced': { naam: 'C1 Advanced', past: (i) => i.p.erk.includes('C1') },
   '/c1-c2/c2-proficiency': { naam: 'C2 Proficiency', past: (i) => i.p.erk.includes('C2') },
 };
-const TABS = ['Grammar', 'Reading', 'Writing', 'Use of English'];
+const TABS = ['Grammar', 'Reading', 'Writing', 'Listening', 'Use of English'];
 const opPlek = (plek) => C.online().filter(PLEKKEN[plek]?.past ?? (() => true));
 
 // Leest het adres van de pagina. Wat we niet kennen, slaan we over.
@@ -219,7 +221,7 @@ function zoek(vraag, mag = () => false) {
   const ruimer = goed.length ? [] : [
     ...Object.keys(vraag.filters).map((k) => ({ wat: `${FILTERS[k].naam}: ${vraag.filters[k].map((w) => FILTERS[k].keuzes(alle)[w]).join(', ')}`, aantal: gevonden.filter(({ item }) => past(item, vraag.filters, mag, k)).length, adres: alsAdres(vraag, { filters: { [k]: [] } }) })),
     ...(vraag.tekst && Object.keys(vraag.filters).length ? [{ wat: `Zoekwoorden: ${vraag.tekst}`, aantal: alle.filter((i) => past(i, vraag.filters, mag)).length, adres: alsAdres(vraag, { tekst: '' }) }] : []),
-    ...(vraag.plek !== '/lesmateriaal' && vraag.tekst ? [{ wat: `Alleen in ${PLEKKEN[vraag.plek].naam}`, aantal: zoekIn(opPlek('/lesmateriaal'), vraag.tekst).length, adres: alsAdres({ ...vraag, filters: {} }, { plek: '/lesmateriaal' }) }] : []),
+    ...(vraag.plek !== '/lesmateriaal' && !PLEKKEN[vraag.plek].intern && vraag.tekst ? [{ wat: `Alleen in ${PLEKKEN[vraag.plek].naam}`, aantal: zoekIn(opPlek('/lesmateriaal'), vraag.tekst).length, adres: alsAdres({ ...vraag, filters: {} }, { plek: '/lesmateriaal' }) }] : []),
   ].filter((x) => x.aantal).sort((a, b) => b.aantal - a.aantal);
   return { rijen: goed, totaal: goed.length, precies: goed.filter((x) => !x.anders.length && !x.leeg.length).length, gevonden: gevonden.length, facetten, tabs, ruimer, alles: alle.length };
 }

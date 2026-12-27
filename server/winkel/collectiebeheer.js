@@ -25,11 +25,15 @@ const Bibliotheek = require('../admin/bibliotheek');
 const Bronnen = require('./bronnen');
 const Collectie = require('./collectie');
 const Startset = require('./startset');
+const Luisterlessen = require('./luisterlessen');
 const Oefening = require('./oefening');
 const Pakket = require('./pakket');
 const Instel = require('./instel');
+const Keuring = require('./keuring');
 const C = require('./catalogus');
 
+// Deze lessen lees je in uit een eigen map. Ze staan dus niet op de website zelf.
+const uitMap = (collectie) => Boolean(Bronnen.COLLECTIES[collectie]?.los);
 const { euro } = Instel, NAMEN = Object.fromEntries(Object.entries(Bronnen.COLLECTIES).map(([s, c]) => [s, c.naam]));
 const eis = (ik) => Rechten.eis(ik, 'winkel');
 const PUNTEN = {
@@ -53,6 +57,7 @@ function stuk(werk) {
   const p = werk.pakket, uit = [];
   for (const id of [...werk.bestanden, ...p.voorbeelden.map((v) => v.id)]) { const b = Pakket.bestandRij(id); if (!b) uit.push('een bestand is weg'); else if (!Bestanden.staatEr(b.afdruk)) uit.push(`${b.naam} staat niet op de schijf`); else if (!JSON.parse(b.controle).goed) uit.push(`${b.naam} opent niet goed`); }
   for (const merk of Object.values(p.oefening?.data ?? {})) if (!Bestanden.staatEr(merk)) uit.push('de oefening op het scherm is niet compleet');
+  if (p.luister && ![p.luister.leerling, p.luister.docent].every(Bestanden.staatEr)) uit.push('de luisterles op het scherm is niet compleet');
   return [...new Set(uit)];
 }
 function alles() {
@@ -60,7 +65,7 @@ function alles() {
   const maak = (sleutel, collectie, bron, b) => {
     const werk = b && JSON.parse(b.werk), p = werk ? { ...Pakket.LEEG, ...werk.pakket } : null, punten = {}, zet = (soort, tekst) => { (punten[soort] ??= []).push(tekst); };
     if (!b) zet('nieuw', 'Deze les staat nog niet in de bibliotheek.');
-    if (bron) for (const m of Bronnen.mist(bron)) zet('bron', `In de bron ontbreekt ${m}.`); else if (collectie !== 'c1c2') zet('bron', 'De bron staat niet meer op de website.');
+    if (bron) for (const m of Bronnen.mist(bron)) zet('bron', `In de bron ontbreekt ${m}.`); else if (!uitMap(collectie)) zet('bron', 'De bron staat niet meer op de website.');
     if (b && bron && b.merk !== Collectie.merkVan(bron)) zet('veranderd', 'De bron is anders dan toen deze les werd ingelezen.');
     if (p) {
       for (const s of stuk({ ...werk, pakket: p })) zet('download', `Let op: ${s}.`);
@@ -90,15 +95,15 @@ function overzicht(ik) {
   eis(ik);
   const lessen = haalAlles(), eigen = new Map(rijen('SELECT paar, oordeel FROM winkel_doublures').map((d) => [d.paar, d.oordeel]));
   const collecties = Object.entries(Bronnen.COLLECTIES).map(([sleutel, c]) => {
-    const hier = lessen.filter((l) => l.collectie === sleutel), gevonden = sleutel === 'c1c2' ? hier.length : Bronnen.alle().filter((b) => b.collectie === sleutel).length;
+    const hier = lessen.filter((l) => l.collectie === sleutel), gevonden = uitMap(sleutel) ? hier.length : Bronnen.alle().filter((b) => b.collectie === sleutel).length;
     return { sleutel, naam: c.naam, verwacht: c.verwacht, gevonden, verschil: gevonden - c.verwacht, ingelezen: hier.filter((l) => l.les).length, online: hier.filter((l) => ZICHTBAAR.includes(l.stand)).length, concept: hier.filter((l) => ['concept', 'ingepland'].includes(l.stand)).length, punten: Object.fromEntries(Object.keys(PUNTEN).map((p) => [p, hier.filter((l) => l.punten[p]).length])) };
   });
-  const oud = collecties.filter((c) => c.sleutel !== 'c1c2'), som = (lijst, wat) => lijst.reduce((n, c) => n + c[wat], 0), dubbel = [...eigen.values()].filter((o) => o === 'dubbel').length;
-  const telling = { oud: som(oud, 'gevonden') - dubbel, oudVerwacht: som(oud, 'verwacht'), nieuw: collecties.at(-1).ingelezen, nieuwVerwacht: collecties.at(-1).verwacht, online: som(collecties, 'online'), pakketten: C.pakketten().length };
+  const oud = collecties.filter((c) => !uitMap(c.sleutel)), los = collecties.filter((c) => uitMap(c.sleutel)), som = (lijst, wat) => lijst.reduce((n, c) => n + c[wat], 0), dubbel = [...eigen.values()].filter((o) => o === 'dubbel').length;
+  const telling = { oud: som(oud, 'gevonden') - dubbel, oudVerwacht: som(oud, 'verwacht'), nieuw: som(los, 'ingelezen'), nieuwVerwacht: som(los, 'verwacht'), los: los.map((c) => ({ naam: c.naam, er: c.ingelezen, verwacht: c.verwacht })), online: som(collecties, 'online'), pakketten: C.pakketten().length };
   return {
     collecties, puntnamen: PUNTEN, standen: STAND, telling: { ...telling, klopt: telling.oud === telling.oudVerwacht && telling.nieuw === telling.nieuwVerwacht, totaal: telling.oud + telling.nieuw },
     doublures: doublures().map((d) => ({ paar: d.paar, waarom: d.waarom, oordeel: d.oordeel?.oordeel ?? null, lessen: [d.a, d.b].map((s) => { const l = lessen.find((x) => x.sleutel === s); return { sleutel: s, titel: l?.titel ?? s, niveau: l?.niveau ?? '', les: l?.les ?? null }; }) })),
-    los: Bronnen.wees(), opdrachten: Oefening.zonderLes(), stand: { ...Collectie.stand, fouten: Collectie.stand.fouten.slice(0, 20) }, startset: proef ? Startset.stand() : null, proef,
+    los: Bronnen.wees(), opdrachten: Oefening.zonderLes(), stand: { ...Collectie.stand, fouten: Collectie.stand.fouten.slice(0, 20) }, startset: proef ? Startset.stand() : null, luisterlessen: proef ? Luisterlessen.stand() : null, proef,
     historie: rijen("SELECT w.*, u.name AS wie FROM winkel_wijzigingen w LEFT JOIN user u ON u.id = w.door WHERE w.sleutel LIKE 'collectie:%' ORDER BY w.nr DESC LIMIT 20").map((w) => { const v = JSON.parse(w.voor); return { nr: w.nr, op: w.gemaakt, wie: w.wie, wat: WAT[w.wat] ?? w.wat, collectie: NAMEN[w.sleutel.slice(10)] ?? w.sleutel.slice(10), aantal: v.lessen.length, terug: !v.terug && !JSON.parse(w.na).teruggezet }; }),
     prijs: Instel.prijs('les'),
   };
@@ -146,13 +151,13 @@ function leesIn(ik, { collectie }) {
 }
 const stand = (ik) => { eis(ik); return { ...Collectie.stand, fouten: Collectie.stand.fouten.slice(0, 20) }; };
 
-// Een lesmap op deze computer kiezen kan alleen in de testomgeving. Op een echte server is daar het commando voor: node hulp/startset-lezen.js
+// Een lesmap op deze computer kiezen kan alleen in de testomgeving. Op een echte server is daar het commando voor: node hulp/startset-lezen.js en node hulp/luisterlessen-lezen.js
 const alleenHier = () => { if (!proef) throw nietGevonden(); };
 const kijkStartset = (ik, { map }) => { eis(ik); alleenHier(); return Startset.kijk(map); };
 // De plaatjes maakt een apart programma, met de browser en de pdf-lezer van Windows. Lukt dat niet, dan komen de lessen er zonder plaatjes in.
-const maakVoorbeelden = (map) => new Promise((klaar) => {
+const maakVoorbeelden = (map, script = 'startset-lezen.js') => new Promise((klaar) => {
   if (process.platform !== 'win32') return klaar(false);
-  const p = spawn(process.execPath, [path.join(website, 'hulp', 'startset-lezen.js'), '--alleen-voorbeelden', map], { stdio: 'ignore', windowsHide: true, env: { ...process.env } }), klok = setTimeout(() => p.kill(), 120000);
+  const p = spawn(process.execPath, [path.join(website, 'hulp', script), '--alleen-voorbeelden', map], { stdio: 'ignore', windowsHide: true, env: { ...process.env } }), klok = setTimeout(() => p.kill(), 120000);
   p.on('error', () => { clearTimeout(klok); klaar(false); }); p.on('exit', (code) => { clearTimeout(klok); klaar(code === 0); });
 });
 async function leesStartset(ik, { map }) {
@@ -166,6 +171,19 @@ async function leesStartset(ik, { map }) {
 }
 
 
+// Hetzelfde voor de luisterlessen. Wat er al staat, blijft altijd zoals het is.
+const kijkLuister = (ik, { map }) => { eis(ik); alleenHier(); return Luisterlessen.kijk(map); };
+async function leesLuister(ik, { map }) {
+  eis(ik); alleenHier();
+  const { map: echt, goed } = Luisterlessen.kijk(map);
+  if (!goed) throw mis('Er is geen les die we kunnen inlezen. Kijk bij elke les wat er niet klopt.');
+  Collectie.vergeet();
+  if (Luisterlessen.voorVoorbeelden(echt).length) await maakVoorbeelden(echt, 'luisterlessen-lezen.js');
+  const uit = Luisterlessen.lees(ik, echt); bewaard = null;
+  return { ...uit, tekst: `${Luisterlessen.zin(uit)}.`.replace(/^./, (c) => c.toUpperCase()) };
+}
+
+
 // ==================== HANDELINGEN VOOR EEN HELE COLLECTIE ====================
 
 const WAT = { publiceren: 'Online gezet', terugtrekken: 'Offline gehaald', nakijken: 'Rechten en controle bevestigd', prijs: 'Prijs veranderd', herstel: 'Teruggezet' };
@@ -176,6 +194,11 @@ const lesRij = (id) => rij('SELECT * FROM bibliotheek WHERE id = ?', id);
 const enkele = (lijst_, n = 5) => [...lijst_.slice(0, n).map((b) => `“${b.titel}” (${b.niveau})`), ...(lijst_.length > n ? [`en nog ${lijst_.length - n}`] : [])].join(', ');
 const object = (c) => ({ soort: 'winkel', id: `collectie-${c}`, naam: NAMEN[c] });
 
+// Een luisterles waarvan de eigenaar nog niet koos wie de opname mag horen
+function stil(lessen) {
+  const n = lessen.filter((b) => { const w = JSON.parse(b.werk), regels = Keuring.regelsVan(b.id); return w.pakket.luister && w.bestanden.some((id) => w.pakket.rollen[id] === 'audio' && [undefined, null, 'intern'].includes(regels.get(id)?.toegang)); });
+  return n.length ? [`Let op: bij ${enkele(n)} staat de opname nog op “Intern”. Niemand kan die dan horen. Kies eerst bij de les, op het tabblad “Bestanden”, wie de opname mag horen.`] : [];
+}
 function voorPubliceren(g) {
   const collectie = bestaat(g.collectie), klaar = [], niet = [];
   for (const b of lessenVan(collectie)) {
@@ -206,7 +229,7 @@ voegToe({
   'collectie-publiceren': actie((g) => {
     const { collectie, klaar, niet } = voorPubliceren(g), nieuw = klaar.filter((b) => b.status !== 'gepubliceerd'), vernieuwd = klaar.length - nieuw.length, gratis = klaar.filter((b) => b.gratis).length;
     return { titel: `${NAMEN[collectie]} online zetten`, knop: `Zet ${tel(klaar.length, 'les', 'lessen')} online`, object: object(collectie),
-      gevolgen: [...(nieuw.length ? [`${tel(nieuw.length, 'les komt', 'lessen komen')} in de bibliotheek: ${enkele(nieuw)}.`] : []), ...(vernieuwd ? [`${tel(vernieuwd, 'les krijgt', 'lessen krijgen')} een nieuwe versie. Wie de oude kocht, houdt die.`] : []), ...(klaar.length > gratis ? [`Bezoekers betalen ${euro(Instel.prijs('les'))} per losse les, tenzij een les een eigen prijs heeft. Met een abonnement zijn ze inbegrepen.`] : []), ...(gratis ? [`${tel(gratis, 'les is', 'lessen zijn')} gratis.`] : []), ...(niet.length ? [`${tel(niet.length, 'les blijft', 'lessen blijven')} een concept, want er klopt nog iets niet. Bijvoorbeeld bij “${niet[0].titel}”: ${niet[0].fout}`] : [])],
+      gevolgen: [...(nieuw.length ? [`${tel(nieuw.length, 'les komt', 'lessen komen')} in de bibliotheek: ${enkele(nieuw)}.`] : []), ...stil(klaar), ...(vernieuwd ? [`${tel(vernieuwd, 'les krijgt', 'lessen krijgen')} een nieuwe versie. Wie de oude kocht, houdt die.`] : []), ...(klaar.length > gratis ? [`Bezoekers betalen ${euro(Instel.prijs('les'))} per losse les, tenzij een les een eigen prijs heeft. Met een abonnement zijn ze inbegrepen.`] : []), ...(gratis ? [`${tel(gratis, 'les is', 'lessen zijn')} gratis.`] : []), ...(niet.length ? [`${tel(niet.length, 'les blijft', 'lessen blijven')} een concept, want er klopt nog iets niet. Bijvoorbeeld bij “${niet[0].titel}”: ${niet[0].fout}`] : [])],
       aantallen: [['Komt online', nieuw.length], ['Krijgt een nieuwe versie', vernieuwd], ['Blijft een concept', niet.length]], herstel: 'Ja. In de geschiedenis hieronder staat een knop om dit in één keer terug te zetten.', kan: klaar.length > 0, waarom: niet.length ? `Geen enkele les is klaar. Dit is het eerste punt: ${niet[0].fout}` : 'Alle lessen van deze collectie staan al online.' };
   }, (ik, g, waarom) => {
     const { collectie, klaar } = voorPubliceren(g), lessen = klaar.map((b) => ({ id: b.id, status: b.status, versie: b.versie_id })), versies = {};
@@ -256,4 +279,4 @@ voegToe({
   }),
 });
 
-module.exports = { overzicht, lijst, csv, oordeel, leesIn, stand, kijkStartset, leesStartset, vergeet };
+module.exports = { overzicht, lijst, csv, oordeel, leesIn, stand, kijkStartset, leesStartset, kijkLuister, leesLuister, vergeet };

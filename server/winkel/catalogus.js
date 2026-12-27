@@ -61,7 +61,7 @@ const vaste = new Map();
 function vast(v) {
   if (vaste.has(v.id)) return vaste.get(v.id);
   const g = JSON.parse(v.gegevens), p = { ...Pakket.LEEG, ...g.pakket };
-  const uit = { id: v.les_id, versie: v.id, nummer: v.nummer, titel: g.titel, p, bestanden: g.bestanden.map((id) => bestandInfo(id, p.rollen)).filter(Boolean), voorbeelden: p.voorbeelden.map((x) => ({ ...x, ...maat(x.id) })), gewijzigd: v.gemaakt, duur: Pakket.totaleDuur(p), pakket: Pakket.isLespakket(p) };
+  const uit = { id: v.les_id, versie: v.id, nummer: v.nummer, titel: g.titel, p, bestanden: g.bestanden.map((id) => bestandInfo(id, p.rollen)).filter(Boolean), voorbeelden: p.voorbeelden.map((x) => ({ ...x, ...maat(x.id) })), gewijzigd: v.gemaakt, duur: Pakket.totaleDuur(p), pakket: Pakket.isLespakket(p), taal: p.luister ? 'nl' : 'en' };   // "taal" is de taal van de titel, voor een schermlezer
   // Sommige titels bestaan op meer niveaus. Op een bestelling en in een bestandsnaam staat het niveau er daarom bij.
   uit.naam = uit.pakket || !p.erk.length || new RegExp(`\\b${p.erk[0]}\\b`).test(uit.titel) ? uit.titel : `${uit.titel} (${niveauVan(p)})`;
   if (v.id !== 'werk') { if (vaste.size > 5000) vaste.clear(); vaste.set(v.id, uit); }   // een werkversie verandert juist wel
@@ -77,13 +77,19 @@ const plaatjeBij = (g, b, keuze) => (keuze === '' ? null : keuze ? g.voorbeelden
 function alsItem(v, aanbod, prijzen = Instel.standaard, regels = Keuring.regelsVan(v.les_id), goed = Keuring.isGoed) {
   const g = vast(v), gratis = aanbod.gratis === 1;
   // Een gratis pdf moet altijd voor leerlingen zijn en door de controle zijn gekomen. Klopt dat niet meer, dan gaat hij vanzelf weer dicht.
-  const bestanden = g.bestanden.map((b) => { const r = regels.get(b.id), mag = r?.toegang !== 'gratis' || (b.soort === 'pdf' && Pakket.isVeilig(b) && goed(b.afdruk)); return { ...b, toegang: mag ? r?.toegang ?? 'los' : 'los', voorbeeld: plaatjeBij(g, b, r?.voorbeeld) }; });
+  const bestanden = g.bestanden.map((b) => { const r = regels.get(b.id), mag = r?.toegang !== 'gratis' || (b.soort === 'pdf' && Pakket.isVeilig(b) && goed(b.afdruk)) || Boolean(g.p.luister && Keuring.isOpname(b)); return { ...b, toegang: mag ? r?.toegang ?? Keuring.standaard(b, g.p) : 'los', voorbeeld: plaatjeBij(g, b, r?.voorbeeld) }; });
   const open = bestanden.filter((b) => b.soort === 'pdf' && Pakket.isVeilig(b) && (b.toegang === 'gratis' || (gratis && b.toegang === 'los'))), extra = bestanden.filter((b) => b.toegang === 'los');
   return { ...g, bestanden, werkblad: open.find((b) => b.rol === 'werkblad-pdf') ?? open[0] ?? null, open, extra, teKoop: !gratis && (extra.length > 0 || g.p.bevat.length > 0), slug: aanbod.slug, gratis: aanbod.gratis === 1, plek: aanbod.plek, prijs: aanbod.gratis ? 0 : aanbod.prijs ?? prijzen(g.p), eigenPrijs: aanbod.prijs, ingetrokken: Boolean(aanbod.ingetrokken_op), intrekreden: aanbod.intrekreden, sinds: aanbod.online_op };
 }
 // Alles wat nu gepubliceerd is. We rekenen het pas opnieuw uit als er iets in de database is veranderd.
 let bewaard = { merk: null, items: [], slug: new Map(), id: new Map(), versie: new Map(), plaat: new Set() };
-function online() {
+// De voorbeeldweergave in het beheer: dezelfde pagina's, maar dan tellen de concepten mee. "werk" maakt in één keer een hele pagina. Er kan dus
+// nooit een andere bezoeker tussendoor komen, en daarna is alles meteen weer zoals het was.
+let concepten = null;
+function metConcepten(items, werk) { concepten = items; try { return werk(); } finally { concepten = null; } }
+const isVoorbeeldweergave = () => concepten !== null;
+function online() { const echt = watOnlineStaat(); return concepten ? [...concepten, ...echt] : echt; }
+function watOnlineStaat() {
   const merk = `${rij('SELECT total_changes() AS n').n}-${Math.floor(Instel.tijd() / 60000)}`;
   if (bewaard.merk === merk) return bewaard.items;
   const items = rijen(`SELECT v.*, a.slug, a.gratis, a.plek, a.prijs, a.online_op, a.ingetrokken_op, a.intrekreden FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id JOIN winkel_aanbod a ON a.les_id = b.id WHERE ${IS_PAKKET} AND b.status <> 'gearchiveerd' AND a.ingetrokken_op IS NULL ORDER BY a.online_op DESC, b.titel`);
@@ -108,11 +114,13 @@ function versie(id) { const v = rij('SELECT * FROM bibliotheekversies WHERE id =
 
 const lijstje = (delen) => delen.length < 2 ? delen.join('') : `${delen.slice(0, -1).join(', ')} en ${delen.at(-1)}`;
 // "vmbo-kb, klas 3" of "ISK en vmbo-gl/tl, klas 1 en 2"
-const voorWie = (p) => [lijstje(p.schoolsoorten.map((s) => Pakket.KORT[s])), p.leerjaren.length && `klas ${lijstje(p.leerjaren.map(String))}`].filter(Boolean).join(', ');
+const scholen = (p) => (p.luister && p.schoolsoorten.join() === 'vmbo-bb,vmbo-kb' ? 'vmbo basis/kader' : lijstje(p.schoolsoorten.map((s) => Pakket.KORT[s])));
+const voorWie = (p) => [scholen(p), p.leerjaren.length && `klas ${lijstje(p.leerjaren.map(String))}`].filter(Boolean).join(', ');
 const hoeLang = (p) => (!p.duur ? '' : p.lessen > 1 ? `${p.lessen} lessen van ${p.duur} minuten` : `${p.duur} minuten`);
 const niveauVan = (p) => (p.erk.length > 1 ? `${p.erk[0]}–${p.erk.at(-1)}` : p.erk[0] ?? '');
 const NAAM = { pdf: 'pdf', docx: 'Word', pptx: 'PowerPoint', mp3: 'audio', png: 'afbeelding', jpg: 'afbeelding' };
 const types = (bestanden) => [...new Set(bestanden.map((b) => NAAM[b.soort]))];
+const klok = (ms) => { const s = Math.round(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };   // 134879 wordt 2:15
 const mb = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1000))} kB`);
 
 // Voor het venster "Les publiceren" in het beheer
@@ -122,7 +130,7 @@ function wieZietDit(lesId) {
   const regels = Keuring.regelsVan(lesId), nu = JSON.parse(rij('SELECT werk FROM bibliotheek WHERE id = ?', lesId).werk).bestanden, vrij = nu.filter((id) => regels.get(id)?.toegang === 'gratis').map((id) => Pakket.bestandRij(id)?.naam);
   // Zat er een gratis werkblad in dat nu is vervangen? Het nieuwe bestand is dan nog niet gratis. Dat zeggen we erbij.
   const online_ = opId(lesId), weg = online_?.bestanden.filter((b) => b.toegang === 'gratis' && !nu.includes(b.id)) ?? [];
-  return `${zicht} ${vrij.length ? `Gratis voor iedereen: ${lijstje(vrij)}. De andere bestanden` : 'De bestanden zelf'} kosten ${geld}, of horen bij het maandabonnement van ${Instel.euro(Instel.prijs('maand'))}.${weg.length ? ` Let op: ${lijstje(weg.map((b) => b.naam))} was gratis en zit niet meer in deze versie. Een nieuw bestand is niet vanzelf gratis: dat kies je bij het tabblad Bestanden.` : ''}`;
+  return `${zicht} ${vrij.length ? `Gratis voor iedereen: ${lijstje(vrij)}. De andere bestanden` : 'De bestanden zelf'} kosten ${geld}, of horen bij het maandabonnement van ${Instel.euro(Instel.prijs('maand'))}.${weg.length ? ` Let op: ${lijstje(weg.map((b) => b.naam))} was gratis en zit niet meer in deze versie. Een nieuw bestand is niet vanzelf gratis: dat kies je bij het tabblad Bestanden.` : ''}${p.luister && nu.some((id) => p.rollen[id] === 'audio' && [undefined, null, 'intern'].includes(regels.get(id)?.toegang)) ? ' Let op: de opname staat nog op “Intern”. Bezoekers kunnen hem dan niet horen. Wie hem mag horen, kies je bij het tabblad Bestanden.' : ''}`;
 }
 
-module.exports = { alsItem, alsSlug, aanbodVan, naPublicatie, zetSlug, nieuwAdres, online, opSlug, opId, opBron, isVoorbeeld, lessen, pakketten, bevat, ookIn, gratisLessen, metGratis, versie, voorWie, hoeLang, niveauVan, types, NAAM, mb, wieZietDit, lijstje };
+module.exports = { metConcepten, isVoorbeeldweergave, klok, alsItem, alsSlug, aanbodVan, naPublicatie, zetSlug, nieuwAdres, online, opSlug, opId, opBron, isVoorbeeld, lessen, pakketten, bevat, ookIn, gratisLessen, metGratis, versie, voorWie, hoeLang, niveauVan, types, NAAM, mb, wieZietDit, lijstje };

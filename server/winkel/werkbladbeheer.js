@@ -141,6 +141,7 @@ function voorGratis(g) {
 }
 const TOEGANG_UITLEG = {
   gratis: 'Iedereen kan deze pdf openen en printen, ook leerlingen. Zonder account en zonder e-mailadres.',
+  opname: 'Iedereen kan de opname horen en downloaden, ook leerlingen. Zonder account en zonder e-mailadres. De antwoorden en de luistertekst blijven bij het docentpakket.',
   los: 'Alleen wie de les koopt of een abonnement heeft, kan dit bestand openen.',
   abonnement: 'Alleen wie een abonnement heeft, kan dit bestand openen. Het hoort niet meer bij een losse aankoop.',
   intern: 'Niemand op de website kan dit bestand openen. De naam staat ook niet meer op de lespagina.',
@@ -174,15 +175,15 @@ voegToe({
   // Eén bestand. Zonder "bestand" gaat het om het werkblad van de les.
   'bestand-toegang': actie((g) => {
     const x = voorBestand(g), { b, r, plek, live, toegang, oud, waarom } = x, naam = Pakket.ROLLEN[plek.rollen[b.id]]?.[0] ?? b.naam, item = C.opId(r.id), aanbod = C.aanbodVan(r.id), over = plek.bestanden.filter((id) => id !== b.id && (Keuring.regelsVan(r.id).get(id)?.toegang ?? 'los') === 'los').length + (toegang === 'los' ? 1 : 0) > 0 || plek.p.bevat.length > 0;
-    return { titel: `${naam}: ${Keuring.TOEGANG[toegang].toLowerCase()}`, knop: 'Sla op', object: { soort: 'les', id: r.id, naam: r.titel },
-      gevolgen: [TOEGANG_UITLEG[toegang], ...(toegang === 'gratis' && LIJKT_TOETS.test(`${r.titel} ${b.naam}`) ? ['Let op: dit lijkt een toets. Ook leerlingen kunnen hem dan vooraf vinden.'] : []), ...(toegang === 'gratis' && !zekerVan(x.werk.p) ? ['Je hebt nog niet bevestigd dat je dit materiaal mag verspreiden. Dat doe je op het tabblad “Over de les”.'] : []),
+    return { titel: `${naam}: ${naamVan(toegang, b).toLowerCase()}`, knop: 'Sla op', object: { soort: 'les', id: r.id, naam: r.titel },
+      gevolgen: [TOEGANG_UITLEG[toegang === 'gratis' && b.soort === 'mp3' ? 'opname' : toegang], ...(toegang === 'gratis' && LIJKT_TOETS.test(`${r.titel} ${b.naam}`) ? ['Let op: dit lijkt een toets. Ook leerlingen kunnen hem dan vooraf vinden.'] : []), ...(toegang === 'gratis' && !zekerVan(x.werk.p) ? ['Je hebt nog niet bevestigd dat je dit materiaal mag verspreiden. Dat doe je op het tabblad “Over de les”.'] : []),
         ...(aanbod.gratis === 1 && toegang === 'los' ? ['Deze hele les is gratis. Daarom kan toch iedereen dit bestand openen.'] : []), ...(!over && aanbod.gratis !== 1 ? ['Er is dan niets meer te koop bij deze les. De koopknop verdwijnt.'] : []),
         ...(toegang !== 'gratis' ? ['Wie dit bestand al kocht, houdt het.'] : []), live && item ? 'Dit geldt meteen op de website.' : 'Dit geldt zodra je de les publiceert.'],
-      aantallen: [['Nu', Keuring.TOEGANG[oud ?? 'los']], ['Straks', Keuring.TOEGANG[toegang]]], herstel: HERSTEL.replace('op deze pagina', 'bij “Gratis werkbladen”'), kan: !waarom, waarom };
+      aantallen: [['Nu', naamVan(oud, b)], ['Straks', naamVan(toegang, b)]], herstel: HERSTEL.replace('op deze pagina', 'bij “Gratis werkbladen”'), kan: !waarom, waarom };
   }, (ik, g) => {
-    const { b, r, plek, toegang, oud } = voorBestand(g);
+    const { b, r, plek, toegang, oud, was } = voorBestand(g);
     Keuring.zet(r.id, b.id, { toegang }, ik.id);
-    schrijf(ik, `les-${r.id}`, 'bestand', `${r.titel}: ${(Pakket.ROLLEN[plek.rollen[b.id]]?.[0] ?? b.naam).toLowerCase()}`, [{ les: r.id, bestand: b.id, was: oud }], { toegang });
+    schrijf(ik, `les-${r.id}`, 'bestand', `${r.titel}: ${(Pakket.ROLLEN[plek.rollen[b.id]]?.[0] ?? b.naam).toLowerCase()}`, [{ les: r.id, bestand: b.id, was }], { toegang });
     return { voor: { toegang: oud }, na: { toegang, bestand: b.naam } };
   }),
   'werkbladen-herstellen': actie((g) => {
@@ -197,19 +198,21 @@ voegToe({
   }),
 });
 
+// “Gratis leerling-pdf” past niet bij geluid
+const naamVan = (toegang, b) => (toegang === 'gratis' && b.soort === 'mp3' ? 'Gratis voor iedereen' : Keuring.TOEGANG[toegang]);
 function voorBestand(g) {
   const toegang = kies(g.toegang, Object.keys(Keuring.TOEGANG), 'wie het bestand mag openen'), lesId = String(g.les ?? ''), bestandId = g.bestand ?? alles().find((l) => l.les === lesId)?.bestand?.id, x = haalBestand(lesId, bestandId), oud = Keuring.regelsVan(lesId).get(x.b.id)?.toegang ?? null;
   let waarom = '';
-  if ((oud ?? 'los') === toegang) waarom = `Dit staat al op “${Keuring.TOEGANG[toegang]}”.`;
+  if ((oud ?? Keuring.standaard({ soort: x.b.soort, rol: x.plek.rollen[x.b.id] }, x.plek.p)) === toegang) waarom = `Dit staat al op “${naamVan(toegang, x.b)}”.`;
   else if (toegang === 'gratis') waarom = Keuring.waaromNiet(x.b, x.plek) || (!proef && !zekerVan(x.werk.p) ? 'Bevestig eerst dat je dit materiaal mag verspreiden. Dat doe je op het tabblad “Over de les”.' : '');
-  return { ...x, toegang, oud, waarom };
+  return { ...x, toegang, oud: oud ?? Keuring.standaard({ soort: x.b.soort, rol: x.plek.rollen[x.b.id] }, x.plek.p), was: oud, waarom };
 }
 function vanWijziging(g) {
   const w = rij("SELECT * FROM winkel_wijzigingen WHERE nr = ? AND sleutel LIKE 'werkblad:%'", Number(g.nr) || 0);
   if (!w) throw nietGevonden();
   const voor = JSON.parse(w.voor), na = JSON.parse(w.na), kan = [], anders = [], dicht = [], regels = Keuring.alleRegels();
   // Alleen terugzetten wat sindsdien niet door iemand anders is veranderd
-  for (const r of voor.regels) { const b = Pakket.bestandRij(r.bestand), nuIs = regels.get(r.les)?.get(r.bestand)?.toegang ?? null; if (!b || nuIs !== (na.toegang ?? null)) anders.push(r); else if (r.was === 'gratis' && !Keuring.isGoed(b.afdruk)) dicht.push(r); else kan.push(r); }
+  for (const r of voor.regels) { const b = Pakket.bestandRij(r.bestand), nuIs = regels.get(r.les)?.get(r.bestand)?.toegang ?? null; if (!b || nuIs !== (na.toegang ?? null)) anders.push(r); else if (r.was === 'gratis' && b.soort !== 'mp3' && !Keuring.isGoed(b.afdruk)) dicht.push(r); else kan.push(r); }
   return { w, voor, na, kan, anders, dicht };
 }
 

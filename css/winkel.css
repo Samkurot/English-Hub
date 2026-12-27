@@ -33,6 +33,8 @@ main h1 + .wintro { margin-top: 0.7rem; }
 /* Een mededeling, bijvoorbeeld dat iets is gelukt */
 .melding { display: flex; gap: 0.6rem; padding: 0.85rem 1rem; border: 1px solid var(--blauw-midden); border-radius: 10px; background: var(--blauw-licht); color: var(--inkt); }
 p.melding:not(.gelukt) { display: block; }
+p.wproefdruk { margin-block: 1rem; }
+.wproefdruk a { margin-right: 0.8rem; }
 .melding.goed { border-color: #8fcdb8; background: #e6f6f0; }
 .melding.fout { border-color: #e3a6a0; background: #fdeeec; color: #7a1c13; }
 .gelukt { display: none; margin-bottom: 1.25rem; }

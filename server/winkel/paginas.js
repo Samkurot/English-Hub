@@ -17,6 +17,7 @@ const T = require('./toegang');
 const D = require('./downloads');
 const Betalen = require('./betalen');
 const Beelden = require('./beelden');
+const Luister = require('./luister');
 const Gebruik = require('./generator/gebruik');
 
 const { euro } = Instel, SLOGAN = 'Plan less. Teach more.', INTRO = 'Vind kant-en-klare lessen Engels voor jouw klas. Bekijk het materiaal en download precies wat je nodig hebt.';
@@ -41,17 +42,19 @@ const alsTekst = (tekst) => String(tekst).split(/\n\s*\n/).map((blok) => {
 const isHoog = () => Zoeken.opPlek('/c1-c2').length > 0;
 // Het menu aan de linkerkant. Elke ingang is een echte lijst of pagina. Is er nog niets, dan staat er "Later" en is het geen link.
 // Een slotje betekent: betaald. Een schermlezer leest dat voor.
-const VAKNAAM = { Grammar: 'Grammatica', Reading: 'Lezen', Writing: 'Schrijven' };
-const bijVak = (v) => filterAdres('/lesmateriaal', 'vaardigheid', v);
+const VAKNAAM = { Grammar: 'Grammatica', Reading: 'Lezen', Writing: 'Schrijven', Listening: 'Luisteren' };
+// In de voorbeeldweergave van het beheer blijf je bij het klikken in de lijst waar ook je concepten in staan
+const lijstplek = () => (C.isVoorbeeldweergave() ? '/voorvertoning/lesmateriaal' : '/lesmateriaal');
+const bijVak = (v) => filterAdres(lijstplek(), 'vaardigheid', v);
 function menulijst(rechten, hier, pad) {
   const regel = (icoon, naam, naar = null, extra = null) => h`<li>${naar ? h`<a href="${naar}"${hier === naar && h` aria-current="${pad === naar ? 'page' : 'true'}"`}>${i(icoon)}<span>${naam}</span>${extra}</a>` : h`<span class="nogniet">${i(icoon)}<span>${naam}</span><span class="nog">Later</span></span>`}</li>`;
   const vak = (icoon, v) => regel(icoon, VAKNAAM[v], C.lessen().some((x) => x.p.vaardigheden.includes(v)) && bijVak(v)), plek = (icoon, naam, naar) => regel(icoon, naam, Zoeken.opPlek(naar).length > 0 && naar);
   const groep = (id, naam, regels) => h`<p id="menu-${id}">${naam}</p><ul aria-labelledby="menu-${id}">${regels}</ul>`;
-  return h`<ul>${regel('dashboard', 'Al het lesmateriaal', '/lesmateriaal')}</ul>
+  return h`<ul>${regel('dashboard', 'Al het lesmateriaal', lijstplek())}</ul>
       ${groep('materiaal', 'Lesmateriaal', [vak('grammatica', 'Grammar'), plek('scherm', 'PowerPoints', '/powerpoints'), plek('werkblad', 'Werkbladen', '/werkbladen'),
         regel('generator', h`${rechten?.abonnement ? 'Generator' : h`Generator<span class="verborgen"> (betaald, hoort bij het abonnement)</span>`}`, '/grammaticagenerator', !rechten?.abonnement && h`<span class="nog">${i('slot')}</span>`),
         regel('voortgang', h`Grade Studio<span class="verborgen"> (gratis)</span>`, '/grade-studio'), regel('toets', 'Toetsen')])}
-      ${groep('vaardigheden', 'Vaardigheden', [vak('lezen', 'Reading'), vak('schrijven', 'Writing'), regel('vaardigheden', h`Meer<span class="verborgen"> vaardigheden</span>`)])}
+      ${groep('vaardigheden', 'Vaardigheden', [vak('lezen', 'Reading'), vak('schrijven', 'Writing'), vak('luisteren', 'Listening'), regel('vaardigheden', h`Meer<span class="verborgen"> vaardigheden</span>`)])}
       ${groep('kopen', 'Kopen en toegang', [plek('planner', 'Lespakketten', '/lespakketten'), regel('prijs', 'Prijzen', '/prijzen'), regel('sleutel', 'Mijn toegang', '/mijn-toegang')])}`;
 }
 const hoortBij = (pad) => (/^\/(gratis|c1-c2)(\/|\?|$)/.test(pad) ? '/lesmateriaal' : /^\/grammaticagenerator\//.test(pad) ? '/grammaticagenerator' : pad.split('?')[0]);
@@ -123,6 +126,7 @@ const zichtbaar = (item) => item.bestanden.filter((b) => b.toegang !== 'intern')
 
 // De twee acties naast een les. Een knop staat er alleen als er echt iets achter zit.
 function acties(item, rechten) {
+  if (item.concept) return [h`<span class="wlabel">Concept</span>`, item.p.luister && h`<a class="knop lijn" href="/voorvertoning/${item.id}/luisterles">${i('luisteren')}Open luisterles<span class="verborgen">: ${item.naam}</span></a>`].filter(Boolean);
   const adres = `/lesmateriaal/${item.slug}`, eigen = item.gratis ? null : T.beoordeel(rechten, item).mag ? item : T.besteVersie(rechten, item), betaald = item.teKoop || (!item.gratis && zichtbaar(item).some((b) => b.toegang !== 'gratis'));
   return [
     item.werkblad && h`<a class="knop zacht" href="${D.werkbladAdres(item)}" target="_blank" rel="noopener">${i('download')}Gratis werkblad<span class="verborgen"> van ${item.naam}, pdf, opent in een nieuw tabblad</span></a>`,
@@ -138,11 +142,11 @@ function omvang(item, plek) {
 }
 // Eén les in de lijst. Wat we niet weten, zoals de lestijd, laten we gewoon weg.
 function regel(item, rechten, { anders = [], leeg: onbekend = [], datum = false, bewaren = false, kop = 'h3', plek = null } = {}) {
-  const { p } = item, adres = `/lesmateriaal/${item.slug}`, beeld = Beelden.van(item), feiten = [h`<span lang="en">${C.lijstje(p.vaardigheden)}</span>`, C.niveauVan(p), C.voorWie(p), C.hoeLang(p), omvang(item, plek), datum && `Toegevoegd op ${dag(item.sinds)}`].filter(Boolean);
+  const { p } = item, adres = item.concept ? `/voorvertoning/${item.id}` : `/lesmateriaal/${item.slug}`, beeld = Beelden.van(item), feiten = [h`<span lang="en">${C.lijstje(p.vaardigheden)}</span>`, C.niveauVan(p), C.voorWie(p), p.luister && `Opname ${C.klok(p.luister.duur)}`, p.luister ? p.duur && `Les van ${p.duur} minuten` : C.hoeLang(p), omvang(item, plek), datum && `Toegevoegd op ${dag(item.sinds)}`].filter(Boolean);
   return h`<li class="wrij">
     <a class="wmini" href="${adres}" tabindex="-1" aria-hidden="true">${beeld.foto ? h`<img src="${beeld.foto}" alt="" width="64" height="64" loading="lazy" decoding="async">` : i(beeld.icoon)}</a>
-    <div class="wrijtekst">${new Stuk(`<${kop}>`)}<a href="${adres}" lang="en">${heelWoord(item.titel)}</a>${new Stuk(`</${kop}>`)}
-      <p class="wmeta">${feiten.map((f) => h`<span>${f}</span>`)}</p>
+    <div class="wrijtekst">${new Stuk(`<${kop}>`)}<a href="${adres}" lang="${item.taal}">${heelWoord(item.titel)}</a>${new Stuk(`</${kop}>`)}
+      ${p.luister && p.doelen[0] && h`<p>${p.doelen[0]}</p>`}<p class="wmeta">${feiten.map((f) => h`<span>${f}</span>`)}</p>
       ${anders.length > 0 && h`<p class="wanders">Let op: ${C.lijstje(anders)}.</p>`}${onbekend.length > 0 && h`<p class="wanders zacht">Niet bekend bij deze les: ${C.lijstje(onbekend)}.</p>`}</div>
     <div class="wacties">${acties(item, rechten)}${bewaren && bewaarknop(item)}</div>
   </li>`;
@@ -183,12 +187,12 @@ function home(rechten) {
       </div>
       ${etalage && h`<a class="wetalage" href="/lesmateriaal/${etalage.slug}" aria-label="Bekijk ${etalage.naam}">
         ${liggend[0] && h`<span class="wblad dia">${plaatje(liggend[0])}</span>`}${staand && h`<span class="wblad vel">${plaatje(staand)}</span>`}
-        <span class="wonder"><span lang="en">${etalage.titel}</span><span>${[typeNaam(etalage.p), C.voorWie(etalage.p) || C.niveauVan(etalage.p)].join(', ')}</span></span>
+        <span class="wonder"><span lang="${etalage.taal}">${etalage.titel}</span><span>${[typeNaam(etalage.p), C.voorWie(etalage.p) || C.niveauVan(etalage.p)].join(', ')}</span></span>
       </a>`}
     </div></section>
     <section class="breed wsectie wingangen" aria-label="Kies wat je zoekt">
       ${los.length > 0 && h`<div class="wingang"><h2><a href="/lesmateriaal">${i('werkblad')}<span>Lesmateriaal</span></a></h2><p>${Zoeken.PLEKKEN['/lesmateriaal'].uitleg}</p>
-        <ul class="wkeuzes">${vaardigheden(los, ['Grammar', 'Reading', 'Writing']).slice(0, 4).map(([v]) => h`<li><a href="${filterAdres('/lesmateriaal', 'vaardigheid', v)}"><span lang="en">${v}</span></a></li>`)}${isHoog() && h`<li><a href="/c1-c2"><span>C1 &amp; C2</span></a></li>`}</ul></div>`}
+        <ul class="wkeuzes">${vaardigheden(los, ['Grammar', 'Reading', 'Writing', 'Listening']).slice(0, 4).map(([v]) => h`<li><a href="${filterAdres('/lesmateriaal', 'vaardigheid', v)}"><span lang="en">${v}</span></a></li>`)}${isHoog() && h`<li><a href="/c1-c2"><span>C1 &amp; C2</span></a></li>`}</ul></div>`}
       ${pakketten.length > 0 && h`<div class="wingang"><h2><a href="/lespakketten">${i('planner')}<span>Lespakketten</span></a></h2><p>${Zoeken.PLEKKEN['/lespakketten'].uitleg}</p>
         <ul class="wkeuzes"><li><a href="/lespakketten"><span>Bekijk de lespakketten</span></a></li></ul></div>`}
       <div class="wingang klein"><h2><a href="/grammaticagenerator">${i('generator')}<span>Grammaticagenerator</span></a></h2><p>Maak een eigen oefenblad met antwoordblad. Jij kiest het onderwerp, het niveau en het thema.</p><p class="zacht">Hoort bij het maandabonnement. Bekijken mag altijd.</p></div>
@@ -218,7 +222,7 @@ function examenblok(plek) {
   const [naam, voor, eisen] = EXAMEN[plek] ?? [], lessen = naam ? Zoeken.opPlek(plek).filter((x) => x.p.examen === naam).sort((a, b) => a.p.vaardigheden[0].localeCompare(b.p.vaardigheden[0])) : [];
   if (!lessen.length) return null;
   return h`<section class="kaart wexamen" aria-labelledby="k-examen"><h2 id="k-examen">Dit oefen je voor <span lang="en">${naam}</span></h2><p>${voor}</p><ul class="punten">${eisen.map((e) => h`<li>${e}</li>`)}</ul>
-    <div class="wtabelvak" tabindex="0" role="region" aria-label="Lessen voor ${naam}"><table class="wtabel"><thead><tr><th scope="col">Les</th><th scope="col">Vaardigheid</th><th scope="col">Soort vraag</th><th scope="col">Doel</th><th scope="col">Lestijd</th></tr></thead><tbody>${lessen.map((x) => h`<tr><th scope="row"><a href="/lesmateriaal/${x.slug}" lang="en">${x.titel}</a></th><td lang="en">${C.lijstje(x.p.vaardigheden)}</td><td>${x.p.onderdeel || 'Niet ingevuld'}</td><td>${x.p.doelen[0]}</td><td>${C.hoeLang(x.p) || 'Zelf te kiezen'}</td></tr>`)}</tbody></table></div>
+    <div class="wtabelvak" tabindex="0" role="region" aria-label="Lessen voor ${naam}"><table class="wtabel"><thead><tr><th scope="col">Les</th><th scope="col">Vaardigheid</th><th scope="col">Soort vraag</th><th scope="col">Doel</th><th scope="col">Lestijd</th></tr></thead><tbody>${lessen.map((x) => h`<tr><th scope="row"><a href="/lesmateriaal/${x.slug}" lang="${x.taal}">${x.titel}</a></th><td lang="en">${C.lijstje(x.p.vaardigheden)}</td><td>${x.p.onderdeel || 'Niet ingevuld'}</td><td>${x.p.doelen[0]}</td><td>${C.hoeLang(x.p) || 'Zelf te kiezen'}</td></tr>`)}</tbody></table></div>
     <p class="zacht">Dit is oefenmateriaal dat English Hub zelf heeft gemaakt, in Brits Engels. Het hoort niet bij Cambridge en is geen officieel examen.</p></section>`;
 }
 // ---------- De filters ----------
@@ -254,23 +258,24 @@ function filters(vraag, uit, plek) {
 function lijst(zoek, rechten, plek = '/lesmateriaal') {
   const vraag = Zoeken.leesVraag(zoek, plek), hier = Zoeken.PLEKKEN[plek], mag = (x) => T.beoordeel(rechten, x).mag, uit = Zoeken.zoek(vraag, mag), bladen = Math.max(1, Math.ceil(uit.totaal / PER)), blad = Math.min(Math.max(Number(zoek.get('blad')) || 1, 1), bladen);
   if (!uit.alles && plek.startsWith('/c1-c2')) return null;   // hier is nog niets: dan bestaat deze pagina niet
-  if (vraag.tekst && !uit.gevonden && !zoek.has('blad')) Zoeken.telMisser(vraag.tekst);
+  if (vraag.tekst && !uit.gevonden && !zoek.has('blad') && !hier.intern) Zoeken.telMisser(vraag.tekst);
   const naamVan = (k, w) => Zoeken.FILTERS[k].keuzes(C.online())[w], keuzes = Object.entries(vraag.filters).flatMap(([k, waarden]) => waarden.map((w) => ({ k, naam: k === 'werkblad' ? 'Gratis werkblad' : naamVan(k, w), groep: Zoeken.FILTERS[k].naam, adres: Zoeken.alsAdres(vraag, { filters: { [k]: waarden.filter((x) => x !== w) } }) })));
   // Een gekozen vaardigheid zie je al aan de tab. Kiest iemand er twee, via een oude link, dan staan ze hier wel.
   const hierVaardig = vraag.filters.vaardigheid ?? [], opTab = hierVaardig.length === 1 && uit.tabs.some((x) => x.w === hierVaardig[0]), standaard = vraag.tekst ? 'beste' : 'nieuw';
   const gekozen = [...(plek === '/gratis' ? [{ k: 'plek', naam: 'Alleen gratis', groep: 'Selectie', adres: Zoeken.alsAdres(vraag, { plek: '/lesmateriaal' }) }] : []), ...keuzes.filter((g) => !(g.k === 'vaardigheid' && opTab)), ...(vraag.sorteer !== standaard ? [{ k: 'sorteer', naam: Zoeken.SORTEER[vraag.sorteer], groep: 'Volgorde', adres: Zoeken.alsAdres(vraag, { sorteer: standaard }) }] : [])];
-  const inVak = plek === '/lesmateriaal' && opTab && Object.hasOwn(VAKNAAM, hierVaardig[0]) ? hierVaardig[0] : null;
+  const inVak = plek === lijstplek() && opTab && Object.hasOwn(VAKNAAM, hierVaardig[0]) ? hierVaardig[0] : null;
   const bladAdres = (n) => { const a = Zoeken.alsAdres(vraag); return n === 1 ? a : `${a}${a.includes('?') ? '&' : '?'}blad=${n}`; };
   const over = uit.totaal - uit.precies, deels = vraag.tekst && uit.totaal > 0 && over > 0 && (uit.precies ? 'Bovenaan staat wat precies past. Daaronder staat wat erop lijkt.' : 'Niets past precies. Dit lijkt erop.');
   // Zoek je bij het lesmateriaal, en past er ook een compleet pakket bij? Dan zeggen we dat in één regel.
-  const inPakket = plek === '/lesmateriaal' && blad === 1 && (vraag.tekst || Object.keys(vraag.filters).length) ? Zoeken.zoek({ ...vraag, plek: '/lespakketten' }, mag).rijen.filter((x) => !x.anders.length && !x.leeg.length).slice(0, 3).map((x) => x.item) : [];
+  const inPakket = plek === lijstplek() && blad === 1 && (vraag.tekst || Object.keys(vraag.filters).length) ? Zoeken.zoek({ ...vraag, plek: '/lespakketten' }, mag).rijen.filter((x) => !x.anders.length && !x.leeg.length).slice(0, 3).map((x) => x.item) : [];
   const enige = keuzes.length === 1 ? keuzes[0] : null, titel = vraag.tekst ? `Zoeken: ${vraag.tekst}` : enige ? `${hier.naam}: ${enige.naam}` : hier.naam;
   // Alleen een gewone, bedoelde ingang mag in een zoekmachine: de lijst zelf, of de lijst met één vaardigheid of schoolsoort
   const enkel = !vraag.tekst && enige && ['vaardigheid', 'schoolsoort'].includes(enige.k) && uit.totaal > 0 && !zoek.has('sorteer');
   const wat = { '/lesmateriaal': 'Lesmateriaal Engels', '/gratis': 'Gratis lesmateriaal Engels', '/lespakketten': 'Complete lespakketten Engels', '/powerpoints': 'PowerPoints voor de les Engels', '/werkbladen': 'Werkbladen Engels om te printen', '/c1-c2': 'Oefenmateriaal Engels op niveau C1 en C2', '/c1-c2/c1-advanced': 'Oefenmateriaal voor C1 Advanced', '/c1-c2/c2-proficiency': 'Oefenmateriaal voor C2 Proficiency (CPE)' }[plek];
   const bij = [...(isHoog() && ['/lesmateriaal', '/gratis'].includes(plek) ? [['/c1-c2', h`Collectie C1 &amp; C2`]] : []), ...(plek.startsWith('/c1-c2') ? ['/c1-c2', '/c1-c2/c1-advanced', '/c1-c2/c2-proficiency'].filter((p) => p !== plek && Zoeken.opPlek(p).length).map((p) => [p, Zoeken.PLEKKEN[p].naam]) : [])];
-  return pagina({ titel: `${titel} | English Hub`, beschrijving: `${wat}${enkel ? `: ${enige.naam}` : ''}. ${hier.uitleg ?? 'Bekijk echte bladzijden en download wat je nodig hebt.'}`, pad: !zoek.size ? plek : Zoeken.alsAdres(vraag), noindex: Boolean(zoek.size) && !(enkel && blad === 1), rechten, klas: 'wlijst', actief: inVak ? bijVak(inVak) : null, inhoud: h`
+  return pagina({ titel: `${titel} | English Hub`, beschrijving: `${wat}${enkel ? `: ${enige.naam}` : ''}. ${hier.uitleg ?? 'Bekijk echte bladzijden en download wat je nodig hebt.'}`, pad: !zoek.size ? plek : Zoeken.alsAdres(vraag), noindex: hier.intern || (Boolean(zoek.size) && !(enkel && blad === 1)), rechten, klas: 'wlijst', actief: inVak ? bijVak(inVak) : null, inhoud: h`
     <div class="breed">
+      ${hier.intern && h`<p class="melding wproefdruk"><span><strong>Voorbeeldweergave.</strong> Hier tellen je concepten mee. Alleen jij ziet deze lijst.</span> <a href="/lesmateriaal">Bekijk wat bezoekers zien</a></p>`}
       <div class="wlijstkop"><h1>${inVak ? VAKNAAM[inVak] : hier.naam}</h1><p class="wleus" lang="en">${SLOGAN}</p><p class="wbij">${bij.map(([naar, naam]) => h`<a href="${naar}">${naam}</a> `)}<a href="/bewaard" id="bewaardlink" hidden></a></p></div>
       <form id="zoekform" class="wzoek" action="${plek}" method="get" role="search">
         <label class="verborgen" for="zoek">Zoek in ${hier.naam}</label>${i('zoek')}
@@ -287,7 +292,7 @@ function lijst(zoek, rechten, plek = '/lesmateriaal') {
           <p class="verborgen wgevonden" role="status">${uit.totaal ? tel(uit.totaal, 'resultaat', 'resultaten') : 'Geen lesmateriaal gevonden'}</p>
           ${gekozen.length > 0 && h`<ul class="wgekozen" aria-label="Gekozen filters">${gekozen.map((g) => h`<li><a href="${g.adres}"><span class="verborgen">Haal weg: ${g.groep}, </span>${g.naam}${i('sluit')}</a></li>`)}<li><a class="wis" href="${Zoeken.alsAdres({ plek: plek === '/gratis' ? '/lesmateriaal' : plek, tekst: vraag.tekst, filters: hierVaardig.length ? { vaardigheid: hierVaardig } : {}, sorteer: standaard })}">Wis alle filters</a></li></ul>`}
           ${deels && h`<p class="wdeels">${deels}</p>`}
-          ${inPakket.length > 0 && h`<p class="wdeels">Ook in ${inPakket.length === 1 ? 'dit lespakket' : 'deze lespakketten'}: ${inPakket.map((x, n) => h`${n > 0 && ', '}<a href="/lesmateriaal/${x.slug}" lang="en">${x.titel}</a>`)}</p>`}
+          ${inPakket.length > 0 && h`<p class="wdeels">Ook in ${inPakket.length === 1 ? 'dit lespakket' : 'deze lespakketten'}: ${inPakket.map((x, n) => h`${n > 0 && ', '}<a href="/lesmateriaal/${x.slug}" lang="${x.taal}">${x.titel}</a>`)}</p>`}
           ${uit.totaal ? rijtje(uit.rijen.slice((blad - 1) * PER, blad * PER).map((x) => regel(x.item, rechten, { anders: x.anders, leeg: x.leeg, kop: 'h2', plek }))) : leeg(vraag, uit)}
           ${bladen > 1 && h`<nav class="wbladen" aria-label="Meer resultaten">${blad > 1 && h`<a class="knop lijn" href="${bladAdres(blad - 1)}">Vorige</a>`}<span>Bladzijde ${blad} van ${bladen}</span>${blad < bladen && h`<a class="knop lijn" href="${bladAdres(blad + 1)}">Volgende</a>`}</nav>`}
         </section>
@@ -309,9 +314,10 @@ const maatVan = (b) => [SOORTNAAM[b.soort], b.paginas && tel(b.paginas, 'pagina'
 //   kan    mag deze bezoeker dit bestand downloaden?
 //   dood   de voorvertoning in het beheer: dan werken de knoppen niet
 function bestandsregel(b, item, kan, dood = false) {
-  const vrij = item.open.some((x) => x.id === b.id), adres = vrij ? D.werkbladAdres(item, b) : `/download/${item.versie}/${b.id}`;
+  const blad = item.open.some((x) => x.id === b.id), vrij = blad || (b.soort === 'mp3' && b.toegang === 'gratis'), adres = blad ? D.werkbladAdres(item, b) : `/download/${item.versie}/${b.id}`;
   return h`<li><div><p class="bnaam">${b.wat || b.naam}</p><p class="bmaat">${maatVan(b)}</p>${b.voorbeeld && h`<p><a class="link" href="/voorbeeld/${b.voorbeeld.id}" data-groot="${b.voorbeeld.tekst}">Bekijk een voorbeeld<span class="verborgen"> van ${b.wat}</span></a></p>`}</div>${
     dood || !(vrij || kan) ? h`<span class="wlabel${vrij ? ' gratis' : ' dicht'}">${!vrij && i('slot')}${vrij ? 'Gratis' : b.toegang === 'abonnement' ? 'Alleen met abonnement' : `In het ${extraNaam(item)}`}</span>`
+      : vrij && !blad ? h`<a class="knop zacht" href="${adres}" download aria-label="Download gratis: ${b.wat}, ${SOORTNAAM[b.soort]}">${i('download')}Download gratis</a>`
       : vrij ? h`<a class="knop zacht" href="${adres}" target="_blank" rel="noopener">${i('download')}Open gratis<span class="verborgen">: ${b.wat}, ${SOORTNAAM[b.soort]}, opent in een nieuw tabblad</span></a>`
         : h`<a class="knop lijn" href="${adres}" download aria-label="Download ${b.wat}, ${SOORTNAAM[b.soort]}">${i('download')}Download</a>`}</li>`;
 }
@@ -359,6 +365,15 @@ function gratisKaart(item, wat) {
       ${!item.gratis && rest.length > 0 && h`<ul class="wlos">${rest.map((x) => h`<li><a class="link" href="${D.werkbladAdres(item, x)}" target="_blank" rel="noopener">${x.wat || x.naam}<span class="verborgen">, pdf, opent in een nieuw tabblad</span></a></li>`)}</ul>`}
       <p class="zacht">Zonder account en zonder e-mailadres.${b && ` In ${rest.length && !item.gratis ? 'deze bestanden' : 'dit werkblad'} staan geen antwoorden.`} Iedereen kan het openen, dus ook leerlingen.</p></section>`;
 }
+// Een luisterles op het scherm. De knop staat er alleen als deze bezoeker de opname mag horen.
+function luisterKaart(item, rechten) {
+  if (!item.p.luister) return false;
+  const op = Luister.vind(rechten, item.slug, 'opname'), docent = Luister.vind(rechten, item.slug, 'docent'), naar = (x) => `/luisterles/${x.item.versie === item.versie ? item.slug : x.item.versie}`;
+  if (!op && !docent) return false;
+  return h`<section class="kaart wdownload" aria-labelledby="k-luister"><h2 id="k-luister">Luisterles op het scherm</h2>
+      ${op && h`<a class="knop" href="${naar(op)}">${i('luisteren')}Open de luisterles</a><p class="zacht">Met de opname, de vragen en terugluisteren per vraag. Zonder antwoorden.</p>`}
+      ${docent && h`<a class="knop lijn" href="${naar(docent)}/docent">${i('uitleg')}Open het docentgedeelte</a><p class="zacht">Antwoorden met uitleg, tips en de luistertekst</p>`}</section>`;
+}
 function docentKaart(item, rechten, { proefdruk, wat, toegang, eigen }) {
   const betaald = zichtbaar(item).filter((b) => b.toegang !== 'gratis'), naam = Hoofd(extraNaam(item)), inPakket = C.bevat(item);
   if (!item.gratis && !eigen && !betaald.length && !inPakket.length) return false;
@@ -379,7 +394,7 @@ function docentKaart(item, rechten, { proefdruk, wat, toegang, eigen }) {
     </section>`;
   }
   return h`<section class="kaart wdownload" id="docentpakket" aria-labelledby="dl-kop"><h2 id="dl-kop">${naam}</h2>
-      <p>${item.werkblad ? 'Extra bij het gratis werkblad' : 'Dit zit erin'}:</p><ul class="punten">${betaald.map((b) => h`<li>${b.wat || b.naam} (${SOORTNAAM[b.soort]})${b.toegang === 'abonnement' && ', alleen met het abonnement'}</li>`)}${item.p.oefening && h`<li>De oefening op het scherm, met uitleg en antwoorden</li>`}${inPakket.length > 0 && h`<li>${tel(inPakket.length, 'losse les', 'losse lessen')} uit de bibliotheek</li>`}</ul>
+      <p>${item.werkblad ? 'Extra bij het gratis werkblad' : 'Dit zit erin'}:</p><ul class="punten">${betaald.map((b) => h`<li>${b.wat || b.naam} (${SOORTNAAM[b.soort]})${b.toegang === 'abonnement' && ', alleen met het abonnement'}</li>`)}${item.p.oefening && h`<li>De oefening op het scherm, met uitleg en antwoorden</li>`}${item.p.luister && betaald.some((b) => b.rol === 'handleiding') && h`<li>Antwoorden met uitleg, tips en de luistertekst op het scherm</li>`}${inPakket.length > 0 && h`<li>${tel(inPakket.length, 'losse les', 'losse lessen')} uit de bibliotheek</li>`}</ul>
       ${alTekst(item, rechten)}${opties({ item, rechten, compact: true })}
       <p class="zacht">Voor je eigen lessen: je mag het aanpassen en kopiëren voor je eigen klassen. Zet het niet openbaar op internet. <a href="/gebruiksvoorwaarden">Lees wat mag</a></p>
       <p class="wal">Al betaald? <a href="/al-betaald?les=${item.slug}">Ontvang een toegangslink</a></p></section>`;
@@ -388,15 +403,15 @@ function docentKaart(item, rechten, { proefdruk, wat, toegang, eigen }) {
 // "proefdruk" is de voorvertoning in het beheer. Dan ziet de eigenaar de pagina zoals een bezoeker die nog niets kocht.
 function les(item, rechten, proefdruk = null) {
   const { p } = item, wat = Pakket.woorden(p), toegang = proefdruk ? { mag: item.gratis, reden: item.gratis ? 'gratis' : 'betaald' } : T.beoordeel(rechten, item), eigen = toegang.mag ? item : T.besteVersie(rechten, item), zicht = zichtbaar(item), leerling = zicht.filter(D.isVeilig), docent = zicht.filter((b) => !D.isVeilig(b)), inPakket = C.bevat(item), ookIn = C.ookIn(item), ander = lijktOp(item), { kan } = D.voorBezoeker(rechten, item);
-  const lessen = [...new Set(p.fasen.map((f) => f.les))].sort((a, b) => a - b), voor = C.voorWie(p), rijVan = (b) => bestandsregel(b, item, kan(item, b), Boolean(proefdruk)), kaarten = [gratisKaart(item, wat), docentKaart(item, rechten, { proefdruk, wat, toegang, eigen })].filter(Boolean);
+  const lessen = [...new Set(p.fasen.map((f) => f.les))].sort((a, b) => a - b), voor = C.voorWie(p), rijVan = (b) => bestandsregel(b, item, kan(item, b), Boolean(proefdruk)), kaarten = [!proefdruk && luisterKaart(item, rechten), gratisKaart(item, wat), docentKaart(item, rechten, { proefdruk, wat, toegang, eigen })].filter(Boolean);
   return pagina({ titel: `${[item.naam, C.lijstje(p.vaardigheden)].join(': ')}${voor && `, ${voor}`} | English Hub`, beschrijving: p.samenvatting, pad: `/lesmateriaal/${item.slug}`, actief: item.pakket ? '/lespakketten' : Object.hasOwn(VAKNAAM, item.p.vaardigheden[0]) ? bijVak(item.p.vaardigheden[0]) : '/lesmateriaal', plaat: item.voorbeelden[0] && `/voorbeeld/${item.voorbeelden[0].id}`, rechten, noindex: Boolean(proefdruk), klas: 'wles', inhoud: h`
-    ${proefdruk && h`<div class="breed"><p class="melding wproefdruk"><span><strong>Voorvertoning van versie ${item.nummer}.</strong> Alleen jij ziet deze pagina. De knoppen om te downloaden en te kopen staan hier uit.</span> <a href="${proefdruk.terug}">Terug naar het beheer</a></p></div>`}
+    ${proefdruk && h`<div class="breed"><p class="melding wproefdruk"><span><strong>Voorvertoning van versie ${item.nummer}.</strong> Alleen jij ziet deze pagina. De knoppen om te downloaden en te kopen staan hier uit.${p.luister && ' De luisterles zelf werkt wel al helemaal.'}</span> ${p.luister && h`<a href="/voorvertoning/${item.id}/luisterles">Open de luisterles</a> <a href="/voorvertoning/${item.id}/luisterles/docent">Open het docentgedeelte</a> `}<a href="${proefdruk.terug}">Terug naar het beheer</a></p></div>`}
     <div class="breed">
-      <p class="wterug"><a href="${wat.plek}" data-terug>${i('terug')}<span>${wat.al}</span></a></p>
+      <p class="wterug"><a href="${wat.plek === '/lesmateriaal' ? lijstplek() : wat.plek}" data-terug>${i('terug')}<span>${wat.al}</span></a></p>
       ${toegang.mag && toegang.reden !== 'gratis' && h`<p class="melding goed gelukt" id="gelukt" role="status">${i('vink')}<span><strong>Je betaling is gelukt.</strong> Je kunt ${item.pakket ? 'dit lespakket' : 'het docentpakket'} nu downloaden. Je krijgt ook een bevestiging per mail.</span></p>`}
-      <div class="wleskop"><div><h1 lang="en">${heelWoord(item.titel)}</h1><p class="wintro">${p.samenvatting}</p></div>${bewaarknop(item)}</div>
+      <div class="wleskop"><div><h1 lang="${item.taal}">${heelWoord(item.titel)}</h1><p class="wintro">${p.samenvatting}</p></div>${bewaarknop(item)}</div>
       <dl class="wkern">
-        ${item.pakket && kern('Soort', typeNaam(p))}${kern('Vaardigheid', C.lijstje(p.vaardigheden), 'en')}${kern('Voor', voor)}${kern('Niveau', C.niveauVan(p))}${kern('Tijd', C.hoeLang(p))}${kern('Examen', p.examen, 'en')}${kern('Onderdeel', p.onderdeel)}${kern('Taalonderdeel', p.taalonderdeel, 'en')}${kern('Tekstsoort', C.lijstje(p.tekstsoorten))}${kern('Soort tekst', p.genre, 'en')}${kern('Toon', p.register)}${kern('Schrijven voor', p.publiek)}${kern('Aantal woorden', p.woorden && `${p.woorden[0]} tot ${p.woorden[1]}`)}${kern('Punten', p.punten)}
+        ${item.pakket && kern('Soort', typeNaam(p))}${kern('Vaardigheid', C.lijstje(p.vaardigheden), 'en')}${kern('Voor', voor)}${kern('Niveau', C.niveauVan(p))}${p.luister ? h`${kern('Opname', `${C.klok(p.luister.duur)} minuten`)}${kern('Lestijd', C.hoeLang(p))}${kern('Accent', p.luister.accent)}` : kern('Tijd', C.hoeLang(p))}${kern('Examen', p.examen, 'en')}${kern('Onderdeel', p.onderdeel)}${kern('Taalonderdeel', p.taalonderdeel, 'en')}${kern('Tekstsoort', C.lijstje(p.tekstsoorten))}${kern('Soort tekst', p.genre, 'en')}${kern('Toon', p.register)}${kern('Schrijven voor', p.publiek)}${kern('Aantal woorden', p.woorden && `${p.woorden[0]} tot ${p.woorden[1]}`)}${kern('Punten', p.punten)}
       </dl>
       <div class="wtwee">
         ${kaarten.length > 0 && h`<aside class="wzij" aria-label="Werkblad en ${extraNaam(item)}"${proefdruk && h` inert`}>${kaarten}</aside>`}
@@ -410,12 +425,12 @@ function les(item, rechten, proefdruk = null) {
             ${leerling.length > 0 && h`<h3>Voor leerlingen</h3><ul class="wbestanden">${leerling.map(rijVan)}</ul>`}
             ${docent.length > 0 && h`<h3>Voor de docent</h3><ul class="wbestanden">${docent.map(rijVan)}</ul>`}
             ${p.oefening && h`<h3>Op het scherm</h3><ul class="wbestanden"><li><div><p class="bnaam">Oefening op het scherm</p><p class="bmaat">Werkt in de browser, op een laptop, tablet of telefoon</p></div>${!eigen && h`<span class="wlabel dicht">${i('slot')}In het ${extraNaam(item)}</span>`}</li></ul>`}
-            ${inPakket.length > 0 && h`<h3>Losse lessen in dit pakket</h3><ul class="wbestanden">${inPakket.map((x) => h`<li><div><p class="bnaam"><a href="/lesmateriaal/${x.slug}" lang="en">${x.titel}</a></p><p class="bmaat">${[C.lijstje(x.p.vaardigheden), C.niveauVan(x.p), tel(zichtbaar(x).length, 'bestand', 'bestanden')].join(', ')}</p></div>${T.beoordeel(rechten, x).mag && !toegang.mag && h`<span class="wlabel toegang">${i('vink')}Je hebt deze al</span>`}</li>`)}</ul>`}
+            ${inPakket.length > 0 && h`<h3>Losse lessen in dit pakket</h3><ul class="wbestanden">${inPakket.map((x) => h`<li><div><p class="bnaam"><a href="/lesmateriaal/${x.slug}" lang="${x.taal}">${x.titel}</a></p><p class="bmaat">${[C.lijstje(x.p.vaardigheden), C.niveauVan(x.p), tel(zichtbaar(x).length, 'bestand', 'bestanden')].join(', ')}</p></div>${T.beoordeel(rechten, x).mag && !toegang.mag && h`<span class="wlabel toegang">${i('vink')}Je hebt deze al</span>`}</li>`)}</ul>`}
             ${item.gratis && docent.length > 0 && h`<p class="melding">${wat.Deze} is voor iedereen open. Leerlingen kunnen de antwoorden dus ook vinden. Gebruik het om te oefenen, niet als toets.</p>`}
           </section>
           ${p.punten && h`<section class="kaart wcijfer" aria-labelledby="k-cijfer"><div><h2 id="k-cijfer">Een cijfer geven?</h2><p>Bij deze les kun je <strong>${p.punten} punten</strong> halen. Grade Studio rekent de punten om naar een cijfer. Dat is gratis.</p></div><a class="knop lijn" href="/grade-studio?les=${item.slug}">${i('toets')}Bereken cijfer</a></section>`}
-          ${ookIn.length > 0 && h`<p class="melding">Ook onderdeel van ${ookIn.map((x, n) => h`${n > 0 && ', '}<a href="/lesmateriaal/${x.slug}" lang="en">${x.titel}</a>`)}</p>`}
-          <p class="wdatum">Versie ${item.nummer}. Toegevoegd op ${dag(item.sinds)}${dag(item.gewijzigd) !== dag(item.sinds) && `, bijgewerkt op ${dag(item.gewijzigd)}`}. Gemaakt door ${p.rechten.maker}.${p.rechten.bron && ` Bron: ${p.rechten.bron}`}</p>
+          ${ookIn.length > 0 && h`<p class="melding">Ook onderdeel van ${ookIn.map((x, n) => h`${n > 0 && ', '}<a href="/lesmateriaal/${x.slug}" lang="${x.taal}">${x.titel}</a>`)}</p>`}
+          <p class="wdatum">Versie ${item.nummer}. ${item.sinds ? h`Toegevoegd op ${dag(item.sinds)}${dag(item.gewijzigd) !== dag(item.sinds) && `, bijgewerkt op ${dag(item.gewijzigd)}`}.` : 'Nog niet gepubliceerd.'} Gemaakt door ${p.rechten.maker}.${p.rechten.bron && ` Bron: ${p.rechten.bron}`}</p>
         </div>
       </div>
       ${ander.lessen.length > 0 && h`<section class="wsectie"><h2>${ander.kop}</h2>${rijtje(ander.lessen.map((x) => regel(x, rechten)))}</section>`}
@@ -427,12 +442,13 @@ function les(item, rechten, proefdruk = null) {
 
 // De rekenaar werkt helemaal in de browser. De server geeft alleen het puntentotaal van de les mee, als dat is nagekeken.
 // Komt iemand van een eigen oefenblad? Dan nemen we alleen het maximum over dat die docent zelf heeft bevestigd.
-function gradeStudio(zoek, rechten) {
-  const item = zoek.get('les') ? C.opSlug(zoek.get('les')) : null, blad = !item && zoek.get('blad') ? require('./generator/bladen').maximumVoor(rechten, zoek.get('blad')) : null, max = item ? item.p.punten ?? null : blad?.maximum ?? null;
-  return pagina({ titel: 'Grade Studio: bereken een cijfer | English Hub', beschrijving: 'Reken punten gratis om naar een cijfer. Lineair of niet-lineair, met een cijfertabel om te printen. Zonder account.', pad: '/grade-studio', noindex: Boolean(zoek.size), rechten, klas: 'wcijferpagina', stijl: '/css/cijfer.css', scripts: ['/js/cijfer.js', '/js/cijferstudio.js'], inhoud: h`<div class="breed">
-    ${item && h`<p class="wterug"><a href="/lesmateriaal/${item.slug}">${i('terug')}<span>Terug naar <span lang="en">${item.titel}</span></span></a></p>`}${blad && h`<p class="wterug"><a href="/grammaticagenerator/${blad.id}">${i('terug')}<span>Terug naar je oefenblad</span></a></p>`}
+//   concept   een les die nog niet online staat. Alleen de voorvertoning in het beheer geeft die mee.
+function gradeStudio(zoek, rechten, concept = null) {
+  const item = concept ?? (zoek.get('les') ? C.opSlug(zoek.get('les')) : null), blad = !item && zoek.get('blad') ? require('./generator/bladen').maximumVoor(rechten, zoek.get('blad')) : null, max = item ? item.p.punten ?? null : blad?.maximum ?? null;
+  return pagina({ titel: 'Grade Studio: bereken een cijfer | English Hub', beschrijving: 'Reken punten gratis om naar een cijfer. Lineair of niet-lineair, met een cijfertabel om te printen. Zonder account.', pad: '/grade-studio', noindex: Boolean(zoek.size) || Boolean(concept), rechten, klas: 'wcijferpagina', stijl: '/css/cijfer.css', scripts: ['/js/cijfer.js', '/js/cijferstudio.js'], inhoud: h`<div class="breed">
+    ${item && h`<p class="wterug"><a href="${concept ? `/voorvertoning/${item.id}/luisterles/docent` : `/lesmateriaal/${item.slug}`}">${i('terug')}<span>Terug naar <span lang="${item.taal}">${item.titel}</span></span></a></p>`}${blad && h`<p class="wterug"><a href="/grammaticagenerator/${blad.id}">${i('terug')}<span>Terug naar je oefenblad</span></a></p>`}
     <div class="cintro"><h1>Grade Studio</h1><p class="wintro">Reken punten om naar een cijfer. Gratis, zonder account en zonder namen van leerlingen.</p>
-    ${item && h`<p class="melding">${max ? h`Je rekent nu voor <strong lang="en">${item.titel}</strong>. Bij deze les kun je ${max} punten halen.` : h`Bij <strong lang="en">${item.titel}</strong> weten we het puntentotaal niet zeker. Vul zelf het maximale aantal punten in.`}${max && ['Writing', 'Speaking'].some((v) => item.p.vaardigheden.includes(v)) && ' Kijk het werk eerst zelf na met het beoordelingsmodel. Vul daarna de punten in.'}</p>`}
+    ${item && h`<p class="melding">${max ? h`Je rekent nu voor <strong lang="${item.taal}">${item.titel}</strong>. Bij deze les kun je ${max} punten halen.` : h`Bij <strong lang="${item.taal}">${item.titel}</strong> weten we het puntentotaal niet zeker. Vul zelf het maximale aantal punten in.`}${max && ['Writing', 'Speaking'].some((v) => item.p.vaardigheden.includes(v)) && ' Kijk het werk eerst zelf na met het beoordelingsmodel. Vul daarna de punten in.'}</p>`}
     ${blad && h`<p class="melding">${max ? h`Je rekent nu voor je oefenblad <strong lang="en">${blad.titel}</strong>. Het maximum dat je hebt bevestigd is ${max} punten.` : h`Je hebt het maximum van dit oefenblad nog niet bevestigd. Vul het hier zelf in, of <a href="/grammaticagenerator/${blad.id}">bevestig het bij je oefenblad</a>.`}</p>`}</div>
     <div id="cijferstudio"${max && h` data-max="${max}"`}><noscript><p class="melding fout">De rekenaar heeft JavaScript nodig. Zet het aan in je browser en laad de pagina opnieuw.</p></noscript></div>
     <section class="wsectie wweten cuitleg"><h2>Goed om te weten</h2><ul class="punten"><li>Dit is een cijfer voor jouw les. Het is geen officiële examenscore, geen certificaat en geen ERK-niveau.</li><li>Jij kiest de norm. Het niveau van het materiaal, zoals A2 of C1, verandert daar niets aan.</li><li>Open vragen en schrijfopdrachten kijk je eerst zelf na. Daarna vul je de punten in.</li><li>Er wordt niets bewaard. Wat je invult, blijft in je eigen browser en is weg als je de pagina sluit.</li></ul></section></div>` });
@@ -443,7 +459,7 @@ function gradeStudio(zoek, rechten) {
 
 function prijzen(rechten) {
   const gratisEen = C.gratisLessen()[0], werkblad = C.lessen().find((x) => x.werkblad && !x.gratis) ?? C.metGratis()[0], { btw } = Instel.winkel(), maand = Instel.prijs('maand');
-  const vb = (item) => item && h`<a href="/lesmateriaal/${item.slug}" lang="en">${item.titel}</a>`, betaald = [...C.lessen(), ...C.pakketten()].find((x) => x.teKoop);
+  const vb = (item) => item && h`<a href="/lesmateriaal/${item.slug}" lang="${item.taal}">${item.titel}</a>`, betaald = [...C.lessen(), ...C.pakketten()].find((x) => x.teKoop);
   return pagina({ titel: 'Prijzen | English Hub', beschrijving: `Gratis werkbladen, een docentpakket voor ${euro(Instel.prijs('les'))}, een compleet lespakket voor ${euro(Instel.prijs('los'))} of alles voor ${euro(maand)} per maand.`, pad: '/prijzen', rechten, inhoud: h`<div class="breed"><h1>Prijzen</h1><p class="wintro">Rondkijken en voorbeelden bekijken kost niets. Je betaalt alleen voor de extra’s: antwoorden, bewerkbare bestanden en presentaties.</p>
     <div class="wopties drie">
       <section class="wprijs"><h2>Gratis</h2><p class="wbedrag">€ 0</p><ul class="punten">${werkblad && h`<li>Werkbladen om te printen, bij elke les met de knop “Gratis werkblad”</li>`}${gratisEen && h`<li>Een paar lespakketten, met alle bestanden</li>`}<li>Grade Studio: punten omrekenen naar een cijfer</li><li>Zonder account en zonder e-mailadres</li></ul>${(werkblad ?? gratisEen) && h`<p class="wvb"><span>Voorbeeld:</span> ${vb(werkblad ?? gratisEen)}</p>`}${C.metGratis().length > 0 ? h`<a class="knop" href="/gratis">Bekijk gratis lesmateriaal</a>` : h`<a class="knop" href="/grade-studio">Open Grade Studio</a>`}</section>
@@ -457,13 +473,13 @@ function afrekenen(zoek, rechten) {
   const soort = zoek.get('soort') === 'maand' ? 'maand' : zoek.get('soort') === 'los' ? 'los' : null, item = zoek.get('les') ? C.opSlug(zoek.get('les')) : null;
   if (!soort || (soort === 'los' && !item)) return null;
   const terug = item ? `/lesmateriaal/${item.slug}` : '/prijzen', v = Betalen.verkoop(), al = soort === 'los' ? T.beoordeel(rechten, item).mag : Boolean(rechten.abonnement);
-  const uit = (titel, inhoud) => pagina({ titel: `${titel} | English Hub`, pad: '/afrekenen', noindex: true, rechten, inhoud: h`<div class="breed smal"><p class="wterug"><a href="${terug}">${i('terug')}<span>Terug naar ${item ? h`<span lang="en">${item.titel}</span>` : 'de prijzen'}</span></a></p>${inhoud}</div>` });
+  const uit = (titel, inhoud) => pagina({ titel: `${titel} | English Hub`, pad: '/afrekenen', noindex: true, rechten, inhoud: h`<div class="breed smal"><p class="wterug"><a href="${terug}">${i('terug')}<span>Terug naar ${item ? h`<span lang="${item.taal}">${item.titel}</span>` : 'de prijzen'}</span></a></p>${inhoud}</div>` });
   if (al) return uit('Je hebt al toegang', h`<h1>Je hebt hier al toegang toe</h1><p>Je hoeft niet nog een keer te betalen.</p><p><a class="knop" href="${item ? terug : '/lesmateriaal'}">${item ? 'Naar het downloaden' : 'Naar al het lesmateriaal'}</a></p>`);
   if (soort === 'los' && !item.teKoop) return uit('Niet los te koop', h`<h1>Dit is niet los te koop</h1><p>${item.werkblad ? 'Bij deze les is het werkblad gratis.' : 'Dit materiaal hoort bij het maandabonnement.'} Je hoeft hier dus niet te betalen.</p><p><a class="knop" href="${terug}">Terug naar de les</a></p>`);
   if (!v.open) return uit('Kopen kan nu niet', h`<h1>Online kopen kan nu niet</h1><p>${instellingen.proef ? v.waarom : 'De verkoop is op dit moment dicht.'} Het gratis lesmateriaal kun je gewoon openen.</p><p><a class="knop" href="/gratis">Bekijk gratis lesmateriaal</a></p>`);
   const a = Betalen.aanbod(soort, item), w = Instel.winkel(), vinkjes = Betalen.VINKJES[soort], b = w.bedrijf;
   return uit('Controleer je bestelling', h`<h1>Controleer je bestelling</h1>
-    <section class="kaart wbon" aria-label="Je bestelling"><div><p class="wsoort"><span>${soort === 'los' ? Hoofd(extraNaam(item)) : 'Maandabonnement'}</span></p><h2${soort === 'los' && h` lang="en"`}>${soort === 'los' ? item.titel : 'Alle lessen, lespakketten en de Grammaticagenerator'}</h2>${soort === 'los' && h`<p class="zacht">${[C.voorWie(item.p), `niveau ${C.niveauVan(item.p)}`, item.extra.length && tel(item.extra.length, 'bestand', 'bestanden')].filter(Boolean).join(', ')}</p>`}</div><p class="wbedrag">${euro(a.bedrag)} <span>${soort === 'los' ? 'eenmalig' : 'per maand'}</span></p><ul class="punten">${a.regels.map((r) => h`<li>${r}</li>`)}</ul><p>Je gebruikt het in je eigen lessen, en je mag kopiëren voor je eigen leerlingen. <a href="/gebruiksvoorwaarden" target="_blank" rel="noopener">Lees wat mag<span class="verborgen">, opent in een nieuw tabblad</span></a></p>${a.btw ? h`<p class="zacht">${a.btw}</p>` : h`<p class="zacht">Dit is het hele bedrag. Er komen geen kosten bij.</p>`}</section>${soort === 'los' && alTekst(item, rechten)}
+    <section class="kaart wbon" aria-label="Je bestelling"><div><p class="wsoort"><span>${soort === 'los' ? Hoofd(extraNaam(item)) : 'Maandabonnement'}</span></p><h2${soort === 'los' && h` lang="${item.taal}"`}>${soort === 'los' ? item.titel : 'Alle lessen, lespakketten en de Grammaticagenerator'}</h2>${soort === 'los' && h`<p class="zacht">${[C.voorWie(item.p), `niveau ${C.niveauVan(item.p)}`, item.extra.length && tel(item.extra.length, 'bestand', 'bestanden')].filter(Boolean).join(', ')}</p>`}</div><p class="wbedrag">${euro(a.bedrag)} <span>${soort === 'los' ? 'eenmalig' : 'per maand'}</span></p><ul class="punten">${a.regels.map((r) => h`<li>${r}</li>`)}</ul><p>Je gebruikt het in je eigen lessen, en je mag kopiëren voor je eigen leerlingen. <a href="/gebruiksvoorwaarden" target="_blank" rel="noopener">Lees wat mag<span class="verborgen">, opent in een nieuw tabblad</span></a></p>${a.btw ? h`<p class="zacht">${a.btw}</p>` : h`<p class="zacht">Dit is het hele bedrag. Er komen geen kosten bij.</p>`}</section>${soort === 'los' && alTekst(item, rechten)}
     <form id="bestelform" data-soort="${soort}" data-les="${item?.slug ?? ''}" data-bedrag="${a.bedrag}" novalidate>
       <label class="wveld" for="email"><span>Je e-mailadres</span><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-uitleg"></label><p class="zacht" id="email-uitleg">Hier sturen we de bevestiging heen. Met dit adres kun je later je materiaal weer openen. Je krijgt geen reclame.</p>
       <label class="wvink"><input type="checkbox" name="voorwaarden" required><span>${vinkjes.voorwaarden}</span></label>
@@ -501,7 +517,7 @@ function mijn(zoek, rechten) {
   if (!heeftIets(rechten) && !lossen.length) return pagina({ ...basis, inhoud: smal('Mijn toegang', h`${weg}<p class="wintro">Heb je iets gekocht of heb je een abonnement? Vul je e-mailadres in. Je krijgt een link waarmee alles weer opengaat. Je hebt geen wachtwoord nodig.</p>${linkformulier()}<p class="zacht">Heb je nog niets gekocht? <a href="/prijzen">Bekijk de prijzen</a>, of open het <a href="/gratis">gratis lesmateriaal</a>.</p>`) });
   return pagina({ ...basis, inhoud: h`<div class="breed smal"><h1>Mijn toegang</h1>
     ${(rechten.abonnementen ?? []).map((a) => h`<section class="kaart wbestelling"><div><h2>Maandabonnement</h2><p>${standTekst(a)}</p>${a.stand.actief && h`<p>Hiermee kun je <a href="/lesmateriaal">al het lesmateriaal</a> openen en oefenbladen maken met de <a href="/grammaticagenerator">Grammaticagenerator</a>.</p>`}</div><a class="knop lijn" href="/abonnement">Abonnement beheren</a></section>`)}
-    ${lossen.length > 0 && h`<h2>Los gekocht</h2><ul class="waankopen">${lossen.map((b) => { const item = C.versie(b.versie_id), t = T.beoordeel(rechten, item), v = D.voorBezoeker(rechten, item); return h`<li class="kaart wbestelling"><div><h3 lang="en">${b.titel}</h3><p class="zacht">Versie ${item?.nummer}. Gekocht op ${dag(b.gemaakt)} voor ${euro(b.bedrag)}. Bestelnummer ${b.nummer}.</p>${item?.ingetrokken ? h`<p class="melding">Deze les is teruggehaald. ${item.intrekreden} <a href="/contact">Neem contact met ons op</a>.</p>` : !t.mag && h`<p class="melding">Deze betaling is teruggedraaid. Je hebt daarom geen toegang meer. Klopt dat niet? <a href="/contact">Neem contact op</a>.</p>`}</div>${t.mag && h`<div class="wknoppen"><a class="knop" href="/download/${b.versie_id}/pakket.zip" download aria-label="${downloadnaam(item)} ${b.titel}">${i('download')}${downloadnaam(item)}</a>${v.leerling && h`<a class="knop lijn" href="/download/${b.versie_id}/leerling.zip" download aria-label="Alleen leerlingmateriaal van ${b.titel}">Alleen leerlingmateriaal</a>`}${item.p.oefening && h`<a class="knop lijn" href="/oefening/${b.versie_id}/${item.p.oefening.start}" aria-label="Open oefening van ${b.titel}">Open oefening</a>`}</div>`}</li>`; })}</ul>`}
+    ${lossen.length > 0 && h`<h2>Los gekocht</h2><ul class="waankopen">${lossen.map((b) => { const item = C.versie(b.versie_id), t = T.beoordeel(rechten, item), v = D.voorBezoeker(rechten, item); return h`<li class="kaart wbestelling"><div><h3 lang="${item?.taal ?? 'en'}">${b.titel}</h3><p class="zacht">Versie ${item?.nummer}. Gekocht op ${dag(b.gemaakt)} voor ${euro(b.bedrag)}. Bestelnummer ${b.nummer}.</p>${item?.ingetrokken ? h`<p class="melding">Deze les is teruggehaald. ${item.intrekreden} <a href="/contact">Neem contact met ons op</a>.</p>` : !t.mag && h`<p class="melding">Deze betaling is teruggedraaid. Je hebt daarom geen toegang meer. Klopt dat niet? <a href="/contact">Neem contact op</a>.</p>`}</div>${t.mag && h`<div class="wknoppen"><a class="knop" href="/download/${b.versie_id}/pakket.zip" download aria-label="${downloadnaam(item)} ${b.titel}">${i('download')}${downloadnaam(item)}</a>${v.leerling && h`<a class="knop lijn" href="/download/${b.versie_id}/leerling.zip" download aria-label="Alleen leerlingmateriaal van ${b.titel}">Alleen leerlingmateriaal</a>`}${item.p.oefening && h`<a class="knop lijn" href="/oefening/${b.versie_id}/${item.p.oefening.start}" aria-label="Open oefening van ${b.titel}">Open oefening</a>`}${Luister.toegang(rechten, item).opname && h`<a class="knop lijn" href="/luisterles/${b.versie_id}" aria-label="Open de luisterles ${b.titel}">Open de luisterles</a>`}${Luister.toegang(rechten, item).docent && h`<a class="knop lijn" href="/luisterles/${b.versie_id}/docent" aria-label="Antwoorden en tips bij ${b.titel}">Antwoorden en tips</a>`}</div>`}</li>`; })}</ul>`}
     ${!rechten.koper && h`<p class="melding">Je ziet hier alleen wat je op dit apparaat hebt gekocht. Alles zien? <a href="/al-betaald">Vraag een toegangslink aan</a></p>`}
     <section class="kaart"><h2>Gedeelde computer?</h2><p>Hiermee haal je de toegang weg op dit apparaat. Je aankopen en je abonnement blijven bestaan.</p><p>Bestanden die je hier al hebt gedownload, blijven wel op deze computer staan. Gooi die zelf weg.</p><button type="button" class="knop lijn" data-vergeet>Toegang op dit apparaat beëindigen</button></section></div>` });
 }
@@ -542,4 +558,4 @@ const melding = (r, { titel, tekst, knop, naar }) => pagina({ titel: `${titel} |
 const proefbank = (b, keuzes) => pagina({ titel: 'Testbank | English Hub', noindex: true, inhoud: h`<div class="breed smal"><div class="kaart wtestbank"><p class="wlabel">Testbank</p><h1>Wat doet de docent bij de bank?</h1><p>Dit is geen echte bank. Er gaat geen geld om. In het echt zie je hier de betaalpagina van Mollie, met iDEAL en andere manieren om te betalen.</p><dl class="wkern"><div><dt>Omschrijving</dt><dd>${b.omschrijving}</dd></div><div><dt>Bedrag</dt><dd>${euro(b.bedrag)}</dd></div><div><dt>Stand</dt><dd>${keuzes[b.status] ?? 'Open'}</dd></div></dl>${b.keuzes.length ? h`<div class="wbankknoppen" data-ref="${b.ref}" data-terug="/bestelling/${b.bestelling ?? ''}">${b.keuzes.map((k) => h`<button type="button" class="knop${k !== 'betaald' ? ' lijn' : ''}" data-keuze="${k}">${k === 'terugboeking' ? 'De klant boekt het geld terug' : keuzes[k]}</button>`)}</div><label class="wvink"><input type="checkbox" id="blijf"><span>Blijf hier, alsof de docent de browser heeft gesloten</span></label><p class="melding" role="status" hidden></p>` : h`<p>Deze betaling is klaar.</p>`}<p><a href="/bestelling/${b.bestelling ?? ''}">Terug naar English Hub</a></p></div></div>` });
 const proefpost = (mails) => pagina({ titel: 'Testpostbus | English Hub', noindex: true, inhoud: h`<div class="breed smal"><h1>Testpostbus</h1><p class="wintro">Hier komen alle mails binnen die English Hub in het echt zou versturen. Er gaat niets naar buiten. Alleen deze computer kan dit zien.</p>${mails.length ? mails.map((m) => h`<article class="kaart wmail"><header><h2>${m.titel}</h2><p class="zacht">Aan ${m.email}, ${new Intl.DateTimeFormat('nl-NL', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Amsterdam' }).format(m.verstuurd_op)}</p></header><div class="wmailtekst">${m.tekst.split('\n').map((r) => (/^https?:\/\/\S+$/.test(r) ? h`<a href="${r}">${r.replace(/#.{12}.*$/, '#…')}</a>\n` : `${r}\n`))}</div></article>`) : h`<p>Er zijn nog geen mails.</p>`}</div>` });
 
-module.exports = { bouw: { h, i, Stuk, pagina, smal, dag, extraNaam, linkformulier, abonnementkaart }, home, gradeStudio, lijst, fotos, les, prijzen, afrekenen, bestelling, alBetaald, open, mijn, abonnement, herroepen, bewaard, over, vragen, contact, gebruiksvoorwaarden: document('Gebruiksvoorwaarden', '/gebruiksvoorwaarden', 'gebruik'), verkoopvoorwaarden: document('Verkoopvoorwaarden', '/verkoopvoorwaarden', 'voorwaarden'), privacy: document('Privacy', '/privacy', 'privacy'), nietGevonden, oudeLink, melding, proefbank, proefpost, STAND };
+module.exports = { bouw: { bijVak, h, i, Stuk, pagina, smal, dag, extraNaam, linkformulier, abonnementkaart }, home, gradeStudio, lijst, fotos, les, prijzen, afrekenen, bestelling, alBetaald, open, mijn, abonnement, herroepen, bewaard, over, vragen, contact, gebruiksvoorwaarden: document('Gebruiksvoorwaarden', '/gebruiksvoorwaarden', 'gebruik'), verkoopvoorwaarden: document('Verkoopvoorwaarden', '/verkoopvoorwaarden', 'voorwaarden'), privacy: document('Privacy', '/privacy', 'privacy'), nietGevonden, oudeLink, melding, proefbank, proefpost, STAND };

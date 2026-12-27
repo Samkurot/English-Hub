@@ -71,7 +71,7 @@ function oefeningVan(b) {
 // ==================== EEN LES INLEZEN ====================
 
 const bronRij = (sleutel) => rij('SELECT * FROM winkel_bronnen WHERE sleutel = ?', sleutel);
-const CATEGORIE = { grammar: 'Grammar', reading: 'Reading & Citizenship', writing: 'Writing Academy', c1c2: 'Exam preparation' };
+const CATEGORIE = { grammar: 'Grammar', reading: 'Reading & Citizenship', writing: 'Writing Academy', c1c2: 'Exam preparation', listening: 'Listening' };
 
 // Zet de bestanden van een bron in de bibliotheek. "had" is wat er de vorige keer is gemaakt: dan wordt iets nieuws een nieuwe versie daarvan.
 function bewaarBestanden(ik, delen, platen, had = {}) {
@@ -81,7 +81,7 @@ function bewaarBestanden(ik, delen, platen, had = {}) {
   return { na, rollen, ids, voorbeelden };
 }
 // Maakt een nieuwe les, of een nieuwe werkversie van een les die er al was. Dit gebruiken ook de lessen uit de startset.
-function zetLes(ik, { sleutel, collectie, afdruk, titel, erk, delen, platen, gegevens, oefening = null, herkomst, online = false, notitie = 'Ingelezen uit de bron' }) {
+function zetLes(ik, { sleutel, collectie, afdruk, titel, erk, delen, platen, gegevens, oefening = null, luister = null, herkomst, online = false, notitie = 'Ingelezen uit de bron' }) {
   return samen(() => {
     const er = bronRij(sleutel), oud = er && rij('SELECT * FROM bibliotheek WHERE id = ?', er.les_id), had = er ? JSON.parse(er.bestanden) : {};
     const { na, rollen, ids, voorbeelden } = bewaarBestanden(ik, delen, platen, had);
@@ -95,13 +95,28 @@ function zetLes(ik, { sleutel, collectie, afdruk, titel, erk, delen, platen, geg
       gedaan = 'veranderd';
       leg(ik, { handeling: 'nieuwe werkversie uit een veranderde bron', soort: 'les', id, na: { bron: sleutel } });
     } else {
-      const werk = { ...Bibliotheek.LEEG, vorm: 'pakket', bestanden: ids, pakket: Pakket.lees({ ...gegevens, rollen, voorbeelden, oefening }, ids) };
+      const werk = { ...Bibliotheek.LEEG, vorm: 'pakket', bestanden: ids, pakket: Pakket.lees({ ...gegevens, rollen, voorbeelden, oefening, luister }, ids) };
       ({ id } = Bibliotheek.zetNieuw(ik, { titel, categorie: Bibliotheek.eersteCategorie(CATEGORIE[collectie]), niveau: erk, werk, herkomst }));
       C.aanbodVan(id);
       if (online) Bibliotheek.maakVersie(rij('SELECT * FROM bibliotheek WHERE id = ?', id), ik.id, notitie);
     }
     doe('INSERT INTO winkel_bronnen (sleutel, collectie, les_id, afdruk, bestanden, gemaakt, gezien) VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (sleutel) DO UPDATE SET afdruk = excluded.afdruk, bestanden = excluded.bestanden, gezien = excluded.gezien', sleutel, collectie, id, afdruk, JSON.stringify(na), nu(), nu());
     return { id, gedaan };
+  });
+}
+// Zet er alleen bij wat we van deze les nog nooit hebben ingelezen, zoals een voorbeeldplaatje dat later is gemaakt. Wat er al staat, blijft precies zo.
+// Haalde de eigenaar zelf een bestand weg? Dan komt het niet terug, want dat hadden we al een keer ingelezen.
+function vulAan(ik, sleutel, delen, platen, notitie) {
+  return samen(() => {
+    const er = bronRij(sleutel), les = rij('SELECT * FROM bibliotheek WHERE id = ?', er.les_id), had = JSON.parse(er.bestanden), nieuw = (x) => !Object.hasOwn(had, x.sleutel), erbij = { delen: delen.filter(nieuw), platen: platen.filter(nieuw) };
+    if (!erbij.delen.length && !erbij.platen.length) return 0;
+    const { na, rollen, ids, voorbeelden } = bewaarBestanden(ik, erbij.delen, erbij.platen), werk = JSON.parse(les.werk), p = werk.pakket;
+    werk.bestanden = [...werk.bestanden, ...ids];
+    werk.pakket = Pakket.lees({ ...p, rollen: { ...p.rollen, ...rollen }, voorbeelden: [...p.voorbeelden, ...voorbeelden] }, werk.bestanden);
+    doe('UPDATE bibliotheek SET werk = ?, gewijzigd = ?, revisie = revisie + 1 WHERE id = ?', JSON.stringify(werk), nu(), les.id);
+    doe('UPDATE winkel_bronnen SET bestanden = ?, gezien = ? WHERE sleutel = ?', JSON.stringify({ ...had, ...na }), nu(), sleutel);
+    leg(ik, { handeling: notitie, soort: 'les', id: les.id, na: { bron: sleutel, bestanden: ids.length + voorbeelden.length } });
+    return ids.length + voorbeelden.length;
   });
 }
 // Voorbeelden en leerlingversies die er de vorige keer nog niet waren, horen ook bij de afdruk. Zet je ze later klaar, dan komen ze er vanzelf bij.
@@ -152,4 +167,4 @@ function zetKlaar(ik) {
   return leesCollectie(ik, WEBSITE, { online: true, vertel: (s) => console.log(`  Lessen ingelezen: ${s.gedaan} van ${s.totaal}`) }).then((s) => console.log(`  Klaar: ${tel(s.nieuw, 'les', 'lessen')} erbij${s.fouten.length ? `, ${s.fouten.length} niet gelukt` : ''}.`)).catch((fout) => console.error(`Collectie inlezen: ${fout.message}`));
 }
 
-module.exports = { MAP, WEBSITE, klaar: (sleutel) => lijstje()[sleutel] ?? null, extra, stand, leesLes, zetLes, leesCollectie, zetKlaar, bestandenVan, voorbeeldenVan, bronRij, naamDeel, vergeet, merkVan };
+module.exports = { MAP, WEBSITE, klaar: (sleutel) => lijstje()[sleutel] ?? null, extra, stand, leesLes, zetLes, vulAan, leesCollectie, zetKlaar, bestandenVan, voorbeeldenVan, bronRij, naamDeel, vergeet, merkVan };

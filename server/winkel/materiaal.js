@@ -100,7 +100,7 @@ function bewaar(ik, id, body) {
   const oud = haal(ik, id), p = body.pakket ?? {}, erk = Pakket.ERK.find((n) => (Array.isArray(p.erk) ? p.erk : []).includes(n));
   const b = rij('SELECT categorie_id, volgorde, niveau FROM bibliotheek WHERE id = ?', oud.id);
   // De les op het scherm komt uit de bron. Die kan niemand vanuit de browser veranderen, dus we houden wat er al stond.
-  p.oefening = pakketVan(oud.werk).oefening;
+  p.oefening = pakketVan(oud.werk).oefening; p.luister = pakketVan(oud.werk).luister;
   return Bibliotheek.bewaar(ik, id, { revisie: body.revisie, titel: body.titel, categorie: b.categorie_id, volgorde: b.volgorde, niveau: erk ?? b.niveau, toegewezen: body.toegewezen, werk: { vorm: 'pakket', bestanden: body.bestanden, pakket: p } });
 }
 function kopieer(ik, id) {
@@ -122,7 +122,17 @@ function zetDoelgroep(ik, id, { doelgroep }) {
 
 // Zo ziet de les eruit met de werkversie van nu. Voor de voorvertoning en voor de proefzip.
 function alsNu(ik, id) {
-  const b = rij('SELECT * FROM bibliotheek WHERE id = ?', haal(ik, id).id), laatste = rij('SELECT MAX(nummer) AS n FROM bibliotheekversies WHERE les_id = ?', b.id).n ?? 0;
+  const b = rij(`SELECT b.* FROM bibliotheek b WHERE b.id = ? AND ${IS_PAKKET}`, String(id ?? ''));
+  if (!b || !(Rechten.mag(ik, 'publicatie') || (Rechten.mag(ik, 'redactie') && [b.toegewezen_aan, b.gemaakt_door].includes(ik.id)))) throw nietGevonden();
+  return werkversie(b);
+}
+// Alles wat nog niet online staat, voor de voorbeeldweergave. Wie alleen redactie heeft, ziet zijn eigen lessen.
+function concepten(ik) {
+  const alles = Rechten.mag(ik, 'publicatie');
+  return rijen(`SELECT b.* FROM bibliotheek b WHERE ${IS_PAKKET} AND b.status IN ('concept', 'controle', 'ingepland') AND (? = 1 OR b.toegewezen_aan = ? OR b.gemaakt_door = ?) ORDER BY b.gewijzigd DESC, b.titel LIMIT 500`, alles ? 1 : 0, ik.id, ik.id).map((b) => ({ ...werkversie(b), versie: `werk-${b.id}-${b.revisie}`, concept: true, sinds: b.gewijzigd }));
+}
+function werkversie(b) {
+  const laatste = rij('SELECT MAX(nummer) AS n FROM bibliotheekversies WHERE les_id = ?', b.id).n ?? 0;
   return C.alsItem({ les_id: b.id, id: 'werk', nummer: laatste + 1, gegevens: JSON.stringify({ titel: b.titel, ...JSON.parse(b.werk) }), gemaakt: b.gewijzigd }, C.aanbodVan(b.id));
 }
 function zip(ik, id, { wat = 'pakket', versie = 'werk' }) {
@@ -193,4 +203,4 @@ function maakConcept(ik, { sleutel }) {
   return { id };
 }
 
-module.exports = { RECHT, lijst, keuzes, losseLessen, bekijk, maak, bewaar, kopieer, zetDoelgroep, alsNu, zip, zetAdres, gevolgen, bestaand, maakConcept, kopersVan, lopend, startcollectie: Inlezen.stand, leesAlles: (ik) => { Rechten.eisEen(ik, RECHT); return Inlezen.leesAlles(ik); } };
+module.exports = { RECHT, lijst, keuzes, losseLessen, bekijk, maak, bewaar, kopieer, zetDoelgroep, alsNu, concepten, zip, zetAdres, gevolgen, bestaand, maakConcept, kopersVan, lopend, startcollectie: Inlezen.stand, leesAlles: (ik) => { Rechten.eisEen(ik, RECHT); return Inlezen.leesAlles(ik); } };
