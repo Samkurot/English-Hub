@@ -23,7 +23,7 @@ const instellingen = require('./instellingen');
 
 const SOORTEN = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',
-  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.pdf': 'application/pdf',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.pdf': 'application/pdf', '.mp3': 'audio/mpeg',
   '.pptx': 'application/vnd.openxmlformats-officedocument.presentationml.presentation', '.docx': 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
 };
 const UUR = 60 * 60 * 1000;
@@ -77,6 +77,11 @@ async function stuurBestand(vraag, antwoord, pad, mag = null) {
     // Een pagina bewaart de browser nooit. Zo zie je na het uitloggen niets meer terug.
     const koppen = { ...VEILIG, 'Content-Type': soort, 'Cache-Control': isPagina || !oordeel.vrij ? 'no-store' : 'no-cache', ...(!isPagina && { ETag: merk }) };
     if (!isPagina && vraag.headers['if-none-match'] === merk) { antwoord.writeHead(304, koppen); return antwoord.end(); }
+    // Een speler haalt een opname in stukken op. Anders kun je niet naar een andere plek in de opname springen.
+    const stuk = soort === 'audio/mpeg' ? require('./winkel/luister').deel(vraag.headers.range, info.size) : null;
+    if (soort === 'audio/mpeg') koppen['Accept-Ranges'] = 'bytes';
+    if (stuk === false) { antwoord.writeHead(416, { ...koppen, 'Content-Range': `bytes */${info.size}`, 'Content-Length': 0 }); return antwoord.end(); }
+    if (stuk) { antwoord.writeHead(206, { ...koppen, 'Content-Range': `bytes ${stuk[0]}-${stuk[1]}/${info.size}`, 'Content-Length': stuk[1] - stuk[0] + 1 }); return vraag.method === 'HEAD' ? antwoord.end() : fs.createReadStream(bestand, { start: stuk[0], end: stuk[1] }).pipe(antwoord); }
     if (!isPagina && !isTekst(soort)) { antwoord.writeHead(200, { ...koppen, 'Content-Length': info.size }); return vraag.method === 'HEAD' ? antwoord.end() : fs.createReadStream(bestand).pipe(antwoord); }
     fs.readFile(bestand, (leesfout, inhoud) => {
       if (leesfout) return nietGevonden();
@@ -290,7 +295,18 @@ async function maakServer() {
   }
 }
 
+// Opent de website in je eigen browser. Alleen in de testomgeving op Windows.
+const openBrowser = (pad) => { if (!process.argv.includes('--geen-browser') && process.platform === 'win32') exec(`start "" "${adres}/${pad}"`); };
+// Draait English Hub al op deze plek, bijvoorbeeld in een ander venster? Een ander programma op dezelfde poort telt niet mee.
+async function draaitAl() {
+  try { const a = await fetch(`${adres}/api/proef`, { signal: AbortSignal.timeout(3000) }); return a.ok && Array.isArray((await a.json()).accounts); } catch { return false; }
+}
+
 async function start() {
+  if (instellingen.proef && await draaitAl()) {
+    console.log(`\nEnglish Hub staat al aan. Je hoeft niets te doen: we openen je browser.\nGaat dat niet vanzelf? Ga dan naar: ${adres}/\n\nDit venster sluit zo meteen vanzelf. English Hub blijft gewoon aan.`);
+    return openBrowser('');
+  }
   const server = await maakServer();
   server.on('error', (fout) => {
     console.log(fout.code === 'EADDRINUSE' ? `Poort ${instellingen.poort} is al bezet. Staat de schoolserver misschien al aan in een ander venster?` : `De server kan niet starten: ${fout.message}`);
@@ -321,7 +337,7 @@ async function start() {
     }
     console.log(`De database staat in: ${instellingen.datamap}`);
     if (instellingen.proef) console.log('\nLaat dit venster open. Klaar? Sluit dan dit venster.');
-    if (instellingen.proef && !process.argv.includes('--geen-browser') && process.platform === 'win32') exec(`start "" "${adres}/${require('./winkel/instel').isBibliotheek() ? '' : 'inloggen.html'}"`);
+    if (instellingen.proef) openBrowser(require('./winkel/instel').isBibliotheek() ? '' : 'inloggen.html');
   });
 }
 

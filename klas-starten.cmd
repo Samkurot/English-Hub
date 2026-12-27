@@ -9,4 +9,10 @@ if errorlevel 1 (
   exit /b 1
 )
 node "server\start.js" %*
-pause
+if errorlevel 1 (
+  pause
+  exit /b 1
+)
+rem Acht seconden wachten, zodat je de laatste regel kunt lezen
+ping -n 9 127.0.0.1 >nul
+exit /b 0

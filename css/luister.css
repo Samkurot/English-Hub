@@ -147,3 +147,22 @@ main .lspring a { display: inline-flex; align-items: center; min-height: 2.75rem
 @media (min-width: 110rem) { .wluister main { font-size: 1.25rem; } #luisterles { max-width: 74rem; } .lvraag legend, .lkort, .lopdracht, .lvooraf p { font-size: 1.4rem; } .lvraag .wkeuze { font-size: 1.3rem; } }
 @media (forced-colors: active) { .lspeel, .lspeler, .lstappen button[aria-current], .ltempo label:has(:checked) { border: 2px solid Highlight; } .lspeel svg { fill: ButtonText; stroke: ButtonText; } }
 @media print { .lspeler, .lstappen, .lverder, .lvraag .knop, .lspring, .ltelling, .lnakijk { display: none; } .lvraag { break-inside: avoid; border: 0; padding: 0.4rem 0; } }
+
+
+/* ---------- De openbare website zonder server: luisteren.html en luisterles.html ---------- */
+
+.lkaarten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.25rem; }
+.lkaart { display: flex; flex-direction: column; }
+.lkaartkop { display: flex; align-items: center; gap: 0.9rem; }
+.werk .lkaartkop h2 { font-size: 1.5rem; }
+.lkaart > p { margin-top: 0.9rem; }
+.lkaart .lfeiten { gap: 0.15rem 1.25rem; margin-bottom: 1.25rem; }
+.lkaart .knoppen { align-items: center; gap: 0.25rem 1.25rem; margin-top: auto; }
+.lkaarten + .kaart p { margin-top: 0.4rem; }
+.lkop { border-bottom: 1px solid var(--lijn); background: var(--wit); }
+.lvoet { border-top: 1px solid var(--lijn); color: var(--zacht); }
+:is(.lkop, .lvoet) > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; max-width: 62rem; margin-inline: auto; padding: 0.4rem 1.25rem; }
+.wopen main { max-width: 62rem; margin-inline: auto; padding: 1.75rem 1.25rem 3rem; }
+.wopen main > .knoppen { margin-top: 1.25rem; }
+@media (min-width: 110rem) { .wopen main, .wopen :is(.lkop, .lvoet) > div { max-width: 74rem; } }
+@media print { .lkop .link, .lvoet { display: none; } }

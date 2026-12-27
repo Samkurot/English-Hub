@@ -50,7 +50,8 @@ function aanbod(ik) {
     wijzigingen, abonnees: Materiaal.lopend().length, bibliotheek: Instel.isBibliotheek(), nu: dagVan(tijd()),
   };
 }
-const staatBuiten = (id) => { const x = C.opId(id); return x && Openbaar.telt(x.p) ? x.bestanden.find((b) => Openbaar.plekVan(Pakket.bestandRij(b.id))) ?? null : null; };
+// Alleen bestanden waar iemand voor betaalt. Een werkblad of opname die jij gratis hebt gemaakt, mag gewoon ook op de website staan.
+const staatBuiten = (id) => { const x = C.opId(id); return x && Openbaar.telt(x.p) ? x.bestanden.find((b) => ['los', 'abonnement'].includes(b.toegang) && Openbaar.plekVan(Pakket.bestandRij(b.id))) ?? null : null; };
 // Eén les of pakket: gratis of betaald, met een eigen prijs of de standaardprijs
 function leesToegang(gegevens) {
   const les = rij(`SELECT b.id, b.titel, b.versie_id, b.status, b.werk FROM bibliotheek b WHERE b.id = ? AND ${Bibliotheek.IS_PAKKET}`, String(gegevens.les ?? ''));
@@ -167,6 +168,7 @@ function overzicht(ik) {
   const online = C.online(), [concept] = [rij(`SELECT COUNT(*) AS n FROM bibliotheek b WHERE ${Bibliotheek.IS_PAKKET} AND b.status IN ('concept', 'controle', 'ingepland')`).n], van = plusDagen(vandaag(), -29);
   return {
     weergave: Instel.weergave(), verkoop: Betalen.verkoop(), nogDoen: Betalen.nogDoen(), dienst: Betalen.dienst().naam, pauze: Instel.winkel().verkoopPauze, signalen: signalen(), startcollectie: Materiaal.startcollectie().filter((p) => !p.les),
+    concepten: Materiaal.concepten(ik, 6).map((x) => ({ id: x.id, titel: x.titel, taal: x.taal, luister: Boolean(x.p.luister) })),
     aantallen: { online: online.length, gratis: online.filter((x) => x.gratis).length, betaald: online.filter((x) => !x.gratis).length, werkbladen: online.filter((x) => x.werkblad).length, concept, abonnees: Materiaal.lopend().length }, maand: cijfers(ik, { van, tot: vandaag() }).totaal, prijzen: { les: Instel.prijs('les'), los: Instel.prijs('los'), maand: Instel.prijs('maand') }, gratisAantal: Instel.winkel().gratisAantal,
   };
 }

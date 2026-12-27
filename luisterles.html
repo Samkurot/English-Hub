@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luisterles - English Hub</title>
+  <meta name="description" content="Een luisterles Engels, met een opname, vragen en een werkblad.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/winkel.css">
+  <link rel="stylesheet" href="css/luister.css">
+  <link rel="preload" href="luisteren/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/luisteren.js" defer></script>
+</head>
+<body class="wluister wopen">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <header class="lkop">
+    <div>
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+      <a class="link" href="luisteren.html">Alle luisterlessen</a>
+    </div>
+  </header>
+
+  <main id="inhoud" tabindex="-1">
+    <noscript>
+      <h1>Deze les heeft JavaScript nodig</h1>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+
+    <!-- js/luisteren.js vult de teksten en de vragen in. Daarna laat js/luisterles.js de speler en de stappen werken. -->
+    <div id="luisterles" hidden>
+      <h1 id="les-titel"></h1>
+      <p class="wintro" id="les-doel"></p>
+      <ul class="lfeiten" id="les-feiten"></ul>
+
+      <section class="kaart lvooraf" aria-labelledby="k-vooraf">
+        <div><h2 id="k-vooraf">Voor het luisteren</h2><p id="les-vooraf"></p></div>
+        <a class="knop lijn" id="les-werkblad" href="luisteren.html" download><span class="i i-download" aria-hidden="true"></span>Werkblad downloaden</a>
+      </section>
+
+      <!-- De speler. Hij blijft in beeld terwijl je de vragen maakt. -->
+      <section class="lspeler donker" aria-label="Speler">
+        <audio id="les-opname" controls preload="metadata"></audio>
+        <div class="lbediening" hidden>
+          <button type="button" class="lspeel" aria-label="Speel af"><svg class="speel" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l10.500-6.500z"/></svg><svg class="pauze" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 5.500v13M15.500 5.500v13"/></svg></button>
+          <button type="button" class="lterug10" aria-label="10 seconden terug"><span class="i i-terug" aria-hidden="true"></span><span class="lvol">10 seconden terug</span><span class="lklein">10 sec.</span></button>
+          <div class="lbalk">
+            <input type="range" min="0" max="1" step="1" value="0" aria-label="Plek in de opname">
+            <p class="ltijd"><span class="lnu">0:00</span><span aria-hidden="true"> / </span><span class="verborgen"> van </span><span class="ltotaal">0:00</span></p>
+            <p class="lstand" role="status"></p>
+          </div>
+          <fieldset class="ltempo">
+            <legend>Snelheid</legend>
+            <label><input type="radio" name="tempo" value="0.85" autocomplete="off"><span>0,85×<span class="verborgen">, rustiger</span></span></label>
+            <label><input type="radio" name="tempo" value="1" autocomplete="off" checked><span>1×<span class="verborgen">, gewoon</span></span></label>
+            <label><input type="radio" name="tempo" value="1.1" autocomplete="off"><span>1,1×<span class="verborgen">, sneller</span></span></label>
+          </fieldset>
+        </div>
+      </section>
+
+      <nav class="lstappen" aria-label="Stappen van de les" hidden>
+        <ol>
+          <li><button type="button" data-naar="1"><span class="lstapnr">1</span><span>Eerste keer luisteren</span></button></li>
+          <li><button type="button" data-naar="2"><span class="lstapnr">2</span><span>Tweede keer luisteren</span></button></li>
+          <li><button type="button" data-naar="3"><span class="lstapnr">3</span><span>Samen nabespreken</span></button></li>
+          <li><button type="button" data-naar="4"><span class="lstapnr">4</span><span>Samen oefenen</span></button></li>
+        </ol>
+      </nav>
+
+      <section class="lstap" id="stap-1" aria-labelledby="stap-1-kop">
+        <h2 id="stap-1-kop" tabindex="-1">Eerste keer luisteren</h2>
+        <p class="londer">Waar gaat het over?</p>
+        <p class="lopdracht" id="ronde-1-opdracht"></p>
+        <button type="button" class="knop" data-heel hidden><span class="i i-luisteren" aria-hidden="true"></span><span>Speel de hele opname</span></button>
+        <ol class="lvragen" id="ronde-1-vragen"></ol>
+        <p class="lverder" hidden><button type="button" class="knop" data-naar="2">Verder: tweede keer luisteren<span class="i i-pijl" aria-hidden="true"></span></button></p>
+      </section>
+
+      <section class="lstap" id="stap-2" aria-labelledby="stap-2-kop">
+        <h2 id="stap-2-kop" tabindex="-1">Tweede keer luisteren</h2>
+        <p class="londer">Let op de details</p>
+        <p class="lopdracht" id="ronde-2-opdracht"></p>
+        <button type="button" class="knop" data-heel hidden><span class="i i-luisteren" aria-hidden="true"></span><span>Speel de hele opname</span></button>
+        <ol class="lvragen" id="ronde-2-vragen"></ol>
+        <p class="lverder" hidden><button type="button" class="knop" data-naar="3">Verder: samen nabespreken<span class="i i-pijl" aria-hidden="true"></span></button></p>
+      </section>
+
+      <section class="lstap" id="stap-3" aria-labelledby="stap-3-kop">
+        <h2 id="stap-3-kop" tabindex="-1">Samen nabespreken</h2>
+        <p class="londer">Vergelijk je antwoorden. Twijfel je? Luister het stukje terug.</p>
+        <ol class="lvragen" id="nabespreken"></ol>
+        <p class="lverder" hidden><button type="button" class="knop" data-naar="4">Verder: samen oefenen<span class="i i-pijl" aria-hidden="true"></span></button></p>
+      </section>
+
+      <section class="lstap" id="stap-4" aria-labelledby="stap-4-kop">
+        <h2 id="stap-4-kop" tabindex="-1">Samen oefenen</h2>
+        <h3 id="na-titel"></h3>
+        <div class="loefen">
+          <div class="kaart"><h4>Basis</h4><p id="na-basis"></p><p><strong>Hulp:</strong> <span id="na-hulp"></span></p></div>
+          <div class="kaart"><h4>Extra uitdaging</h4><p id="na-extra"></p></div>
+        </div>
+        <h3>Tot slot</h3>
+        <ul class="punten"><li id="na-slotvraag"></li><li id="na-terugblik"></li></ul>
+      </section>
+
+      <p class="lstemmen">De gesprekken zijn nagespeeld met computerstemmen (<span id="les-stemmen"></span>). De antwoorden staan niet op deze website. Wat je hier invult, blijft op dit apparaat en is weg als je de pagina sluit.</p>
+    </div>
+  </main>
+
+  <footer class="lvoet">
+    <div>
+      <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
+      <a class="link" href="student.html" lang="en">Student Hub</a>
+    </div>
+  </footer>
+</body>
+</html>

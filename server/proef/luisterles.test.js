@@ -151,6 +151,7 @@ test('L6. Een concept lekt nergens: niet in lijsten, niet met een direct adres e
 
 test('L7. In de voorvertoning ziet de eigenaar alles: zoeken, filteren, de les, het docentgedeelte en Grade Studio', async () => {
   const [l] = LES, id = lesId(l), pagina = async (pad) => { const a = await metKop(ik, pad); assert.equal(a.status, 200, pad); assert.match(a.koppen.get('cache-control'), /no-store/); return a.inhoud.toString('utf8'); }, lijst = async (vraag) => kaarten(await pagina(`/voorvertoning/lesmateriaal?${new URLSearchParams(vraag)}`), '/voorvertoning/');
+  const { concepten } = await ik.haal('winkel'); assert.deepEqual(concepten.map((x) => x.id).sort(), LES.map(lesId).sort()); assert.ok(concepten.every((x) => x.luister && x.titel), 'het overzicht wijst de weg naar de concepten');
   assert.deepEqual(await lijst({ zoek: 'camping' }), [id]); assert.equal((await lijst({ vaardigheid: 'Listening' })).length, 3);
   const ids = LES.map(lesId).sort(); assert.deepEqual((await lijst({ vaardigheid: 'Listening', erk: 'A2', schoolsoort: 'vmbo-bb', leerjaar: '3' })).sort(), ids); assert.deepEqual((await lijst({ vaardigheid: 'Listening', schoolsoort: 'vmbo-kb' })).sort(), ids); assert.equal((await lijst({ vaardigheid: 'Listening', erk: 'B2' })).length, 0); assert.equal((await lijst({ vaardigheid: 'Listening', schoolsoort: 'vwo' })).length, 0);
   const les = await pagina(`/voorvertoning/${id}`); assert.match(les, /0:20/); assert.match(les, /25 minuten/); assert.match(les, /vmbo basis\/kader/); assert.match(les, new RegExp(`/voorvertoning/${id}/luisterles"`));

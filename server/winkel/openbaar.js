@@ -3,12 +3,14 @@
 // Docentenbibliotheek: staat een bestand ook in een openbare map van de website?
 //
 // Dan kan iedereen het ophalen zonder te betalen. Zo'n bestand verkopen we niet. We vergelijken de inhoud, niet de naam.
-// Een bestand dat ook maar een beetje is veranderd, herkennen we niet. Daar kijk je dus zelf naar.
+// Een bestand dat ook maar een beetje is veranderd, herkennen we niet. Daar kijk je dus zelf naar. Eén uitzondering: de opname van
+// een luisterles staat op de website in een andere verpakking, met precies hetzelfde geluid (mp3.js). Die herkennen we wel.
 
 const fs = require('node:fs');
 const path = require('node:path');
 const { website, proef } = require('../instellingen');
 const Bestanden = require('../admin/bestanden');
+const Mp3 = require('./mp3');
 
 const SOORT = /\.(pdf|docx|pptx|mp3|zip)$/i, NIET = new Set(['server', 'node_modules']), GELDIG = 10 * 60 * 1000;
 
@@ -31,11 +33,12 @@ function openbaar() {
 const gezien = new Map();
 // Geeft de plek in de website, of null. "b" is een rij uit de tabel bestanden.
 function plekVan(b) {
-  const zelfde = openbaar().get(b.grootte);
-  if (!zelfde) return null;
+  const opGrootte = openbaar(), isOpname = b.soort === 'mp3';
+  if (!opGrootte.has(b.grootte) && !isOpname) return null;
   const sleutel = `${b.afdruk}:${lijst.op}`;
   if (!gezien.has(sleutel)) {
-    const inhoud = Bestanden.lees(b.afdruk), pad = inhoud && zelfde.find((p) => { try { return fs.readFileSync(p).equals(inhoud); } catch { return false; } });
+    const inhoud = Bestanden.lees(b.afdruk), zoek = (x) => x && opGrootte.get(x.length)?.find((p) => { try { return fs.readFileSync(p).equals(x); } catch { return false; } });
+    const pad = zoek(inhoud) || (inhoud && isOpname && zoek(Mp3.maakGelijk(inhoud)));
     gezien.set(sleutel, pad ? path.relative(website, pad).split(path.sep).join('/') : null);
   }
   return gezien.get(sleutel);

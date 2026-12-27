@@ -127,9 +127,9 @@ function alsNu(ik, id) {
   return werkversie(b);
 }
 // Alles wat nog niet online staat, voor de voorbeeldweergave. Wie alleen redactie heeft, ziet zijn eigen lessen.
-function concepten(ik) {
+function concepten(ik, hoogste = 500) {
   const alles = Rechten.mag(ik, 'publicatie');
-  return rijen(`SELECT b.* FROM bibliotheek b WHERE ${IS_PAKKET} AND b.status IN ('concept', 'controle', 'ingepland') AND (? = 1 OR b.toegewezen_aan = ? OR b.gemaakt_door = ?) ORDER BY b.gewijzigd DESC, b.titel LIMIT 500`, alles ? 1 : 0, ik.id, ik.id).map((b) => ({ ...werkversie(b), versie: `werk-${b.id}-${b.revisie}`, concept: true, sinds: b.gewijzigd }));
+  return rijen(`SELECT b.* FROM bibliotheek b WHERE ${IS_PAKKET} AND b.status IN ('concept', 'controle', 'ingepland') AND (? = 1 OR b.toegewezen_aan = ? OR b.gemaakt_door = ?) ORDER BY b.gewijzigd DESC, b.titel LIMIT ?`, alles ? 1 : 0, ik.id, ik.id, hoogste).map((b) => ({ ...werkversie(b), versie: `werk-${b.id}-${b.revisie}`, concept: true, sinds: b.gewijzigd }));
 }
 function werkversie(b) {
   const laatste = rij('SELECT MAX(nummer) AS n FROM bibliotheekversies WHERE les_id = ?', b.id).n ?? 0;

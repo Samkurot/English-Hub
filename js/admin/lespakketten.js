@@ -24,7 +24,7 @@
     const k = await haal('lespakketten-keuzes'), nog = k.startcollectie.filter((p) => !p.les);
     const veel = (soort, titel) => (ids, rijen) => doeVeel(soort, titel, rijen.map((r) => ({ naam: r.titel, gegevens: { les: r.id } })));
     return [
-      kop('Lessen en pakketten', { onder: 'Alles voor de docentenbibliotheek. Een concept ziet alleen het beheer.', acties: [knop('Nieuwe les', 'knop', nieuweLes), nog.length > 0 && leesIn(nog), link('Bestaand materiaal', 'bestaand-materiaal', null, {}, { class: 'knop lijn' })] }),
+      kop('Lessen en pakketten', { onder: 'Alles voor de docentenbibliotheek. Een concept ziet alleen het beheer.', acties: [knop('Nieuwe les', 'knop', nieuweLes), maak('a', { class: 'knop lijn', href: '/voorvertoning/lesmateriaal', target: '_blank', rel: 'noopener' }, 'Bekijk de website met je concepten'), nog.length > 0 && leesIn(nog), link('Bestaand materiaal', 'bestaand-materiaal', null, {}, { class: 'knop lijn' })] }),
       lijst(ctx, { pad: 'lespakketten', titel: 'Lessen en pakketten', school: false, zoek: 'Zoek op titel of onderwerp',
         filters: [
           { naam: 'soort', label: 'Soort', keuzes: [['', 'Lessen en pakketten'], ['les', 'Losse lessen'], ['pakket', 'Lespakketten']] },

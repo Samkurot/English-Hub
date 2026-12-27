@@ -79,6 +79,7 @@
           <li>Je browser opent de nieuwe homepage: <b>http://127.0.0.1:3000</b>.</li>
           <li>Klaar? Sluit het zwarte venster.</li>
           </ol>
+          <p>Staat English Hub al aan? Dan opent hetzelfde bestand alleen je browser. Het tweede venster sluit vanzelf.</p>
           <p>De eerste keer leest de computer alle 354 losse lessen in. Dat duurt een paar minuten. Je kunt intussen gewoon rondkijken.</p>
           <h3>Liever via VS Code?</h3>
           <p>Open de map English Hub in VS Code. Kies <b><span lang="en">Terminal</span></b> en <b><span lang="en">New Terminal</span></b>. Typ dan de regel hieronder. Stoppen doe je met Ctrl + C.</p>
@@ -252,7 +253,7 @@
           <p>Lees je dezelfde map nog een keer in? Dan komt er geen les dubbel, en blijft staan wat jij hebt veranderd. De bestanden worden gekopieerd. Je mag de map in Downloads daarna verplaatsen.</p>
           <h3>Zelf luisteren</h3>
           <ol class="handstappen">
-          <li>Open de les bij <b>Lessen en pakketten</b> en klik op <b>Open de luisterles</b>.</li>
+          <li>Log in en ga naar <b>Beheer</b> en dan <b>Docentenbibliotheek</b>. Bij <b>Je concepten</b> staan de luisterlessen. Klik op <b>Open de luisterles</b>.</li>
           <li>Klik op de knop om de opname te starten. Hij start nooit vanzelf. Je kunt pauzeren, tien seconden terug en langzamer afspelen.</li>
           <li>Maak bij <b>Eerste keer luisteren</b> de meerkeuzevragen. Ga daarna naar <b>Tweede keer luisteren</b>.</li>
           <li>Klik bij een vraag op <b>Luister dit stukje terug</b>. Je hoort dan alleen het stukje met het antwoord.</li>
@@ -277,7 +278,11 @@
           </table></div>
           <p>Het werkblad in pdf wordt gratis zodra de les online staat. De antwoorden, de luistertekst en de Word-bestanden blijven voor docenten met toegang.</p>
           <p>Liever met een regel in de terminal van VS Code? Dat kan ook:</p>
-          <pre><code>node hulp/luisterlessen-lezen.js</code></pre>
+          <pre><code>node hulp/luisterlessen-lezen.js</code></pre><h3>Gratis op je openbare website</h3>
+          <p>De drie lessen staan ook gratis op je openbare website, bij <b>Student Hub</b> en dan <b>Luisteren</b>. Iedereen kan daar de opname horen, de vragen maken en het werkblad downloaden. De antwoorden, de tips en de luistertekst staan er niet bij.</p>
+          <p>De opname is dus al openbaar. Wil je een van deze lessen ook in de docentenbibliotheek publiceren? Zet de opname dan bij <b>Bestanden</b> op gratis. De computer laat je niet iets verkopen dat al gratis op internet staat.</p>
+          <p>Is de lesmap veranderd? Deze regel maakt het openbare deel opnieuw. Hij leest alleen de mappen voor leerlingen, nooit de map voor docenten:</p>
+          <pre><code>node hulp/luisterlessen-openbaar.js "C:\pad\naar\de\lesmap"</code></pre>
         </section>
 
         <section class="kaart" id="cijfer">
@@ -418,11 +423,12 @@
           <tr><td data-kop="Deel">De losse lessen</td><td data-kop="Waar?"><code>server/winkel/bronnen.js</code> en <code>collectie.js</code></td><td data-kop="Wat doet het?">Vinden de lessen van de website en zetten er een kopie van in de bibliotheek.</td></tr>
           <tr><td data-kop="Deel">De C1- en C2-map</td><td data-kop="Waar?"><code>server/winkel/startset.js</code></td><td data-kop="Wat doet het?">Controleert de map en leest hem in.</td></tr>
           <tr><td data-kop="Deel">De luisterlessen inlezen</td><td data-kop="Waar?"><code>server/winkel/luisterlessen.js</code> en <code>mp3.js</code></td><td data-kop="Wat doet het?">Controleren de map en de opname, en zetten de lessen als concept klaar.</td></tr>
+          <tr><td data-kop="Deel">De gratis luisterlessen</td><td data-kop="Waar?"><code>luisteren.html</code>, <code>luisterles.html</code>, <code>js/luisteren.js</code> en de map <code>luisteren/</code></td><td data-kop="Wat doet het?">Staan op de openbare website en werken zonder server. Er staan geen antwoorden in.</td></tr>
           <tr><td data-kop="Deel">De luisterles op het scherm</td><td data-kop="Waar?"><code>server/winkel/luisterpagina.js</code>, <code>luister.js</code> en <code>js/luisterles.js</code></td><td data-kop="Wat doet het?">De server beslist wie de les en de opname krijgt. Het laatste bestand bedient de speler.</td></tr>
           <tr><td data-kop="Deel">Grade Studio</td><td data-kop="Waar?"><code>js/cijfer.js</code> en <code>js/cijferstudio.js</code></td><td data-kop="Wat doet het?">Het eerste bestand rekent. Het tweede laat het zien.</td></tr>
           <tr><td data-kop="Deel">De schermen voor het beheer</td><td data-kop="Waar?"><code>js/admin/lespakketten.js</code>, <code>werkbladen.js</code>, <code>collectie.js</code> en <code>winkel.js</code></td><td data-kop="Wat doet het?">Laten zien wat er is. Ze beslissen niets.</td></tr>
           <tr><td data-kop="Deel">De lesbestanden</td><td data-kop="Waar?"><code>AppData\Local\EnglishHub</code></td><td data-kop="Wat doet het?">Betaalde bestanden staan buiten de website en buiten GitHub.</td></tr>
-          <tr><td data-kop="Deel">De testen</td><td data-kop="Waar?"><code>server/proef/winkel*.test.js</code>, <code>werkbladen.test.js</code>, <code>generator.test.js</code>, <code>collectie.test.js</code>, <code>luisterles.test.js</code> en <code>cijfer.test.js</code></td><td data-kop="Wat doet het?">Lopen kopen, gratis werkbladen, de generator, inlezen en rekenen automatisch na.</td></tr>
+          <tr><td data-kop="Deel">De testen</td><td data-kop="Waar?"><code>server/proef/winkel*.test.js</code>, <code>werkbladen.test.js</code>, <code>generator.test.js</code>, <code>collectie.test.js</code>, <code>luisterles.test.js</code>, <code>luisteren.test.js</code> en <code>cijfer.test.js</code></td><td data-kop="Wat doet het?">Lopen kopen, gratis werkbladen, de generator, inlezen en rekenen automatisch na.</td></tr>
           </tbody>
           </table></div>
           <p>Zelf de testen draaien? Typ de regel hieronder in de terminal van VS Code. Je eigen gegevens blijven gelijk.</p>

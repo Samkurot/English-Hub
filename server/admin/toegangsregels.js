@@ -148,6 +148,7 @@ const PADEN = [
   [/^schrijven\/[a-z0-9]+\/([a-z0-9]+-[a-z]+)-(?:handout|presentatie)\.(?:docx|pdf|pptx)$/, (m) => `website:schrijfbladen/${m[1]}`],
   [/^schrijven\/([a-z0-9]+)\/(?:modelbrieven|opdrachten|rubric)\.json$/, () => 'verzameling:writing'],
   [/^schrijven\/([a-z0-9]+)\/([a-z]+)(?:-dias)?\.json$/, (m) => `website:writing/${m[1]}-${m[2]}`],
+  [/^luisteren\/(?!overzicht\.)[a-z0-9-]+\.(?:json|mp3|pdf)$/, () => 'verzameling:listening'],
   [/^(?:generator\.html|js\/generator\.js)$/, () => 'tool:generator-werkblad'],
   [/^(?:generator-tekst\.html|js\/tekstgenerator\.js)$/, () => 'tool:generator-tekst'],
 ];
