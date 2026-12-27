@@ -27,13 +27,21 @@
   async function metKnop(knop, bezig, werk) { const oud = knop.innerHTML; knop.disabled = true; knop.textContent = bezig; try { return await werk(); } finally { knop.disabled = false; knop.innerHTML = oud; } }
 
 
-  // ==================== HET MENU OP EEN TELEFOON ====================
+  // ==================== HET MENU ====================
 
-  const menuknop = $('.menuknop'), menu = $('#hoofdmenu');
+  // Breed scherm: het menu staat altijd links. Smal scherm: het schuift open met de knop Menu.
+  const menuknop = $('.menuknop'), menu = $('#hoofdmenu'), smalMenu = matchMedia('(max-width: 71.99rem)');
   if (menuknop) {
-    const zetMenu = (open) => { menu.classList.toggle('open', open); menuknop.setAttribute('aria-expanded', String(open)); };
-    menuknop.addEventListener('click', () => zetMenu(menuknop.getAttribute('aria-expanded') !== 'true'));
-    $('.wtop').addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('open')) { zetMenu(false); menuknop.focus(); } });
+    const isOpen = () => menu.classList.contains('open');
+    const zetMenu = (open) => { menu.classList.toggle('open', open); menuknop.setAttribute('aria-expanded', String(open)); $('.wvlak').inert = open; document.body.style.overflow = open ? 'hidden' : ''; if (open) $('.menudicht').focus(); };
+    const sluit = () => { if (isOpen()) { zetMenu(false); menuknop.focus(); } };
+    menuknop.addEventListener('click', () => zetMenu(!isOpen()));
+    $('.menudicht').addEventListener('click', sluit);
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') sluit(); });
+    document.addEventListener('click', (e) => { if (isOpen() && !menu.contains(e.target) && !menuknop.contains(e.target)) sluit(); });
+    // Draai je de telefoon, of kom je terug met de terugknop? Dan staat het menu niet half open.
+    smalMenu.addEventListener('change', () => { if (isOpen()) zetMenu(false); });
+    addEventListener('pagehide', () => { if (isOpen()) zetMenu(false); });
   }
 
 
@@ -72,6 +80,7 @@
       if (!terug) history.pushState({}, '', adres);
       $('#resultaat').replaceWith(document.adoptNode($('#resultaat', nieuw)));
       document.title = nieuw.title;
+      for (const wat of ['.wmenulijst', '.wlijstkop h1']) $(wat).replaceChildren(...$(wat, nieuw).childNodes);
       if (terug) $('#zoek').value = $('#zoek', nieuw).value;
       vorigeTekst = $('#zoek').value.trim();
       for (const d of $$('#filters details')) d.open = open.includes(d.dataset.facet);
@@ -93,7 +102,7 @@
 
   // ---------- Terug naar dezelfde plek in de lijst ----------
   // Alleen in dit tabblad: het adres van de lijst en hoe ver je naar beneden was. Verder niets.
-  const LIJST = /^\/(lesmateriaal|lespakketten|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
+  const LIJST = /^\/(lesmateriaal|lespakketten|powerpoints|werkbladen|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
   function onthoudPlek() { for (const a of $$('.wuitslag a[href^="/lesmateriaal/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
   const terug = $('a[data-terug]');
   if (terug) { const l = lees(sessionStorage, 'eh-lijst'); if (l && LIJST.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet(sessionStorage, 'eh-terug', l)); } }

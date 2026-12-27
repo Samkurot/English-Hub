@@ -28,6 +28,12 @@ test('A. Een bezoeker ziet de slogan, vindt de les met een gewone zin en downloa
   assert.equal(home.status, 200);
   assert.match(home.tekst, /<h1[^>]*>Plan less\. Teach more\.<\/h1>/);
   assert.doesNotMatch(home.tekst, /inloggen|registreren|wachtwoord|per leerling|schoolprijs/i);
+  // Het menu links: vaste volgorde, elke link werkt, en waar nog niets is staat "Later" zonder link
+  const menu = home.tekst.match(/<nav id="hoofdmenu"[\s\S]*?<\/nav>/)[0], namen = [...menu.matchAll(/<li>.*?<\/span><span>([^<]+)/g)].map((m) => m[1]);
+  assert.deepEqual(namen, ['Al het lesmateriaal', 'Grammatica', 'PowerPoints', 'Werkbladen', 'Generator', 'Grade Studio', 'Toetsen', 'Lezen', 'Schrijven', 'Meer', 'Lespakketten', 'Prijzen', 'Mijn toegang']);
+  const later = [...menu.matchAll(/<span class="nogniet">.*?<\/span><span>([^<]+)/g)].map((m) => m[1]);
+  assert.deepEqual(later.filter((x) => ['Toetsen', 'Meer', 'Grammatica', 'Lezen', 'Schrijven'].includes(x)), ['Grammatica', 'Toetsen', 'Lezen', 'Schrijven', 'Meer'], 'hier zijn nog geen losse lessen');
+  for (const [, naar] of menu.matchAll(/href="([^"]+)"/g)) assert.equal((await b.pagina(naar)).status, 200, naar);
   const lijst = await b.pagina('/lesmateriaal?zoek=klas+3+kader+past+simple+45+minuten');
   assert.match(lijst.tekst, /The Lost Umbrella/);
   assert.doesNotMatch(lijst.tekst.split('</main>')[0], /A Quiet Street|My First Shift/);

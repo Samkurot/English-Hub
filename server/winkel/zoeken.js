@@ -143,6 +143,8 @@ const hoog = (i) => i.p.erk.some((n) => n === 'C1' || n === 'C2');
 const PLEKKEN = {
   '/lesmateriaal': { naam: 'Lesmateriaal', uitleg: 'Zoek één uitleg, oefening, leestekst of schrijfopdracht voor je klas.', past: (i) => !i.pakket },
   '/lespakketten': { naam: 'Lespakketten', uitleg: 'Download een complete les of lessenreeks met alles wat erbij hoort.', past: (i) => i.pakket },
+  '/powerpoints': { naam: 'PowerPoints', uitleg: 'Alle lessen met een PowerPoint voor op het bord.', past: (i) => zichtbaar(i).some((b) => b.soort === 'pptx') },
+  '/werkbladen': { naam: 'Werkbladen', uitleg: 'Alle lessen met een werkblad om te printen.', past: (i) => zichtbaar(i).some((b) => b.rol === 'werkblad-pdf') },
   '/gratis': { naam: 'Gratis lesmateriaal', uitleg: 'Alles waar een gratis werkblad of een gratis pakket bij zit.', past: (i) => i.gratis || Boolean(i.werkblad) },
   '/c1-c2': { naam: 'C1 & C2', uitleg: 'Oefenmateriaal voor de hoogste niveaus: Use of English, Reading en Writing.', past: hoog },
   '/c1-c2/c1-advanced': { naam: 'C1 Advanced', past: (i) => i.p.erk.includes('C1') },
