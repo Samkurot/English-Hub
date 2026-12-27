@@ -1,6 +1,6 @@
 'use strict';
 
-// English Hub: de lesmap met luisterlessen inlezen (English-Hub-Listening-3BK).
+// English Hub: een lesmap met luisterlessen inlezen, zoals English-Hub-Listening-3BK of English-Hub-Listening-A2-19-21.
 //
 //   node hulp/luisterlessen-lezen.js                       zoekt de map zelf, naast de projectmap en op de gewone plekken in Windows
 //   node hulp/luisterlessen-lezen.js "C:\pad\naar\de\map"  leest precies deze map

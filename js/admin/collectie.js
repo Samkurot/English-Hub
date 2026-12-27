@@ -93,7 +93,7 @@
         nieuw || aan ? maak('div', { class: 'knoppen' }, lees) : maak('p', {}, k.goed ? 'Alle goede lessen staan al in de bibliotheek.' : 'Er is geen les die we kunnen inlezen.'));
     };
     return kaart('Luisterlessen inlezen', [
-      maak('p', {}, st.aantal ? `Er ${st.aantal === 1 ? 'is' : 'zijn'} ${st.aantal} van de ${st.verwacht} luisterlessen ingelezen.` : 'Er zijn nog geen luisterlessen ingelezen.', st.plekken.length ? ' We hebben een lesmap gevonden op deze computer.' : ' We hebben geen lesmap gevonden op deze computer.', st.aantal > 0 && ' De lessen werken ook zonder die map.'),
+      maak('p', {}, st.aantal ? `Er ${st.aantal === 1 ? 'is' : 'zijn'} ${st.aantal} van de ${st.verwacht} luisterlessen ingelezen.` : 'Er zijn nog geen luisterlessen ingelezen.', st.plekken.length > 1 ? ` We hebben ${st.plekken.length} lesmappen gevonden op deze computer. Is er een map met nieuwe lessen? Dan staat die hieronder.` : st.plekken.length ? ' We hebben een lesmap gevonden op deze computer.' : ' We hebben geen lesmap gevonden op deze computer.', st.aantal > 0 && ' De lessen werken ook zonder lesmap.'),
       uitleg('De lessen komen binnen als concept. Lees je de map nog een keer in? Dan blijft alles wat je zelf hebt veranderd staan.'),
       maak('div', { class: 'formulier' }, veld('Waar staat de lesmap?', pad, 'De map met het bestand manifest.json. De map mag niet in de map van de website staan.')), maak('div', { class: 'knoppen' }, knop('Controleer deze map', 'knop lijn', kijk), st.aantal > 0 && link('Naar de luisterlessen', 'collectie', null, { collectie: 'listening' }, { class: 'knop lijn' })), uitslag]);
   }

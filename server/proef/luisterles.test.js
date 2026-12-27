@@ -23,9 +23,9 @@ function stilte(seconden, extra = 0) {
   return Buffer.concat(Array(Math.round(seconden * 44100 / 1152)).fill(blok));
 }
 const DUUR = 20000;
-function maakMap(doel, verander = {}) {
+function maakMap(doel, verander = {}, lessen = LES) {
   for (const m of ['audio', 'leerling', 'docent']) fs.mkdirSync(path.join(doel, m), { recursive: true });
-  const lessons = LES.map((l, n) => {
+  const lessons = lessen.map((l, n) => {
     const naam = `${l.nr}-bij-${l.woord}`, schrijf = (pad, inhoud) => { fs.writeFileSync(path.join(doel, pad), inhoud); return pad; };
     const vragen = Array.from({ length: 10 }, (_, i) => ({ id: `${l.id}-q${i + 1}`, number: i + 1, round: i ? 2 : 1, points: 1, replay: { startMs: i * 1500 + 250, endMs: i * 1500 + 1750 }, question: `Wat hoor je over de ${l.woord}? (${i + 1})`, ...(i === 3 || i === 6 ? { kind: 'short-answer' } : { kind: 'single-choice', options: { A: 'Een hond', B: 'Een tent', C: 'Een schaar' } }) }));
     const leerling = { lessonId: l.id, before: `Wat kun je horen bij ${l.titel.toLowerCase()}?`, instructions: [{ round: 1, questionNumbers: [1], text: 'Luister naar alles. Maak vraag 1.' }, { round: 2, questionNumbers: [2, 3, 4, 5, 6, 7, 8, 9, 10], text: 'Luister nog een keer. Maak vraag 2 tot en met 10.' }], questions: vragen, after: { title: 'Speel het na', task: 'Speel een kort gesprek.', help: 'Gebruik je werkblad.', extra: 'Bedenk een ander einde.', exitQuestion: 'Wat weet je nu?', reflection: 'Wat hielp je?' } };
@@ -210,4 +210,20 @@ test('L10. Zonder jouw keuze is een opname nooit open. Ook niet als je hem verva
 test('L11. De speler krijgt een kopie met hetzelfde geluid. Deelverzoeken worden goed gelezen', () => {
   const bron = stilte(20, 5), gelijk = Mp3.maakGelijk(bron); assert.equal(Mp3.duur(gelijk), Mp3.duur(bron)); assert.equal(Mp3.maakGelijk(Buffer.from('geen geluid')), null);
   assert.deepEqual([L.deel('bytes=0-9', 100), L.deel('bytes=90-', 100), L.deel('bytes=-5', 100), L.deel('bytes=50-500', 100), L.deel(undefined, 100), L.deel('bytes=0-1,5-6', 100), L.deel('bytes=100-', 100), L.deel('bytes=9-3', 100)], [[0, 9], [90, 99], [95, 99], [50, 99], null, null, false, false]);
+});
+
+test('L12. Een tweede lesmap komt naast de eerste te staan. De eerste lessen veranderen niet, en een naam met een é werkt overal', async () => {
+  const TWEE = [{ woord: 'cafe', id: 'eh-proef-a2-cafe', titel: 'Mila in het café', nr: '19' }, { woord: 'asiel', id: 'eh-proef-a2-asiel', titel: 'Sem in het asiel', nr: '20' }], vast = () => JSON.stringify(LES.map((l) => D.rij('SELECT * FROM bibliotheek WHERE id = ?', lesId(l)))), eerst = vast();
+  // Windows pakt soms uit in een map met dezelfde naam. Ook dan vinden we de lijst.
+  const buitenste = path.join(plek, 'English-Hub-Listening-A2-Proef'), tweede = maakMap(path.join(buitenste, 'English-Hub-Listening-A2-Proef'), { les: (x, n) => { if (!n) x.searchTerms = ['bijbaan']; }, leerling: (s, n) => { s.before = `Nieuwe startvraag ${n}?`; } }, TWEE);
+  // De stille opnames zijn hier precies gelijk aan die van de eerste map. Maak ze anders, anders lijkt het dezelfde les.
+  for (const [n, l] of TWEE.entries()) fs.writeFileSync(path.join(tweede, `audio/${l.nr}-Sound-${l.woord}.mp3`), stilte(20, 40 + n));
+  const uit = Lessen.lees(wie, buitenste); assert.deepEqual([uit.nieuw.length, uit.fouten, uit.conflicten], [2, [], []]); assert.equal(Lessen.lees(wie, buitenste).zelfde.length, 2);
+  assert.equal(vast(), eerst, 'de lessen uit de eerste map zijn precies hetzelfde gebleven'); assert.equal(D.rij("SELECT COUNT(*) AS n FROM winkel_bronnen WHERE collectie = 'listening'").n, LES.length + 2);
+  assert.ok(TWEE.every((l) => D.rij('SELECT status FROM bibliotheek WHERE id = ?', lesId(l)).status === 'concept'));
+  const [l] = TWEE, vind = async (woord, begin) => kaarten((await metKop(begin.startsWith('/voor') ? ik : hub.bezoeker(), `${begin}lesmateriaal?zoek=${encodeURIComponent(woord)}`)).inhoud.toString('utf8'), begin.startsWith('/voor') ? '/voorvertoning/' : '/lesmateriaal/');
+  for (const woord of ['café', 'cafe', 'bijbaan']) assert.deepEqual(await vind(woord, '/voorvertoning/'), [lesId(l)], woord);
+  await publiceer(l); assert.match(slug(l), /^mila-in-het-cafe/); assert.deepEqual(await vind('cafe', '/'), [slug(l)]);
+  const b = await metKop(hub.bezoeker(), `/werkblad/${slug(l)}.pdf`); assert.equal(b.status, 200); assert.ok(b.koppen.get('content-disposition').includes(encodeURIComponent('Mila in het café')));
+  for (const rol of ['audio', 'handleiding', 'handleiding-docx', 'werkblad-docx']) assert.ok((await metKop(hub.bezoeker(), `/download/${versie(l)}/${bestandVan(l, rol)}`)).status >= 300, rol);
 });

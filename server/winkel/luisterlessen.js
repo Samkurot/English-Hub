@@ -1,8 +1,9 @@
 'use strict';
 
-// Docentenbibliotheek: de lesmap met luisterlessen inlezen (English-Hub-Listening-3BK).
+// Docentenbibliotheek: een lesmap met luisterlessen inlezen.
 //
-// In die map staat manifest.json. Dat is de lijst met lessen. Bij elke les horen zeven bestanden: de opname, het werkblad en de
+// Er zijn meer lesmappen: English-Hub-Listening-3BK, English-Hub-Listening-A2-19-21, en later misschien nog meer. Ze werken allemaal hetzelfde.
+// In elke map staat manifest.json. Dat is de lijst met lessen. Bij elke les horen zeven bestanden: de opname, het werkblad en de
 // docentenhandleiding (elk in pdf en Word), en twee lijsten met gegevens: de vragen voor de leerling, en apart daarvan de antwoorden.
 //
 //   1. kijk    controleert alles en zegt wat er niet klopt. Er verandert niets.
@@ -49,7 +50,7 @@ const STEMMEN = 'Zelf ontwikkeld lesmateriaal. De gesprekken en de geluiden zijn
 
 const heeftLijst = (map) => { try { return fs.statSync(path.join(map, LIJST)).isFile(); } catch { return false; } };
 // Uitpakken in Windows geeft soms een map in een map met dezelfde naam
-const echteMap = (map) => [map, path.join(map, NAAM)].find(heeftLijst) ?? null;
+const echteMap = (map) => [map, path.join(map, path.basename(map)), path.join(map, NAAM)].find(heeftLijst) ?? null;
 function plekken() {
   const uit = new Set();
   for (const map of gewonePlekken()) {
@@ -226,7 +227,9 @@ function lees(ik, invoer) {
 }
 // Van welke werkbladen zijn er nog geen plaatjes? Dit gebruikt hulp/luisterlessen-lezen.js.
 const voorVoorbeelden = (invoer) => leesLijst(leesMap(invoer)).filter((l) => !l.fout.length && !platenVan(l).length).map((l) => ({ sleutel: sleutelVan(l.id), id: l.id, titel: l.titel, pad: l.vak.worksheetPdf.op, afdruk: l.vak.worksheetPdf.afdruk }));
-const stand = () => ({ plekken: plekken(), advies: advies(), aantal: rij("SELECT COUNT(*) AS n FROM winkel_bronnen WHERE collectie = 'listening'").n, verwacht: Bronnen.COLLECTIES.listening.verwacht });
+// Zijn er meer lesmappen? Dan staat de map met de meeste nieuwe lessen vooraan.
+const aantalNieuw = (map) => { try { return alsJson(fs.readFileSync(path.join(map, LIJST))).lessons.filter((l) => !bron(l?.id)).length; } catch { return 0; } };
+const stand = () => ({ plekken: plekken().map((map) => [map, aantalNieuw(map)]).sort((a, b) => b[1] - a[1]).map(([map]) => map), advies: advies(), aantal: rij("SELECT COUNT(*) AS n FROM winkel_bronnen WHERE collectie = 'listening'").n, verwacht: Bronnen.COLLECTIES.listening.verwacht });
 const zin = (uit) => [uit.nieuw.length && `${tel(uit.nieuw.length, 'luisterles', 'luisterlessen')} erbij als concept`, uit.aangevuld.length && `${tel(uit.aangevuld.length, 'les', 'lessen')} aangevuld`, uit.zelfde.length && `${tel(uit.zelfde.length, 'les was', 'lessen waren')} er al`, uit.conflicten.length && `${tel(uit.conflicten.length, 'les', 'lessen')} met rust gelaten, want de les in de bibliotheek is anders`, uit.fouten.length && `${tel(uit.fouten.length, 'les', 'lessen')} niet ingelezen`].filter(Boolean).join(', ');
 
 module.exports = { NAAM, LIJST, stand, kijk, lees, voorVoorbeelden, zin };
