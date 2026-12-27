@@ -73,7 +73,9 @@
   // ==================== DE GRAMMATICAGENERATOR ====================
 
   pagina('oefenbladen', { titel: 'Grammaticagenerator', recht: RECHT, school: false }, async (ctx) => {
-    const g = await haal('winkel/generator'), u = g.gebruik, k = g.kostentest, cijfer = (naam, waarde, tekst) => maak('div', { class: 'cijfer' }, maak('h3', {}, naam), maak('b', {}, getal(waarde)), maak('p', {}, tekst));
+    const g = await haal('winkel/generator');
+    if (g.ontbreekt) return [kop('Grammaticagenerator'), kaart('De generator staat niet op deze server', [maak('p', {}, 'De map server/winkel/generator ontbreekt. Die map staat met opzet niet op GitHub, omdat de generator een betaald onderdeel is.'), maak('p', {}, 'Heb je de map op je eigen computer? Zet hem op deze plek terug en start de server opnieuw. De rest van de bibliotheek werkt gewoon.')])];
+    const u = g.gebruik, k = g.kostentest, cijfer = (naam, waarde, tekst) => maak('div', { class: 'cijfer' }, maak('h3', {}, naam), maak('b', {}, getal(waarde)), maak('p', {}, tekst));
     const aan = vinkje('aan', 'De generator staat aan', g.aan), maximum = getalveld('maximum', g.maximum ?? '', { min: 1, max: 10000 }), nummer = invoer('nummer', '', { maxlength: 14, placeholder: 'EH-1A2B-3C4D', spellcheck: 'false', required: true }), gevonden = maak('p', { role: 'status' });
     return [
       kop('Grammaticagenerator', { onder: 'Alleen docenten met een abonnement kunnen oefenbladen maken.', acties: web('Bekijk de pagina op de website', '/grammaticagenerator') }),

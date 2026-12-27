@@ -159,6 +159,6 @@ function openLink({ code, onthoud }, koppen, ip) {
     return { uit: { ok: true, naar: link.terug || '/mijn-toegang' }, cookie: maakCookie(geheim, onthoud === true ? LANG / 1000 : null) };
   });
 }
-function ruimOp() { doe('DELETE FROM winkel_apparaten WHERE verloopt < ?', tijd()); require('./generator/bladen').ruimOp(); }
+function ruimOp() { doe('DELETE FROM winkel_apparaten WHERE verloopt < ?', tijd()); require('./generatorkoppeling').ruimOp(); }
 
 module.exports = { PROEF, DAG, GELDT, COOKIE, afdruk, apparaatVan, maakApparaat, koppelBestelling, vergeet, losGeldig, inPakket, abonnementStand, rechtenVan, beoordeel, bestandenVoor, besteVersie, netEmail, telPoging, teVaak, NEUTRAAL, padTerug, heeftBetaald, vraagLink, maakLink, openLink, ruimOp };

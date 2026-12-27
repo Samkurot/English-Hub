@@ -46,6 +46,21 @@ test('A. Een bezoeker ziet de slogan, vindt de les met een gewone zin en downloa
   assert.ok(!inZip(leerling.inhoud).some((n) => /antwoorden|handleiding|dias/.test(n)), 'de leerlingzip bevat geen docentbestand');
 });
 
+// De map met de generator staat niet op GitHub. Deze test klopt met en zonder die map: de website belooft alleen wat er echt is.
+test('De Grammaticagenerator staat er helemaal, of wordt nergens beloofd', async () => {
+  const { aanwezig } = require('../winkel/generatorkoppeling'), b = hub.bezoeker(), paden = ['/', '/prijzen', '/vragen', '/afrekenen?soort=maand', '/gebruiksvoorwaarden', '/verkoopvoorwaarden', '/privacy', '/mijn-toegang'];
+  for (const pad of paden) {
+    const { status, tekst } = await b.pagina(pad), rest = tekst.replace(/<nav id="hoofdmenu"[\s\S]*?<\/nav>/, '');
+    if (!aanwezig) { assert.doesNotMatch(rest, /grammaticagenerator|oefenbladen maken/i, pad); assert.ok(!tekst.includes('href="/grammaticagenerator"'), pad); }
+    assert.ok([200, 404].includes(status), pad);
+  }
+  assert.equal((await b.pagina('/grammaticagenerator')).status, aanwezig ? 200 : 404);
+  assert.equal((await b.pagina('/prijzen')).tekst.includes('Grammaticagenerator'), aanwezig);
+  const kaart = await b.pagina('/sitemap.xml'); assert.equal(kaart.status, 200); assert.equal(kaart.tekst.includes('/grammaticagenerator'), aanwezig);
+  const beheer = await ik.haal('winkel/generator'); assert.equal(beheer.ontbreekt === true, !aanwezig);
+  if (!aanwezig) await assert.rejects(ik.maak('winkel/generator/kostentest', {}), /staat niet op deze server/);
+});
+
 test('B. Een betaald pakket laat echte voorbeelden en twee prijzen zien, maar geeft nergens het bestand', async () => {
   const b = hub.bezoeker(), { tekst } = await b.pagina(`/lesmateriaal/${slug(ids.baan)}`), item = C.opId(ids.baan);
   assert.match(tekst, /Koop dit lespakket voor €\u00a03,95/);

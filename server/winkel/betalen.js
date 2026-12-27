@@ -20,7 +20,7 @@ const Post = require('./post');
 const Mollie = require('./mollie');
 const Proefbank = require('./proefbank');
 const Openbaar = require('./openbaar');
-const Gebruik = require('./generator/gebruik');
+const Generator = require('./generatorkoppeling');
 const { bestandRij } = require('./pakket');
 
 const { tijd, euro } = Instel, { PROEF, DAG } = T;
@@ -63,7 +63,7 @@ function aanbod(soort, item) {
   const w = Instel.winkel(), bedrag = soort === 'los' ? item.prijs : Instel.prijs('maand'), volgende = maandVerder(tijd(), 1);
   const regels = soort === 'los'
     ? [`Je betaalt één keer ${euro(bedrag)}. Er volgt nooit vanzelf een nieuwe betaling.`, ...watKrijgJe(item), 'Je kunt meteen na de betaling downloaden.', 'Je vraagt ons om meteen te leveren. Daarom heb je na het downloaden geen 14 dagen bedenktijd meer.']
-    : [`Je betaalt ${euro(bedrag)} per maand. De eerste maand betaal je nu.`, `Het abonnement wordt elke maand vanzelf verlengd. De volgende betaling is op ${toonDag(dagVan(volgende))}.`, 'Je kunt alle gepubliceerde lessen en lespakketten downloaden, ook nieuwe.', Gebruik.regel(), 'Opzeggen kan elke dag, online, via “Abonnement beheren”. Je houdt toegang tot het einde van de maand die je hebt betaald.', 'Je hebt 14 dagen bedenktijd. Herroepen kan online, via “Koop ongedaan maken”.', 'Bestanden die je hebt gedownload, blijven van jou als het abonnement stopt.'];
+    : [`Je betaalt ${euro(bedrag)} per maand. De eerste maand betaal je nu.`, `Het abonnement wordt elke maand vanzelf verlengd. De volgende betaling is op ${toonDag(dagVan(volgende))}.`, 'Je kunt alle gepubliceerde lessen en lespakketten downloaden, ook nieuwe.', ...Generator.regels(), 'Opzeggen kan elke dag, online, via “Abonnement beheren”. Je houdt toegang tot het einde van de maand die je hebt betaald.', 'Je hebt 14 dagen bedenktijd. Herroepen kan online, via “Koop ongedaan maken”.', 'Bestanden die je hebt gedownload, blijven van jou als het abonnement stopt.'];
   return { soort, bedrag, titel: soort === 'los' ? item.naam : 'Maandabonnement: alle lessen en lespakketten', regels, volgende, btw: w.btw.bevestigd ? w.btw.tekst : '' };
 }
 // De vinkjes op de controlepagina. Ze staan nooit van tevoren aan.
@@ -117,7 +117,7 @@ async function bestel(body, koppen, ip) {
   const b = samen(() => {
     doe('INSERT OR IGNORE INTO winkel_kopers (id, email, gemaakt) VALUES (?, ?, ?)', nieuwId(), email, tijd());
     const koper = rij('SELECT id FROM winkel_kopers WHERE email = ?', email), nummer = volgNummer('EH');
-    const afspraken = { regels: wat.regels, btw: wat.btw, vinkjes: VINKJES[soort], voorwaarden: Instel.winkel().voorwaarden, akkoordOp: tijd(), ...(soort === 'maand' && { generator: Gebruik.afspraak() }) };
+    const afspraken = { regels: wat.regels, btw: wat.btw, vinkjes: VINKJES[soort], voorwaarden: Instel.winkel().voorwaarden, akkoordOp: tijd(), ...(soort === 'maand' && Generator.afspraak()) };
     doe("INSERT INTO winkel_bestellingen (id, nummer, koper_id, soort, les_id, versie_id, titel, bedrag, valuta, afspraken, status, aanbieder, verzoek, proef, terug, gemaakt) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'EUR', ?, 'open', ?, ?, ?, ?, ?)", id, nummer, koper.id, soort, soort === 'los' ? item.id : null, soort === 'los' ? item.versie : null, wat.titel, wat.bedrag, JSON.stringify(afspraken), D.naam, body.verzoek, PROEF, item ? `/lesmateriaal/${item.slug}` : '', tijd());
     if (soort === 'los') doe('INSERT INTO winkel_bestelinhoud (bestelling_id, bestanden) VALUES (?, ?)', id, JSON.stringify(inhoudNu(item)));
     T.koppelBestelling(apparaat, id);

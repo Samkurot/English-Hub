@@ -42,7 +42,7 @@ const Winkel = require('../winkel/beheer');
 const Lespakketten = require('../winkel/materiaal');
 const Collectie = require('../winkel/collectiebeheer');
 const Werkbladen = require('../winkel/werkbladbeheer');
-const Generatorbeheer = require('../winkel/generator/beheer');
+const Generatorbeheer = require('../winkel/generatorkoppeling').beheer();
 
 // Geplande prijzen, contracten en lessen die vandaag ingaan
 function bijwerken() { Verkoop.werkBij(); Bibliotheek.werkBij(); }

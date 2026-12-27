@@ -25,7 +25,7 @@ const Oefening = require('./oefening');
 const Luister = require('./luister');
 const Luisterpagina = require('./luisterpagina');
 const Rechten = require('../admin/rechten');
-const Generator = require('./generator/wegen');
+const Generator = require('./generatorkoppeling');
 
 // Wat iedereen mag ophalen: opmaak, letters en de kleine foto's in de lijst. Nooit een lesbestand.
 const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$|^\/fotos\/klein\/[\w-]+\.webp$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
@@ -37,12 +37,12 @@ const PAGINAS = {
   ...Object.fromEntries(Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern).map((plek) => [plek, [(r, z) => P.lijst(z, r, plek)]])),
   '/grade-studio': [(r, z) => P.gradeStudio(z, r)],
   '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
-  '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-toegang': [(r, z) => P.mijn(z, r), true, true], '/fotos': [(r) => P.fotos(r)], '/grammaticagenerator': [(r, z) => Generator.pagina(r, z), true, true], '/abonnement': [(r) => P.abonnement(r), true, true],
+  '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-toegang': [(r, z) => P.mijn(z, r), true, true], '/fotos': [(r) => P.fotos(r)], ...Generator.paginas(), '/abonnement': [(r) => P.abonnement(r), true, true],
   '/herroepen': [(r) => P.herroepen(r), true, true], '/vragen': [(r) => P.vragen(r), true], '/contact': [(r) => P.contact(r), true], '/gebruiksvoorwaarden': [(r) => P.gebruiksvoorwaarden(r), true], '/verkoopvoorwaarden': [(r) => P.verkoopvoorwaarden(r), true], '/privacy': [(r) => P.privacy(r), true],
 };
 
 function sitemap() {
-  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern && Zoeken.opPlek(plek).length), '/grammaticagenerator', '/grade-studio', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
+  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern && Zoeken.opPlek(plek).length), ...Object.keys(Generator.paginas()), '/grade-studio', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
   const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?${new URLSearchParams([['vaardigheid', v]])}`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
@@ -201,7 +201,7 @@ const WEGEN = [
   ['POST /api/winkel/vergeet', 'open', ({ koppen, zetCookies }) => { zetCookies([T.vergeet(koppen)]); return { ok: true }; }],
   ['POST /api/winkel/opzeggen', 'open', ({ body, koppen }) => Betalen.zegOp(body.id, T.rechtenVan(koppen))],
   ['POST /api/winkel/herroep', 'open', ({ body, koppen, ip }) => Betalen.herroep(body, koppen, ip)],
-  ...Generator.WEGEN,
+  ...Generator.wegen(),
   ...(instellingen.proef ? [['POST /api/winkel/proefbank/:ref', 'open', async ({ deel, body }) => { Proefbank.kies(deel.ref, String(body.keuze)); await Betalen.verwerk(deel.ref, 'proefbank'); return { ok: true }; }]] : []),
 ];
 
