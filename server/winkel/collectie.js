@@ -71,7 +71,7 @@ function oefeningVan(b) {
 // ==================== EEN LES INLEZEN ====================
 
 const bronRij = (sleutel) => rij('SELECT * FROM winkel_bronnen WHERE sleutel = ?', sleutel);
-const CATEGORIE = { grammar: 'Grammar', reading: 'Reading & Citizenship', writing: 'Writing Academy', c1c2: 'Exam preparation', listening: 'Listening' };
+const CATEGORIE = { grammar: 'Grammar', reading: 'Reading & Citizenship', writing: 'Writing Academy', c1c2: 'Exam preparation', listening: 'Listening', speaking: 'Speaking' };
 
 // Zet de bestanden van een bron in de bibliotheek. "had" is wat er de vorige keer is gemaakt: dan wordt iets nieuws een nieuwe versie daarvan.
 function bewaarBestanden(ik, delen, platen, had = {}) {
@@ -81,7 +81,7 @@ function bewaarBestanden(ik, delen, platen, had = {}) {
   return { na, rollen, ids, voorbeelden };
 }
 // Maakt een nieuwe les, of een nieuwe werkversie van een les die er al was. Dit gebruiken ook de lessen uit de startset.
-function zetLes(ik, { sleutel, collectie, afdruk, titel, erk, delen, platen, gegevens, oefening = null, luister = null, herkomst, online = false, notitie = 'Ingelezen uit de bron' }) {
+function zetLes(ik, { sleutel, collectie, afdruk, titel, erk, delen, platen, gegevens, oefening = null, luister = null, spreek = null, herkomst, online = false, notitie = 'Ingelezen uit de bron' }) {
   return samen(() => {
     const er = bronRij(sleutel), oud = er && rij('SELECT * FROM bibliotheek WHERE id = ?', er.les_id), had = er ? JSON.parse(er.bestanden) : {};
     const { na, rollen, ids, voorbeelden } = bewaarBestanden(ik, delen, platen, had);
@@ -90,12 +90,12 @@ function zetLes(ik, { sleutel, collectie, afdruk, titel, erk, delen, platen, geg
       // De teksten die de eigenaar in het beheer heeft veranderd, blijven staan. Alleen de bestanden, de oefening en het puntentotaal komen opnieuw uit de bron.
       const werk = JSON.parse(oud.werk), eigen = werk.bestanden.filter((x) => !Object.values(had).includes(x)), p = werk.pakket;
       werk.bestanden = [...ids, ...eigen];
-      werk.pakket = Pakket.lees({ ...p, rollen: { ...Object.fromEntries(eigen.map((x) => [x, p.rollen[x]])), ...rollen }, voorbeelden: platen.length ? voorbeelden : p.voorbeelden, punten: gegevens.punten, oefening, nagekeken: { op: null, door: '' } }, werk.bestanden);
+      werk.pakket = Pakket.lees({ ...p, rollen: { ...Object.fromEntries(eigen.map((x) => [x, p.rollen[x]])), ...rollen }, voorbeelden: platen.length ? voorbeelden : p.voorbeelden, punten: gegevens.punten, oefening, ...(spreek && { spreek }), nagekeken: { op: null, door: '' } }, werk.bestanden);
       doe('UPDATE bibliotheek SET werk = ?, gewijzigd = ?, revisie = revisie + 1 WHERE id = ?', JSON.stringify(werk), nu(), id);
       gedaan = 'veranderd';
       leg(ik, { handeling: 'nieuwe werkversie uit een veranderde bron', soort: 'les', id, na: { bron: sleutel } });
     } else {
-      const werk = { ...Bibliotheek.LEEG, vorm: 'pakket', bestanden: ids, pakket: Pakket.lees({ ...gegevens, rollen, voorbeelden, oefening, luister }, ids) };
+      const werk = { ...Bibliotheek.LEEG, vorm: 'pakket', bestanden: ids, pakket: Pakket.lees({ ...gegevens, rollen, voorbeelden, oefening, luister, spreek }, ids) };
       ({ id } = Bibliotheek.zetNieuw(ik, { titel, categorie: Bibliotheek.eersteCategorie(CATEGORIE[collectie]), niveau: erk, werk, herkomst }));
       C.aanbodVan(id);
       if (online) Bibliotheek.maakVersie(rij('SELECT * FROM bibliotheek WHERE id = ?', id), ik.id, notitie);

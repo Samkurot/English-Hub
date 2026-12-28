@@ -175,7 +175,7 @@ main .wvaardig a:hover { border-color: var(--blauw); }
 .wmeta { display: flex; flex-wrap: wrap; color: var(--zacht); line-height: 1.4; }
 .wmeta span:not(:last-child)::after { content: "·"; margin-inline: 0.5rem; }
 .wmeta span span::after { content: none !important; }
-.wacties { display: flex; flex-wrap: wrap; justify-content: end; gap: 0.6rem; }
+.wacties { display: flex; flex-wrap: wrap; align-items: center; justify-content: end; gap: 0.6rem; }
 .wacties .knop, .wbestanden .knop { gap: 0.45rem; min-height: 2.75rem; padding: 0 0.95rem; white-space: nowrap; }
 .wacties .i, .wbestanden .knop .i, .wlabel .i { width: 1.1rem; height: 1.1rem; }
 .knop.zacht { border-color: var(--blauw-licht); background: var(--blauw-licht); color: var(--blauw-donker); }
@@ -244,6 +244,21 @@ main .wgekozen a { display: inline-flex; align-items: center; gap: 0.4rem; min-h
 main .wgekozen a.wis { padding-inline: 0.6rem; background: none; text-decoration: underline; text-underline-offset: 0.2em; }
 .wgekozen .i { width: 1.1rem; height: 1.1rem; }
 .wuitslag[aria-busy="true"] .wrijen { opacity: 0.45; }
+
+/* Speaking: het nummer van de opdracht, de keuze tussen gesprek en kort vertellen, en de twee rollen op de lespagina */
+main .wrij a.wnummer { font-size: 1.625rem; font-weight: 700; text-decoration: none; }
+.wvormen { margin-bottom: 0.9rem; }
+.wvormen ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+main .wvormen :is(a, .wuit) { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--rand); border-radius: 99px; color: var(--navy); font-weight: 700; text-decoration: none; }
+main .wvormen a:hover { background: var(--blauw-licht); }
+main .wvormen a[aria-current] { border-color: var(--blauw-donker); background: var(--blauw-licht); color: var(--blauw-donker); }
+main .wvormen .wuit { border-color: var(--lijn); color: var(--zacht); font-weight: 400; }
+.winhoud .wrij h3 { margin: 0; }
+.winhoud section > p + .wrijen { margin-top: 0.8rem; }
+.winhoud #k-zo ~ p + p { margin-top: 0.5rem; }
+.wrollen { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.wrollen .knop { flex-direction: column; gap: 0.1rem; padding-inline: 0.7rem; }
+.wrollen .knop span { font-weight: 400; line-height: 1.3; }
 .wleeg { display: grid; gap: 0.8rem; justify-items: start; max-width: 42rem; padding: 1.5rem 0; }
 .wbladen { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 2rem; }
 .wna { margin-top: 1.5rem; }
@@ -384,8 +399,7 @@ main .wtweeprijs li > a { display: inline-flex; align-items: center; min-height:
   .wfasen li { grid-template-columns: 3.900rem 1fr; }
   .wtabs { width: 100%; }
   .wtabs ul { gap: 0.2rem; }
-  .wtabs ul { flex-wrap: nowrap; }
-  .wtabs li { flex: 1 1 auto; }
+  .wtabs ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.2rem, 1fr)); }
   main .wtabs :is(a, .wuit) { flex-direction: column; justify-content: center; gap: 0; width: 100%; min-height: 3.2rem; padding: 0.2rem 0.4rem; line-height: 1.25; text-align: center; }
   .wkiezers, .openfilters { width: 100%; }
 }

@@ -26,6 +26,7 @@ const Bronnen = require('./bronnen');
 const Collectie = require('./collectie');
 const Startset = require('./startset');
 const Luisterlessen = require('./luisterlessen');
+const Spreeklessen = require('./spreeklessen');
 const Oefening = require('./oefening');
 const Pakket = require('./pakket');
 const Instel = require('./instel');
@@ -50,7 +51,8 @@ let paren = null;
 const doublures = () => (paren ??= Bronnen.doublures()).map((p) => ({ ...p, oordeel: rij('SELECT * FROM winkel_doublures WHERE paar = ?', p.paar) }));
 const vergeet = () => { paren = null; Bronnen.vergeet(); };
 
-const lesRijen = () => new Map(rijen('SELECT s.sleutel, s.collectie, s.afdruk AS merk, s.bestanden AS bron, s.gezien, b.*, v.nummer, a.slug, a.gratis, a.prijs, a.ingetrokken_op FROM winkel_bronnen s JOIN bibliotheek b ON b.id = s.les_id LEFT JOIN bibliotheekversies v ON v.id = b.versie_id LEFT JOIN winkel_aanbod a ON a.les_id = b.id').map((r) => [r.sleutel, r]));
+// Het lespakket met alle spreekopdrachten is geen losse les. Dat telt hier dus niet mee.
+const lesRijen = () => new Map(rijen('SELECT s.sleutel, s.collectie, s.afdruk AS merk, s.bestanden AS bron, s.gezien, b.*, v.nummer, a.slug, a.gratis, a.prijs, a.ingetrokken_op FROM winkel_bronnen s JOIN bibliotheek b ON b.id = s.les_id LEFT JOIN bibliotheekversies v ON v.id = b.versie_id LEFT JOIN winkel_aanbod a ON a.les_id = b.id WHERE s.collectie <> ?', Spreeklessen.BUNDEL).map((r) => [r.sleutel, r]));
 const standVan = (b) => (!b ? 'geen' : b.status === 'gearchiveerd' ? 'archief' : b.ingetrokken_op ? 'ingetrokken' : b.status === 'gepubliceerd' ? (Bibliotheek.isVeranderd(b) ? 'wijziging' : 'online') : b.status === 'ingepland' ? 'ingepland' : 'concept');
 // Staan de bestanden echt op de schijf, en gingen ze open bij de controle?
 function stuk(werk) {
@@ -58,6 +60,7 @@ function stuk(werk) {
   for (const id of [...werk.bestanden, ...p.voorbeelden.map((v) => v.id)]) { const b = Pakket.bestandRij(id); if (!b) uit.push('een bestand is weg'); else if (!Bestanden.staatEr(b.afdruk)) uit.push(`${b.naam} staat niet op de schijf`); else if (!JSON.parse(b.controle).goed) uit.push(`${b.naam} opent niet goed`); }
   for (const merk of Object.values(p.oefening?.data ?? {})) if (!Bestanden.staatEr(merk)) uit.push('de oefening op het scherm is niet compleet');
   if (p.luister && ![p.luister.leerling, p.luister.docent].every(Bestanden.staatEr)) uit.push('de luisterles op het scherm is niet compleet');
+  if (p.spreek && ![p.spreek.a, p.spreek.b, p.spreek.docent].every(Bestanden.staatEr)) uit.push('de rolkaarten op het scherm zijn niet compleet');
   return [...new Set(uit)];
 }
 function alles() {
@@ -69,10 +72,10 @@ function alles() {
     if (b && bron && b.merk !== Collectie.merkVan(bron)) zet('veranderd', 'De bron is anders dan toen deze les werd ingelezen.');
     if (p) {
       for (const s of stuk({ ...werk, pakket: p })) zet('download', `Let op: ${s}.`);
-      if (!p.voorbeelden.length) zet('voorbeeld', 'Er zijn nog geen voorbeeldplaatjes.');
+      if (!p.voorbeelden.length && !p.spreek) zet('voorbeeld', 'Er zijn nog geen voorbeeldplaatjes.');
       if (!p.rechten.akkoord || !p.rechten.maker) zet('rechten', 'Nog niet bevestigd dat je dit mag verspreiden en verkopen.');
       if (!p.nagekeken.op || !p.nagekeken.door) zet('beoordelen', 'Nog niet opgeschreven wie de inhoud heeft nagekeken.');
-      if (p.punten === null) zet('punten', p.puntenOpgegeven ? 'Het puntentotaal in de bron klopt niet met de vragen.' : 'Zonder puntentotaal komt er geen knop “Bereken cijfer”.');
+      if (p.punten === null && !p.spreek) zet('punten', p.puntenOpgegeven ? 'Het puntentotaal in de bron klopt niet met de vragen.' : 'Zonder puntentotaal komt er geen knop “Bereken cijfer”.');
     }
     for (const d of open) if (d.a === sleutel || d.b === sleutel) zet('dubbel', `${d.oordeel ? 'Jij noemde dit dubbel' : 'Lijkt dubbel'}: ${d.a === sleutel ? d.b : d.a} (${d.waarom}).`);
     uit.push({ sleutel, collectie, titel: b?.titel ?? bron?.titel ?? sleutel, niveau: p?.erk[0] ?? bron?.erk ?? '', les: b?.id ?? null, slug: b?.slug ?? null, stand: standVan(b), versie: b?.nummer ?? null, gratis: Boolean(b?.gratis), prijs: b ? (b.gratis ? 0 : b.prijs ?? Instel.standaard(p)) : null, eigenPrijs: b?.prijs ?? null, bestanden: werk?.bestanden.length ?? 0, puntentotaal: p?.punten ?? null, rechten: Boolean(p?.rechten.akkoord), nagekeken: p?.nagekeken ?? null, punten, bron: bron ? Bronnen.paden(bron) : [] });
@@ -103,7 +106,7 @@ function overzicht(ik) {
   return {
     collecties, puntnamen: PUNTEN, standen: STAND, telling: { ...telling, klopt: telling.oud === telling.oudVerwacht && telling.nieuw === telling.nieuwVerwacht, totaal: telling.oud + telling.nieuw },
     doublures: doublures().map((d) => ({ paar: d.paar, waarom: d.waarom, oordeel: d.oordeel?.oordeel ?? null, lessen: [d.a, d.b].map((s) => { const l = lessen.find((x) => x.sleutel === s); return { sleutel: s, titel: l?.titel ?? s, niveau: l?.niveau ?? '', les: l?.les ?? null }; }) })),
-    los: Bronnen.wees(), opdrachten: Oefening.zonderLes(), stand: { ...Collectie.stand, fouten: Collectie.stand.fouten.slice(0, 20) }, startset: proef ? Startset.stand() : null, luisterlessen: proef ? Luisterlessen.stand() : null, proef,
+    los: Bronnen.wees(), opdrachten: Oefening.zonderLes(), stand: { ...Collectie.stand, fouten: Collectie.stand.fouten.slice(0, 20) }, startset: proef ? Startset.stand() : null, luisterlessen: proef ? Luisterlessen.stand() : null, spreeklessen: proef ? Spreeklessen.stand() : null, proef,
     historie: rijen("SELECT w.*, u.name AS wie FROM winkel_wijzigingen w LEFT JOIN user u ON u.id = w.door WHERE w.sleutel LIKE 'collectie:%' ORDER BY w.nr DESC LIMIT 20").map((w) => { const v = JSON.parse(w.voor); return { nr: w.nr, op: w.gemaakt, wie: w.wie, wat: WAT[w.wat] ?? w.wat, collectie: NAMEN[w.sleutel.slice(10)] ?? w.sleutel.slice(10), aantal: v.lessen.length, terug: !v.terug && !JSON.parse(w.na).teruggezet }; }),
     prijs: Instel.prijs('les'),
   };
@@ -181,6 +184,17 @@ async function leesLuister(ik, { map }) {
   if (Luisterlessen.voorVoorbeelden(echt).length) await maakVoorbeelden(echt, 'luisterlessen-lezen.js');
   const uit = Luisterlessen.lees(ik, echt); bewaard = null;
   return { ...uit, tekst: `${Luisterlessen.zin(uit)}.`.replace(/^./, (c) => c.toUpperCase()) };
+}
+
+
+// En voor de spreekopdrachten. Hier horen geen voorbeeldplaatjes bij: op zo'n plaatje zou je de betaalde kaarten kunnen lezen.
+const kijkSpreek = (ik, { map }) => { eis(ik); alleenHier(); return Spreeklessen.kijk(map); };
+function leesSpreek(ik, { map, online }) {
+  eis(ik); alleenHier();
+  const { map: echt, goed } = Spreeklessen.kijk(map);
+  if (!goed) throw mis('Er is geen opdracht die we kunnen inlezen. Kijk bij elke opdracht wat er niet klopt.');
+  const uit = Spreeklessen.lees(ik, echt, { online: online === true }); bewaard = null;
+  return { ...uit, tekst: `${Spreeklessen.zin(uit)}.`.replace(/^./, (c) => c.toUpperCase()) };
 }
 
 
@@ -279,4 +293,4 @@ voegToe({
   }),
 });
 
-module.exports = { overzicht, lijst, csv, oordeel, leesIn, stand, kijkStartset, leesStartset, kijkLuister, leesLuister, vergeet };
+module.exports = { overzicht, lijst, csv, oordeel, leesIn, stand, kijkStartset, leesStartset, kijkLuister, leesLuister, kijkSpreek, leesSpreek, vergeet };

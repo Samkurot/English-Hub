@@ -89,9 +89,24 @@ function open(buffer) {
   }(vast(slot.get('Root')).get('Pages'), {}, 0));
   return { haal, vast, paginas, slot, nummers: [...plek].filter(([, w]) => w).map(([nr]) => nr) };
 }
-// Pakt een stukje uit. We kennen alleen de gewone manier van inpakken; een plaatje pakken we nooit uit.
+// Sommige programma's zetten een ingepakt stukje daarna nog om in gewone letters (ASCII85): vijf letters staan dan voor vier bytes.
+function uitLetters(inhoud) {
+  const uit = []; let vak = [];
+  const klaar = () => { const n = vak.length; while (vak.length < 5) vak.push(84); const x = vak.reduce((a, c) => a * 85 + c, 0); if (n === 1 || x > 0xffffffff) stuk('een stukje is beschadigd'); for (let k = 0; k < n - 1; k++) uit.push(Math.floor(x / 256 ** (3 - k)) % 256); vak = []; };
+  for (const c of inhoud) {
+    if (c === 0x7e) break;   // het einde: ~>
+    if (WIT.has(String.fromCharCode(c))) continue;
+    if (c === 0x7a && !vak.length) { uit.push(0, 0, 0, 0); continue; }   // een z staat voor vier nullen
+    if (c < 0x21 || c > 0x75) stuk('een stukje is beschadigd');
+    vak.push(c - 0x21); if (vak.length === 5) klaar();
+  }
+  if (vak.length) klaar();
+  return Buffer.from(uit);
+}
+// Pakt een stukje uit. We kennen alleen de gewone manieren van inpakken; een plaatje pakken we nooit uit.
 function pakUit(d, inhoud) {
   const f = [d.get('Filter') ?? []].flat();
+  if (f[0] instanceof Naam && f[0].n === 'ASCII85Decode') { inhoud = uitLetters(inhoud); f.shift(); if (d.has('DecodeParms')) stuk('het is op een andere manier ingepakt'); }
   if (!f.length) return inhoud;
   if (f.length > 1 || f[0].n !== 'FlateDecode') stuk('het is op een andere manier ingepakt');
   const uit = zlib.inflateSync(inhoud, { finishFlush: zlib.constants.Z_SYNC_FLUSH }), p = [d.get('DecodeParms')].flat()[0], keuze = p instanceof Map ? getal(p.get('Predictor')) : 1;
@@ -146,15 +161,22 @@ function schrijf(x, nummer) {
   if (Array.isArray(x)) return `[${x.map((y) => schrijf(y, nummer)).join(' ')}]`;
   return `<<${[...x].map(([k, v]) => `/${k} ${schrijf(v, nummer)}`).join('\n')}>>`;
 }
+// Hier komen de stukjes van een nieuwe pdf in. Aan het eind komt de inhoudsopgave erachter.
+function bouwer() {
+  const delen = [], plek = []; let lang = 0; const zet = (b) => { const s = typeof b === 'string' ? Buffer.from(b, 'latin1') : b; delen.push(s); lang += s.length; };
+  zet('%PDF-1.7\n%\xe2\xe3\xcf\xd3\n');
+  return {
+    ding(nr, tekst, stroom) { plek[nr] = lang; zet(`${nr} 0 obj\n${tekst}\n`); if (stroom) { zet('stream\n'); zet(stroom); zet('\nendstream\n'); } zet('endobj\n'); },
+    // "volgend" is het eerste nummer dat niet is gebruikt
+    klaar(volgend, slot) { const start = lang; zet(`xref\n0 ${volgend}\n0000000000 65535 f \n${Array.from({ length: volgend - 1 }, (_, i) => `${String(plek[i + 1]).padStart(10, '0')} 00000 n \n`).join('')}trailer\n<</Size ${volgend}${slot}>>\nstartxref\n${start}\n%%EOF\n`); return Buffer.concat(delen); },
+  };
+}
 // Geef de nummers van de bladzijden (vanaf 0). Verwijzingen naar de bladzijden die wegvallen, gaan niet mee: ook niet onzichtbaar.
 const WEG = new Set(['Parent', 'StructParents', 'StructParent', 'Annots', 'B', 'Tabs']);
 function knip(pdf, welke, titel) {
-  const delen = [], plek = [], nieuw = new Map(), wachtrij = [];
-  let lang = 0; const zet = (b) => { const s = typeof b === 'string' ? Buffer.from(b, 'latin1') : b; delen.push(s); lang += s.length; };
+  const nieuw = new Map(), wachtrij = [], { ding, klaar } = bouwer();
   // 1 = de map met bladzijden, 2 = het begin, 3 = de titel
   let volgend = 4; const nummer = (oud) => { if (!nieuw.has(oud)) { nieuw.set(oud, volgend++); wachtrij.push(oud); } return nieuw.get(oud); };
-  const ding = (nr, tekst, stroom) => { plek[nr] = lang; zet(`${nr} 0 obj\n${tekst}\n`); if (stroom) { zet('stream\n'); zet(stroom); zet('\nendstream\n'); } zet('endobj\n'); };
-  zet('%PDF-1.7\n%\xe2\xe3\xcf\xd3\n');
   const kinderen = welke.map((i) => {
     const p = pdf.paginas[i], d = new Map(Object.entries(p.mee)); for (const [k, v] of p.d) if (!WEG.has(k)) d.set(k, v);
     const nr = volgend++; ding(nr, schrijf(new Map([...d, ['Parent', new Rauw('1 0 R')]]), nummer)); return nr;
@@ -168,9 +190,26 @@ function knip(pdf, welke, titel) {
   ding(1, `<</Type/Pages/Kids[${kinderen.map((n) => `${n} 0 R`).join(' ')}]/Count ${kinderen.length}>>`);
   ding(2, '<</Type/Catalog/Pages 1 0 R/Lang(en)/ViewerPreferences<</DisplayDocTitle true>>>>');
   ding(3, `<</Title ${alsTekst}/Producer(English Hub)>>`);
-  const start = lang; zet(`xref\n0 ${volgend}\n0000000000 65535 f \n${Array.from({ length: volgend - 1 }, (_, i) => `${String(plek[i + 1]).padStart(10, '0')} 00000 n \n`).join('')}trailer\n<</Size ${volgend}/Root 2 0 R/Info 3 0 R>>\nstartxref\n${start}\n%%EOF\n`);
-  return Buffer.concat(delen);
+  return klaar(volgend, '/Root 2 0 R/Info 3 0 R');
+}
+// Verandert de tekenopdrachten van een pdf, en laat al het andere staan: bladzijden, lettertypen, links, titel en inhoudsopgave. "verander" krijgt
+// de opdrachten van een bladzijde als tekst, en geeft de nieuwe terug. Zijn ze nergens anders, dan geeft dit null.
+function vervang(pdf, verander) {
+  const anders = new Map();
+  for (const p of pdf.paginas) {
+    const c = p.d.get('Contents'), lijst = pdf.vast(c);
+    for (const r of Array.isArray(lijst) ? lijst : [c]) { if (!(r instanceof Ref) || anders.has(r.nr)) continue; const o = pdf.haal(r.nr), was = pakUit(o.d, o.inhoud).toString('latin1'), wordt = verander(was); if (wordt !== was) anders.set(r.nr, zlib.deflateSync(Buffer.from(wordt, 'latin1'))); }
+  }
+  if (!anders.size) return null;
+  const nieuw = new Map(), wachtrij = [], nummer = (oud) => { if (!nieuw.has(oud)) { nieuw.set(oud, nieuw.size + 1); wachtrij.push(oud); } return nieuw.get(oud); }, { ding, klaar } = bouwer();
+  const slot = ['Root', 'Info', 'ID'].filter((k) => pdf.slot.has(k)).map((k) => `/${k} ${schrijf(pdf.slot.get(k), nummer)}`).join('');
+  while (wachtrij.length) {
+    const oud = wachtrij.shift(), o = pdf.haal(oud), stroom = anders.get(oud) ?? o.inhoud; let { d } = o;
+    if (stroom) { d = new Map(d); if (anders.has(oud)) { d.delete('DecodeParms'); d.set('Filter', new Naam('FlateDecode')); } d.set('Length', new Rauw(String(stroom.length))); }
+    ding(nieuw.get(oud), schrijf(d, nummer), stroom);
+  }
+  return klaar(nieuw.size + 1, slot);
 }
 
 // pdfkeur.js leest met hetzelfde gereedschap
-module.exports = { open, tekstVan, knip, lezer, pakUit, letters, bytesVan, getal, Naam, Ref, Rauw };
+module.exports = { open, tekstVan, knip, vervang, lezer, pakUit, letters, bytesVan, getal, Naam, Ref, Rauw };

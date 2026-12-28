@@ -66,6 +66,9 @@ function leesZip(b) {
   }
   return delen;
 }
+// Sommige makers zetten een herkomstlabel in hun pdf ("Content Credentials", de open standaard C2PA). Dat is een blokje gegevens over de maker en het
+// programma, geen bestand dat opengaat. Alleen precies zo'n label mag. Elke andere bijlage blijft verboden, en gratis kan zo'n pdf ook niet zijn.
+const zonderHerkomst = (tekst) => tekst.replace(/<<([^<>]{0,300})>>\s*stream\r?\n[\s\S]{4}jumb[\s\S]{4}jumdc2pa/g, (alles, kop) => (kop.includes('/Subtype /application#2Fc2pa') && !kop.includes('/Filter') ? '' : alles));
 const OFFICE = { docx: 'word/document.xml', pptx: 'ppt/presentation.xml' };
 function opent(inhoud, soort) {
   try {
@@ -74,7 +77,7 @@ function opent(inhoud, soort) {
       const plek = Number(staart.match(/startxref\s+(\d+)\s+%%EOF/)?.[1]);
       if (inhoud.toString('latin1', 0, 5) !== '%PDF-') throw new Error('dit is geen pdf');
       if (!plek || plek >= inhoud.length || !/^(xref|\d+\s+\d+\s+obj)/.test(inhoud.toString('latin1', plek, plek + 30).trim())) throw new Error('de pdf is niet compleet');
-      if (/\/(JavaScript|Launch|EmbeddedFile)\b/.test(inhoud.toString('latin1'))) throw new Error('er zit een programma of een ander bestand in de pdf');
+      if (/\/(JavaScript|Launch|EmbeddedFile)\b/.test(zonderHerkomst(inhoud.toString('latin1')))) throw new Error('er zit een programma of een ander bestand in de pdf');
       return { goed: true, uitleg: 'Het begin, het einde en de inhoudsopgave van de pdf kloppen.' };
     }
     if (OFFICE[soort]) {

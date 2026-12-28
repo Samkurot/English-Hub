@@ -133,9 +133,13 @@ const FILTERS = {
   werkblad: { naam: 'Gratis werkblad', keuzes: () => ({ gratis: 'Alleen met een gratis werkblad' }), van: (i) => (i.werkblad ? ['gratis'] : []) },
   toegang: { naam: 'Gratis of betaald', keuzes: () => TOEGANG, van: (i, mag) => [...(i.gratis || i.werkblad ? ['gratis'] : []), ...(i.teKoop ? ['los'] : []), ...(i.gratis ? [] : ['abonnement']), ...(mag(i) ? ['mijn'] : [])] },
 };
-const SORTEER = { beste: 'Beste overeenkomst', nieuw: 'Nieuwste eerst', titel: 'Titel A–Z', kort: 'Kortste les eerst' };
+// Bij Speaking hebben de opdrachten een nummer. Daar is dat de gewone volgorde, en kun je kiezen tussen een gesprek en kort vertellen.
+const inSpeaking = (filters) => filters?.vaardigheid?.length === 1 && filters.vaardigheid[0] === 'Speaking', SPREEKVORM = ['Gesprek', 'Kort vertellen'];
+const gewoon = ({ tekst, filters }) => (tekst ? 'beste' : inSpeaking(filters) ? 'nummer' : 'nieuw');
+const SORTEER = { beste: 'Beste overeenkomst', nummer: 'Nummer van de opdracht', nieuw: 'Nieuwste eerst', titel: 'Titel A–Z', kort: 'Kortste les eerst' };
 const dagNr = (i) => Math.floor(i.sinds / 86400000), opTitel = (a, b) => a.item.titel.localeCompare(b.item.titel) || (a.item.p.erk[0] ?? '').localeCompare(b.item.p.erk[0] ?? '');
-const VOLGORDE = { nieuw: (a, b) => dagNr(b.item) - dagNr(a.item) || opTitel(a, b), titel: opTitel, kort: (a, b) => (a.item.duur ?? 9999) - (b.item.duur ?? 9999) || opTitel(a, b) };
+const nummerVan = (i) => i.p.spreek?.nummer ?? 9999;
+const VOLGORDE = { nummer: (a, b) => nummerVan(a.item) - nummerVan(b.item) || opTitel(a, b), nieuw: (a, b) => dagNr(b.item) - dagNr(a.item) || opTitel(a, b), titel: opTitel, kort: (a, b) => (a.item.duur ?? 9999) - (b.item.duur ?? 9999) || opTitel(a, b) };
 
 // ==================== DE PLEKKEN ====================
 // Lesmateriaal, lespakketten, de gratis selectie en C1 & C2 zijn geen aparte databases. Het zijn manieren om naar dezelfde bibliotheek te kijken.
@@ -152,7 +156,7 @@ const PLEKKEN = {
   '/c1-c2/c1-advanced': { naam: 'C1 Advanced', past: (i) => i.p.erk.includes('C1') },
   '/c1-c2/c2-proficiency': { naam: 'C2 Proficiency', past: (i) => i.p.erk.includes('C2') },
 };
-const TABS = ['Grammar', 'Reading', 'Writing', 'Listening', 'Use of English'];
+const TABS = ['Grammar', 'Reading', 'Writing', 'Listening', 'Speaking', 'Use of English'];
 const opPlek = (plek) => C.online().filter(PLEKKEN[plek]?.past ?? (() => true));
 
 // Leest het adres van de pagina. Wat we niet kennen, slaan we over.
@@ -160,14 +164,17 @@ function leesVraag(zoek, plek = '/lesmateriaal', alle = opPlek(plek)) {
   const filters = {};
   for (const [k, f] of Object.entries(FILTERS)) { const mag = f.keuzes(alle), w = [...new Set(zoek.getAll(k))].filter((x) => Object.hasOwn(mag, x)).slice(0, 12); if (w.length) filters[k] = f.een ? w.slice(0, 1) : w; }
   const tekst = String(zoek.get('zoek') ?? '').replace(/\s+/g, ' ').trim().slice(0, 120);
-  return { plek, tekst, filters, sorteer: Object.hasOwn(SORTEER, zoek.get('sorteer') ?? '') ? zoek.get('sorteer') : tekst ? 'beste' : 'nieuw' };
+  const wil = zoek.get('sorteer') ?? '';
+  return { plek, tekst, filters, sorteer: Object.hasOwn(SORTEER, wil) && (wil !== 'nummer' || inSpeaking(filters)) ? wil : gewoon({ tekst, filters }) };
 }
 // Weer terug naar een adres. Er staat nooit iets in dat over een persoon of een betaling gaat.
 function alsAdres({ plek = '/lesmateriaal', tekst, filters, sorteer }, anders = {}) {
   const q = new URLSearchParams(), f = { ...filters, ...anders.filters }, t = anders.tekst ?? tekst;
   if (t) q.set('zoek', t);
   for (const k of Object.keys(FILTERS)) for (const w of f[k] ?? []) q.append(k, w);
-  const s = anders.sorteer ?? sorteer; if (s && s !== (t ? 'beste' : 'nieuw')) q.set('sorteer', s);
+  // Had je de gewone volgorde? Dan blijft het de gewone volgorde, ook als die op de nieuwe plek anders is.
+  const wordt = gewoon({ tekst: t, filters: f }), s = anders.sorteer ?? (sorteer === gewoon({ tekst, filters }) ? wordt : sorteer);
+  if (s && s !== wordt && (s !== 'nummer' || inSpeaking(f))) q.set('sorteer', s);
   return `${anders.plek ?? plek}${q.size ? `?${q}` : ''}`;
 }
 
@@ -215,15 +222,19 @@ function zoek(vraag, mag = () => false) {
     return { sleutel, naam: f.naam, een: Boolean(f.een), keuzes: sleutel === 'leerjaar' ? keuzes.sort((a, b) => a.w - b.w) : keuzes };
   }).filter((f) => f.keuzes.length || vraag.filters[f.sleutel]);
   // De tabs: hoeveel past er bij je andere keuzes, per vaardigheid? Dit zijn de enige aantallen op de pagina.
-  const zonder = gevonden.filter(({ item }) => past(item, vraag.filters, mag, 'vaardigheid')), telVan = (rij, v) => rij.filter((x) => x.p.vaardigheden.includes(v)).length;
-  const tabs = [{ naam: 'Alles', w: null, aantal: zonder.length }, ...TABS.filter((v) => telVan(alle, v)).map((v) => ({ naam: v, w: v, aantal: telVan(zonder.map((x) => x.item), v) }))];
+  // "Gesprek" en "Kort vertellen" horen bij Speaking. Ga je naar een ander tabblad, dan vervalt die keuze.
+  const vormweg = (v) => (v !== 'Speaking' && vraag.filters.werkvorm?.some((w) => SPREEKVORM.includes(w)) ? { werkvorm: vraag.filters.werkvorm.filter((w) => !SPREEKVORM.includes(w)) } : {}), kaal_ = (f) => Object.fromEntries(Object.entries(f).filter(([, w]) => w.length));
+  const tabItems = (v) => { const f = kaal_({ ...vraag.filters, ...vormweg(v) }); return gevonden.filter(({ item }) => past(item, f, mag, 'vaardigheid')).map((x) => x.item); }, telVan = (rij, v) => rij.filter((x) => x.p.vaardigheden.includes(v)).length;
+  const tabs = [{ naam: 'Alles', w: null, aantal: tabItems(null).length, filters: { vaardigheid: [], ...vormweg(null) } }, ...TABS.filter((v) => telVan(alle, v)).map((v) => ({ naam: v, w: v, aantal: telVan(tabItems(v), v), filters: { vaardigheid: [v], ...vormweg(v) } }))];
+  const vrij = inSpeaking(vraag.filters) && alle.some((i) => i.p.spreek) ? gevonden.filter(({ item }) => past(item, vraag.filters, mag, 'werkvorm')).map((x) => x.item) : null, telVorm = (w) => vrij.filter((i) => i.p.werkvormen.includes(w)).length;
+  const vormen = vrij && [{ naam: 'Alles', w: null, aantal: vrij.length }, ...SPREEKVORM.map((w) => ({ naam: w, w, aantal: telVorm(w) }))];
   // Niets gevonden? Dan zeggen we welk filter je kunt weghalen, en hoeveel dat oplevert.
   const ruimer = goed.length ? [] : [
     ...Object.keys(vraag.filters).map((k) => ({ wat: `${FILTERS[k].naam}: ${vraag.filters[k].map((w) => FILTERS[k].keuzes(alle)[w]).join(', ')}`, aantal: gevonden.filter(({ item }) => past(item, vraag.filters, mag, k)).length, adres: alsAdres(vraag, { filters: { [k]: [] } }) })),
     ...(vraag.tekst && Object.keys(vraag.filters).length ? [{ wat: `Zoekwoorden: ${vraag.tekst}`, aantal: alle.filter((i) => past(i, vraag.filters, mag)).length, adres: alsAdres(vraag, { tekst: '' }) }] : []),
     ...(vraag.plek !== '/lesmateriaal' && !PLEKKEN[vraag.plek].intern && vraag.tekst ? [{ wat: `Alleen in ${PLEKKEN[vraag.plek].naam}`, aantal: zoekIn(opPlek('/lesmateriaal'), vraag.tekst).length, adres: alsAdres({ ...vraag, filters: {} }, { plek: '/lesmateriaal' }) }] : []),
   ].filter((x) => x.aantal).sort((a, b) => b.aantal - a.aantal);
-  return { rijen: goed, totaal: goed.length, precies: goed.filter((x) => !x.anders.length && !x.leeg.length).length, gevonden: gevonden.length, facetten, tabs, ruimer, alles: alle.length };
+  return { rijen: goed, totaal: goed.length, precies: goed.filter((x) => !x.anders.length && !x.leeg.length).length, gevonden: gevonden.length, facetten, tabs, vormen, ruimer, alles: alle.length };
 }
 
 // ---------- Waar zoeken docenten naar, zonder dat wij iets hebben? ----------
@@ -247,4 +258,4 @@ function voorbeelden() {
   return uit;
 }
 
-module.exports = { PLEKKEN, opPlek, FILTERS, SORTEER, TOEGANG, ontleed, leesVraag, alsAdres, zoek, zoekIn, telMisser, missers, voorbeelden, kaal };
+module.exports = { PLEKKEN, opPlek, FILTERS, SORTEER, inSpeaking, gewoon, TOEGANG, ontleed, leesVraag, alsAdres, zoek, zoekIn, telMisser, missers, voorbeelden, kaal };

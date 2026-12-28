@@ -31,6 +31,7 @@ const LIJKT_TOETS = /toets(?!en)|proefwerk|examen|tentamen|vertrouwelijk/i;
 // ==================== WAT KAN ER GRATIS? ====================
 
 const leesWerk = (json) => { const w = JSON.parse(json); return { bestanden: w.bestanden ?? [], rollen: w.pakket?.rollen ?? {}, p: { ...Pakket.LEEG, ...w.pakket } }; };
+const volgtBlad = (les, id) => Boolean(les.p.spreek && ['rol-a', 'rol-b'].includes(les.rollen[id]));
 const zekerVan = (p) => Boolean(p.rechten?.akkoord && p.rechten?.maker);
 
 // Het oordeel over één werkblad. We kijken hier niet opnieuw in de pdf, dat doet "Kijk de werkbladen na".
@@ -52,10 +53,11 @@ function alles() {
     const bladen = new Map(); for (const l of plaatsen) for (const id of l.bestanden) if (l.rollen[id] === 'werkblad-pdf' && !bladen.has(id)) { const b = Pakket.bestandRij(id); if (b && b.doelgroep === 'leerling') bladen.set(id, { b, ...oordeel(b, r, hier.get(id)), was: hier.get(id)?.toegang ?? null }); }
     const lijst = [...bladen.values()], eerste = lijst.find((x) => x.soort !== 'gratis') ?? lijst[0], toon = nuOnline ?? werk;
     // Wat blijft er te koop als het werkblad gratis is?
-    const rest = toon.bestanden.filter((id) => !bladen.has(id) && (hier.get(id)?.toegang ?? 'los') === 'los').map((id) => Pakket.ROLLEN[toon.rollen[id]]?.[0]).filter(Boolean);
+    // De kaarten van een spreekopdracht volgen het printblad. Wat daar altijd te koop blijft, zijn de docentaanwijzingen.
+    const rest = [...toon.bestanden.filter((id) => !bladen.has(id) && !volgtBlad(toon, id) && (hier.get(id)?.toegang ?? 'los') === 'los').map((id) => Pakket.ROLLEN[toon.rollen[id]]?.[0]).filter(Boolean), ...(toon.p.spreek ? ['Docentaanwijzingen op het scherm'] : [])];
     uit.push({
-      les: r.id, titel: r.titel, niveau: werk.p.erk[0] ?? r.niveau ?? '', groep: r.collectie ?? (Pakket.isLespakket(werk.p) ? 'pakket' : 'eigen'), online: Boolean(nuOnline) && !r.ingetrokken_op, slug: r.slug, allesGratis: r.gratis === 1,
-      uitkomst: eerste?.soort ?? 'geen', tekst: eerste?.tekst ?? 'Er is geen pdf met alleen de leerlingpagina’s. Zet er eerst een bij, op het tabblad “Bestanden”.', bladen: lijst, bestand: eerste ? { id: eerste.b.id, naam: eerste.b.naam } : null, zeker: zekerVan(werk.p), rest, over: rest.length > 0 || (werk.p.bevat ?? []).length > 0,
+      les: r.id, titel: r.titel, niveau: werk.p.erk[0] ?? r.niveau ?? '', groep: Object.hasOwn(GROEPEN, r.collectie ?? '') ? r.collectie : Pakket.isLespakket(werk.p) ? 'pakket' : 'eigen', online: Boolean(nuOnline) && !r.ingetrokken_op, slug: r.slug, allesGratis: r.gratis === 1,
+      uitkomst: eerste?.soort ?? 'geen', tekst: eerste?.tekst ?? 'Er is geen pdf met alleen de leerlingpagina’s. Zet er eerst een bij, op het tabblad “Bestanden”.', bladen: lijst, bestand: eerste ? { id: eerste.b.id, naam: eerste.b.naam } : null, zeker: zekerVan(werk.p), spreek: Boolean(toon.p.spreek), rest, over: rest.length > 0 || (werk.p.bevat ?? []).length > 0,
     });
   }
   return uit;
@@ -98,7 +100,7 @@ function vanLes(lesId, werk, p) {
   return (id) => {
     const b = Pakket.bestandRij(id), r = regels.get(id), u = b?.soort === 'pdf' && b.doelgroep === 'leerling' ? Keuring.uitslag(b.afdruk) : null;
     const item = C.alsItem({ les_id: lesId, id: 'werk', nummer: 0, gegevens: JSON.stringify({ titel: '', bestanden: werk.bestanden, pakket: p }), gemaakt: 0 }, C.aanbodVan(lesId)).bestanden.find((x) => x.id === id);
-    return { toegang: item?.toegang ?? 'los', gekozen: r?.toegang ?? null, dichtDoor: r?.toegang === 'gratis' && item?.toegang !== 'gratis', plaat: r?.voorbeeld ?? null, plaatNu: item?.voorbeeld ? plaatNaam(item.voorbeeld) : '', keuring: u ? { goed: u.goed, redenen: Keuring.redenen(u) } : null };
+    return { toegang: item?.toegang ?? 'los', gekozen: r?.toegang ?? null, dichtDoor: r?.toegang === 'gratis' && item?.toegang !== 'gratis', volgt: volgtBlad({ p, rollen: p.rollen }, id), plaat: r?.voorbeeld ?? null, plaatNu: item?.voorbeeld ? plaatNaam(item.voorbeeld) : '', keuring: u ? { goed: u.goed, redenen: Keuring.redenen(u) } : null };
   };
 }
 // Welk openbaar plaatje hoort bij dit bestand? null = de website zoekt het zelf, '' = geen plaatje
@@ -152,7 +154,7 @@ voegToe({
     const { groep, klaar, wachtRechten, niet, open, keuze, al } = voorGratis(g), onzeker = klaar.filter((l) => !l.zeker), leeg = klaar.filter((l) => !l.over && !l.allesGratis), nogDicht = klaar.filter((l) => !l.online);
     const waarom = open.length ? 'Laat de computer eerst de werkbladen nakijken. Daarna zie je hier welke gratis kunnen.' : wachtRechten.length ? 'Bevestig eerst dat je dit materiaal mag verspreiden. Dat doe je bij “Collectie controleren”.' : 'Er is hier geen werkblad dat nog gratis kan worden.';
     return { titel: 'Werkbladen gratis maken', knop: `Maak ${tel(klaar.length, 'werkblad', 'werkbladen')} gratis`, object: object(groep),
-      gevolgen: [...(klaar.length ? [`Dit gaat open: ${enkele(klaar)}.`, TOEGANG_UITLEG.gratis.replace('deze pdf', 'deze pdf’s'), 'Alleen het werkblad voor leerlingen gaat open. De antwoorden, de PowerPoint, het Word-bestand en de rest blijven betaald.'] : []),
+      gevolgen: [...(klaar.length ? [`Dit gaat open: ${enkele(klaar)}.`, TOEGANG_UITLEG.gratis.replace('deze pdf', 'deze pdf’s'), 'Alleen het werkblad voor leerlingen gaat open. De antwoorden, de PowerPoint, het Word-bestand en de rest blijven betaald.', ...(klaar.some((l) => l.spreek) ? ['Bij een spreekopdracht gaan ook de kaarten voor rol A en rol B open. De docentaanwijzingen blijven betaald.'] : [])] : []),
         ...(leeg.length ? [`Bij ${tel(leeg.length, 'les', 'lessen')} zit verder niets. Daar valt dan niets meer te kopen: ${enkele(leeg, 3)}.`] : []), ...(nogDicht.length ? [`${tel(nogDicht.length, 'les staat', 'lessen staan')} nog niet online. Daar geldt het zodra je ze publiceert.`] : []),
         ...(onzeker.length ? [`Bij ${tel(onzeker.length, 'les', 'lessen')} is nog niet bevestigd dat je het materiaal mag verspreiden. Hier in de testomgeving kan het toch. Op een echte website blijven ze dicht tot je dat bevestigt.`] : []), ...(wachtRechten.length ? [`${tel(wachtRechten.length, 'werkblad blijft', 'werkbladen blijven')} dicht, want je hebt nog niet bevestigd dat je het mag verspreiden.`] : []),
         ...(niet.length ? [`${tel(niet.length, 'les blijft', 'lessen blijven')} dicht. Bijvoorbeeld “${niet[0].titel}”: ${niet[0].tekst}`] : []), ...(keuze.length ? [`${tel(keuze.length, 'les slaan', 'lessen slaan')} we over, want daar koos je zelf iets anders.`] : [])],
@@ -174,9 +176,9 @@ voegToe({
   }),
   // Eén bestand. Zonder "bestand" gaat het om het werkblad van de les.
   'bestand-toegang': actie((g) => {
-    const x = voorBestand(g), { b, r, plek, live, toegang, oud, waarom } = x, naam = Pakket.ROLLEN[plek.rollen[b.id]]?.[0] ?? b.naam, item = C.opId(r.id), aanbod = C.aanbodVan(r.id), over = plek.bestanden.filter((id) => id !== b.id && (Keuring.regelsVan(r.id).get(id)?.toegang ?? 'los') === 'los').length + (toegang === 'los' ? 1 : 0) > 0 || plek.p.bevat.length > 0;
+    const x = voorBestand(g), { b, r, plek, live, toegang, oud, waarom } = x, naam = Pakket.ROLLEN[plek.rollen[b.id]]?.[0] ?? b.naam, item = C.opId(r.id), aanbod = C.aanbodVan(r.id), over = plek.bestanden.filter((id) => id !== b.id && (Keuring.regelsVan(r.id).get(id)?.toegang ?? 'los') === 'los').length + (toegang === 'los' ? 1 : 0) > 0 || plek.p.bevat.length > 0 || Boolean(plek.p.spreek && toegang === 'gratis');
     return { titel: `${naam}: ${naamVan(toegang, b).toLowerCase()}`, knop: 'Sla op', object: { soort: 'les', id: r.id, naam: r.titel },
-      gevolgen: [TOEGANG_UITLEG[toegang === 'gratis' && b.soort === 'mp3' ? 'opname' : toegang], ...(toegang === 'gratis' && LIJKT_TOETS.test(`${r.titel} ${b.naam}`) ? ['Let op: dit lijkt een toets. Ook leerlingen kunnen hem dan vooraf vinden.'] : []), ...(toegang === 'gratis' && !zekerVan(x.werk.p) ? ['Je hebt nog niet bevestigd dat je dit materiaal mag verspreiden. Dat doe je op het tabblad “Over de les”.'] : []),
+      gevolgen: [TOEGANG_UITLEG[toegang === 'gratis' && b.soort === 'mp3' ? 'opname' : toegang], ...(plek.p.spreek && plek.rollen[b.id] === 'werkblad-pdf' ? ['Dit geldt ook voor de kaarten van rol A en rol B, op papier en op het scherm.', ...(toegang === 'gratis' && aanbod.gratis !== 1 ? ['De docentaanwijzingen blijven betaald.'] : [])] : []), ...(toegang === 'gratis' && LIJKT_TOETS.test(`${r.titel} ${b.naam}`) ? ['Let op: dit lijkt een toets. Ook leerlingen kunnen hem dan vooraf vinden.'] : []), ...(toegang === 'gratis' && !zekerVan(x.werk.p) ? ['Je hebt nog niet bevestigd dat je dit materiaal mag verspreiden. Dat doe je op het tabblad “Over de les”.'] : []),
         ...(aanbod.gratis === 1 && toegang === 'los' ? ['Deze hele les is gratis. Daarom kan toch iedereen dit bestand openen.'] : []), ...(!over && aanbod.gratis !== 1 ? ['Er is dan niets meer te koop bij deze les. De koopknop verdwijnt.'] : []),
         ...(toegang !== 'gratis' ? ['Wie dit bestand al kocht, houdt het.'] : []), live && item ? 'Dit geldt meteen op de website.' : 'Dit geldt zodra je de les publiceert.'],
       aantallen: [['Nu', naamVan(oud, b)], ['Straks', naamVan(toegang, b)]], herstel: HERSTEL.replace('op deze pagina', 'bij “Gratis werkbladen”'), kan: !waarom, waarom };
@@ -203,6 +205,7 @@ const naamVan = (toegang, b) => (toegang === 'gratis' && b.soort === 'mp3' ? 'Gr
 function voorBestand(g) {
   const toegang = kies(g.toegang, Object.keys(Keuring.TOEGANG), 'wie het bestand mag openen'), lesId = String(g.les ?? ''), bestandId = g.bestand ?? alles().find((l) => l.les === lesId)?.bestand?.id, x = haalBestand(lesId, bestandId), oud = Keuring.regelsVan(lesId).get(x.b.id)?.toegang ?? null;
   let waarom = '';
+  if (volgtBlad(x.plek, x.b.id)) return { ...x, toegang, oud: oud ?? 'los', was: oud, waarom: Keuring.VOLGT };
   if ((oud ?? Keuring.standaard({ soort: x.b.soort, rol: x.plek.rollen[x.b.id] }, x.plek.p)) === toegang) waarom = `Dit staat al op “${naamVan(toegang, x.b)}”.`;
   else if (toegang === 'gratis') waarom = Keuring.waaromNiet(x.b, x.plek) || (!proef && !zekerVan(x.werk.p) ? 'Bevestig eerst dat je dit materiaal mag verspreiden. Dat doe je op het tabblad “Over de les”.' : '');
   return { ...x, toegang, oud: oud ?? Keuring.standaard({ soort: x.b.soort, rol: x.plek.rollen[x.b.id] }, x.plek.p), was: oud, waarom };

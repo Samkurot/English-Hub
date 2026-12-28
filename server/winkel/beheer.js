@@ -168,7 +168,7 @@ function overzicht(ik) {
   const online = C.online(), [concept] = [rij(`SELECT COUNT(*) AS n FROM bibliotheek b WHERE ${Bibliotheek.IS_PAKKET} AND b.status IN ('concept', 'controle', 'ingepland')`).n], van = plusDagen(vandaag(), -29);
   return {
     weergave: Instel.weergave(), verkoop: Betalen.verkoop(), nogDoen: Betalen.nogDoen(), dienst: Betalen.dienst().naam, pauze: Instel.winkel().verkoopPauze, signalen: signalen(), startcollectie: Materiaal.startcollectie().filter((p) => !p.les),
-    concepten: Materiaal.concepten(ik, 6).map((x) => ({ id: x.id, titel: x.titel, taal: x.taal, luister: Boolean(x.p.luister) })),
+    concepten: Materiaal.concepten(ik, 6).map((x) => ({ id: x.id, titel: x.titel, taal: x.taal, luister: Boolean(x.p.luister), spreek: Boolean(x.p.spreek) })),
     aantallen: { online: online.length, gratis: online.filter((x) => x.gratis).length, betaald: online.filter((x) => !x.gratis).length, werkbladen: online.filter((x) => x.werkblad).length, concept, abonnees: Materiaal.lopend().length }, maand: cijfers(ik, { van, tot: vandaag() }).totaal, prijzen: { les: Instel.prijs('les'), los: Instel.prijs('los'), maand: Instel.prijs('maand') }, gratisAantal: Instel.winkel().gratisAantal,
   };
 }

@@ -18,15 +18,16 @@ const Toegang = require('./toegang');
 // ==================== EEN ZIP MAKEN ====================
 
 // Onze bestanden zijn zelf al ingepakt. We zetten ze daarom gewoon achter elkaar, met een inhoudsopgave aan het eind.
-function maakZip(delen, moment) {
+// Met "kleiner" wordt elk stuk wel ingepakt. Dat is voor een Word-bestand: dat is van binnen ook een zip, met gewone tekst.
+function maakZip(delen, moment, kleiner = false) {
   const d = Temporal.Instant.fromEpochMilliseconds(moment).toZonedDateTimeISO('Europe/Amsterdam');
   const uur = (d.hour << 11) | (d.minute << 5) | (d.second >> 1), dag = ((d.year - 1980) << 9) | (d.month << 5) | d.day, stukken = [], lijst = [];
   let plek = 0;
-  for (const { naam, inhoud } of delen) {
-    const n = Buffer.from(naam, 'utf8'), crc = zlib.crc32(inhoud), kop = Buffer.alloc(30);
-    kop.writeUInt32LE(0x04034b50, 0); kop.writeUInt16LE(20, 4); kop.writeUInt16LE(0x0800, 6); kop.writeUInt16LE(0, 8); kop.writeUInt16LE(uur, 10); kop.writeUInt16LE(dag, 12); kop.writeUInt32LE(crc, 14); kop.writeUInt32LE(inhoud.length, 18); kop.writeUInt32LE(inhoud.length, 22); kop.writeUInt16LE(n.length, 26);
+  for (const { naam, inhoud: heel } of delen) {
+    const n = Buffer.from(naam, 'utf8'), crc = zlib.crc32(heel), kop = Buffer.alloc(30), inhoud = kleiner ? zlib.deflateRawSync(heel) : heel, wijze = kleiner ? 8 : 0;
+    kop.writeUInt32LE(0x04034b50, 0); kop.writeUInt16LE(20, 4); kop.writeUInt16LE(0x0800, 6); kop.writeUInt16LE(wijze, 8); kop.writeUInt16LE(uur, 10); kop.writeUInt16LE(dag, 12); kop.writeUInt32LE(crc, 14); kop.writeUInt32LE(inhoud.length, 18); kop.writeUInt32LE(heel.length, 22); kop.writeUInt16LE(n.length, 26);
     const regel = Buffer.alloc(46);
-    regel.writeUInt32LE(0x02014b50, 0); regel.writeUInt16LE(20, 4); regel.writeUInt16LE(20, 6); regel.writeUInt16LE(0x0800, 8); regel.writeUInt16LE(uur, 12); regel.writeUInt16LE(dag, 14); regel.writeUInt32LE(crc, 16); regel.writeUInt32LE(inhoud.length, 20); regel.writeUInt32LE(inhoud.length, 24); regel.writeUInt16LE(n.length, 28); regel.writeUInt32LE(plek, 42);
+    regel.writeUInt32LE(0x02014b50, 0); regel.writeUInt16LE(20, 4); regel.writeUInt16LE(20, 6); regel.writeUInt16LE(0x0800, 8); regel.writeUInt16LE(wijze, 10); regel.writeUInt16LE(uur, 12); regel.writeUInt16LE(dag, 14); regel.writeUInt32LE(crc, 16); regel.writeUInt32LE(inhoud.length, 20); regel.writeUInt32LE(heel.length, 24); regel.writeUInt16LE(n.length, 28); regel.writeUInt32LE(plek, 42);
     stukken.push(kop, n, inhoud); lijst.push(regel, n); plek += 30 + n.length + inhoud.length;
   }
   const opgave = Buffer.concat(lijst), eind = Buffer.alloc(22);
@@ -39,7 +40,7 @@ const heeftRol = (item, rol) => item.bestanden.some((b) => b.rol === rol);
 const leesMij = (item, alleenLeerling, alleenDocent = false) => Buffer.from([
   item.naam, 'English Hub. Plan less. Teach more.', '',
   [C.voorWie(item.p) && `Voor: ${C.voorWie(item.p)}.`, `Niveau: ${C.niveauVan(item.p)}.`, `Tijd: ${C.hoeLang(item.p) || 'zelf te kiezen'}.`].filter(Boolean).join(' '), `Versie ${item.nummer} van ${toonDag(Temporal.Instant.fromEpochMilliseconds(item.gewijzigd).toZonedDateTimeISO('Europe/Amsterdam').toPlainDate().toString())}.`, '',
-  ...(alleenLeerling ? ['Deze map bevat alleen materiaal voor leerlingen. Er zitten geen antwoorden of notities voor de docent bij.'] : alleenDocent ? ['Deze map is alleen voor de docent. De bestanden voor leerlingen zitten er niet bij.'] : ['Voor leerlingen: deze bestanden kun je printen of delen met je klas.', ...(heeftRol(item, 'handleiding') ? ['Voor de docent: hierin staan de handleiding, de antwoorden en de PowerPoint met notities.', 'Begin met de docentenhandleiding. Daarin staat de les stap voor stap.'] : ['Voor de docent: hierin staan de antwoorden en het andere materiaal voor jezelf.']), ...(C.bevat(item).length ? ['Losse lessen: deze lessen horen bij het pakket. Elke les heeft een eigen map.'] : [])]), '',
+  ...(item.p.spreek ? ['Print het printblad één keer per tweetal, enkelzijdig. Knip op de stippellijn. De kaarten voor rol A en rol B zitten er ook los bij.', 'De docentaanwijzingen staan niet in deze map. Je leest ze op de website, bij deze opdracht, onder “Voor de docent”.'] : alleenLeerling ? ['Deze map bevat alleen materiaal voor leerlingen. Er zitten geen antwoorden of notities voor de docent bij.'] : alleenDocent ? ['Deze map is alleen voor de docent. De bestanden voor leerlingen zitten er niet bij.'] : ['Voor leerlingen: deze bestanden kun je printen of delen met je klas.', ...(heeftRol(item, 'handleiding') && !heeftRol(item, 'dias') && !heeftRol(item, 'antwoorden') ? ['Voor de docent: hierin staat de docentenhandleiding. Begin daarmee.'] : heeftRol(item, 'handleiding') ? ['Voor de docent: hierin staan de handleiding, de antwoorden en de PowerPoint met notities.', 'Begin met de docentenhandleiding. Daarin staat de les stap voor stap.'] : ['Voor de docent: hierin staan de antwoorden en het andere materiaal voor jezelf.']), ...(C.bevat(item).length ? ['Losse lessen: deze lessen horen bij het pakket. Elke les heeft een eigen map.'] : [])]), '',
   'Je mag dit materiaal aanpassen en gebruiken in je eigen lessen. Zet het niet openbaar op internet.', `Gemaakt door: ${item.p.rechten.maker}.`, ...(item.p.rechten.bron ? [`Bronnen: ${item.p.rechten.bron}`] : []), '',
 ].join('\r\n'), 'utf8');
 

@@ -24,6 +24,8 @@ const Zoeken = require('./zoeken');
 const Oefening = require('./oefening');
 const Luister = require('./luister');
 const Luisterpagina = require('./luisterpagina');
+const Spreek = require('./spreek');
+const Spreekpagina = require('./spreekpagina');
 const Rechten = require('../admin/rechten');
 const Generator = require('./generatorkoppeling');
 
@@ -46,7 +48,7 @@ function sitemap() {
   const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?${new URLSearchParams([['vaardigheid', v]])}`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
-const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nDisallow: /oefening/\nDisallow: /luisterles/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
+const robots = () => (instellingen.proef ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nDisallow: /api/\nDisallow: /download/\nDisallow: /oefening/\nDisallow: /luisterles/\nDisallow: /spreekles/\nSitemap: ${instellingen.adres}/sitemap.xml\n`);
 
 // Namen die zijn veranderd. Een oude link of een favoriet blijft werken, met dezelfde filters.
 const VERHUISD = { '/losse-lessen': '/lesmateriaal', '/mijn-aankopen': '/mijn-toegang' };
@@ -88,6 +90,9 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
   if (pad.length > 1 && pad.endsWith('/') && Object.hasOwn(PAGINAS, pad.slice(0, -1))) return ga(pad.slice(0, -1) + url.search);
   const rechten = () => T.rechtenVan(vraag.headers);
 
+  // Een pdf die in de browser opent, en die alleen deze bezoeker mag zien
+  const stuurPdf = ({ naam, soort, inhoud }) => stuur(200, soort, inhoud, { 'Cache-Control': 'private, no-store', 'X-Robots-Tag': 'noindex', 'Content-Disposition': `inline; filename="${naam.replace(/[^\w. -]/g, '_')}"; filename*=UTF-8''${encodeURIComponent(naam)}` });
+
   // Wie aan de lessen werkt, mag ook zien wat nog niet online staat. Dezelfde controle als in het beheer: ingelogd en met de code uit de app.
   const redacteur = async () => { const { ik } = await wieIsDit(); try { Rechten.eisBeheer(ik); Rechten.eisEen(ik, ['redactie', 'publicatie']); return ik; } catch { return null; } };
   if (pad.startsWith('/voorvertoning/')) {
@@ -107,6 +112,11 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
         if (wat === 'grade-studio') return toon(() => P.gradeStudio(new URLSearchParams(), r, item));
         const geluid = wat === 'luisterles/opname.mp3' ? Luister.geluid(item) : null;
         if (geluid) return Luister.stuurGeluid(vraag, antwoord, geluid, VEILIG);
+      }
+      if (item.p.spreek && wat.startsWith('spreekles/')) {
+        const deel = Spreek.deelVan(wat.slice(10)), waar = Spreekpagina.vanConcept(item), b = deel?.pdf && Spreek.bestandVan(item, deel.wat);
+        if (b) return stuurPdf({ naam: b.naam, soort: b.soort_, inhoud: b.inhoud() });
+        if (deel && !deel.pdf) return toon(() => Spreekpagina.toon(item, deel.wat, Spreek.ALLES, r, waar));
       }
     } catch (fout) { if (fout.status !== 404) throw fout; }
     return html(404, P.nietGevonden(r), true);
@@ -157,6 +167,16 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
     const item = deel && C.opSlug(naam), ander = deel && !item && C.nieuwAdres(naam);
     if (ander) return ga(`/luisterles/${ander}${wat ? `/${wat}` : ''}`, 301);
     return item?.p.luister && nieuw ? ga(`/lesmateriaal/${item.slug}#docentpakket`) : html(404, P.nietGevonden(r), true);
+  }
+  // Een spreekopdracht: de kaart van rol A, de kaart van rol B, de docentaanwijzingen en de pdf's hebben elk een eigen controle (spreek.js).
+  if (pad.startsWith('/spreekles/')) {
+    const [, , naam, ...rest] = pad.split('/'), staart = rest.join('/'), deel = Spreek.deelVan(staart), r = rechten(), gevonden = deel && Spreek.vind(r, naam, deel.wat);
+    if (gevonden && deel.pdf) { const b = Spreek.bestandVan(gevonden.item, deel.wat); if (b) return stuurPdf(D.haal(r, gevonden.item.versie, b.id, !kop)); }
+    if (gevonden && !deel.pdf) return html(200, Spreekpagina.toon(gevonden.item, deel.wat, gevonden.mag, r, Spreekpagina.vanBuiten(gevonden.item)), true);
+    const item = C.opSlug(naam), ander = !item && C.nieuwAdres(naam);
+    if (ander) return ga(`/spreekles/${ander}${staart ? `/${staart}` : ''}`, 301);
+    if (!item?.p.spreek || !nieuw || (staart && !deel)) return html(404, P.nietGevonden(r), true);
+    return ga(`/lesmateriaal/${item.slug}${deel ? '#docentpakket' : ''}`);
   }
   if (pad.startsWith('/bestelling/')) { const id = pad.slice(12), r = rechten(); return html(200, P.bestelling(id, r.bestellingen.find((b) => b.id === id), r), true); }
   if (instellingen.proef && pad === '/proefpost') return html(200, P.proefpost(Post.testbus()), true);

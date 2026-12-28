@@ -67,6 +67,7 @@ function zet(lesId, bestandId, { toegang, voorbeeld }, door) {
   doe('INSERT INTO winkel_bestandstoegang (les_id, bestand_id, toegang, voorbeeld, gewijzigd, door) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT (les_id, bestand_id) DO UPDATE SET toegang = excluded.toegang, voorbeeld = excluded.voorbeeld, gewijzigd = excluded.gewijzigd, door = excluded.door', lesId, bestandId, nieuw.toegang, nieuw.voorbeeld, nu(), door);
 }
 // Kan dit bestand gratis? Geeft een lege tekst als het kan, en anders de reden.
+const VOLGT = 'De kaarten voor rol A en rol B horen bij het printblad. Kies bij het printblad wie het mag openen. De twee kaarten doen dan vanzelf mee.';
 function waaromNiet(b, les) {
   if (isOpname({ soort: b.soort, voor: b.doelgroep, rol: les.rollen[b.id] })) return les.p?.luister ? '' : 'Alleen de opname van een luisterles kan gratis.';
   if (b.soort !== 'pdf') return 'Alleen een pdf kan gratis. Een Word- of PowerPoint-bestand hoort bij het docentpakket.';
@@ -75,4 +76,4 @@ function waaromNiet(b, les) {
   return u.goed ? '' : redenen(u).join(' ') || 'De controle van deze pdf is niet goed.';
 }
 
-module.exports = { TOEGANG, isOpname, standaard, uitslag, goede, isGoed, kijk, redenen, stand, start, teDoen, regelsVan, alleRegels, zet, waaromNiet };
+module.exports = { TOEGANG, isOpname, standaard, uitslag, goede, isGoed, kijk, redenen, stand, start, teDoen, regelsVan, alleRegels, zet, waaromNiet, VOLGT };

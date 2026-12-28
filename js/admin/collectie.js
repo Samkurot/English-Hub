@@ -3,12 +3,12 @@
 // Beheer van de docentenbibliotheek: Collectie controleren.
 // Hier zie je of alle lessen van de website in de bibliotheek staan, en wat er per les nog aandacht vraagt.
 // Je kunt een hele collectie in één keer online zetten, offline halen, bevestigen of een andere prijs geven.
-// Ook lees je hier de lesmappen in: de luisterlessen, en de C1- en C2-lessen.
+// Ook lees je hier de lesmappen in: de luisterlessen, de spreekopdrachten, en de C1- en C2-lessen.
 
 (() => {
-  const { maak, icoon, knop, haal, stuur, pagina, adres, link, kop, kaart, stand, leeg, uitleg, letOp, opsomming, tabel, veld, invoer, datumveld, kies, formVenster, doe, meld, lijst, geld, moment, tel, getal } = Beheer;
+  const { maak, icoon, knop, haal, stuur, pagina, adres, link, kop, kaart, stand, leeg, uitleg, letOp, opsomming, tabel, veld, invoer, datumveld, kies, formVenster, doe, meld, lijst, geld, moment, tel, getal, vinkje } = Beheer;
   const KLEUR = { online: 'goed', wijziging: 'let', concept: 'rustig', ingepland: 'bezig', ingetrokken: 'fout', archief: 'rustig', geen: 'let' }, INFO = ['punten'];
-  const en = (titel, taal) => maak('span', { lang: taal }, titel), lesLink = (l, tekst = l.titel) => { const t = en(tekst, l.collectie === 'Listening' ? 'nl' : 'en'); return l.les ? link(t, 'lespakket', l.les) : t; };
+  const en = (titel, taal) => maak('span', { lang: taal }, titel), lesLink = (l, tekst = l.titel) => { const t = en(tekst, ['Listening', 'Speaking'].includes(l.collectie) ? 'nl' : 'en'); return l.les ? link(t, 'lespakket', l.les) : t; };
   const alleen = (filter) => adres('collectie', null, filter);
 
   // ---------- Klopt het aantal? ----------
@@ -98,6 +98,29 @@
       maak('div', { class: 'formulier' }, veld('Waar staat de lesmap?', pad, 'De map met het bestand manifest.json. De map mag niet in de map van de website staan.')), maak('div', { class: 'knoppen' }, knop('Controleer deze map', 'knop lijn', kijk), st.aantal > 0 && link('Naar de luisterlessen', 'collectie', null, { collectie: 'listening' }, { class: 'knop lijn' })), uitslag]);
   }
 
+  // ---------- De lesmap met de spreekopdrachten ----------
+
+  function spreekmap(o, ctx) {
+    if (!o.spreeklessen) return null;
+    const st = o.spreeklessen, pad = invoer('spreekmap', st.plekken[0] ?? '', { maxlength: 400, spellcheck: 'false', placeholder: st.advies }), uitslag = maak('div', { class: 'delenkaart', 'aria-live': 'polite' }), online = vinkje('online', 'Zet de nieuwe opdrachten meteen online in deze testomgeving');
+    const NAAM = { nieuw: ['Nieuw', 'bezig'], veranderd: ['Bron is veranderd', 'let'], zelfde: ['Staat er al', 'goed'], dubbel: ['Lijkt op een andere les', 'let'], fout: ['Klopt niet', 'fout'] };
+    const kijk = async () => {
+      uitslag.replaceChildren(maak('p', {}, 'Even kijken…'));
+      let k; try { k = await stuur('POST', 'winkel/spreeklessen/kijk', { map: pad.value }); } catch (fout) { uitslag.replaceChildren(letOp(fout.nl ?? 'Dit is niet gelukt. Probeer het nog een keer.')); return; }
+      const tel_ = (s) => k.rijen.filter((r) => r.stand === s).length, nieuw = tel_('nieuw'), anders = tel_('veranderd'), pakket = k.bundel, doen = nieuw || anders || ['nieuw', 'veranderd'].includes(pakket.stand) || k.goed;
+      const lees = knop(nieuw ? `Lees ${tel(nieuw, 'opdracht', 'opdrachten')} in` : anders ? 'Zet de wijzigingen klaar' : 'Lees de map opnieuw in', 'knop', async () => { lees.textContent = 'Bezig met inlezen…'; const uit = await stuur('POST', 'winkel/spreeklessen', { map: k.map, online: online.querySelector('input').checked }); meld(uit.tekst); await ctx.ververs(); });
+      uitslag.replaceChildren(...[tabel('Spreekopdrachten in deze map', ['Opdracht', 'Voor wie', 'Werkvorm', 'Bij de eerste keer', 'Uitslag'], k.rijen.map((r) => [r.les ? link(`${r.nummer} ${r.titel}`, 'lespakket', r.les) : `${r.nummer} ${r.titel}`, r.voor, r.vorm, r.start === 'gratis' ? 'Gratis' : 'Betaald', maak('div', {}, stand(...NAAM[r.stand]), [...r.fout, ...r.let_op].map((t) => maak('p', {}, t)))])),
+        maak('p', {}, maak('b', {}, 'Lespakket: '), pakket.les ? link(pakket.titel, 'lespakket', pakket.les) : pakket.titel, ' ', stand(...NAAM[pakket.stand]), pakket.fout.map((t) => maak('span', {}, ` ${t}`))),
+        k.logos > 0 && maak('p', {}, `Op ${tel(k.logos, 'bestand', 'bestanden')} zetten we bij het inlezen het logo van de website. De teksten blijven hetzelfde, en de lesmap verandert niet.`),
+        k.wees.length > 0 && letOp(`Deze staan wel in de map, maar niet in de lijst: ${k.wees.join(', ')}.`),
+        nieuw > 0 && online, doen ? maak('div', { class: 'knoppen' }, lees) : maak('p', {}, 'Er is geen opdracht die we kunnen inlezen.')].filter(Boolean));
+    };
+    return kaart('Spreekopdrachten inlezen', [
+      maak('p', {}, st.aantal ? `Er ${st.aantal === 1 ? 'is' : 'zijn'} ${st.aantal} van de ${st.verwacht} spreekopdrachten ingelezen.` : 'Er zijn nog geen spreekopdrachten ingelezen.', st.plekken.length ? ' We hebben een lesmap gevonden op deze computer.' : ' We hebben geen lesmap gevonden op deze computer.', st.aantal > 0 && ' De opdrachten werken ook zonder lesmap.'),
+      uitleg('Zonder vinkje komen de opdrachten binnen als concept. Lees je de map nog een keer in? Dan komt er niets dubbel in, en blijven je teksten, prijzen en keuzes staan.'),
+      maak('div', { class: 'formulier' }, veld('Waar staat de lesmap?', pad, 'De map met het bestand catalogus.json en de map “prive”. De map mag niet in de map van de website staan.')), maak('div', { class: 'knoppen' }, knop('Controleer deze map', 'knop lijn', kijk), st.aantal > 0 && link('Naar de spreekopdrachten', 'collectie', null, { collectie: 'speaking' }, { class: 'knop lijn' }), st.pakket && link('Naar het lespakket', 'lespakket', st.pakket, {}, { class: 'knop lijn' })), uitslag]);
+  }
+
   // ---------- Lijken er lessen op elkaar? ----------
 
   function dubbel(o, ctx) {
@@ -112,7 +135,7 @@
     const o = await haal('winkel/collectie');
     return [
       kop('Collectie controleren', { onder: 'Staan alle losse lessen in de bibliotheek, en klopt alles?', acties: link('Naar alle lessen', 'lespakketten', null, { soort: 'les' }, { class: 'knop lijn' }) }),
-      telkaart(o), aandacht(o), bulk(o), luistermap(o, ctx), lesmap(o, ctx), dubbel(o, ctx),
+      telkaart(o), aandacht(o), bulk(o), luistermap(o, ctx), spreekmap(o, ctx), lesmap(o, ctx), dubbel(o, ctx),
       kaart('Alle losse lessen', maak('div', { class: 'knoppen' }, knop([icoon('download'), 'Download deze lijst (csv voor Excel)'], 'knop lijn', alsCsv))),
       lijst(ctx, { pad: 'winkel/collectie/lijst', titel: 'Losse lessen', school: false, zoek: 'Zoek op titel',
         filters: [

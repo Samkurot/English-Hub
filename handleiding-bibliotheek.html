@@ -69,7 +69,7 @@
       </div>
 
       <div class="deel lezenvak handleiding">
-        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#starten">De website starten</a></li><li><a href="#beheer">Het beheer openen</a></li><li><a href="#les">Een nieuwe les toevoegen</a></li><li><a href="#bestand">Een bestand vervangen</a></li><li><a href="#werkbladen">Het werkblad gratis, de rest betaald</a></li><li><a href="#gratis">Lessen die helemaal gratis zijn</a></li><li><a href="#prijs">De prijzen veranderen</a></li><li><a href="#generator">De Grammaticagenerator beheren</a></li><li><a href="#collectie">De losse lessen controleren</a></li><li><a href="#c1c2">De C1- en C2-lessen inlezen</a></li><li><a href="#luister">De luisterlessen inlezen en beluisteren</a></li><li><a href="#cijfer">Grade Studio gebruiken</a></li><li><a href="#service">Een klant helpen</a></li><li><a href="#testen">Testen zonder geld</a></li><li><a href="#terug">De vorige weergave terugzetten</a></li><li><a href="#aanbod">Welke lessen zijn er?</a></li><li><a href="#live">Voordat je echt gaat verkopen</a></li><li><a href="#techniek">Hoe zit het in elkaar?</a></li></ol></nav>
+        <nav class="kaart" aria-label="Inhoud"><h2>Inhoud</h2><ol class="handinhoud"><li><a href="#starten">De website starten</a></li><li><a href="#beheer">Het beheer openen</a></li><li><a href="#les">Een nieuwe les toevoegen</a></li><li><a href="#bestand">Een bestand vervangen</a></li><li><a href="#werkbladen">Het werkblad gratis, de rest betaald</a></li><li><a href="#gratis">Lessen die helemaal gratis zijn</a></li><li><a href="#prijs">De prijzen veranderen</a></li><li><a href="#generator">De Grammaticagenerator beheren</a></li><li><a href="#collectie">De losse lessen controleren</a></li><li><a href="#c1c2">De C1- en C2-lessen inlezen</a></li><li><a href="#luister">De luisterlessen inlezen en beluisteren</a></li><li><a href="#spreek">De spreekopdrachten inlezen en gebruiken</a></li><li><a href="#cijfer">Grade Studio gebruiken</a></li><li><a href="#service">Een klant helpen</a></li><li><a href="#testen">Testen zonder geld</a></li><li><a href="#terug">De vorige weergave terugzetten</a></li><li><a href="#aanbod">Welke lessen zijn er?</a></li><li><a href="#live">Voordat je echt gaat verkopen</a></li><li><a href="#techniek">Hoe zit het in elkaar?</a></li></ol></nav>
 
         <section class="kaart" id="starten">
           <h2>De website starten</h2>
@@ -81,6 +81,16 @@
           </ol>
           <p>Staat English Hub al aan? Dan opent hetzelfde bestand alleen je browser. Het tweede venster sluit vanzelf.</p>
           <p>De eerste keer leest de computer alle 354 losse lessen in. Dat duurt een paar minuten. Je kunt intussen gewoon rondkijken.</p>
+          <h3>Op je telefoon bekijken</h3>
+          <p>Dit is de docentenbibliotheek van je eigen computer. De openbare website open je op je telefoon gewoon met het adres op internet.</p>
+          <ol class="handstappen">
+          <li>Dubbelklik in de map English Hub op <b>telefoon-starten.cmd</b>. Laat het zwarte venster open. Er opent een pagina met een QR-code.</li>
+          <li>Zet je telefoon op hetzelfde wifi als de computer.</li>
+          <li>Scan de code met de camera van je telefoon en tik op de link. Of typ het adres dat erbij staat.</li>
+          <li>Klaar? Sluit het zwarte venster. Dan kan je telefoon er niet meer bij.</li>
+          </ol>
+          <p>Je telefoon ziet alleen wat een bezoeker ziet. Inloggen, kopen en het beheer staan uit. Er gaat niets naar internet. Gebruik dit alleen op je eigen wifi thuis: anderen op hetzelfde wifi kunnen ook meekijken.</p>
+          <p>Je hoeft klas-starten niet eerst te openen. Staat English Hub al aan, dan gebruikt telefoon-starten dat.</p>
           <h3>Liever via VS Code?</h3>
           <p>Open de map English Hub in VS Code. Kies <b><span lang="en">Terminal</span></b> en <b><span lang="en">New Terminal</span></b>. Typ dan de regel hieronder. Stoppen doe je met Ctrl + C.</p>
           <pre><code>node server/start.js</code></pre><p>Let op: met <b>test-starten.cmd</b> en op de openbare website zie je nog de vorige English Hub. De docentenbibliotheek heeft de server nodig, omdat die de betaalde bestanden afschermt.</p>
@@ -285,6 +295,47 @@
           <pre><code>node hulp/luisterlessen-openbaar.js "C:\pad\naar\de\lesmap"</code></pre>
         </section>
 
+        <section class="kaart" id="spreek">
+          <h2>De spreekopdrachten inlezen en gebruiken</h2>
+          <p>Er zijn 15 spreekopdrachten voor vmbo basis en kader, klas 3, niveau A2. Acht zijn een gesprek. Bij zeven opdrachten vertelt elke leerling kort iets. Leerlingen werken in tweetallen: ieder heeft een eigen kaart.</p>
+          <h3>Een opdracht gebruiken in de les</h3>
+          <ol class="handstappen">
+          <li>Klik in de bibliotheek links op <b>Spreken</b>. Kies <b>Gesprek</b> of <b>Kort vertellen</b>, of zoek op een onderwerp.</li>
+          <li>Klik op <b>Bekijk opdracht</b>. Je ziet het leerdoel, wat je nodig hebt en hoe lang het duurt.</li>
+          <li>Klik op <b>Print voor twee</b>. Print één blad per tweetal, enkelzijdig. Knip op de stippellijn.</li>
+          <li>Liever op een telefoon of tablet? <b>Rol A</b> en <b>Rol B</b> hebben elk een eigen pagina.</li>
+          <li>Bij <b>Voor de docent</b> staan de lesaanpak, hulp en extra uitdaging. De controlepunten en de tweede ronde staan dichtgeklapt. Laat die pagina niet op het bord zien.</li>
+          </ol>
+          <h3>Inlezen</h3>
+          <ol class="handstappen">
+          <li>Pak de zip English-Hub-Speaking-A2 uit. Laat de map staan in Downloads of zet hem in Documenten. Zet hem nooit in de map English Hub: daar staan de betaalde kaarten en de oplossingen in.</li>
+          <li>Ga in het beheer naar <b>Collectie controleren</b>. Bij <b>Spreekopdrachten inlezen</b> zie je de map staan.</li>
+          <li>Klik op <b>Controleer deze map</b>. Je ziet per opdracht of alles klopt. Er verandert nog niets.</li>
+          <li>Klik op de knop om ze in te lezen. Zonder het vinkje komen ze binnen als concept. Alleen jij ziet ze dan.</li>
+          </ol>
+          <p>Lees je dezelfde map nog een keer in? Dan komt er niets dubbel. Jouw teksten, prijzen en keuzes blijven staan. De bestanden worden gekopieerd. Je mag de map daarna verplaatsen.</p>
+          <p>Op de kopieën komt vanzelf het logo van de website. Dat gebeurt op alle kaarten, in de docentenhandleiding en in het Word-bestand. De teksten en de lesmap veranderen niet.</p>
+          <h3>Gratis of betaald</h3>
+          <p>Bij het inlezen zijn drie opdrachten gratis: Het verkeerde shirt, Lunch bij de foodtruck en Kraak de spelcode. De andere twaalf zijn betaald.</p>
+          <ol class="handstappen">
+          <li>Open de opdracht bij <b>Lessen en pakketten</b> en ga naar het tabblad <b>Bestanden</b>.</li>
+          <li>Kies bij het printblad de <b>Toegang</b>. De kaarten voor rol A en rol B gaan vanzelf mee, op papier en op het scherm.</li>
+          <li>Lees wat er verandert en bevestig het.</li>
+          </ol>
+          <div class="tabelvak"><table>
+          <thead><tr><th scope="col">Wat?</th><th scope="col">Wie kan het openen?</th></tr></thead>
+          <tbody>
+          <tr><td data-kop="Wat?">Printblad, rol A en rol B van een gratis opdracht</td><td data-kop="Wie kan het openen?">Iedereen, zonder account</td></tr>
+          <tr><td data-kop="Wat?">Printblad, rol A en rol B van een betaalde opdracht</td><td data-kop="Wie kan het openen?">Wie deze opdracht of het pakket kocht, of een abonnement heeft</td></tr>
+          <tr><td data-kop="Wat?">Voor de docent</td><td data-kop="Wie kan het openen?">Altijd betaald, ook bij een gratis opdracht. Behalve als je de hele les gratis maakt</td></tr>
+          <tr><td data-kop="Wat?">Alle kaarten in één pdf, het Word-bestand en de docentenhandleiding</td><td data-kop="Wie kan het openen?">Wie het lespakket kocht of een abonnement heeft</td></tr>
+          </tbody>
+          </table></div>
+          <p>Een prijs voor één opdracht verander je bij die opdracht, op het tabblad “Gratis of betaald”. Offline halen doe je bij <b>Controleren en publiceren</b>.</p>
+          <p>Liever met een regel in de terminal van VS Code? De eerste regel controleert alleen. De tweede regel leest de opdrachten in als concept.</p>
+          <pre><code>node hulp/spreeklessen-lezen.js --alleen-kijken</code></pre><pre><code>node hulp/spreeklessen-lezen.js</code></pre>
+        </section>
+
         <section class="kaart" id="cijfer">
           <h2>Grade Studio gebruiken</h2>
           <ol class="handstappen">
@@ -361,7 +412,7 @@
 
         <section class="kaart" id="aanbod">
           <h2>Welke lessen zijn er?</h2>
-          <p>Dit is het aanbod van 26 december 2026. De actuele lijst staat altijd in het beheer bij “Lessen en pakketten”.</p>
+          <p>Dit is het aanbod van 28 december 2026. De actuele lijst staat altijd in het beheer bij “Lessen en pakketten”.</p>
           <h3>De losse lessen</h3>
           <div class="tabelvak"><table>
           <thead><tr><th scope="col">Collectie</th><th scope="col">Hoeveel?</th><th scope="col">Wat zit erin?</th><th scope="col">Niveaus</th></tr></thead>
@@ -369,13 +420,14 @@
           <tr><td data-kop="Collectie">Grammar</td><td data-kop="Hoeveel?">301</td><td data-kop="Wat zit erin?">Werkbladen, antwoorden en een PowerPoint, plus een oefening op het scherm</td><td data-kop="Niveaus">A1, A2, B1 en B2</td></tr>
           <tr><td data-kop="Collectie">Reading</td><td data-kop="Hoeveel?">40</td><td data-kop="Wat zit erin?">Een blad met teksten, een blad met vragen en een antwoordblad, plus een oefening op het scherm</td><td data-kop="Niveaus">A1, A2, B1 en B2</td></tr>
           <tr><td data-kop="Collectie">Writing</td><td data-kop="Hoeveel?">13</td><td data-kop="Wat zit erin?">Een handout, antwoorden en een PowerPoint, plus een oefening en schrijfopdrachten</td><td data-kop="Niveaus">A1, A2, B1 en B2</td></tr>
-          <tr><td data-kop="Collectie">Listening</td><td data-kop="Hoeveel?">6, waarvan 3 nog als concept</td><td data-kop="Wat zit erin?">Een opname, een oefening in twee rondes, een werkblad en een apart docentdeel</td><td data-kop="Niveaus">A2</td></tr>
+          <tr><td data-kop="Collectie">Listening</td><td data-kop="Hoeveel?">6</td><td data-kop="Wat zit erin?">Een opname, een oefening in twee rondes, een werkblad en een apart docentdeel</td><td data-kop="Niveaus">A2</td></tr>
+          <tr><td data-kop="Collectie">Speaking</td><td data-kop="Hoeveel?">15</td><td data-kop="Wat zit erin?">Een printblad voor twee, twee rolkaarten op het scherm en als pdf, en een apart docentdeel</td><td data-kop="Niveaus">A2</td></tr>
           <tr><td data-kop="Collectie">C1 & C2</td><td data-kop="Hoeveel?">Nog 0</td><td data-kop="Wat zit erin?">De zes lessen komen erbij als je de map hebt ingelezen</td><td data-kop="Niveaus">C1 en C2</td></tr>
           </tbody>
           </table></div>
           <p>Grammar, Reading en Writing stonden al op de website. De originelen staan daar nog. De bibliotheek gebruikt een eigen kopie. Bij Grammar is geen puntentotaal bekend. Daarom staat daar geen knop “Bereken cijfer”.</p>
           <p>Er zijn ook 21 schrijfopdrachten die bij geen enkele les horen, zoals examenopdrachten. Die staan alleen op de vorige website. Je vindt de lijst bij “Collectie controleren”.</p>
-          <h3>De vijf lespakketten</h3>
+          <h3>De zes lespakketten</h3>
           <div class="tabelvak"><table>
           <thead><tr><th scope="col">Les</th><th scope="col">Voor wie?</th><th scope="col">Wat?</th><th scope="col">Toegang</th></tr></thead>
           <tbody>
@@ -384,6 +436,7 @@
           <tr><td data-kop="Les"><span lang="en">Come to Our School Fair!</span></td><td data-kop="Voor wie?">ISK en vmbo, klas 1 en 2, A1 tot A2, 30 minuten</td><td data-kop="Wat?">Schrijven: een uitnodiging. 9 bestanden</td><td data-kop="Toegang">Gratis</td></tr>
           <tr><td data-kop="Les"><span lang="en">My First Job Interview</span></td><td data-kop="Voor wie?">vmbo-bb en vmbo-kb, klas 3 en 4, A2 tot B1, 2 lessen van 45 minuten</td><td data-kop="Wat?">Spreken en schrijven: solliciteren. 10 bestanden</td><td data-kop="Toegang">Betaald</td></tr>
           <tr><td data-kop="Les"><span lang="en">The Wrong Order</span></td><td data-kop="Voor wie?">vmbo-gl/tl en havo, klas 3 en 4, B1, 50 minuten</td><td data-kop="Wat?">Schrijven: een formele klachtmail. 9 bestanden</td><td data-kop="Toegang">Betaald</td></tr>
+          <tr><td data-kop="Les">Speaking A2, klas 3 vmbo</td><td data-kop="Voor wie?">vmbo basis en kader, klas 3, A2, ongeveer 12 minuten per opdracht</td><td data-kop="Wat?">Alle 15 spreekopdrachten, alle kaarten in één pdf en in Word, en de docentenhandleiding</td><td data-kop="Toegang">Betaald</td></tr>
           </tbody>
           </table></div>
           <p>Er staat nu “Voorlopige controle” bij deze lessen. Kijk ze zelf na en zet daarna je eigen naam erbij. Op een echte server komen ze eerst als concept binnen.</p>
@@ -416,12 +469,15 @@
           <thead><tr><th scope="col">Deel</th><th scope="col">Waar?</th><th scope="col">Wat doet het?</th></tr></thead>
           <tbody>
           <tr><td data-kop="Deel">De pagina’s voor bezoekers</td><td data-kop="Waar?"><code>server/winkel/paginas.js</code></td><td data-kop="Wat doet het?">De server maakt elke pagina. Daardoor staan gratis, betaald en prijs overal gelijk.</td></tr>
+          <tr><td data-kop="Deel">Bekijken op je telefoon</td><td data-kop="Waar?"><code>telefoon-starten.cmd</code> en <code>server/telefoon.js</code></td><td data-kop="Wat doet het?">Geeft alleen bezoekerspagina’s door aan je telefoon. De rest blijft dicht.</td></tr>
           <tr><td data-kop="Deel">De toegang</td><td data-kop="Waar?"><code>server/winkel/toegang.js</code></td><td data-kop="Wat doet het?">Beslist bij elke download opnieuw of het mag.</td></tr>
           <tr><td data-kop="Deel">Het nakijken van de pdf’s</td><td data-kop="Waar?"><code>server/winkel/pdfkeur.js</code> en <code>keuring.js</code></td><td data-kop="Wat doet het?">Zoeken naar antwoorden en verborgen tekst, voordat een werkblad gratis mag.</td></tr>
           <tr><td data-kop="Deel">De Grammaticagenerator</td><td data-kop="Waar?"><code>server/winkel/generator</code></td><td data-kop="Wat doet het?">Kiest de zinnen en maakt de pdf en het Word-bestand. Deze map staat alleen op je eigen computer, niet op GitHub. Bewaar er dus zelf een kopie van.</td></tr>
           <tr><td data-kop="Deel">Bestellen en betalen</td><td data-kop="Waar?"><code>server/winkel/betalen.js</code></td><td data-kop="Wat doet het?">Vraagt zelf bij de betaaldienst na of er echt is betaald. Pas dan gaat de les open.</td></tr>
           <tr><td data-kop="Deel">De losse lessen</td><td data-kop="Waar?"><code>server/winkel/bronnen.js</code> en <code>collectie.js</code></td><td data-kop="Wat doet het?">Vinden de lessen van de website en zetten er een kopie van in de bibliotheek.</td></tr>
           <tr><td data-kop="Deel">De C1- en C2-map</td><td data-kop="Waar?"><code>server/winkel/startset.js</code></td><td data-kop="Wat doet het?">Controleert de map en leest hem in.</td></tr>
+          <tr><td data-kop="Deel">De spreekopdrachten</td><td data-kop="Waar?"><code>server/winkel/spreeklessen.js</code>, <code>spreek.js</code> en <code>spreekpagina.js</code></td><td data-kop="Wat doet het?">Lezen de map in, beslissen per kaart wie hem mag openen en maken de pagina’s.</td></tr>
+          <tr><td data-kop="Deel">Het logo op de kaarten</td><td data-kop="Waar?"><code>server/winkel/logo.js</code> en <code>logo.png</code></td><td data-kop="Wat doet het?">Zetten bij het inlezen het logo van de website op elke pdf en in het Word-bestand.</td></tr>
           <tr><td data-kop="Deel">De luisterlessen inlezen</td><td data-kop="Waar?"><code>server/winkel/luisterlessen.js</code> en <code>mp3.js</code></td><td data-kop="Wat doet het?">Controleren de map en de opname, en zetten de lessen als concept klaar.</td></tr>
           <tr><td data-kop="Deel">De gratis luisterlessen</td><td data-kop="Waar?"><code>luisteren.html</code>, <code>luisterles.html</code>, <code>js/luisteren.js</code> en de map <code>luisteren/</code></td><td data-kop="Wat doet het?">Staan op de openbare website en werken zonder server. Er staan geen antwoorden in.</td></tr>
           <tr><td data-kop="Deel">De luisterles op het scherm</td><td data-kop="Waar?"><code>server/winkel/luisterpagina.js</code>, <code>luister.js</code> en <code>js/luisterles.js</code></td><td data-kop="Wat doet het?">De server beslist wie de les en de opname krijgt. Het laatste bestand bedient de speler.</td></tr>

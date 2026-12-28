@@ -89,8 +89,8 @@
       if (focus) document.getElementById(focus)?.focus({ preventScroll: true });
     } catch { if (beurt === laatste) location.assign(adres); } finally { clearTimeout(traag); }
   }
-  // Het adres bij wat er nu is ingevuld. De gewone volgorde laten we weg: met een zoekwoord is dat "beste", zonder zoekwoord "nieuw".
-  const alsAdres = () => { const q = new URLSearchParams(); for (const [k, w] of new FormData(formulier)) if (String(w).trim()) q.append(k, String(w).trim()); const tekst = q.get('zoek') ?? '', gewoon = tekst ? 'beste' : 'nieuw'; if (q.get('sorteer') === gewoon || (tekst !== vorigeTekst && (!tekst || !vorigeTekst))) q.delete('sorteer'); return `${new URL(formulier.action).pathname}${q.size ? `?${q}` : ''}`; };
+  // Het adres bij wat er nu is ingevuld. De gewone volgorde laten we weg: met een zoekwoord is dat "beste", zonder zoekwoord "nieuw", en bij Speaking het nummer.
+  const alsAdres = () => { const q = new URLSearchParams(); for (const [k, w] of new FormData(formulier)) if (String(w).trim()) q.append(k, String(w).trim()); const tekst = q.get('zoek') ?? '', vak = q.getAll('vaardigheid'), gewoon = tekst ? 'beste' : vak.length === 1 && vak[0] === 'Speaking' ? 'nummer' : 'nieuw'; if (q.get('sorteer') === gewoon || (tekst !== vorigeTekst && (!tekst || !vorigeTekst))) q.delete('sorteer'); return `${new URL(formulier.action).pathname}${q.size ? `?${q}` : ''}`; };
   function klaarzetten() {
     pasOp(); bewaarknoppen(document); onthoudPlek();
     for (const x of $$('#filters input')) x.addEventListener('change', () => ververs(alsAdres(), { focus: x.id }));

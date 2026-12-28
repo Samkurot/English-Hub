@@ -100,7 +100,7 @@ function bewaar(ik, id, body) {
   const oud = haal(ik, id), p = body.pakket ?? {}, erk = Pakket.ERK.find((n) => (Array.isArray(p.erk) ? p.erk : []).includes(n));
   const b = rij('SELECT categorie_id, volgorde, niveau FROM bibliotheek WHERE id = ?', oud.id);
   // De les op het scherm komt uit de bron. Die kan niemand vanuit de browser veranderen, dus we houden wat er al stond.
-  p.oefening = pakketVan(oud.werk).oefening; p.luister = pakketVan(oud.werk).luister;
+  p.oefening = pakketVan(oud.werk).oefening; p.luister = pakketVan(oud.werk).luister; p.spreek = pakketVan(oud.werk).spreek;
   return Bibliotheek.bewaar(ik, id, { revisie: body.revisie, titel: body.titel, categorie: b.categorie_id, volgorde: b.volgorde, niveau: erk ?? b.niveau, toegewezen: body.toegewezen, werk: { vorm: 'pakket', bestanden: body.bestanden, pakket: p } });
 }
 function kopieer(ik, id) {

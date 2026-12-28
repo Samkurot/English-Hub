@@ -53,7 +53,7 @@ const soortNaam = (b) => `${b.wat || b.naam} (${C.NAAM[b.soort] ?? b.soort})`;
 function watKrijgJe(item) {
   const vrij = item.bestanden.filter((b) => b.toegang === 'gratis'), abo = item.bestanden.filter((b) => b.toegang === 'abonnement'), n = C.bevat(item).length;
   return [
-    `Je krijgt van versie ${item.nummer}: ${C.lijstje([...item.extra.map(soortNaam), ...(item.p.oefening ? ['de oefening op het scherm'] : []), ...(n ? [`${tel(n, 'losse les', 'losse lessen')} met de bestanden die daarbij horen`] : [])])}. Die versie kun je opnieuw downloaden.`,
+    `Je krijgt van versie ${item.nummer}: ${C.lijstje([...item.extra.map(soortNaam), ...(item.p.oefening ? ['de oefening op het scherm'] : []), ...(item.p.spreek ? ['de docentaanwijzingen op het scherm'] : []), ...(n ? [`${tel(n, 'losse les', 'losse lessen')} met de bestanden die daarbij horen`] : [])])}. Die versie kun je opnieuw downloaden.`,
     ...(vrij.length ? [`${C.lijstje(vrij.map(soortNaam))} ${vrij.length === 1 ? 'is' : 'zijn'} al gratis. Daar betaal je dus niet voor.`] : []), ...(abo.length ? [`Niet in deze aankoop, wel in het abonnement: ${C.lijstje(abo.map(soortNaam))}.`] : []),
   ];
 }

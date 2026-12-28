@@ -283,6 +283,8 @@ const BEHEER = [
   ['POST winkel/startset', ({ ik, body }) => Collectie.leesStartset(ik, body)],
   ['POST winkel/luisterlessen/kijk', ({ ik, body }) => Collectie.kijkLuister(ik, body)],
   ['POST winkel/luisterlessen', ({ ik, body }) => Collectie.leesLuister(ik, body)],
+  ['POST winkel/spreeklessen/kijk', ({ ik, body }) => Collectie.kijkSpreek(ik, body)],
+  ['POST winkel/spreeklessen', ({ ik, body }) => Collectie.leesSpreek(ik, body)],
   ...(instellingen.proef ? [
     ['GET winkel/test', ({ ik }) => Winkel.testomgeving(ik)],
     ['POST winkel/test/klok', ({ ik, body }) => Winkel.testKlok(ik, body)],

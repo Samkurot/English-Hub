@@ -18,12 +18,13 @@ const SCHOOLSOORTEN = { 'vmbo-bb': 'vmbo-bb (basis)', 'vmbo-kb': 'vmbo-kb (kader
 const KORT = { 'vmbo-bb': 'vmbo-bb', 'vmbo-kb': 'vmbo-kb', 'vmbo-gt': 'vmbo-gl/tl', havo: 'havo', vwo: 'vwo', isk: 'ISK' };
 const ERK = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const THEMAS = { burgerschap: 'Burgerschap', brits: 'Britse cultuur', amerikaans: 'Amerikaanse cultuur', feestdagen: 'Feestdagen', actualiteit: 'Actualiteit', school: 'School en vrije tijd', werk: 'Werk en beroep' };
-const WERKVORMEN = ['Zelfstandig', 'Tweetallen', 'Groepjes', 'Klassikaal', 'Rollenspel', 'Spel'];
+const WERKVORMEN = ['Zelfstandig', 'Tweetallen', 'Groepjes', 'Klassikaal', 'Rollenspel', 'Spel', 'Gesprek', 'Kort vertellen'];
 // Welke bestanden horen erbij? Bij een compleet pakket zijn de eerste vijf verplicht.
 const ROLLEN = {
   'werkblad-pdf': ['Werkblad om te printen', 'leerling', 'pdf'], 'werkblad-docx': ['Werkblad om aan te passen', 'leerling', 'docx'], dias: ['PowerPoint met notities', 'docent', 'pptx'],
   handleiding: ['Docentenhandleiding', 'docent', null], 'handleiding-docx': ['Docentenhandleiding om aan te passen', 'docent', 'docx'], antwoorden: ['Antwoordmodel', 'docent', null], tekst: ['Alleen de teksten', 'leerling', 'pdf'], opdrachten: ['Alleen de opdrachten', 'leerling', 'pdf'], 'antwoorden-docx': ['Antwoordmodel om aan te passen', 'docent', 'docx'],
   'dias-leerling': ['PowerPoint voor leerlingen', 'leerling', 'pptx'], steun: ['Versie met extra steun', 'leerling', null], uitdaging: ['Extra uitdaging', 'leerling', null], kaarten: ['Kaartjes', 'leerling', null], audio: ['Audio', 'leerling', 'mp3'], transcriptie: ['Uitgeschreven tekst van de audio', 'docent', null],
+  'rol-a': ['Kaart voor rol A', 'leerling', 'pdf'], 'rol-b': ['Kaart voor rol B', 'leerling', 'pdf'],   // van een spreekopdracht: elke leerling krijgt één kaart
   'extra-leerling': ['Extra voor leerlingen', 'leerling', null], 'extra-docent': ['Extra voor de docent', 'docent', null],
 };
 // Alleen voor leerlingen? Dan moeten het bestand én de rol dat allebei zeggen. Een verkeerd ingedeeld antwoordmodel valt zo altijd af.
@@ -36,8 +37,9 @@ const LEEG = { soort: 'pakket', samenvatting: '', doelen: [], schoolsoorten: [],
   //   punten     het gecontroleerde totaal, voor de knop "Bereken cijfer"
   //   oefening   de les op het scherm. Die komt altijd uit de bron, je kunt hem niet zelf typen.
   //   luister    de luisterles op het scherm: de vragen, en apart daarvan de gegevens voor de docent. Ook die komen altijd uit de bron.
+  //   spreek     de spreekopdracht op het scherm: kaart A, kaart B en de docentaanwijzingen, elk apart. Ook die komen altijd uit de bron.
   //   bevat      losse lessen die in dit pakket zitten: de nummers van hun versies
-  zoekwoorden: [], tekstsoorten: [], strategieen: [], genre: '', register: '', publiek: '', taak: '', woorden: null, punten: null, examen: '', onderdeel: '', oefening: null, luister: null, bevat: [] };
+  zoekwoorden: [], tekstsoorten: [], strategieen: [], genre: '', register: '', publiek: '', taak: '', woorden: null, punten: null, examen: '', onderdeel: '', oefening: null, luister: null, spreek: null, bevat: [] };
 
 // Een compleet pakket of een reeks is een lespakket. Al het andere is een losse les. Dat bepaalt de prijs en de woorden op de knoppen.
 const isLespakket = (p) => ['pakket', 'reeks'].includes(p?.soort);
@@ -60,6 +62,14 @@ function leesLuister(l) {
   return { id: l.id, leerling: l.leerling, docent: l.docent, duur: l.duur, accent: veld(l.accent, 'accent', { max: 80, leeg: true }) };
 }
 
+// De spreekopdracht op het scherm. Kaart A, kaart B en de docentaanwijzingen staan in drie aparte bestanden. Zo kan de ene rol nooit per ongeluk
+// meegaan met de andere, en kunnen de docentaanwijzingen nooit meegaan met een kaart.
+function leesSpreek(s) {
+  const afdruk = (x) => /^[\w-]{20,64}$/.test(x ?? '');
+  if (!s || typeof s !== 'object' || !/^[a-z0-9-]{3,120}$/.test(s.id ?? '') || ![s.a, s.b, s.docent].every(afdruk) || !['Gesprek', 'Kort vertellen'].includes(s.vorm) || !['A', 'B'].includes(s.begint) || !Number.isInteger(s.nummer) || s.nummer < 1 || s.nummer > 999) return null;
+  return { id: s.id, nummer: s.nummer, vorm: s.vorm, begint: s.begint, spreektijd: Number.isInteger(s.spreektijd) && s.spreektijd > 0 && s.spreektijd <= 600 ? s.spreektijd : null, a: s.a, b: s.b, docent: s.docent };
+}
+
 // Leest wat er is ingevuld. Alleen wat we kennen, komt in de database.
 function lees(p = {}, bestanden = []) {
   const t = (waarde, naam, max) => veld(waarde, naam, { max, leeg: true });
@@ -75,7 +85,7 @@ function lees(p = {}, bestanden = []) {
     rechten: { maker: t(p.rechten?.maker, 'maker', 120), bron: t(p.rechten?.bron, 'bron', 600), akkoord: p.rechten?.akkoord === true }, nagekeken: { op: dag(p.nagekeken?.op, 'datum van de controle', true), door: t(p.nagekeken?.door, 'wie heeft het nagekeken', 80) }, uitzondering: t(p.uitzondering, 'reden van de uitzondering', 300),
     zoekwoorden: regels(p.zoekwoorden, 'zoekwoord', 20, 200), tekstsoorten: regels(p.tekstsoorten, 'tekstsoort', 8, 60), strategieen: regels(p.strategieen, 'leesstrategie', 12, 60), genre: t(p.genre, 'genre', 60), register: REGISTERS.includes(p.register) ? p.register : '', publiek: t(p.publiek, 'voor wie de tekst is', 160), taak: t(p.taak, 'taak', 200),
     woorden: Array.isArray(p.woorden) && p.woorden.length === 2 && p.woorden.every((n) => n !== '' && n !== null) ? p.woorden.map((n) => getal(n, 'Aantal woorden', { min: 1, max: 5000 })) : null, punten: p.punten === null || p.punten === undefined || p.punten === '' ? null : getal(p.punten, 'Puntentotaal', { min: 1, max: 1000 }), examen: t(p.examen, 'examen', 60), onderdeel: t(p.onderdeel, 'onderdeel', 80),
-    oefening: leesOefening(p.oefening), luister: leesLuister(p.luister), bevat: [...new Set(rij_(p.bevat, 30).map(String))].filter((id) => rij("SELECT 1 FROM bibliotheekversies WHERE id = ? AND json_extract(gegevens, '$.vorm') = 'pakket' AND json_extract(gegevens, '$.pakket.soort') IN ('les', 'los')", id)),
+    oefening: leesOefening(p.oefening), luister: leesLuister(p.luister), spreek: leesSpreek(p.spreek), bevat: [...new Set(rij_(p.bevat, 30).map(String))].filter((id) => rij("SELECT 1 FROM bibliotheekversies WHERE id = ? AND json_extract(gegevens, '$.vorm') = 'pakket' AND json_extract(gegevens, '$.pakket.soort') IN ('les', 'los')", id)),
   };
 }
 
@@ -188,12 +198,15 @@ function keur(titel, w, lesId = null) {
   if (p.bevat.length && !groot) mis('Alleen in een lespakket kunnen losse lessen zitten.');
   for (const id of p.bevat) { const v = rij('SELECT v.les_id, v.nummer, b.titel, b.versie_id FROM bibliotheekversies v JOIN bibliotheek b ON b.id = v.les_id WHERE v.id = ?', id); if (!v) mis('Een losse les in dit pakket bestaat niet meer.'); else if (v.versie_id !== id) let_op.push(`In dit pakket zit versie ${v.nummer} van “${v.titel}”. Er is een nieuwere. Kies hem opnieuw als je die wilt.`); if (v && gratis && !rij('SELECT gratis FROM winkel_aanbod WHERE les_id = ?', v.les_id)?.gratis) let_op.push(`Dit pakket is gratis. Iedereen krijgt dus ook “${v.titel}”, terwijl die les los geld kost.`); }
   // ---- Voorbeelden ----
-  if (!p.voorbeelden.length) mis('Er is nog geen voorbeeldplaatje. Bezoekers moeten het echte materiaal kunnen bekijken.');
+  // Een plaatje van een spreekkaart zou de hele betaalde kaart laten zien. Bezoekers bekijken dan de gratis opdrachten.
+  const spreekpakket = groot && p.bevat.some((id) => rij("SELECT 1 FROM bibliotheekversies WHERE id = ? AND json_extract(gegevens, '$.pakket.spreek.id') IS NOT NULL", id));
+  if (!p.voorbeelden.length && (p.spreek || spreekpakket)) let_op.push(p.spreek ? 'Er is geen voorbeeldplaatje. Dat is zo bedoeld: op een plaatje van een kaart staat meteen de hele opdracht.' : 'Er is geen voorbeeldplaatje. Bezoekers kunnen de gratis spreekopdrachten uit dit pakket bekijken.');
+  else if (!p.voorbeelden.length) mis('Er is nog geen voorbeeldplaatje. Bezoekers moeten het echte materiaal kunnen bekijken.');
   for (const v of p.voorbeelden) { const b = bestandRij(v.id); if (!b || !Bestanden.staatEr(b.afdruk)) mis('Een voorbeeldplaatje ontbreekt op de server.'); if (!v.tekst) mis('Schrijf bij elk voorbeeldplaatje wat erop staat. Dat leest een schermlezer voor.'); }
   // ---- Rechten en controle ----
   if (!p.rechten.maker) mis('Vul in wie dit materiaal heeft gemaakt.');
   if (!p.rechten.akkoord) mis('Bevestig dat je dit materiaal mag verspreiden en verkopen.');
-  if (p.punten === null && !groot) let_op.push('Er staat geen puntentotaal bij. De knop “Bereken cijfer” komt dan niet bij deze les.');
+  if (p.punten === null && !groot && !p.spreek) let_op.push('Er staat geen puntentotaal bij. De knop “Bereken cijfer” komt dan niet bij deze les.');
   if (!p.nagekeken.op || !p.nagekeken.door) mis('Vul in wie de inhoud heeft nagekeken, en wanneer.');
   // Is er na de laatste controle een ander bestand in gezet? Dan zegt die controle niets over het nieuwe bestand.
   const nuOnline = lesId && rij('SELECT v.gegevens FROM bibliotheek b JOIN bibliotheekversies v ON v.id = b.versie_id WHERE b.id = ?', lesId), toen = nuOnline && JSON.parse(nuOnline.gegevens);
