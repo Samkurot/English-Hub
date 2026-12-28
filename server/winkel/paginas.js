@@ -54,6 +54,7 @@ function menulijst(rechten, hier, pad) {
   const vak = (icoon, v) => regel(icoon, VAKNAAM[v], C.lessen().some((x) => x.p.vaardigheden.includes(v)) && bijVak(v)), plek = (icoon, naam, naar) => regel(icoon, naam, Zoeken.opPlek(naar).length > 0 && naar);
   const groep = (id, naam, regels) => h`<p id="menu-${id}">${naam}</p><ul aria-labelledby="menu-${id}">${regels}</ul>`;
   return h`<ul>${regel('dashboard', 'Al het lesmateriaal', lijstplek())}</ul>
+      ${groep('isk', h`<span lang="en">ISK English</span>`, [regel('isk', 'Bekijk de lessen', '/isk'), regel('docent', 'Voor je klas', '/isk-docent')])}
       ${groep('taaldorp', 'Taaldorp', [regel('dorp', 'Bekijk het dorp', '/taaldorp'), regel('print', 'Printen voor je klas', '/taaldorp-docent')])}
       ${groep('materiaal', 'Lesmateriaal', [vak('grammatica', 'Grammar'), plek('scherm', 'PowerPoints', '/powerpoints'), plek('werkblad', 'Werkbladen', '/werkbladen'),
         regel('generator', h`${rechten?.abonnement || !Generator.aanwezig ? 'Generator' : h`Generator<span class="verborgen"> (betaald, hoort bij het abonnement)</span>`}`, Generator.aanwezig && '/grammaticagenerator', !rechten?.abonnement && h`<span class="nog">${i('slot')}</span>`),
@@ -78,8 +79,8 @@ function pagina({ titel, beschrijving = INTRO, pad = '/', inhoud, rechten = null
   <link rel="preload" href="/lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/huisstijl.css">
   <link rel="stylesheet" href="/css/winkel.css">
-${stijl && h`  <link rel="stylesheet" href="${stijl}">
-`}  <script src="/js/winkel.js" defer></script>${scripts.map((s) => h`
+${[stijl ?? []].flat().map((s) => h`  <link rel="stylesheet" href="${s}">
+`)}  <script src="/js/winkel.js" defer></script>${scripts.map((s) => h`
   <script src="${s}" defer></script>`)}
 </head>
 <body class="${klas}">
@@ -121,6 +122,14 @@ function dorpDocent(rechten) {
   const bron = fs.readFileSync(path.join(instellingen.website, 'taaldorp-docent.html'), 'utf8'), begin = bron.indexOf('</noscript>', bron.indexOf('<main')) + 11;
   return pagina({ titel: 'Taaldorp in je klas | English Hub', beschrijving: 'Print rolkaarten, bordjes, paspoorten en beoordelingskaarten voor een taaldorp Engels in het vmbo.', pad: '/taaldorp-docent', rechten, stijl: '/css/taaldorp.css', scripts: [...SCHERMEN, '/js/taaldorp-docent.js'],
     inhoud: h`<div class="breed ddocent">${new Stuk(bron.slice(begin, bron.indexOf('</main>')).replaceAll('href="taaldorp.html"', 'href="/taaldorp"'))}</div>` });
+}
+// ISK English: ook dezelfde pagina's als op de openbare website.
+const ISK = ['/js/hulp.js', '/js/isk-taal.js', '/js/isk-geluid.js', '/js/isk-nakijken.js', '/js/isk-oefeningen.js'];
+const isk = (rechten) => pagina({ titel: 'ISK English: English for new starters | English Hub', beschrijving: 'Engels voor jongeren die nieuw zijn in Nederland. 18 lessen op Pre-A1, A1 en A2, met hulp in zes talen.', pad: '/isk', rechten, stijl: ['/css/isk.css'], scripts: [...ISK, '/js/isk-opslag.js', '/js/isk.js'], inhoud: h`<div class="breed"><div id="isk" lang="en"></div></div>` });
+function iskDocent(rechten) {
+  const bron = fs.readFileSync(path.join(instellingen.website, 'isk-docent.html'), 'utf8'), begin = bron.indexOf('</noscript>', bron.indexOf('<main')) + 11;
+  return pagina({ titel: 'ISK English voor docenten | English Hub', beschrijving: 'Lesdoelen, transcripten, antwoorden, een digibord en printbladen bij ISK English.', pad: '/isk-docent', rechten, stijl: ['/css/isk.css', '/css/isk-docent.css'], scripts: [...ISK, '/js/qr.js', '/js/isk-bladen.js', '/js/isk-docent.js'],
+    inhoud: h`<div class="breed">${new Stuk(bron.slice(begin, bron.indexOf('</main>')).replaceAll('href="isk.html"', 'href="/isk"'))}</div>` });
 }
 const smal = (titel, inhoud) => h`<div class="breed smal"><h1>${titel}</h1>${inhoud}</div>`;
 
@@ -606,4 +615,4 @@ const melding = (r, { titel, tekst, knop, naar }) => pagina({ titel: `${titel} |
 const proefbank = (b, keuzes) => pagina({ titel: 'Testbank | English Hub', noindex: true, inhoud: h`<div class="breed smal"><div class="kaart wtestbank"><p class="wlabel">Testbank</p><h1>Wat doet de docent bij de bank?</h1><p>Dit is geen echte bank. Er gaat geen geld om. In het echt zie je hier de betaalpagina van Mollie, met iDEAL en andere manieren om te betalen.</p><dl class="wkern"><div><dt>Omschrijving</dt><dd>${b.omschrijving}</dd></div><div><dt>Bedrag</dt><dd>${euro(b.bedrag)}</dd></div><div><dt>Stand</dt><dd>${keuzes[b.status] ?? 'Open'}</dd></div></dl>${b.keuzes.length ? h`<div class="wbankknoppen" data-ref="${b.ref}" data-terug="/bestelling/${b.bestelling ?? ''}">${b.keuzes.map((k) => h`<button type="button" class="knop${k !== 'betaald' ? ' lijn' : ''}" data-keuze="${k}">${k === 'terugboeking' ? 'De klant boekt het geld terug' : keuzes[k]}</button>`)}</div><label class="wvink"><input type="checkbox" id="blijf"><span>Blijf hier, alsof de docent de browser heeft gesloten</span></label><p class="melding" role="status" hidden></p>` : h`<p>Deze betaling is klaar.</p>`}<p><a href="/bestelling/${b.bestelling ?? ''}">Terug naar English Hub</a></p></div></div>` });
 const proefpost = (mails) => pagina({ titel: 'Testpostbus | English Hub', noindex: true, inhoud: h`<div class="breed smal"><h1>Testpostbus</h1><p class="wintro">Hier komen alle mails binnen die English Hub in het echt zou versturen. Er gaat niets naar buiten. Alleen deze computer kan dit zien.</p>${mails.length ? mails.map((m) => h`<article class="kaart wmail"><header><h2>${m.titel}</h2><p class="zacht">Aan ${m.email}, ${new Intl.DateTimeFormat('nl-NL', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Amsterdam' }).format(m.verstuurd_op)}</p></header><div class="wmailtekst">${m.tekst.split('\n').map((r) => (/^https?:\/\/\S+$/.test(r) ? h`<a href="${r}">${r.replace(/#.{12}.*$/, '#…')}</a>\n` : `${r}\n`))}</div></article>`) : h`<p>Er zijn nog geen mails.</p>`}</div>` });
 
-module.exports = { bouw: { bijVak, h, i, Stuk, pagina, smal, dag, extraNaam, linkformulier, abonnementkaart }, home, gradeStudio, dorp, dorpDocent, lijst, fotos, les, prijzen, afrekenen, bestelling, alBetaald, open, mijn, abonnement, herroepen, bewaard, over, vragen, contact, gebruiksvoorwaarden: document('Gebruiksvoorwaarden', '/gebruiksvoorwaarden', 'gebruik'), verkoopvoorwaarden: document('Verkoopvoorwaarden', '/verkoopvoorwaarden', 'voorwaarden'), privacy: document('Privacy', '/privacy', 'privacy'), nietGevonden, oudeLink, melding, proefbank, proefpost, STAND };
+module.exports = { bouw: { bijVak, h, i, Stuk, pagina, smal, dag, extraNaam, linkformulier, abonnementkaart }, home, gradeStudio, dorp, dorpDocent, isk, iskDocent, lijst, fotos, les, prijzen, afrekenen, bestelling, alBetaald, open, mijn, abonnement, herroepen, bewaard, over, vragen, contact, gebruiksvoorwaarden: document('Gebruiksvoorwaarden', '/gebruiksvoorwaarden', 'gebruik'), verkoopvoorwaarden: document('Verkoopvoorwaarden', '/verkoopvoorwaarden', 'voorwaarden'), privacy: document('Privacy', '/privacy', 'privacy'), nietGevonden, oudeLink, melding, proefbank, proefpost, STAND };

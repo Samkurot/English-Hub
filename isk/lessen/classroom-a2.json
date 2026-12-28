@@ -1,0 +1,200 @@
+{
+  "id": "classroom-a2",
+  "versie": 1,
+  "thema": "classroom",
+  "niveau": "a2",
+  "minuten": 15,
+  "doelwoorden": ["another", "rub-out", "give-back", "before-break", "borrow"],
+  "hulpwoorden": ["pencil", "pen", "break", "thank-you"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "mia", "tekst": "Jay, have you got a pencil? It's for the drawing lesson.", "regie": "zoekend" },
+      { "id": "r2", "wie": "jay", "tekst": "Sorry, I've already lent my extra pencil to Leo. I've only got a pen.", "regie": "spijtig" },
+      { "id": "r3", "wie": "mia", "tekst": "Thanks, but we need to rub out some lines. A pen is no good for that.", "regie": "nadenkend" },
+      { "id": "r4", "wie": "nina", "tekst": "You can use my pencil, Mia. But I need it back before break.", "regie": "behulpzaam" },
+      { "id": "r5", "wie": "mia", "tekst": "Of course. I'll give it back before break. Thanks, Nina!", "regie": "opgelucht" }
+    ],
+    "nog-lijm": [{ "id": "r1", "wie": "jay", "tekst": "I can't use this glue. It's empty.", "regie": "spijtig" }],
+    "nog-terug": [{ "id": "r1", "wie": "leo", "tekst": "Here is my ruler. I need it back after maths.", "regie": "vriendelijk" }],
+    "nog-belofte": [{ "id": "r1", "wie": "leo", "tekst": "I need my ruler back after maths.", "regie": "vriendelijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "borrow", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "pencil", "woord": "pencil" },
+        { "id": "pen", "woord": "pen" },
+        { "id": "rubber", "woord": "rubber" },
+        { "id": "break", "woord": "break" }
+      ]
+    },
+    {
+      "id": "waarom",
+      "soort": "kies",
+      "hoor": ["gesprek"],
+      "opties": [
+        { "id": "kapot", "tekst": "The pen is broken." },
+        { "id": "jay", "tekst": "Jay needs his pen." },
+        { "id": "gum", "tekst": "She has to rub out some lines." }
+      ],
+      "goed": "gum",
+      "hint": { "soort": "luister", "regel": "gesprek/r3" },
+      "vraag": "Why can't Mia use the pen?",
+      "begrip": "rub-out",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Why can't Jay use the glue?",
+        "hoor": ["nog-lijm"],
+        "opties": [
+          { "id": "leeg", "tekst": "There is no glue left." },
+          { "id": "kleur", "tekst": "It is the wrong colour." },
+          { "id": "nina", "tekst": "It is for Nina." }
+        ],
+        "goed": "leeg"
+      }
+    },
+    {
+      "id": "wanneer",
+      "soort": "kies",
+      "hoor": ["gesprek/r4"],
+      "opties": [{ "id": "pauze", "tekst": "before break" }, { "id": "school", "tekst": "after school" }, { "id": "morgen", "tekst": "tomorrow morning" }],
+      "goed": "pauze",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "When does Nina want her pencil back?",
+      "begrip": "before-break",
+      "nog": {
+        "soort": "kies",
+        "vraag": "When does Leo want his ruler back?",
+        "hoor": ["nog-terug"],
+        "opties": [{ "id": "voor", "tekst": "before maths" }, { "id": "na", "tekst": "after maths" }, { "id": "dag", "tekst": "next week" }],
+        "goed": "na"
+      }
+    },
+    {
+      "id": "wie",
+      "soort": "koppel",
+      "hoor": ["gesprek"],
+      "links": [{ "id": "leo", "wie": "leo" }, { "id": "jay", "wie": "jay" }, { "id": "nina", "wie": "nina" }],
+      "rechts": [
+        { "id": "pen", "tekst": "has only got a pen" },
+        { "id": "terug", "tekst": "needs the pencil back before break" },
+        { "id": "extra", "tekst": "has got Jay's extra pencil" }
+      ],
+      "paren": { "leo": "extra", "jay": "pen", "nina": "terug" },
+      "hint": { "soort": "paar" },
+      "begrip": "give-back",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-belofte"],
+        "wie": "mia",
+        "opties": [
+          { "id": "houd", "tekst": "I'll keep it." },
+          { "id": "terug", "tekst": "I'll give it back after maths." },
+          { "id": "pen", "tekst": "I like your pen." }
+        ],
+        "goed": "terug"
+      }
+    },
+    {
+      "id": "alternatief",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "pencil" },
+        { "id": "w1", "tekst": "Have you got" },
+        { "id": "w4", "tekst": "I can use?" },
+        { "id": "w2", "tekst": "another" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "another",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "ruler" },
+          { "id": "w1", "tekst": "Is there" },
+          { "id": "w4", "tekst": "I can use?" },
+          { "id": "w2", "tekst": "another" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "beste-vraag",
+      "soort": "kies",
+      "opties": [
+        { "id": "kleur", "tekst": "Why is this pen blue?" },
+        { "id": "anders", "tekst": "Have you got anything else I can use?" },
+        { "id": "leuk", "tekst": "Do you like my pen?" }
+      ],
+      "goed": "anders",
+      "hint": { "soort": "vraag" },
+      "vraag": "Your classmate gives you a pen, but you need a pencil. What is the best question?",
+      "begrip": "another",
+      "nog": {
+        "soort": "kies",
+        "vraag": "You want to cut paper, but the scissors do not work. What is the best question?",
+        "opties": [
+          { "id": "anders", "tekst": "Is there another pair I can use?" },
+          { "id": "wie", "tekst": "Who is your teacher?" },
+          { "id": "duur", "tekst": "Are scissors expensive?" }
+        ],
+        "goed": "anders"
+      }
+    },
+    {
+      "id": "belofte",
+      "soort": "dialoog",
+      "voor": ["gesprek/r4"],
+      "wie": "mia",
+      "opties": [
+        { "id": "gister", "tekst": "I gave it back yesterday." },
+        { "id": "terug", "tekst": "I'll give it back before break." },
+        { "id": "houd", "tekst": "You can keep my pen." }
+      ],
+      "goed": "terug",
+      "hint": { "soort": "past" },
+      "begrip": "give-back",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "after" },
+          { "id": "w1", "tekst": "I'll" },
+          { "id": "w4", "tekst": "the lesson." },
+          { "id": "w2", "tekst": "give it back" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "praten",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        { "id": "a", "kop": "Student A", "vakken": [{ "titel": "You need", "beelden": ["pencil"] }, { "titel": "Lesson", "beelden": ["drawing"] }] },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "You have got", "beelden": ["pen"] }, { "titel": "Your friend Nina has got", "beelden": ["pencil-b"] }]
+        }
+      ],
+      "zinnen": ["Have you got …, please?", "Thanks, but I need …", "Is there anything else I can use?", "I'll give it back …"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Excuse me, have you got a pencil?" },
+        { "rol": "B", "tekst": "Sorry, I've only got a pen." },
+        { "rol": "A", "tekst": "Thanks, but I need a pencil for drawing. Is there anyone else I can ask?" },
+        { "rol": "B", "tekst": "Ask Nina. She has got one." },
+        { "rol": "A", "tekst": "Good idea. I'll give it back before break." }
+      ]
+    },
+    {
+      "id": "bericht",
+      "soort": "taak",
+      "vorm": "schrijven",
+      "aan": "Nina",
+      "zinnen": ["Hi Nina,", "Thank you for …", "I'll give it back …", "See you …"],
+      "voorbeeld": "Hi Nina,\nThank you for your pencil. My drawing looks great! I'll give it back before break.\nSee you then,\nMia"
+    }
+  ]
+}

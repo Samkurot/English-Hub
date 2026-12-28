@@ -1,0 +1,223 @@
+{
+  "id": "canteen-a2",
+  "versie": 1,
+  "thema": "canteen",
+  "niveau": "a2",
+  "minuten": 15,
+  "doelwoorden": ["is-finished", "is-there-any", "without", "asked-for", "fifty-cents", "vegetables"],
+  "hulpwoorden": ["meat", "pasta", "how-much"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "leo", "tekst": "Hi, can I have the soup, please?", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "mr-park", "tekst": "I'm sorry, the soup is finished. We've got pasta today.", "regie": "spijtig" },
+      { "id": "r3", "wie": "leo", "tekst": "Is there any meat in it? I don't eat meat.", "regie": "twijfelend" },
+      { "id": "r4", "wie": "mr-park", "tekst": "No, there isn't. It's pasta with vegetables.", "regie": "vriendelijk" },
+      { "id": "r5", "wie": "leo", "tekst": "Great. Can I have the pasta and a water, please?", "regie": "opgelucht" },
+      { "id": "r6", "wie": "mr-park", "tekst": "That's four euros fifty, please.", "regie": "rustig" },
+      { "id": "r7", "wie": "leo", "tekst": "Oh, I've only got four euros.", "regie": "geschrokken" }
+    ],
+    "fout": [{ "id": "r1", "wie": "mr-park", "tekst": "Here is your apple juice.", "regie": "vriendelijk" }],
+    "nog-op": [{ "id": "r1", "wie": "mr-park", "tekst": "Sorry, there are no sandwiches left.", "regie": "spijtig" }],
+    "nog-in": [{ "id": "r1", "wie": "nina", "tekst": "Is there any milk in this soup?", "regie": "vragend" }],
+    "nog-fout": [{ "id": "r1", "wie": "mr-park", "tekst": "Here is your salad.", "regie": "vriendelijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "canteen", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "soup", "woord": "soup" },
+        { "id": "pasta", "woord": "pasta" },
+        { "id": "meat", "woord": "meat" },
+        { "id": "vegetables", "woord": "vegetables" }
+      ]
+    },
+    {
+      "id": "waarom",
+      "soort": "kies",
+      "hoor": ["gesprek/r1", "gesprek/r2"],
+      "opties": [
+        { "id": "op", "tekst": "There is no soup left." },
+        { "id": "heet", "tekst": "The soup is too hot." },
+        { "id": "lust", "tekst": "Leo doesn't like soup." }
+      ],
+      "goed": "op",
+      "hint": { "soort": "luister", "regel": "gesprek/r2" },
+      "vraag": "Why doesn't Leo get soup?",
+      "begrip": "is-finished",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What is the problem?",
+        "hoor": ["nog-op"],
+        "opties": [
+          { "id": "duur", "tekst": "The sandwiches are expensive." },
+          { "id": "op", "tekst": "The sandwiches are finished." },
+          { "id": "koud", "tekst": "The sandwiches are cold." }
+        ],
+        "goed": "op"
+      }
+    },
+    {
+      "id": "weten",
+      "soort": "kies",
+      "hoor": ["gesprek/r3"],
+      "opties": [
+        { "id": "prijs", "tekst": "how much the pasta is" },
+        { "id": "kok", "tekst": "who made the pasta" },
+        { "id": "vlees", "tekst": "if there is meat in the pasta" }
+      ],
+      "goed": "vlees",
+      "hint": { "soort": "luister", "regel": "gesprek/r3" },
+      "vraag": "What does Leo want to know?",
+      "begrip": "is-there-any",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Nina want to know?",
+        "hoor": ["nog-in"],
+        "opties": [
+          { "id": "melk", "tekst": "if there is milk in the soup" },
+          { "id": "warm", "tekst": "if the soup is hot" },
+          { "id": "prijs", "tekst": "how much the soup is" }
+        ],
+        "goed": "melk"
+      }
+    },
+    {
+      "id": "tekort",
+      "soort": "kies",
+      "hoor": ["gesprek/r6", "gesprek/r7"],
+      "opties": [
+        { "id": "450", "tekst": "€4.50", "zeg": "four euros fifty" },
+        { "id": "050", "tekst": "€0.50", "zeg": "fifty cents" },
+        { "id": "150", "tekst": "€1.50", "zeg": "one euro fifty" }
+      ],
+      "goed": "050",
+      "hint": { "soort": "reken" },
+      "vraag": "How much more money does Leo need?",
+      "bij": "menu",
+      "begrip": "fifty-cents",
+      "nog": {
+        "soort": "kies",
+        "bij": "menu",
+        "vraag": "Nina buys a salad and an apple. How much is it?",
+        "opties": [
+          { "id": "300", "tekst": "€3.00", "zeg": "three euros" },
+          { "id": "350", "tekst": "€3.50", "zeg": "three euros fifty" },
+          { "id": "400", "tekst": "€4.00", "zeg": "four euros" }
+        ],
+        "goed": "350"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [{ "id": "w3", "tekst": "cheese" }, { "id": "w1", "tekst": "Is there" }, { "id": "w4", "tekst": "in it?" }, { "id": "w2", "tekst": "any" }],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "is-there-any",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "meat" },
+          { "id": "w1", "tekst": "Is there" },
+          { "id": "w4", "tekst": "in the soup?" },
+          { "id": "w2", "tekst": "any" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "verkeerd",
+      "soort": "dialoog",
+      "voor": ["fout"],
+      "wie": "mia",
+      "opties": [
+        { "id": "geef", "tekst": "Give me water now!" },
+        { "id": "sorry", "tekst": "Excuse me, I asked for water." },
+        { "id": "ja", "tekst": "Yes, I like my school." }
+      ],
+      "goed": "sorry",
+      "hint": { "soort": "beleefd" },
+      "begrip": "asked-for",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-fout"],
+        "wie": "jay",
+        "opties": [
+          { "id": "nee", "tekst": "No! Wrong!" },
+          { "id": "sorry", "tekst": "I'm sorry, but I asked for pasta." },
+          { "id": "tijd", "tekst": "It starts at ten." }
+        ],
+        "goed": "sorry"
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "nina", "delen": ["I'd ", { "gat": "g1" }, " the salad, please."] },
+        { "wie": "nina", "delen": ["Can I have it ", { "gat": "g2" }, " cheese? I don't eat cheese."] },
+        { "wie": "nina", "delen": ["And ", { "gat": "g3" }, " I pay by card?"] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "can" }, { "id": "w1", "tekst": "like" }, { "id": "w4", "tekst": "with" }, { "id": "w2", "tekst": "without" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "without",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "without" },
+          { "id": "w1", "tekst": "Can I have" },
+          { "id": "w4", "tekst": "meat, please?" },
+          { "id": "w2", "tekst": "a sandwich" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "praten",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "bij": "menu",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [
+            { "titel": "You want", "beelden": ["soup"] },
+            { "titel": "You have got", "tekst": "4 euros" },
+            { "titel": "Ask", "tekst": "what else there is, and what is in it" }
+          ]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "You work in the canteen", "beelden": ["canteen"] },
+            { "titel": "Finished", "beelden": ["soup-b"] },
+            { "titel": "You have got", "beelden": ["pasta", "salad", "sandwich"] }
+          ]
+        }
+      ],
+      "zinnen": ["I'm sorry, … is finished.", "What else have you got?", "Is there any … in it?", "I'll have …, please."],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Can I have the soup, please?" },
+        { "rol": "B", "tekst": "I'm sorry, the soup is finished." },
+        { "rol": "A", "tekst": "What else have you got?" },
+        { "rol": "B", "tekst": "We've got pasta, salad and sandwiches." },
+        { "rol": "A", "tekst": "Is there any meat in the pasta?" },
+        { "rol": "B", "tekst": "No, there isn't. It's three euros fifty." },
+        { "rol": "A", "tekst": "Great, I'll have the pasta, please." }
+      ]
+    },
+    {
+      "id": "bericht",
+      "soort": "taak",
+      "vorm": "schrijven",
+      "aan": "a friend",
+      "zinnen": ["Hi …,", "The … is finished.", "I'm going to have …", "See you at …"],
+      "voorbeeld": "Hi Jay,\nThe soup is finished today. I'm going to have pasta with vegetables. It's €3.50.\nSee you at the table near the door!\nLeo"
+    }
+  ]
+}

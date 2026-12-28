@@ -1,0 +1,124 @@
+{
+  "id": "help-pre-a1",
+  "versie": 1,
+  "thema": "help",
+  "niveau": "pre-a1",
+  "minuten": 10,
+  "doelwoorden": ["dont-understand", "again", "slowly", "help", "example", "thank-you"],
+  "hulpwoorden": [],
+  "teksten": {
+    "vraag": [
+      { "id": "r1", "wie": "adam", "tekst": "Help, please.", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "ms-hill", "tekst": "Yes. Look, an example.", "regie": "behulpzaam" },
+      { "id": "r3", "wie": "adam", "tekst": "Thank you!", "regie": "opgelucht" }
+    ],
+    "snel": [{ "id": "r1", "wie": "ms-hill", "tekst": "Open your book at page thirty and do exercise four.", "regie": "heel snel", "tempo": 1.8 }],
+    "rij": [
+      { "id": "r1", "wie": "adam", "tekst": "I don't understand.", "regie": "aarzelend" },
+      { "id": "r2", "wie": "adam", "tekst": "Help, please.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "adam", "tekst": "Thank you!", "regie": "opgelucht" }
+    ]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "help", "hoor": ["vraag"] },
+      "kaarten": [
+        { "id": "dont-understand", "woord": "dont-understand" },
+        { "id": "help", "woord": "help" },
+        { "id": "again", "woord": "again" },
+        { "id": "slowly", "woord": "slowly" },
+        { "id": "example", "woord": "example" },
+        { "id": "thank-you", "woord": "thank-you" }
+      ]
+    },
+    {
+      "id": "nogeens",
+      "soort": "kies",
+      "hoor": ["woord:again"],
+      "opties": [{ "id": "slowly", "woord": "slowly" }, { "id": "again", "woord": "again" }],
+      "goed": "again",
+      "hint": { "soort": "verschil" },
+      "begrip": "again"
+    },
+    {
+      "id": "hulp",
+      "soort": "kies",
+      "hoor": ["woord:help"],
+      "opties": [{ "id": "example", "woord": "example" }, { "id": "thank-you", "woord": "thank-you" }, { "id": "help", "woord": "help" }],
+      "goed": "help",
+      "hint": { "soort": "verschil" },
+      "begrip": "help"
+    },
+    {
+      "id": "snapniet",
+      "soort": "wijs",
+      "hoor": ["woord:dont-understand"],
+      "opties": [
+        { "id": "dont-understand", "woord": "dont-understand" },
+        { "id": "help", "woord": "help", "beeld": "help-b" },
+        { "id": "example", "woord": "example", "beeld": "example-b" }
+      ],
+      "goed": "dont-understand",
+      "hint": { "soort": "verschil" },
+      "begrip": "dont-understand"
+    },
+    {
+      "id": "tesnel",
+      "soort": "kies",
+      "hoor": ["snel"],
+      "opties": [
+        { "id": "goodbye", "woord": "goodbye" },
+        { "id": "slowly", "woord": "slowly", "beeld": "slowly-b" },
+        { "id": "thank-you", "woord": "thank-you" }
+      ],
+      "goed": "slowly",
+      "hint": { "soort": "woord", "woord": "slowly" },
+      "doe": "doe-tesnel",
+      "begrip": "slowly"
+    },
+    {
+      "id": "koppel",
+      "soort": "koppel",
+      "links": [{ "id": "slowly", "zegWoord": "slowly" }, { "id": "example", "zegWoord": "example" }, { "id": "again", "zegWoord": "again" }],
+      "rechts": [
+        { "id": "b-again", "woord": "again", "beeld": "again-b" },
+        { "id": "b-slowly", "woord": "slowly", "beeld": "slowly-b" },
+        { "id": "b-example", "woord": "example", "beeld": "example-b" }
+      ],
+      "paren": { "slowly": "b-slowly", "example": "b-example", "again": "b-again" },
+      "hint": { "soort": "paar" },
+      "begrip": "example"
+    },
+    {
+      "id": "rij",
+      "soort": "volgorde",
+      "hoor": ["rij"],
+      "kaarten": [{ "id": "thank-you", "woord": "thank-you" }, { "id": "dont-understand", "woord": "dont-understand" }, { "id": "help", "woord": "help" }],
+      "goed": ["dont-understand", "help", "thank-you"],
+      "hint": { "soort": "begin" },
+      "begrip": "thank-you"
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "Say this very fast", "tekst": "Good morning! Show me your book, your pencil and your ruler, please!" }]
+        },
+        { "id": "b", "kop": "Student B", "vakken": [{ "titel": "Point and say", "beelden": ["slowly", "again", "dont-understand", "thank-you"] }] }
+      ],
+      "zinnen": ["Slowly, please.", "Again, please.", "Thank you!"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Show me your book, your pencil and your ruler, please!" },
+        { "rol": "B", "tekst": "Slowly, please." },
+        { "rol": "A", "tekst": "Show me … your book." },
+        { "rol": "B", "tekst": "Here. Thank you!" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "people-pre-a1",
+  "versie": 1,
+  "thema": "people",
+  "niveau": "pre-a1",
+  "minuten": 10,
+  "doelwoorden": ["hello", "goodbye", "friend", "teacher", "name"],
+  "hulpwoorden": [],
+  "teksten": {
+    "kennis": [
+      { "id": "r1", "wie": "leo", "tekst": "Hello! My name is Leo.", "regie": "vrolijk" },
+      { "id": "r2", "wie": "nina", "tekst": "Hello! My name is Nina.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "leo", "tekst": "Goodbye, Nina!", "regie": "vrolijk" }
+    ],
+    "groet": [{ "id": "r1", "wie": "ms-hill", "tekst": "Say hello to the teacher.", "regie": "rustig" }],
+    "rij": [
+      { "id": "r1", "wie": "leo", "tekst": "Hello!", "regie": "vrolijk" },
+      { "id": "r2", "wie": "leo", "tekst": "My name is Leo.", "regie": "rustig" },
+      { "id": "r3", "wie": "leo", "tekst": "Goodbye!", "regie": "vrolijk" }
+    ]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "nice-to-meet", "hoor": ["kennis"] },
+      "kaarten": [
+        { "id": "hello", "woord": "hello" },
+        { "id": "name", "woord": "name" },
+        { "id": "friend", "woord": "friend" },
+        { "id": "teacher", "woord": "teacher" },
+        { "id": "goodbye", "woord": "goodbye" }
+      ]
+    },
+    {
+      "id": "hallo",
+      "soort": "kies",
+      "hoor": ["woord:hello"],
+      "opties": [{ "id": "hello", "woord": "hello" }, { "id": "goodbye", "woord": "goodbye" }],
+      "goed": "hello",
+      "hint": { "soort": "verschil" },
+      "begrip": "hello"
+    },
+    {
+      "id": "docent",
+      "soort": "wijs",
+      "hoor": ["woord:teacher"],
+      "opties": [{ "id": "friend", "woord": "friend" }, { "id": "name", "woord": "name" }, { "id": "teacher", "woord": "teacher", "beeld": "teacher-b" }],
+      "goed": "teacher",
+      "hint": { "soort": "verschil" },
+      "begrip": "teacher"
+    },
+    {
+      "id": "naam",
+      "soort": "kies",
+      "hoor": ["woord:name"],
+      "opties": [
+        { "id": "friend", "woord": "friend", "beeld": "friend-b" },
+        { "id": "name", "woord": "name", "beeld": "name-b" },
+        { "id": "hello", "woord": "hello", "beeld": "hello-b" }
+      ],
+      "goed": "name",
+      "hint": { "soort": "verschil" },
+      "begrip": "name"
+    },
+    {
+      "id": "groet",
+      "soort": "geef",
+      "hoor": ["groet"],
+      "opties": [{ "id": "goodbye", "woord": "goodbye", "beeld": "goodbye-b" }, { "id": "hello", "woord": "hello" }],
+      "goed": "hello",
+      "personen": ["leo", "ms-hill"],
+      "aan": "ms-hill",
+      "hint": { "soort": "verschil" },
+      "begrip": "hello"
+    },
+    {
+      "id": "rij",
+      "soort": "volgorde",
+      "hoor": ["rij"],
+      "kaarten": [{ "id": "goodbye", "woord": "goodbye" }, { "id": "hello", "woord": "hello" }, { "id": "name", "woord": "name" }],
+      "goed": ["hello", "name", "goodbye"],
+      "hint": { "soort": "begin" },
+      "begrip": "name"
+    },
+    {
+      "id": "koppel",
+      "soort": "koppel",
+      "links": [{ "id": "friend", "zegWoord": "friend" }, { "id": "goodbye", "zegWoord": "goodbye" }, { "id": "teacher", "zegWoord": "teacher" }],
+      "rechts": [
+        { "id": "b-goodbye", "woord": "goodbye", "beeld": "goodbye-b" },
+        { "id": "b-teacher", "woord": "teacher", "beeld": "teacher-b" },
+        { "id": "b-friend", "woord": "friend", "beeld": "friend-b" }
+      ],
+      "paren": { "friend": "b-friend", "goodbye": "b-goodbye", "teacher": "b-teacher" },
+      "hint": { "soort": "paar" },
+      "begrip": "friend"
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "Your name is", "beelden": ["mia"], "tekst": "Mia" }, { "titel": "Say", "beelden": ["hello", "name", "goodbye"] }]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "Your name is", "beelden": ["adam"], "tekst": "Adam" }, { "titel": "Say", "beelden": ["hello", "name", "goodbye"] }]
+        }
+      ],
+      "zinnen": ["Hello!", "My name is …", "Goodbye!"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Hello! My name is Mia." },
+        { "rol": "B", "tekst": "Hello, Mia! My name is Adam." },
+        { "rol": "A", "tekst": "Goodbye, Adam!" },
+        { "rol": "B", "tekst": "Goodbye!" }
+      ]
+    }
+  ]
+}

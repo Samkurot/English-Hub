@@ -27,9 +27,9 @@ const UITLEGPAGINA = '/telefoon', MERK = 'x-english-hub-telefoon';
 // ==================== WAT GAAT ER DOOR? ====================
 
 const PAGINAS = new Set(['/', '/lesmateriaal', '/lespakketten', '/powerpoints', '/werkbladen', '/gratis', '/c1-c2', '/c1-c2/c1-advanced', '/c1-c2/c2-proficiency', '/losse-lessen',
-  '/grade-studio', '/taaldorp', '/taaldorp-docent', '/grammaticagenerator', '/prijzen', '/bewaard', '/over', '/fotos', '/vragen', '/contact', '/gebruiksvoorwaarden', '/verkoopvoorwaarden', '/privacy', '/icoon.svg']);
+  '/grade-studio', '/taaldorp', '/taaldorp-docent', '/isk', '/isk-docent', '/grammaticagenerator', '/prijzen', '/bewaard', '/over', '/fotos', '/vragen', '/contact', '/gebruiksvoorwaarden', '/verkoopvoorwaarden', '/privacy', '/icoon.svg']);
 // Bij deze adressen beslist de bibliotheek zelf nog of het mag. Een betaald bestand blijft dus ook hier dicht.
-const MAPPEN = ['/lesmateriaal/', '/luisterles/', '/spreekles/', '/oefening/', '/werkblad/', '/voorbeeld/', '/download/', '/css/', '/js/', '/lettertype/', '/fotos/klein/', '/taaldorp/'];
+const MAPPEN = ['/lesmateriaal/', '/luisterles/', '/spreekles/', '/oefening/', '/werkblad/', '/voorbeeld/', '/download/', '/css/', '/js/', '/lettertype/', '/fotos/klein/', '/taaldorp/', '/isk/'];
 const DICHT = ['/js/admin/'];
 
 // Een adres met een vreemd teken gaat nooit door. Zo kan niemand met een truc als /css/../admin langs de lijst.
@@ -206,6 +206,7 @@ async function zetAan(bron, poort) {
   for (const kant of [kind.stdout, kind.stderr]) kant.on('data', (d) => { zegt = (zegt + d).slice(-4000); });
   kind.on('exit', () => { dood = true; });
   process.on('exit', () => kind.kill());
+  process.once('SIGTERM', () => process.exit(0));   // op Linux stopt een programma anders zonder op te ruimen
   for (let i = 0; !await draaitAl(bron); i++) {
     if (dood) { console.log(zegt.trim()); return null; }
     if (i === 20) console.log('Dit duurt wat langer. De allereerste keer kan het een paar minuten duren.');

@@ -1,0 +1,85 @@
+{
+  "versie": 1,
+  "personen": {
+    "mia": { "naam": "Mia", "stem": "v", "toon": 1.18 },
+    "jay": { "naam": "Jay", "stem": "m", "toon": 0.95 },
+    "leo": { "naam": "Leo", "stem": "m", "toon": 1.05 },
+    "nina": { "naam": "Nina", "stem": "v", "toon": 1.08 },
+    "adam": { "naam": "Adam", "stem": "m", "toon": 1 },
+    "ms-hill": { "naam": "Ms Hill", "stem": "v", "toon": 0.96 },
+    "mr-park": { "naam": "Mr Park", "stem": "m", "toon": 0.85 },
+    "mrs-lane": { "naam": "Mrs Lane", "stem": "v", "toon": 0.9 }
+  },
+  "roosters": {
+    "plaatjes": {
+      "kop": "Timetable",
+      "rijen": [
+        { "id": "maths", "woorden": ["clock-9", "maths", "room-12"] },
+        { "id": "art", "woorden": ["clock-10", "art", "room-20"] },
+        { "id": "break", "woorden": ["clock-11", "break", "canteen"] },
+        { "id": "sport", "woorden": ["clock-12", "sport", "gym"] }
+      ]
+    },
+    "klas-1b": {
+      "kop": "Class 1B, Monday",
+      "koppen": ["Time", "Lesson", "Room"],
+      "rijen": [
+        { "id": "english", "cellen": ["09:00", "English", "room 12"] },
+        { "id": "maths", "cellen": ["10:15", "maths", "room 7"] },
+        { "id": "break", "cellen": ["11:00", "break", ""] },
+        { "id": "art", "cellen": ["11:30", "art", "room 20"] },
+        { "id": "lunch", "cellen": ["12:30", "lunch", "canteen"] },
+        { "id": "sport", "cellen": ["13:30", "sport", "gym"] }
+      ]
+    }
+  },
+  "menu": {
+    "kop": "Menu",
+    "rijen": [
+      { "id": "sandwich", "woord": "sandwich", "en": "cheese sandwich", "prijs": "€2.50" },
+      { "id": "soup", "woord": "soup", "en": "soup", "prijs": "€2.00" },
+      { "id": "salad", "woord": "salad", "en": "salad", "prijs": "€3.00" },
+      { "id": "pasta", "woord": "pasta", "en": "pasta", "prijs": "€3.50" },
+      { "id": "apple", "woord": "apple", "en": "apple", "prijs": "€0.50" },
+      { "id": "water", "woord": "water", "en": "water", "prijs": "€1.00" },
+      { "id": "juice", "woord": "juice", "en": "apple juice", "prijs": "€1.50" }
+    ]
+  },
+  "plattegrond": {
+    "kop": "School map",
+    "beeld": "plattegrond",
+    "maat": [1000, 700],
+    "ingang": [500, 660],
+    "plekken": {
+      "room-5": { "en": "room 5", "vak": [20, 40, 200, 204] },
+      "art-room": { "en": "art room", "woord": "art-room", "vak": [230, 40, 200, 204] },
+      "stairs": { "en": "stairs", "woord": "stairs", "vak": [440, 60, 120, 190] },
+      "room-12": { "en": "room 12", "woord": "room-12", "vak": [570, 40, 200, 204] },
+      "library": { "en": "library", "woord": "library", "vak": [780, 40, 200, 204] },
+      "toilet": { "en": "toilets", "woord": "toilet", "vak": [230, 340, 200, 164] },
+      "office": { "en": "office", "woord": "office", "vak": [230, 510, 200, 170] },
+      "room-7": { "en": "room 7", "woord": "room-7", "vak": [570, 340, 200, 164] },
+      "canteen": { "en": "canteen", "woord": "canteen", "vak": [570, 510, 200, 170] },
+      "gym": { "en": "gym", "woord": "gym", "vak": [780, 340, 200, 164] },
+      "playground": { "en": "playground", "woord": "playground", "vak": [780, 510, 200, 170] },
+      "corridor-left": { "en": "corridor on the left", "vak": [20, 250, 415, 82], "gang": true },
+      "corridor-right": { "en": "corridor on the right", "vak": [565, 250, 415, 82], "gang": true }
+    },
+    "routes": {
+      "library": [[500, 660], [500, 290], [880, 290], [880, 230]],
+      "canteen": [[500, 660], [500, 602], [585, 602]],
+      "room-7": [[500, 660], [500, 422], [585, 422]],
+      "gym": [[500, 660], [500, 290], [880, 290], [880, 355]],
+      "office": [[500, 660], [500, 602], [415, 602]],
+      "toilet": [[500, 660], [500, 422], [415, 422]],
+      "stairs": [[500, 660], [500, 235]],
+      "art-room": [[500, 660], [500, 290], [330, 290], [330, 230]],
+      "room-5": [[500, 660], [500, 290], [122, 290], [122, 230]],
+      "room-12": [[500, 660], [500, 290], [670, 290], [670, 230]],
+      "playground": [[500, 660], [500, 602], [790, 602]],
+      "corridor-right": [[500, 660], [500, 290], [600, 290]],
+      "corridor-left": [[500, 660], [500, 290], [400, 290]],
+      "omweg": [[500, 660], [500, 602], [880, 602], [880, 230]]
+    }
+  }
+}

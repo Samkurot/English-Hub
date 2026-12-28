@@ -1,0 +1,111 @@
+{
+  "id": "way-pre-a1",
+  "versie": 1,
+  "thema": "way",
+  "niveau": "pre-a1",
+  "minuten": 10,
+  "doelwoorden": ["left", "right", "straight", "toilet", "library", "stairs"],
+  "hulpwoorden": ["canteen", "door"],
+  "teksten": {
+    "weg": [
+      { "id": "r1", "wie": "adam", "tekst": "The library, please?", "regie": "vragend" },
+      { "id": "r2", "wie": "nina", "tekst": "Go straight on. Then turn right.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "adam", "tekst": "Thank you!", "regie": "blij" }
+    ],
+    "rechtdoor": [{ "id": "r1", "wie": "nina", "tekst": "Go straight on.", "regie": "rustig" }],
+    "zoek": [{ "id": "r1", "wie": "ms-hill", "tekst": "Show me the library.", "regie": "rustig" }],
+    "rij": [
+      { "id": "r1", "wie": "nina", "tekst": "Go straight on.", "regie": "rustig" },
+      { "id": "r2", "wie": "nina", "tekst": "Turn right.", "regie": "rustig" },
+      { "id": "r3", "wie": "nina", "tekst": "Here is the canteen.", "regie": "vrolijk" }
+    ]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "library", "hoor": ["weg"] },
+      "kaarten": [
+        { "id": "left", "woord": "left" },
+        { "id": "right", "woord": "right" },
+        { "id": "straight", "woord": "straight" },
+        { "id": "toilet", "woord": "toilet" },
+        { "id": "library", "woord": "library" },
+        { "id": "stairs", "woord": "stairs" }
+      ]
+    },
+    {
+      "id": "links",
+      "soort": "kies",
+      "hoor": ["woord:left"],
+      "opties": [{ "id": "left", "woord": "left" }, { "id": "right", "woord": "right" }],
+      "goed": "left",
+      "hint": { "soort": "verschil" },
+      "begrip": "left"
+    },
+    {
+      "id": "toilet",
+      "soort": "kies",
+      "hoor": ["woord:toilet"],
+      "opties": [{ "id": "library", "woord": "library", "beeld": "library-b" }, { "id": "toilet", "woord": "toilet" }, { "id": "stairs", "woord": "stairs" }],
+      "goed": "toilet",
+      "hint": { "soort": "verschil" },
+      "begrip": "toilet"
+    },
+    {
+      "id": "rechtdoor",
+      "soort": "kies",
+      "hoor": ["rechtdoor"],
+      "opties": [
+        { "id": "right", "woord": "right", "beeld": "right-b" },
+        { "id": "left", "woord": "left", "beeld": "left-b" },
+        { "id": "straight", "woord": "straight", "beeld": "straight-b" }
+      ],
+      "goed": "straight",
+      "hint": { "soort": "verschil" },
+      "begrip": "straight"
+    },
+    {
+      "id": "zoek",
+      "soort": "plattegrond",
+      "hoor": ["zoek"],
+      "opties": ["library", "toilet", "canteen", "stairs"],
+      "goed": "library",
+      "hint": { "soort": "woord", "woord": "library" },
+      "begrip": "library"
+    },
+    {
+      "id": "rij",
+      "soort": "volgorde",
+      "hoor": ["rij"],
+      "kaarten": [{ "id": "right", "woord": "right" }, { "id": "canteen", "woord": "canteen" }, { "id": "straight", "woord": "straight" }],
+      "goed": ["straight", "right", "canteen"],
+      "hint": { "soort": "begin" },
+      "begrip": "right"
+    },
+    {
+      "id": "koppel",
+      "soort": "koppel",
+      "links": [{ "id": "stairs", "zegWoord": "stairs" }, { "id": "right", "zegWoord": "right" }, { "id": "library", "zegWoord": "library" }],
+      "rechts": [
+        { "id": "b-right", "woord": "right", "beeld": "right-b" },
+        { "id": "b-library", "woord": "library", "beeld": "library-b" },
+        { "id": "b-stairs", "woord": "stairs", "beeld": "stairs-b" }
+      ],
+      "paren": { "stairs": "b-stairs", "right": "b-right", "library": "b-library" },
+      "hint": { "soort": "paar" },
+      "begrip": "stairs"
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        { "id": "a", "kop": "Student A", "vakken": [{ "titel": "Say", "beelden": ["left", "right", "straight"] }] },
+        { "id": "b", "kop": "Student B", "vakken": [{ "titel": "Point or walk", "beelden": ["left", "right", "straight", "door"] }] }
+      ],
+      "zinnen": ["Left.", "Right.", "Straight on.", "Here!"],
+      "voorbeeld": [{ "rol": "A", "tekst": "Straight on. Left. Straight on." }, { "rol": "B", "tekst": "Here?" }, { "rol": "A", "tekst": "Yes! The door!" }]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "canteen-pre-a1",
+  "versie": 1,
+  "thema": "canteen",
+  "niveau": "pre-a1",
+  "minuten": 10,
+  "doelwoorden": ["sandwich", "water", "apple", "soup", "euro-2", "pay"],
+  "hulpwoorden": ["juice", "euro-1"],
+  "teksten": {
+    "kopen": [
+      { "id": "r1", "wie": "nina", "tekst": "An apple, please.", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "mr-park", "tekst": "Here you are. One euro.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "nina", "tekst": "Thank you!", "regie": "blij" }
+    ],
+    "water": [{ "id": "r1", "wie": "leo", "tekst": "Water, please.", "regie": "vriendelijk" }],
+    "appel": [{ "id": "r1", "wie": "nina", "tekst": "I would like the apple, please.", "regie": "vriendelijk" }],
+    "prijs": [{ "id": "r1", "wie": "mr-park", "tekst": "Two euros, please.", "regie": "vriendelijk" }],
+    "soep": [{ "id": "r1", "wie": "leo", "tekst": "Soup, please.", "regie": "vriendelijk" }],
+    "rij": [
+      { "id": "r1", "wie": "nina", "tekst": "A sandwich, please.", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "nina", "tekst": "And water, please.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "mr-park", "tekst": "Please pay here.", "regie": "vriendelijk" }
+    ]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "canteen", "hoor": ["kopen"] },
+      "kaarten": [
+        { "id": "sandwich", "woord": "sandwich" },
+        { "id": "apple", "woord": "apple" },
+        { "id": "soup", "woord": "soup" },
+        { "id": "water", "woord": "water" },
+        { "id": "pay", "woord": "pay" }
+      ]
+    },
+    {
+      "id": "broodje",
+      "soort": "kies",
+      "hoor": ["woord:sandwich"],
+      "opties": [{ "id": "sandwich", "woord": "sandwich" }, { "id": "soup", "woord": "soup" }],
+      "goed": "sandwich",
+      "hint": { "soort": "verschil" },
+      "begrip": "sandwich"
+    },
+    {
+      "id": "water",
+      "soort": "kies",
+      "hoor": ["water"],
+      "opties": [{ "id": "juice", "woord": "juice" }, { "id": "apple", "woord": "apple", "beeld": "apple-b" }, { "id": "water", "woord": "water" }],
+      "goed": "water",
+      "hint": { "soort": "verschil" },
+      "begrip": "water"
+    },
+    {
+      "id": "appel",
+      "soort": "wijs",
+      "hoor": ["appel"],
+      "opties": [{ "id": "sandwich", "woord": "sandwich", "beeld": "sandwich-b" }, { "id": "apple", "woord": "apple" }, { "id": "banana", "woord": "banana" }],
+      "goed": "apple",
+      "hint": { "soort": "verschil" },
+      "begrip": "apple",
+      "tafel": true
+    },
+    {
+      "id": "prijs",
+      "soort": "kies",
+      "hoor": ["prijs"],
+      "opties": [{ "id": "euro-5", "woord": "euro-5" }, { "id": "euro-2", "woord": "euro-2" }, { "id": "euro-1", "woord": "euro-1" }],
+      "goed": "euro-2",
+      "hint": { "soort": "verschil" },
+      "begrip": "euro-2",
+      "nog": {
+        "soort": "kies",
+        "hoor": ["woord:euro-5"],
+        "opties": [{ "id": "euro-1", "woord": "euro-1" }, { "id": "euro-2", "woord": "euro-2" }, { "id": "euro-5", "woord": "euro-5" }],
+        "goed": "euro-5"
+      }
+    },
+    {
+      "id": "soep",
+      "soort": "geef",
+      "hoor": ["soep"],
+      "opties": [
+        { "id": "water", "woord": "water", "beeld": "water-b" },
+        { "id": "sandwich", "woord": "sandwich" },
+        { "id": "soup", "woord": "soup", "beeld": "soup-b" }
+      ],
+      "goed": "soup",
+      "personen": ["nina", "leo"],
+      "aan": "leo",
+      "hint": { "soort": "verschil" },
+      "begrip": "soup"
+    },
+    {
+      "id": "rij",
+      "soort": "volgorde",
+      "hoor": ["rij"],
+      "kaarten": [{ "id": "pay", "woord": "pay" }, { "id": "water", "woord": "water" }, { "id": "sandwich", "woord": "sandwich" }],
+      "goed": ["sandwich", "water", "pay"],
+      "hint": { "soort": "begin" },
+      "begrip": "pay"
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        { "id": "a", "kop": "Student A", "vakken": [{ "titel": "Point and say \"please\"", "beelden": ["sandwich", "apple", "soup", "water"] }] },
+        { "id": "b", "kop": "Student B", "vakken": [{ "titel": "Give it and say the price", "beelden": ["euro-1", "euro-2"] }] }
+      ],
+      "zinnen": ["Soup, please.", "Two euros, please.", "Thank you!"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "An apple, please." },
+        { "rol": "B", "tekst": "Here you are. One euro, please." },
+        { "rol": "A", "tekst": "Thank you!" }
+      ]
+    }
+  ]
+}

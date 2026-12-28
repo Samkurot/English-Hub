@@ -1,0 +1,211 @@
+{
+  "id": "way-a2",
+  "versie": 1,
+  "thema": "way",
+  "niveau": "a2",
+  "minuten": 15,
+  "doelwoorden": ["closed", "corridor", "go-through", "across", "how-long", "walk-with"],
+  "hulpwoorden": ["library", "canteen", "playground", "gym"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "jay", "tekst": "Excuse me, Mrs Lane. Can we go this way to the library?", "regie": "beleefd" },
+      { "id": "r2", "wie": "mrs-lane", "tekst": "I'm sorry, the corridor is closed. They're painting the walls.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "jay", "tekst": "Oh. How can we get there?", "regie": "vragend" },
+      { "id": "r4", "wie": "mrs-lane", "tekst": "Go through the canteen and across the playground. Then go through the gym.", "regie": "rustig" },
+      { "id": "r5", "wie": "mia", "tekst": "And then?", "regie": "nadenkend" },
+      { "id": "r6", "wie": "mrs-lane", "tekst": "Then go straight on. The library is in front of you.", "regie": "rustig" },
+      { "id": "r7", "wie": "jay", "tekst": "How long does it take?", "regie": "vragend" },
+      { "id": "r8", "wie": "mrs-lane", "tekst": "About two minutes.", "regie": "vriendelijk" }
+    ],
+    "mia": [{ "id": "r1", "wie": "mia", "tekst": "We go through the canteen and across the playground. And then?", "regie": "vragend" }],
+    "nog-dicht": [{ "id": "r1", "wie": "mrs-lane", "tekst": "The stairs are closed. They're cleaning them.", "regie": "vriendelijk" }],
+    "nog-route": [{ "id": "r1", "wie": "mrs-lane", "tekst": "Go through the gym and across the playground. Then go into the canteen.", "regie": "rustig" }],
+    "nog-duur": [{ "id": "r1", "wie": "adam", "tekst": "How long does it take to get to the station?", "regie": "vragend" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "closed", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "closed", "woord": "closed" },
+        { "id": "canteen", "woord": "canteen" },
+        { "id": "playground", "woord": "playground" },
+        { "id": "gym", "woord": "gym" },
+        { "id": "library", "woord": "library" }
+      ]
+    },
+    {
+      "id": "waarom",
+      "soort": "kies",
+      "hoor": ["gesprek/r1", "gesprek/r2"],
+      "opties": [
+        { "id": "les", "tekst": "There is a lesson in the corridor." },
+        { "id": "verf", "tekst": "People are painting the walls." },
+        { "id": "eten", "tekst": "Students are having lunch there." }
+      ],
+      "goed": "verf",
+      "hint": { "soort": "luister", "regel": "gesprek/r2" },
+      "vraag": "Why is the corridor closed?",
+      "begrip": "closed",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Why are the stairs closed?",
+        "hoor": ["nog-dicht"],
+        "opties": [
+          { "id": "schoon", "tekst": "People are cleaning them." },
+          { "id": "verf", "tekst": "People are painting them." },
+          { "id": "kapot", "tekst": "They are broken." }
+        ],
+        "goed": "schoon"
+      }
+    },
+    {
+      "id": "route",
+      "soort": "volgorde",
+      "hoor": ["gesprek/r4", "gesprek/r6"],
+      "kaarten": [
+        { "id": "gym", "woord": "gym" },
+        { "id": "library", "woord": "library" },
+        { "id": "canteen", "woord": "canteen" },
+        { "id": "playground", "woord": "playground" }
+      ],
+      "goed": ["canteen", "playground", "gym", "library"],
+      "hint": { "soort": "begin" },
+      "begrip": "go-through",
+      "nog": {
+        "soort": "volgorde",
+        "hoor": ["nog-route"],
+        "kaarten": [{ "id": "canteen", "woord": "canteen" }, { "id": "gym", "woord": "gym" }, { "id": "playground", "woord": "playground" }],
+        "goed": ["gym", "playground", "canteen"]
+      }
+    },
+    {
+      "id": "dicht",
+      "soort": "plattegrond",
+      "hoor": ["gesprek/r1", "gesprek/r2"],
+      "opties": ["corridor-left", "corridor-right", "stairs", "canteen"],
+      "goed": "corridor-right",
+      "hint": { "soort": "weg", "route": "library" },
+      "vraag": "Jay and Mia are at the stairs. Which part is closed?",
+      "namen": true,
+      "begrip": "corridor",
+      "nog": {
+        "soort": "plattegrond",
+        "hoor": ["nog-dicht"],
+        "vraag": "Which part is closed?",
+        "opties": ["corridor-left", "corridor-right", "stairs", "gym"],
+        "goed": "stairs",
+        "namen": true
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "take to" },
+        { "id": "w1", "tekst": "How long" },
+        { "id": "w4", "tekst": "get there?" },
+        { "id": "w2", "tekst": "does it" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "how-long",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "get to" },
+          { "id": "w1", "tekst": "How" },
+          { "id": "w4", "tekst": "the library?" },
+          { "id": "w2", "tekst": "can we" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "verder",
+      "soort": "dialoog",
+      "voor": ["mia"],
+      "wie": "jay",
+      "opties": [
+        { "id": "trap", "tekst": "Then we go back to the stairs." },
+        { "id": "gym", "tekst": "Then we go through the gym." },
+        { "id": "eten", "tekst": "Then we have a sandwich." }
+      ],
+      "goed": "gym",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "begrip": "across",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-duur"],
+        "wie": "nina",
+        "opties": [{ "id": "tien", "tekst": "About ten minutes." }, { "id": "links", "tekst": "On the left." }, { "id": "duur", "tekst": "Two euros." }],
+        "goed": "tien"
+      }
+    },
+    {
+      "id": "aanbod",
+      "soort": "kies",
+      "opties": [
+        { "id": "mee", "tekst": "I can walk with you if you like." },
+        { "id": "kan", "tekst": "I can't help you." },
+        { "id": "ken", "tekst": "Everyone knows the office." }
+      ],
+      "goed": "mee",
+      "hint": { "soort": "beleefd" },
+      "vraag": "A new student can't find the office. What is a friendly answer?",
+      "begrip": "walk-with",
+      "nog": {
+        "soort": "kies",
+        "vraag": "You don't know the way. What can you say?",
+        "opties": [
+          { "id": "weet", "tekst": "Go away." },
+          { "id": "vraag", "tekst": "I'm not sure. Let's ask someone." },
+          { "id": "stil", "tekst": "It's nine o'clock." }
+        ],
+        "goed": "vraag"
+      }
+    },
+    {
+      "id": "praten",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "bij": "plattegrond",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [
+            { "titel": "You are at the entrance", "tekst": "You want to go to the library." },
+            { "titel": "Problem", "beelden": ["closed"], "tekst": "The corridor on the right is closed." }
+          ]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "You know another way", "beelden": ["canteen", "playground", "gym", "library"] },
+            { "titel": "It takes", "tekst": "about two minutes" }
+          ]
+        }
+      ],
+      "zinnen": ["How can I get to …?", "Go through …", "Go across …", "How long does it take?"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Excuse me, how can I get to the library? The corridor is closed." },
+        { "rol": "B", "tekst": "Go through the canteen and across the playground. Then go through the gym." },
+        { "rol": "A", "tekst": "Through the canteen, across the playground, through the gym. And then?" },
+        { "rol": "B", "tekst": "Then go straight on. I can walk with you if you like." },
+        { "rol": "A", "tekst": "Thank you! How long does it take?" },
+        { "rol": "B", "tekst": "About two minutes." }
+      ]
+    },
+    {
+      "id": "bericht",
+      "soort": "taak",
+      "vorm": "schrijven",
+      "aan": "a new student",
+      "zinnen": ["Hi …,", "The corridor is …", "Go through …", "It takes …"],
+      "voorbeeld": "Hi Adam,\nThe corridor to the library is closed. Go through the canteen, across the playground and through the gym. Then go straight on.\nIt takes about two minutes.\nJay"
+    }
+  ]
+}

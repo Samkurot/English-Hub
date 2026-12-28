@@ -150,6 +150,7 @@ const PADEN = [
   [/^schrijven\/([a-z0-9]+)\/([a-z]+)(?:-dias)?\.json$/, (m) => `website:writing/${m[1]}-${m[2]}`],
   [/^luisteren\/(?!overzicht\.)[a-z0-9-]+\.(?:json|mp3|pdf)$/, () => 'verzameling:listening'],
   [/^taaldorp\/(?!overzicht\.)[a-z-]+\.json$/, () => 'verzameling:taaldorp'],
+  [/^isk\/(?:lessen|docent)\/[a-z0-9-]+\.json$/, () => 'verzameling:isk'],
   [/^(?:generator\.html|js\/generator\.js)$/, () => 'tool:generator-werkblad'],
   [/^(?:generator-tekst\.html|js\/tekstgenerator\.js)$/, () => 'tool:generator-tekst'],
 ];

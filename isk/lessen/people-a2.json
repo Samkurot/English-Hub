@@ -1,0 +1,217 @@
+{
+  "id": "people-a2",
+  "versie": 1,
+  "thema": "people",
+  "niveau": "a2",
+  "minuten": 15,
+  "doelwoorden": ["forgot-name", "like-doing", "new-here", "introduce", "have-lunch", "guitar"],
+  "hulpwoorden": ["music", "friend", "help"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "nina", "tekst": "Hi! I'm sorry, I've forgotten your name.", "regie": "verlegen" },
+      { "id": "r2", "wie": "adam", "tekst": "No problem. I'm Adam. This is my first week.", "regie": "lachend" },
+      { "id": "r3", "wie": "nina", "tekst": "Thanks, Adam. What do you like doing after school?", "regie": "belangstellend" },
+      { "id": "r4", "wie": "adam", "tekst": "I play the guitar. Is there a music room here?", "regie": "hoopvol" },
+      { "id": "r5", "wie": "nina", "tekst": "Yes, there is. My friend Leo plays the drums there on Tuesdays.", "regie": "enthousiast" },
+      { "id": "r6", "wie": "adam", "tekst": "Really? Can I meet him?", "regie": "blij" },
+      { "id": "r7", "wie": "nina", "tekst": "Of course. Come and have lunch with us.", "regie": "vriendelijk" }
+    ],
+    "nog-vergeten": [{ "id": "r1", "wie": "leo", "tekst": "I'm sorry, I've forgotten where the music room is.", "regie": "verlegen" }],
+    "nog-vraag": [{ "id": "r1", "wie": "mia", "tekst": "Can I bring my drawings to school?", "regie": "hoopvol" }],
+    "nog-hobby": [{ "id": "r1", "wie": "mia", "tekst": "I like taking photos.", "regie": "vrolijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "nice-to-meet", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "friend", "woord": "friend" },
+        { "id": "guitar", "woord": "guitar" },
+        { "id": "music", "woord": "music" },
+        { "id": "introduce", "woord": "introduce" }
+      ]
+    },
+    {
+      "id": "probleem",
+      "soort": "kies",
+      "hoor": ["gesprek/r1", "gesprek/r2"],
+      "opties": [
+        { "id": "lokaal", "tekst": "She can't find her classroom." },
+        { "id": "naam", "tekst": "She doesn't remember Adam's name." },
+        { "id": "muziek", "tekst": "She doesn't like music." }
+      ],
+      "goed": "naam",
+      "hint": { "soort": "luister", "regel": "gesprek/r1" },
+      "vraag": "What is Nina's problem?",
+      "begrip": "forgot-name",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What is Leo's problem?",
+        "hoor": ["nog-vergeten"],
+        "opties": [
+          { "id": "lokaal", "tekst": "He doesn't know where the music room is." },
+          { "id": "naam", "tekst": "He doesn't remember a name." },
+          { "id": "drum", "tekst": "He can't play the drums." }
+        ],
+        "goed": "lokaal"
+      }
+    },
+    {
+      "id": "weten",
+      "soort": "kies",
+      "hoor": ["gesprek/r4"],
+      "opties": [
+        { "id": "muziek", "tekst": "if there is a music room" },
+        { "id": "tijd", "tekst": "when school starts" },
+        { "id": "eten", "tekst": "where he can have lunch" }
+      ],
+      "goed": "muziek",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "What does Adam want to know about the school?",
+      "begrip": "guitar",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Mia want to know?",
+        "hoor": ["nog-vraag"],
+        "opties": [
+          { "id": "tijd", "tekst": "when the lesson starts" },
+          { "id": "foto", "tekst": "if she can bring her drawings" },
+          { "id": "wie", "tekst": "who can draw" }
+        ],
+        "goed": "foto"
+      }
+    },
+    {
+      "id": "beleefd",
+      "soort": "kies",
+      "opties": [
+        { "id": "wie", "tekst": "Who are you?" },
+        { "id": "moeilijk", "tekst": "Your name is too difficult." },
+        { "id": "sorry", "tekst": "I'm sorry, I've forgotten your name." }
+      ],
+      "goed": "sorry",
+      "hint": { "soort": "beleefd" },
+      "vraag": "You don't remember someone's name. What can you say?",
+      "begrip": "forgot-name",
+      "nog": {
+        "soort": "kies",
+        "vraag": "You didn't hear someone's name. What can you say?",
+        "opties": [
+          { "id": "nog", "tekst": "Sorry, can you say your name again, please?" },
+          { "id": "wat", "tekst": "What?" },
+          { "id": "niet", "tekst": "I don't want to know." }
+        ],
+        "goed": "nog"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "after" },
+        { "id": "w1", "tekst": "What do you" },
+        { "id": "w4", "tekst": "school?" },
+        { "id": "w2", "tekst": "like doing" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "like-doing",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "at the" },
+          { "id": "w1", "tekst": "What do you" },
+          { "id": "w4", "tekst": "weekend?" },
+          { "id": "w2", "tekst": "like doing" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "vervolg",
+      "soort": "koppel",
+      "links": [{ "id": "gitaar", "tekst": "I play the guitar." }, { "id": "nieuw", "tekst": "I'm new here." }, { "id": "koken", "tekst": "I like cooking." }],
+      "rechts": [
+        { "id": "v-koken", "tekst": "What do you like to cook?" },
+        { "id": "v-gitaar", "tekst": "How often do you play?" },
+        { "id": "v-nieuw", "tekst": "Can I show you the school?" }
+      ],
+      "paren": { "gitaar": "v-gitaar", "nieuw": "v-nieuw", "koken": "v-koken" },
+      "hint": { "soort": "paar" },
+      "begrip": "like-doing",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-hobby"],
+        "wie": "adam",
+        "opties": [
+          { "id": "foto", "tekst": "What do you take photos of?" },
+          { "id": "kook", "tekst": "What do you like to cook?" },
+          { "id": "uur", "tekst": "What time does it start?" }
+        ],
+        "goed": "foto"
+      }
+    },
+    {
+      "id": "voorstellen",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "nina", "delen": ["Leo, ", { "gat": "g1" }, " is Adam. He is new here."] },
+        { "wie": "nina", "delen": ["He ", { "gat": "g2" }, " the guitar."] },
+        { "wie": "nina", "delen": ["He would like to ", { "gat": "g3" }, " you."] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "meet" }, { "id": "w1", "tekst": "this" }, { "id": "w4", "tekst": "play" }, { "id": "w2", "tekst": "plays" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "introduce",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "meet" },
+          { "id": "w1", "tekst": "Adam" },
+          { "id": "w4", "tekst": "your friends." },
+          { "id": "w2", "tekst": "would like to" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "praten",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [
+            { "titel": "You are", "beelden": ["nina"], "tekst": "Nina" },
+            { "titel": "Introduce", "beelden": ["adam"], "tekst": "Adam. He is new. He plays the guitar." }
+          ]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "You are", "beelden": ["leo"], "tekst": "Leo" },
+            { "titel": "You like", "beelden": ["music"], "tekst": "You play the drums on Tuesdays." }
+          ]
+        }
+      ],
+      "zinnen": ["Leo, this is …", "He is new here. He likes …", "What do you like doing …?", "Nice to meet you!"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Leo, this is Adam. He is new here. He plays the guitar." },
+        { "rol": "B", "tekst": "Nice to meet you, Adam! I play the drums. How often do you play the guitar?" },
+        { "rol": "A", "tekst": "He plays every day. Can he come to the music room on Tuesday?" },
+        { "rol": "B", "tekst": "Sure! Let's have lunch first." }
+      ]
+    },
+    {
+      "id": "bericht",
+      "soort": "taak",
+      "vorm": "schrijven",
+      "aan": "Adam",
+      "zinnen": ["Hi Adam,", "Would you like to …?", "We meet at …", "See you …"],
+      "voorbeeld": "Hi Adam,\nWould you like to have lunch with Leo and me? We meet in the canteen at half past twelve.\nSee you there,\nNina"
+    }
+  ]
+}

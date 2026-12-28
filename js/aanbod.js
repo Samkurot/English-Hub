@@ -75,7 +75,7 @@
   const LESSEN = ['verzameling:grammar', 'verzameling:reading', 'verzameling:writing'];
   const zonderGratis = (tekst) => (tekst.match(/[^.!?\n]+[.!?]?/g) ?? []).filter((zin) => !/gratis|zonder account/i.test(zin)).join('').trim();
   // Welke regel hoort bij deze pagina?
-  const HOORT_BIJ = [[/^(les|student|a1|a2|b1|b2)\.html/, 'verzameling:grammar'], [/^(lezen|leesles)\.html/, 'verzameling:reading'], [/^(schrijven|schrijfles|schrijfopdracht)\.html/, 'verzameling:writing'], [/^(luisteren|luisterles)\.html/, 'verzameling:listening'], [/^taaldorp(-docent)?\.html/, 'verzameling:taaldorp'], [/^powerpoints\.html/, 'verzameling:powerpoint'],
+  const HOORT_BIJ = [[/^(les|student|a1|a2|b1|b2)\.html/, 'verzameling:grammar'], [/^(lezen|leesles)\.html/, 'verzameling:reading'], [/^(schrijven|schrijfles|schrijfopdracht)\.html/, 'verzameling:writing'], [/^(luisteren|luisterles)\.html/, 'verzameling:listening'], [/^taaldorp(-docent)?\.html/, 'verzameling:taaldorp'], [/^isk(-docent)?\.html/, 'verzameling:isk'], [/^powerpoints\.html/, 'verzameling:powerpoint'],
     [/^werkbladen\.html/, 'verzameling:werkbladen'], [/^lezen-docent\.html/, 'verzameling:leesbladen'], [/^schrijven-(docent|onderbouwing)\.html/, 'verzameling:schrijfbladen'], [/^generator\.html/, 'tool:generator-werkblad'], [/^generator-tekst\.html/, 'tool:generator-tekst']];
   async function toonToegang({ vrij }) {
     const sleutel = HOORT_BIJ.find(([pagina]) => pagina.test(hier))?.[1];

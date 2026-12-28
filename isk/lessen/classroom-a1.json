@@ -1,0 +1,180 @@
+{
+  "id": "classroom-a1",
+  "versie": 1,
+  "thema": "classroom",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["pencil", "havent-got", "borrow", "here-you-are", "scissors", "glue"],
+  "hulpwoorden": ["ruler", "rubber", "please"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "mia", "tekst": "Oh, I haven't got a pencil.", "regie": "zacht, aarzelend" },
+      { "id": "r2", "wie": "jay", "tekst": "I've got two.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "mia", "tekst": "Can I borrow one, please?", "regie": "vragend" },
+      { "id": "r4", "wie": "jay", "tekst": "Of course. Here you are.", "regie": "behulpzaam" },
+      { "id": "r5", "wie": "mia", "tekst": "Thanks!", "regie": "opgelucht" }
+    ],
+    "nog-nodig": [{ "id": "r1", "wie": "leo", "tekst": "I haven't got a ruler.", "regie": "aarzelend" }],
+    "nog-tel": [{ "id": "r1", "wie": "nina", "tekst": "I've got three.", "regie": "vriendelijk" }],
+    "nog-wil": [{ "id": "r1", "wie": "leo", "tekst": "Can I borrow your ruler, please?", "regie": "vragend" }],
+    "nog-antwoord": [{ "id": "r1", "wie": "nina", "tekst": "Can I borrow your glue stick, please?", "regie": "vragend" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "borrow", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "pencil", "woord": "pencil" },
+        { "id": "borrow", "woord": "borrow" },
+        { "id": "scissors", "woord": "scissors" },
+        { "id": "glue", "woord": "glue" }
+      ]
+    },
+    {
+      "id": "mist",
+      "soort": "kies",
+      "hoor": ["gesprek"],
+      "opties": [{ "id": "rubber", "woord": "rubber" }, { "id": "pencil", "woord": "pencil", "beeld": "pencil-b" }, { "id": "pen", "woord": "pen" }],
+      "goed": "pencil",
+      "hint": { "soort": "verschil" },
+      "vraag": "What does Mia need?",
+      "begrip": "havent-got",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Leo need?",
+        "hoor": ["nog-nodig"],
+        "opties": [{ "id": "ruler", "woord": "ruler", "beeld": "ruler-b" }, { "id": "book", "woord": "book" }, { "id": "scissors", "woord": "scissors" }],
+        "goed": "ruler"
+      }
+    },
+    {
+      "id": "hoeveel",
+      "soort": "kies",
+      "hoor": ["gesprek/r2"],
+      "opties": [{ "id": "pencils-3", "woord": "pencils-3" }, { "id": "pencils-1", "woord": "pencils-1" }, { "id": "pencils-2", "woord": "pencils-2" }],
+      "goed": "pencils-2",
+      "hint": { "soort": "tel", "regel": "gesprek/r2" },
+      "vraag": "How many pencils has Jay got?",
+      "begrip": "pencils-2",
+      "nog": {
+        "soort": "kies",
+        "vraag": "How many pencils has Nina got?",
+        "hoor": ["nog-tel"],
+        "opties": [{ "id": "pencils-2", "woord": "pencils-2" }, { "id": "pencils-3", "woord": "pencils-3" }, { "id": "pencils-1", "woord": "pencils-1" }],
+        "goed": "pencils-3"
+      }
+    },
+    {
+      "id": "wil",
+      "soort": "kies",
+      "hoor": ["gesprek/r3"],
+      "opties": [
+        { "id": "koop", "tekst": "She wants to buy a pencil." },
+        { "id": "leen", "tekst": "She wants to borrow a pencil." },
+        { "id": "zoek", "tekst": "She wants to find her book." }
+      ],
+      "goed": "leen",
+      "hint": { "soort": "woord", "woord": "borrow" },
+      "vraag": "What does Mia want to do?",
+      "begrip": "borrow",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Leo want to do?",
+        "hoor": ["nog-wil"],
+        "opties": [
+          { "id": "leen", "tekst": "He wants to borrow a ruler." },
+          { "id": "geef", "tekst": "He wants to give Mia a ruler." },
+          { "id": "teken", "tekst": "He wants to draw a ruler." }
+        ],
+        "goed": "leen"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [{ "id": "w3", "tekst": "a pencil," }, { "id": "w1", "tekst": "Can I" }, { "id": "w4", "tekst": "please?" }, { "id": "w2", "tekst": "borrow" }],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "borrow",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "your ruler," },
+          { "id": "w1", "tekst": "Can I" },
+          { "id": "w4", "tekst": "please?" },
+          { "id": "w2", "tekst": "borrow" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "antwoord",
+      "soort": "dialoog",
+      "voor": ["gesprek/r3"],
+      "wie": "jay",
+      "opties": [
+        { "id": "klok", "tekst": "It's nine o'clock." },
+        { "id": "geef", "tekst": "Of course. Here you are." },
+        { "id": "naam", "tekst": "My name is Jay." }
+      ],
+      "goed": "geef",
+      "hint": { "soort": "past" },
+      "begrip": "here-you-are",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-antwoord"],
+        "wie": "jay",
+        "opties": [
+          { "id": "geef", "tekst": "Yes, here you are." },
+          { "id": "klas", "tekst": "I'm in class 1B." },
+          { "id": "dag", "tekst": "Goodbye, teacher." }
+        ],
+        "goed": "geef"
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "mia", "delen": ["I ", { "gat": "g1" }, " got a rubber."] },
+        { "wie": "mia", "delen": ["Can I ", { "gat": "g2" }, " one, please?"] },
+        { "wie": "jay", "delen": ["Of course. ", { "gat": "g3" }, " you are."] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "Here" }, { "id": "w1", "tekst": "haven't" }, { "id": "w4", "tekst": "like" }, { "id": "w2", "tekst": "borrow" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "havent-got",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "a glue stick." }, { "id": "w1", "tekst": "I" }, { "id": "w2", "tekst": "haven't got" }],
+        "goed": ["w1", "w2", "w3"]
+      }
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "You need", "beelden": ["scissors"] }, { "titel": "You have got", "beelden": ["glue", "glue-b"] }]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "You need", "beelden": ["glue"] }, { "titel": "You have got", "beelden": ["scissors", "scissors-b"] }]
+        }
+      ],
+      "zinnen": ["I haven't got …", "Can I borrow …, please?", "Of course. Here you are.", "Thanks!"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Oh, I haven't got any scissors. Can I borrow yours, please?" },
+        { "rol": "B", "tekst": "Of course. I've got two pairs. Here you are." },
+        { "rol": "A", "tekst": "Thanks!" },
+        { "rol": "B", "tekst": "Can I borrow a glue stick, please?" },
+        { "rol": "A", "tekst": "Yes, here you are." }
+      ]
+    }
+  ]
+}

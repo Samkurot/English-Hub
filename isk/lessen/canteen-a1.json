@@ -1,0 +1,197 @@
+{
+  "id": "canteen-a1",
+  "versie": 1,
+  "thema": "canteen",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["can-i-have", "how-much", "thats-all", "sandwich", "water", "juice"],
+  "hulpwoorden": ["salad", "pasta", "pay"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "mr-park", "tekst": "Hello! What would you like?", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "nina", "tekst": "Can I have a cheese sandwich, please?", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "mr-park", "tekst": "Sure. Anything to drink?", "regie": "vragend" },
+      { "id": "r4", "wie": "nina", "tekst": "Yes, water, please. How much is it?", "regie": "vragend" },
+      { "id": "r5", "wie": "mr-park", "tekst": "That's three euros fifty.", "regie": "rustig" },
+      { "id": "r6", "wie": "nina", "tekst": "Here you are.", "regie": "vriendelijk" },
+      { "id": "r7", "wie": "mr-park", "tekst": "Thank you. Enjoy your lunch!", "regie": "vrolijk" }
+    ],
+    "nogiets": [{ "id": "r1", "wie": "mr-park", "tekst": "Anything else?", "regie": "vragend" }],
+    "nog-eten": [{ "id": "r1", "wie": "leo", "tekst": "Can I have the pasta, please?", "regie": "vriendelijk" }],
+    "nog-drink": [{ "id": "r1", "wie": "mia", "tekst": "I'd like an apple juice, please.", "regie": "vriendelijk" }],
+    "nog-prijs": [{ "id": "r1", "wie": "mr-park", "tekst": "That's two euros fifty.", "regie": "rustig" }],
+    "nog-wat": [{ "id": "r1", "wie": "mr-park", "tekst": "Hello! What would you like?", "regie": "vriendelijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "canteen", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "sandwich", "woord": "sandwich" },
+        { "id": "salad", "woord": "salad" },
+        { "id": "pasta", "woord": "pasta" },
+        { "id": "water", "woord": "water" },
+        { "id": "juice", "woord": "juice" }
+      ]
+    },
+    {
+      "id": "eten",
+      "soort": "kies",
+      "hoor": ["gesprek/r1", "gesprek/r2"],
+      "opties": [{ "id": "pasta", "woord": "pasta" }, { "id": "soup", "woord": "soup" }, { "id": "sandwich", "woord": "sandwich", "beeld": "sandwich-b" }],
+      "goed": "sandwich",
+      "hint": { "soort": "verschil" },
+      "vraag": "What does Nina want to eat?",
+      "begrip": "sandwich",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Leo want to eat?",
+        "hoor": ["nog-eten"],
+        "opties": [{ "id": "salad", "woord": "salad" }, { "id": "pasta", "woord": "pasta" }, { "id": "soup", "woord": "soup", "beeld": "soup-b" }],
+        "goed": "pasta"
+      }
+    },
+    {
+      "id": "drinken",
+      "soort": "kies",
+      "hoor": ["gesprek/r3", "gesprek/r4"],
+      "opties": [{ "id": "water", "woord": "water", "beeld": "water-b" }, { "id": "juice", "woord": "juice" }, { "id": "apple", "woord": "apple" }],
+      "goed": "water",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "What does Nina buy too?",
+      "begrip": "water",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Mia want?",
+        "hoor": ["nog-drink"],
+        "opties": [{ "id": "apple", "woord": "apple", "beeld": "apple-b" }, { "id": "water", "woord": "water" }, { "id": "juice", "woord": "juice" }],
+        "goed": "juice"
+      }
+    },
+    {
+      "id": "prijs",
+      "soort": "kies",
+      "hoor": ["gesprek/r5"],
+      "opties": [
+        { "id": "530", "tekst": "€5.30", "zeg": "five euros thirty" },
+        { "id": "350", "tekst": "€3.50", "zeg": "three euros fifty" },
+        { "id": "315", "tekst": "€3.15", "zeg": "three euros fifteen" }
+      ],
+      "goed": "350",
+      "hint": { "soort": "luister", "regel": "gesprek/r5" },
+      "vraag": "How much is it?",
+      "bij": "menu",
+      "begrip": "how-much",
+      "nog": {
+        "soort": "kies",
+        "vraag": "How much is it?",
+        "hoor": ["nog-prijs"],
+        "opties": [
+          { "id": "215", "tekst": "€2.15", "zeg": "two euros fifteen" },
+          { "id": "520", "tekst": "€5.20", "zeg": "five euros twenty" },
+          { "id": "250", "tekst": "€2.50", "zeg": "two euros fifty" }
+        ],
+        "goed": "250"
+      }
+    },
+    {
+      "id": "bestel",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "and an apple juice," },
+        { "id": "w1", "tekst": "Can I have" },
+        { "id": "w4", "tekst": "please?" },
+        { "id": "w2", "tekst": "a salad" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "can-i-have",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "and a water," },
+          { "id": "w1", "tekst": "Can I have" },
+          { "id": "w4", "tekst": "please?" },
+          { "id": "w2", "tekst": "the pasta" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "nogiets",
+      "soort": "dialoog",
+      "voor": ["nogiets"],
+      "wie": "nina",
+      "opties": [
+        { "id": "klas", "tekst": "I'm in class 1B." },
+        { "id": "alles", "tekst": "No, that's all, thanks." },
+        { "id": "links", "tekst": "It's on the left." }
+      ],
+      "goed": "alles",
+      "hint": { "soort": "past" },
+      "begrip": "thats-all",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-wat"],
+        "wie": "leo",
+        "opties": [
+          { "id": "soep", "tekst": "Can I have the soup, please?" },
+          { "id": "geld", "tekst": "That's two euros." },
+          { "id": "naam", "tekst": "My name is Mr Park." }
+        ],
+        "goed": "soep"
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "mia", "delen": ["Can I ", { "gat": "g1" }, " a sandwich, please?"] },
+        { "wie": "mia", "delen": ["How ", { "gat": "g2" }, " is it?"] },
+        { "wie": "mr-park", "delen": ["Two ", { "gat": "g3" }, " fifty."] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "euros" }, { "id": "w1", "tekst": "have" }, { "id": "w4", "tekst": "many" }, { "id": "w2", "tekst": "much" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "how-much",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "the salad," },
+          { "id": "w1", "tekst": "How much" },
+          { "id": "w4", "tekst": "please?" },
+          { "id": "w2", "tekst": "is" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "bij": "menu",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "You are a customer", "tekst": "Choose something to eat and something to drink from the menu." }]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "You work in the canteen", "beelden": ["canteen"], "tekst": "Say hello. Take the order. Say the price." }]
+        }
+      ],
+      "zinnen": ["What would you like?", "Can I have …, please?", "How much is it?", "That's …"],
+      "voorbeeld": [
+        { "rol": "B", "tekst": "Hello! What would you like?" },
+        { "rol": "A", "tekst": "Can I have the soup and an apple, please?" },
+        { "rol": "B", "tekst": "Sure. Anything else?" },
+        { "rol": "A", "tekst": "No, that's all. How much is it?" },
+        { "rol": "B", "tekst": "That's two euros fifty." },
+        { "rol": "A", "tekst": "Here you are. Thank you!" }
+      ]
+    }
+  ]
+}

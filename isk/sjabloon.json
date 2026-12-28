@@ -1,0 +1,125 @@
+{
+  "uitleg": "Dit is een voorbeeld van een les op A1. Kopieer dit bestand naar de map lessen, geef het een nieuwe naam en verander de inhoud. De regels met \"uitleg\" mag je weglaten: de website leest ze niet. Meer uitleg staat in LEES-MIJ.md.",
+  "id": "sjabloon-a1",
+  "versie": 1,
+  "thema": "sjabloon",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["borrow", "scissors", "glue", "here-you-are"],
+  "hulpwoorden": ["pencil", "ruler"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "nina", "tekst": "Leo, I haven't got a ruler.", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "leo", "tekst": "I've got two rulers. Here you are.", "regie": "behulpzaam" },
+      { "id": "r3", "wie": "nina", "tekst": "Thank you, Leo!", "regie": "blij" }
+    ]
+  },
+  "stappen": [
+    {
+      "uitleg": "Stap 1 is altijd \"kijk\": plaatjes met woorden, en als je wilt een gesprek.",
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "borrow", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "ruler", "woord": "ruler" },
+        { "id": "pencil", "woord": "pencil" },
+        { "id": "scissors", "woord": "scissors" },
+        { "id": "glue", "woord": "glue" }
+      ]
+    },
+    {
+      "uitleg": "Luisteren en een plaatje kiezen. \"gesprek/r1\" is regel r1 van de tekst \"gesprek\". \"begrip\" is het woord waar deze oefening over gaat.",
+      "id": "mist",
+      "soort": "kies",
+      "hoor": ["gesprek/r1"],
+      "vraag": "What does Nina need?",
+      "opties": [{ "id": "pencil", "woord": "pencil" }, { "id": "ruler", "woord": "ruler" }, { "id": "glue", "woord": "glue" }],
+      "goed": "ruler",
+      "begrip": "ruler",
+      "hint": { "soort": "verschil" }
+    },
+    {
+      "uitleg": "Luisteren en een zin kiezen. Schrijf bij \"nog\" zelf een tweede oefening. Die komt na twee fouten.",
+      "id": "hoeveel",
+      "soort": "kies",
+      "hoor": ["gesprek/r2"],
+      "vraag": "What has Leo got?",
+      "opties": [{ "id": "een", "tekst": "one ruler" }, { "id": "twee", "tekst": "two rulers" }, { "id": "pen", "tekst": "two pencils" }],
+      "goed": "twee",
+      "begrip": "ruler",
+      "hint": { "soort": "luister", "regel": "gesprek/r2" },
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Leo say?",
+        "hoor": ["gesprek/r2"],
+        "opties": [{ "id": "geef", "tekst": "Here you are." }, { "id": "nee", "tekst": "Sorry, no." }],
+        "goed": "geef"
+      }
+    },
+    {
+      "uitleg": "Twee kaarten die bij elkaar horen.",
+      "id": "koppel",
+      "soort": "koppel",
+      "links": [{ "id": "knip", "tekst": "I want to cut paper." }, { "id": "plak", "tekst": "I want to stick paper." }],
+      "rechts": [{ "id": "b-glue", "woord": "glue" }, { "id": "b-scissors", "woord": "scissors" }],
+      "paren": { "knip": "b-scissors", "plak": "b-glue" },
+      "begrip": "scissors",
+      "hint": { "soort": "paar" }
+    },
+    {
+      "uitleg": "Een zin maken. Zet de kaarten door elkaar. In \"goed\" staan ze in de goede volgorde.",
+      "id": "zin",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "the scissors," },
+        { "id": "w1", "tekst": "Can I" },
+        { "id": "w4", "tekst": "please?" },
+        { "id": "w2", "tekst": "borrow" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "begrip": "borrow",
+      "hint": { "soort": "begin" }
+    },
+    {
+      "uitleg": "Een antwoord in een gesprek. \"voor\" is wat je eerst hoort, \"wie\" is de persoon die antwoord geeft.",
+      "id": "antwoord",
+      "soort": "dialoog",
+      "voor": ["gesprek/r2"],
+      "wie": "nina",
+      "opties": [{ "id": "dank", "tekst": "Thank you!" }, { "id": "tijd", "tekst": "It's nine o'clock." }, { "id": "naam", "tekst": "I'm Nina." }],
+      "goed": "dank",
+      "begrip": "here-you-are",
+      "hint": { "soort": "past" },
+      "nog": {
+        "uitleg": "Het woord bij \"begrip\" heeft hier geen plaatje. Dan kan de website zelf geen tweede oefening maken, en schrijf je er een.",
+        "soort": "dialoog",
+        "voor": ["gesprek/r1"],
+        "wie": "leo",
+        "opties": [{ "id": "hier", "tekst": "Here you are." }, { "id": "hallo", "tekst": "Good morning." }],
+        "goed": "hier"
+      }
+    },
+    {
+      "uitleg": "Woorden invullen. Elke lege plek heeft een naam, zoals g1. In \"goed\" staat welk woord daar hoort.",
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [{ "wie": "nina", "delen": ["Can I ", { "gat": "g1" }, " your glue?"] }, { "wie": "leo", "delen": ["Yes. ", { "gat": "g2" }, " you are."] }],
+      "woorden": [{ "id": "w3", "tekst": "like" }, { "id": "w2", "tekst": "Here" }, { "id": "w1", "tekst": "borrow" }],
+      "goed": { "g1": "w1", "g2": "w2" },
+      "begrip": "borrow",
+      "hint": { "soort": "gat" }
+    },
+    {
+      "uitleg": "De eindtaak. De drie zinnen met uitleg staan in de taalbestanden, bij \"taken\". Het voorbeeld ziet de leerling pas na de eigen poging.",
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        { "id": "a", "kop": "Student A", "vakken": [{ "titel": "You need", "beelden": ["glue"] }] },
+        { "id": "b", "kop": "Student B", "vakken": [{ "titel": "You have got", "beelden": ["glue"] }] }
+      ],
+      "zinnen": ["I haven't got …", "Can I borrow …, please?", "Here you are."],
+      "voorbeeld": [{ "rol": "A", "tekst": "I haven't got a glue stick. Can I borrow one, please?" }, { "rol": "B", "tekst": "Of course. Here you are." }]
+    }
+  ]
+}

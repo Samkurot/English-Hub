@@ -20,8 +20,8 @@
     if (!r.ok) throw Object.assign(new Error(uit.nl || 'Er ging iets mis. Probeer het nog een keer.'), { code: uit.code, status: r.status, naar: uit.naar });
     return uit;
   }
-  const lees = (bak, naam) => { try { return JSON.parse(bak.getItem(naam)); } catch { return null; } };
-  const zet = (bak, naam, waarde) => { try { bak.setItem(naam, JSON.stringify(waarde)); } catch { /* de browser bewaart niets: dan werkt de rest nog */ } };
+  const lees = (bak, naam) => { try { return JSON.parse(window[bak].getItem(naam)); } catch { return null; } };
+  const zet = (bak, naam, waarde) => { try { window[bak].setItem(naam, JSON.stringify(waarde)); } catch { /* de browser bewaart niets: dan werkt de rest nog */ } };
   function toonFout(vak, tekst, veld) { vak.textContent = tekst; vak.hidden = !tekst; if (veld) { veld.setAttribute('aria-invalid', tekst ? 'true' : 'false'); if (tekst) veld.focus(); } }
   // Tijdens het versturen kan een knop niet nog een keer
   async function metKnop(knop, bezig, werk) { const oud = knop.innerHTML; knop.disabled = true; knop.textContent = bezig; try { return await werk(); } finally { knop.disabled = false; knop.innerHTML = oud; } }
@@ -103,21 +103,21 @@
   // ---------- Terug naar dezelfde plek in de lijst ----------
   // Alleen in dit tabblad: het adres van de lijst en hoe ver je naar beneden was. Verder niets.
   const LIJST = /^\/(voorvertoning\/lesmateriaal|lesmateriaal|lespakketten|powerpoints|werkbladen|c1-c2(\/[a-z0-9-]+)?|gratis)(\?|$)/;
-  function onthoudPlek() { for (const a of $$('.wuitslag a[href^="/lesmateriaal/"], .wuitslag a[href^="/voorvertoning/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet(sessionStorage, 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
+  function onthoudPlek() { for (const a of $$('.wuitslag a[href^="/lesmateriaal/"], .wuitslag a[href^="/voorvertoning/"], .wexamen a[href^="/lesmateriaal/"]')) a.addEventListener('click', () => zet('sessionStorage', 'eh-lijst', { adres: location.pathname + location.search, plek: Math.round(scrollY) })); }
   const terug = $('a[data-terug]');
-  if (terug) { const l = lees(sessionStorage, 'eh-lijst'); if (l && LIJST.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet(sessionStorage, 'eh-terug', l)); } }
-  if ($('.wlijst') || document.body.classList.contains('wlijst')) { const l = lees(sessionStorage, 'eh-terug'); if (l && l.adres === location.pathname + location.search) requestAnimationFrame(() => scrollTo(0, l.plek)); try { sessionStorage.removeItem('eh-terug'); } catch { /* mag */ } }
+  if (terug) { const l = lees('sessionStorage', 'eh-lijst'); if (l && LIJST.test(l.adres)) { terug.href = l.adres; if (l.adres.includes('?')) $('span:last-child', terug).textContent = 'Terug naar je zoekresultaten'; terug.addEventListener('click', () => zet('sessionStorage', 'eh-terug', l)); } }
+  if ($('.wlijst') || document.body.classList.contains('wlijst')) { const l = lees('sessionStorage', 'eh-terug'); if (l && l.adres === location.pathname + location.search) requestAnimationFrame(() => scrollTo(0, l.plek)); try { sessionStorage.removeItem('eh-terug'); } catch { /* mag */ } }
 
 
   // ==================== BEWAREN OP DIT APPARAAT ====================
 
-  const BAK = 'eh-bewaard', bewaard = () => { const x = lees(localStorage, BAK); return Array.isArray(x) ? x.filter((s) => /^[a-z0-9-]{1,80}$/.test(s)) : []; };
+  const BAK = 'eh-bewaard', bewaard = () => { const x = lees('localStorage', BAK); return Array.isArray(x) ? x.filter((s) => /^[a-z0-9-]{1,80}$/.test(s)) : []; };
   function bewaarknoppen(bij) {
     for (const knop of $$('[data-bewaar]', bij)) {
       if (!knop.hidden) continue;
       const slug = knop.dataset.bewaar, teken = () => { const aan = bewaard().includes(slug); knop.setAttribute('aria-pressed', String(aan)); knop.title = aan ? 'Bewaard. Klik om weg te halen.' : 'Bewaar op dit apparaat'; };
       knop.hidden = false; teken();
-      knop.addEventListener('click', () => { const nu = bewaard(); zet(localStorage, BAK, nu.includes(slug) ? nu.filter((s) => s !== slug) : [slug, ...nu].slice(0, 60)); for (const k of $$(`[data-bewaar="${slug}"]`)) { const aan = bewaard().includes(slug); k.setAttribute('aria-pressed', String(aan)); } teken(); toonBewaardlink(); });
+      knop.addEventListener('click', () => { const nu = bewaard(); zet('localStorage', BAK, nu.includes(slug) ? nu.filter((s) => s !== slug) : [slug, ...nu].slice(0, 60)); for (const k of $$(`[data-bewaar="${slug}"]`)) { const aan = bewaard().includes(slug); k.setAttribute('aria-pressed', String(aan)); } teken(); toonBewaardlink(); });
     }
   }
   // Alleen op de lijst zelf, en alleen als er iets is bewaard. Het menu blijft altijd hetzelfde.

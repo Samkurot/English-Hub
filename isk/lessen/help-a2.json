@@ -1,0 +1,213 @@
+{
+  "id": "help-a2",
+  "versie": 1,
+  "thema": "help",
+  "niveau": "a2",
+  "minuten": 15,
+  "doelwoorden": ["could-you", "not-sure", "compare", "hand-in", "explain", "homework"],
+  "hulpwoorden": ["question", "example", "exercise"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "nina", "tekst": "Excuse me, Ms Hill. I wasn't here yesterday. Could you help me with the homework?", "regie": "beleefd" },
+      { "id": "r2", "wie": "ms-hill", "tekst": "Of course. Which part is difficult?", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "nina", "tekst": "I understand questions one and two, but I'm not sure about question three.", "regie": "aarzelend" },
+      {
+        "id": "r4",
+        "wie": "ms-hill",
+        "tekst": "In question three, you compare two schools. You write what is the same and what is different.",
+        "regie": "rustig"
+      },
+      { "id": "r5", "wie": "nina", "tekst": "OK, thank you. When do I have to hand it in?", "regie": "opgelucht" },
+      { "id": "r6", "wie": "ms-hill", "tekst": "On Thursday, before the first lesson.", "regie": "vriendelijk" }
+    ],
+    "nog-deel": [{ "id": "r1", "wie": "jay", "tekst": "I can do exercise one, but exercise two is difficult.", "regie": "aarzelend" }],
+    "nog-doen": [{ "id": "r1", "wie": "ms-hill", "tekst": "Explain your answer. Write why you think so.", "regie": "rustig" }],
+    "nog-dag": [{ "id": "r1", "wie": "ms-hill", "tekst": "Please hand it in on Tuesday, after the break.", "regie": "rustig" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "homework", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "homework", "woord": "homework" },
+        { "id": "question", "woord": "question" },
+        { "id": "example", "woord": "example" },
+        { "id": "help", "woord": "help" }
+      ]
+    },
+    {
+      "id": "welk",
+      "soort": "kies",
+      "hoor": ["gesprek/r3"],
+      "opties": [
+        { "id": "1", "tekst": "question 1", "zeg": "question one" },
+        { "id": "2", "tekst": "question 2", "zeg": "question two" },
+        { "id": "3", "tekst": "question 3", "zeg": "question three" }
+      ],
+      "goed": "3",
+      "hint": { "soort": "luister", "regel": "gesprek/r3" },
+      "vraag": "Which question is difficult for Nina?",
+      "begrip": "not-sure",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Which exercise is difficult for Jay?",
+        "hoor": ["nog-deel"],
+        "opties": [
+          { "id": "2", "tekst": "exercise 2", "zeg": "exercise two" },
+          { "id": "1", "tekst": "exercise 1", "zeg": "exercise one" },
+          { "id": "3", "tekst": "exercise 3", "zeg": "exercise three" }
+        ],
+        "goed": "2"
+      }
+    },
+    {
+      "id": "doen",
+      "soort": "kies",
+      "hoor": ["gesprek/r4"],
+      "opties": [
+        { "id": "teken", "tekst": "draw two schools" },
+        { "id": "kies", "tekst": "choose the best school" },
+        { "id": "schrijf", "tekst": "write what is the same and what is different" }
+      ],
+      "goed": "schrijf",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "What does Nina have to do in question three?",
+      "begrip": "compare",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What do you have to do?",
+        "hoor": ["nog-doen"],
+        "opties": [{ "id": "waarom", "tekst": "write why" }, { "id": "wie", "tekst": "write your name" }, { "id": "lees", "tekst": "read the text again" }],
+        "goed": "waarom"
+      }
+    },
+    {
+      "id": "wanneer",
+      "soort": "kies",
+      "hoor": ["gesprek/r5", "gesprek/r6"],
+      "opties": [{ "id": "di", "tekst": "on Tuesday" }, { "id": "do", "tekst": "on Thursday" }, { "id": "mo", "tekst": "tomorrow" }],
+      "goed": "do",
+      "hint": { "soort": "luister", "regel": "gesprek/r6" },
+      "vraag": "When does Nina have to hand it in?",
+      "begrip": "hand-in",
+      "nog": {
+        "soort": "kies",
+        "vraag": "When do you have to hand it in?",
+        "hoor": ["nog-dag"],
+        "opties": [
+          { "id": "voor", "tekst": "on Tuesday, before the break" },
+          { "id": "na", "tekst": "on Tuesday, after the break" },
+          { "id": "do", "tekst": "on Thursday, after the break" }
+        ],
+        "goed": "na"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [{ "id": "w3", "tekst": "hand" }, { "id": "w1", "tekst": "When" }, { "id": "w4", "tekst": "it in?" }, { "id": "w2", "tekst": "do I have to" }],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "hand-in",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "write" },
+          { "id": "w1", "tekst": "What" },
+          { "id": "w4", "tekst": "about?" },
+          { "id": "w2", "tekst": "do I have to" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "precies",
+      "soort": "kies",
+      "opties": [
+        { "id": "moeilijk", "tekst": "It's difficult." },
+        { "id": "alles", "tekst": "I don't know." },
+        { "id": "een", "tekst": "I understand question one, but not question two." }
+      ],
+      "goed": "een",
+      "hint": { "soort": "precies" },
+      "vraag": "Your teacher asks: \"Which part is difficult?\" Which answer helps your teacher most?",
+      "begrip": "explain",
+      "nog": {
+        "soort": "kies",
+        "vraag": "You need more help with one word. Which question is best?",
+        "opties": [
+          { "id": "wat", "tekst": "What?" },
+          { "id": "woord", "tekst": "Could you explain the word \"compare\", please?" },
+          { "id": "les", "tekst": "Is this English?" }
+        ],
+        "goed": "woord"
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "nina", "delen": [{ "gat": "g1" }, " you help me, please?"] },
+        { "wie": "nina", "delen": ["I'm not ", { "gat": "g2" }, " what to do."] },
+        { "wie": "nina", "delen": ["Could you ", { "gat": "g3" }, " question two?"] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "explain" }, { "id": "w1", "tekst": "Could" }, { "id": "w4", "tekst": "Do" }, { "id": "w2", "tekst": "sure" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "could-you",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "question two," },
+          { "id": "w1", "tekst": "Could you" },
+          { "id": "w4", "tekst": "please?" },
+          { "id": "w2", "tekst": "explain" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "praten",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [
+            { "titel": "You weren't at school yesterday", "beelden": ["homework"] },
+            { "titel": "You understand", "tekst": "question one" },
+            { "titel": "You don't understand", "tekst": "question two: \"Describe your school.\"" }
+          ]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "You are", "beelden": ["ms-hill"], "tekst": "the teacher" },
+            { "titel": "Question two", "tekst": "Write what your school looks like." },
+            { "titel": "Hand it in", "tekst": "on Friday, before break" }
+          ]
+        }
+      ],
+      "zinnen": ["Excuse me, could you help me with …?", "I understand …, but …", "What does … mean?", "When do I have to …?"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Excuse me, could you help me with the homework? I wasn't here yesterday." },
+        { "rol": "B", "tekst": "Of course. Which part is difficult?" },
+        { "rol": "A", "tekst": "I understand question one, but not question two. What does \"describe\" mean?" },
+        { "rol": "B", "tekst": "Write what your school looks like." },
+        { "rol": "A", "tekst": "Thank you. When do I have to hand it in?" },
+        { "rol": "B", "tekst": "On Friday, before break." }
+      ]
+    },
+    {
+      "id": "bericht",
+      "soort": "taak",
+      "vorm": "schrijven",
+      "aan": "your teacher",
+      "zinnen": ["Dear …,", "I understand …, but …", "Could you …, please?", "Thank you."],
+      "voorbeeld": "Dear Ms Hill,\nI understand question one, but I'm not sure about question two. Could you give me an example, please?\nThank you.\nNina"
+    }
+  ]
+}

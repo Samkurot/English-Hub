@@ -1,0 +1,179 @@
+{
+  "id": "timetable-a1",
+  "versie": 1,
+  "thema": "timetable",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["next-lesson", "what-time", "quarter-past", "which-room", "maths", "art"],
+  "hulpwoorden": ["sport", "break", "room-7", "room-20"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "mia", "tekst": "Jay, what's our next lesson?", "regie": "gehaast" },
+      { "id": "r2", "wie": "jay", "tekst": "It's maths.", "regie": "rustig" },
+      { "id": "r3", "wie": "mia", "tekst": "What time does it start?", "regie": "gehaast" },
+      { "id": "r4", "wie": "jay", "tekst": "At quarter past ten.", "regie": "rustig" },
+      { "id": "r5", "wie": "mia", "tekst": "And which room is it in?", "regie": "vragend" },
+      { "id": "r6", "wie": "jay", "tekst": "Room seven. Come on, let's go!", "regie": "vrolijk" }
+    ],
+    "laat": [{ "id": "r1", "wie": "ms-hill", "tekst": "It is quarter past eleven. What is your next lesson?", "regie": "vriendelijk" }],
+    "lokaal": [{ "id": "r1", "wie": "mia", "tekst": "Which room is art in?", "regie": "vragend" }],
+    "nog-les": [{ "id": "r1", "wie": "leo", "tekst": "Our next lesson is sport.", "regie": "vrolijk" }],
+    "nog-tijd": [{ "id": "r1", "wie": "jay", "tekst": "The film starts at quarter past eight.", "regie": "rustig" }],
+    "nog-kamer": [{ "id": "r1", "wie": "nina", "tekst": "English is in room twelve.", "regie": "rustig" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "maths", "hoor": ["gesprek"] },
+      "kaarten": [{ "id": "maths", "woord": "maths" }, { "id": "art", "woord": "art" }, { "id": "sport", "woord": "sport" }, { "id": "break", "woord": "break" }]
+    },
+    {
+      "id": "volgende",
+      "soort": "kies",
+      "hoor": ["gesprek/r1", "gesprek/r2"],
+      "opties": [
+        { "id": "english", "woord": "english" },
+        { "id": "art", "woord": "art", "beeld": "art-b" },
+        { "id": "maths", "woord": "maths", "beeld": "maths-b" }
+      ],
+      "goed": "maths",
+      "hint": { "soort": "verschil" },
+      "vraag": "What is the next lesson?",
+      "begrip": "next-lesson",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What is the next lesson?",
+        "hoor": ["nog-les"],
+        "opties": [
+          { "id": "sport", "woord": "sport", "beeld": "sport-b" },
+          { "id": "maths", "woord": "maths" },
+          { "id": "english", "woord": "english", "beeld": "english-b" }
+        ],
+        "goed": "sport"
+      }
+    },
+    {
+      "id": "tijd",
+      "soort": "kies",
+      "hoor": ["gesprek/r3", "gesprek/r4"],
+      "opties": [
+        { "id": "1015", "tekst": "10:15", "zeg": "quarter past ten" },
+        { "id": "1050", "tekst": "10:50", "zeg": "ten to eleven" },
+        { "id": "1215", "tekst": "12:15", "zeg": "quarter past twelve" }
+      ],
+      "goed": "1015",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "What time does maths start?",
+      "begrip": "quarter-past",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What time does the film start?",
+        "hoor": ["nog-tijd"],
+        "opties": [
+          { "id": "845", "tekst": "8:45", "zeg": "quarter to nine" },
+          { "id": "815", "tekst": "8:15", "zeg": "quarter past eight" },
+          { "id": "850", "tekst": "8:50", "zeg": "ten to nine" }
+        ],
+        "goed": "815"
+      }
+    },
+    {
+      "id": "lokaal",
+      "soort": "kies",
+      "hoor": ["lokaal"],
+      "opties": [{ "id": "room-7", "woord": "room-7" }, { "id": "room-20", "woord": "room-20", "beeld": "room-20-b" }, { "id": "room-12", "woord": "room-12" }],
+      "goed": "room-20",
+      "hint": { "soort": "lees", "rij": "art" },
+      "vraag": "Which room is art in?",
+      "lezen": true,
+      "bij": "rooster:klas-1b",
+      "begrip": "which-room",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Which room is English in?",
+        "hoor": ["nog-kamer"],
+        "opties": [
+          { "id": "room-2", "woord": "room-2" },
+          { "id": "room-20", "woord": "room-20" },
+          { "id": "room-12", "woord": "room-12", "beeld": "room-12-b" }
+        ],
+        "goed": "room-12"
+      }
+    },
+    {
+      "id": "nu",
+      "soort": "rooster",
+      "rooster": "klas-1b",
+      "hoor": ["laat"],
+      "goed": "art",
+      "hint": { "soort": "tijd" },
+      "vraag": "It is 11:15. What is the next lesson?",
+      "lezen": true,
+      "begrip": "next-lesson",
+      "nog": { "soort": "rooster", "rooster": "klas-1b", "vraag": "It is 12:45. What is the next lesson?", "goed": "sport" }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [{ "id": "w3", "tekst": "it" }, { "id": "w1", "tekst": "What time" }, { "id": "w4", "tekst": "start?" }, { "id": "w2", "tekst": "does" }],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "what-time",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "art" }, { "id": "w1", "tekst": "What time" }, { "id": "w4", "tekst": "start?" }, { "id": "w2", "tekst": "does" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "jay", "delen": ["English starts ", { "gat": "g1" }, " nine o'clock."] },
+        { "wie": "jay", "delen": ["It is ", { "gat": "g2" }, " room twelve."] },
+        { "wie": "jay", "delen": ["Then ", { "gat": "g3" }, " have maths."] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "we" }, { "id": "w1", "tekst": "at" }, { "id": "w4", "tekst": "on" }, { "id": "w2", "tekst": "in" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "what-time",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "in" }, { "id": "w1", "tekst": "Art" }, { "id": "w4", "tekst": "room twenty." }, { "id": "w2", "tekst": "is" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [
+            { "titel": "Your timetable", "tekst": "09:00 English, room 12\n11:30 art, room …\n… sport, gym" },
+            { "titel": "Ask", "tekst": "the room for art and the time for sport" }
+          ]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "Your timetable", "tekst": "… English, room 12\n11:30 art, room 20\n13:30 sport, …" },
+            { "titel": "Ask", "tekst": "the time for English and the room for sport" }
+          ]
+        }
+      ],
+      "zinnen": ["What time does … start?", "Which room is … in?", "It starts at …", "It's in …"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Which room is art in?" },
+        { "rol": "B", "tekst": "It's in room twenty. What time does English start?" },
+        { "rol": "A", "tekst": "At nine o'clock. What time does sport start?" },
+        { "rol": "B", "tekst": "At half past one. Where is it?" },
+        { "rol": "A", "tekst": "It's in the gym." }
+      ]
+    }
+  ]
+}

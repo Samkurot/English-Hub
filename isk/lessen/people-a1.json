@@ -1,0 +1,175 @@
+{
+  "id": "people-a1",
+  "versie": 1,
+  "thema": "people",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["nice-to-meet", "which-class", "like-music", "introduce", "music", "football"],
+  "hulpwoorden": ["drawing", "friend", "name"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "leo", "tekst": "Hi! I'm Leo. What's your name?", "regie": "vrolijk" },
+      { "id": "r2", "wie": "nina", "tekst": "Hello, I'm Nina. Nice to meet you.", "regie": "vriendelijk" },
+      { "id": "r3", "wie": "leo", "tekst": "Nice to meet you too. Which class are you in?", "regie": "belangstellend" },
+      { "id": "r4", "wie": "nina", "tekst": "I'm in class 1B.", "regie": "rustig" },
+      { "id": "r5", "wie": "leo", "tekst": "Me too! I like football. And you?", "regie": "verrast" },
+      { "id": "r6", "wie": "nina", "tekst": "I don't like football, but I like music.", "regie": "lachend" }
+    ],
+    "nog-klas": [{ "id": "r1", "wie": "adam", "tekst": "Hi, I'm Adam. I'm in class 2C.", "regie": "vriendelijk" }],
+    "nog-leuk": [{ "id": "r1", "wie": "mia", "tekst": "I like drawing. I don't like football.", "regie": "vrolijk" }],
+    "nog-groet": [{ "id": "r1", "wie": "adam", "tekst": "Hello, I'm Adam. What's your name?", "regie": "vriendelijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "nice-to-meet", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "nice-to-meet", "woord": "nice-to-meet" },
+        { "id": "introduce", "woord": "introduce" },
+        { "id": "music", "woord": "music" },
+        { "id": "football", "woord": "football" }
+      ]
+    },
+    {
+      "id": "klas",
+      "soort": "kies",
+      "hoor": ["gesprek/r3", "gesprek/r4"],
+      "opties": [{ "id": "1d", "tekst": "class 1D" }, { "id": "1b", "tekst": "class 1B" }, { "id": "2b", "tekst": "class 2B" }],
+      "goed": "1b",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "Which class is Nina in?",
+      "begrip": "which-class",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Which class is Adam in?",
+        "hoor": ["nog-klas"],
+        "opties": [{ "id": "2c", "tekst": "class 2C" }, { "id": "2g", "tekst": "class 2G" }, { "id": "1c", "tekst": "class 1C" }],
+        "goed": "2c"
+      }
+    },
+    {
+      "id": "leuk",
+      "soort": "kies",
+      "hoor": ["gesprek/r5", "gesprek/r6"],
+      "opties": [{ "id": "football", "woord": "football", "beeld": "football-b" }, { "id": "drawing", "woord": "drawing" }, { "id": "music", "woord": "music" }],
+      "goed": "music",
+      "hint": { "soort": "luister", "regel": "gesprek/r6" },
+      "vraag": "What does Nina like?",
+      "begrip": "like-music",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What does Mia like?",
+        "hoor": ["nog-leuk"],
+        "opties": [
+          { "id": "drawing", "woord": "drawing", "beeld": "drawing-b" },
+          { "id": "football", "woord": "football" },
+          { "id": "music", "woord": "music", "beeld": "music-b" }
+        ],
+        "goed": "drawing"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [{ "id": "w3", "tekst": "you" }, { "id": "w1", "tekst": "Which class" }, { "id": "w4", "tekst": "in?" }, { "id": "w2", "tekst": "are" }],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "which-class",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "your" }, { "id": "w1", "tekst": "What" }, { "id": "w4", "tekst": "name?" }, { "id": "w2", "tekst": "is" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "reactie",
+      "soort": "dialoog",
+      "voor": ["gesprek/r2"],
+      "wie": "leo",
+      "opties": [
+        { "id": "klas", "tekst": "I'm in class 1B." },
+        { "id": "dag", "tekst": "Goodbye, teacher." },
+        { "id": "ook", "tekst": "Nice to meet you too." }
+      ],
+      "goed": "ook",
+      "hint": { "soort": "past" },
+      "begrip": "nice-to-meet",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-groet"],
+        "wie": "mia",
+        "opties": [
+          { "id": "mia", "tekst": "Hi, I'm Mia. Nice to meet you." },
+          { "id": "potlood", "tekst": "A pencil, please." },
+          { "id": "uur", "tekst": "At ten o'clock." }
+        ],
+        "goed": "mia"
+      }
+    },
+    {
+      "id": "vragen",
+      "soort": "koppel",
+      "links": [
+        { "id": "naam", "tekst": "What's your name?" },
+        { "id": "klas", "tekst": "Which class are you in?" },
+        { "id": "leuk", "tekst": "What do you like?" }
+      ],
+      "rechts": [{ "id": "a-leuk", "tekst": "I like football." }, { "id": "a-naam", "tekst": "I'm Leo." }, { "id": "a-klas", "tekst": "I'm in class 1B." }],
+      "paren": { "naam": "a-naam", "klas": "a-klas", "leuk": "a-leuk" },
+      "hint": { "soort": "paar" },
+      "begrip": "which-class",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["gesprek/r5"],
+        "wie": "nina",
+        "opties": [{ "id": "leuk", "tekst": "I like music." }, { "id": "naam", "tekst": "I'm Nina." }, { "id": "klas", "tekst": "I'm in class 1B." }],
+        "goed": "leuk"
+      }
+    },
+    {
+      "id": "voorstellen",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "leo", "delen": [{ "gat": "g1" }, " is my friend Nina."] },
+        { "wie": "leo", "delen": ["She is ", { "gat": "g2" }, " class 1B."] },
+        { "wie": "leo", "delen": ["She ", { "gat": "g3" }, " music."] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "likes" }, { "id": "w1", "tekst": "This" }, { "id": "w4", "tekst": "am" }, { "id": "w2", "tekst": "in" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "introduce",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "my friend" }, { "id": "w1", "tekst": "This" }, { "id": "w4", "tekst": "Adam." }, { "id": "w2", "tekst": "is" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "Introduce this person", "beelden": ["mia"], "tekst": "Mia, class 1B" }, { "titel": "She likes", "beelden": ["drawing"] }]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "Introduce this person", "beelden": ["adam"], "tekst": "Adam, class 2C" },
+            { "titel": "He likes", "beelden": ["guitar", "music"] }
+          ]
+        }
+      ],
+      "zinnen": ["Hi! This is …", "He is in class … / She is in class …", "He likes … / She likes …", "Nice to meet you!"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Hi! This is Mia. She is in class 1B. She likes drawing." },
+        { "rol": "B", "tekst": "Nice to meet you, Mia! And this is Adam. He is in class 2C. He likes music." },
+        { "rol": "A", "tekst": "Nice to meet you, Adam!" }
+      ]
+    }
+  ]
+}

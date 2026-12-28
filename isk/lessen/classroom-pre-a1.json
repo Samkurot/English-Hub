@@ -1,0 +1,133 @@
+{
+  "id": "classroom-pre-a1",
+  "versie": 1,
+  "thema": "classroom",
+  "niveau": "pre-a1",
+  "minuten": 10,
+  "doelwoorden": ["pencil", "book", "rubber", "ruler", "please"],
+  "hulpwoorden": [],
+  "teksten": {
+    "lenen": [
+      { "id": "r1", "wie": "mia", "tekst": "A pencil, please.", "regie": "vriendelijk" },
+      { "id": "r2", "wie": "jay", "tekst": "Here you are.", "regie": "behulpzaam" },
+      { "id": "r3", "wie": "mia", "tekst": "Thank you!", "regie": "blij" }
+    ],
+    "boek": [{ "id": "r1", "wie": "ms-hill", "tekst": "Show me the book.", "regie": "rustig" }],
+    "gum": [{ "id": "r1", "wie": "ms-hill", "tekst": "Find the rubber.", "regie": "rustig" }],
+    "pak": [{ "id": "r1", "wie": "ms-hill", "tekst": "Pick up the ruler.", "regie": "rustig" }],
+    "geven": [{ "id": "r1", "wie": "jay", "tekst": "A pencil, please.", "regie": "vriendelijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "tafel": true,
+      "situatie": { "beeld": "borrow", "hoor": ["lenen"] },
+      "kaarten": [
+        { "id": "book", "woord": "book" },
+        { "id": "pencil", "woord": "pencil" },
+        { "id": "rubber", "woord": "rubber" },
+        { "id": "ruler", "woord": "ruler" }
+      ]
+    },
+    {
+      "id": "potlood",
+      "soort": "kies",
+      "hoor": ["woord:pencil"],
+      "opties": [{ "id": "book", "woord": "book" }, { "id": "pencil", "woord": "pencil" }],
+      "goed": "pencil",
+      "hint": { "soort": "verschil" },
+      "begrip": "pencil"
+    },
+    {
+      "id": "boek",
+      "soort": "wijs",
+      "hoor": ["boek"],
+      "opties": [
+        { "id": "pencil", "woord": "pencil", "beeld": "pencil-b" },
+        { "id": "rubber", "woord": "rubber" },
+        { "id": "book", "woord": "book", "beeld": "book-b" }
+      ],
+      "goed": "book",
+      "hint": { "soort": "verschil" },
+      "begrip": "book",
+      "tafel": true
+    },
+    {
+      "id": "gum",
+      "soort": "wijs",
+      "hoor": ["gum"],
+      "opties": [
+        { "id": "rubber", "woord": "rubber", "beeld": "rubber-b" },
+        { "id": "ruler", "woord": "ruler", "beeld": "ruler-b" },
+        { "id": "pencil", "woord": "pencil" }
+      ],
+      "goed": "rubber",
+      "hint": { "soort": "verschil" },
+      "begrip": "rubber",
+      "tafel": true
+    },
+    {
+      "id": "pak-op",
+      "soort": "kies",
+      "hoor": ["pak"],
+      "opties": [
+        { "id": "pick-up-book", "woord": "pick-up-book" },
+        { "id": "put-down-ruler", "woord": "put-down-ruler" },
+        { "id": "pick-up-ruler", "woord": "pick-up-ruler" }
+      ],
+      "goed": "pick-up-ruler",
+      "hint": { "soort": "verschil" },
+      "begrip": "pick-up-ruler",
+      "nog": {
+        "soort": "kies",
+        "hoor": ["woord:pick-up-pencil"],
+        "opties": [
+          { "id": "pick-up-pencil", "woord": "pick-up-pencil" },
+          { "id": "pick-up-book", "woord": "pick-up-book" },
+          { "id": "put-down-ruler", "woord": "put-down-ruler" }
+        ],
+        "goed": "pick-up-pencil"
+      }
+    },
+    {
+      "id": "geef",
+      "soort": "geef",
+      "hoor": ["geven"],
+      "opties": [{ "id": "ruler", "woord": "ruler" }, { "id": "pencil", "woord": "pencil" }, { "id": "book", "woord": "book" }],
+      "goed": "pencil",
+      "personen": ["mia", "jay"],
+      "aan": "jay",
+      "hint": { "soort": "verschil" },
+      "begrip": "pencil"
+    },
+    {
+      "id": "koppel",
+      "soort": "koppel",
+      "links": [{ "id": "book", "zegWoord": "book" }, { "id": "rubber", "zegWoord": "rubber" }, { "id": "ruler", "zegWoord": "ruler" }],
+      "rechts": [
+        { "id": "b-ruler", "woord": "ruler", "beeld": "ruler-b" },
+        { "id": "b-book", "woord": "book", "beeld": "book-b" },
+        { "id": "b-rubber", "woord": "rubber", "beeld": "rubber-b" }
+      ],
+      "paren": { "book": "b-book", "rubber": "b-rubber", "ruler": "b-ruler" },
+      "hint": { "soort": "paar" },
+      "begrip": "ruler"
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        { "id": "a", "kop": "Student A", "vakken": [{ "titel": "Point and say \"please\"", "beelden": ["book", "pencil", "rubber", "ruler"] }] },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "Give it and say \"Here you are\"", "beelden": ["book", "pencil", "rubber", "ruler"] }]
+        }
+      ],
+      "zinnen": ["A pencil, please.", "Here you are.", "Thank you!"],
+      "voorbeeld": [{ "rol": "A", "tekst": "A ruler, please." }, { "rol": "B", "tekst": "Here you are." }, { "rol": "A", "tekst": "Thank you!" }]
+    }
+  ]
+}

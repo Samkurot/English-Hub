@@ -1,0 +1,130 @@
+{
+  "id": "timetable-pre-a1",
+  "versie": 1,
+  "thema": "timetable",
+  "niveau": "pre-a1",
+  "minuten": 10,
+  "doelwoorden": ["maths", "art", "sport", "break", "clock-9", "room-12"],
+  "hulpwoorden": ["clock-10", "clock-12"],
+  "teksten": {
+    "dag": [
+      { "id": "r1", "wie": "mia", "tekst": "Maths. Nine o'clock. Room twelve.", "regie": "rustig" },
+      { "id": "r2", "wie": "jay", "tekst": "Thank you!", "regie": "vriendelijk" }
+    ],
+    "zoek": [{ "id": "r1", "wie": "ms-hill", "tekst": "Find sport.", "regie": "rustig" }],
+    "rij": [
+      { "id": "r1", "wie": "ms-hill", "tekst": "First, maths.", "regie": "rustig" },
+      { "id": "r2", "wie": "ms-hill", "tekst": "Then, break.", "regie": "rustig" },
+      { "id": "r3", "wie": "ms-hill", "tekst": "Then, art.", "regie": "rustig" }
+    ]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "maths", "hoor": ["dag"] },
+      "kaarten": [
+        { "id": "maths", "woord": "maths" },
+        { "id": "art", "woord": "art" },
+        { "id": "sport", "woord": "sport" },
+        { "id": "break", "woord": "break" },
+        { "id": "clock-9", "woord": "clock-9" },
+        { "id": "room-12", "woord": "room-12" }
+      ]
+    },
+    {
+      "id": "rekenen",
+      "soort": "kies",
+      "hoor": ["woord:maths"],
+      "opties": [{ "id": "art", "woord": "art" }, { "id": "maths", "woord": "maths" }],
+      "goed": "maths",
+      "hint": { "soort": "verschil" },
+      "begrip": "maths"
+    },
+    {
+      "id": "negen",
+      "soort": "kies",
+      "hoor": ["woord:clock-9"],
+      "opties": [
+        { "id": "clock-9", "woord": "clock-9", "beeld": "clock-9-b" },
+        { "id": "clock-3", "woord": "clock-3", "beeld": "clock-3-b" },
+        { "id": "clock-12", "woord": "clock-12", "beeld": "clock-12-b" }
+      ],
+      "goed": "clock-9",
+      "hint": { "soort": "verschil" },
+      "begrip": "clock-9",
+      "nog": {
+        "soort": "kies",
+        "hoor": ["woord:clock-10"],
+        "opties": [{ "id": "clock-12", "woord": "clock-12" }, { "id": "clock-10", "woord": "clock-10" }, { "id": "clock-6", "woord": "clock-6" }],
+        "goed": "clock-10"
+      }
+    },
+    {
+      "id": "twaalf",
+      "soort": "wijs",
+      "hoor": ["woord:room-12"],
+      "opties": [{ "id": "room-20", "woord": "room-20" }, { "id": "room-2", "woord": "room-2" }, { "id": "room-12", "woord": "room-12", "beeld": "room-12-b" }],
+      "goed": "room-12",
+      "hint": { "soort": "verschil" },
+      "begrip": "room-12",
+      "nog": {
+        "soort": "kies",
+        "hoor": ["woord:room-7"],
+        "opties": [
+          { "id": "room-7", "woord": "room-7", "beeld": "room-7-b" },
+          { "id": "room-2", "woord": "room-2", "beeld": "room-2-b" },
+          { "id": "room-12", "woord": "room-12" }
+        ],
+        "goed": "room-7"
+      }
+    },
+    {
+      "id": "zoek-sport",
+      "soort": "rooster",
+      "rooster": "plaatjes",
+      "hoor": ["zoek"],
+      "goed": "sport",
+      "hint": { "soort": "woord", "woord": "sport" },
+      "begrip": "sport"
+    },
+    {
+      "id": "rij",
+      "soort": "volgorde",
+      "hoor": ["rij"],
+      "kaarten": [{ "id": "art", "woord": "art" }, { "id": "maths", "woord": "maths" }, { "id": "break", "woord": "break" }],
+      "goed": ["maths", "break", "art"],
+      "hint": { "soort": "begin" },
+      "begrip": "break"
+    },
+    {
+      "id": "tijden",
+      "soort": "koppel",
+      "links": [{ "id": "clock-10", "zegWoord": "clock-10" }, { "id": "clock-12", "zegWoord": "clock-12" }, { "id": "clock-3", "zegWoord": "clock-3" }],
+      "rechts": [
+        { "id": "b-clock-12", "woord": "clock-12", "beeld": "clock-12-b" },
+        { "id": "b-clock-3", "woord": "clock-3", "beeld": "clock-3-b" },
+        { "id": "b-clock-10", "woord": "clock-10", "beeld": "clock-10-b" }
+      ],
+      "paren": { "clock-10": "b-clock-10", "clock-12": "b-clock-12", "clock-3": "b-clock-3" },
+      "hint": { "soort": "paar" },
+      "begrip": "clock-10"
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "bij": "rooster:plaatjes",
+      "rollen": [
+        { "id": "a", "kop": "Student A", "vakken": [{ "titel": "Say one lesson", "beelden": ["maths", "art", "break", "sport"] }] },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "Point at the time and the room", "beelden": ["clock-9", "clock-10", "clock-12", "room-12", "room-20"] }]
+        }
+      ],
+      "zinnen": ["Sport, please.", "Twelve o'clock.", "Here!"],
+      "voorbeeld": [{ "rol": "A", "tekst": "Maths, please." }, { "rol": "B", "tekst": "Nine o'clock. Room twelve." }, { "rol": "A", "tekst": "Thank you!" }]
+    }
+  ]
+}

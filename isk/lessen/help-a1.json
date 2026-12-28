@@ -1,0 +1,177 @@
+{
+  "id": "help-a1",
+  "versie": 1,
+  "thema": "help",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["dont-understand", "say-again", "what-mean", "show-example", "page", "exercise"],
+  "hulpwoorden": ["help", "slowly", "thank-you"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "ms-hill", "tekst": "Open your book at page thirty and do exercise four.", "regie": "vlot" },
+      { "id": "r2", "wie": "adam", "tekst": "Sorry, I don't understand. Can you say that again, please?", "regie": "beleefd" },
+      { "id": "r3", "wie": "ms-hill", "tekst": "Of course. Page thirty. Exercise four.", "regie": "langzaam" },
+      { "id": "r4", "wie": "adam", "tekst": "Thank you. What does the word \"match\" mean?", "regie": "vragend" },
+      { "id": "r5", "wie": "ms-hill", "tekst": "It means: put two things together. Look, here is an example.", "regie": "behulpzaam" },
+      { "id": "r6", "wie": "adam", "tekst": "Ah, now I understand.", "regie": "opgelucht" }
+    ],
+    "klaar": [{ "id": "r1", "wie": "ms-hill", "tekst": "Do you understand the exercise?", "regie": "vriendelijk" }],
+    "nog-bladzijde": [{ "id": "r1", "wie": "ms-hill", "tekst": "Look at page fifteen, please.", "regie": "rustig" }],
+    "nog-woord": [{ "id": "r1", "wie": "mia", "tekst": "What does the word \"borrow\" mean?", "regie": "vragend" }],
+    "nog-klaar": [{ "id": "r1", "wie": "ms-hill", "tekst": "Do you know this word?", "regie": "vriendelijk" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "help", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "dont-understand", "woord": "dont-understand" },
+        { "id": "help", "woord": "help" },
+        { "id": "page", "woord": "page" },
+        { "id": "example", "woord": "example" }
+      ]
+    },
+    {
+      "id": "bladzijde",
+      "soort": "kies",
+      "hoor": ["gesprek/r3"],
+      "opties": [
+        { "id": "13", "tekst": "page 13", "zeg": "page thirteen" },
+        { "id": "33", "tekst": "page 33", "zeg": "page thirty-three" },
+        { "id": "30", "tekst": "page 30", "zeg": "page thirty" }
+      ],
+      "goed": "30",
+      "hint": { "soort": "luister", "regel": "gesprek/r3" },
+      "vraag": "Which page is it?",
+      "begrip": "page",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Which page is it?",
+        "hoor": ["nog-bladzijde"],
+        "opties": [
+          { "id": "50", "tekst": "page 50", "zeg": "page fifty" },
+          { "id": "15", "tekst": "page 15", "zeg": "page fifteen" },
+          { "id": "5", "tekst": "page 5", "zeg": "page five" }
+        ],
+        "goed": "15"
+      }
+    },
+    {
+      "id": "woord",
+      "soort": "kies",
+      "hoor": ["gesprek/r4", "gesprek/r5"],
+      "opties": [{ "id": "match", "tekst": "match" }, { "id": "page", "tekst": "page" }, { "id": "book", "tekst": "book" }],
+      "goed": "match",
+      "hint": { "soort": "luister", "regel": "gesprek/r4" },
+      "vraag": "Which word is new for Adam?",
+      "begrip": "what-mean",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Which word is new for Mia?",
+        "hoor": ["nog-woord"],
+        "opties": [{ "id": "pencil", "tekst": "pencil" }, { "id": "borrow", "tekst": "borrow" }, { "id": "please", "tekst": "please" }],
+        "goed": "borrow"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [{ "id": "w3", "tekst": "again," }, { "id": "w1", "tekst": "Can you" }, { "id": "w4", "tekst": "please?" }, { "id": "w2", "tekst": "say that" }],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "say-again",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "slowly," }, { "id": "w1", "tekst": "Can you" }, { "id": "w4", "tekst": "please?" }, { "id": "w2", "tekst": "speak" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "snapje",
+      "soort": "dialoog",
+      "voor": ["klaar"],
+      "wie": "adam",
+      "opties": [
+        { "id": "uur", "tekst": "Yes, it's nine o'clock." },
+        { "id": "nee", "tekst": "Not yet. Can you show me an example?" },
+        { "id": "gum", "tekst": "No, I haven't got a rubber." }
+      ],
+      "goed": "nee",
+      "hint": { "soort": "past" },
+      "begrip": "show-example",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-klaar"],
+        "wie": "leo",
+        "opties": [{ "id": "nee", "tekst": "No. What does it mean?" }, { "id": "dag", "tekst": "Goodbye!" }, { "id": "brood", "tekst": "A sandwich, please." }],
+        "goed": "nee"
+      }
+    },
+    {
+      "id": "probleem",
+      "soort": "koppel",
+      "links": [
+        { "id": "snel", "tekst": "You speak very fast." },
+        { "id": "woord", "tekst": "I don't know this word." },
+        { "id": "hoor", "tekst": "I didn't hear you." }
+      ],
+      "rechts": [
+        { "id": "v-hoor", "tekst": "Can you say that again, please?" },
+        { "id": "v-snel", "tekst": "Can you speak slowly, please?" },
+        { "id": "v-woord", "tekst": "What does this word mean?" }
+      ],
+      "paren": { "snel": "v-snel", "woord": "v-woord", "hoor": "v-hoor" },
+      "hint": { "soort": "paar" },
+      "begrip": "say-again",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "this word" }, { "id": "w1", "tekst": "What" }, { "id": "w4", "tekst": "mean?" }, { "id": "w2", "tekst": "does" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "mia", "delen": ["I don't ", { "gat": "g1" }, " this exercise."] },
+        { "wie": "mia", "delen": ["What does this word ", { "gat": "g2" }, "?"] },
+        { "wie": "mia", "delen": ["Can you give me an ", { "gat": "g3" }, "?"] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "example" }, { "id": "w1", "tekst": "understand" }, { "id": "w4", "tekst": "again" }, { "id": "w2", "tekst": "mean" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "dont-understand",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "an" }, { "id": "w1", "tekst": "Can you" }, { "id": "w4", "tekst": "example?" }, { "id": "w2", "tekst": "show me" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "Your problem", "beelden": ["question"], "tekst": "You do not know the word \"ruler\"." }]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "Your problem", "beelden": ["fast"], "tekst": "Your classmate speaks very fast. You do not know the page." }]
+        }
+      ],
+      "zinnen": ["Sorry, I don't understand.", "What does … mean?", "Can you say that again, please?", "Look, here is an example."],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Sorry, I don't understand. What does \"ruler\" mean?" },
+        { "rol": "B", "tekst": "Look, this is a ruler." },
+        { "rol": "A", "tekst": "Ah, thank you! Now open your book at page twenty." },
+        { "rol": "B", "tekst": "Can you say that again, please? Slowly." },
+        { "rol": "A", "tekst": "Of course. Page twenty." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+/* English Hub: ISK English, voor leerlingen (isk.html) en voor docenten (isk-docent.html).
+   De kleuren, letters, knoppen en kaarten komen uit huisstijl.css. Elke naam hier begint met isk-.
+   De uitleg kan van rechts naar links lopen (Arabisch en Dari). Daarom staat hier vaak 'inline-start' in plaats van 'links'. */
+
+#isk { display: grid; gap: 1.25rem; max-width: 66rem; width: 100%; margin-inline: auto; }
+.isk-pagina { display: grid; gap: 1.5rem; }
+.isk-pagina > *, #isk > * { min-width: 0; }
+#isk h2, #isk h3 { text-wrap: balance; }
+.isk-klein-tekst { color: var(--zacht); }
+.sterk { color: var(--inkt); font-weight: 700; }
+.isk-vertaald { display: block; }
+.isk-alleenengels .isk-vertaald { display: none; }   /* alleen Engels: dan staat het er al */
+
+/* Arabische letters: geen extra ruimte tussen de letters, wel iets meer hoogte */
+.isk-schrift { font-family: "Segoe UI", "Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", Tahoma, sans-serif; letter-spacing: 0; word-spacing: 0; line-height: 1.7; }
+.isk-schrift :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.45; }
+:is(.isk-schrift, [data-taal]) [lang="en"], .isk-schrift [lang="en"] :is(h1, h2, h3, b, p, span) { font-family: "Atkinson Hyperlegible Next", "Reserve", "Segoe UI", system-ui, sans-serif; line-height: 1.4; }
+[data-taal="ar"], [data-taal="fa-AF"], :is([lang="ar"], [lang="fa-AF"]) { letter-spacing: 0; word-spacing: 0; }
+/* Pijlen wijzen mee met de leesrichting. In een Engels stukje niet. */
+#isk[dir="rtl"] :is(.i-pijl, .i-terug):not([dir="ltr"] *) { transform: scaleX(-1); }
+
+
+/* ---------- De balk bovenaan: taal, leeshulp, instellingen, docent ---------- */
+
+.isk-balk { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.isk-steun { order: 1; flex: 1 1 100%; }
+.isk-steun > * { gap: 0.5rem; }
+.isk-balkrechts { display: flex; gap: 0.35rem; margin-inline-start: auto; }
+.isk-balkknop { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-width: 2.75rem; min-height: 2.75rem; padding: 0.3rem 0.8rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); font-weight: 700; }
+.isk-balkknop.taal { border: 1.5px solid var(--blauw); color: var(--blauw-donker); }
+@media (max-width: 29.99rem) { .isk-balkrechts .isk-balkknop { padding-inline: 0.55rem; } .isk-balkrechts [data-t] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+@media (min-width: 52rem) { .isk-steun { order: 0; flex: 0 1 auto; } }
+
+/* Een venster over de pagina */
+.isk-venster { width: min(34rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.25rem; border: 0; border-radius: 20px; background: var(--wit); color: var(--inkt); box-shadow: 0 20px 60px rgb(12 35 64 / 0.35); }
+.isk-venster::backdrop { background: rgb(12 35 64 / 0.55); }
+.isk-vensterkop { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.5rem; }
+.isk-sluit { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 10px; background: var(--mist); }
+.isk-instel { display: grid; gap: 1.25rem; }
+.isk-instel section { display: grid; justify-items: start; gap: 0.75rem; padding-top: 1.1rem; border-top: 1px solid var(--lijn); }
+.isk-instel .veld { width: 100%; }
+.isk-wisvraag { display: grid; gap: 0.6rem; padding: 1rem; border: 2px solid var(--navy); border-radius: 14px; }
+.isk-schuif { display: flex; align-items: flex-start; gap: 0.8rem; min-height: 2.75rem; padding: 0.35rem 0; text-align: start; }
+.isk-schuif b, .isk-schuif span { display: block; }
+.isk-schuif .isk-schuifknop { flex: none; position: relative; width: 3.25rem; height: 1.9rem; border: 2px solid var(--rand); border-radius: 99px; background: var(--wit); }
+.isk-schuifknop::after { content: ""; position: absolute; inset-block: 0.2rem; inset-inline-start: 0.2rem; width: 1.25rem; border-radius: 50%; background: var(--rand); transition: transform 0.15s; }
+.isk-schuif[aria-checked="true"] .isk-schuifknop { border-color: var(--blauw); background: var(--blauw); }
+.isk-schuif[aria-checked="true"] .isk-schuifknop::after { background: #fff; transform: translateX(1.3rem); }
+[dir="rtl"] .isk-schuif[aria-checked="true"] .isk-schuifknop::after { transform: translateX(-1.3rem); }
+
+.isk-talen { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.isk-talen button { display: grid; align-content: center; min-height: 2.75rem; padding: 0.35rem 1rem; border: 1.5px solid var(--lijn); border-radius: 12px; background: var(--wit); }
+.isk-talen button[aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw-licht); }
+.isk-talen.lang { display: grid; margin-top: 1rem; }
+.isk-talen.lang button { width: 100%; gap: 0.1rem; padding: 0.6rem 1rem; text-align: start; }
+.isk-talen.lang b { font-size: 1.1875rem; }
+.isk-talen em { justify-self: start; color: var(--blauw-donker); font-style: normal; font-weight: 700; }
+.isk-taalstrook { display: flex; align-items: center; gap: 0.75rem; }
+.isk-taalstrook > .i { flex: none; width: 1.75rem; height: 1.75rem; color: var(--blauw); }
+
+
+/* ---------- Het begin ---------- */
+
+.isk-welkom { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.75rem; padding: 1.25rem; border-radius: 20px; background: linear-gradient(115deg, #e2ecfb, #fdf0e4); }
+.isk-welkom h1 { font-size: clamp(2rem, 1.5rem + 2.4vw, 3rem); }
+.isk-onder { color: var(--blauw-donker); font-size: clamp(1.125rem, 1rem + 0.7vw, 1.4375rem); font-weight: 700; }
+.isk-welkom [data-t] { margin-top: 0.5rem; }
+.isk-welkom img { width: clamp(7.5rem, 32vw, 17rem); height: auto; }
+@media (max-width: 25.99rem) { .isk-welkom { grid-template-columns: 1fr; } .isk-welkom img { grid-row: 1; width: 11rem; } }
+
+.isk-keuzes { display: grid; gap: 0.75rem; }
+@media (min-width: 44rem) { .isk-keuzes { grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); } }
+.isk-keuzekaart { display: flex; align-items: center; gap: 1rem; padding: 1.1rem; border: 2px solid var(--lijn); border-radius: 18px; background: var(--wit); box-shadow: var(--schaduw); }
+.isk-keuzekaart > span:last-child > * { display: block; }
+.isk-alleenengels .isk-keuzekaart .isk-vertaald { display: none; }
+.isk-keuzekaart b { font-size: 1.25rem; line-height: 1.25; }
+.isk-keuzeteken { display: grid; place-items: center; flex: none; width: 3.75rem; height: 3.75rem; border-radius: 50%; background: var(--navy); color: #fff; }
+.isk-keuzekaart.eerst .isk-keuzeteken { background: var(--blauw); }
+.isk-keuzekaart.eerst { border-color: var(--blauw); }
+.isk-keuzeteken .i { width: 2rem; height: 2rem; }
+.isk-keuzes.wijs .isk-keuzekaart { border-color: var(--blauw); }
+
+.isk-demo .isk-opdracht { display: grid; gap: 0.2rem; }
+.isk-demo { display: grid; gap: 1rem; border: 2px solid var(--blauw); }
+.isk-hand { position: absolute; right: -0.9rem; bottom: -1.4rem; pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .isk-hand { animation: isk-tik 1.3s ease-in-out 2 both; }
+  @keyframes isk-tik { 0%, 100% { transform: translate(0.9rem, 1rem); } 45%, 60% { transform: translate(-0.35rem, -0.35rem) scale(0.92); } }
+}
+
+.isk-sectiekop { margin-bottom: 0.9rem; }
+.isk-onderwerpen { scroll-margin-top: 1rem; }
+.isk-themas { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.isk-themas > li { display: grid; align-content: start; gap: 0.9rem; padding: 0; overflow: hidden; }
+.isk-themabeeld { display: flex; align-items: center; justify-content: center; gap: 0.75rem; padding: 1rem; background: linear-gradient(#eaf1fb, #f7fafd); }
+.isk-themabeeld img { width: 5rem; height: auto; }
+.isk-themanaam { display: flex; gap: 0.8rem; padding-inline: 1.1rem; }
+.isk-themanr { flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.isk-niveaus { display: grid; gap: 0.5rem; padding: 0 1.1rem 1.1rem; }
+.isk-niveau { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem 0.7rem; min-height: 3rem; padding: 0.4rem 0.9rem; border-radius: 12px; }
+main .isk-niveaus .isk-niveau { text-decoration: none; }
+.isk-niveau b { min-width: 3.6rem; }
+.isk-stand { display: inline-flex; align-items: center; gap: 0.3rem; margin-inline-start: auto; font-weight: 700; }
+.isk-stand .i { width: 1.2rem; height: 1.2rem; }
+/* Elk niveau heeft een eigen kleur. De naam staat er altijd bij. */
+.n-pre-a1 { background: var(--ww-licht); color: var(--ww); }
+.n-a1 { background: var(--blauw-licht); color: var(--blauw-donker); }
+.n-a2 { background: var(--hulpww-licht); color: var(--hulpww); }
+
+.isk-extra { display: grid; gap: 1rem; }
+@media (min-width: 44rem) { .isk-extra { grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); } }
+.isk-extra section { display: flex; align-items: flex-start; gap: 1.1rem; }
+.isk-extra .knop { margin-top: 0.75rem; }
+.isk-letterbeeld { display: grid; place-items: center; flex: none; width: 4.25rem; height: 4.25rem; border-radius: 18px; background: var(--navy); color: #fff; font-size: 2rem; font-weight: 700; }
+.isk-letterbeeld .i { width: 2.25rem; height: 2.25rem; }
+.isk-melding { padding: 0.8rem 1.1rem; border-radius: 14px; background: #fdf0d9; color: #5c3b00; font-weight: 700; }
+
+
+/* ---------- Een les: de kop, de stap en de knoppen onderaan ---------- */
+
+.isk-lestop { display: grid; gap: 0.75rem; scroll-margin-top: 0.75rem; }
+.isk-leskop { display: grid; gap: 0.15rem; }
+.isk-leskop h1 { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.75rem; font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.125rem); }
+.isk-terug { justify-self: start; }
+.isk-voortgang { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1rem; }
+.isk-teller { color: var(--zacht); font-weight: 700; }
+.isk-bolletjes { display: flex; flex: 1; gap: 0.3rem; min-width: 10rem; max-width: 24rem; }
+.isk-bolletjes li { flex: 1; height: 0.55rem; border-radius: 99px; background: var(--lijn); }
+.isk-bolletjes .gehad { background: var(--blauw); }
+.isk-bolletjes .nu { background: var(--navy); }
+.isk-stap { display: grid; gap: 1.25rem; padding: 1.25rem 1.1rem; }
+@media (min-width: 48rem) { .isk-stap { padding: 1.75rem; } }
+.isk-onderaan { display: flex; justify-content: space-between; gap: 0.75rem; }
+.isk-onderaan .knop:last-child { margin-inline-start: auto; min-width: 9rem; }
+.isk-onderaan .knop:disabled { border-color: var(--lijn); background: var(--lijn); color: var(--zacht); cursor: default; }
+
+.isk-opdracht { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.8rem; }
+.isk-opdracht h2 { flex: 1 1 14rem; font-size: 1.375rem; line-height: 1.3; }
+.isk-opdracht p { flex: 1 1 14rem; font-size: 1.1875rem; }
+.isk-zowerkt { width: 12.5rem; height: auto; padding: 0.35rem 0.6rem; border-radius: 12px; background: var(--mist); }
+.isk-extraregel { padding: 0.6rem 0.9rem; border-radius: 12px; background: var(--blauw-licht); }
+
+
+/* ---------- Geluid ---------- */
+
+.isk-luister { display: grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; border: 1.5px solid var(--blauw); border-radius: 50%; background: var(--wit); color: var(--blauw); }
+.isk-luister.bezig { background: var(--blauw); color: #fff; }
+.isk-speler { display: grid; gap: 0.9rem; }
+.isk-spelknoppen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+.isk-spelrij { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.isk-speel { position: relative; display: inline-flex; align-items: center; gap: 0.8rem; min-height: 4rem; padding-inline-end: 1.3rem; border-radius: 99px; background: var(--blauw); color: #fff; font-size: 1.1875rem; font-weight: 700; }
+.isk-speelrond { display: grid; place-items: center; flex: none; width: 4rem; height: 4rem; border: 3px solid var(--blauw); border-radius: 50%; background: #fff; color: var(--blauw); }
+.isk-speelrond .i { width: 2.1rem; height: 2.1rem; }
+.isk-speelrond.klein { width: 3rem; height: 3rem; border-width: 2px; }
+.isk-speelrond.klein .i { width: 1.5rem; height: 1.5rem; }
+.isk-speel.groot .isk-speelrond { width: 5.5rem; height: 5.5rem; }
+.isk-speel.groot { font-size: 1.375rem; }
+.isk-speel.groot .i { width: 3rem; height: 3rem; }
+.isk-klein { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.3rem 0.85rem; border: 1px solid var(--rand); border-radius: 99px; background: var(--wit); color: var(--navy); font-weight: 700; }
+.isk-klein[aria-pressed="true"], .isk-klein[aria-expanded="true"] { border: 2px solid var(--blauw); background: var(--blauw-licht); color: var(--blauw-donker); }
+.isk-klein .i { width: 1.35rem; height: 1.35rem; }
+/* Deze knop zie je als je met de Tab-toets of een voorleesprogramma werkt. Hij staat ook bij de instellingen. */
+.isk-verstopt:not(:focus) { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
+.isk-regels { display: grid; gap: 0.6rem; }
+.isk-regels > li { display: flex; align-items: flex-start; gap: 0.6rem; }
+.isk-regels:not(.kort) { direction: ltr; }
+.isk-hoofd { flex: none; }
+.isk-hoofd img { width: 3rem; height: 3rem; border-radius: 50%; }
+.isk-ballon { max-width: 30rem; padding: 0.55rem 0.9rem; border: 2px solid transparent; border-radius: 4px 16px 16px; background: var(--mist); text-align: left; direction: ltr; }
+.isk-ballon > b { display: block; color: var(--zacht); font-size: 1rem; }
+.isk-zin { font-size: 1.1875rem; line-height: 1.45; }
+.isk-regels .nu .isk-ballon { border-color: var(--blauw); background: var(--blauw-licht); }
+.isk-regels .nu .isk-hoofd img { box-shadow: 0 0 0 3px var(--blauw); }
+.isk-stipjes { display: inline-flex; gap: 0.35rem; padding: 0.6rem 0.25rem; }
+.isk-stipjes i { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--rand); }
+.isk-stil { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem 0.9rem; padding: 1rem; border-radius: 14px; background: #fdf0d9; color: #4a3000; }
+.isk-stil > .i { width: 2rem; height: 2rem; }
+.isk-stil > :not(.i, div:nth-child(2)) { grid-column: 1 / -1; }
+.isk-stil .isk-klein-tekst { color: inherit; }
+.isk-stil .knop.lijn { background: var(--wit); }
+.isk-script { padding: 0.9rem 1.1rem; border-radius: 12px; background: var(--wit); color: var(--inkt); font-size: 1.1875rem; }
+.isk-script ol { margin-top: 0.4rem; text-align: left; }
+.isk-situatie { display: grid; gap: 1rem; align-items: start; }
+.isk-situatie > img { width: 8rem; height: auto; padding: 0.6rem; border-radius: 18px; background: var(--mist); }
+@media (min-width: 40rem) { .isk-situatie { grid-template-columns: auto 1fr; } .isk-situatie > img { width: 11rem; } }
+
+
+/* ---------- Kaarten om te bekijken ---------- */
+
+.isk-kaarten { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.75rem; }
+.isk-kaart { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; align-content: space-between; gap: 0.4rem; width: 100%; padding: 0.8rem 0.6rem; border: 2px solid var(--lijn); border-radius: 16px; background: var(--wit); }
+.isk-kaart img { width: 100%; max-width: 7.5rem; height: auto; aspect-ratio: 1; }
+.isk-kaartnaam { display: flex; align-items: center; justify-content: center; gap: 0.4rem; min-height: 1.75rem; line-height: 1.25; }
+.isk-kaartnaam .i { width: 1.35rem; height: 1.35rem; color: var(--blauw); }
+.isk-kaart.gehoord { border-color: var(--blauw-midden); background: var(--mist); }
+/* Een tafel met spullen erop */
+.isk-kaarten.tafel, .isk-opties.tafel { padding: 1rem 0.75rem; border-radius: 18px; background: linear-gradient(#f3e1c0, #ead2a5); }
+.tafel :is(.isk-kaart, .isk-optie) { border-color: #cbb083; background: #fffdf8; }
+
+
+/* ---------- Kiezen ---------- */
+
+.isk-oefening { display: grid; gap: 1.25rem; }
+.isk-vraag { display: flex; align-items: center; gap: 0.75rem; }
+.isk-vraag p { font-size: 1.3125rem; font-weight: 700; line-height: 1.35; text-align: left; }
+.isk-keuze { display: grid; gap: 0.75rem; justify-items: start; }
+.isk-keuze > ul { width: 100%; }
+.isk-opties { display: grid; gap: 0.8rem; }
+.isk-opties > li, .isk-kaarten > li, .isk-bank.beelden > li, .isk-antwoord.beelden > li { display: grid; }
+.isk-opties.beelden { grid-template-columns: repeat(2, minmax(0, 13rem)); justify-content: center; }
+.isk-opties.beelden.n3 { grid-template-columns: repeat(3, minmax(0, 13rem)); }
+@media (max-width: 29.99rem) { .isk-opties.beelden { gap: 0.5rem; } }
+.isk-optie { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; width: 100%; min-height: 3.25rem; padding: 0.7rem 1rem; border: 2.5px solid var(--rand); border-radius: 16px; background: var(--wit); text-align: start; }
+.isk-optie.metplaat { justify-items: center; padding: 0.75rem 0.5rem; text-align: center; }
+.isk-optie.metplaat img { width: 100%; max-width: 9.5rem; height: auto; aspect-ratio: 1; }
+.isk-optie.woord { min-height: 6rem; justify-items: center; text-align: center; font-size: 1.1875rem; font-weight: 700; }
+.isk-optie.tekst { font-size: 1.1875rem; line-height: 1.4; text-align: left; }
+.isk-optienaam { font-weight: 700; }
+.isk-optierij { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.6rem; direction: ltr; }
+[aria-disabled="true"] { cursor: default; }
+/* Goed en niet goed zie je aan de kleur, aan de rand én aan het teken */
+.isk-teken { position: absolute; top: -0.7rem; inset-inline-end: -0.4rem; z-index: 2; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border: 3px solid #fff; border-radius: 50%; color: #fff; }
+.goed > .isk-teken { background: #0b6b4f; }
+.mis > .isk-teken { background: #6b3b2e; }
+.isk-teken .i { width: 1.25rem; height: 1.25rem; }
+#isk .goed:is(.isk-optie, .isk-paar, .isk-rij, .isk-persoon) { border: 3px solid #0b6b4f; background: #e9f7f1; }
+#isk .mis:is(.isk-optie, .isk-paar, .isk-rij) { border: 2.5px dashed #6b3b2e; background: #f6f1ef; }
+.isk-optie[aria-pressed="true"], .isk-paar[aria-pressed="true"] { border-color: var(--blauw); box-shadow: 0 0 0 3px var(--blauw-midden); background: var(--blauw-licht); }
+
+.isk-naar { display: grid; place-items: center; color: var(--blauw); }
+.isk-naar .i { width: 2.25rem; height: 2.25rem; }
+.isk-personen { display: flex; justify-content: center; gap: 1.25rem; }
+.isk-persoon { position: relative; display: grid; justify-items: center; gap: 0.3rem; padding: 0.6rem 0.9rem; border: 2.5px solid var(--rand); border-radius: 18px; background: var(--wit); }
+.isk-persoon img { width: 6.5rem; height: 6.5rem; }
+.isk-personen.wacht .isk-persoon { border-style: dashed; }
+.isk-gekregen img { position: absolute; right: 0.4rem; bottom: 1.9rem; width: 3.6rem; height: 3.6rem; padding: 0.3rem; border-radius: 50%; background: #fff; box-shadow: var(--schaduw); }
+
+.isk-koppel { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem 1.1rem; margin-bottom: 1rem; }
+.isk-kolom { display: grid; align-content: start; gap: 0.75rem; }
+.isk-paar { position: relative; display: flex; align-items: center; justify-content: center; gap: 0.6rem; width: 100%; min-height: 3.75rem; padding: 0.5rem 0.75rem; border: 2.5px solid var(--rand); border-radius: 14px; background: var(--wit); font-size: 1.125rem; line-height: 1.35; }
+.isk-koppel.beelden .isk-paar { min-height: 7rem; }
+.isk-paar img { width: 5.5rem; height: auto; }
+.isk-kolom .isk-paar:has(b) { justify-content: flex-start; }
+.isk-kolom .isk-paar:has(b) img { width: 3.25rem; }
+.isk-paarnr { position: absolute; bottom: -0.55rem; inset-inline-start: -0.4rem; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border: 2px solid #fff; border-radius: 50%; background: var(--navy); color: #fff; font-size: 1rem; font-weight: 700; }
+@media (max-width: 33.99rem) {
+  .isk-koppel:not(.beelden) { gap: 0.75rem 0.6rem; }
+  .isk-koppel .isk-optierij { grid-template-columns: 1fr; justify-items: center; }
+  .isk-koppel .isk-optierij .isk-luister { margin-top: -0.3rem; }
+  .isk-paar { padding-inline: 0.5rem; }
+}
+
+
+/* ---------- Kaarten op volgorde en de woordbank ---------- */
+
+.isk-antwoord { display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 0.9rem 0.75rem; border-radius: 16px; background: var(--mist); }
+.isk-antwoord li { position: relative; min-width: 5.5rem; min-height: 3.5rem; border-radius: 12px; }
+.isk-antwoord .leeg { border: 2px dashed var(--rand); background: var(--wit); }
+.isk-antwoord .isk-nr { position: absolute; top: -0.55rem; left: -0.35rem; z-index: 1; display: grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--navy); color: #fff; font-size: 1rem; font-weight: 700; }
+.isk-antwoord.beelden { display: grid; grid-template-columns: repeat(auto-fit, minmax(6rem, 10rem)); }
+.isk-antwoord.beelden li { min-width: 0; min-height: 8rem; }
+.isk-antwoord .vast > * { border-color: #0b6b4f; }
+.isk-antwoord.goed { background: #e9f7f1; }
+.isk-bank { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-block: 1rem 0.6rem; }
+.isk-bank.beelden { display: grid; grid-template-columns: repeat(auto-fit, minmax(6rem, 10rem)); }
+.isk-woordkaart { min-height: 3.5rem; padding: 0.5rem 1rem; border: 2.5px solid var(--blauw); border-radius: 12px; background: var(--wit); font-size: 1.1875rem; font-weight: 700; }
+.isk-woordkaart.op { border-color: var(--lijn); background: var(--mist); color: var(--zacht); }
+.isk-naluister p { display: flex; align-items: center; gap: 0.75rem; margin-top: 0.75rem; font-size: 1.1875rem; font-weight: 700; direction: ltr; }
+.isk-oefening .knoppen { margin-top: 0.75rem; }
+.isk-oefening .knop:disabled { border-color: var(--lijn); background: var(--lijn); color: var(--zacht); cursor: default; }
+.isk-regels.gaten .isk-zin { line-height: 2.7; }
+.isk-gat { display: inline-block; min-width: 6.5rem; min-height: 2.75rem; padding: 0.1rem 0.8rem; border: 2px dashed var(--rand); border-radius: 10px; background: var(--wit); font-weight: 700; line-height: 1.5; vertical-align: middle; }
+.isk-gat.actief { border: 2.5px solid var(--blauw); background: var(--blauw-licht); }
+.isk-gat.vol { border: 2.5px solid var(--blauw); }
+.isk-gat.vast { border-color: #0b6b4f; background: #e9f7f1; }
+.isk-gesprek { display: grid; gap: 0.7rem; margin-bottom: 1.25rem; }
+.isk-gatregel { display: flex; justify-content: flex-end; gap: 0.6rem; direction: ltr; }
+.isk-gatregel .isk-hoofd { order: 2; }
+.isk-ballon.ik { border: 2.5px dashed var(--blauw); border-radius: 16px 4px 16px 16px; background: var(--wit); }
+.isk-leeg { display: inline-block; min-width: 8rem; font-size: 1.5rem; font-weight: 700; }
+
+
+/* ---------- Rooster, menu en plattegrond ---------- */
+
+.isk-rooster { display: grid; gap: 0.4rem; max-width: 34rem; padding: 0.9rem; border: 1px solid var(--lijn); border-radius: 16px; background: var(--mist); text-align: left; }
+.isk-roosterkop { font-size: 1.125rem; }
+.isk-rij { position: relative; display: grid; grid-template-columns: 4.5rem 1fr 1fr; align-items: center; gap: 0.6rem; width: 100%; min-height: 2.9rem; padding: 0.35rem 0.8rem; border: 2px solid var(--lijn); border-radius: 10px; background: var(--wit); text-align: left; }
+.isk-rij.kop { min-height: 0; border: 0; background: none; color: var(--zacht); font-weight: 700; }
+button.isk-rij { border-color: var(--rand); }
+.isk-rij .isk-cel:nth-child(2) { font-weight: 700; }
+.isk-rooster.plaatjes .isk-rij { grid-template-columns: repeat(3, 1fr); justify-items: center; }
+.isk-rooster.plaatjes img { width: 4.25rem; height: auto; }
+.isk-rij.kijkhier { border: 2.5px solid var(--blauw); background: var(--blauw-licht); }
+.isk-menu { max-width: 34rem; padding: 0.9rem 1.1rem; border: 1px solid var(--lijn); border-radius: 16px; background: #fffaf0; text-align: left; }
+.isk-menu > b { font-size: 1.125rem; }
+.isk-menu ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 0.2rem 1.5rem; margin-top: 0.4rem; }
+.isk-menu li { display: grid; grid-template-columns: 2.5rem 1fr auto; align-items: center; gap: 0.6rem; }
+.isk-menu img { width: 2.5rem; height: 2.5rem; }
+
+.isk-planvak { display: grid; gap: 0.75rem; }
+.isk-plan { position: relative; width: 100%; max-width: 52rem; direction: ltr; }
+.isk-plan > img { width: 100%; height: auto; }
+.isk-plan > svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.isk-plan polyline { fill: none; stroke: var(--blauw); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 24; }
+.isk-plek { position: absolute; display: flex; align-items: flex-end; justify-content: center; padding: 0.35rem; border-radius: 10px; font-weight: 700; line-height: 1.15; text-align: center; }
+.isk-plek.gang { align-items: center; }
+.isk-plek > span { padding: 0 0.3rem; border-radius: 6px; background: rgb(255 255 255 / 0.88); }
+.isk-plek.kies { background: rgb(37 96 196 / 0.08); box-shadow: inset 0 0 0 4px var(--blauw); }
+#isk .isk-plek.goed { background: rgb(11 107 79 / 0.16); box-shadow: inset 0 0 0 5px #0b6b4f; }
+#isk .isk-plek.mis { background: rgb(107 59 46 / 0.12); box-shadow: inset 0 0 0 4px #6b3b2e; }
+.isk-hier { position: absolute; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border: 3px solid #fff; border-radius: 50%; background: var(--steen, #b8492c); color: #fff; transform: translate(-50%, -50%); }
+.isk-planlijst { display: none; }
+/* Op een telefoon passen de namen niet in de vakken. Dan staan ze eronder. */
+@media (max-width: 47.99rem) {
+  .isk-plan { width: auto; margin-inline: -0.9rem; }
+  .isk-plek > span[lang] { display: none; }
+  .isk-plek.stairs { min-width: 44px; margin-left: -2.5px; }
+  .isk-plek.gang { min-height: 44px; margin-top: -9px; }
+  .isk-hier { width: 1.75rem; height: 1.75rem; } .isk-hier .i { width: 1.1rem; height: 1.1rem; }
+  .isk-planlijst { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.35rem 0.75rem; }
+  .isk-planlijst li { display: flex; align-items: center; gap: 0.5rem; }
+  .isk-planlijst img { width: 1.9rem; height: 1.9rem; }
+}
+
+
+/* ---------- Tips ---------- */
+
+.isk-meld:empty { display: none; }
+.isk-meld { display: flex; align-items: flex-start; gap: 0.8rem; padding: 0.85rem 1.1rem; border-radius: 14px; font-size: 1.125rem; }
+.isk-meld > .i { width: 1.9rem; height: 1.9rem; }
+.isk-meld.goed { background: #dcf3e9; color: #084b38; }
+.isk-meld.fout { background: #fdf0d9; color: #5c3b00; }
+.isk-meld.voorbeeld { background: var(--blauw-licht); color: var(--blauw-donker); }
+.isk-hint { display: grid; gap: 0.9rem; padding: 1rem 1.1rem; border: 2px solid #e6b45a; border-radius: 16px; background: #fffaf0; }
+.isk-hintkop { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 1.125rem; font-weight: 700; }
+.isk-hintkop .i { width: 1.75rem; height: 1.75rem; color: #8a5a00; }
+.isk-verschillen { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+.isk-verschil { display: grid; justify-items: center; gap: 0.5rem; padding: 0.6rem; border: 2px solid var(--lijn); border-radius: 16px; background: var(--wit); font-weight: 700; }
+.isk-verschil.nu { border-color: var(--blauw); }
+.isk-lens { display: block; overflow: hidden; width: 9rem; height: 9rem; border-radius: 12px; background: var(--mist); }
+.isk-lens img { width: 100%; height: 100%; }
+.isk-lens .dichtbij { transform: scale(2); }
+@media (prefers-reduced-motion: no-preference) {
+  .isk-lens .dichtbij { animation: isk-zoom 1.1s ease-out; }
+  @keyframes isk-zoom { from { transform: scale(1); } }
+  .schud { animation: isk-schud 0.35s; }
+  @keyframes isk-schud { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+  .kijkhier:not(.isk-rij) { animation: isk-kijk 0.9s; }
+  @keyframes isk-kijk { 30% { outline: 5px solid var(--blauw-midden); outline-offset: 5px; border-radius: 14px; } }
+}
+.isk-woordhulp { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.5rem; margin-top: 0.75rem; }
+.isk-woordrij { display: grid; grid-template-columns: 3rem 1fr auto; align-items: center; gap: 0.7rem; padding: 0.45rem 0.7rem; border: 1px solid var(--lijn); border-radius: 12px; }
+.isk-woordrij img, .isk-geenplaat { width: 3rem; height: 3rem; }
+.isk-woordrij b { display: block; text-align: start; }
+
+
+/* ---------- De eindtaak ---------- */
+
+.isk-punten { display: grid; gap: 0.6rem; counter-reset: punt; }
+.isk-punten li { display: flex; align-items: flex-start; gap: 0.7rem; font-size: 1.1875rem; counter-increment: punt; }
+.isk-punten li::before { content: counter(punt); display: grid; place-items: center; flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.isk-rolkeuze { flex-wrap: wrap; justify-self: start; }
+.isk-rollen { display: grid; gap: 1rem; }
+@media (min-width: 40rem) { .isk-rollen { grid-template-columns: 1fr 1fr; } }
+.isk-rol { display: grid; align-content: start; gap: 0.8rem; padding: 1.1rem; border: 2px solid var(--blauw); border-radius: 18px; background: var(--wit); text-align: left; }
+.isk-rol.r-b { border-color: #b8492c; }
+.isk-rol h3 { justify-self: start; padding: 0.2rem 0.9rem; border-radius: 99px; background: var(--blauw); color: #fff; font-size: 1.125rem; }
+.isk-rol.r-b h3 { background: #b8492c; }
+.isk-rolbeelden { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.3rem; }
+.isk-rolbeelden img { width: 4.75rem; height: 4.75rem; padding: 0.3rem; border-radius: 12px; background: var(--mist); }
+.isk-zinnen { display: grid; gap: 0.6rem; }
+.isk-zinlijst { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.5rem; }
+.isk-zinlijst li > span { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; height: 100%; padding: 0.4rem 0.5rem 0.4rem 0.9rem; border-radius: 12px; background: var(--mist); font-weight: 700; direction: ltr; }
+.isk-tips { display: grid; gap: 0.3rem; padding-inline-start: 1.2rem; list-style: disc; color: var(--zacht); }
+.isk-bericht { display: grid; gap: 0.5rem; }
+.isk-bericht textarea { width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--rand); border-radius: 14px; background: var(--wit); font-size: 1.1875rem; line-height: 1.5; text-align: left; resize: vertical; }
+.isk-doen { display: grid; gap: 0.6rem; }
+.isk-na { display: grid; gap: 1rem; padding-top: 1.25rem; border-top: 1px solid var(--lijn); }
+.isk-rolletter { display: grid; place-items: center; flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.isk-brief { max-width: 36rem; padding: 1rem 1.25rem; border-radius: 14px; background: var(--mist); font-size: 1.125rem; text-align: left; }
+.isk-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.6rem; }
+.isk-check { display: flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.5rem; padding: 0.5rem 1rem; border: 2.5px solid var(--rand); border-radius: 14px; background: var(--wit); font-weight: 700; }
+.isk-check[aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw-licht); box-shadow: 0 0 0 3px var(--blauw-midden); }
+
+
+/* ---------- De terugblik ---------- */
+
+.isk-klaar { display: flex; align-items: center; gap: 0.9rem; }
+.isk-klaarteken { display: grid; place-items: center; flex: none; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: #0b6b4f; color: #fff; }
+.isk-klaarteken .i { width: 2.1rem; height: 2.1rem; }
+.isk-groep { display: grid; gap: 0.7rem; padding: 1rem 1.1rem; border-radius: 16px; background: var(--mist); }
+.isk-groep h3 { display: flex; align-items: center; gap: 0.6rem; }
+.isk-groep.zelf { background: #e9f7f1; }
+.isk-groep.hulp { background: #fdf0d9; }
+.isk-groep.oefenen { background: var(--blauw-licht); }
+.isk-aantal { display: grid; place-items: center; min-width: 2rem; height: 2rem; padding-inline: 0.5rem; border-radius: 99px; background: var(--wit); font-size: 1rem; }
+.isk-begrippen { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.isk-begrip { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.25rem 0.9rem; border-radius: 12px; background: var(--wit); font-weight: 700; }
+.isk-begrip img { width: 2.25rem; height: 2.25rem; }
+.isk-slot { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.isk-slot .knop span[lang] { font-weight: 400; }
+.isk-meer { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.75rem; padding: 0.9rem 1.1rem; border: 1.5px solid var(--hulpww); border-radius: 16px; background: var(--hulpww-licht); color: var(--hulpww); }
+
+
+/* ---------- Letters en klanken ---------- */
+
+.isk-letterkeuze { flex-wrap: wrap; }
+.isk-letterdeel { display: grid; gap: 1rem; scroll-margin-top: 0.75rem; }
+.isk-letterkaart { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.9rem; }
+.isk-letterstuk { display: grid; justify-items: center; align-content: space-between; gap: 0.5rem; padding: 1rem; border: 2px solid var(--blauw-midden); border-radius: 18px; background: var(--wit); }
+.isk-letterstuk img { width: 6.5rem; height: 6.5rem; }
+.isk-grootletter { display: flex; gap: 1.5rem; font-size: 5rem; line-height: 1.1; }
+.isk-letteruitleg { display: flex; gap: 1.25rem; color: var(--zacht); }
+.isk-letterwoord { font-size: 1.75rem; font-weight: 700; }
+.isk-letterwoord mark { background: #fbe0a8; color: inherit; border-radius: 4px; padding-inline: 0.1rem; }
+.isk-letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(4rem, 1fr)); gap: 0.5rem; }
+.isk-letters button { display: flex; align-items: baseline; justify-content: center; gap: 0.35rem; width: 100%; min-height: 3.5rem; border: 2px solid var(--lijn); border-radius: 12px; background: var(--wit); font-size: 1.5rem; }
+.isk-letters button[aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw-licht); }
+.isk-spelnaam { font-size: 2rem; font-weight: 700; letter-spacing: 0.2em; }
+
+
+/* ---------- Als je er met de muis op staat ---------- */
+
+@media (hover: hover) and (pointer: fine) {
+  :is(.isk-keuzekaart, .isk-kaart, .isk-balkknop, .isk-letterstuk):hover { border-color: var(--blauw); }
+  :is(.isk-optie, .isk-paar, .isk-persoon, .isk-check, button.isk-rij, .isk-letters button, .isk-talen button):not([aria-disabled="true"]):hover { border-color: var(--blauw); background: var(--blauw-licht); }
+  .isk-plek.kies:not([aria-disabled="true"]):hover { background: rgb(37 96 196 / 0.12); }
+  .isk-luister:hover, .isk-klein:hover { background: var(--blauw-licht); }
+  .isk-speel:hover, .isk-luister.bezig:hover { background: var(--blauw-donker); }
+  .isk-niveau:hover { box-shadow: inset 0 0 0 2px currentColor; }
+}
+
+
+/* ---------- Icoontjes die alleen hier nodig zijn ---------- */
+
+.i-speel { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 5.5v13l10.5-6.5z' fill='%23000'/%3E%3C/svg%3E"); }
+.i-pauze { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 6v12M15.5 6v12' stroke-width='3.4'/%3E%3C/svg%3E"); }
+.i-slak { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13' cy='11.5' r='5.5'/%3E%3Cpath d='M13 11.5a2 2 0 1 1-2 2M3 18.5h15.5q2.5 0 2.5-2.5V9.5M21 9.5l1.5-3M21 9.5l-1.5-3M3 18.5q2-1 4.5-4'/%3E%3C/svg%3E"); }
+.i-tekst { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 18 7.5 6 12 18M4.6 14h5.8'/%3E%3Ccircle cx='17' cy='14.8' r='3.2'/%3E%3Cpath d='M20.2 11.6V18'/%3E%3C/svg%3E"); }
+.i-stil { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.5l5 5M21 9.5l-5 5'/%3E%3C/svg%3E"); }
+.i-docent { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='11' rx='1.5'/%3E%3Cpath d='M7 8h6M7 11h4M12 15v5M8.5 20h7'/%3E%3C/svg%3E"); }
+.i-instel { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 7h9M17 7h3M4 12h3M11 12h9M4 17h9M17 17h3'/%3E%3Ccircle cx='15' cy='7' r='2'/%3E%3Ccircle cx='9' cy='12' r='2'/%3E%3Ccircle cx='15' cy='17' r='2'/%3E%3C/svg%3E"); }
+.i-taal { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='8.5'/%3E%3Cpath d='M3.5 12h17M12 3.5q4 4 4 8.5t-4 8.5q-4-4-4-8.5t4-8.5z'/%3E%3C/svg%3E"); }
+.i-hulp { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='8.5'/%3E%3Cpath d='M9.5 9.7a2.6 2.6 0 1 1 3.7 2.4q-1.2.6-1.2 1.9M12 17v.01'/%3E%3C/svg%3E"); }
+.i-lamp { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 17.5h6M10 20.5h4M8.5 14.5a6 6 0 1 1 7 0q-.5.5-.5 1.5H9q0-1-.5-1.5z'/%3E%3C/svg%3E"); }
+.i-kijk { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 12q4-6.5 9.5-6.5t9.5 6.5q-4 6.5-9.5 6.5T2.5 12z'/%3E%3Ccircle cx='12' cy='12' r='2.8'/%3E%3C/svg%3E"); }
+.i-kaarten { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3.5' y='3.5' width='7' height='7' rx='1.5'/%3E%3Crect x='13.5' y='3.5' width='7' height='7' rx='1.5'/%3E%3Crect x='3.5' y='13.5' width='7' height='7' rx='1.5'/%3E%3Crect x='13.5' y='13.5' width='7' height='7' rx='1.5'/%3E%3C/svg%3E"); }
+.i-verder { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 5.5v13l8-6.5zM17.5 5.5v13'/%3E%3C/svg%3E"); }
+.i-herhaal { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19.5 12a7.5 7.5 0 1 1-2.5-5.6M19.5 3.5v4.5H15'/%3E%3C/svg%3E"); }
+.i-terug { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 12H5M11 6l-6 6 6 6'/%3E%3C/svg%3E"); }
+.i-persoon { --tekening: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='3.8'/%3E%3Cpath d='M4.5 20q1-6.5 7.5-6.5t7.5 6.5'/%3E%3C/svg%3E"); }

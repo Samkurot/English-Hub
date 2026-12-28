@@ -433,6 +433,24 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
 .gratisstrook p { margin-top: 0.35rem; }
 
 
+/* ==================== ISK ENGLISH: DE STROOK OP DE HOMEPAGE EN DE TWEE DASHBOARDS ==================== */
+/* De pagina's van ISK English zelf staan in isk.css. */
+
+.iskstrook { display: grid; gap: 0.75rem; align-items: center; padding: 1.35rem 1.25rem; border: 1px solid var(--lijn); border-radius: 20px; background: var(--blauw-licht); }
+.iskstrook .isksub { margin-top: 0.1rem; color: var(--blauw-donker); font-size: 1.125rem; font-weight: 700; }
+.iskstrook p { max-width: 36rem; margin-top: 0.35rem; }
+.iskstrook .knop { margin-top: 1rem; }
+.iskstrook > img { width: 100%; max-width: 15rem; height: auto; margin-inline: auto; }
+.isktalen { display: flex; flex-wrap: wrap; gap: 0.4rem 0.5rem; margin: 0.8rem 0 0; padding: 0; list-style: none; }
+.isktalen a { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding: 0.15rem 0.95rem; border: 1px solid var(--blauw-midden); border-radius: 99px; background: var(--wit); color: var(--blauw-donker); text-decoration: none; }
+.isktalen a:hover { border-color: var(--blauw); text-decoration: underline; }
+.iskstrook [dir="rtl"] { font-family: "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif; letter-spacing: 0; word-spacing: 0; }
+@media (min-width: 42rem) {
+  .iskstrook { grid-template-columns: 1.7fr 1fr; gap: 1.5rem; padding: 1.5rem 1.75rem; }
+  .iskstrook > img { max-width: 19rem; }
+}
+
+
 /* ==================== TAALDORP: DE STROOK OP DE TWEE DASHBOARDS ==================== */
 /* De pagina's van het taaldorp zelf staan in taaldorp.css. */
 

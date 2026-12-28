@@ -1,0 +1,203 @@
+{
+  "id": "timetable-a2",
+  "versie": 1,
+  "thema": "timetable",
+  "niveau": "a2",
+  "minuten": 15,
+  "doelwoorden": ["a-change", "which-room", "quarter-to", "sports-clothes", "tell-him"],
+  "hulpwoorden": ["art", "sport", "room-20"],
+  "teksten": {
+    "bericht": [
+      { "id": "r1", "wie": "ms-hill", "tekst": "Good morning, everyone. There are two changes today.", "regie": "duidelijk" },
+      { "id": "r2", "wie": "ms-hill", "tekst": "Art is not in room twenty. It's in room five.", "regie": "duidelijk" },
+      { "id": "r3", "wie": "ms-hill", "tekst": "And sport starts later, at quarter to two.", "regie": "duidelijk" },
+      { "id": "r4", "wie": "ms-hill", "tekst": "Leo isn't here yet. Can someone tell him, please?", "regie": "vragend" }
+    ],
+    "leo": [{ "id": "r1", "wie": "leo", "tekst": "Sorry I'm late. Is art in room twenty?", "regie": "buiten adem" }],
+    "nog-verander": [{ "id": "r1", "wie": "ms-hill", "tekst": "There is one change. Maths is in room two today.", "regie": "duidelijk" }],
+    "nog-tijd": [{ "id": "r1", "wie": "ms-hill", "tekst": "English starts at quarter to ten.", "regie": "duidelijk" }],
+    "nog-leo": [{ "id": "r1", "wie": "leo", "tekst": "Is sport at half past one?", "regie": "vragend" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "teacher", "hoor": ["bericht"] },
+      "kaarten": [
+        { "id": "art", "woord": "art" },
+        { "id": "sport", "woord": "sport" },
+        { "id": "room-20", "woord": "room-20" },
+        { "id": "break", "woord": "break" }
+      ]
+    },
+    {
+      "id": "wat",
+      "soort": "kies",
+      "hoor": ["bericht"],
+      "opties": [
+        { "id": "geen", "tekst": "There is no art and no sport today." },
+        { "id": "twee", "tekst": "Art has a new room and sport has a new time." },
+        { "id": "docent", "tekst": "There is a new teacher for art and sport." }
+      ],
+      "goed": "twee",
+      "hint": { "soort": "luister", "regel": "bericht/r2" },
+      "vraag": "What are the two changes?",
+      "begrip": "a-change",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What is the change?",
+        "hoor": ["nog-verander"],
+        "opties": [
+          { "id": "lokaal", "tekst": "Maths has a new room." },
+          { "id": "tijd", "tekst": "Maths has a new time." },
+          { "id": "geen", "tekst": "There is no maths." }
+        ],
+        "goed": "lokaal"
+      }
+    },
+    {
+      "id": "regel",
+      "soort": "rooster",
+      "rooster": "klas-1b",
+      "hoor": ["bericht/r2"],
+      "goed": "art",
+      "hint": { "soort": "luister", "regel": "bericht/r2" },
+      "vraag": "Which line has the wrong room now?",
+      "begrip": "which-room",
+      "nog": { "soort": "rooster", "rooster": "klas-1b", "hoor": ["nog-verander"], "vraag": "Which line has the wrong room now?", "goed": "maths" }
+    },
+    {
+      "id": "tijd",
+      "soort": "kies",
+      "hoor": ["bericht/r3"],
+      "opties": [
+        { "id": "1345", "tekst": "13:45", "zeg": "quarter to two" },
+        { "id": "1415", "tekst": "14:15", "zeg": "quarter past two" },
+        { "id": "1330", "tekst": "13:30", "zeg": "half past one" }
+      ],
+      "goed": "1345",
+      "hint": { "soort": "luister", "regel": "bericht/r3" },
+      "vraag": "What time does sport start today?",
+      "begrip": "quarter-to",
+      "nog": {
+        "soort": "kies",
+        "vraag": "What time does English start?",
+        "hoor": ["nog-tijd"],
+        "opties": [
+          { "id": "1015", "tekst": "10:15", "zeg": "quarter past ten" },
+          { "id": "945", "tekst": "9:45", "zeg": "quarter to ten" },
+          { "id": "1000", "tekst": "10:00", "zeg": "ten o'clock" }
+        ],
+        "goed": "945"
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "our sports clothes" },
+        { "id": "w1", "tekst": "Do we" },
+        { "id": "w4", "tekst": "today?" },
+        { "id": "w2", "tekst": "need" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "sports-clothes",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "our books" },
+          { "id": "w1", "tekst": "Do we" },
+          { "id": "w4", "tekst": "tomorrow?" },
+          { "id": "w2", "tekst": "need" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "leo",
+      "soort": "dialoog",
+      "voor": ["leo"],
+      "wie": "mia",
+      "opties": [
+        { "id": "ja", "tekst": "Yes, it's always in room twenty." },
+        { "id": "nee", "tekst": "No, it's in room five today." },
+        { "id": "sport", "tekst": "No, I don't like sport." }
+      ],
+      "goed": "nee",
+      "hint": { "soort": "past" },
+      "begrip": "tell-him",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-leo"],
+        "wie": "mia",
+        "opties": [
+          { "id": "later", "tekst": "No, it starts at quarter to two." },
+          { "id": "kamer", "tekst": "It's in room five." },
+          { "id": "dank", "tekst": "Thank you for the pencil." }
+        ],
+        "goed": "later"
+      }
+    },
+    {
+      "id": "vragen",
+      "soort": "koppel",
+      "links": [{ "id": "waar", "tekst": "Where is art?" }, { "id": "wanneer", "tekst": "When does sport start?" }, { "id": "wie", "tekst": "Who told you?" }],
+      "rechts": [{ "id": "a-wie", "tekst": "Ms Hill did." }, { "id": "a-waar", "tekst": "In room five." }, { "id": "a-wanneer", "tekst": "At quarter to two." }],
+      "paren": { "waar": "a-waar", "wanneer": "a-wanneer", "wie": "a-wie" },
+      "hint": { "soort": "paar" },
+      "begrip": "tell-him",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "about" },
+          { "id": "w1", "tekst": "Can you" },
+          { "id": "w4", "tekst": "the changes?" },
+          { "id": "w2", "tekst": "tell him" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "praten",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "bij": "rooster:klas-1b",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [
+            { "titel": "You know", "tekst": "Art is in room 5 today, not in room 20. Sport starts at 13:45, not at 13:30." },
+            { "titel": "Tell Leo", "beelden": ["leo"], "tekst": "Then check: does he understand?" }
+          ]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [
+            { "titel": "You are", "beelden": ["leo"], "tekst": "Leo. You are late." },
+            { "titel": "Ask one question", "tekst": "For example about your sports clothes." }
+          ]
+        }
+      ],
+      "zinnen": ["There are two changes today.", "Art is …, not …", "Sport starts …", "Is that clear?"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Hi Leo. There are two changes today. Art is in room five, not in room twenty." },
+        { "rol": "B", "tekst": "OK, room five. And the second change?" },
+        { "rol": "A", "tekst": "Sport starts later, at quarter to two." },
+        { "rol": "B", "tekst": "Do we need our sports clothes?" },
+        { "rol": "A", "tekst": "Yes, we do. Is that clear?" },
+        { "rol": "B", "tekst": "Yes, thanks!" }
+      ]
+    },
+    {
+      "id": "bericht",
+      "soort": "taak",
+      "vorm": "schrijven",
+      "aan": "Leo",
+      "zinnen": ["Hi Leo,", "There are two changes today.", "Art is …", "Sport starts …"],
+      "voorbeeld": "Hi Leo,\nThere are two changes today. Art is in room 5, not in room 20. Sport starts at 13:45.\nDon't forget your sports clothes!\nMia"
+    }
+  ]
+}

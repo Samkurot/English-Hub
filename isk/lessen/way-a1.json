@@ -1,0 +1,179 @@
+{
+  "id": "way-a1",
+  "versie": 1,
+  "thema": "way",
+  "niveau": "a1",
+  "minuten": 12,
+  "doelwoorden": ["where-is", "straight", "right", "first-door", "next-to", "at-the-end"],
+  "hulpwoorden": ["library", "stairs", "canteen", "gym"],
+  "teksten": {
+    "gesprek": [
+      { "id": "r1", "wie": "adam", "tekst": "Excuse me, where is the library, please?", "regie": "beleefd" },
+      { "id": "r2", "wie": "nina", "tekst": "Go straight on. Turn right at the stairs.", "regie": "behulpzaam" },
+      { "id": "r3", "wie": "adam", "tekst": "Right at the stairs. OK.", "regie": "nadenkend" },
+      { "id": "r4", "wie": "nina", "tekst": "It's at the end, next to room twelve.", "regie": "behulpzaam" },
+      { "id": "r5", "wie": "adam", "tekst": "Great, thank you!", "regie": "opgelucht" }
+    ],
+    "kantine": [{ "id": "r1", "wie": "jay", "tekst": "Go straight on. It's the first door on the right.", "regie": "behulpzaam" }],
+    "zeven": [{ "id": "r1", "wie": "mia", "tekst": "Where is room seven, please?", "regie": "vragend" }],
+    "nog-weg": [{ "id": "r1", "wie": "jay", "tekst": "Go straight on. It's the first door on the left.", "regie": "behulpzaam" }],
+    "nog-waar": [{ "id": "r1", "wie": "mia", "tekst": "Turn left at the canteen.", "regie": "rustig" }],
+    "nog-gym": [{ "id": "r1", "wie": "leo", "tekst": "Go straight on. Turn right at the stairs. It's at the end, on the right.", "regie": "behulpzaam" }],
+    "nog-kamer": [{ "id": "r1", "wie": "leo", "tekst": "Where is the library, please?", "regie": "vragend" }]
+  },
+  "stappen": [
+    {
+      "id": "kijk",
+      "soort": "kijk",
+      "situatie": { "beeld": "library-b", "hoor": ["gesprek"] },
+      "kaarten": [
+        { "id": "library", "woord": "library" },
+        { "id": "stairs", "woord": "stairs" },
+        { "id": "gym", "woord": "gym" },
+        { "id": "canteen", "woord": "canteen" }
+      ]
+    },
+    {
+      "id": "volg",
+      "soort": "plattegrond",
+      "hoor": ["gesprek/r2", "gesprek/r4"],
+      "opties": ["library", "art-room", "room-7", "canteen", "gym"],
+      "goed": "library",
+      "hint": { "soort": "weg" },
+      "vraag": "Where does Adam want to go?",
+      "namen": true,
+      "begrip": "at-the-end",
+      "nog": {
+        "soort": "plattegrond",
+        "vraag": "Which place is it?",
+        "hoor": ["nog-gym"],
+        "opties": ["gym", "room-5", "office", "toilet"],
+        "goed": "gym",
+        "namen": true
+      }
+    },
+    {
+      "id": "waar",
+      "soort": "kies",
+      "hoor": ["gesprek/r2"],
+      "opties": [{ "id": "toilet", "woord": "toilet" }, { "id": "stairs", "woord": "stairs", "beeld": "stairs-b" }, { "id": "canteen", "woord": "canteen" }],
+      "goed": "stairs",
+      "hint": { "soort": "luister", "regel": "gesprek/r2" },
+      "vraag": "Where does Adam turn right?",
+      "begrip": "right",
+      "nog": {
+        "soort": "kies",
+        "vraag": "Where do you turn left?",
+        "hoor": ["nog-waar"],
+        "opties": [{ "id": "canteen", "woord": "canteen" }, { "id": "gym", "woord": "gym" }, { "id": "stairs", "woord": "stairs" }],
+        "goed": "canteen"
+      }
+    },
+    {
+      "id": "kantine",
+      "soort": "plattegrond",
+      "hoor": ["kantine"],
+      "opties": ["office", "canteen", "room-7", "toilet", "stairs"],
+      "goed": "canteen",
+      "hint": { "soort": "weg" },
+      "vraag": "Which place is it?",
+      "namen": true,
+      "begrip": "first-door",
+      "nog": {
+        "soort": "plattegrond",
+        "vraag": "Which place is it?",
+        "hoor": ["nog-weg"],
+        "opties": ["toilet", "office", "canteen", "art-room"],
+        "goed": "office",
+        "namen": true
+      }
+    },
+    {
+      "id": "vraag",
+      "soort": "zin",
+      "kaarten": [
+        { "id": "w3", "tekst": "the gym," },
+        { "id": "w1", "tekst": "Excuse me," },
+        { "id": "w4", "tekst": "please?" },
+        { "id": "w2", "tekst": "where is" }
+      ],
+      "goed": ["w1", "w2", "w3", "w4"],
+      "hint": { "soort": "begin" },
+      "begrip": "where-is",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [
+          { "id": "w3", "tekst": "the office," },
+          { "id": "w1", "tekst": "Excuse me," },
+          { "id": "w4", "tekst": "please?" },
+          { "id": "w2", "tekst": "where is" }
+        ],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "zeven",
+      "soort": "dialoog",
+      "voor": ["zeven"],
+      "wie": "jay",
+      "opties": [
+        { "id": "uur", "tekst": "It's nine o'clock." },
+        { "id": "eet", "tekst": "It's a sandwich." },
+        { "id": "naast", "tekst": "It's next to the canteen." }
+      ],
+      "goed": "naast",
+      "hint": { "soort": "past" },
+      "begrip": "next-to",
+      "nog": {
+        "soort": "dialoog",
+        "voor": ["nog-kamer"],
+        "wie": "nina",
+        "opties": [{ "id": "naast", "tekst": "It's next to room twelve." }, { "id": "nee", "tekst": "No, thanks." }, { "id": "boek", "tekst": "It's a book." }],
+        "goed": "naast"
+      }
+    },
+    {
+      "id": "gaten",
+      "soort": "woordbank",
+      "regels": [
+        { "wie": "nina", "delen": ["Go ", { "gat": "g1" }, " on."] },
+        { "wie": "nina", "delen": ["Turn ", { "gat": "g2" }, " at the stairs."] },
+        { "wie": "nina", "delen": ["It's at the ", { "gat": "g3" }, "."] }
+      ],
+      "woorden": [{ "id": "w3", "tekst": "end" }, { "id": "w1", "tekst": "straight" }, { "id": "w4", "tekst": "up" }, { "id": "w2", "tekst": "right" }],
+      "goed": { "g1": "w1", "g2": "w2", "g3": "w3" },
+      "hint": { "soort": "gat" },
+      "begrip": "straight",
+      "nog": {
+        "soort": "zin",
+        "kaarten": [{ "id": "w3", "tekst": "at" }, { "id": "w1", "tekst": "Turn" }, { "id": "w4", "tekst": "the stairs." }, { "id": "w2", "tekst": "right" }],
+        "goed": ["w1", "w2", "w3", "w4"]
+      }
+    },
+    {
+      "id": "taak",
+      "soort": "taak",
+      "vorm": "rollenspel",
+      "bij": "plattegrond",
+      "rollen": [
+        {
+          "id": "a",
+          "kop": "Student A",
+          "vakken": [{ "titel": "You are at the entrance", "tekst": "Ask the way to:" }, { "titel": "Places", "beelden": ["gym", "office"] }]
+        },
+        {
+          "id": "b",
+          "kop": "Student B",
+          "vakken": [{ "titel": "You are at the entrance", "tekst": "Ask the way to:" }, { "titel": "Places", "beelden": ["canteen", "art"] }]
+        }
+      ],
+      "zinnen": ["Excuse me, where is …, please?", "Go straight on.", "Turn left / right at the stairs.", "It's the first door on the …"],
+      "voorbeeld": [
+        { "rol": "A", "tekst": "Excuse me, where is the office, please?" },
+        { "rol": "B", "tekst": "Go straight on. It's the first door on the left." },
+        { "rol": "A", "tekst": "Thank you! And where is the gym?" },
+        { "rol": "B", "tekst": "Turn right at the stairs. It's at the end, on the right." }
+      ]
+    }
+  ]
+}
