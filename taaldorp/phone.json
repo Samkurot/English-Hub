@@ -1,0 +1,144 @@
+{
+  "id": "phone",
+  "niveau": "A2",
+  "wie": "Ella",
+  "werk": "kapper",
+  "situatie": "Je bent een paar weken in Engeland. Je belt een kapper om een afspraak te maken.",
+  "kaart": {
+    "titel": "Your week",
+    "nl": "Je agenda",
+    "regels": [
+      ["Monday", "busy all day"],
+      ["Tuesday", "free from 2 o’clock"],
+      ["Wednesday", "busy all day"],
+      ["Thursday", "busy all day"],
+      ["Your number", "07700 900 123"]
+    ]
+  },
+  "woorden": [
+    ["to call", "bellen"],
+    ["appointment", "afspraak"],
+    ["haircut", "knipbeurt"],
+    ["busy", "bezet, druk"],
+    ["free", "vrij"],
+    ["to repeat", "herhalen"],
+    ["slowly", "langzaam"],
+    ["See you on Tuesday!", "Tot dinsdag!"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Good morning, this is Cut and Curl. Ella speaking.",
+      "zegtNl": "Goedemorgen, met Cut and Curl. Je spreekt met Ella.",
+      "taak": "Groet Ella en zeg dat je een afspraak wilt maken.",
+      "goed": "Hello. I’d like to make an appointment, please.",
+      "goedNl": "Hallo. Ik wil graag een afspraak maken.",
+      "begin": "Hello. I’d like to make …",
+      "fout": [
+        {
+          "zin": "Hello. I’d like to make an apartment, please.",
+          "uitleg": "Een apartment is een appartement. Een afspraak is een appointment."
+        },
+        {
+          "zin": "Hello. Who are you?",
+          "uitleg": "Ella heeft haar naam net gezegd. Vertel waarom je belt."
+        }
+      ]
+    },
+    {
+      "zegt": "Of course. What would you like?",
+      "zegtNl": "Natuurlijk. Wat wil je laten doen?",
+      "taak": "Zeg dat je je haar wilt laten knippen.",
+      "goed": "I’d like a haircut, please.",
+      "goedNl": "Ik wil graag een knipbeurt.",
+      "begin": "I’d like …",
+      "fout": [
+        {
+          "zin": "I’d like a hairy cat, please.",
+          "uitleg": "Dit is een harige kat. Een knipbeurt is een haircut."
+        },
+        {
+          "zin": "I’d like a hot chocolate, please.",
+          "uitleg": "Dat bestel je in een café. Je belt nu met een kapper."
+        }
+      ]
+    },
+    {
+      "zegt": "Can you come on Monday at three o’clock?",
+      "zegtNl": "Kun je maandag om drie uur komen?",
+      "taak": "Kijk in je agenda. Zeg of je dan kunt. Noem anders een dag die wel kan.",
+      "goed": "I’m sorry, I can’t. Is Tuesday possible?",
+      "goedNl": "Sorry, dan kan ik niet. Kan het op dinsdag?",
+      "begin": "I’m sorry, I can’t. Is …",
+      "fout": [
+        {
+          "zin": "Yes, Monday at three is fine.",
+          "uitleg": "Kijk in je agenda. Op maandag ben je de hele dag bezet: busy all day."
+        },
+        {
+          "zin": "I’m sorry, I can’t. Is Thursday possible?",
+          "uitleg": "Thursday is donderdag. Dan ben je bezet. Dinsdag is Tuesday."
+        }
+      ]
+    },
+    {
+      "zegt": "Yes, it is. Is half past two okay?",
+      "zegtNl": "Ja, dat kan. Is half drie goed?",
+      "taak": "Kijk in je agenda. Zeg of je dan kunt.",
+      "goed": "Yes, half past two is fine.",
+      "goedNl": "Ja, half drie is prima.",
+      "begin": "Yes, half past …",
+      "fout": [
+        {
+          "zin": "No, half past two is too early.",
+          "uitleg": "Kijk in je agenda. Je bent vrij vanaf twee uur. Half drie kan dus."
+        },
+        {
+          "zin": "Yes, half past three is fine.",
+          "uitleg": "Half past three is half vier. Ella zei half past two."
+        }
+      ]
+    },
+    {
+      "zegt": "Great. Can I have your phone number?",
+      "zegtNl": "Fijn. Mag ik je telefoonnummer?",
+      "taak": "Geef het nummer op je kaart.",
+      "goed": "Yes, it’s 07700 900 123.",
+      "goedNl": "Ja, het is 07700 900 123.",
+      "begin": "Yes, it’s …",
+      "fout": [
+        {
+          "zin": "Yes, you can have my phone.",
+          "uitleg": "Dit betekent: ja, je mag mijn telefoon hebben. Ella wil je nummer."
+        },
+        {
+          "zin": "Yes, it’s Tuesday at half past two.",
+          "uitleg": "Dit is de tijd van de afspraak. Ella wil je nummer."
+        }
+      ]
+    },
+    {
+      "zegt": "Sorry, I can’t hear you very well. Can you say that again?",
+      "zegtNl": "Sorry, ik hoor je niet zo goed. Kun je dat herhalen?",
+      "taak": "Zeg vriendelijk dat je het langzaam zult zeggen.",
+      "goed": "Of course. I’ll say it slowly.",
+      "goedNl": "Natuurlijk. Ik zeg het langzaam.",
+      "begin": "Of course. I’ll say …",
+      "fout": [
+        {
+          "zin": "Of course. I’ll say it quickly.",
+          "uitleg": "Quickly is snel. Langzaam is slowly."
+        },
+        {
+          "zin": "No. Buy a better phone.",
+          "uitleg": "Dit klinkt onbeleefd. Ella kan er niets aan doen."
+        }
+      ]
+    }
+  ],
+  "slot": "Thank you. See you on Tuesday. Bye!",
+  "slotNl": "Dank je. Tot dinsdag. Doei!",
+  "extra": {
+    "nl": "Je kunt dinsdag toch niet komen. Bel opnieuw en vraag om een andere dag.",
+    "en": "No problem. What about Friday at four o’clock?"
+  }
+}

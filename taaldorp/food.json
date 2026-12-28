@@ -1,0 +1,145 @@
+{
+  "id": "food",
+  "niveau": "A2",
+  "wie": "Grace",
+  "werk": "medewerker in een eetcafé",
+  "situatie": "Je hebt trek en gaat naar een eetcafé in Brighton. Je eet geen vlees en je bent allergisch voor noten.",
+  "kaart": {
+    "titel": "Menu",
+    "nl": "De menukaart",
+    "regels": [
+      ["Cheeseburger", "£8.50"],
+      ["Veggie burger", "£7.50"],
+      ["Chips", "£3.00"],
+      ["Salad", "£4.00"],
+      ["Water", "£1.50"],
+      ["Lemonade", "£2.50"]
+    ]
+  },
+  "woorden": [
+    ["to order", "bestellen"],
+    ["menu", "menukaart"],
+    ["chips", "friet"],
+    ["crisps", "chips uit een zak"],
+    ["the bill", "de rekening"],
+    ["nuts", "noten"],
+    ["delicious", "heerlijk"],
+    ["change", "wisselgeld"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hi there! Are you ready to order?",
+      "zegtNl": "Hallo! Weet je al wat je wilt bestellen?",
+      "taak": "Je eet geen vlees. Bestel een burger die je wel eet.",
+      "goed": "Yes, I’d like the veggie burger, please.",
+      "goedNl": "Ja, ik wil graag de vegetarische burger.",
+      "begin": "Yes, I’d like …",
+      "fout": [
+        {
+          "zin": "Yes, I’d like the cheeseburger, please.",
+          "uitleg": "In een cheeseburger zit vlees. Jij eet geen vlees."
+        },
+        {
+          "zin": "Yes, I’m a veggie burger.",
+          "uitleg": "Dit betekent: ja, ik ben een vegetarische burger. Zeg: I’d like."
+        }
+      ]
+    },
+    {
+      "zegt": "Good choice! Would you like chips or salad with that?",
+      "zegtNl": "Goede keuze! Wil je er friet of salade bij?",
+      "taak": "Vraag om friet.",
+      "goed": "Chips, please.",
+      "goedNl": "Friet, graag.",
+      "begin": "Chips, …",
+      "fout": [
+        {
+          "zin": "Crisps, please.",
+          "uitleg": "Crisps zijn chips uit een zak. Friet heet in Engeland chips."
+        },
+        {
+          "zin": "Salad, please.",
+          "uitleg": "Dit is salade. Jij wilt friet."
+        }
+      ]
+    },
+    {
+      "zegt": "And what would you like to drink?",
+      "zegtNl": "En wat wil je drinken?",
+      "taak": "Vraag om een glas water.",
+      "goed": "Can I have a glass of water, please?",
+      "goedNl": "Mag ik een glas water?",
+      "begin": "Can I have …",
+      "fout": [
+        {
+          "zin": "Can I have a class of water, please?",
+          "uitleg": "Een class is een klas. Een glas is een glass."
+        },
+        {
+          "zin": "Water. Quickly!",
+          "uitleg": "Dit klinkt onbeleefd. Vraag het met Can I have en please."
+        }
+      ]
+    },
+    {
+      "zegt": "Sure. Do you have any allergies?",
+      "zegtNl": "Natuurlijk. Heb je allergieën?",
+      "taak": "Vertel waar je allergisch voor bent.",
+      "goed": "Yes, I’m allergic to nuts.",
+      "goedNl": "Ja, ik ben allergisch voor noten.",
+      "begin": "Yes, I’m allergic …",
+      "fout": [
+        {
+          "zin": "Yes, I’m allergic to nights.",
+          "uitleg": "Nights zijn nachten. Noten zijn nuts."
+        },
+        {
+          "zin": "No, I love nuts.",
+          "uitleg": "Pas op! Jij bent allergisch voor noten. Dat moet Grace weten."
+        }
+      ]
+    },
+    {
+      "zegt": "Thank you for telling me. … How was your meal?",
+      "zegtNl": "Fijn dat je het zegt. … Hoe was het eten?",
+      "taak": "Zeg dat het heerlijk was. Vraag om de rekening.",
+      "goed": "It was delicious. Can I have the bill, please?",
+      "goedNl": "Het was heerlijk. Mag ik de rekening?",
+      "begin": "It was delicious. Can I …",
+      "fout": [
+        {
+          "zin": "It was delicious. Can I have the ball, please?",
+          "uitleg": "Een ball is een bal. De rekening is the bill."
+        },
+        {
+          "zin": "It was terrible. Can I have the bill, please?",
+          "uitleg": "Terrible betekent: vreselijk. Heerlijk is delicious."
+        }
+      ]
+    },
+    {
+      "zegt": "Of course. That’s twelve pounds, please.",
+      "zegtNl": "Natuurlijk. Dat is twaalf pond, alsjeblieft.",
+      "taak": "Geef vijftien pond. Grace mag het wisselgeld houden.",
+      "goed": "Here’s fifteen pounds. Keep the change.",
+      "goedNl": "Hier is vijftien pond. Houd het wisselgeld maar.",
+      "begin": "Here’s fifteen pounds. Keep …",
+      "fout": [
+        {
+          "zin": "Here’s fifty pounds. Keep the change.",
+          "uitleg": "Fifty is 50. Dat is wel erg veel! Vijftien is fifteen."
+        },
+        {
+          "zin": "Here’s fifteen pounds. Keep the chain.",
+          "uitleg": "Een chain is een ketting. Wisselgeld is change."
+        }
+      ]
+    }
+  ],
+  "slot": "That’s very kind. Have a lovely day!",
+  "slotNl": "Dat is heel aardig. Fijne dag nog!",
+  "extra": {
+    "nl": "Je krijgt een cheeseburger in plaats van een veggie burger. Zeg dat vriendelijk.",
+    "en": "Oh, I’m so sorry! I’ll bring you the right burger."
+  }
+}

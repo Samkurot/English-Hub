@@ -27,9 +27,9 @@ const UITLEGPAGINA = '/telefoon', MERK = 'x-english-hub-telefoon';
 // ==================== WAT GAAT ER DOOR? ====================
 
 const PAGINAS = new Set(['/', '/lesmateriaal', '/lespakketten', '/powerpoints', '/werkbladen', '/gratis', '/c1-c2', '/c1-c2/c1-advanced', '/c1-c2/c2-proficiency', '/losse-lessen',
-  '/grade-studio', '/grammaticagenerator', '/prijzen', '/bewaard', '/over', '/fotos', '/vragen', '/contact', '/gebruiksvoorwaarden', '/verkoopvoorwaarden', '/privacy', '/icoon.svg']);
+  '/grade-studio', '/taaldorp', '/taaldorp-docent', '/grammaticagenerator', '/prijzen', '/bewaard', '/over', '/fotos', '/vragen', '/contact', '/gebruiksvoorwaarden', '/verkoopvoorwaarden', '/privacy', '/icoon.svg']);
 // Bij deze adressen beslist de bibliotheek zelf nog of het mag. Een betaald bestand blijft dus ook hier dicht.
-const MAPPEN = ['/lesmateriaal/', '/luisterles/', '/spreekles/', '/oefening/', '/werkblad/', '/voorbeeld/', '/download/', '/css/', '/js/', '/lettertype/', '/fotos/klein/'];
+const MAPPEN = ['/lesmateriaal/', '/luisterles/', '/spreekles/', '/oefening/', '/werkblad/', '/voorbeeld/', '/download/', '/css/', '/js/', '/lettertype/', '/fotos/klein/', '/taaldorp/'];
 const DICHT = ['/js/admin/'];
 
 // Een adres met een vreemd teken gaat nooit door. Zo kan niemand met een truc als /css/../admin langs de lijst.

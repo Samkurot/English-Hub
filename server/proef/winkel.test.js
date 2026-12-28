@@ -30,7 +30,7 @@ test('A. Een bezoeker ziet de slogan, vindt de les met een gewone zin en downloa
   assert.doesNotMatch(home.tekst, /inloggen|registreren|wachtwoord|per leerling|schoolprijs/i);
   // Het menu links: vaste volgorde, elke link werkt, en waar nog niets is staat "Later" zonder link
   const menu = home.tekst.match(/<nav id="hoofdmenu"[\s\S]*?<\/nav>/)[0], namen = [...menu.matchAll(/<li>.*?<\/span><span>([^<]+)/g)].map((m) => m[1]);
-  assert.deepEqual(namen, ['Al het lesmateriaal', 'Grammatica', 'PowerPoints', 'Werkbladen', 'Generator', 'Grade Studio', 'Toetsen', 'Lezen', 'Schrijven', 'Luisteren', 'Spreken', 'Meer', 'Lespakketten', 'Prijzen', 'Mijn toegang']);
+  assert.deepEqual(namen, ['Al het lesmateriaal', 'Bekijk het dorp', 'Printen voor je klas', 'Grammatica', 'PowerPoints', 'Werkbladen', 'Generator', 'Grade Studio', 'Toetsen', 'Lezen', 'Schrijven', 'Luisteren', 'Spreken', 'Meer', 'Lespakketten', 'Prijzen', 'Mijn toegang']);
   const later = [...menu.matchAll(/<span class="nogniet">.*?<\/span><span>([^<]+)/g)].map((m) => m[1]);
   assert.deepEqual(later.filter((x) => ['Toetsen', 'Meer', 'Grammatica', 'Lezen', 'Schrijven', 'Spreken'].includes(x)), ['Grammatica', 'Toetsen', 'Lezen', 'Schrijven', 'Spreken', 'Meer'], 'hier zijn nog geen losse lessen');
   for (const [, naar] of menu.matchAll(/href="([^"]+)"/g)) assert.equal((await b.pagina(naar)).status, 200, naar);

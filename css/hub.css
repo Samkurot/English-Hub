@@ -433,6 +433,22 @@ body[data-niveau] .werk { align-content: start; min-height: 100vh; }
 .gratisstrook p { margin-top: 0.35rem; }
 
 
+/* ==================== TAALDORP: DE STROOK OP DE TWEE DASHBOARDS ==================== */
+/* De pagina's van het taaldorp zelf staan in taaldorp.css. */
+
+.dorpstrook { display: grid; overflow: hidden; border: 1px solid var(--lijn); border-radius: 20px; background: linear-gradient(#5b6b82 0 0) bottom / 100% 1rem no-repeat, linear-gradient(#8fca9f 0 0) 0 calc(100% - 1rem) / 100% 0.9rem no-repeat, linear-gradient(#cfe3fb, #f2f7fe 85%); }
+.dorpstrook > div:first-child { padding: 1.35rem 1.25rem; }
+.dorpstrook p { max-width: 34rem; margin-top: 0.35rem; }
+.dorpstrook .knop { margin-top: 1rem; }
+.dorpbeeld { display: flex; align-items: flex-end; justify-content: center; padding: 0 0.5rem 1rem; }
+.dorpbeeld img { flex: 1 1 0; width: 0; max-width: 10.5rem; height: auto; }
+@media (min-width: 42rem) {
+  .dorpstrook { grid-template-columns: 1.1fr 1fr; }
+  .dorpstrook > div:first-child { padding: 1.5rem 1.75rem 3.1rem; }
+  .dorpbeeld { padding-top: 1.25rem; }
+}
+
+
 /* ==================== ALS JE ER MET DE MUIS OP STAAT ==================== */
 
 @media (hover: hover) and (pointer: fine) {

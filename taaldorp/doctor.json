@@ -1,0 +1,143 @@
+{
+  "id": "doctor",
+  "niveau": "A2",
+  "wie": "Dr Patel",
+  "werk": "huisarts",
+  "situatie": "Je bent op vakantie in Engeland. Je voelt je niet goed. Je zit bij de dokter en vertelt wat er is.",
+  "kaart": {
+    "titel": "How you feel",
+    "nl": "Hoe jij je voelt",
+    "regels": [
+      ["Problem", "a sore throat and a fever"],
+      ["Since", "yesterday"],
+      ["Medicine", "1 tablet this morning"],
+      ["Allergies", "none"]
+    ]
+  },
+  "woorden": [
+    ["a sore throat", "keelpijn"],
+    ["a fever", "koorts"],
+    ["a headache", "hoofdpijn"],
+    ["a cough", "een hoest"],
+    ["medicine", "medicijnen"],
+    ["pharmacy", "apotheek"],
+    ["pain", "pijn"],
+    ["Get well soon!", "Beterschap!"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hello, come in. What’s the matter?",
+      "zegtNl": "Hallo, kom binnen. Wat is er aan de hand?",
+      "taak": "Vertel wat je voelt.",
+      "goed": "I have a sore throat and a fever.",
+      "goedNl": "Ik heb keelpijn en koorts.",
+      "begin": "I have …",
+      "fout": [
+        {
+          "zin": "I have a sore foot and a fever.",
+          "uitleg": "Een foot is een voet. Jij hebt pijn aan je keel: throat."
+        },
+        {
+          "zin": "I have a big throat and a fever.",
+          "uitleg": "Big is groot. Pijn aan je keel is a sore throat."
+        }
+      ]
+    },
+    {
+      "zegt": "How long have you had this?",
+      "zegtNl": "Hoelang heb je dit al?",
+      "taak": "Kijk op je kaart. Vertel sinds wanneer je ziek bent.",
+      "goed": "Since yesterday.",
+      "goedNl": "Sinds gisteren.",
+      "begin": "Since …",
+      "fout": [
+        {
+          "zin": "Since last week.",
+          "uitleg": "Dit is sinds vorige week. Op je kaart staat yesterday: gisteren."
+        },
+        {
+          "zin": "Until yesterday.",
+          "uitleg": "Dit betekent: tot gisteren. Maar je bent nog steeds ziek."
+        }
+      ]
+    },
+    {
+      "zegt": "Have you taken any medicine?",
+      "zegtNl": "Heb je medicijnen genomen?",
+      "taak": "Kijk op je kaart. Vertel wat je hebt genomen.",
+      "goed": "Yes, I took one tablet this morning.",
+      "goedNl": "Ja, ik heb vanochtend één tablet genomen.",
+      "begin": "Yes, I took …",
+      "fout": [
+        {
+          "zin": "Yes, I took one tablet last month.",
+          "uitleg": "Last month is vorige maand. Vanochtend is this morning."
+        },
+        {
+          "zin": "Yes, I took one table this morning.",
+          "uitleg": "Een table is een tafel. Een pil is een tablet."
+        }
+      ]
+    },
+    {
+      "zegt": "Are you allergic to anything?",
+      "zegtNl": "Ben je ergens allergisch voor?",
+      "taak": "Geef antwoord. Kijk op je kaart.",
+      "goed": "No, I’m not.",
+      "goedNl": "Nee, dat ben ik niet.",
+      "begin": "No, I’m …",
+      "fout": [
+        {
+          "zin": "No, I don’t.",
+          "uitleg": "De vraag begint met Are you. Dan antwoord je met I’m not."
+        },
+        {
+          "zin": "Yes, I am.",
+          "uitleg": "Op je kaart staat: none. Je bent nergens allergisch voor."
+        }
+      ]
+    },
+    {
+      "zegt": "Your throat is red. Drink a lot of water and stay in bed.",
+      "zegtNl": "Je keel is rood. Drink veel water en blijf in bed.",
+      "taak": "Vraag hoelang je in bed moet blijven.",
+      "goed": "How long do I have to stay in bed?",
+      "goedNl": "Hoelang moet ik in bed blijven?",
+      "begin": "How long do I …",
+      "fout": [
+        {
+          "zin": "How long is my bed?",
+          "uitleg": "Dit betekent: hoe lang is mijn bed? Jij wilt weten hoeveel dagen je moet blijven liggen."
+        },
+        {
+          "zin": "How often do I have to go to bed?",
+          "uitleg": "How often is hoe vaak. Hoelang is how long."
+        }
+      ]
+    },
+    {
+      "zegt": "For two days. You can also buy something for the pain.",
+      "zegtNl": "Twee dagen. Je kunt ook iets tegen de pijn kopen.",
+      "taak": "Vraag waar de apotheek is.",
+      "goed": "Where is the pharmacy, please?",
+      "goedNl": "Waar is de apotheek?",
+      "begin": "Where is …",
+      "fout": [
+        {
+          "zin": "Where is the farm, please?",
+          "uitleg": "Een farm is een boerderij. Een apotheek is een pharmacy."
+        },
+        {
+          "zin": "Who is the pharmacy, please?",
+          "uitleg": "Who betekent: wie. Waar is where."
+        }
+      ]
+    }
+  ],
+  "slot": "It’s across the street. Get well soon!",
+  "slotNl": "Aan de overkant van de straat. Beterschap!",
+  "extra": {
+    "nl": "Je hoest ook en kunt niet slapen. Vertel dat aan de dokter.",
+    "en": "I see. Try a warm drink before you go to bed, and come back if it doesn’t get better."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "hotel",
+  "niveau": "A2",
+  "wie": "Liam",
+  "werk": "receptionist",
+  "situatie": "Je bent met een vriend of vriendin in Dublin. Jullie hebben een hotelkamer geboekt. Je komt aan bij de receptie.",
+  "kaart": {
+    "titel": "Your booking",
+    "nl": "Je reservering",
+    "regels": [
+      ["Hotel", "The Green Harp"],
+      ["Name", "De Vries"],
+      ["Room", "2 beds"],
+      ["Nights", "2"],
+      ["Booking number", "4071"]
+    ]
+  },
+  "woorden": [
+    ["booking", "reservering"],
+    ["key card", "sleutelkaart"],
+    ["floor", "verdieping"],
+    ["lift", "lift"],
+    ["breakfast", "ontbijt"],
+    ["password", "wachtwoord"],
+    ["towel", "handdoek"],
+    ["to spell", "spellen"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Welcome to The Green Harp! Do you have a booking?",
+      "zegtNl": "Welkom in The Green Harp! Heb je een reservering?",
+      "taak": "Kijk op je reservering. Zeg voor hoeveel nachten.",
+      "goed": "Yes, I have a booking for two nights.",
+      "goedNl": "Ja, ik heb een reservering voor twee nachten.",
+      "begin": "Yes, I have a booking …",
+      "fout": [
+        {
+          "zin": "Yes, I have a booking for two weeks.",
+          "uitleg": "Kijk op je reservering. Daar staat: 2 nights. Weeks zijn weken."
+        },
+        {
+          "zin": "Yes, I have a book for two nights.",
+          "uitleg": "Een book is een boek om te lezen. Een reservering is een booking."
+        }
+      ]
+    },
+    {
+      "zegt": "Great. What is the name, please?",
+      "zegtNl": "Fijn. Op welke naam staat het?",
+      "taak": "Kijk op je reservering. Geef de naam.",
+      "goed": "The name is De Vries.",
+      "goedNl": "De naam is De Vries.",
+      "begin": "The name …",
+      "fout": [
+        {
+          "zin": "The name is Liam.",
+          "uitleg": "Liam is de man achter de balie. Kijk op je reservering."
+        },
+        {
+          "zin": "It’s 4071.",
+          "uitleg": "Dit is het nummer. Liam vraagt naar de naam."
+        }
+      ]
+    },
+    {
+      "zegt": "Can you spell that, please?",
+      "zegtNl": "Kun je dat spellen?",
+      "taak": "Spel de achternaam: Vries.",
+      "goed": "Yes. It’s V, R, I, E, S.",
+      "goedNl": "Ja. Het is V, R, I, E, S.",
+      "begin": "Yes. It’s V …",
+      "fout": [
+        {
+          "zin": "Yes, I can spell very well.",
+          "uitleg": "Dit betekent: ja, ik kan heel goed spellen. Liam wil de letters horen."
+        },
+        {
+          "zin": "Yes. It smells nice.",
+          "uitleg": "To smell is ruiken. Liam zei to spell: spellen."
+        }
+      ]
+    },
+    {
+      "zegt": "Thank you. You have a room with two beds. Is that right?",
+      "zegtNl": "Dank je. Je hebt een kamer met twee bedden. Klopt dat?",
+      "taak": "Zeg dat het klopt. Vraag of het ontbijt erbij zit.",
+      "goed": "Yes, that’s right. Is breakfast included?",
+      "goedNl": "Ja, dat klopt. Zit het ontbijt erbij?",
+      "begin": "Yes, that’s right. Is …",
+      "fout": [
+        {
+          "zin": "Yes, that’s right. Is dinner included?",
+          "uitleg": "Dinner is het avondeten. Het ontbijt is breakfast."
+        },
+        {
+          "zin": "No, that’s wrong. Is breakfast included?",
+          "uitleg": "Kijk op je reservering. Twee bedden klopt wel."
+        }
+      ]
+    },
+    {
+      "zegt": "Yes, it is. Breakfast is from seven to ten.",
+      "zegtNl": "Ja. Het ontbijt is van zeven tot tien.",
+      "taak": "Vraag om het wachtwoord van de wifi.",
+      "goed": "Great. What’s the wifi password, please?",
+      "goedNl": "Fijn. Wat is het wachtwoord van de wifi?",
+      "begin": "Great. What’s …",
+      "fout": [
+        {
+          "zin": "Great. What’s the wifi passport, please?",
+          "uitleg": "Een passport is een paspoort. Een wachtwoord is een password."
+        },
+        {
+          "zin": "Great. What’s your password, please?",
+          "uitleg": "Zo vraag je naar het eigen wachtwoord van Liam. Jij wilt het wachtwoord van de wifi."
+        }
+      ]
+    },
+    {
+      "zegt": "It’s on your key card. Your room is on the second floor.",
+      "zegtNl": "Het staat op je sleutelkaart. Je kamer is op de tweede verdieping.",
+      "taak": "Vraag waar de lift is.",
+      "goed": "Thank you. Where is the lift?",
+      "goedNl": "Dank je. Waar is de lift?",
+      "begin": "Thank you. Where …",
+      "fout": [
+        {
+          "zin": "Thank you. Where is the left?",
+          "uitleg": "Left betekent: links. De lift is gewoon the lift."
+        },
+        {
+          "zin": "Thank you. When is the lift?",
+          "uitleg": "When betekent: wanneer. Waar is where."
+        }
+      ]
+    }
+  ],
+  "slot": "It’s next to the stairs. Enjoy your stay!",
+  "slotNl": "Hij is naast de trap. Fijn verblijf!",
+  "extra": {
+    "nl": "De douche op je kamer is kapot. Ga terug naar de balie en vraag om hulp.",
+    "en": "I’m very sorry. I can give you another room. Is that okay?"
+  }
+}

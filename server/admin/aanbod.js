@@ -315,7 +315,7 @@ const klasMet = (wie, les) => rij(`SELECT k.naam FROM klasleden l JOIN klassen k
 
 // Dit komt uit de opdracht. Het is een voorstel: er verandert niets voordat je zelf een onderdeel aanpast.
 const VOORSTEL = {
-  'tool:grade-berekenen': 'open', 'tool:grade-normering': 'account', 'tool:generator-werkblad': 'professional', 'tool:generator-tekst': 'professional', 'verzameling:grammar': 'essential', 'verzameling:reading': 'essential', 'verzameling:writing': 'essential', 'verzameling:listening': 'open',
+  'tool:grade-berekenen': 'open', 'tool:grade-normering': 'account', 'tool:generator-werkblad': 'professional', 'tool:generator-tekst': 'professional', 'verzameling:grammar': 'essential', 'verzameling:reading': 'essential', 'verzameling:writing': 'essential', 'verzameling:listening': 'open', 'verzameling:taaldorp': 'open',
   'verzameling:powerpoint': 'professional', 'verzameling:werkbladen': 'professional', 'verzameling:leesbladen': 'professional', 'verzameling:schrijfbladen': 'professional', 'verzameling:antwoorden': 'professional',
 };
 const VOORSTEL_FUNCTIES = { klasbeheer: 'essential', lessen: 'essential', opdrachten: 'essential', opslaan: 'essential', feedback: 'essential', voortgang: 'essential', toetsen: 'professional', rubrics: 'professional', generators: 'professional', werkbladen: 'professional', handouts: 'professional', powerpoints: 'professional', ai_schrijven: 'premium', ai_differentiatie: 'premium', analyses: 'premium' };

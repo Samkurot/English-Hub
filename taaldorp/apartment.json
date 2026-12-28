@@ -1,0 +1,144 @@
+{
+  "id": "apartment",
+  "niveau": "A2",
+  "wie": "Mr Byrne",
+  "werk": "verhuurder",
+  "situatie": "Je bent 18. Je gaat een half jaar in Ierland werken en je zoekt een plek om te wonen. Je bekijkt een appartement.",
+  "kaart": {
+    "titel": "Apartment to rent",
+    "nl": "De advertentie",
+    "regels": [
+      ["Free from", "1 September"],
+      ["Kitchen", "new"],
+      ["Bus stop", "2 minutes"],
+      ["Pets", "no pets, please"],
+      ["You have", "no pets"]
+    ]
+  },
+  "woorden": [
+    ["rent", "huur"],
+    ["bedroom", "slaapkamer"],
+    ["living room", "woonkamer"],
+    ["kitchen", "keuken"],
+    ["bills", "rekeningen (gas, water, licht)"],
+    ["a month", "per maand"],
+    ["to move in", "er gaan wonen"],
+    ["pets", "huisdieren"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hello! Are you here for the apartment?",
+      "zegtNl": "Hallo! Kom je voor het appartement?",
+      "taak": "Zeg dat je het appartement graag wilt zien.",
+      "goed": "Yes, I’d like to see it, please.",
+      "goedNl": "Ja, ik wil het graag zien.",
+      "begin": "Yes, I’d like …",
+      "fout": [
+        {
+          "zin": "Yes, I’d like to sell it, please.",
+          "uitleg": "To sell is verkopen. Zien is to see."
+        },
+        {
+          "zin": "Yes, I’d like to eat it, please.",
+          "uitleg": "To eat is eten. Een appartement kun je niet opeten!"
+        }
+      ]
+    },
+    {
+      "zegt": "Come in. This is the living room.",
+      "zegtNl": "Kom binnen. Dit is de woonkamer.",
+      "taak": "Vraag hoeveel slaapkamers er zijn.",
+      "goed": "How many bedrooms are there?",
+      "goedNl": "Hoeveel slaapkamers zijn er?",
+      "begin": "How many …",
+      "fout": [
+        {
+          "zin": "How many bathrooms are there?",
+          "uitleg": "Een bathroom is een badkamer. Een slaapkamer is een bedroom."
+        },
+        {
+          "zin": "How much bedrooms are there?",
+          "uitleg": "Slaapkamers kun je tellen. Dan zeg je how many."
+        }
+      ]
+    },
+    {
+      "zegt": "There is one bedroom. And here is the kitchen.",
+      "zegtNl": "Er is één slaapkamer. En hier is de keuken.",
+      "taak": "Vraag hoe hoog de huur per maand is.",
+      "goed": "How much is the rent a month?",
+      "goedNl": "Hoeveel is de huur per maand?",
+      "begin": "How much is …",
+      "fout": [
+        {
+          "zin": "How much is the rent a year?",
+          "uitleg": "A year is per jaar. Per maand is a month."
+        },
+        {
+          "zin": "How much is the train a month?",
+          "uitleg": "Een train is een trein. De huur is the rent."
+        }
+      ]
+    },
+    {
+      "zegt": "It’s 700 euros a month.",
+      "zegtNl": "Het is 700 euro per maand.",
+      "taak": "Vraag of gas, water en licht erbij zitten.",
+      "goed": "Does that include the bills?",
+      "goedNl": "Zijn gas, water en licht inbegrepen?",
+      "begin": "Does that include …",
+      "fout": [
+        {
+          "zin": "Does that include the balls?",
+          "uitleg": "Balls zijn ballen. De rekeningen zijn the bills."
+        },
+        {
+          "zin": "Do you like the bills?",
+          "uitleg": "Dit betekent: vind je de rekeningen leuk? Jij wilt weten of ze erbij zitten: include."
+        }
+      ]
+    },
+    {
+      "zegt": "Yes, it does. When would you like to move in?",
+      "zegtNl": "Ja. Wanneer wil je er komen wonen?",
+      "taak": "Kijk in de advertentie. Kies de eerste dag dat het kan.",
+      "goed": "On the first of September, please.",
+      "goedNl": "Op één september, graag.",
+      "begin": "On the first …",
+      "fout": [
+        {
+          "zin": "On the first of August, please.",
+          "uitleg": "Kijk in de advertentie. Het appartement is vrij vanaf september."
+        },
+        {
+          "zin": "On one September, please.",
+          "uitleg": "Zo zeg je dat niet. Bij een datum zeg je the first, the second, the third."
+        }
+      ]
+    },
+    {
+      "zegt": "That’s fine. Do you have any pets?",
+      "zegtNl": "Dat is goed. Heb je huisdieren?",
+      "taak": "Kijk op je kaart en geef antwoord.",
+      "goed": "No, I don’t have any pets.",
+      "goedNl": "Nee, ik heb geen huisdieren.",
+      "begin": "No, I don’t …",
+      "fout": [
+        {
+          "zin": "No, I don’t have any pots.",
+          "uitleg": "Pots zijn pannen of potten. Huisdieren zijn pets."
+        },
+        {
+          "zin": "Yes, I have three dogs.",
+          "uitleg": "Kijk op je kaart. Jij hebt geen huisdieren, en ze mogen er ook niet in."
+        }
+      ]
+    }
+  ],
+  "slot": "Perfect. I’ll send you the papers tomorrow.",
+  "slotNl": "Perfect. Ik stuur je morgen de papieren.",
+  "extra": {
+    "nl": "Je woont er net en de verwarming doet het niet. Bel Mr Byrne en vraag om hulp.",
+    "en": "I’m sorry to hear that. I can come this evening at seven o’clock."
+  }
+}

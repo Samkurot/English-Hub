@@ -1,0 +1,144 @@
+{
+  "id": "order",
+  "niveau": "A2",
+  "wie": "Priya",
+  "werk": "medewerker van de klantenservice",
+  "situatie": "Je hebt online sneakers besteld in maat 39. Er zit maat 36 in de doos. Je belt de klantenservice.",
+  "kaart": {
+    "titel": "Your order",
+    "nl": "Je bestelling",
+    "regels": [
+      ["Order number", "5582"],
+      ["Product", "white trainers"],
+      ["Size", "39"],
+      ["Price", "£42.00"],
+      ["In the box", "size 36"]
+    ]
+  },
+  "woorden": [
+    ["order", "bestelling"],
+    ["trainers", "sneakers"],
+    ["size", "maat"],
+    ["wrong", "verkeerd"],
+    ["customer service", "klantenservice"],
+    ["to send back", "terugsturen"],
+    ["parcel", "pakje"],
+    ["extra", "extra"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Customer service, this is Priya. How can I help you?",
+      "zegtNl": "Klantenservice, met Priya. Waarmee kan ik je helpen?",
+      "taak": "Zeg vriendelijk dat er iets mis is met je bestelling.",
+      "goed": "Hello. I have a problem with my order.",
+      "goedNl": "Hallo. Ik heb een probleem met mijn bestelling.",
+      "begin": "Hello. I have …",
+      "fout": [
+        {
+          "zin": "Hello. You are a problem.",
+          "uitleg": "Dit betekent: jij bent een probleem. Dat klinkt boos en onbeleefd."
+        },
+        {
+          "zin": "Hello. I’d like to order a problem.",
+          "uitleg": "Dit betekent: ik wil een probleem bestellen. Je hebt al een probleem: I have."
+        }
+      ]
+    },
+    {
+      "zegt": "I’m sorry to hear that. What’s your order number?",
+      "zegtNl": "Wat vervelend. Wat is je bestelnummer?",
+      "taak": "Kijk op je bestelling. Zeg het nummer.",
+      "goed": "It’s five, five, eight, two.",
+      "goedNl": "Het is 5582.",
+      "begin": "It’s five, …",
+      "fout": [
+        {
+          "zin": "It’s five, eight, five, two.",
+          "uitleg": "Dit is 5852. Op je bestelling staat 5582."
+        },
+        {
+          "zin": "It’s size 39.",
+          "uitleg": "Dit is je maat. Priya vraagt naar het nummer van je bestelling."
+        }
+      ]
+    },
+    {
+      "zegt": "Thank you. What’s the problem?",
+      "zegtNl": "Dank je. Wat is het probleem?",
+      "taak": "Vertel dat je de verkeerde maat hebt gekregen.",
+      "goed": "I got the wrong size.",
+      "goedNl": "Ik heb de verkeerde maat gekregen.",
+      "begin": "I got …",
+      "fout": [
+        {
+          "zin": "I got the right size.",
+          "uitleg": "Right betekent hier: goed. Verkeerd is wrong."
+        },
+        {
+          "zin": "I’m the wrong size.",
+          "uitleg": "Dit betekent: ik ben de verkeerde maat. Er is niets mis met jou!"
+        }
+      ]
+    },
+    {
+      "zegt": "Oh no! Which size did you order?",
+      "zegtNl": "O nee! Welke maat had je besteld?",
+      "taak": "Kijk op je bestelling. Vertel wat je hebt besteld en wat je kreeg.",
+      "goed": "I ordered size 39, but I got size 36.",
+      "goedNl": "Ik bestelde maat 39, maar ik kreeg maat 36.",
+      "begin": "I ordered …",
+      "fout": [
+        {
+          "zin": "I ordered size 36, but I got size 39.",
+          "uitleg": "Dit is precies omgedraaid. Je hebt 39 besteld."
+        },
+        {
+          "zin": "I ordered size 39, and I got size 39.",
+          "uitleg": "Dan is er geen probleem. In de doos zat maat 36."
+        }
+      ]
+    },
+    {
+      "zegt": "I understand. I can send you the right size.",
+      "zegtNl": "Ik begrijp het. Ik kan je de goede maat sturen.",
+      "taak": "Vraag of je extra moet betalen.",
+      "goed": "Do I have to pay extra?",
+      "goedNl": "Moet ik extra betalen?",
+      "begin": "Do I have to …",
+      "fout": [
+        {
+          "zin": "Do you have to pay extra?",
+          "uitleg": "Dit betekent: moet jij extra betalen? Zeg I als het over jezelf gaat."
+        },
+        {
+          "zin": "Do I have to play extra?",
+          "uitleg": "To play is spelen. Betalen is to pay."
+        }
+      ]
+    },
+    {
+      "zegt": "No, it’s free. You’ll have them on Friday.",
+      "zegtNl": "Nee, het is gratis. Je hebt ze vrijdag.",
+      "taak": "Vraag wat je met de verkeerde schoenen moet doen.",
+      "goed": "What should I do with the wrong pair?",
+      "goedNl": "Wat moet ik met het verkeerde paar doen?",
+      "begin": "What should I …",
+      "fout": [
+        {
+          "zin": "What should I do with the wrong chair?",
+          "uitleg": "Een chair is een stoel. Een paar schoenen is a pair."
+        },
+        {
+          "zin": "Why did you do this to me?",
+          "uitleg": "Dit klinkt boos. Blijf rustig en vraag wat je moet doen."
+        }
+      ]
+    }
+  ],
+  "slot": "You can send them back for free. Thank you for calling!",
+  "slotNl": "Je kunt ze gratis terugsturen. Bedankt voor het bellen!",
+  "extra": {
+    "nl": "Je wacht al twee weken op je pakje. Zeg dat je niet blij bent, maar blijf beleefd.",
+    "en": "I’m really sorry about that. I’ll give you ten pounds back."
+  }
+}

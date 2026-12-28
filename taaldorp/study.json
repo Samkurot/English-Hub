@@ -1,0 +1,144 @@
+{
+  "id": "study",
+  "niveau": "A2",
+  "wie": "Miss Karim",
+  "werk": "mentor",
+  "situatie": "Je gaat drie maanden naar een school in Ierland. Vandaag is je eerste dag. Je mentor wacht op je bij de ingang.",
+  "kaart": {
+    "titel": "Your timetable",
+    "nl": "Je rooster",
+    "regels": [
+      ["09:00", "Maths"],
+      ["10:00", "English"],
+      ["11:00", "Break"],
+      ["11:15", "Sport"],
+      ["12:30", "Lunch"]
+    ]
+  },
+  "woorden": [
+    ["timetable", "rooster"],
+    ["classroom", "klaslokaal"],
+    ["lesson", "les"],
+    ["break", "pauze"],
+    ["canteen", "kantine"],
+    ["stairs", "trap"],
+    ["host family", "gastgezin"],
+    ["buddy", "maatje dat je helpt"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Welcome to our school! Is this your first day?",
+      "zegtNl": "Welkom op onze school! Is dit je eerste dag?",
+      "taak": "Zeg dat je een nieuwe leerling bent.",
+      "goed": "Yes, it is. I’m a new student.",
+      "goedNl": "Ja. Ik ben een nieuwe leerling.",
+      "begin": "Yes, it is. I’m …",
+      "fout": [
+        {
+          "zin": "Yes, it is. I’m a new teacher.",
+          "uitleg": "Een teacher is een docent. Een leerling is een student."
+        },
+        {
+          "zin": "Yes, it is. I have new shoes.",
+          "uitleg": "Dit betekent: ik heb nieuwe schoenen. Leuk, maar vertel wie je bent."
+        }
+      ]
+    },
+    {
+      "zegt": "Lovely. How long are you staying?",
+      "zegtNl": "Wat leuk. Hoelang blijf je?",
+      "taak": "Vertel hoelang je op deze school blijft.",
+      "goed": "I’m staying for three months.",
+      "goedNl": "Ik blijf drie maanden.",
+      "begin": "I’m staying …",
+      "fout": [
+        {
+          "zin": "I’m staying for three moths.",
+          "uitleg": "Moths zijn motten. Maanden zijn months."
+        },
+        {
+          "zin": "I’m staying for three years.",
+          "uitleg": "Years zijn jaren. Jij blijft drie maanden."
+        }
+      ]
+    },
+    {
+      "zegt": "Great. Here is your timetable. Your first lesson is maths.",
+      "zegtNl": "Mooi. Hier is je rooster. Je eerste les is wiskunde.",
+      "taak": "Vraag in welk lokaal de les is.",
+      "goed": "Which classroom is it in?",
+      "goedNl": "In welk lokaal is het?",
+      "begin": "Which classroom …",
+      "fout": [
+        {
+          "zin": "Which bathroom is it in?",
+          "uitleg": "Een bathroom is een badkamer. Een lokaal is een classroom."
+        },
+        {
+          "zin": "What time is it?",
+          "uitleg": "Dit betekent: hoe laat is het? Jij wilt het lokaal weten."
+        }
+      ]
+    },
+    {
+      "zegt": "It’s in room twelve. Go up the stairs and turn left.",
+      "zegtNl": "Het is in lokaal twaalf. Ga de trap op en ga naar links.",
+      "taak": "Het ging te snel. Vraag beleefd of ze het wil herhalen.",
+      "goed": "Sorry, could you say that again, please?",
+      "goedNl": "Sorry, kunt u dat nog een keer zeggen?",
+      "begin": "Sorry, could you …",
+      "fout": [
+        {
+          "zin": "What?!",
+          "uitleg": "Dit klinkt onbeleefd. Begin met Sorry, could you."
+        },
+        {
+          "zin": "Sorry, could you play that again, please?",
+          "uitleg": "To play is spelen of afspelen. Zeggen is to say."
+        }
+      ]
+    },
+    {
+      "zegt": "Of course. Room twelve. Up the stairs, then left.",
+      "zegtNl": "Natuurlijk. Lokaal twaalf. De trap op en dan naar links.",
+      "taak": "Bedank haar. Vraag waar je kunt lunchen.",
+      "goed": "Thank you. Where can I have lunch?",
+      "goedNl": "Dank u wel. Waar kan ik lunchen?",
+      "begin": "Thank you. Where can I …",
+      "fout": [
+        {
+          "zin": "Thank you. When can I have lunch?",
+          "uitleg": "When is wanneer. Dat staat al op je rooster. Waar is where."
+        },
+        {
+          "zin": "Thank you. Where can I be lunch?",
+          "uitleg": "To be is zijn. Je wilt geen lunch zijn! Lunchen is to have lunch."
+        }
+      ]
+    },
+    {
+      "zegt": "In the canteen. Would you like a buddy for the first week?",
+      "zegtNl": "In de kantine. Wil je een maatje voor de eerste week?",
+      "taak": "Zeg dat je dat fijn vindt.",
+      "goed": "Yes, please. That would be great.",
+      "goedNl": "Ja, graag. Dat zou fijn zijn.",
+      "begin": "Yes, please. That …",
+      "fout": [
+        {
+          "zin": "Yes, please. I’d like a body.",
+          "uitleg": "Een body is een lichaam. Een maatje is een buddy."
+        },
+        {
+          "zin": "No, I don’t need anyone.",
+          "uitleg": "Dit klinkt onaardig. En je wilt juist wel een maatje."
+        }
+      ]
+    }
+  ],
+  "slot": "Good! Noah will help you. Have a great first day!",
+  "slotNl": "Mooi! Noah gaat je helpen. Een fijne eerste dag!",
+  "extra": {
+    "nl": "Je bent verdwaald en komt te laat in de les. Zeg sorry en leg uit wat er is gebeurd.",
+    "en": "That’s all right, it’s your first day. Please take a seat."
+  }
+}

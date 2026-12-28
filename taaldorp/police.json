@@ -1,0 +1,144 @@
+{
+  "id": "police",
+  "niveau": "A2",
+  "wie": "Officer Reed",
+  "werk": "politieagent",
+  "situatie": "Je bent in Londen. In de metro heeft iemand je telefoon gestolen. Je gaat naar het politiebureau.",
+  "kaart": {
+    "titel": "What happened",
+    "nl": "Wat er is gebeurd",
+    "regels": [
+      ["Stolen", "my phone"],
+      ["Where", "on the underground"],
+      ["Time", "about 3 o’clock"],
+      ["Phone", "black, with a blue case"],
+      ["Person", "tall, red cap"]
+    ]
+  },
+  "woorden": [
+    ["stolen", "gestolen"],
+    ["thief", "dief"],
+    ["the underground", "de metro"],
+    ["case", "hoesje"],
+    ["report", "verslag van de politie"],
+    ["tall", "lang (bij mensen)"],
+    ["cap", "pet"],
+    ["to happen", "gebeuren"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Good afternoon. How can I help you?",
+      "zegtNl": "Goedemiddag. Waarmee kan ik je helpen?",
+      "taak": "Vertel dat iemand je telefoon heeft gestolen.",
+      "goed": "Someone has stolen my phone.",
+      "goedNl": "Iemand heeft mijn telefoon gestolen.",
+      "begin": "Someone has …",
+      "fout": [
+        {
+          "zin": "I have stolen a phone.",
+          "uitleg": "Pas op! Dit betekent: ik heb een telefoon gestolen. Zeg: Someone has."
+        },
+        {
+          "zin": "Someone has called my phone.",
+          "uitleg": "To call is bellen. Gestolen is stolen."
+        }
+      ]
+    },
+    {
+      "zegt": "I’m sorry to hear that. Where did it happen?",
+      "zegtNl": "Wat vervelend. Waar is het gebeurd?",
+      "taak": "Kijk op je kaart. Vertel waar het gebeurde.",
+      "goed": "It happened on the underground.",
+      "goedNl": "Het gebeurde in de metro.",
+      "begin": "It happened …",
+      "fout": [
+        {
+          "zin": "It happened in the supermarket.",
+          "uitleg": "Kijk op je kaart. Het gebeurde in de metro: the underground."
+        },
+        {
+          "zin": "It happened this afternoon.",
+          "uitleg": "Dit zegt wanneer het gebeurde. De vraag is waar: where."
+        }
+      ]
+    },
+    {
+      "zegt": "And what time was it?",
+      "zegtNl": "En hoe laat was het?",
+      "taak": "Kijk op je kaart. Zeg hoe laat het was.",
+      "goed": "It was about three o’clock.",
+      "goedNl": "Het was ongeveer drie uur.",
+      "begin": "It was about …",
+      "fout": [
+        {
+          "zin": "It was about three hours.",
+          "uitleg": "Three hours betekent: drie uur lang. Een tijd op de klok is o’clock."
+        },
+        {
+          "zin": "It is about three o’clock.",
+          "uitleg": "Dit betekent: het is nu drie uur. Het gebeurde eerder. Zeg: It was."
+        }
+      ]
+    },
+    {
+      "zegt": "What does your phone look like?",
+      "zegtNl": "Hoe ziet je telefoon eruit?",
+      "taak": "Kijk op je kaart. Beschrijf je telefoon.",
+      "goed": "It’s black, with a blue case.",
+      "goedNl": "Hij is zwart, met een blauw hoesje.",
+      "begin": "It’s black, …",
+      "fout": [
+        {
+          "zin": "It’s blue, with a black case.",
+          "uitleg": "Dit is omgedraaid. De telefoon is zwart en het hoesje is blauw."
+        },
+        {
+          "zin": "It’s black, with a blue cake.",
+          "uitleg": "Een cake is een taart. Een hoesje is een case."
+        }
+      ]
+    },
+    {
+      "zegt": "Did you see the person?",
+      "zegtNl": "Heb je de persoon gezien?",
+      "taak": "Kijk op je kaart. Beschrijf de persoon.",
+      "goed": "Yes, a tall person with a red cap.",
+      "goedNl": "Ja, een lang iemand met een rode pet.",
+      "begin": "Yes, a tall person …",
+      "fout": [
+        {
+          "zin": "Yes, a long person with a red cap.",
+          "uitleg": "Long gebruik je voor dingen, zoals een lange weg. Bij mensen zeg je tall."
+        },
+        {
+          "zin": "Yes, a tall person with a red cup.",
+          "uitleg": "Een cup is een kopje. Een pet is een cap."
+        }
+      ]
+    },
+    {
+      "zegt": "Thank you. We’ll do our best to find it.",
+      "zegtNl": "Dank je. We doen ons best om hem te vinden.",
+      "taak": "Vraag om een kopie van het verslag. Dat is voor de verzekering.",
+      "goed": "Can I have a copy of the report, please?",
+      "goedNl": "Mag ik een kopie van het verslag?",
+      "begin": "Can I have a copy …",
+      "fout": [
+        {
+          "zin": "Can I have a cup of coffee, please?",
+          "uitleg": "Dit is een kop koffie. Een kopie is a copy."
+        },
+        {
+          "zin": "Can I have a copy of the airport, please?",
+          "uitleg": "Een airport is een vliegveld. Een verslag is een report."
+        }
+      ]
+    }
+  ],
+  "slot": "Of course. Here you are. Would you like to call your parents?",
+  "slotNl": "Natuurlijk. Alsjeblieft. Wil je je ouders bellen?",
+  "extra": {
+    "nl": "Misschien heb je je telefoon toch verloren. Vraag waar je gevonden spullen kunt ophalen.",
+    "en": "You can go to the lost property office. It is open from nine to five."
+  }
+}

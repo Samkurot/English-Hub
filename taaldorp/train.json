@@ -1,0 +1,144 @@
+{
+  "id": "train",
+  "niveau": "A2",
+  "wie": "Tom",
+  "werk": "medewerker bij de kaartverkoop",
+  "situatie": "Je bent 15 en je bent in Manchester. Je wilt met de trein naar Liverpool. Vanavond ga je weer terug.",
+  "kaart": {
+    "titel": "Trains to Liverpool",
+    "nl": "Het bord op het station",
+    "regels": [
+      ["10:15", "Platform 4"],
+      ["10:45", "Platform 6"],
+      ["Single", "£4.50"],
+      ["Return", "£7.00"],
+      ["These prices", "under 16"]
+    ]
+  },
+  "woorden": [
+    ["a single ticket", "een enkele reis"],
+    ["a return ticket", "een retour"],
+    ["platform", "perron"],
+    ["the next train", "de volgende trein"],
+    ["to pay by card", "pinnen"],
+    ["delay", "vertraging"],
+    ["to change", "overstappen"],
+    ["quarter past ten", "kwart over tien"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hello! How can I help you?",
+      "zegtNl": "Hallo! Waarmee kan ik je helpen?",
+      "taak": "Vraag beleefd om een kaartje naar Liverpool.",
+      "goed": "I’d like a ticket to Liverpool, please.",
+      "goedNl": "Ik wil graag een kaartje naar Liverpool.",
+      "begin": "I’d like …",
+      "fout": [
+        {
+          "zin": "Do you like Liverpool?",
+          "uitleg": "Dit betekent: vind je Liverpool leuk? Jij wilt een kaartje kopen."
+        },
+        {
+          "zin": "Give me Liverpool now.",
+          "uitleg": "Dit klinkt onbeleefd. En je wilt een kaartje, niet de hele stad."
+        }
+      ]
+    },
+    {
+      "zegt": "Would you like a single or a return?",
+      "zegtNl": "Wil je een enkele reis of een retour?",
+      "taak": "Je gaat vanavond weer terug. Vraag om een retour.",
+      "goed": "A return ticket, please.",
+      "goedNl": "Een retour, graag.",
+      "begin": "A return …",
+      "fout": [
+        {
+          "zin": "A single ticket, please.",
+          "uitleg": "Met een single kun je alleen heen. Jij gaat ook weer terug."
+        },
+        {
+          "zin": "Yes, I’m single.",
+          "uitleg": "Dit betekent: ja, ik heb geen vriend of vriendin. Tom vraagt wat voor kaartje je wilt."
+        }
+      ]
+    },
+    {
+      "zegt": "How old are you? Under 16 is cheaper.",
+      "zegtNl": "Hoe oud ben je? Onder de 16 is het goedkoper.",
+      "taak": "Zeg dat je 15 bent.",
+      "goed": "I’m fifteen.",
+      "goedNl": "Ik ben vijftien.",
+      "begin": "I’m …",
+      "fout": [
+        {
+          "zin": "I have fifteen years.",
+          "uitleg": "In het Engels bén je een leeftijd. Zeg: I am, of kort: I’m."
+        },
+        {
+          "zin": "I’m fifty.",
+          "uitleg": "Fifty is 50. Fifteen is 15. Let goed op het einde van het woord."
+        }
+      ]
+    },
+    {
+      "zegt": "Then it’s seven pounds, please.",
+      "zegtNl": "Dan is het zeven pond, alsjeblieft.",
+      "taak": "Vraag of je kunt pinnen.",
+      "goed": "Can I pay by card?",
+      "goedNl": "Kan ik pinnen?",
+      "begin": "Can I pay …",
+      "fout": [
+        {
+          "zin": "Can I pay with a map?",
+          "uitleg": "Een map is een landkaart. Een pinpas is een card."
+        },
+        {
+          "zin": "Can you pay for me?",
+          "uitleg": "Dit betekent: kun jij voor mij betalen?"
+        }
+      ]
+    },
+    {
+      "zegt": "Of course. Here is your ticket.",
+      "zegtNl": "Natuurlijk. Hier is je kaartje.",
+      "taak": "Vraag hoe laat de volgende trein gaat.",
+      "goed": "What time is the next train?",
+      "goedNl": "Hoe laat gaat de volgende trein?",
+      "begin": "What time …",
+      "fout": [
+        {
+          "zin": "How late goes the train?",
+          "uitleg": "Dit is Nederlands met Engelse woorden. Een vraag naar de tijd begint met What time."
+        },
+        {
+          "zin": "How long is the next train?",
+          "uitleg": "Dit betekent: hoe lang is de volgende trein? Jij wilt de tijd weten."
+        }
+      ]
+    },
+    {
+      "zegt": "At quarter past ten.",
+      "zegtNl": "Om kwart over tien.",
+      "taak": "Kijk op het bord. Vraag of dit het goede perron is.",
+      "goed": "Is that platform four?",
+      "goedNl": "Is dat perron vier?",
+      "begin": "Is that …",
+      "fout": [
+        {
+          "zin": "Is that platform six?",
+          "uitleg": "Kijk op het bord. De trein van 10:15 gaat van platform 4."
+        },
+        {
+          "zin": "Is that plate four?",
+          "uitleg": "Een plate is een bord waar je van eet. Een perron is een platform."
+        }
+      ]
+    }
+  ],
+  "slot": "Yes, that’s right. Have a nice trip!",
+  "slotNl": "Ja, dat klopt. Goede reis!",
+  "extra": {
+    "nl": "Je hebt je trein gemist. Vraag of je kaartje nog geldig is.",
+    "en": "Don’t worry. You can use your ticket all day. The next train is at quarter to eleven."
+  }
+}

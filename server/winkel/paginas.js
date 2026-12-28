@@ -7,6 +7,8 @@
 //
 // Alles wat je in h`...` invult, wordt vanzelf veilig gemaakt. Een titel met < of > kan de pagina dus niet kapotmaken.
 
+const fs = require('node:fs');
+const path = require('node:path');
 const instellingen = require('../instellingen');
 const { toonDag, dagVan, tel } = require('../admin/basis');
 const Instel = require('./instel');
@@ -52,6 +54,7 @@ function menulijst(rechten, hier, pad) {
   const vak = (icoon, v) => regel(icoon, VAKNAAM[v], C.lessen().some((x) => x.p.vaardigheden.includes(v)) && bijVak(v)), plek = (icoon, naam, naar) => regel(icoon, naam, Zoeken.opPlek(naar).length > 0 && naar);
   const groep = (id, naam, regels) => h`<p id="menu-${id}">${naam}</p><ul aria-labelledby="menu-${id}">${regels}</ul>`;
   return h`<ul>${regel('dashboard', 'Al het lesmateriaal', lijstplek())}</ul>
+      ${groep('taaldorp', 'Taaldorp', [regel('dorp', 'Bekijk het dorp', '/taaldorp'), regel('print', 'Printen voor je klas', '/taaldorp-docent')])}
       ${groep('materiaal', 'Lesmateriaal', [vak('grammatica', 'Grammar'), plek('scherm', 'PowerPoints', '/powerpoints'), plek('werkblad', 'Werkbladen', '/werkbladen'),
         regel('generator', h`${rechten?.abonnement || !Generator.aanwezig ? 'Generator' : h`Generator<span class="verborgen"> (betaald, hoort bij het abonnement)</span>`}`, Generator.aanwezig && '/grammaticagenerator', !rechten?.abonnement && h`<span class="nog">${i('slot')}</span>`),
         regel('voortgang', h`Grade Studio<span class="verborgen"> (gratis)</span>`, '/grade-studio'), regel('toets', 'Toetsen')])}
@@ -109,6 +112,15 @@ ${inhoud}
   </div>
 </body>
 </html>`.t;
+}
+// Het taaldorp is dezelfde pagina als op de openbare website, met het menu van de bibliotheek eromheen.
+// De tekst voor docenten komt uit taaldorp-docent.html. Zo staat hij maar op één plek.
+const SCHERMEN = ['/js/hulp.js', '/js/taaldorp-kaarten.js'];
+const dorp = (rechten) => pagina({ titel: 'Taaldorp: 15 gesprekken in het Engels | English Hub', beschrijving: 'Loop door het taaldorp en oefen 15 echte gesprekken in het Engels. Niveau A2, voor het vmbo.', pad: '/taaldorp', rechten, stijl: '/css/taaldorp.css', scripts: [...SCHERMEN, '/js/taaldorp.js'], inhoud: h`<div class="breed"><div id="taaldorp"></div></div>` });
+function dorpDocent(rechten) {
+  const bron = fs.readFileSync(path.join(instellingen.website, 'taaldorp-docent.html'), 'utf8'), begin = bron.indexOf('</noscript>', bron.indexOf('<main')) + 11;
+  return pagina({ titel: 'Taaldorp in je klas | English Hub', beschrijving: 'Print rolkaarten, bordjes, paspoorten en beoordelingskaarten voor een taaldorp Engels in het vmbo.', pad: '/taaldorp-docent', rechten, stijl: '/css/taaldorp.css', scripts: [...SCHERMEN, '/js/taaldorp-docent.js'],
+    inhoud: h`<div class="breed ddocent">${new Stuk(bron.slice(begin, bron.indexOf('</main>')).replaceAll('href="taaldorp.html"', 'href="/taaldorp"'))}</div>` });
 }
 const smal = (titel, inhoud) => h`<div class="breed smal"><h1>${titel}</h1>${inhoud}</div>`;
 
@@ -594,4 +606,4 @@ const melding = (r, { titel, tekst, knop, naar }) => pagina({ titel: `${titel} |
 const proefbank = (b, keuzes) => pagina({ titel: 'Testbank | English Hub', noindex: true, inhoud: h`<div class="breed smal"><div class="kaart wtestbank"><p class="wlabel">Testbank</p><h1>Wat doet de docent bij de bank?</h1><p>Dit is geen echte bank. Er gaat geen geld om. In het echt zie je hier de betaalpagina van Mollie, met iDEAL en andere manieren om te betalen.</p><dl class="wkern"><div><dt>Omschrijving</dt><dd>${b.omschrijving}</dd></div><div><dt>Bedrag</dt><dd>${euro(b.bedrag)}</dd></div><div><dt>Stand</dt><dd>${keuzes[b.status] ?? 'Open'}</dd></div></dl>${b.keuzes.length ? h`<div class="wbankknoppen" data-ref="${b.ref}" data-terug="/bestelling/${b.bestelling ?? ''}">${b.keuzes.map((k) => h`<button type="button" class="knop${k !== 'betaald' ? ' lijn' : ''}" data-keuze="${k}">${k === 'terugboeking' ? 'De klant boekt het geld terug' : keuzes[k]}</button>`)}</div><label class="wvink"><input type="checkbox" id="blijf"><span>Blijf hier, alsof de docent de browser heeft gesloten</span></label><p class="melding" role="status" hidden></p>` : h`<p>Deze betaling is klaar.</p>`}<p><a href="/bestelling/${b.bestelling ?? ''}">Terug naar English Hub</a></p></div></div>` });
 const proefpost = (mails) => pagina({ titel: 'Testpostbus | English Hub', noindex: true, inhoud: h`<div class="breed smal"><h1>Testpostbus</h1><p class="wintro">Hier komen alle mails binnen die English Hub in het echt zou versturen. Er gaat niets naar buiten. Alleen deze computer kan dit zien.</p>${mails.length ? mails.map((m) => h`<article class="kaart wmail"><header><h2>${m.titel}</h2><p class="zacht">Aan ${m.email}, ${new Intl.DateTimeFormat('nl-NL', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Europe/Amsterdam' }).format(m.verstuurd_op)}</p></header><div class="wmailtekst">${m.tekst.split('\n').map((r) => (/^https?:\/\/\S+$/.test(r) ? h`<a href="${r}">${r.replace(/#.{12}.*$/, '#…')}</a>\n` : `${r}\n`))}</div></article>`) : h`<p>Er zijn nog geen mails.</p>`}</div>` });
 
-module.exports = { bouw: { bijVak, h, i, Stuk, pagina, smal, dag, extraNaam, linkformulier, abonnementkaart }, home, gradeStudio, lijst, fotos, les, prijzen, afrekenen, bestelling, alBetaald, open, mijn, abonnement, herroepen, bewaard, over, vragen, contact, gebruiksvoorwaarden: document('Gebruiksvoorwaarden', '/gebruiksvoorwaarden', 'gebruik'), verkoopvoorwaarden: document('Verkoopvoorwaarden', '/verkoopvoorwaarden', 'voorwaarden'), privacy: document('Privacy', '/privacy', 'privacy'), nietGevonden, oudeLink, melding, proefbank, proefpost, STAND };
+module.exports = { bouw: { bijVak, h, i, Stuk, pagina, smal, dag, extraNaam, linkformulier, abonnementkaart }, home, gradeStudio, dorp, dorpDocent, lijst, fotos, les, prijzen, afrekenen, bestelling, alBetaald, open, mijn, abonnement, herroepen, bewaard, over, vragen, contact, gebruiksvoorwaarden: document('Gebruiksvoorwaarden', '/gebruiksvoorwaarden', 'gebruik'), verkoopvoorwaarden: document('Verkoopvoorwaarden', '/verkoopvoorwaarden', 'voorwaarden'), privacy: document('Privacy', '/privacy', 'privacy'), nietGevonden, oudeLink, melding, proefbank, proefpost, STAND };

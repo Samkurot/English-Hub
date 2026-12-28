@@ -1,0 +1,144 @@
+{
+  "id": "friends",
+  "niveau": "A2",
+  "wie": "Megan",
+  "werk": "deelnemer aan het zomerkamp",
+  "situatie": "Je bent een week op zomerkamp in Wales. Je kent nog niemand. Je zit alleen aan tafel. Dan komt er iemand naar je toe.",
+  "kaart": {
+    "titel": "About you",
+    "nl": "Over jou, in dit gesprek",
+    "regels": [
+      ["Name", "Sam"],
+      ["From", "the Netherlands"],
+      ["Hobby", "swimming"],
+      ["In Wales", "for the first time"],
+      ["You stay", "one week"]
+    ]
+  },
+  "woorden": [
+    ["Nice to meet you.", "Leuk je te ontmoeten."],
+    ["What about you?", "En jij?"],
+    ["hobby", "hobby"],
+    ["climbing", "klimmen"],
+    ["the first time", "de eerste keer"],
+    ["lake", "meer (water)"],
+    ["campfire", "kampvuur"],
+    ["I’d love to!", "Heel graag!"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hi! Is this seat free?",
+      "zegtNl": "Hoi! Is deze plaats vrij?",
+      "taak": "De plaats is vrij. Nodig Megan uit om te gaan zitten.",
+      "goed": "Yes, it is. Please sit down.",
+      "goedNl": "Ja. Ga zitten.",
+      "begin": "Yes, it is. Please …",
+      "fout": [
+        {
+          "zin": "Yes, it costs nothing.",
+          "uitleg": "Free is ook gratis. Maar hier betekent het: vrij. Je hoeft niet te betalen voor een stoel."
+        },
+        {
+          "zin": "Yes, it is. Please stand up.",
+          "uitleg": "To stand up is opstaan. Gaan zitten is to sit down."
+        }
+      ]
+    },
+    {
+      "zegt": "Thanks! I’m Megan. What’s your name?",
+      "zegtNl": "Bedankt! Ik ben Megan. Hoe heet jij?",
+      "taak": "Zeg je naam. Kijk op je kaart. Zeg ook dat het leuk is om haar te ontmoeten.",
+      "goed": "I’m Sam. Nice to meet you.",
+      "goedNl": "Ik ben Sam. Leuk je te ontmoeten.",
+      "begin": "I’m Sam. Nice to …",
+      "fout": [
+        {
+          "zin": "I’m Sam. Nice to eat you.",
+          "uitleg": "To eat is eten. Ontmoeten is to meet."
+        },
+        {
+          "zin": "I’m fine, thanks. And you?",
+          "uitleg": "Zo antwoord je op How are you? Megan vraagt je naam."
+        }
+      ]
+    },
+    {
+      "zegt": "Nice to meet you too. Where are you from?",
+      "zegtNl": "Ook leuk om jou te ontmoeten. Waar kom je vandaan?",
+      "taak": "Vertel uit welk land je komt.",
+      "goed": "I’m from the Netherlands.",
+      "goedNl": "Ik kom uit Nederland.",
+      "begin": "I’m from …",
+      "fout": [
+        {
+          "zin": "I’m from Dutch.",
+          "uitleg": "Dutch is de taal, of het betekent: Nederlands. Het land is the Netherlands."
+        },
+        {
+          "zin": "I’m going to the Netherlands.",
+          "uitleg": "Dit betekent: ik ga naar Nederland. Megan vraagt waar je vandaan komt: from."
+        }
+      ]
+    },
+    {
+      "zegt": "Cool! What do you like doing?",
+      "zegtNl": "Leuk! Wat doe je graag?",
+      "taak": "Kijk op je kaart. Vertel je hobby en vraag naar die van Megan.",
+      "goed": "I like swimming. What about you?",
+      "goedNl": "Ik hou van zwemmen. En jij?",
+      "begin": "I like …",
+      "fout": [
+        {
+          "zin": "I don’t like swimming. What about you?",
+          "uitleg": "Dit betekent: ik hou niet van zwemmen. Het is juist je hobby."
+        },
+        {
+          "zin": "I look like a swimmer. What about you?",
+          "uitleg": "I look like betekent: ik lijk op. Ik hou van is I like."
+        }
+      ]
+    },
+    {
+      "zegt": "I love climbing. Is this your first time in Wales?",
+      "zegtNl": "Ik hou van klimmen. Is dit je eerste keer in Wales?",
+      "taak": "Kijk op je kaart. Vertel ook hoelang je blijft.",
+      "goed": "Yes, it is. I’m here for a week.",
+      "goedNl": "Ja. Ik ben hier een week.",
+      "begin": "Yes, it is. I’m here …",
+      "fout": [
+        {
+          "zin": "No, it isn’t. I’m here for a week.",
+          "uitleg": "Kijk op je kaart. Het is wel je eerste keer: for the first time."
+        },
+        {
+          "zin": "Yes, it is. I’m here for a year.",
+          "uitleg": "A year is een jaar. Een week is a week."
+        }
+      ]
+    },
+    {
+      "zegt": "Great! We’re going swimming this afternoon. Do you want to come?",
+      "zegtNl": "Leuk! We gaan vanmiddag zwemmen. Wil je mee?",
+      "taak": "Zeg dat je graag meegaat. Vraag hoe laat.",
+      "goed": "I’d love to! What time?",
+      "goedNl": "Heel graag! Hoe laat?",
+      "begin": "I’d love …",
+      "fout": [
+        {
+          "zin": "I love you! What time?",
+          "uitleg": "Pas op! Dit betekent: ik hou van je. Heel graag is I’d love to."
+        },
+        {
+          "zin": "I’d love to! What day?",
+          "uitleg": "Megan zei al: this afternoon, vanmiddag. Jij wilt de tijd weten."
+        }
+      ]
+    }
+  ],
+  "slot": "At three o’clock, by the lake. See you there!",
+  "slotNl": "Om drie uur, bij het meer. Tot dan!",
+  "extra": {
+    "nl": "Je kunt vanmiddag niet mee. Zeg dat vriendelijk en bedenk iets anders om samen te doen.",
+    "en": "That’s a pity. Are you free this evening? We’re making a campfire."
+  }
+}

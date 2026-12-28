@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taaldorp in je klas - English Hub</title>
+  <meta name="description" content="Voor docenten: print rolkaarten, bordjes, paspoorten en beoordelingskaarten voor een taaldorp Engels in het vmbo.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/taaldorp.css">
+  <link rel="preload" href="taaldorp/overzicht.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/hub.js" defer></script>
+  <script src="js/taaldorp-kaarten.js" defer></script>
+  <script src="js/taaldorp-docent.js" defer></script>
+  <noscript><style>#inhoud > :not(noscript) { display: none; }</style></noscript>
+</head>
+<body class="hub" data-hub="taaldorp">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- Deze balk zie je alleen op een telefoon of tablet -->
+  <header class="telkop donker">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <button type="button" id="menu-open" aria-expanded="false" aria-controls="menu"><span class="i i-menu" aria-hidden="true"></span>Menu</button>
+  </header>
+
+  <!-- Het zijmenu. Op een telefoon schuift het open met de knop Menu. -->
+  <div class="zij donker" id="menu">
+    <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    <p class="omg" lang="en">Teacher Hub</p>
+    <button type="button" class="sluit" id="menu-dicht"><span class="i i-sluit" aria-hidden="true"></span><span class="verborgen">Sluit het menu</span></button>
+
+    <nav aria-label="Menu van de Teacher Hub">
+      <ul>
+        <li><a href="teacher.html"><span class="i i-dashboard" aria-hidden="true"></span>Dashboard</a></li>
+        <li><a class="nogniet" href="teacher.html#lesplanner"><span class="i i-planner" aria-hidden="true"></span>Lesplanner <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-taaldorp">Taaldorp</p>
+      <ul aria-labelledby="menu-taaldorp">
+        <li><a href="taaldorp.html"><span class="i i-dorp" aria-hidden="true"></span>Bekijk het dorp</a></li>
+        <li><a href="taaldorp-docent.html" aria-current="page"><span class="i i-print" aria-hidden="true"></span>Printen voor je klas</a></li>
+      </ul>
+      <p id="menu-materiaal">Lesmateriaal</p>
+      <ul aria-labelledby="menu-materiaal">
+        <li><a href="teacher.html#grammatica"><span class="i i-grammatica" aria-hidden="true"></span>Grammatica</a></li>
+        <li><a href="powerpoints.html"><span class="i i-scherm" aria-hidden="true"></span>PowerPoints</a></li>
+        <li><a href="werkbladen.html"><span class="i i-werkblad" aria-hidden="true"></span>Werkbladen</a></li>
+        <li><a href="generator.html"><span class="i i-generator" aria-hidden="true"></span>Generator</a></li>
+        <li><a class="nogniet" href="teacher.html#toetsen"><span class="i i-toets" aria-hidden="true"></span>Toetsen <span class="nog">Later</span></a></li>
+      </ul>
+      <p id="menu-vaardigheden">Vaardigheden</p>
+      <ul aria-labelledby="menu-vaardigheden">
+        <li><a href="lezen-docent.html"><span class="i i-lezen" aria-hidden="true"></span>Lezen</a></li>
+        <li><a href="schrijven-docent.html"><span class="i i-schrijven" aria-hidden="true"></span>Schrijven</a></li>
+        <li><a class="nogniet" href="teacher.html#vaardigheden"><span class="i i-vaardigheden" aria-hidden="true"></span>Meer<span class="verborgen"> vaardigheden</span> <span class="nog">Later</span></a></li>
+      </ul>
+    </nav>
+
+    <a class="wissel" href="student.html"><span class="i i-wissel" aria-hidden="true"></span><span>Naar de <span lang="en">Student Hub</span></span></a>
+  </div>
+  <div class="gordijn" id="gordijn"></div>
+
+  <!-- Het werkvlak. Alles met een id wordt gevuld door js/taaldorp-docent.js. De docentenbibliotheek gebruikt ditzelfde stuk. -->
+  <div class="vlak">
+    <main class="werk" id="inhoud" tabindex="-1">
+      <noscript>
+        <h1>Deze pagina heeft JavaScript nodig</h1>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+
+      <div class="dkop geenprint">
+        <div>
+          <h1>Taaldorp in je klas</h1>
+          <p>Maak van je lokaal een dorp. Je leerlingen lopen rond en praten op elke plek Engels.</p>
+        </div>
+        <a class="knop lijn" href="taaldorp.html"><span class="i i-dorp" aria-hidden="true"></span>Bekijk het dorp</a>
+      </div>
+
+      <section class="kaart dstapkaart geenprint">
+        <h2>Zo doe je het</h2>
+        <ol class="dzodoe">
+          <li><b>Laat je klas eerst online oefenen</b><span>Elke plek heeft vier korte stappen, met uitleg in het Nederlands.</span></li>
+          <li><b>Print de kaarten en de bordjes</b><span>Kies hieronder je plekken. Vijf plekken is genoeg voor een eerste keer.</span></li>
+          <li><b>Zet op elke tafel een bordje</b><span>Eén leerling is de medewerker, met rol B. De bezoeker krijgt rol A.</span></li>
+          <li><b>Laat de bezoekers rondlopen</b><span>Na elk gesprek krijgen ze een paraaf in hun paspoort. Wissel daarna van rol.</span></li>
+        </ol>
+      </section>
+
+      <section class="kaart dstapkaart geenprint">
+        <div class="dkop">
+          <div><h2>1. Kies de plekken</h2><p class="zacht" id="aantal-plekken" role="status"></p></div>
+          <div class="knoppen"><button type="button" class="knop lijn" id="alles">Kies alles</button><button type="button" class="knop lijn" id="niets">Kies niets</button></div>
+        </div>
+        <div class="dgroepen" id="plekken"></div>
+      </section>
+
+      <section class="kaart dstapkaart geenprint">
+        <h2>2. Kies wat je wilt printen</h2>
+        <div class="dgroepen" id="soorten"></div>
+        <div class="dprintbalk">
+          <button type="button" class="knop" id="print" disabled><span class="i i-print" aria-hidden="true"></span>Print de bladen</button>
+          <p class="zacht" id="aantal" role="status"></p>
+        </div>
+        <p class="zacht">Wil je een pdf? Kies dan in het printvenster voor Opslaan als pdf.</p>
+      </section>
+
+      <section id="voorbeeld" hidden>
+        <h2 class="geenprint">Dit komt uit de printer</h2>
+        <div class="dbladen" id="bladen"></div>
+      </section>
+    </main>
+
+    <footer class="hubvoet">
+      <p>Je hebt geen account nodig. Er wordt niets bewaard.</p>
+      <a class="link" href="fotos.html">Foto's en lettertype</a>
+    </footer>
+  </div>
+</body>
+</html>

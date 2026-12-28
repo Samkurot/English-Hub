@@ -1,0 +1,144 @@
+{
+  "id": "airport",
+  "niveau": "A2",
+  "wie": "Amy",
+  "werk": "medewerker bij de balie",
+  "situatie": "Je was een week in Londen. Vandaag vlieg je terug naar Amsterdam. Je staat bij de balie op het vliegveld.",
+  "kaart": {
+    "titel": "Your ticket",
+    "nl": "Je ticket",
+    "regels": [
+      ["Flight", "EH 214"],
+      ["From", "London"],
+      ["To", "Amsterdam"],
+      ["Departure", "14:35"],
+      ["Luggage", "1 suitcase"]
+    ]
+  },
+  "woorden": [
+    ["flight", "vlucht"],
+    ["suitcase", "koffer"],
+    ["passport", "paspoort"],
+    ["boarding pass", "instapkaart"],
+    ["window seat", "plaats bij het raam"],
+    ["aisle seat", "plaats aan het gangpad"],
+    ["departure", "vertrek"],
+    ["luggage", "bagage"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Good morning. Where are you flying to today?",
+      "zegtNl": "Goedemorgen. Waar vlieg je vandaag naartoe?",
+      "taak": "Zeg waar je heen vliegt.",
+      "goed": "I’m flying to Amsterdam.",
+      "goedNl": "Ik vlieg naar Amsterdam.",
+      "begin": "I’m flying …",
+      "fout": [
+        {
+          "zin": "I’m flying from Amsterdam.",
+          "uitleg": "From betekent: vanaf. Jij vliegt naar Amsterdam. Dat is to."
+        },
+        {
+          "zin": "I flew to Amsterdam yesterday.",
+          "uitleg": "Dit gaat over gisteren (yesterday). Je vliegt vandaag."
+        }
+      ]
+    },
+    {
+      "zegt": "Can I see your passport, please?",
+      "zegtNl": "Mag ik je paspoort zien?",
+      "taak": "Geef je paspoort.",
+      "goed": "Of course. Here you are.",
+      "goedNl": "Natuurlijk. Alsjeblieft.",
+      "begin": "Of course. Here …",
+      "fout": [
+        {
+          "zin": "Yes, you are right.",
+          "uitleg": "Dit betekent: ja, je hebt gelijk. Amy wil je paspoort zien."
+        },
+        {
+          "zin": "Look for it yourself.",
+          "uitleg": "Dit betekent: zoek het zelf maar. Dat klinkt onbeleefd."
+        }
+      ]
+    },
+    {
+      "zegt": "Thank you. How many bags do you have?",
+      "zegtNl": "Dank je. Hoeveel tassen of koffers heb je?",
+      "taak": "Kijk op je ticket. Zeg hoeveel koffers je hebt.",
+      "goed": "I have one suitcase.",
+      "goedNl": "Ik heb één koffer.",
+      "begin": "I have …",
+      "fout": [
+        {
+          "zin": "I have two suitcases.",
+          "uitleg": "Kijk op je ticket. Daar staat: 1 suitcase."
+        },
+        {
+          "zin": "My suitcase is blue.",
+          "uitleg": "Dit is de kleur. Amy vraagt hoeveel (how many) koffers je hebt."
+        }
+      ]
+    },
+    {
+      "zegt": "Would you like a window seat or an aisle seat?",
+      "zegtNl": "Wil je bij het raam of aan het gangpad zitten?",
+      "taak": "Zeg dat je bij het raam wilt zitten.",
+      "goed": "A window seat, please.",
+      "goedNl": "Een plaats bij het raam, graag.",
+      "begin": "A window …",
+      "fout": [
+        {
+          "zin": "An aisle seat, please.",
+          "uitleg": "Een aisle seat is een plaats aan het gangpad. Jij wilt bij het raam zitten."
+        },
+        {
+          "zin": "Yes, I would.",
+          "uitleg": "Je moet kiezen: window (raam) of aisle (gangpad)."
+        }
+      ]
+    },
+    {
+      "zegt": "Here is your boarding pass. Do you have any questions?",
+      "zegtNl": "Hier is je instapkaart. Heb je nog vragen?",
+      "taak": "Vraag naar welke gate je moet.",
+      "goed": "Which gate do I need, please?",
+      "goedNl": "Naar welke gate moet ik?",
+      "begin": "Which gate …",
+      "fout": [
+        {
+          "zin": "What time is it, please?",
+          "uitleg": "Dit betekent: hoe laat is het? Jij wilt weten naar welke gate je moet."
+        },
+        {
+          "zin": "Where is my gate at home?",
+          "uitleg": "At home betekent: thuis. Een gate vind je op het vliegveld."
+        }
+      ]
+    },
+    {
+      "zegt": "Gate twenty-two. You can board at five to two.",
+      "zegtNl": "Gate 22. Je kunt om vijf voor twee aan boord.",
+      "taak": "Herhaal de gate en de tijd. Vraag of het klopt.",
+      "goed": "Gate twenty-two, at five to two. Is that right?",
+      "goedNl": "Gate 22, om vijf voor twee. Klopt dat?",
+      "begin": "Gate twenty-two, at …",
+      "fout": [
+        {
+          "zin": "Gate twenty-two, at two to five. Is that right?",
+          "uitleg": "Five to two is vijf voor twee. Two to five is twee voor vijf."
+        },
+        {
+          "zin": "Gate twelve, at five to two. Is that right?",
+          "uitleg": "Twelve is 12. Amy zei twenty-two. Dat is 22."
+        }
+      ]
+    }
+  ],
+  "slot": "That’s right. Have a good flight!",
+  "slotNl": "Dat klopt. Goede vlucht!",
+  "extra": {
+    "nl": "Je koffer is te zwaar. Vraag wat je kunt doen.",
+    "en": "I’m sorry, your suitcase is too heavy. It’s 26 kilos. You can take 23 kilos."
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "cinema",
+  "niveau": "A2",
+  "wie": "Zoe",
+  "werk": "medewerker bij de kassa",
+  "situatie": "Je gaat vanavond met een vriend of vriendin naar de film. Jullie zijn allebei 15. Je koopt de kaartjes.",
+  "kaart": {
+    "titel": "Tonight",
+    "nl": "Het programma van vanavond",
+    "regels": [
+      ["The Midnight Goalkeeper", "12+ · 18:30 and 20:45"],
+      ["Haunted Harbour", "16+ · 21:00"],
+      ["Ticket under 16", "£6.50"],
+      ["Small popcorn", "£4.00"],
+      ["Large popcorn", "£6.00"]
+    ]
+  },
+  "woorden": [
+    ["ticket", "kaartje"],
+    ["show", "voorstelling"],
+    ["screen", "zaal (in de bioscoop)"],
+    ["seat", "stoel, plaats"],
+    ["at the back", "achterin"],
+    ["at the front", "voorin"],
+    ["sold out", "uitverkocht"],
+    ["half past six", "half zeven"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hi! Which film would you like to see?",
+      "zegtNl": "Hoi! Welke film willen jullie zien?",
+      "taak": "Vraag om twee kaartjes voor de film voor 12 jaar en ouder.",
+      "goed": "Two tickets for The Midnight Goalkeeper, please.",
+      "goedNl": "Twee kaartjes voor The Midnight Goalkeeper, graag.",
+      "begin": "Two tickets …",
+      "fout": [
+        {
+          "zin": "Two tickets for Haunted Harbour, please.",
+          "uitleg": "Kijk op het programma. Die film is 16+. Jullie zijn 15."
+        },
+        {
+          "zin": "Two chickens for The Midnight Goalkeeper, please.",
+          "uitleg": "Chickens zijn kippen. Kaartjes zijn tickets."
+        }
+      ]
+    },
+    {
+      "zegt": "There are two shows tonight. What time would you like?",
+      "zegtNl": "Er zijn vanavond twee voorstellingen. Hoe laat wil je?",
+      "taak": "Kies de film van half zeven.",
+      "goed": "Half past six, please.",
+      "goedNl": "Half zeven, graag.",
+      "begin": "Half …",
+      "fout": [
+        {
+          "zin": "Half past seven, please.",
+          "uitleg": "Half past seven is half acht. In het Engels zeg je: een half uur na zes."
+        },
+        {
+          "zin": "Quarter to nine, please.",
+          "uitleg": "Dit is kwart voor negen. Jullie willen de film van half zeven."
+        }
+      ]
+    },
+    {
+      "zegt": "Sure. How old are you both?",
+      "zegtNl": "Prima. Hoe oud zijn jullie allebei?",
+      "taak": "Vertel hoe oud jullie zijn.",
+      "goed": "We’re both fifteen.",
+      "goedNl": "We zijn allebei vijftien.",
+      "begin": "We’re both …",
+      "fout": [
+        {
+          "zin": "We’re both fifty.",
+          "uitleg": "Fifty is 50. Vijftien is fifteen."
+        },
+        {
+          "zin": "We’re both fine, thanks.",
+          "uitleg": "Dit betekent: het gaat goed met ons. Zoe vraagt hoe oud (how old) jullie zijn."
+        }
+      ]
+    },
+    {
+      "zegt": "Then you pay less. Where would you like to sit?",
+      "zegtNl": "Dan betalen jullie minder. Waar willen jullie zitten?",
+      "taak": "Zeg dat jullie achterin willen zitten.",
+      "goed": "At the back, please.",
+      "goedNl": "Achterin, graag.",
+      "begin": "At the …",
+      "fout": [
+        {
+          "zin": "At the front, please.",
+          "uitleg": "At the front is voorin. Achterin is at the back."
+        },
+        {
+          "zin": "On my back, please.",
+          "uitleg": "Dit betekent: op mijn rug. Achterin is at the back."
+        }
+      ]
+    },
+    {
+      "zegt": "No problem. Would you like anything to eat?",
+      "zegtNl": "Geen probleem. Willen jullie iets eten?",
+      "taak": "Bestel een kleine popcorn.",
+      "goed": "A small popcorn, please.",
+      "goedNl": "Een kleine popcorn, graag.",
+      "begin": "A small …",
+      "fout": [
+        {
+          "zin": "A large popcorn, please.",
+          "uitleg": "Large is groot. Klein is small."
+        },
+        {
+          "zin": "A slow popcorn, please.",
+          "uitleg": "Slow is langzaam. Klein is small."
+        }
+      ]
+    },
+    {
+      "zegt": "That’s seventeen pounds, please.",
+      "zegtNl": "Dat is zeventien pond, alsjeblieft.",
+      "taak": "Vraag in welke zaal de film is.",
+      "goed": "Here you are. Which screen is it?",
+      "goedNl": "Alsjeblieft. Welke zaal is het?",
+      "begin": "Here you are. Which …",
+      "fout": [
+        {
+          "zin": "Here you are. Which street is it?",
+          "uitleg": "Een street is een straat. Een zaal in de bioscoop is een screen."
+        },
+        {
+          "zin": "Here you are. Who is it?",
+          "uitleg": "Dit betekent: wie is het? Jij wilt weten welke zaal het is."
+        }
+      ]
+    }
+  ],
+  "slot": "It’s screen three, on the left. Enjoy the film!",
+  "slotNl": "Het is zaal drie, aan de linkerkant. Veel plezier!",
+  "extra": {
+    "nl": "De film van half zeven is uitverkocht. Kies samen een andere tijd.",
+    "en": "I’m sorry, half past six is sold out. We still have seats at quarter to nine."
+  }
+}

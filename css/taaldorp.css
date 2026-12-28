@@ -1,0 +1,361 @@
+/* English Hub: het taaldorp, voor leerlingen (taaldorp.html) en voor docenten (taaldorp-docent.html).
+   De kleuren, letters, knoppen en kaarten komen uit huisstijl.css.
+   Elke naam begint met een d, van dorp. */
+
+#taaldorp { display: grid; gap: 1.5rem; max-width: 74rem; }
+#taaldorp > * { min-width: 0; }
+#taaldorp li > a:not(.knop, .link) { color: inherit; text-decoration: none; }
+.dgroot { font-size: 1.1875rem; line-height: 1.45; }
+
+/* Elke straat heeft een eigen kleur lucht */
+.d-station-road { --lucht: #cfe3fb; --lucht-2: #eef5fd; }
+.d-market-street { --lucht: #fbdcb9; --lucht-2: #fdf3e6; }
+.d-park-lane { --lucht: #c3e8dc; --lucht-2: #eff9f4; }
+.d-college-road { --lucht: #dcd5f7; --lucht-2: #f4f1fd; }
+
+
+/* ---------- Het welkom, met een stukje van het dorp ---------- */
+
+.dwelkom { --weg: 1.1rem; display: grid; overflow: hidden; border: 1px solid var(--lijn); border-radius: 20px; background: linear-gradient(#5b6b82 0 0) bottom / 100% var(--weg) no-repeat, linear-gradient(#8fca9f 0 0) 0 calc(100% - var(--weg)) / 100% 1rem no-repeat, linear-gradient(#cfe3fb, #f2f7fe 85%); }
+.dwelkom > div:first-child { padding: 1.5rem 1.25rem 1.25rem; }
+.dwelkom h1 { font-size: clamp(2.1rem, 1.6rem + 2vw, 2.9rem); }
+.dwelkom .donder { margin-top: 0.2rem; color: var(--blauw-donker); font-size: 1.25rem; font-weight: 700; }
+.dwelkom .donder + p { max-width: 34rem; margin-top: 0.75rem; font-size: 1.125rem; }
+.dzo { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.1rem; counter-reset: zo; }
+.dzo li { display: flex; align-items: center; gap: 0.5rem; font-weight: 700; counter-increment: zo; }
+.dzo li::before { content: counter(zo); display: grid; place-items: center; flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--navy); color: #fff; }
+.duitzicht { display: flex; align-items: flex-end; justify-content: center; padding: 0 0.5rem var(--weg); }
+.duitzicht img { flex: 1 1 0; width: 0; max-width: 13rem; height: auto; }
+
+
+/* Het logo op wat je print */
+.dmerk { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; color: var(--navy); font-weight: 700; }
+.dmerk::before { content: url("../icoon.svg"); width: 1.5rem; height: 1.5rem; }
+
+
+/* ---------- Een straat met huizen ---------- */
+
+.dstraat { scroll-margin-top: 1rem; }
+.dstraatkop { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1rem; margin-bottom: 0.75rem; }
+.dstraatkop p { color: var(--zacht); font-size: 1.125rem; }
+/* Het straatnaambord */
+.dbord { display: inline-block; padding: 0.3rem 0.9rem; border: 2px solid #fff; border-radius: 8px; background: var(--navy); box-shadow: 0 0 0 2px var(--navy); color: #fff; font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
+.dhuizen { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--lijn); border-radius: 20px; background: var(--wit); box-shadow: var(--schaduw); }
+.dhuis { display: flex; flex-direction: column; height: 100%; }
+.dhuis:focus-visible { outline-offset: -4px; }
+
+/* De lucht, het gras en de weg. De vakken staan tegen elkaar aan. Zo loopt de weg gewoon door. */
+.dscene { --weg: 1.5rem; position: relative; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; padding: 1rem 0.6rem var(--weg); background: linear-gradient(#5b6b82 0 0) bottom / 100% var(--weg) no-repeat, linear-gradient(#8fca9f 0 0) 0 calc(100% - var(--weg)) / 100% 0.9rem no-repeat, linear-gradient(var(--lucht), var(--lucht-2)); }
+.dscene::after { content: ""; position: absolute; right: 0; bottom: calc(var(--weg) / 2 - 1px); left: 0; height: 3px; background: repeating-linear-gradient(90deg, #fff 0 12.5%, transparent 0 25%); opacity: 0.8; }
+.dscene img { position: relative; z-index: 1; width: 100%; max-width: 14rem; height: auto; transform-origin: 50% 100%; transition: transform 0.2s; }
+
+.dnaam { flex: 1; display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: start; gap: 0.35rem 0.7rem; padding: 0.85rem 0.9rem 1rem; line-height: 1.3; }
+.dnaam b, .dnaam b + span { display: block; }
+.dnaam b { font-size: 1.125rem; }
+.dnaam b + span { margin-top: 0.15rem; }
+.dnr { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.dnr .i { width: 1.25rem; height: 1.25rem; }
+.dklaar { grid-column: 2; display: inline-flex; align-items: center; justify-self: start; gap: 0.3rem; padding: 0.1rem 0.7rem 0.1rem 0.5rem; border-radius: 99px; background: var(--ww-licht); color: var(--ww); font-weight: 700; }
+.dklaar .i { width: 1.2rem; height: 1.2rem; }
+
+
+/* ---------- Het paspoort met de stempels ---------- */
+
+.dpaspoort { scroll-margin-top: 1rem; }
+.dpaspoortkop { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; }
+.dpaspoortkop img { width: 7rem; height: auto; }
+.dpaspoortkop > div { flex: 1 1 16rem; }
+.dtelling { margin-top: 0.25rem; font-size: 1.1875rem; font-weight: 700; }
+.dstempels { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 1.25rem 0.75rem; margin-top: 1.5rem; }
+.dstempel { display: block; line-height: 1.3; text-align: center; }
+.dstempel b, .dstempel b + span { display: block; }
+.drond { display: grid; place-items: center; width: 6rem; height: 6rem; margin: 0 auto 0.6rem; border: 2px dashed var(--rand); border-radius: 50%; background: var(--mist); }
+.drond img { width: 3.9rem; height: auto; filter: grayscale(1); opacity: 0.45; }
+.dstempel.vol .drond { border: 3px solid var(--ww); background: var(--ww-licht); box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5.5px var(--ww); transform: rotate(-7deg); }
+.dstempel.vol img { filter: none; opacity: 1; }
+.dstempel.groot .drond { width: 8.5rem; height: 8.5rem; margin-bottom: 1rem; }
+.dstempel.groot img { width: 5.5rem; }
+.dbewaar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; margin-top: 1.25rem; }
+
+
+/* ==================== EEN PLEK ==================== */
+
+.dterug { justify-self: start; }
+.dterug .i { width: 1.2rem; height: 1.2rem; transform: scaleX(-1); }
+.dplekkop { display: grid; overflow: hidden; border: 1px solid var(--lijn); border-radius: 20px; background: var(--wit); }
+.dplekkop > div { align-self: center; padding: 1.1rem 1.25rem 1.35rem; }
+.dplekkop .dscene img { max-width: 13rem; }
+.dplekkop h1 { font-size: clamp(1.75rem, 1.4rem + 1.7vw, 2.6rem); }
+.dplekregel { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.1rem; margin-bottom: 0.75rem; color: var(--zacht); }
+.dplekregel .dbord { font-size: 1.0625rem; }
+
+.dstappen { scroll-margin-top: 0.75rem; }
+.dstappen ol { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+.dstappen button { display: flex; align-items: center; gap: 0.7rem; width: 100%; height: 100%; min-height: 3.4rem; padding: 0.4rem 0.8rem; border: 1px solid var(--rand); border-radius: 12px; background: var(--wit); color: var(--navy); font-weight: 700; line-height: 1.2; text-align: left; }
+.dstapnr { display: grid; flex: none; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--blauw-licht); color: var(--blauw-donker); }
+.dstapnr .i { display: none; width: 1.25rem; height: 1.25rem; }
+.klaar .dstapnr { background: var(--ww-licht); color: var(--ww); }
+.klaar .dstapnr .i { display: block; }
+.klaar .dstapnr span:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.dstappen button[aria-current] { border-color: var(--navy); background: var(--navy); color: #fff; }
+.dstappen button[aria-current] .dstapnr { background: #fff; color: var(--navy); }
+
+.dstap { display: grid; gap: 1.1rem; }
+.dstap > h2 { font-size: 1.6rem; }
+.dstap h3 { font-size: 1.3125rem; }
+.dstap .kaart h3 + p { margin-top: 0.4rem; }
+.dintro { max-width: 46rem; font-size: 1.125rem; }
+
+/* ---------- Voorbereiden ---------- */
+
+.dtwee { display: grid; gap: 1.1rem; }
+.dmens { flex: none; width: 3.25rem; height: 3.25rem; }
+.dmetwie { display: flex; align-items: center; gap: 0.8rem; margin-top: 1rem; }
+.dinfo { margin-top: 0.75rem; }
+.dinfo > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: 0.5rem 0; border-top: 1px dashed var(--rand); }
+.dinfo dt { color: var(--zacht); }
+.dinfo dd { font-weight: 700; }
+.dwoorden { display: grid; gap: 0.25rem 1.5rem; margin-top: 0.75rem; }
+.dzinnen { display: grid; margin-top: 0.75rem; }
+:is(.dwoorden, .dzinnen) li { display: flex; align-items: center; gap: 0.85rem; padding: 0.35rem 0; line-height: 1.35; }
+.dzinnen li + li { border-top: 1px solid var(--lijn); }
+:is(.dwoorden, .dzinnen) b, :is(.dwoorden, .dzinnen) b + span { display: block; }
+:is(.dwoorden, .dzinnen) b { font-size: 1.125rem; }
+
+/* Het knopje met de koptelefoon */
+.dluister { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 0.45rem; min-width: 2.75rem; min-height: 2.75rem; padding: 0 0.6rem; border-radius: 10px; background: var(--blauw-licht); color: var(--blauw-donker); font-weight: 700; }
+.dluister.bezig { background: var(--blauw); color: #fff; }
+.dgeenstem .dluister { display: none; }
+
+/* ---------- Het gesprek ---------- */
+
+.dgesprek { display: grid; gap: 1rem; align-items: start; }
+.dnaast { position: sticky; z-index: 3; top: 0.5rem; padding: 0.3rem 1rem; border: 1px solid var(--lijn); border-radius: 14px; background: var(--wit); box-shadow: var(--schaduw); }
+.dnaast summary { display: flex; align-items: center; gap: 0.75rem; min-height: 2.75rem; padding: 0.35rem 0; cursor: pointer; line-height: 1.3; }
+.dnaast summary::-webkit-details-marker { display: none; }
+.dnaast summary .i { color: var(--blauw); }
+.dnaast .i-omlaag { margin-left: auto; transition: transform 0.2s; }
+.dnaast[open] .i-omlaag { transform: rotate(180deg); }
+.dnaast summary b { margin-right: 0.5rem; }
+.dnaast summary b + span { color: var(--zacht); }
+.dnaast .dinfo { margin: 0.35rem 0 0.5rem; }
+
+.dchat { display: grid; gap: 0.9rem; }
+.dbeurt { display: flex; align-items: flex-end; gap: 0.6rem; max-width: 40rem; }
+.dbeurt.ik { justify-self: end; }
+.dballon { padding: 0.75rem 1rem 0.35rem; border: 1px solid var(--lijn); border-radius: 18px 18px 18px 4px; background: var(--wit); }
+.ik .dballon { border-color: var(--blauw-midden); border-radius: 18px 18px 4px 18px; background: var(--blauw-licht); }
+.dwie { color: var(--zacht); font-weight: 700; line-height: 1.3; }
+.dzin { font-size: 1.25rem; line-height: 1.4; }
+.dvertaling { margin-top: 0.3rem; color: var(--zacht); }
+.dballonknoppen { display: flex; flex-wrap: wrap; gap: 0 0.25rem; margin-left: -0.6rem; }
+.dballonknoppen .dluister:not(.bezig) { background: none; }
+.dvertaal { min-height: 2.75rem; padding: 0 0.6rem; border-radius: 10px; color: var(--blauw-donker); font-weight: 700; }
+
+.dkeuze { margin-top: 1rem; padding: 1.1rem 1.1rem 1.25rem; border: 2px solid var(--blauw); border-radius: 18px; background: var(--wit); }
+.dbeurtkop { color: var(--blauw-donker); font-weight: 700; }
+.dtaak .dgroot { font-weight: 700; }
+.dopties { display: grid; gap: 0.6rem; margin-top: 1rem; }
+.doptie { width: 100%; min-height: 3.25rem; padding: 0.6rem 1rem; border: 1.5px solid var(--rand); border-radius: 12px; background: var(--wit); font-size: 1.1875rem; line-height: 1.35; text-align: left; }
+.doptie.mis { border-style: dashed; background: var(--mist); color: var(--zacht); text-decoration: line-through; cursor: default; }
+.duitleg:not(:empty) { margin-top: 0.9rem; padding: 0.75rem 1rem; border-radius: 12px; background: #fdeee0; color: #6b3208; }
+.dvoortgang { margin-top: 0.6rem; color: var(--zacht); }
+.deinde { text-align: center; }
+.deinde p { margin-top: 0.4rem; font-size: 1.125rem; }
+.deinde .knoppen { justify-content: center; margin-top: 1.1rem; }
+
+/* ---------- Zelf praten ---------- */
+
+.dkeuze > .knoppen { margin-top: 1rem; }
+.dhulp { margin-top: 0.9rem; padding: 0.7rem 1rem; border-radius: 12px; background: var(--blauw-licht); font-size: 1.125rem; }
+.dstand:not(:empty) { margin-top: 0.75rem; color: var(--zacht); }
+.knop.dopname, .knop.dopname:hover { border-color: #b3261e; background: #b3261e; color: #fff; }
+.dvoorbeeld { margin-top: 1.1rem; padding: 1rem 1.1rem; border-radius: 14px; background: var(--ww-licht); }
+.dvoorbeeld .dbeurtkop { color: var(--ww); }
+.dvoorbeeld .zacht { color: #35554d; }
+.dvoorbeeld p + p { margin-top: 0.2rem; }
+.dvoorbeeld .knoppen { margin-top: 0.9rem; }
+.dvoorbeeld .dluister { min-height: 3rem; padding: 0 1rem; background: var(--wit); }
+.dvoorbeeld .dluister.bezig { background: var(--blauw); }
+
+/* ---------- Samen spelen: de rolkaarten ---------- */
+
+.dbalk { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.drolkaarten, .drollen { display: grid; gap: 1.1rem; }
+.drolkaart { display: grid; align-content: start; gap: 0.75rem; }
+.drolkop { display: flex; align-items: flex-start; gap: 0.9rem; }
+.drolkop h3 { font-size: 1.25rem; }
+.drol { flex: none; padding: 0.3rem 0.8rem; border-radius: 10px; background: var(--navy); color: #fff; font-weight: 700; }
+[data-rol="b"] .drol { background: var(--ww); }
+.drolkaart h4 { margin: 0; font-size: 1.0625rem; line-height: 1.3; }
+.drolkaart .dinfo { margin-top: 0.35rem; }
+.drolkaart .dinfo > div { padding: 0.25rem 0; }
+.dlijst { display: grid; gap: 0.4rem; padding-left: 1.6rem; list-style: decimal; line-height: 1.4; }
+.dlijst li::marker { color: var(--blauw-donker); font-weight: 700; }
+.dextra { padding: 0.75rem 1rem; border-radius: 12px; background: #fdeee0; }
+.dextra p { margin-top: 0.2rem; }
+
+
+/* ==================== VOOR DOCENTEN ==================== */
+
+.dstapkaart > * + * { margin-top: 0.9rem; }
+.dkop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; }
+.dkop h1 { font-size: 1.85rem; }
+.dkop p { margin-top: 0.25rem; color: var(--zacht); }
+.dzodoe { display: grid; gap: 0.9rem 1.5rem; counter-reset: doe; }
+.dzodoe li { display: grid; grid-template-columns: 2.1rem 1fr; gap: 0 0.8rem; counter-increment: doe; }
+.dzodoe li::before { content: counter(doe); display: grid; place-items: center; grid-row: span 2; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+.dzodoe span { color: var(--zacht); }
+.dgroepen { display: grid; gap: 1.1rem 1.5rem; }
+.dgroep { min-width: 0; margin: 0; padding: 0; border: 0; }
+.dgroep legend { padding: 0 0 0.35rem; }
+.dgroep legend b { margin-right: 0.6rem; font-size: 1.125rem; }
+.dvink { display: flex; align-items: center; gap: 0.8rem; min-height: 2.75rem; padding: 0.35rem 0; line-height: 1.35; cursor: pointer; }
+.dvink input { flex: none; width: 1.4rem; height: 1.4rem; min-height: 0; margin: 0; padding: 0; accent-color: var(--blauw); cursor: pointer; }
+.dvink b, .dvink b + span { display: block; }
+.dprintbalk { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+.knop:disabled { border-color: var(--lijn); background: var(--lijn); color: var(--zacht); cursor: default; }
+
+/* Het voorbeeld: elk blad ziet eruit als een liggend A4-blad */
+.dbladen { display: grid; gap: 1.25rem; margin-top: 1rem; }
+.dblad { overflow: hidden; border: 1px solid var(--rand); border-radius: 6px; background: var(--wit); box-shadow: var(--schaduw); padding: 1.25rem; }
+.dbordje { display: grid; justify-items: center; align-content: center; gap: 0.6rem; text-align: center; }
+.dbordje img { width: min(100%, 24rem); height: auto; }
+.dbordje h3 { font-size: 2.25rem; }
+.dnl { font-size: 1.25rem; color: var(--zacht); }
+.dpaskop { display: grid; gap: 0.75rem 1.5rem; align-items: center; }
+.dpaskop img { width: 7rem; height: auto; }
+.dpaskop h3 { font-size: 1.5rem; }
+.dinvul { display: flex; align-items: flex-end; gap: 0.5rem; min-height: 2.2rem; }
+.dinvul span { flex: 1; border-bottom: 1.5px solid var(--rand); }
+.dpasvakken { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+.dpasvakken li { display: grid; justify-items: center; align-content: start; gap: 0.5rem; padding: 0.6rem 0.4rem; border: 1px solid var(--rand); border-radius: 10px; line-height: 1.25; text-align: center; }
+.dpasrond { width: 4.5rem; height: 4.5rem; border: 2px dashed var(--rand); border-radius: 50%; }
+.dbeoordeling { display: grid; gap: 1.5rem; }
+.dformulier h3 { font-size: 1.375rem; }
+.dformulier table { width: 100%; margin: 0.8rem 0; border-collapse: collapse; line-height: 1.3; }
+.dformulier :is(th, td) { padding: 0.45rem 0.5rem; border: 1px solid var(--rand); text-align: left; vertical-align: top; }
+.dformulier thead th { background: var(--blauw-licht); }
+.dtotaal span { display: inline-block; width: 4rem; border-bottom: 1.5px solid var(--rand); }
+
+
+/* In de docentenbibliotheek staat deze pagina in een ander vlak. Hier krijgen de kaarten hun ruimte. */
+.ddocent { display: grid; gap: 1.25rem; padding-bottom: 2.5rem; }
+
+
+/* ==================== ALS JE ER MET DE MUIS OP STAAT ==================== */
+
+@media (hover: hover) and (pointer: fine) {
+  .dhuis:hover img { transform: scale(1.05); }
+  .dhuis:hover b, .dstempel:hover b { color: var(--blauw); text-decoration: underline; }
+  .dstappen button:not([aria-current]):hover { border-color: var(--blauw); background: var(--blauw-licht); }
+  .doptie:not(.mis):hover { border-color: var(--blauw); background: var(--blauw-licht); }
+  .dluister:not(.bezig):hover, .dvertaal:hover { background: var(--blauw-midden); }
+}
+@media (prefers-reduced-motion: reduce) { .dscene img, .dnaast .i-omlaag { transition: none; } }
+
+
+/* ==================== GROTERE SCHERMEN ==================== */
+
+/* Op een telefoon staat het nummer boven de naam. Dan is er meer ruimte voor de naam. */
+@media (max-width: 35.99rem) {
+  .dnaast summary b + span { display: none; }
+  .dstappen button { gap: 0.5rem; padding-inline: 0.55rem; }
+  .dstapnr { width: 1.75rem; height: 1.75rem; }
+  .dnaam { grid-template-columns: minmax(0, 1fr); }
+  .dklaar { grid-column: 1; }
+  .dbeurt .dmens { width: 2.5rem; height: 2.5rem; }
+}
+/* Op een smalle telefoon staat het nummer boven het woord. Zo past "Voorbereiden" ook. */
+@media (max-width: 24rem) {
+  .dstappen button { flex-direction: column; justify-content: center; gap: 0.25rem; padding: 0.5rem 0.25rem; text-align: center; }
+}
+
+@media (min-width: 36rem) {
+  .dplekkop { grid-template-columns: 15rem 1fr; }
+  .dplekkop .dscene { padding-top: 1.5rem; }
+  .dwoorden { grid-template-columns: 1fr 1fr; }
+  .dstempels { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
+}
+
+@media (min-width: 48rem) {
+  .dwelkom { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+  .dwelkom > div:first-child { padding: 1.7rem 2rem 3.4rem; }
+  .duitzicht { padding: 1.5rem 1rem var(--weg) 0; }
+  .dzo { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 0.6rem 1.75rem; }
+  .dstappen ol { grid-template-columns: repeat(4, 1fr); }
+  .dtwee { grid-template-columns: 1.3fr 1fr; }
+  .dgesprek { grid-template-columns: minmax(0, 1fr) 16rem; gap: 1.5rem; }
+  .dnaast { grid-column: 2; grid-row: 1; padding: 0.6rem 1.1rem; }
+  .dnaast summary b, .dnaast summary b + span { display: block; }
+  .dpraat { grid-column: 1; grid-row: 1; }
+  .dkeuze { padding: 1.35rem 1.5rem 1.5rem; }
+  .drolkaarten { grid-template-columns: 1fr 1fr; }
+  .drolkaarten:has([hidden]) { grid-template-columns: minmax(0, 40rem); }
+  .dgroepen { grid-template-columns: 1fr 1fr; }
+  .dzodoe { grid-template-columns: 1fr 1fr; }
+  .drollen, .dbeoordeling { grid-template-columns: 1fr 1fr; }
+  .dblad { padding: 1.75rem; }
+  .dpaskop { grid-template-columns: auto 1fr 15rem; }
+  .dpasvakken { grid-template-columns: repeat(5, 1fr); }
+}
+
+@media (min-width: 62rem) { .dhuizen { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 78rem) {
+  .dstempels { grid-template-columns: repeat(5, 1fr); }
+  .dwoorden { grid-template-columns: repeat(3, 1fr); }
+  .dgroepen { grid-template-columns: repeat(4, 1fr); }
+  .dgesprek { grid-template-columns: minmax(0, 1fr) 19rem; gap: 2rem; }
+}
+
+
+/* ==================== HOOG CONTRAST EN PRINTEN ==================== */
+
+@media (forced-colors: active) {
+  .dscene, .dnr, .dstapnr, .dbord, .drol { forced-color-adjust: none; }
+  .dstappen button[aria-current], .dluister.bezig { outline: 2px solid Highlight; outline-offset: -2px; }
+}
+
+@page { size: A4 landscape; margin: 10mm; }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .telkop, .zij, .gordijn, .onderbalk, .hubvoet, .briefje, .wtop, .wvoet, .proefstrook, .sla-over, .geenprint { display: none !important; }
+  .hub, .wraam, .wvlak { display: block !important; background: #fff; }
+  .leerling .vlak { padding: 0; }
+  .werk { display: block; max-width: none; padding: 0; }
+  #inhoud, #inhoud > .breed { display: block; max-width: none; padding: 0; }
+  .kaart { box-shadow: none; }
+  /* Een plek van het dorp: alleen de twee rolkaarten */
+  .dstap[data-stap="samen"] > :not(.drolkaarten), #taaldorp:has(.dstap[data-stap="samen"]) > :not(.dstap) { display: none; }
+  .drolkaarten, .drollen { position: relative; display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 12mm; height: 188mm; }
+  /* Hier knip je */
+  :is(.drollen, .dbeoordeling, .drolkaarten:not(:has([hidden])))::after { content: ""; position: absolute; inset: 0 auto 0 50%; border-left: 1px dashed #7e8da3; }
+  .drolkaarten:has([hidden]) { grid-template-columns: 13cm !important; }
+  .drolkaart { position: relative; align-content: start; gap: 2mm; padding: 5mm 5mm 12mm; border-color: #7e8da3; font-size: 12.1pt; break-inside: avoid; }
+  .drolkaart .dmerk { position: absolute; right: 5mm; bottom: 3.5mm; }
+  .drolkop h3 { font-size: 14pt; }
+  .drolkaart h4 { font-size: 12.1pt; }
+  .dlijst { gap: 1.2mm; line-height: 1.3; }
+  .drolkaart .dinfo > div { padding: 0.6mm 0; }
+  .dextra { padding: 2.5mm 3.5mm; }
+  .dextra, .drol, .dbord, .dformulier thead th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  /* De pagina voor docenten: elk blad op een eigen vel */
+  .dbladen { display: block; margin: 0; }
+  .dblad { height: 189mm; padding: 0; border: 0; border-radius: 0; box-shadow: none; break-after: page; }
+  .dblad:last-child { break-after: auto; }
+  .dbordje img { width: 135mm; }
+  .dbordje h3 { font-size: 44pt; }
+  .dbordje .dnl { font-size: 22pt; }
+  .dbordje { position: relative; }
+  .dbordje .dmerk { position: absolute; right: 2mm; bottom: 3mm; }
+  .dmerk { font-size: 12pt; }
+  .dbordje .dbord { font-size: 18pt; }
+  .dpaskop { grid-template-columns: auto 1fr 80mm; }
+  .dpasvakken { grid-template-columns: repeat(5, 1fr); gap: 3mm; }
+  .dpasvakken li { padding: 3mm 2mm; }
+  .dpasrond { width: 31mm; height: 31mm; }
+  .dpas .dmerk { margin-top: 4mm; }
+  .dbeoordeling { position: relative; grid-template-columns: 1fr 1fr; gap: 14mm; font-size: 12pt; }
+  .dinvul { min-height: 10mm; }
+  .dformulier .dmerk { margin-top: 5mm; }
+}

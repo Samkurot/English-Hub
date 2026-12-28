@@ -1,0 +1,144 @@
+{
+  "id": "job",
+  "niveau": "A2",
+  "wie": "Mrs Cole",
+  "werk": "eigenaar van een strandcafé",
+  "situatie": "Je bent 16 en je woont deze zomer aan zee in Engeland. Je wilt een bijbaan in een strandcafé. Vandaag heb je een sollicitatiegesprek.",
+  "kaart": {
+    "titel": "Summer job: Beach Café",
+    "nl": "De vacature",
+    "regels": [
+      ["Days", "Saturday and Sunday"],
+      ["Time", "10:00 to 16:00"],
+      ["Pay", "£9 an hour"],
+      ["You", "like people"],
+      ["You", "can work in a team"]
+    ]
+  },
+  "woorden": [
+    ["job", "baan"],
+    ["experience", "ervaring"],
+    ["good at", "goed in"],
+    ["team", "team"],
+    ["to wear", "dragen, aanhebben"],
+    ["trousers", "broek"],
+    ["shirt", "overhemd"],
+    ["an hour", "per uur"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Good morning. Please sit down. Why do you want this job?",
+      "zegtNl": "Goedemorgen. Ga zitten. Waarom wil je deze baan?",
+      "taak": "Zeg dat je het leuk vindt om met mensen te werken.",
+      "goed": "I like working with people.",
+      "goedNl": "Ik vind het leuk om met mensen te werken.",
+      "begin": "I like …",
+      "fout": [
+        {
+          "zin": "I like walking with people.",
+          "uitleg": "Walking is wandelen. Werken is working."
+        },
+        {
+          "zin": "I don’t know. My mum sent me.",
+          "uitleg": "Dit betekent: weet ik niet, ik moest van mijn moeder. Dan krijg je de baan vast niet."
+        }
+      ]
+    },
+    {
+      "zegt": "Good. Do you have any experience?",
+      "zegtNl": "Goed. Heb je ervaring?",
+      "taak": "Vertel dat je in de kantine van je school hebt gewerkt.",
+      "goed": "Yes, I worked in the school canteen.",
+      "goedNl": "Ja, ik heb in de schoolkantine gewerkt.",
+      "begin": "Yes, I worked …",
+      "fout": [
+        {
+          "zin": "Yes, I ate in the school canteen.",
+          "uitleg": "I ate betekent: ik at. Je hebt er gewerkt: I worked."
+        },
+        {
+          "zin": "Yes, I did an experiment.",
+          "uitleg": "Een experiment is een proef. Ervaring is experience."
+        }
+      ]
+    },
+    {
+      "zegt": "That’s nice. What are you good at?",
+      "zegtNl": "Leuk. Waar ben je goed in?",
+      "taak": "Zeg dat je goed bent in werken in een team.",
+      "goed": "I’m good at working in a team.",
+      "goedNl": "Ik ben goed in werken in een team.",
+      "begin": "I’m good at …",
+      "fout": [
+        {
+          "zin": "I’m too good for a team.",
+          "uitleg": "Dit betekent: ik ben te goed voor een team. Dat klinkt niet aardig."
+        },
+        {
+          "zin": "I’m bad at working in a team.",
+          "uitleg": "Bad at betekent: slecht in. Goed in is good at."
+        }
+      ]
+    },
+    {
+      "zegt": "When can you work?",
+      "zegtNl": "Wanneer kun je werken?",
+      "taak": "Kijk in de vacature. Je kunt op die dagen werken.",
+      "goed": "I can work on Saturday and Sunday.",
+      "goedNl": "Ik kan op zaterdag en zondag werken.",
+      "begin": "I can work …",
+      "fout": [
+        {
+          "zin": "I can work on Monday and Tuesday.",
+          "uitleg": "Dit zijn maandag en dinsdag. Kijk in de vacature."
+        },
+        {
+          "zin": "I can’t work at the weekend.",
+          "uitleg": "I can’t betekent: ik kan niet. Het café zoekt juist iemand voor het weekend."
+        }
+      ]
+    },
+    {
+      "zegt": "Perfect. Do you have a question for me?",
+      "zegtNl": "Perfect. Heb je een vraag voor mij?",
+      "taak": "Vraag wat je aan moet naar je werk.",
+      "goed": "Yes. What should I wear to work?",
+      "goedNl": "Ja. Wat moet ik aan naar mijn werk?",
+      "begin": "Yes. What should I …",
+      "fout": [
+        {
+          "zin": "Yes. Where should I wear to work?",
+          "uitleg": "Where betekent: waar. Wat is what."
+        },
+        {
+          "zin": "Yes. When can I go home?",
+          "uitleg": "Dit betekent: wanneer mag ik naar huis? Dat vraag je niet in een sollicitatiegesprek."
+        }
+      ]
+    },
+    {
+      "zegt": "Black trousers and a white shirt. Can you start on Saturday?",
+      "zegtNl": "Een zwarte broek en een wit overhemd. Kun je zaterdag beginnen?",
+      "taak": "Zeg dat het kan en bedank Mrs Cole.",
+      "goed": "Yes, I can. Thank you very much!",
+      "goedNl": "Ja, dat kan. Heel erg bedankt!",
+      "begin": "Yes, I can. Thank …",
+      "fout": [
+        {
+          "zin": "Yes, I can. You’re welcome!",
+          "uitleg": "You’re welcome betekent: graag gedaan. Bedankt is thank you."
+        },
+        {
+          "zin": "Maybe. If I’m awake.",
+          "uitleg": "Dit betekent: misschien, als ik wakker ben. Dat klinkt niet serieus."
+        }
+      ]
+    }
+  ],
+  "slot": "Great! See you on Saturday at ten o’clock.",
+  "slotNl": "Mooi! Tot zaterdag om tien uur.",
+  "extra": {
+    "nl": "Je bent zaterdag jarig en kunt dan niet. Vraag of je op zondag mag beginnen.",
+    "en": "Happy birthday! Sunday is fine."
+  }
+}

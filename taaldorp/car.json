@@ -1,0 +1,143 @@
+{
+  "id": "car",
+  "niveau": "A2",
+  "wie": "Fiona",
+  "werk": "medewerker bij de autoverhuur",
+  "situatie": "Je bent met je familie in Schotland. Jullie zijn met vijf personen en willen drie dagen een auto huren. Je moeder rijdt, maar jij praat.",
+  "kaart": {
+    "titel": "Car rental prices",
+    "nl": "De prijzen",
+    "regels": [
+      ["Small car", "4 people · £35 a day"],
+      ["Family car", "5 people · £48 a day"],
+      ["Van", "7 people · £70 a day"],
+      ["Bring back", "before 18:00"]
+    ]
+  },
+  "woorden": [
+    ["to rent", "huren"],
+    ["driving licence", "rijbewijs"],
+    ["key", "sleutel"],
+    ["to drive", "rijden"],
+    ["a day", "per dag"],
+    ["to bring back", "terugbrengen"],
+    ["insurance", "verzekering"],
+    ["petrol", "benzine"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Good morning. Can I help you?",
+      "zegtNl": "Goedemorgen. Kan ik je helpen?",
+      "taak": "Zeg dat jullie een auto willen huren.",
+      "goed": "Yes, we’d like to rent a car, please.",
+      "goedNl": "Ja, we willen graag een auto huren.",
+      "begin": "Yes, we’d like …",
+      "fout": [
+        {
+          "zin": "Yes, we’d like to buy a car, please.",
+          "uitleg": "To buy is kopen. Huren is to rent."
+        },
+        {
+          "zin": "Yes, we’d like to rent a cat, please.",
+          "uitleg": "Een cat is een kat. Een auto is een car."
+        }
+      ]
+    },
+    {
+      "zegt": "How many people are there in your group?",
+      "zegtNl": "Met hoeveel mensen zijn jullie?",
+      "taak": "Vertel met hoeveel personen jullie zijn.",
+      "goed": "There are five of us.",
+      "goedNl": "We zijn met z’n vijven.",
+      "begin": "There are …",
+      "fout": [
+        {
+          "zin": "There are four of us.",
+          "uitleg": "Lees je situatie nog een keer. Jullie zijn met vijf personen."
+        },
+        {
+          "zin": "There are five cars.",
+          "uitleg": "Dit betekent: er zijn vijf auto’s. Fiona vraagt naar de mensen."
+        }
+      ]
+    },
+    {
+      "zegt": "Then a family car is best. How long do you need it?",
+      "zegtNl": "Dan is een gezinsauto het best. Hoelang heb je hem nodig?",
+      "taak": "Zeg hoelang jullie de auto willen.",
+      "goed": "For three days.",
+      "goedNl": "Drie dagen.",
+      "begin": "For …",
+      "fout": [
+        {
+          "zin": "Three days ago.",
+          "uitleg": "Ago betekent: geleden. Dit is dus drie dagen geleden."
+        },
+        {
+          "zin": "At three o’clock.",
+          "uitleg": "Dit is een tijd: om drie uur. Fiona vraagt hoelang (how long)."
+        }
+      ]
+    },
+    {
+      "zegt": "No problem. Who is going to drive?",
+      "zegtNl": "Geen probleem. Wie gaat er rijden?",
+      "taak": "Vertel wie er gaat rijden.",
+      "goed": "My mother is going to drive.",
+      "goedNl": "Mijn moeder gaat rijden.",
+      "begin": "My mother …",
+      "fout": [
+        {
+          "zin": "My brother is going to drive.",
+          "uitleg": "Een brother is een broer. Je moeder is je mother."
+        },
+        {
+          "zin": "My mother is going to dive.",
+          "uitleg": "To dive is duiken. Rijden is to drive."
+        }
+      ]
+    },
+    {
+      "zegt": "Can I see her driving licence, please?",
+      "zegtNl": "Mag ik haar rijbewijs zien?",
+      "taak": "Geef het rijbewijs. Vraag wat alles samen kost.",
+      "goed": "Here you are. How much is it in total?",
+      "goedNl": "Alsjeblieft. Hoeveel kost het in totaal?",
+      "begin": "Here you are. How much …",
+      "fout": [
+        {
+          "zin": "Here you are. How many is it in total?",
+          "uitleg": "Bij een prijs zeg je how much. How many gebruik je bij dingen die je kunt tellen."
+        },
+        {
+          "zin": "Here you are. How old is it in total?",
+          "uitleg": "How old vraagt hoe oud iets is. Jij wilt de prijs weten."
+        }
+      ]
+    },
+    {
+      "zegt": "It’s 144 pounds for three days.",
+      "zegtNl": "Het is 144 pond voor drie dagen.",
+      "taak": "Vraag hoe laat jullie de auto moeten terugbrengen.",
+      "goed": "What time do we have to bring it back?",
+      "goedNl": "Hoe laat moeten we hem terugbrengen?",
+      "begin": "What time do we …",
+      "fout": [
+        {
+          "zin": "What time do we have to pick it up?",
+          "uitleg": "To pick up is ophalen. Terugbrengen is to bring back."
+        },
+        {
+          "zin": "What time do we have to wake up?",
+          "uitleg": "To wake up is wakker worden. Terugbrengen is to bring back."
+        }
+      ]
+    }
+  ],
+  "slot": "Before six o’clock on Friday. Here is the key. Enjoy your trip!",
+  "slotNl": "Vrijdag voor zes uur. Hier is de sleutel. Fijne reis!",
+  "extra": {
+    "nl": "Er zit een kras op de deur van de auto. Vertel dat voordat jullie wegrijden.",
+    "en": "Oh, thank you for telling me! Can you show me where it is?"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "shop",
+  "niveau": "A2",
+  "wie": "Owen",
+  "werk": "verkoper in een winkel",
+  "situatie": "Je hebt zaterdag een koptelefoon gekocht. Aan de linkerkant hoor je niets. Je gaat terug naar de winkel, want je wilt je geld terug.",
+  "kaart": {
+    "titel": "Receipt",
+    "nl": "De bon",
+    "regels": [
+      ["Shop", "Sound Corner"],
+      ["Headphones", "£24.99"],
+      ["Day", "Saturday"],
+      ["Paid", "by card"],
+      ["Return", "within 30 days"]
+    ]
+  },
+  "woorden": [
+    ["headphones", "koptelefoon"],
+    ["receipt", "bon"],
+    ["to return", "terugbrengen"],
+    ["money back", "geld terug"],
+    ["broken", "kapot"],
+    ["a new pair", "een nieuwe (van twee delen)"],
+    ["side", "kant"],
+    ["to buy, bought", "kopen, kocht"]
+  ],
+  "gesprek": [
+    {
+      "zegt": "Hello. What can I do for you?",
+      "zegtNl": "Hallo. Wat kan ik voor je doen?",
+      "taak": "Zeg dat je de koptelefoon wilt terugbrengen.",
+      "goed": "Hello. I’d like to return these headphones.",
+      "goedNl": "Hallo. Ik wil deze koptelefoon graag terugbrengen.",
+      "begin": "Hello. I’d like …",
+      "fout": [
+        {
+          "zin": "Hello. I’d like to buy these headphones.",
+          "uitleg": "To buy is kopen. Jij wilt de koptelefoon terugbrengen: to return."
+        },
+        {
+          "zin": "Hello. I’d like to wear these headphones.",
+          "uitleg": "To wear is dragen. Terugbrengen is to return."
+        }
+      ]
+    },
+    {
+      "zegt": "What’s wrong with them?",
+      "zegtNl": "Wat is er mis mee?",
+      "taak": "Vertel wat het probleem is.",
+      "goed": "I can’t hear anything on the left side.",
+      "goedNl": "Ik hoor niets aan de linkerkant.",
+      "begin": "I can’t hear …",
+      "fout": [
+        {
+          "zin": "I can’t hear anything on the right side.",
+          "uitleg": "Right is rechts. Jij hoort niets aan de linkerkant: left."
+        },
+        {
+          "zin": "I can’t see anything on the left side.",
+          "uitleg": "To see is zien. Horen is to hear."
+        }
+      ]
+    },
+    {
+      "zegt": "I’m sorry about that. When did you buy them?",
+      "zegtNl": "Dat is vervelend. Wanneer heb je hem gekocht?",
+      "taak": "Kijk op je bon. Vertel wanneer je hem hebt gekocht.",
+      "goed": "I bought them on Saturday.",
+      "goedNl": "Ik heb hem zaterdag gekocht.",
+      "begin": "I bought …",
+      "fout": [
+        {
+          "zin": "I bought them on Sunday.",
+          "uitleg": "Sunday is zondag. Op je bon staat Saturday: zaterdag."
+        },
+        {
+          "zin": "I’m going to buy them on Saturday.",
+          "uitleg": "Dit betekent: ik ga hem zaterdag kopen. Je hebt hem al gekocht: bought."
+        }
+      ]
+    },
+    {
+      "zegt": "Do you have the receipt?",
+      "zegtNl": "Heb je de bon?",
+      "taak": "Geef de bon.",
+      "goed": "Yes, here it is.",
+      "goedNl": "Ja, hier is hij.",
+      "begin": "Yes, here …",
+      "fout": [
+        {
+          "zin": "Yes, I have a recipe.",
+          "uitleg": "Een recipe is een recept om te koken. Een bon is een receipt."
+        },
+        {
+          "zin": "No, I don’t have to.",
+          "uitleg": "Dit betekent: nee, dat hoef ik niet. Je hebt de bon wel bij je."
+        }
+      ]
+    },
+    {
+      "zegt": "Thank you. Would you like a new pair or your money back?",
+      "zegtNl": "Dank je. Wil je een nieuwe of je geld terug?",
+      "taak": "Vraag om je geld terug.",
+      "goed": "I’d like my money back, please.",
+      "goedNl": "Ik wil graag mijn geld terug.",
+      "begin": "I’d like my …",
+      "fout": [
+        {
+          "zin": "I’d like a new pair, please.",
+          "uitleg": "Dit is een nieuwe koptelefoon. Jij wilt je geld terug."
+        },
+        {
+          "zin": "I’d like your money, please.",
+          "uitleg": "Pas op! Dit betekent: ik wil graag jouw geld. Dat klinkt als een overval."
+        }
+      ]
+    },
+    {
+      "zegt": "No problem. I’ll put it back on your card.",
+      "zegtNl": "Geen probleem. Ik zet het terug op je pas.",
+      "taak": "Vraag hoelang dat duurt.",
+      "goed": "How long does that take?",
+      "goedNl": "Hoelang duurt dat?",
+      "begin": "How long …",
+      "fout": [
+        {
+          "zin": "How tall are you?",
+          "uitleg": "Dit betekent: hoe lang ben je? Zo vraag je naar iemands lengte."
+        },
+        {
+          "zin": "How much does that take?",
+          "uitleg": "How much vraagt naar een prijs. Bij tijd zeg je how long."
+        }
+      ]
+    }
+  ],
+  "slot": "About three days. Have a nice day!",
+  "slotNl": "Ongeveer drie dagen. Fijne dag!",
+  "extra": {
+    "nl": "Je bent de bon kwijt. Vraag wat er dan nog kan.",
+    "en": "Without the receipt I can’t give you your money back. But you can choose something else."
+  }
+}
