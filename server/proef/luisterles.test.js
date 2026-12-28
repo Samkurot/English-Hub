@@ -32,7 +32,7 @@ function maakMap(doel, verander = {}, lessen = LES) {
     const docent = { lessonId: l.id, answers: vragen.map((q) => ({ questionId: q.id, explanation: `GEHEIM uitleg ${q.number}`, ...(q.kind === 'single-choice' ? { correctChoice: 'ABC'[q.number % 3] } : { modelAnswer: 'GEHEIM veertien', acceptedAnswers: ['GEHEIM veertien', '14', 'fourteen'] }) })), transcript: [{ startMs: 0, endMs: 9000, speaker: 'Kim', text: `GEHEIM Hello from the ${l.woord}.` }, { startMs: 9000, endMs: 19000, speaker: 'Lou', text: 'GEHEIM Good morning.' }], teacherNotes: { focus: 'GEHEIM doel', support: 'GEHEIM hulp', tips: 'GEHEIM tip', slot: 'GEHEIM slot', sample: 'GEHEIM sample', replaySeconds: [2, 5] } };
     verander.leerling?.(leerling, n); verander.docent?.(docent, n);
     const les = { id: l.id, title: l.titel, skill: 'listening', cefr: 'A2', schoolType: 'vmbo', tracks: ['basis', 'kader'], year: 3, durationMinutes: 25, audioDurationMs: DUUR, durationLabel: '0:20', language: 'nl', audioLanguage: 'en', accentLabel: 'Brits Engels', audioType: 'synthetic-dialogue', searchTerms: [l.woord, 'proefwoord'], summary: `Twee mensen praten met elkaar. Luister wat er gebeurt (${l.woord}).`, objective: `Ik kan horen wat er gebeurt bij de ${l.woord}.`, maxScore: 10,
-      files: { studentData: schrijf(`leerling/${naam}.json`, JSON.stringify(leerling)), worksheetPdf: schrijf(`leerling/${naam}-werkblad.pdf`, pdf(`Werkblad ${l.woord}`)), audio: schrijf(`audio/${l.nr}-Sound-${l.woord}.mp3`, stilte(20, n + 1)), teacherData: schrijf(`docent/${naam}.json`, JSON.stringify(docent)), teacherPdf: schrijf(`docent/${naam}-handleiding.pdf`, pdf(`GEHEIM handleiding ${l.woord}`)), editableWorksheet: schrijf(`docent/${naam}-werkblad.docx`, docx(`Werkblad ${l.woord}`)), editableTeacherGuide: schrijf(`docent/${naam}-handleiding.docx`, docx(`GEHEIM handleiding ${l.woord}`)) } };
+      files: { studentData: schrijf(`leerling/${naam}.json`, JSON.stringify(leerling)), worksheetPdf: schrijf(`leerling/${naam}-werkblad.pdf`, pdf(`Werkblad ${l.woord}`)), audio: schrijf(`audio/${l.nr}-Sound-${l.woord}.mp3`, stilte(20, l.woord === LES[n]?.woord ? n + 1 : Number(l.nr) + 100)), teacherData: schrijf(`docent/${naam}.json`, JSON.stringify(docent)), teacherPdf: schrijf(`docent/${naam}-handleiding.pdf`, pdf(`GEHEIM handleiding ${l.woord}`)), editableWorksheet: schrijf(`docent/${naam}-werkblad.docx`, docx(`Werkblad ${l.woord}`)), editableTeacherGuide: schrijf(`docent/${naam}-handleiding.docx`, docx(`GEHEIM handleiding ${l.woord}`)) } };
     verander.les?.(les, n);
     return les;
   });
@@ -313,4 +313,42 @@ test('L16. Klopt er iets niet in de twee lijsten? Dan komt die les er niet in', 
   stuk('bak', { leerling: (s, n) => { if (n === 1) s.bank = BAK.slice(0, 2); if (n === 0) s.title = ''; } }, /titel/); assert.match(Lessen.kijk(path.join(plek, 'set-bak')).rijen[1].fout.join(' '), /past niet bij de keuzes/);
   fs.writeFileSync(path.join(plek, 'set-bak/Docent/Listening-A1-antwoorden.json'), '{"level":"A2","lessons":[]}'); assert.throws(() => Lessen.kijk(path.join(plek, 'set-bak')), (f) => /geen lesmap met luisterlessen/.test(f.nl));
   assert.equal(telling(), geteld);
+});
+
+// ==================== HET LOGO OP LESSEN DIE ER AL ZIJN ====================
+
+// Zo ziet de kop van de luisterlessen op A2 eruit: alleen woorden, zonder logo
+const KOP_PDF = 'q 0.0666666667 0.1843137255 0.3137254902 rg\nBT\n51.1 803.039 Td /F1 14 Tf[<01>1<0203040506>2<07>-2<08>1<09>-1<0A0B>]TJ\nET\nQ\nq 0.031372549 0.4196078431 0.3960784314 rg\nBT\n119.05 803.039 Td /F1 10.5 Tf (Luisteren) Tj\nET\nQ\n';
+const KOP_WORD = '<w:hdr><w:p><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:b/><w:i w:val="0"/><w:color w:val="112F50"/><w:sz w:val="28"/></w:rPr><w:t>English Hub</w:t></w:r></w:p></w:hdr>';
+const kopPdf = (tekst) => pdf(`${tekst}) Tj ET\n${KOP_PDF}BT /F1 9 Tf 60 40 Td (einde`), kopWord = (tekst) => docx(tekst, { 'word/header1.xml': KOP_WORD, 'word/_rels/document.xml.rels': '<Relationships></Relationships>' });
+
+test('L17. Lessen die er al waren, krijgen het logo in een nieuwe versie. Wie een bestand mag openen, blijft hetzelfde', async () => {
+  const Logo = require('../winkel/logo'), Pakket = require('../winkel/pakket'), echt = Logo.zet, WERF = ['manege', 'molen'].map((woord, i) => ({ woord, id: `eh-proef-a2-${woord}`, titel: ['Op de manege', 'Bij de molen'][i], nr: `3${i + 1}` })), doel = maakMap(path.join(plek, 'zonder-logo'), {}, WERF), [m, molen] = WERF;
+  for (const l of WERF) { const naam = `${l.nr}-bij-${l.woord}`, geheim = (s) => `GEHEIM handleiding ${s}`; for (const [pad, inhoud] of [[`leerling/${naam}-werkblad.pdf`, kopPdf(`Werkblad ${l.woord}`)], [`docent/${naam}-handleiding.pdf`, kopPdf(geheim(l.woord))], [`docent/${naam}-werkblad.docx`, kopWord(`Werkblad ${l.woord}`)], [`docent/${naam}-handleiding.docx`, kopWord(geheim(l.woord))]]) fs.writeFileSync(path.join(doel, pad), inhoud); }
+  // Zo ging het inlezen voordat we het logo erop konden zetten
+  Logo.zet = (inhoud) => ({ inhoud, aantal: 0 }); try { const u = Lessen.lees(wie, doel); assert.equal(u.nieuw.length, 2, JSON.stringify([u.conflicten, u.fouten])); } finally { Logo.zet = echt; }
+  await publiceer(m); Keuring.zet(lesId(m), bestandVan(m, 'audio'), { toegang: 'gratis' }, wie.id);
+  const afdruk = (l, rol) => Pakket.bestandRij(bestandVan(l, rol)).afdruk, toegang = (l) => Object.fromEntries(Object.entries(werkVan(l).pakket.rollen).map(([id, rol]) => [rol, Keuring.regelsVan(lesId(l)).get(id)?.toegang ?? null])), ROL = ['werkblad-pdf', 'werkblad-docx', 'handleiding', 'handleiding-docx'];
+  const eerst = { ...werkVan(m), v: versie(m), mag: toegang(m), geluid: bestandVan(m, 'audio'), blad: Bestanden.lees(afdruk(m, 'werkblad-pdf')) }; assert.equal(eerst.mag['werkblad-pdf'], 'gratis');
+  // De lesmap is nog dezelfde map, ook al zetten we nu bij het inlezen een logo op de kopie
+  assert.deepEqual(Lessen.kijk(doel).rijen.map((r) => [r.stand, r.let_op.length]), [['zelfde', 0], ['zelfde', 0]]);
+  const klaar = Lessen.zonderLogo(); assert.deepEqual(klaar.map((l) => [l.titel, l.online, l.klaar, l.delen.length]), [['Bij de molen', false, true, 4], ['Op de manege', true, true, 4]]);
+  const uit = Lessen.zetLogos(wie); assert.deepEqual(uit.map((l) => [l.titel, l.bestanden, l.online]), [['Bij de molen', 4, false], ['Op de manege', 4, true]]);
+  const na = werkVan(m); assert.deepEqual(toegang(m), eerst.mag); assert.equal(bestandVan(m, 'audio'), eerst.geluid, 'de opname blijft precies hetzelfde bestand'); assert.notEqual(versie(m), eerst.v); assert.equal(versie(molen), null, 'een concept blijft een concept');
+  assert.deepEqual({ ...na.pakket, rollen: 0, voorbeelden: 0 }, { ...eerst.pakket, rollen: 0, voorbeelden: 0 }); assert.deepEqual(na.bestanden.map((id) => [na.pakket.rollen[id], Pakket.bestandRij(id).naam]), eerst.bestanden.map((id) => [eerst.pakket.rollen[id], Pakket.bestandRij(id).naam]), 'zelfde volgorde en zelfde namen');
+  for (const l of WERF) for (const rol of ROL) { const b = Bestanden.lees(afdruk(l, rol)); assert.equal(Logo.zet(b, rol.endsWith('docx') ? 'docx' : 'pdf').aantal, 0, rol); assert.ok(rol.endsWith('docx') ? Bestanden.leesZip(b).has('word/media/english-hub-logo.png') && Bestanden.leesZip(b).get('word/_rels/header1.xml.rels')().toString().includes('media/english-hub-logo.png') : b.toString('latin1').includes('0.5625 0 0 -0.5625 51.1 816.539 cm') || !b.equals(eerst.blad), rol); }
+  // Een bezoeker krijgt het nieuwe werkblad, en nog steeds niets van de docent
+  const bezoeker = hub.bezoeker(), a = await metKop(bezoeker, `/werkblad/${slug(m)}.pdf`); assert.equal(a.status, 200); assert.ok(a.inhoud.equals(Bestanden.lees(afdruk(m, 'werkblad-pdf')))); assert.ok(!a.inhoud.equals(eerst.blad));
+  for (const rol of ['handleiding', 'handleiding-docx', 'werkblad-docx']) assert.ok((await metKop(bezoeker, `/download/${versie(m)}/${bestandVan(m, rol)}`)).status >= 300, rol);
+  // Nog een keer: er is niets meer te doen. En de lesmap opnieuw inlezen geeft geen dubbele les.
+  const geteld = telling(); assert.deepEqual([Lessen.zonderLogo(), Lessen.zetLogos(wie)], [[], []]); assert.equal(Lessen.lees(wie, doel).zelfde.length, 2); assert.equal(telling(), geteld);
+});
+
+test('L18. Staat er nog een wijziging van de eigenaar open? Dan zetten we de les niet zelf online', async () => {
+  const Logo = require('../winkel/logo'), echt = Logo.zet, [l] = [{ woord: 'veerpont', id: 'eh-proef-a2-veerpont', titel: 'Op de veerpont', nr: '35' }], doel = maakMap(path.join(plek, 'zonder-logo-2'), {}, [l]);
+  fs.writeFileSync(path.join(doel, `leerling/${l.nr}-bij-${l.woord}-werkblad.pdf`), kopPdf(`Werkblad ${l.woord}`));
+  Logo.zet = (inhoud) => ({ inhoud, aantal: 0 }); try { Lessen.lees(wie, doel); } finally { Logo.zet = echt; }
+  await publiceer(l); const nu = await ik.haal(`lespakketten/${lesId(l)}`), v = versie(l);
+  await ik.zet(`lespakketten/${lesId(l)}`, { titel: 'Op de veerpont, nieuw', revisie: nu.revisie, bestanden: nu.bestanden.map((b) => b.id), pakket: nu.pakket });
+  assert.deepEqual(Lessen.zetLogos(wie).map((x) => [x.bestanden, x.online, x.open]), [[1, false, true]]); assert.equal(versie(l), v, 'bezoekers zien nog de oude versie'); assert.equal(D.rij('SELECT titel FROM bibliotheek WHERE id = ?', lesId(l)).titel, 'Op de veerpont, nieuw');
 });

@@ -12,17 +12,20 @@
 //
 // Staat een les er al? Dan zetten we er alleen bij wat we nog nooit hebben ingelezen. Wat jij zelf hebt veranderd, blijft altijd staan.
 // We nemen kopieën van de bestanden over, naast de database. Daarna mag de map weg of ergens anders staan.
-// Staat er een oud logo in een pdf? Dan zetten we op de kopie het logo van de website (logo.js).
+// Staat er een oud logo op, of ontbreekt het? Dan zetten we op de kopie het logo van de website (logo.js). Lessen die er al waren voordat dit
+// kon, krijgen het logo met "zetLogos". Dat start je met: node hulp/luisterlessen-lezen.js --logo
 // De map blijft buiten de website en buiten GitHub. Een verwijzing die buiten de map wijst, lezen we nooit.
 
 const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const { website } = require('../instellingen');
-const { rij, rijen, samen } = require('../database');
+const { rij, rijen, doe, samen } = require('../database');
+const { nu } = require('../hulp');
 const { mis, tel, veld } = require('../admin/basis');
 const { leg } = require('../admin/logboek');
 const Bestanden = require('../admin/bestanden');
+const Bibliotheek = require('../admin/bibliotheek');
 const Bronnen = require('./bronnen');
 const C = require('./catalogus');
 const Collectie = require('./collectie');
@@ -79,6 +82,7 @@ function leesMap(invoer) {
 
 // ==================== DE LESSEN CONTROLEREN ====================
 
+const hash = (inhoud) => crypto.createHash('sha256').update(inhoud).digest('hex');
 const alsJson = (inhoud) => JSON.parse(inhoud.toString('utf8').replace(/^\ufeff/, ''));
 function leesBestand(map, pad, [plek, soort, wat]) {
   if (typeof pad !== 'string' || !pad) throw new Error(`Dit ontbreekt: ${wat}.`);
@@ -88,10 +92,10 @@ function leesBestand(map, pad, [plek, soort, wat]) {
   const staat = fs.statSync(echt);
   if (!staat.isFile() || !staat.size) throw new Error(`“${pad}” is leeg.`);
   if (staat.size > GROOTST) throw new Error(`“${pad}” is groter dan 20 MB.`);
-  let inhoud = fs.readFileSync(echt), logo = false;
-  if (soort === 'pdf') try { const met = Logo.zet(inhoud, soort); logo = met.aantal > 0; inhoud = met.inhoud; } catch { /* kunnen we de pdf niet lezen, dan blijft hij zoals hij is. De controle hieronder meldt het */ }
+  let inhoud = fs.readFileSync(echt), logo = false; const kaal = hash(inhoud);
+  if (['pdf', 'docx'].includes(soort)) try { const met = Logo.zet(inhoud, soort); logo = met.aantal > 0; inhoud = met.inhoud; } catch { /* kunnen we het bestand niet lezen, dan blijft het zoals het is. De controle hieronder meldt het */ }
   if (soort !== 'json') { const open = Bestanden.opent(inhoud, soort); if (open && open.goed === false) throw new Error(`“${pad}” opent niet goed: ${open.uitleg}`); }
-  return { pad, op: echt, soort, inhoud, logo, afdruk: crypto.createHash('sha256').update(inhoud).digest('hex') };
+  return { pad, op: echt, soort, inhoud, logo, kaal, afdruk: hash(inhoud) };
 }
 
 // De gegevens moeten precies kloppen, want de pagina op het scherm gebruikt ze zonder ze te veranderen
@@ -141,7 +145,7 @@ function leesLes(map, x, set = null) {
   if (vak.audio) { const ms = Math.round(Mp3.duur(vak.audio.inhoud) ?? 0); if (Math.abs(ms - l.audioDurationMs) > 500) fout.push(`De opname duurt ${C.klok(ms)}, maar in de lijst staat ${C.klok(l.audioDurationMs || 0)}.`); }
   if (set) {
     if (namenIn(set.bron).some((k) => VERBODEN.includes(k.toLowerCase()))) fout.push('In de gegevens voor de leerling staan ook antwoorden.');
-    for (const [soort, gegevens_] of [['studentData', set.leerling], ['teacherData', set.docent]]) { const inhoud = Buffer.from(JSON.stringify(gegevens_), 'utf8'); vak[soort] = { pad: `${id}/${soort}`, op: null, soort: 'json', inhoud, afdruk: crypto.createHash('sha256').update(inhoud).digest('hex') }; }
+    for (const [soort, gegevens_] of [['studentData', set.leerling], ['teacherData', set.docent]]) { const inhoud = Buffer.from(JSON.stringify(gegevens_), 'utf8'); vak[soort] = { pad: `${id}/${soort}`, op: null, soort: 'json', inhoud, afdruk: hash(inhoud) }; }
   }
   if (vak.studentData && vak.teacherData) { let s, d; try { s = alsJson(vak.studentData.inhoud); d = alsJson(vak.teacherData.inhoud); } catch { fout.push('De vragen of de antwoorden zijn beschadigd.'); } if (s && d) fout.push(...keurVragen(l, s, d)); }
   return { id: id.slice(0, 100) || 'zonder ID', titel, l, fout, vak };
@@ -166,12 +170,14 @@ function leesLijst(map) {
 
 // ==================== WAT STAAT ER AL? ====================
 
-const sleutelVan = (id) => `listening/${id}`, bron = (id) => Collectie.bronRij(sleutelVan(id));
+const sleutelVan = (id) => `listening/${id}`, bronVan = Collectie.bronRij, bron = (id) => bronVan(sleutelVan(id));
 const net = (l) => `${Collectie.naamDeel(l.titel)} (${l.l.cefr})`;
 const delenVan = (l) => Object.entries(DELEN).filter(([soort, d]) => d[3] && l.vak[soort]).map(([soort, [, , , rol, naam]]) => ({ sleutel: `${rol}:${naam}`, rol, naam: `${net(l)} - ${naam}`, inhoud: l.vak[soort].inhoud }));
 // De voorbeelden horen bij het werkblad. Is dat veranderd, dan gebruiken we de oude plaatjes niet.
 const platenVan = (l) => { const v = Collectie.klaar(sleutelVan(l.id)); return v && v.van.pdf === l.vak.worksheetPdf.afdruk ? v.platen.map((p, i) => ({ sleutel: `voorbeeld:${i + 1}`, naam: `${l.id}-${i + 1}.jpg`, tekst: p.tekst, inhoud: Collectie.extra(`voorbeelden/${p.bestand}`) })).filter((p) => p.inhoud) : []; };
-const merk = (l) => crypto.createHash('sha256').update(JSON.stringify([l.l, Object.entries(l.vak).map(([soort, b]) => [soort, b.afdruk])])).digest('hex').slice(0, 32);
+const merkMet = (l, van) => hash(JSON.stringify([l.l, Object.entries(l.vak).map(([soort, b]) => [soort, van(b)])])).slice(0, 32), merk = (l) => merkMet(l, (b) => b.afdruk);
+// Is de lesmap nog dezelfde als toen we hem inlazen? Een les van voordat wij het logo erop zetten, heeft het merk van de bestanden zonder logo.
+const zelfdeBron = (l, er) => [merk(l), merkMet(l, (b) => b.kaal ?? b.afdruk)].includes(er.afdruk);
 
 // Lijkt deze les op een les die er al staat, maar die niet uit deze lijst komt? Dan melden we dat en laten we alles zoals het is.
 function lijktOp(l) {
@@ -189,7 +195,7 @@ function stap(l) {
   if (l.fout.length) return { stand: 'fout', les: null, let_op: [] };
   const er = bron(l.id);
   if (!er) { const op = lijktOp(l); return op ? { stand: 'dubbel', les: op.id, let_op: [`${op.waarom} We lezen deze les niet in, en we laten de andere les staan.`] } : { stand: 'nieuw', les: null, let_op: [] }; }
-  const had = JSON.parse(er.bestanden), mist = [...delenVan(l), ...platenVan(l)].filter((d) => !Object.hasOwn(had, d.sleutel)), anders = er.afdruk !== merk(l) ? ['De bron is anders dan toen je deze les inlas. Je les in de bibliotheek blijft zoals hij is.'] : [];
+  const had = JSON.parse(er.bestanden), mist = [...delenVan(l), ...platenVan(l)].filter((d) => !Object.hasOwn(had, d.sleutel)), anders = !zelfdeBron(l, er) ? ['De bron is anders dan toen je deze les inlas. Je les in de bibliotheek blijft zoals hij is.'] : [];
   return { stand: mist.length ? 'aanvullen' : anders.length ? 'veranderd' : 'zelfde', les: er.les_id, let_op: anders };
 }
 function kijk(invoer) {
@@ -243,6 +249,54 @@ function lees(ik, invoer) {
   leg(ik, { handeling: 'luisterlessen ingelezen', soort: 'winkel', id: 'listening', na: { nieuw: uit.nieuw.length, aangevuld: uit.aangevuld.length, zelfde: uit.zelfde.length, conflicten: uit.conflicten.length, fouten: uit.fouten.length } });
   return uit;
 }
+
+// ==================== HET LOGO OP LESSEN DIE ER AL ZIJN ====================
+
+// Welke luisterlessen in de bibliotheek hebben bestanden waar het logo nog op moet? Er verandert niets.
+//   klaar   er staat verder geen wijziging open. Alleen dan zetten we de nieuwe bestanden ook meteen online.
+function zonderLogo() {
+  return rijen("SELECT s.sleutel, b.* FROM winkel_bronnen s JOIN bibliotheek b ON b.id = s.les_id WHERE s.collectie = 'listening' AND b.status <> 'gearchiveerd' ORDER BY b.titel").map((b) => {
+    const { bestanden, pakket } = JSON.parse(b.werk), delen = [];
+    for (const id of bestanden) {
+      const f = Pakket.bestandRij(id), inhoud = ['pdf', 'docx'].includes(f?.soort) ? Bestanden.lees(f.afdruk) : null;
+      if (!inhoud) continue;
+      const met = Logo.zet(inhoud, f.soort);
+      if (met.aantal) delen.push({ id, naam: f.naam, doelgroep: f.doelgroep, rol: pakket.rollen[id], inhoud: met.inhoud, afdruk: hash(met.inhoud) });
+    }
+    return { les: b.id, sleutel: b.sleutel, titel: b.titel, online: b.status === 'gepubliceerd', klaar: !Bibliotheek.isVeranderd(b), delen };
+  }).filter((l) => l.delen.length);
+}
+// Zet op die bestanden het logo. Elk bestand wordt een nieuwe versie van hetzelfde bestand, en wie het mag openen verandert niet. Een les die
+// online staat, komt opnieuw online. Kopers houden de versie die ze hebben gekocht.
+function zetLogos(ik) {
+  const uit = [];
+  Collectie.vergeet();
+  for (const l of zonderLogo()) uit.push(samen(() => {
+    const b = rij('SELECT * FROM bibliotheek WHERE id = ?', l.les), werk = JSON.parse(b.werk), regels = Keuring.regelsVan(l.les), had = JSON.parse(bronVan(l.sleutel).bestanden), nieuw = new Map();
+    const neem = (oud, naam, doelgroep, inhoud) => { const { id } = Bestanden.neem(ik, { naam, doelgroep, inhoud, groep: rij('SELECT groep_id FROM bestanden WHERE id = ?', oud).groep_id }); nieuw.set(oud, id); };
+    for (const d of l.delen) neem(d.id, d.naam, d.doelgroep, d.inhoud);
+    // De voorbeeldplaatjes laten het werkblad zien. Zijn er nieuwe klaargezet voor dit werkblad, dan nemen we die ook.
+    const blad = l.delen.find((d) => d.rol === 'werkblad-pdf'), v = Collectie.klaar(l.sleutel);
+    if (blad && v?.van.pdf === blad.afdruk) for (const [i, p] of v.platen.entries()) { const oud = had[`voorbeeld:${i + 1}`], inhoud = Collectie.extra(`voorbeelden/${p.bestand}`); if (inhoud && werk.pakket.voorbeelden.some((x) => x.id === oud)) neem(oud, p.bestand, 'docent', inhoud); }
+    const naar = (id) => nieuw.get(id) ?? id;
+    werk.bestanden = werk.bestanden.map(naar);
+    werk.pakket = Pakket.lees({ ...werk.pakket, rollen: Object.fromEntries(Object.entries(werk.pakket.rollen).map(([id, rol]) => [naar(id), rol])), voorbeelden: werk.pakket.voorbeelden.map((x) => ({ ...x, id: naar(x.id) })) }, werk.bestanden);
+    doe('UPDATE bibliotheek SET werk = ?, gewijzigd = ?, revisie = revisie + 1 WHERE id = ?', JSON.stringify(werk), nu(), l.les);
+    doe('UPDATE winkel_bronnen SET bestanden = ? WHERE sleutel = ?', JSON.stringify(Object.fromEntries(Object.entries(had).map(([k, id]) => [k, naar(id)]))), l.sleutel);
+    const plek = { bestanden: werk.bestanden, rollen: werk.pakket.rollen, p: werk.pakket };
+    for (const [oud, id] of nieuw) {
+      const r = regels.get(oud); if (!r) continue;
+      const waarom = r.toegang === 'gratis' ? Keuring.waaromNiet(Pakket.bestandRij(id), plek) : ''; if (waarom) throw mis(`${l.titel}: ${waarom}`);
+      Keuring.zet(l.les, id, { toegang: r.toegang, voorbeeld: r.voorbeeld }, ik.id);
+    }
+    const online = l.online && l.klaar;
+    if (online) Bibliotheek.maakVersie(rij('SELECT * FROM bibliotheek WHERE id = ?', l.les), ik.id, 'Het logo van de website staat nu op het werkblad en de docentenhandleiding');
+    leg(ik, { handeling: 'logo op een luisterles gezet', soort: 'les', id: l.les, na: { bestanden: l.delen.length, online } });
+    return { les: l.les, titel: l.titel, bestanden: l.delen.length, platen: nieuw.size - l.delen.length, online, open: l.online && !l.klaar };
+  }));
+  return uit;
+}
+
 // Van welke werkbladen zijn er nog geen plaatjes? Dit gebruikt hulp/luisterlessen-lezen.js.
 const voorVoorbeelden = (invoer) => leesLijst(leesMap(invoer)).filter((l) => !l.fout.length && !platenVan(l).length).map((l) => ({ sleutel: sleutelVan(l.id), id: l.id, titel: l.titel, pad: l.vak.worksheetPdf.op, met: l.vak.worksheetPdf.logo ? l.vak.worksheetPdf.inhoud : null, afdruk: l.vak.worksheetPdf.afdruk }));
 // Zijn er meer lesmappen? Dan staat de map met de meeste nieuwe lessen vooraan.
@@ -250,4 +304,4 @@ const aantalNieuw = (map) => { try { const paar = heeftManifest(map) ? null : Lu
 const stand = () => ({ plekken: plekken().map((map) => [map, aantalNieuw(map)]).sort((a, b) => b[1] - a[1]).map(([map]) => map), advies: advies(), aantal: rij("SELECT COUNT(*) AS n FROM winkel_bronnen WHERE collectie = 'listening'").n, verwacht: Bronnen.COLLECTIES.listening.verwacht });
 const zin = (uit) => [uit.nieuw.length && `${tel(uit.nieuw.length, 'luisterles', 'luisterlessen')} erbij als concept`, uit.aangevuld.length && `${tel(uit.aangevuld.length, 'les', 'lessen')} aangevuld`, uit.zelfde.length && `${tel(uit.zelfde.length, 'les was', 'lessen waren')} er al`, uit.conflicten.length && `${tel(uit.conflicten.length, 'les', 'lessen')} met rust gelaten, want de les in de bibliotheek is anders`, uit.fouten.length && `${tel(uit.fouten.length, 'les', 'lessen')} niet ingelezen`].filter(Boolean).join(', ');
 
-module.exports = { NAAM, LIJST, stand, kijk, lees, voorVoorbeelden, zin };
+module.exports = { NAAM, LIJST, stand, kijk, lees, voorVoorbeelden, zonderLogo, zetLogos, zin };

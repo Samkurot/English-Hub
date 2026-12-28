@@ -5,6 +5,7 @@
 //   node hulp/luisterlessen-lezen.js                       zoekt de map zelf, naast de projectmap en op de gewone plekken in Windows
 //   node hulp/luisterlessen-lezen.js "C:\pad\naar\de\map"  leest precies deze map
 //   node hulp/luisterlessen-lezen.js --alleen-kijken       controleert alles en verandert niets
+//   node hulp/luisterlessen-lezen.js --logo                zet het logo op luisterlessen die al in de bibliotheek staan (ook met --alleen-kijken)
 //
 // De lessen komen binnen als concept. Niemand ziet ze, tot jij ze in het beheer publiceert.
 // Nog een keer starten geeft nooit een dubbele les, en verandert niets aan wat jij zelf hebt aangepast. De map zelf verandert niet.
@@ -18,8 +19,8 @@ const Luisterlessen = require('../server/winkel/luisterlessen');
 
 // ---------- Plaatjes van het werkblad, voor op de lespagina ----------
 
-async function maakVoorbeelden(map) {
-  const { MAP, LIJST, browser, maakPlaten, alsJpg } = require('./collectie-maken'), werk = Luisterlessen.voorVoorbeelden(map);
+async function maakVoorbeelden(werk) {
+  const { MAP, LIJST, browser, maakPlaten, alsJpg } = require('./collectie-maken');
   if (!werk.length || process.platform !== 'win32') return 0;
   fs.mkdirSync(path.join(MAP, 'voorbeelden'), { recursive: true });
   const { kijkInInhoud } = require('../server/winkel/pakket'), regels = [], nieuw = [], kladmap = fs.mkdtempSync(path.join(os.tmpdir(), 'eh-voorbeeld-'));
@@ -40,11 +41,24 @@ async function maakVoorbeelden(map) {
 }
 
 (async () => {
-  if (vlag('--alleen-voorbeelden')) { await maakVoorbeelden(invoer); return; }
+  if (vlag('--alleen-voorbeelden')) { await maakVoorbeelden(Luisterlessen.voorVoorbeelden(invoer)); return; }
   // Dezelfde database als de server. Die moet al een keer gestart zijn, anders is er nog geen eigenaar.
   const Rechten = require('../server/admin/rechten');
   let eigenaar = null; try { eigenaar = Rechten.eigenaren()[0]; } catch { /* de database is nog leeg */ }
   if (!eigenaar) { console.log('Start eerst een keer de schoolserver. Dan is er een eigenaar bij wie de lessen horen.'); process.exitCode = 1; return; }
+
+  if (vlag('--logo')) {
+    const werk = Luisterlessen.zonderLogo();
+    for (const l of werk) console.log(`  ${l.titel}: ${l.delen.length} bestanden${l.online ? l.klaar ? ', staat online' : ', staat online en er staat nog een wijziging open' : ', concept'}`);
+    if (!werk.length) { console.log('Op alle luisterlessen in de bibliotheek staat het logo al.'); return; }
+    if (vlag('--alleen-kijken')) { console.log('Er is niets veranderd.'); return; }
+    const bladen = werk.map((l) => [l, l.delen.find((d) => d.rol === 'werkblad-pdf')]).filter(([, d]) => d).map(([l, d]) => ({ sleutel: l.sleutel, id: l.sleutel.split('/').pop(), titel: l.titel, met: d.inhoud, afdruk: d.afdruk }));
+    try { const n = await maakVoorbeelden(bladen); if (n) console.log(`${n} voorbeeldplaatjes gemaakt.`); } catch (fout) { console.log(`De voorbeeldplaatjes zijn niet gelukt (${fout.message.slice(0, 120)}). De oude blijven staan.`); }
+    const uit = Luisterlessen.zetLogos({ id: eigenaar });
+    console.log(`Klaar: het logo staat op ${uit.reduce((n, l) => n + l.bestanden, 0)} bestanden van ${uit.length} lessen.`);
+    for (const l of uit) if (l.open) console.log(`  ${l.titel}: hier stond nog een wijziging van jou open. Publiceer deze les zelf in het beheer.`);
+    return;
+  }
 
   const gevonden = invoer ? [invoer] : Luisterlessen.stand().plekken;
   if (!gevonden.length) { console.log(`Er is geen lesmap gevonden.\nPak de zip uit naast de projectmap, of in Downloads. Zo heet de map bijvoorbeeld:\n  ${Luisterlessen.stand().advies}\nOf geef de plek mee: node hulp/luisterlessen-lezen.js "C:\\pad\\naar\\${Luisterlessen.NAAM}"`); process.exitCode = 1; return; }
@@ -58,7 +72,7 @@ async function maakVoorbeelden(map) {
   if (vlag('--alleen-kijken')) { console.log('Er is niets veranderd.'); return; }
   if (!k.goed) { console.log('Er is geen les die we kunnen inlezen.'); process.exitCode = 1; return; }
 
-  try { const n = await maakVoorbeelden(k.map); if (n) console.log(`${n} voorbeeldplaatjes gemaakt.`); } catch (fout) { console.log(`De voorbeeldplaatjes zijn niet gelukt (${fout.message.slice(0, 120)}). Je kunt ze zelf toevoegen in het beheer.`); }
+  try { const n = await maakVoorbeelden(Luisterlessen.voorVoorbeelden(k.map)); if (n) console.log(`${n} voorbeeldplaatjes gemaakt.`); } catch (fout) { console.log(`De voorbeeldplaatjes zijn niet gelukt (${fout.message.slice(0, 120)}). Je kunt ze zelf toevoegen in het beheer.`); }
   const uit = Luisterlessen.lees({ id: eigenaar }, k.map);
   console.log(`Klaar: ${Luisterlessen.zin(uit)}.${uit.nieuw.length ? ' Bekijk ze in het beheer, bij “Lessen en pakketten”.' : ''}`);
   for (const l of [...uit.nieuw, ...uit.aangevuld]) for (const t of l.let_op) console.log(`  ${l.titel}: ${t}`);
