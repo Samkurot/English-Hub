@@ -1,0 +1,85 @@
+/* English Hub: de balk bovenaan, met het hoofdmenu. Deze balk staat op elke pagina.
+   Wat er in het menu staat, regel je in js/kop.js. */
+
+.kop { position: relative; z-index: 30; background: var(--navy); color: #fff; }
+.kop > .breed { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; width: 100%; max-width: 78rem; min-height: 4rem; margin-inline: auto; padding-inline: max(1.25rem, env(safe-area-inset-left)); }
+.kop .merk { margin-right: auto; color: #fff; }
+
+.kopopen, .kopzoek, .kopknop { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; padding-inline: 0.8rem; border-radius: 10px; font-weight: 700; }
+.kopopen { margin-right: -0.8rem; }
+.kopknop .i { width: 1.1rem; height: 1.1rem; transition: transform 0.15s; }
+.kopknop[aria-expanded="true"] .i { transform: rotate(180deg); }
+
+/* De uitleg onder een link, en de kopjes in een paneel */
+.kopkolom > p { padding: 0.35rem 0.75rem; color: var(--zacht); }
+.koplink { display: flex; align-items: center; gap: 0.75rem; min-height: 2.75rem; padding: 0.4rem 0.75rem; border-radius: 10px; line-height: 1.3; }
+.koplink .i { color: var(--blauw); }
+.koplink .onder { display: block; color: var(--zacht); }
+.kopniveaus { display: flex; flex-wrap: wrap; gap: 0.35rem; padding: 0.25rem 0.75rem 0.5rem; }
+.kopniveaus a { display: grid; place-items: center; min-width: 2.9rem; min-height: 2.75rem; border: 1.5px solid var(--blauw-midden); border-radius: 10px; color: var(--blauw-donker); font-weight: 700; }
+.koppaneel { color: var(--inkt); }
+.koppaneel a:focus-visible { outline-color: var(--blauw); }
+.koppaneel [aria-current] { background: var(--blauw-licht); }
+.koppaneel .koplink[aria-current] b, .kopniveaus [aria-current] { text-decoration: underline; text-underline-offset: 0.25em; text-decoration-thickness: 2px; }
+
+/* Klein scherm: het menu klapt open onder de balk */
+@media (max-width: 59.99rem) {
+  .kopmenu { order: 3; flex: 0 0 100%; display: none; padding-bottom: 1rem; }
+  .menuopen .kopmenu { display: block; }
+  .kopdeel { border-top: 1px solid var(--navy-3); }
+  .kopknop { justify-content: space-between; width: 100%; min-height: 3.25rem; padding-inline: 0.25rem; font-size: 1.125rem; }
+  .kopknop .i { width: 1.4rem; height: 1.4rem; }
+  .koppaneel { display: grid; gap: 0.5rem; margin-bottom: 0.9rem; padding: 0.6rem 0.4rem; border-radius: 12px; background: var(--wit); }
+  .hier > .kopknop > span:first-child { text-decoration: underline; text-underline-offset: 0.35em; text-decoration-thickness: 3px; }
+}
+@media (max-width: 27.99rem) {
+  .kopzoek { padding-inline: 0.7rem; }
+  .kopzoek > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
+/* Groot scherm: de vier delen staan naast elkaar */
+@media (min-width: 60rem) {
+  .kop > .breed { flex-wrap: nowrap; min-height: 4.5rem; }
+  .kop .merk { margin-right: 1.5rem; }
+  .kopopen { display: none; }
+  .kopmenu { margin-right: auto; }
+  .kopdelen { display: flex; gap: 0.15rem; }
+  .kopdeel { position: relative; }
+  .kopdeel:has(> .p-skills, > .p-resources) { position: static; }
+  .kopknop { color: var(--op-navy); font-size: 1.0625rem; }
+  .kopknop[aria-expanded="true"] { background: #fff; color: var(--navy); }
+  /* Hier ben je nu: een lijn onder het woord, dus ook te zien zonder kleur */
+  .hier > .kopknop { color: #fff; }
+  .hier > .kopknop > span:first-child { text-decoration: underline; text-underline-offset: 0.45em; text-decoration-thickness: 3px; }
+  .hier > .kopknop[aria-expanded="true"] { color: var(--navy); }
+  .koppaneel { position: absolute; top: calc(100% + 0.5rem); left: 0; display: flex; gap: 0.75rem; width: max-content; padding: 0.9rem 0.65rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); box-shadow: 0 2px 4px rgb(12 35 64 / 0.08), 0 24px 60px rgb(12 35 64 / 0.24); }
+  .p-skills, .p-resources { top: calc(100% - 0.35rem); left: 1.25rem; right: 1.25rem; width: auto; max-width: 64rem; }
+  .p-skills .kopkolom { flex: 1 1 0; }
+  .p-resources .kopkolom { flex: 1 1 14rem; }
+  .p-resources .breed2 { flex: 2 1 24rem; }
+  .p-grammar .kopkolom { width: 17rem; }
+  .p-grammar .breed2 { width: 23rem; }
+  .kopkolom + .kopkolom { padding-left: 0.65rem; border-left: 1px solid var(--lijn); }
+  .p-skills .kopkolom + .kopkolom { padding-left: 0.4rem; }
+  .breed2 .koplinks { display: grid; grid-template-columns: 1fr 1fr; }
+  .breed2 .koplink { font-weight: 700; }
+}
+@media (min-width: 60rem) and (max-width: 69.99rem) {
+  .p-skills .koplink .i { display: none; }
+  .p-skills .kopkolom { padding-inline: 0; }
+  .p-skills .koplink, .p-skills .kopniveaus { padding-inline: 0.5rem; }
+  .p-skills .kopniveaus { gap: 0.25rem; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .kopknop:not([aria-expanded="true"]):hover, .kopopen:hover, .kopzoek:hover { background: var(--navy-2); color: #fff; }
+  .koplink:hover, .kopniveaus a:hover { background: var(--blauw-licht); }
+}
+@media (prefers-reduced-motion: reduce) { .kopknop .i { transition: none; } }
+@media (forced-colors: active) { .koppaneel, .kopknop[aria-expanded="true"] { border: 1px solid; } }
+@media print { .kop { display: none !important; } }
+
+/* Pagina's die vroeger een zijmenu hadden. Nu staat alles in de balk, dus de pagina krijgt de hele breedte. */
+.hub.metkop { display: block; }
+.leerling.metkop .vlak { padding-bottom: 0; }
+.metkop :is(.werk, .hubvoet) { max-width: 78rem; padding-inline: max(1.25rem, env(safe-area-inset-left)); }
+.kop ~ main .held.laag .breed { padding-block: 2.5rem 2.25rem; }

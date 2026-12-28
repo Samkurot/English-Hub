@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaking - English Hub</title>
+  <meta name="description" content="Rollenspellen en gesprekken, met rolkaarten om te printen.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/zoeken.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/overzicht.js" defer></script>
+</head>
+<body data-onderdeel="speaking">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht" tabindex="-1">
+    <div class="paginakop">
+      <h1 lang="en">Speaking</h1>
+      <p>Rollenspellen en gesprekken, met rolkaarten om te printen.</p>
+    </div>
+
+    <nav class="niveaurij" aria-label="Kies een niveau">
+      <a href="speaking.html" data-niveau="">Alle niveaus</a>
+      <a href="speaking.html?niveau=pre-a1" data-niveau="pre-a1">Pre-A1</a>
+      <a href="speaking.html?niveau=a1" data-niveau="a1">A1</a>
+      <a href="speaking.html?niveau=a2" data-niveau="a2">A2</a>
+      <a href="speaking.html?niveau=b1" data-niveau="b1">B1</a>
+    </nav>
+
+    <form class="zoekvorm" id="zoekvorm" role="search" action="speaking.html">
+      <label for="zoek" class="verborgen">Zoek op onderwerp, niveau of werkvorm</label>
+      <span class="i i-zoek" aria-hidden="true"></span>
+      <input type="search" id="zoek" name="q" placeholder="Zoek een gesprek, zoals hotel" autocomplete="off" spellcheck="false" maxlength="120">
+      <button class="knop" type="submit">Zoek</button>
+    </form>
+    <p class="tip">Wil je een hele les met het taaldorp doen? <a href="taaldorp-docent.html">Print alles voor je klas in één keer</a>.</p>
+
+      <noscript>
+        <h2>Deze pagina heeft JavaScript nodig</h2>
+        <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+      </noscript>
+    <div id="laden" class="laden"><p>Het materiaal wordt geladen.</p></div>
+
+    <!-- Alles hieronder wordt gevuld door js/overzicht.js -->
+    <div class="metfilters" id="vlak" hidden>
+      <button type="button" class="knop lijn filterknop" id="filterknop" aria-expanded="false" aria-controls="filterpaneel"><span class="i i-vaardigheden" aria-hidden="true"></span><span id="filterknop-tekst">Filters</span></button>
+      <section class="filterpaneel" id="filterpaneel" aria-label="Filters" tabindex="-1">
+        <h2>Filters</h2>
+        <p class="filteruitleg">Kies je in meer groepen iets? Dan moet alles tegelijk kloppen.</p>
+        <div id="filters"></div>
+        <div class="toonbalk"><button type="button" class="knop" id="toon-knop">Toon de resultaten</button></div>
+      </section>
+
+      <section class="uitkomst" aria-label="Resultaten">
+        <div class="uitkomstkop"><p id="aantal" role="status" tabindex="-1"></p><p id="volgorde" class="zacht"></p></div>
+        <div class="keuzes" id="keuzes" hidden></div>
+        <div id="snel" hidden></div>
+        <ul class="matten" id="resultaten"></ul>
+        <div id="niets" class="niets" hidden></div>
+        <div id="meer" class="meer" hidden><p class="zacht" id="meer-aantal"></p><button type="button" class="knop lijn" id="meer-knop">Toon meer</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig en er wordt niets bewaard.</p>
+      <ul>
+        <li><a href="resources.html" lang="en">All resources</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Calculator</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

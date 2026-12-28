@@ -59,6 +59,25 @@ function alleLessen(niveaus) {
 const telLessen = (aantal) => `${aantal} ${aantal === 1 ? 'les' : 'lessen'}`;
 
 
+// ---------- Waar gaat een link naartoe? ----------
+// Op de openbare website werkt alleen de docent. Een link gaat daar naar de docentpagina van een les: materiaal.html.
+// Op de schoolserver oefenen leerlingen met een account. Daar gaat dezelfde link naar hun eigen lijst met lessen.
+
+const opSchoolserver = document.querySelector('script[src$="js/school.js"]') !== null;   // de schoolserver zet dit bestand op elke pagina
+const NAAR = opSchoolserver
+  ? { grammatica: 'student.html', lezen: 'lezen.html', luisteren: 'luisteren.html', schrijven: 'schrijven.html' }
+  : { grammatica: 'grammar.html', lezen: 'reading.html', luisteren: 'listening.html', schrijven: 'writing.html' };
+const docentpagina = (id) => `materiaal.html?id=${id}`;   // het nummer van een les staat in materiaal.json, zoals grammar/a2/past-simple
+
+// De link bovenaan een les: terug naar de docentpagina, of naar de lijst met lessen
+function zetWegTerug(id, lijst) {
+  const link = document.getElementById('alle-lessen');
+  if (opSchoolserver || !id) { link.href = lijst; return; }
+  link.href = docentpagina(id);
+  link.textContent = 'Docentpagina';
+}
+
+
 // ---------- De pagina starten ----------
 
 function toonMelding(kop, tekst, adres = 'index.html', knop = 'Naar de startpagina') {

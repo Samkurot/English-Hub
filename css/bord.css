@@ -1,0 +1,53 @@
+/* English Hub: een les op het digibord (present.html). Grote letters, veel rust, en knoppen die je op een bord goed raakt.
+   De uitleg en de vragen krijgen hun vorm uit lesstof.css. De maten daar staan in em, dus hier wordt alles groter. */
+
+html, body { height: 100%; }
+.bord { background: var(--wit); }
+#inhoud { display: flex; flex-direction: column; height: 100dvh; }
+#laden { padding: 2rem; }
+
+.bbalk { display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem max(1rem, env(safe-area-inset-left)); border-bottom: 1px solid var(--lijn); background: var(--mist); }
+.bbalk.onder { border-top: 1px solid var(--lijn); border-bottom: 0; }
+.bnaam { flex: 1 1 auto; overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.bbalk select { flex: 0 1 19rem; width: auto; }
+.bbalk audio { flex: 1 1 14rem; max-width: 34rem; }
+.bteller { flex: none; color: var(--zacht); font-size: 1.125rem; }
+.bbalk.onder .bteller { margin-inline: auto; }
+
+.bknop { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3.25rem; padding: 0.4rem 1.2rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); color: var(--navy); font-size: 1.125rem; font-weight: 700; }
+.bknop.hoofd { flex-direction: row-reverse; border-color: var(--blauw); background: var(--blauw); color: #fff; }
+.bknop.terugpijl .i { transform: scaleX(-1); }
+.bknop:disabled { visibility: hidden; }
+.bknop.klein { min-height: 2.75rem; padding: 0.25rem 1rem; font-size: max(1rem, 0.7em); }
+
+.bvlak { position: relative; flex: 1; width: 100%; overflow-y: auto; padding: clamp(1.25rem, 3vh, 2.5rem) clamp(1.25rem, 6vw, 7rem); font-size: clamp(1.25rem, 0.75rem + 1.25vw, 2.4rem); line-height: 1.45; }
+.bvlak:focus { outline: none; }
+.bbinnen, .btitel { max-width: 38em; margin-inline: auto; }
+.bvlak h1 { font-size: 2em; }
+.bvlak h2 { margin-bottom: 0.6em; font-size: 1.35em; }
+.btitel { display: flex; flex-direction: column; justify-content: center; gap: 0.6em; min-height: 100%; }
+.btitel > p:not(.bniveaus) { color: var(--zacht); font-size: 1.2em; }
+.bniveaus { display: flex; align-items: center; gap: 0.6em; color: var(--zacht); }
+.bniveaus .niveau { min-height: 1.8em; font-size: 1em; }
+.bvlak .bloknaam { display: none; }
+
+.bantwoord p { display: flex; align-items: center; gap: 0.6em; padding: 0.35em 0.7em; border-radius: 0.4em; background: var(--ww-licht); color: var(--ww); }
+.bantwoord .i { width: 1.1em; height: 1.1em; }
+/* De knop voor het antwoord staat rechts van de vraag. Op een klein scherm staat hij eronder. */
+@media (min-width: 48rem) { .bvlak .vragenlijst:not(.compact) .lesvraag { grid-template-columns: 2.1em 1fr auto; } }
+.vragenlijst.compact .lesvraag .bknop, .bvlak .lesvraag .bknop { justify-self: start; }
+.vragenlijst.compact .bknop { grid-column: 2; margin-top: 0.4em; padding-inline: 0.7rem; }
+.bvlak .foto img { max-height: 42vh; }
+
+@media (max-width: 47.99rem) {
+  .bvlak .lesvraag .bknop { grid-column: 2; margin-top: 0.5em; }
+  .bbalk { flex-wrap: wrap; padding: 0.5rem 0.75rem; }
+  .bnaam { flex: 1 1 100%; }
+  .bbalk select { flex: 1 1 8rem; }
+  .bbalk:not(.onder) .bknop { min-height: 3rem; padding-inline: 0.8rem; }
+  .bbalk:not(.onder) .bknop > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .bbalk.onder .bknop { padding-inline: 0.9rem; }
+  .bbalk audio { order: 5; flex: 1 1 100%; max-width: none; }
+}
+@media (hover: hover) and (pointer: fine) { .bknop:hover { border-color: var(--blauw); background: var(--blauw-licht); } .bknop.hoofd:hover { background: var(--blauw-donker); color: #fff; } }
+@media print { .bbalk, .bknop { display: none !important; } #inhoud { display: block; height: auto; } .bvlak { overflow: visible; font-size: 14pt; } }

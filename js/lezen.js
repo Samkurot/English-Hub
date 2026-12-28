@@ -159,7 +159,7 @@ const PAPIER = [
 async function toonThema({ les, thema, land }) {
   const { let_op: letOp, bronnen } = await haal(`teksten/${codeVan(thema)}/bronnen.json`);
   const naam = les.niveau.toUpperCase();
-  document.title = `${thema.titel} ${naam} - Teacher Hub - English Hub`;
+  document.title = `${thema.titel} ${naam} - English Hub`;
   pak('thema-titel').textContent = thema.titel;
   pak('thema-dag').textContent = `${land.nl} · ${thema.wanneer} · ${thema.vrij}`;
   pak('niveaus').replaceChildren(...LEESNIVEAUS.filter((n) => thema.lessen[n]).map((n) =>

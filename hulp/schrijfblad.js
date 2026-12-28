@@ -13,7 +13,7 @@ begin(async (overzicht) => {
   const soort = adres.has('rubric') ? 'rubric' : adres.has('les') ? 'handout' : adres.get('blad') ?? 'leerling';
   const les = zoekModule(overzicht, id), opdracht = await haalOpdracht(overzicht, id);
   const kent = adres.has('rubric') ? overzicht.niveaus.find((n) => n.id === niveau)?.klaar : adres.has('les') ? les : opdracht;
-  if (!kent || !BLADNAAM[soort]) return toonMelding('Dit blad bestaat niet', 'Controleer de link of kies een blad in de Teacher Hub.', 'schrijven-docent.html', 'Naar schrijven');
+  if (!kent || !BLADNAAM[soort]) return toonMelding('Dit blad bestaat niet', 'Controleer de link of kies een blad bij Writing.', 'schrijven-docent.html', 'Naar schrijven');
 
   // Alles ophalen wat dit blad nodig heeft
   const leer = les ? await haal(lesAdres(les.id)) : null;

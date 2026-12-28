@@ -22,11 +22,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const moment = (tijd) => new Intl.DateTimeFormat('nl-NL', { timeZone: 'Europe/Amsterdam', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(tijd);
   const uniek = (lijst) => [...new Set(lijst)];
 
+  // Op de openbare website werkt alleen de docent. Daar openen de lessen op de pagina voor docenten, met een tekst voor de docent.
+  const VOOR_DOCENT = {
+    'student.html': { adres: 'grammar.html', naam: 'Grammatica', uitleg: 'Lessen met uitleg, oefeningen, een PowerPoint en werkbladen.' },
+    'lezen.html': { adres: 'reading.html' }, 'luisteren.html': { adres: 'listening.html' },
+    'schrijven.html': { adres: 'writing.html', naam: 'Schrijven', uitleg: 'Lessen en opdrachten voor brieven, e-mails en artikelen.' },
+    'isk.html': { adres: 'isk-docent.html' }, 'vocational.html': { adres: 'vocational-docent.html', uitleg: 'Praktijklessen voor het vmbo, per profiel. Met rolkaarten en een digibord.' },
+    'taaldorp.html': { adres: 'taaldorp-docent.html', uitleg: '15 gesprekken voor het vmbo, zoals op het vliegveld en bij de dokter. Met rolkaarten om te printen.' },
+  };
+
   async function haalLijst() {
     if (opServer) return School.vraag('GET', '/api/gratis');
     const antwoord = await fetch('gratis.json');
     if (!antwoord.ok) throw new Error(`gratis.json: ${antwoord.status}`);
-    const onderdelen = (await antwoord.json()).map((o) => ({ toegang: 'open', soort: o.sleutel.split(':')[0], niveaus: [], vaardigheid: '', ...o }));
+    const onderdelen = (await antwoord.json()).map((o) => ({ toegang: 'open', soort: o.sleutel.split(':')[0], niveaus: [], vaardigheid: '', ...o, ...(VOOR_DOCENT[o.adres] && { knop: 'Bekijk het materiaal', ...VOOR_DOCENT[o.adres], voor: 'docenten' }) }));
     // Zonder server zijn er geen accounts. Wat een account nodig heeft, laten we hier dus niet zien.
     return { onderdelen: onderdelen.filter((o) => o.toegang === 'open' && o.menu !== false), ik: null, account: false };
   }
@@ -52,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function kaart(o, data) {
     const account = o.toegang === 'account', mag = !account || Boolean(data.ik);
-    const over = [VOOR[o.voor], TYPE[o.soort] !== 'Tool' && (o.type || TYPE[o.soort]), o.vaardigheid, o.duur && `${o.duur} minuten`, o.aantal && `${o.aantal} stuks`].filter(Boolean).join(' · ');
+    const over = [opServer && VOOR[o.voor], TYPE[o.soort] !== 'Tool' && (o.type || TYPE[o.soort]), o.vaardigheid, o.duur && `${o.duur} minuten`, o.aantal && `${o.aantal} stuks`].filter(Boolean).join(' · ');
     const doe = o.nog ? maak('p', {}, maak('span', { class: 'straks' }, 'Komt later'))
       : mag ? maak('a', { class: 'knop', href: o.adres, download: o.soort === 'bestand', 'aria-label': o.soort === 'tool' ? null : `${o.knop}: ${o.naam}` }, o.knop, icoon(o.soort === 'bestand' ? 'download' : 'pijl'))
         : maak('a', { class: 'knop', href: 'gratis-account.html', 'aria-label': `Maak een gratis account voor ${o.naam}` }, 'Maak een gratis account');

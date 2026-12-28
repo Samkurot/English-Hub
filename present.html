@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digibord - English Hub</title>
+  <meta name="description" content="Een les in grote letters op het digibord, zonder antwoorden.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/tekst.css">
+  <link rel="stylesheet" href="css/lesstof.css">
+  <link rel="stylesheet" href="css/bord.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/leeshulp.js" defer></script>
+  <script src="js/lesinhoud.js" defer></script>
+  <script src="js/bord.js" defer></script>
+</head>
+<body class="bord">
+  <!-- Eén les op het digibord, bijvoorbeeld present.html?id=grammar/a2/present-perfect. Gevuld door js/bord.js.
+       Hier staan nooit vanzelf antwoorden. De docent laat per vraag zelf een antwoord zien. -->
+  <main id="inhoud" tabindex="-1">
+    <noscript>
+      <h1>Deze pagina heeft JavaScript nodig</h1>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <p id="laden">De les wordt geladen.</p>
+  </main>
+</body>
+</html>

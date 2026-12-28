@@ -16,7 +16,7 @@ const { voegToe } = require('./handelingen');
 const Instellen = require('./instellen');
 
 const ONDERDELEN = {
-  home: { naam: 'Homepage', velden: [['kop', 'Grote kop', 120], ['intro', 'Tekst onder de kop', 400], ['klein', 'Kleine regel onder de knoppen', 200]], eerste: { kop: 'Engels leren en lesgeven op één plek', intro: 'Docenten vinden in de Teacher Hub lessen voor hun klas. Leerlingen oefenen in de Student Hub op hun eigen niveau.', klein: 'Nu al 301 grammaticalessen, van Pre-A1 tot en met B2.' } },
+  home: { naam: 'Homepage', velden: [['kop', 'Grote kop', 120], ['intro', 'Tekst onder de kop', 400], ['klein', 'Kleine regel onder de knoppen', 200]], eerste: { kop: 'Wat geef je vandaag?', intro: 'Al het materiaal voor je lessen Engels, op één plek.', klein: 'Nu al 301 grammaticalessen, van Pre-A1 tot en met B2.' } },
   vragen: { naam: 'Veelgestelde vragen', eerste: { lijst: [{ vraag: 'Hebben docenten een licentie nodig?', antwoord: 'Nee. Een school koopt plaatsen voor leerlingen. Docenten horen erbij.' }, { vraag: 'Kunnen we eerst proberen?', antwoord: 'Ja. Vraag een pilot aan voor een kleine groep. Een pilot kost niets en stopt vanzelf.' }, { vraag: 'Wat gebeurt er met het werk als de licentie stopt?', antwoord: 'Accounts en werk blijven bewaard. Leerlingen kunnen hun oude werk nog bekijken.' }] } },
   onderhoud: { naam: 'Onderhoudsmelding', eerste: { aan: false, nl: '', en: '' } },
 };

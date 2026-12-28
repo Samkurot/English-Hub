@@ -647,7 +647,7 @@ addEventListener('beforeunload', (gebeurtenis) => {
 begin(async (overzicht) => {
   const id = new URLSearchParams(location.search).get('les') ?? '';
   lesinfo = zoekModule(overzicht, id);
-  if (!lesinfo) return toonMelding('Deze les is er niet', 'Kies een andere les in het overzicht.', 'schrijven.html', 'Naar alle schrijflessen');
+  if (!lesinfo) return toonMelding('Deze les is er niet', 'Kies een andere les in het overzicht.', NAAR.schrijven, 'Naar alle schrijflessen');
   const niveau = overzicht.niveaus.find((n) => n.id === niveauVan(id));
   les = await haal(lesAdres(id));
   taal = metHulp(niveau.id) ? 'nl' : 'en';
@@ -659,7 +659,7 @@ begin(async (overzicht) => {
   for (const oef of oefeningen) Object.assign(oef, { pogingen: 0, klaar: false, bezig: false });
   schermnamen = ['start', ...Array.from({ length: les.uitleg.length + 2 }, (_, i) => `uitleg-${i + 1}`), ...oefeningen.map((o) => o.naam), 'klaar'];
   zetTaal(metHulp(niveau.id));
-  document.getElementById('alle-lessen').href = `schrijven.html?niveau=${niveau.id}`;
+  zetWegTerug(`writing/${id.replace('-', '/')}`, `schrijven.html?niveau=${niveau.id}`);
   addEventListener('hashchange', () => toonScherm());
   toonScherm(true);
 }, 'schrijven/overzicht.json');

@@ -433,7 +433,7 @@ main .voc-dlessen { display: grid; gap: 1rem; margin-top: 1.1rem; }
 
 .voc-groot { font-size: clamp(100%, 0.7rem + 0.72vw, 190%); }
 .voc-metbord { background: var(--wit); }
-.voc-metbord > :is(.telkop, .zij, .gordijn, .onderbalk, .sla-over), .voc-metbord .hubvoet, .voc-metbord .voc-kop, .voc-metbord :is(.wtop, .wvoet, .wzij) { display: none !important; }
+.voc-metbord > :is(.kop, .telkop, .zij, .gordijn, .onderbalk, .sla-over), .voc-metbord .hubvoet, .voc-metbord .voc-kop, .voc-metbord :is(.wtop, .wvoet, .wzij) { display: none !important; }
 .voc-bord { position: fixed; z-index: 40; inset: 0; display: grid; grid-template-rows: auto 1fr auto; background: var(--wit); }
 .voc-bord > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1.5rem; padding: 0.7rem 1.25rem; border-bottom: 1px solid var(--lijn); }
 .voc-bord > header h1 { font-size: 1.5rem; }
@@ -545,7 +545,7 @@ main .voc-dlessen { display: grid; gap: 1rem; margin-top: 1.1rem; }
 @media print {
   .voc-drukt > :not(#voc-druk) { display: none !important; }
   .voc-drukt #voc-druk { display: block; }
-  .telkop, .zij, .gordijn, .onderbalk, .hubvoet, .sla-over, .voc-stappen, .voc-onderknoppen, .voc-lknoppen, .voc-terug { display: none !important; }
+  .kop, .telkop, .zij, .gordijn, .onderbalk, .hubvoet, .sla-over, .voc-stappen, .voc-onderknoppen, .voc-lknoppen, .voc-terug { display: none !important; }
   body { background: #fff; color: #000; font-size: 11.5pt; line-height: 1.4; }
   @page { size: A4; margin: 12mm 14mm; }
 

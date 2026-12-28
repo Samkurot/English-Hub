@@ -673,3 +673,9 @@ body:has(> .top) > .bovenmeldingen:not(:empty) { padding-block: 5rem 0; margin-b
 @media (min-width: 44rem) { .vrijlijst { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 72rem) { .vrijlijst { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (hover: hover) and (pointer: fine) { .ster:hover { border-color: var(--blauw); background: var(--blauw-licht); } }
+
+/* Je naam en de knop om uit te loggen, in het menu van de balk bovenaan */
+.kopaccount { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-top: 0.5rem; padding: 0.75rem 0.75rem 0.25rem; border-top: 1px solid var(--lijn); overflow-wrap: anywhere; }
+.vandaag .thuisintro { margin-top: 0.4rem; font-size: 1.125rem; }
+.vandaag .thuisklein { margin-top: 1.25rem; }
+.koppaneel .kopaccount .knop.lijn { border-color: var(--zacht); background: var(--wit); color: var(--inkt); }

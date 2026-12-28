@@ -10,24 +10,19 @@
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/huisstijl.css">
   <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/kop.css">
 </head>
 <body>
   <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
 
   <!-- Bovenkant: logo en menu, hetzelfde als op de homepage -->
-  <header class="top donker">
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
     <div class="breed">
       <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Hoofdmenu">
-        <ul>
-          <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-          <li><a href="student.html" lang="en">Student Hub</a></li>
-          <li><a href="gratis.html">Gratis tools &amp; lessen</a></li>
-          <li><a href="index.html#niveaus">Niveaus</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
+  <script src="js/kop.js"></script>
 
   <main id="inhoud" tabindex="-1">
     <section class="held laag donker">
@@ -36,7 +31,7 @@
 
     <section class="breed sectie">
       <div class="bron">
-        <p>Dank aan alle fotografen. Hun foto's mag iedereen gratis gebruiken: van <a href="https://unsplash.com/license">Unsplash</a> en van StockSnap (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.nl">CC0</a>). De voorbeelden van de <span lang="en">Teacher Hub</span> en de <span lang="en">Student Hub</span> op de startpagina hebben we zelf gemaakt.</p>
+        <p>Dank aan alle fotografen. Hun foto's mag iedereen gratis gebruiken: van <a href="https://unsplash.com/license">Unsplash</a> en van StockSnap (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.nl">CC0</a>).</p>
         <p>Het lettertype heet <span lang="en">Atkinson Hyperlegible Next</span>. Het is gemaakt om goed leesbaar te zijn. Iedereen mag het gratis gebruiken (<a href="lettertype/OFL.txt">licentie</a>). Alleen de nul komt uit <span lang="en">Public Sans</span> (<a href="lettertype/OFL-nul.txt">licentie</a>).</p>
         <p>De plaatjes in de PowerPoints en de werkbladen heten <span lang="en">Fluent Emoji</span>. Ze zijn van Microsoft. Iedereen mag ze gratis gebruiken (<a href="powerpoints/licentie-plaatjes.txt">licentie</a>). De foto's in de PowerPoints en de werkbladen staan ook hieronder.</p>
         <p>De tekeningen van <span lang="en">ISK English</span> en <span lang="en">Vocational English</span> hebben we zelf gemaakt voor <span lang="en">English Hub</span>.</p>
@@ -147,9 +142,9 @@
     <div class="breed">
       <p>Je hebt geen account nodig. Je antwoorden worden niet bewaard.</p>
       <ul>
-        <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-        <li><a href="student.html" lang="en">Student Hub</a></li>
-        <li><a href="fotos.html">Foto's en lettertype</a></li>
+        <li><a href="resources.html" lang="en">All resources</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Calculator</a></li>
+        <li><a href="index.html">Startpagina</a></li>
       </ul>
     </div>
   </footer>

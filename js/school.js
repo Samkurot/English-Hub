@@ -248,6 +248,7 @@ const School = (() => {
     if (BEHEER) return;   // het beheer heeft een eigen menu
     if (fout) return;   // de gewone website, zonder schoolserver: daar kun je niet inloggen
     // Op een telefoon heeft de Student Hub geen zijmenu. Daar staat inloggen en uitloggen in de balk bovenaan.
+    if (document.getElementById('kop')) return zetInKop(ik);
     document.querySelector('.telkop.licht > span')?.replaceWith(ik ? knop('Sign out', '', logUit) : maak('a', { class: 'link', href: '/inloggen.html', lang: 'en' }, 'Sign in'));
     const zij = document.querySelector('.zij');
     if (!zij) return;
@@ -264,6 +265,20 @@ const School = (() => {
     zij.querySelector('.wissel').before(ik
       ? maak('div', { class: 'account', 'data-prive': true }, maak('p', {}, maak('b', {}, ik.naam), ik.rol === 'persoonlijk' ? maak('a', { href: 'gratis-account.html' }, 'Gratis account') : maak('span', { lang: 'en' }, { docent: 'Teacher', leerling: 'Pupil' }[ik.rol] ?? 'English Hub')), knop([icoon('sluit'), maak('span', { lang: 'en' }, 'Sign out')], '', logUit))
       : maak('a', { class: 'account inlog', href: '/inloggen.html', lang: 'en' }, icoon('pijl'), 'Sign in'));
+  }
+
+  // De meeste pagina's hebben de balk van js/kop.js. Daar komt alles voor klassen en accounts in één extra deel van het menu.
+  function zetInKop(ik) {
+    if (!ik) { Kop.lijst.append(maak('li', { class: 'kopdeel' }, maak('a', { class: 'kopknop', href: '/inloggen.html', lang: 'en' }, 'Sign in'))); return; }
+    const link = ([adres, teken, naam]) => ({ adres, teken, naam });
+    if (ik.rol === 'leerling') { Kop.lijst.replaceChildren(); document.querySelector('.kopzoek')?.remove(); }   // een leerling ziet het eigen werk, niet het menu van de docent
+    const links = {
+      docent: [['teacher.html', 'dashboard', 'Dashboard'], ...NIEUW.docent, ...(ik.beheerder ? [['beheer.html', 'school', 'School']] : [])],
+      leerling: [['student.html', 'grammatica', 'Practise'], ...NIEUW.leerling],
+      persoonlijk: [['gratis-account.html', 'docent', 'Gratis account']],
+    }[ik.rol] ?? [];
+    const deel = Kop.maakDeel({ naam: { docent: 'My classes', leerling: 'My work' }[ik.rol] ?? 'Account', id: 'school', kolommen: [{ links: [...links, ...(ik.beheer ? [['/admin.html', 'school', 'Beheer']] : [])].map(link) }] });
+    deel.querySelector('.kopkolom').append(maak('div', { class: 'kopaccount', 'data-prive': true }, maak('b', {}, ik.naam), knop('Sign out', 'knop lijn', logUit)));
   }
 
   // Laat in het menu zien waar je bent

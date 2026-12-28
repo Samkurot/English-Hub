@@ -35,7 +35,7 @@ test('een echte server zonder sleutels: gratis werkt, verkopen kan niet, en de t
   zetCollectie(path.join(map, 'winkel'));
   const s = await startEcht('winkel', instellingen), post = (pad, body = {}) => s.vraag('POST', `/api/beheer/${pad}`, { verzoekId: nummer(), ...body });
   // Zonder dat jij iets doet, ziet een bezoeker de vorige website
-  const oud = await s.vraag('GET', '/'); assert.ok(!/Plan less/.test(oud.uit)); assert.match(oud.uit, /Teacher Hub/);
+  const oud = await s.vraag('GET', '/'); assert.ok(!/Plan less/.test(oud.uit)); assert.match(oud.uit, /Wat geef je vandaag?/);
   goed(await s.vraag('POST', '/api/begin', { startcode: STARTCODE, school: 'Proefschool', naam: 'Kim Proef', gebruikersnaam: 'kim.proef', wachtwoord }));
   const code = (await typ('winkel', ['eigenaar', 'kim.proef'], instellingen)).tekst.match(/[A-Z0-9]{4}-[A-Z0-9]{4}-[A-Z0-9]{4}/)[0], { geheim } = goed(await post('tweestap/begin', { wachtwoord }));
   goed(await post('tweestap/bevestig', { code: telefoon(geheim) })); goed(await post('eigenaar', { code }));

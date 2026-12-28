@@ -1,0 +1,94 @@
+/* English Hub: de pagina van één les (materiaal.html), op het scherm en op papier.
+   De inhoud zelf (uitleg en vragen) krijgt zijn vorm uit lesstof.css en tekst.css. */
+
+.lespagina { padding-block: 1.25rem 3.5rem; }
+.leskop h1 { margin-top: 0.5rem; font-size: clamp(1.9rem, 1.6rem + 1.4vw, 2.5rem); }
+.lesnl { margin-top: 0.3rem; color: var(--zacht); font-size: 1.1875rem; }
+.leskop .knoppen { margin-top: 1.1rem; }
+
+.lesdeel { margin-top: 2.25rem; scroll-margin-top: 1rem; }
+.lesdeel > h2:not(.tussenkop) { display: flex; align-items: center; gap: 0.75rem; font-size: 1.6rem; }
+.lesdeel > .tussenkop { margin-top: 0; }
+.deelnr { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 10px; background: var(--navy); color: #fff; font-size: 1.25rem; }
+.nakijkuitleg { margin-top: 0.6rem; }
+.tweekolom { display: grid; gap: 1rem; margin-top: 1rem; }
+.lesdeel .kaart { box-shadow: none; }
+.lesdeel .kaart h3 { font-size: 1.1875rem; }
+.lesdeel .kaart h3 + * { margin-top: 0.5rem; }
+.lesdeel .kaart * + h3 { margin-top: 1.3rem; }
+.lesdeel > .kaart { margin-top: 1rem; }
+.kaart > .link { margin-top: 0.75rem; }
+.kaart p a, .nakijkuitleg a { color: var(--blauw); font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.klasacties > * + *, #nakijken > .kaart > * + * { margin-top: 1rem; }
+
+.feiten { margin-top: 1.1rem; }
+.feiten div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.75rem; padding-block: 0.5rem; border-top: 1px solid var(--lijn); }
+.feiten dt { color: var(--zacht); }
+
+/* De bestanden en onderdelen bij een les */
+.bestanden { display: grid; gap: 0; }
+.bestanden li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; padding-block: 0.35rem; }
+.bestanden li + li { border-top: 1px solid var(--lijn); }
+.bestanden .i { color: var(--blauw); }
+.bestanden li > span:not(.i) { flex: 1 1 12rem; }
+.bestanden li .zacht { display: block; }
+.bestanden .link { text-decoration: none; }
+
+.opname { padding: 0.9rem 1rem; border-radius: 12px; background: var(--blauw-licht); }
+.opname audio { width: 100%; margin-top: 0.6rem; }
+
+/* Een stuk dat je open- en dichtklapt */
+.blokken { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.uit { border: 1px solid var(--lijn); border-radius: 14px; background: var(--wit); }
+.uit > summary { display: flex; align-items: center; gap: 0.75rem; min-height: 3.25rem; padding: 0.6rem 1.1rem; border-radius: 14px; font-size: 1.125rem; font-weight: 700; line-height: 1.35; list-style: none; cursor: pointer; }
+.uit > summary::-webkit-details-marker { display: none; }
+.uit > summary .i { color: var(--blauw); transform: rotate(-90deg); }
+.uit[open] > summary .i { transform: none; }
+.bloknaam { margin-right: 0.35rem; color: var(--blauw-donker); }
+.bloknaam::after { content: " ·"; }
+.uitinhoud { max-width: 52rem; padding: 0.25rem 1.1rem 1.35rem; }
+.uitinhoud > * + * { margin-top: 1.1rem; }
+.uitinhoud .knoppen { align-items: center; }
+.antwoordlijst { gap: 0.7rem; }
+
+.verwanten { display: grid; gap: 0.6rem; margin-top: 0.9rem; }
+.verwanten a { display: flex; align-items: center; gap: 0.9rem; min-height: 3.5rem; padding: 0.6rem 1.1rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); line-height: 1.35; }
+.verwanten a > span:not(.niveaus, .i) { flex: 1; }
+.verwanten .zacht { display: block; }
+.verwanten .i { color: var(--blauw); }
+.niveaus { display: flex; gap: 0.25rem; }
+
+@media (min-width: 62rem) { .tweekolom { grid-template-columns: 1fr 1fr; align-items: start; } .verwanten { grid-template-columns: 1fr 1fr; } }
+@media (hover: hover) and (pointer: fine) { .uit > summary:hover, .verwanten a:hover { background: var(--mist); } .verwanten a:hover { border-color: var(--blauw-midden); } }
+
+
+/* ---------- Op papier ----------
+   js/lespagina.js zet op <body> wat je print: "klas" is deel 2 zonder antwoorden, "docent" is deel 1 en deel 3. */
+
+@page { size: A4; margin: 15mm; }
+.printmerk { display: none; }
+
+@media print {
+  html { font-size: 11pt; }
+  .printmerk { display: flex; align-items: center; gap: 2.5mm; margin-bottom: 6mm; }
+  .printmerk img { width: 8mm; height: 8mm; }
+  .printnaam { display: flex; align-items: flex-end; gap: 2mm; margin-left: auto; }
+  .printnaam i { width: 45mm; border-bottom: 1px solid #555; }
+  .printnaam i + i, .printnaam i:last-child { width: 18mm; }
+  [data-print="docent"] .printnaam { display: none; }
+  body { background: #fff; }
+  .lespagina { padding: 0; }
+  .sla-over, .geenprint, .leskop .knoppen, .terug, .knoppen, .klasacties, .bestanden, .deelnr, .uit > summary .i { display: none !important; }
+  body:not([data-print="docent"]) :is(#voorbereiden, #nakijken), body[data-print="docent"] #klas { display: none !important; }
+  .leskop h1 { font-size: 18pt; }
+  .leskop .niveau { border: 1px solid var(--navy); }
+  .lesdeel { margin-top: 5mm; }
+  body:not([data-print="docent"]) #klas > h2 { display: none; }
+  .uit, .lesdeel .kaart { padding: 0; border: 0; border-radius: 0; }
+  .uit > summary { min-height: 0; padding: 0; break-after: avoid; font-size: 13pt; }
+  .uitinhoud { max-width: none; padding: 2mm 0 5mm; }
+  .lesvraag, .opties, .keuzes-abc, .bouwplan li, .bronvak, .voorbeelden li, .punten li, .woordlijst div, .woordenlijst, .model p { break-inside: avoid; }
+  .opdracht, h2, h3, h4 { break-after: avoid; }
+  .foto img { max-height: 60mm; }
+  .tweekolom { display: block; }
+}

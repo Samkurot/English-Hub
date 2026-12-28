@@ -103,14 +103,16 @@ test('I7. De tekeningen zijn veilig, en de website haalt niets van buiten', () =
   for (const naam of ['isk.html', 'isk-docent.html', ...fs.readdirSync(path.join(website, 'js')).filter((n) => /^isk/.test(n)).map((n) => `js/${n}`)]) assert.doesNotMatch(lees(naam).replaceAll('http://www.w3.org/2000/svg', ''), /https?:\/\/(?!localhost)|getUserMedia|MediaRecorder/, naam);
 });
 
-test('I8. Elke pagina met een menu heeft links het kopje ISK English', () => {
+test('I8. Het menu wijst de weg naar ISK English', () => {
   let leerling = 0, docent = 0;
   for (const naam of fs.readdirSync(website).filter((n) => n.endsWith('.html'))) {
     const nav = lees(naam).match(/<nav aria-label="Menu van de (?:Student|Teacher) Hub"[\s\S]*?<\/nav>/)?.[0]; if (!nav) continue;
     if (/href="isk-docent\.html"/.test(nav)) docent += 1; else if (/href="isk\.html\?les=letters"/.test(nav)) leerling += 1;
     assert.match(nav, />ISK English</, naam); assert.match(nav, /href="isk\.html"/, naam);
   }
-  assert.ok(leerling >= 10 && docent >= 18, `${leerling} pagina's voor leerlingen, ${docent} voor docenten`);
+  // De pagina's van de schoolserver hebben een zijmenu. Alle andere pagina's hebben de balk van js/kop.js.
+  assert.ok(leerling >= 5 && docent >= 6, `${leerling} pagina's voor leerlingen, ${docent} voor docenten`);
+  assert.ok(JSON.stringify(require('../../js/kop.js').MENU).includes('"adres":"isk-docent.html"')); assert.match(lees('index.html'), /href="isk-docent\.html"/);
   for (const naam of ['index.html', 'student.html']) for (const code of ['en', 'nl', 'ar', 'fa-AF', 'tr', 'uk']) assert.match(lees(naam), new RegExp(`href="isk\\.html\\?taal=${code}" lang="${code}"`), naam);
 });
 

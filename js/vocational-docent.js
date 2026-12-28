@@ -89,6 +89,7 @@
     // Printen: eerst de ronde, dan het blad
     let ronde = 0; const rondes = maak('div', { class: 'schakel', role: 'group', 'aria-label': 'Ronde' }, ...[0, 1].map((r) => { const el = maak('button', { type: 'button', 'aria-pressed': `${r === 0}` }, `Ronde ${r + 1}`); el.addEventListener('click', () => { ronde = r; for (const x of rondes.children) x.setAttribute('aria-pressed', `${x === el}`); }); return el; }));
     const print = (tekst, bladen) => knop(tekst, () => D.drukAf(bladen()), { beeld: 'print' });
+    const metNaam = (id, element) => { element.id = id; return element; };   // zo kan een link meteen naar dit stuk van de pagina
     const printen = kaart('Printen', maak('p', {}, 'Op de bladen voor leerlingen staan geen antwoorden.'), rondes, maak('div', { class: 'knoppen' }, print('Rol A', () => [D.bladRol(les, niveau, ronde, 'a')]), print('Rol B', () => [D.bladRol(les, niveau, ronde, 'b')]), print('A en B op één vel, met kniplijn', () => [D.bladSamen(les, niveau, ronde)])),
       maak('div', { class: 'knoppen' }, print('Werkblad voor de leerling', () => D.bladWerk(les, niveau)), print('Beoordelingsformulier', () => [bladBeoordeling(les, niveau)]), print('Antwoorden (alleen docent)', () => bladAntwoorden(les, niveau, v, extra))));
 
@@ -98,18 +99,21 @@
 
     vak.replaceChildren(link(adres(), 'link voc-terug', icoon('pijl'), 'Alle praktijklessen'), maak('div', { class: 'voc-dkies' }, maak('label', { class: 'veld' }, maak('span', {}, 'Les'), kiesLes), maak('div', { class: 'veld' }, maak('span', {}, 'Niveau'), niveaus), maak('div', { class: 'veld' }, maak('span', {}, 'Lesduur'), duren)),
       maak('section', { class: 'kaart voc-dstart' }, plaat(p.plaat, D.SCENE), maak('div', {}, maak('p', { class: 'voc-profiel' }, maak('b', {}, p.kort), ...(p.kort === p.nl ? [] : [maak('span', {}, p.nl)])), en('h2', les.titel), maak('p', {}, v.shift.nl), start, meld), code),
-      kaart('Doelen', lijst(extra.doelen, 'voc-dpunten')), kaart('Zo loopt de les', plan), printen,
+      kaart('Doelen', lijst(extra.doelen, 'voc-dpunten')), kaart('Zo loopt de les', plan), metNaam('printen', printen),
       maak('section', { class: 'voc-dmeer', 'aria-labelledby': 'voc-dmeer' }, maak('h2', { id: 'voc-dmeer' }, 'Bij de les'), maak('p', { class: 'zacht' }, 'Dit staat dicht, zodat je het scherm kunt delen. Let op: de pagina zelf is niet afgeschermd. Een leerling die dit adres kent, kan de antwoorden openen.'),
-        uitleg('Antwoorden met toelichting', ...toonAntwoorden(v, extra)),
-        uitleg('Voorbeeld van een goed eindproduct', maak('p', {}, 'Een ander antwoord kan ook goed zijn. Kijk of alle gegevens kloppen.'), ...modellen(v, extra).map((m) => maak('div', { class: 'voc-model' }, ...(m.naam ? [maak('h3', {}, m.naam)] : []), maak('div', { lang: 'en' }, ...alineas(m.tekst)))), ...(v.taak.mondeling ? [en('p', v.taak.mondeling)] : [])),
-        uitleg('Audiotekst', D.maakSpeler(les, v, { metKeuzes: false }).el, maak('p', { class: 'zacht' }, 'De aanwijzing tussen haken is voor de spreker. Lees hem niet voor.'), maak('p', { class: 'zacht' }, `Achtergrond bij een echte opname: ${les.achtergrond}`), D.maakTekst(les, v, true)),
+        metNaam('antwoorden', uitleg('Antwoorden met toelichting', ...toonAntwoorden(v, extra))),
+        metNaam('voorbeeld', uitleg('Voorbeeld van een goed eindproduct', maak('p', {}, 'Een ander antwoord kan ook goed zijn. Kijk of alle gegevens kloppen.'), ...modellen(v, extra).map((m) => maak('div', { class: 'voc-model' }, ...(m.naam ? [maak('h3', {}, m.naam)] : []), maak('div', { lang: 'en' }, ...alineas(m.tekst)))), ...(v.taak.mondeling ? [en('p', v.taak.mondeling)] : []))),
+        metNaam('audiotekst', uitleg('Audiotekst', D.maakSpeler(les, v, { metKeuzes: false }).el, maak('p', { class: 'zacht' }, 'De aanwijzing tussen haken is voor de spreker. Lees hem niet voor.'), maak('p', { class: 'zacht' }, `Achtergrond bij een echte opname: ${les.achtergrond}`), D.maakTekst(les, v, true))),
         uitleg('Woordenlijst', tabel(['Engels', 'Nederlands', 'Voorbeeldzin'], v.woorden.map((w) => { const x = les.woorden[w]; return [en('b', x.en), x.nl, en('span', x.zin)]; })), maak('h3', {}, 'Handige zinnen'), tabel(['Engels', 'Nederlands'], v.zinnen.map(([a, b]) => [en('b', a), b]))),
         uitleg('Een gemengde klas', maak('dl', { class: 'voc-dlijst' }, ...[['Lichter', extra.lichter], ['Zwaarder', extra.zwaarder], ...overzicht.niveaus.filter((x) => meta.niveaus.includes(x.id)).map((x) => [`${x.naam}: ${x.nl}`, `${x.uitleg} ${x.steun}`])].map(([k, w]) => maak('div', {}, maak('dt', {}, k), maak('dd', {}, w))))),
         uitleg('Veelgemaakte fouten', maak('dl', { class: 'voc-dlijst' }, ...Object.entries(extra.fouten).map(([k, w]) => maak('div', {}, maak('dt', {}, FOUT[k]), maak('dd', {}, w))))),
-        uitleg('Beoordelen', maak('p', {}, 'Vier onderdelen, elk 0, 1 of 2 punten. Jij geeft de punten. De computer telt ze alleen op en bewaart niets.'), rubric, knop('Volgende leerling', () => { nieuw(); rubric.querySelector('input').focus(); }, { beeld: 'wissel' }), maak('p', {}, 'Wil je er een cijfer van maken? Open ', rekenaar, ' en vul zelf in: hoogstens 8 punten. Welke norm je gebruikt, bepaal jij.'))));
+        metNaam('beoordelen', uitleg('Beoordelen', maak('p', {}, 'Vier onderdelen, elk 0, 1 of 2 punten. Jij geeft de punten. De computer telt ze alleen op en bewaart niets.'), rubric, knop('Volgende leerling', () => { nieuw(); rubric.querySelector('input').focus(); }, { beeld: 'wissel' }), maak('p', {}, 'Wil je er een cijfer van maken? Open ', rekenaar, ' en vul zelf in: hoogstens 8 punten. Welke norm je gebruikt, bepaal jij.')))));
     toonPlan();
     // Kom je terug van het digibord? Dan ga je naar dezelfde stap in het lesplan.
     if (begin.stap) document.getElementById(`plan-${begin.stap}`)?.scrollIntoView({ block: 'center' });
+    // Staat er een plek in het adres, zoals #antwoorden? Ga daar dan heen, en klap hem open.
+    const doel = ['printen', 'antwoorden', 'voorbeeld', 'audiotekst', 'beoordelen'].includes(begin.stap) && document.getElementById(begin.stap);
+    if (doel) { if (doel.tagName === 'DETAILS') doel.open = true; doel.scrollIntoView(); }
   }
 
 

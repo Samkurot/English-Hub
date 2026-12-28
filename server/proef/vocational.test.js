@@ -207,12 +207,14 @@ test('V14. De tekeningen zijn veilig, en de website haalt niets van buiten en ne
   for (const naam of ['vocational.html', 'vocational-docent.html', ...fs.readdirSync(path.join(website, 'js')).filter((n) => /^vocational/.test(n)).map((n) => `js/${n}`)]) { const inhoud = lees(naam).replaceAll('http://www.w3.org/2000/svg', ''); assert.doesNotMatch(inhoud, /https?:\/\/(?!localhost)|getUserMedia|MediaRecorder|sendBeacon|XMLHttpRequest/, naam); assert.doesNotMatch(inhoud, /method: 'POST'/, naam); }
 });
 
-test('V15. Elke pagina met een menu heeft het kopje Vocational English, met de Nederlandse ondertitel', () => {
+test('V15. Het menu wijst de weg naar Vocational English', () => {
   let aantal = 0; for (const naam of fs.readdirSync(website).filter((n) => n.endsWith('.html'))) {
     const nav = lees(naam).match(/<nav aria-label="Menu van de (?:Student|Teacher) Hub"[\s\S]*?<\/nav>/)?.[0]; if (!nav) continue; aantal += 1;
     assert.match(nav, />Vocational English</, naam); assert.match(nav, /Engels voor je profiel en stage/, naam); assert.match(nav, /href="vocational\.html"/, naam);
   }
-  assert.ok(aantal >= 30, `${aantal} pagina's`); for (const naam of ['index.html', 'student.html', 'teacher.html']) assert.match(lees(naam), /class="[^"]*werkstrook/, naam);
+  // De pagina's van de schoolserver hebben een zijmenu. Alle andere pagina's hebben de balk van js/kop.js.
+  assert.ok(aantal >= 11, `${aantal} pagina's`); for (const naam of ['student.html', 'teacher.html']) assert.match(lees(naam), /class="[^"]*werkstrook/, naam);
+  assert.ok(JSON.stringify(require('../../js/kop.js').MENU).includes('"adres":"vocational-docent.html"')); assert.match(lees('index.html'), /href="vocational-docent\.html"/);
 });
 
 test('V16. In de docentenbibliotheek werkt Vocational English ook', async () => {

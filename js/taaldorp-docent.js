@@ -43,6 +43,8 @@
 
   // ---------- De keuzes ----------
 
+  // taaldorp-docent.html?plek=shop&soort=rollen kiest meteen één plek en één soort blad. Anders beginnen we met vijf plekken.
+  const vraag = new URLSearchParams(location.search), wens = (naam, bestaat) => (bestaat.includes(vraag.get(naam)) ? vraag.get(naam) : null);
   const BEGIN = ['airport', 'food', 'shop', 'doctor', 'friends'];   // een handige eerste keer
   function maakVinkje({ waarde, naam, kort, aan, taal }) {
     const vakje = maak('input', { type: 'checkbox', value: waarde, autocomplete: 'off' });
@@ -53,9 +55,11 @@
   async function start(overzicht) {
     const plekken = await Promise.all(Taaldorp.allePlekken(overzicht).map(async (plek) => ({ ...plek, les: await Taaldorp.haalPlek(plek.id) })));
 
+    const mijnPlek = wens('plek', plekken.map((plek) => plek.id)), mijnSoort = wens('soort', SOORTEN.map((soort) => soort.id));
+
     vind('plekken').replaceChildren(...overzicht.straten.map((straat) => maak('fieldset', { class: 'dgroep' }, maak('legend', {}, en('b', straat.naam), maak('span', { class: 'zacht' }, straat.nl)),
-      ...straat.plekken.map((plek) => maakVinkje({ waarde: plek.id, naam: `${plek.nr}. ${plek.en}`, kort: plek.nl, aan: BEGIN.includes(plek.id), taal: 'en' })))));
-    vind('soorten').replaceChildren(...SOORTEN.map((soort) => maakVinkje({ waarde: soort.id, naam: soort.naam, kort: soort.kort, aan: soort.aan })));
+      ...straat.plekken.map((plek) => maakVinkje({ waarde: plek.id, naam: `${plek.nr}. ${plek.en}`, kort: plek.nl, aan: mijnPlek ? plek.id === mijnPlek : BEGIN.includes(plek.id), taal: 'en' })))));
+    vind('soorten').replaceChildren(...SOORTEN.map((soort) => maakVinkje({ waarde: soort.id, naam: soort.naam, kort: soort.kort, aan: mijnSoort ? soort.id === mijnSoort : soort.aan })));
 
     const vinkjes = (id) => [...vind(id).querySelectorAll('input')], gekozen = (id) => vinkjes(id).filter((v) => v.checked).map((v) => v.value);
     function toon() {

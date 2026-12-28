@@ -178,7 +178,7 @@ function zetKnoppenAan() {
 async function start(overzicht) {
   const code = new URLSearchParams(location.search).get('les') ?? 'a2-formeel';
   const gekozen = zoekModule(overzicht, code);
-  if (!gekozen) { toonMelding('Deze presentatie bestaat niet', 'Kies een les in de Teacher Hub.', 'schrijven-docent.html', 'Naar Schrijven'); return; }
+  if (!gekozen) { toonMelding('Deze presentatie bestaat niet', 'Kies een les bij Writing.', 'schrijven-docent.html', 'Naar Schrijven'); return; }
   les = await haal(lesAdres(code, '-dias'));
   reeks = maakDiareeks(les);
 

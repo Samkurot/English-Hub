@@ -276,7 +276,7 @@ function maakKlaar() {
     maakZelf(),
     ...(AAN.model ? [maak('section', { class: 'kaart nietprinten' }, maak('h2', {}, 'Vergelijk met een modeltekst'), modelvak)] : []),
     maak('div', { class: 'nietprinten' }, bewaarregel),
-    maak('div', { class: 'knoppen nietprinten' }, maak('a', { class: 'knop', href: `schrijven.html?niveau=${opdracht.niveau}` }, 'Kies een nieuwe opdracht'), ...(wijzer.les ? [maak('a', { class: 'knop lijn', href: `schrijfles.html?les=${wijzer.les.id}` }, 'Naar de les')] : [])));
+    maak('div', { class: 'knoppen nietprinten' }, maak('a', { class: 'knop', href: `${NAAR.schrijven}?niveau=${opdracht.niveau}` }, 'Kies een nieuwe opdracht'), ...(wijzer.les ? [maak('a', { class: 'knop lijn', href: `schrijfles.html?les=${wijzer.les.id}` }, 'Naar de les')] : [])));
 }
 
 // Jezelf beoordelen met de rubric. Na elk onderdeel zie je je punten en een volgende stap.
@@ -337,14 +337,14 @@ addEventListener('beforeunload', (gebeurtenis) => {
 
 begin(async (overzicht) => {
   opdracht = await haalOpdracht(overzicht, (adres.get('opdracht') ?? '').toUpperCase());
-  if (!opdracht) return toonMelding('Deze opdracht is er niet', 'Kies een andere opdracht in het overzicht.', 'schrijven.html', 'Naar alle opdrachten');
+  if (!opdracht) return toonMelding('Deze opdracht is er niet', 'Kies een andere opdracht in het overzicht.', NAAR.schrijven, 'Naar alle opdrachten');
   const [uitleg, beoordeling] = await Promise.all([haalWijzer(overzicht, opdracht), haal(schrijfAdres(opdracht.niveau, 'rubric'))]);
   wijzer = uitleg;
   rubric = rubricVoor(beoordeling, opdracht);
   taal = metHulp(opdracht.niveau) ? 'nl' : 'en';
   nlAan = taal === 'nl';
   document.body.classList.toggle('zonder-nl', !nlAan);
-  document.getElementById('alle-lessen').href = `schrijven.html?niveau=${opdracht.niveau}`;
+  zetWegTerug(`writing/${opdracht.niveau}/${opdracht.id.toLowerCase()}`, `schrijven.html?niveau=${opdracht.niveau}`);
 
   // Is er een bewaarde tekst op dit apparaat? Dan ga je daarmee verder.
   const oud = Bewaard.lees(opdracht.id);

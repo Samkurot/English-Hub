@@ -49,14 +49,16 @@ test('T2. Elk gesprek is compleet: zes beurten, één goede zin, twee andere zin
   }
 });
 
-test('T3. Elke pagina met een menu heeft links het kopje Taaldorp', () => {
+test('T3. Het menu wijst de weg naar Taaldorp', () => {
   let leerling = 0, docent = 0;
   for (const naam of fs.readdirSync(website).filter((n) => n.endsWith('.html'))) {
     const nav = lees(naam).match(/<nav aria-label="Menu van de (?:Student|Teacher) Hub"[\s\S]*?<\/nav>/)?.[0]; if (!nav) continue;
     if (/href="taaldorp-docent\.html"/.test(nav)) docent += 1; else if (/href="taaldorp\.html#paspoort"/.test(nav)) leerling += 1;
     assert.match(nav, />Taaldorp</, naam); assert.match(nav, /href="taaldorp\.html"/, naam);
   }
-  assert.ok(leerling >= 9 && docent >= 17, `${leerling} pagina's voor leerlingen, ${docent} voor docenten`);
+  // De pagina's van de schoolserver hebben een zijmenu. Alle andere pagina's hebben de balk van js/kop.js.
+  assert.ok(leerling >= 5 && docent >= 6, `${leerling} pagina's voor leerlingen, ${docent} voor docenten`);
+  assert.ok(JSON.stringify(require('../../js/kop.js').MENU).includes('"adres":"taaldorp-docent.html"')); assert.match(lees('index.html'), /href="taaldorp-docent\.html"/);
 });
 
 test('T4. In de docentenbibliotheek werkt het dorp ook, met dezelfde tekst als op de website', async () => {

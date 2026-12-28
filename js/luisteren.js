@@ -64,9 +64,10 @@ const maakNabespreking = ({ nr, vraag, van, tot }) => maak('li', { class: 'lvraa
 
 async function startLuisterles({ lessen }) {
   const gevraagd = new URLSearchParams(location.search).get('les'), id = lessen.find((l) => l.id === gevraagd)?.id;
-  if (!id) return toonMelding('Deze luisterles is er niet', 'Kies een andere les in de lijst.', 'luisteren.html', 'Naar alle luisterlessen');
+  if (!id) return toonMelding('Deze luisterles is er niet', 'Kies een andere les in de lijst.', NAAR.luisteren, 'Naar alle luisterlessen');
   const les = await haal(`luisteren/${id}.json`);
 
+  zetWegTerug(`listening/${id}`, 'luisteren.html');
   document.title = `${les.titel} - luisterles ${les.niveau} - English Hub`;
   zet('les-titel', les.titel);
   zet('les-doel', les.doel);

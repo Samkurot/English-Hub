@@ -20,7 +20,8 @@ function maakOnderwerp(niveau, groep, stap, lessen) {
 
 begin((overzicht) => {
   const niveau = overzicht.find((n) => n.id === document.body.dataset.niveau);
-  const lessen = alleLessen([niveau]);
+  // Een les opent de docentpagina, met de uitleg, de werkbladen en de antwoorden bij elkaar
+  const lessen = alleLessen([niveau]).map((les) => (opSchoolserver ? les : { ...les, adres: docentpagina(`grammar/${niveau.id}/${les.id}`) }));
 
   // De knopjes bovenaan: snel naar een onderwerp
   const snel = document.getElementById('snel');

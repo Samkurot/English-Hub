@@ -10,6 +10,7 @@
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/huisstijl.css">
   <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/kop.css">
   <link rel="stylesheet" href="css/leesles.css">
   <link rel="stylesheet" href="css/schrijven.css">
   <link rel="stylesheet" href="css/school.css">
@@ -18,19 +19,13 @@
 <body data-nederlands>
   <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
 
-  <header class="top donker">
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
     <div class="breed">
       <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Hoofdmenu">
-        <ul>
-          <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-          <li><a href="student.html" lang="en">Student Hub</a></li>
-          <li><a href="gratis.html" aria-current="page">Gratis tools &amp; lessen</a></li>
-          <li><a href="index.html#niveaus">Niveaus</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
+  <script src="js/kop.js"></script>
 
   <!-- js/gratis.js vult deze pagina. Wat er staat, komt uit de toegangsregels van de eigenaar.
        Zonder schoolserver komt de lijst uit gratis.json. -->
@@ -50,8 +45,8 @@
     <div class="breed">
       <p>We vragen geen naam en geen e-mailadres.</p>
       <ul>
-        <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-        <li><a href="student.html" lang="en">Student Hub</a></li>
+        <li><a href="resources.html" lang="en">All resources</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Calculator</a></li>
         <li><a href="index.html">Startpagina</a></li>
       </ul>
     </div>

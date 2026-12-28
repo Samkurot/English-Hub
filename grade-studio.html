@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grade Studio - English Hub</title>
+  <title>Grade Studio, Grade Calculator - English Hub</title>
   <meta name="description" content="Reken punten gratis om naar een cijfer. Lineair of niet-lineair, met een cijfertabel om te printen. Zonder account.">
   <meta name="theme-color" content="#0c2340">
   <link rel="icon" href="icoon.svg">
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/huisstijl.css">
   <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/kop.css">
   <link rel="stylesheet" href="css/school.css">
   <link rel="stylesheet" href="css/cijfer.css">
   <script src="js/cijfer.js" defer></script>
@@ -18,19 +19,13 @@
 <body data-nederlands>
   <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
 
-  <header class="top donker">
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
     <div class="breed">
       <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Hoofdmenu">
-        <ul>
-          <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-          <li><a href="student.html" lang="en">Student Hub</a></li>
-          <li><a href="gratis.html">Gratis tools &amp; lessen</a></li>
-          <li><a href="index.html#niveaus">Niveaus</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
+  <script src="js/kop.js"></script>
 
   <!-- js/cijferstudio.js zet de rekenaar in het vak met id "cijferstudio". Het rekenen zelf staat in js/cijfer.js.
        De naam "Grade Studio" kan de eigenaar in het beheer veranderen. js/aanbod.js zet hem dan op elke plek met data-gradestudio. -->
@@ -38,7 +33,7 @@
     <section class="held laag donker">
       <div class="breed">
         <h1 data-gradestudio>Grade Studio</h1>
-        <p>Reken punten om naar een cijfer. Gratis, zonder account en zonder namen van leerlingen.</p>
+        <p><b lang="en">Grade Calculator</b>: reken punten om naar een cijfer. Gratis, zonder account en zonder namen van leerlingen.</p>
       </div>
     </section>
     <div class="breed prijsvlak">
@@ -64,8 +59,8 @@
     <div class="breed">
       <p>Op deze pagina wordt niets bewaard.</p>
       <ul>
-        <li><a href="gratis.html">Gratis tools &amp; lessen</a></li>
-        <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
+        <li><a href="resources.html" lang="en">All resources</a></li>
+        <li><a href="generator.html" lang="en">Worksheet Generator</a></li>
         <li><a href="index.html">Startpagina</a></li>
       </ul>
     </div>

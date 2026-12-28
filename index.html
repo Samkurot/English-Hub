@@ -3,204 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>English Hub: Engels leren en lesgeven</title>
-  <meta name="description" content="Gratis lessen Engels voor docenten en leerlingen, met duidelijke uitleg en oefeningen. Van Pre-A1 tot en met B2.">
+  <title>English Hub: lesmateriaal voor docenten Engels</title>
+  <meta name="description" content="Zoek lesmateriaal voor Engels op onderwerp, niveau of werkvorm. Grammatica, lezen, luisteren, schrijven en spreken, van A1 tot en met B2.">
   <meta name="theme-color" content="#0c2340">
   <link rel="icon" href="icoon.svg">
   <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/huisstijl.css">
-  <link rel="stylesheet" href="css/hub.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/zoeken.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/thuis.js" defer></script>
 </head>
 <body>
   <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
 
-  <!-- Bovenkant: logo en menu -->
-  <header class="top donker">
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
     <div class="breed">
       <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
-      <nav aria-label="Hoofdmenu">
-        <ul>
-          <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-          <li><a href="student.html" lang="en">Student Hub</a></li>
-          <li><a href="gratis.html">Gratis tools &amp; lessen</a></li>
-          <li><a href="#niveaus">Niveaus</a></li>
-        </ul>
-      </nav>
     </div>
   </header>
+  <script src="js/kop.js"></script>
 
   <main id="inhoud" tabindex="-1">
 
-    <!-- Het grote donkerblauwe vak -->
-    <section class="held donker">
+    <!-- Wat geef je vandaag? Zoeken, een niveau kiezen en vijf snelle ingangen. js/thuis.js vult de voorstellen in. -->
+    <section class="vandaag donker">
       <div class="breed">
-        <div>
-          <h1>Engels leren en lesgeven op één plek</h1>
-          <p>Docenten vinden in de <span lang="en">Teacher Hub</span> lessen voor hun klas. Leerlingen oefenen in de <span lang="en">Student Hub</span> op hun eigen niveau.</p>
-          <div class="knoppen">
-            <a class="knop" href="teacher.html">Ik ben docent</a>
-            <a class="knop lijn" href="student.html">Ik ben leerling</a>
+        <h1>Wat geef je vandaag?</h1>
+        <form class="zoekvorm" id="zoekvorm" role="search" action="resources.html">
+          <label for="zoek" class="verborgen">Zoek op onderwerp, niveau of werkvorm</label>
+          <span class="i i-zoek" aria-hidden="true"></span>
+          <input type="search" id="zoek" name="q" placeholder="Zoek op onderwerp, niveau of werkvorm" autocomplete="off" spellcheck="false" maxlength="120">
+          <button class="knop" type="submit">Zoek</button>
+          <div class="voorstellen" id="voorstellen" hidden></div>
+        </form>
+        <p class="zoekhulp">Bijvoorbeeld <a href="resources.html?q=A2+luisteren">A2 luisteren</a>, <a href="resources.html?q=past+simple" lang="en">past simple</a> of <a href="resources.html?q=rolkaarten">rolkaarten</a></p>
+
+        <!-- Eerst een niveau kiezen mag, maar hoeft niet. De ingangen hieronder openen dan op dat niveau. -->
+        <div class="kiesniveau" id="kiesniveau" role="group" aria-labelledby="kiesniveau-kop">
+          <p id="kiesniveau-kop">Kies een niveau</p>
+          <div class="niveaurij">
+            <button type="button" value="" aria-pressed="true">Alle</button>
+            <button type="button" value="a1" aria-pressed="false">A1</button>
+            <button type="button" value="a2" aria-pressed="false">A2</button>
+            <button type="button" value="b1" aria-pressed="false">B1</button>
+            <button type="button" value="b2" aria-pressed="false">B2</button>
           </div>
-          <p class="klein">Nu al 301 grammaticalessen, van Pre-A1 tot en met B2.<br>Gratis en zonder account.</p>
         </div>
-        <div class="beeld">
-          <img class="laptop" src="fotos/teacher-hub.webp" alt="Voorbeeld van de Teacher Hub op een laptop" width="1920" height="1200">
-          <img class="telefoon" src="fotos/student-hub.webp" alt="Voorbeeld van de Student Hub op een telefoon" width="468" height="960">
-        </div>
+        <ul class="ingangen">
+          <li><a class="ingang" href="grammar.html" data-ingang="grammar"><span class="i i-grammatica" aria-hidden="true"></span><b lang="en">Grammar</b><span>Uitleg, oefeningen en werkbladen</span></a></li>
+          <li><a class="ingang" href="reading.html" data-ingang="reading"><span class="i i-lezen" aria-hidden="true"></span><b lang="en">Reading</b><span>Teksten met vragen</span></a></li>
+          <li><a class="ingang" href="listening.html" data-ingang="listening"><span class="i i-luisteren" aria-hidden="true"></span><b lang="en">Listening</b><span>Gesprekken met vragen</span></a></li>
+          <li><a class="ingang" href="writing.html" data-ingang="writing"><span class="i i-schrijven" aria-hidden="true"></span><b lang="en">Writing</b><span>Lessen en schrijfopdrachten</span></a></li>
+          <li><a class="ingang" href="speaking.html" data-ingang="speaking"><span class="i i-spreken" aria-hidden="true"></span><b lang="en">Speaking</b><span>Rollenspellen en rolkaarten</span></a></li>
+        </ul>
       </div>
     </section>
 
-    <!-- De twee omgevingen -->
-    <section class="breed sectie">
-      <h2>Twee omgevingen, dezelfde lessen</h2>
-      <p class="intro">Docenten kiezen een les en delen hem met de klas. Leerlingen oefenen met diezelfde les.</p>
-      <div class="omgevingen">
+    <div class="breed">
+      <a class="rekenstrook" href="grade-studio.html"><span class="i i-toets" aria-hidden="true"></span><span><b lang="en">Grade Calculator</b><span>Reken punten om naar een cijfer</span></span><span class="i i-pijl" aria-hidden="true"></span></a>
+      <noscript><p class="tip">Zet JavaScript aan in je browser. Dan kun je zoeken en zie je het nieuwste materiaal.</p></noscript>
+    </div>
 
-        <article class="omgeving donker">
-          <h3 lang="en">Teacher Hub</h3>
-          <p>Vind snel een les op het niveau van je klas.</p>
-          <ul>
-            <li><span class="i i-zoek" aria-hidden="true"></span>Zoek in alle grammaticalessen</li>
-            <li><span class="i i-vaardigheden" aria-hidden="true"></span>Hetzelfde onderwerp op elk niveau</li>
-            <li><span class="i i-scherm" aria-hidden="true"></span>Een PowerPoint en 15 werkbladen bij elke les</li>
-            <li><span class="i i-generator" aria-hidden="true"></span>Een generator voor nieuwe werkbladen en leesteksten</li>
-            <li><span class="i i-lezen" aria-hidden="true"></span>Leesteksten met vragen, werkbladen en antwoorden</li>
-            <li><span class="i i-luisteren" aria-hidden="true"></span>Luisterlessen met opname, vragen en werkblad</li>
-            <li><span class="i i-schrijven" aria-hidden="true"></span>Schrijflessen met PowerPoint, handout en rubric</li>
-            <li><span class="i i-dorp" aria-hidden="true"></span>Een taaldorp met rolkaarten om te printen</li>
-            <li><span class="i i-docent" aria-hidden="true"></span>ISK English: lessen in drie groepen, met digibord en printbladen</li>
-            <li><span class="i i-werk" aria-hidden="true"></span>Vocational English: praktijklessen bij acht vmbo-profielen</li>
-          </ul>
-          <p class="komt">Komt later: lesplanner, meer spreken en toetsen.</p>
-          <a class="knop" href="teacher.html">Open de Teacher Hub <span class="i i-pijl" aria-hidden="true"></span></a>
-        </article>
-
-        <article class="omgeving licht">
-          <h3 lang="en">Student Hub</h3>
-          <p>Oefen op je eigen niveau, in je eigen tempo.</p>
-          <ul>
-            <li><span class="i i-grammatica" aria-hidden="true"></span>Grammatica: 301 lessen met ruim 230.000 vragen</li>
-            <li><span class="i i-lezen" aria-hidden="true"></span>Lezen: teksten over bijzondere dagen, op vier niveaus</li>
-            <li><span class="i i-luisteren" aria-hidden="true"></span>Luisteren: korte gesprekken op niveau A2</li>
-            <li><span class="i i-schrijven" aria-hidden="true"></span>Schrijven: brieven en e-mails, op vier niveaus</li>
-            <li><span class="i i-dorp" aria-hidden="true"></span>Taaldorp: 15 echte gesprekken op niveau A2</li>
-            <li><span class="i i-isk" aria-hidden="true"></span>ISK English: 18 lessen voor wie net begint, met hulp in zes talen</li>
-            <li><span class="i i-werk" aria-hidden="true"></span>Vocational English: 8 praktijklessen voor je profiel, op drie niveaus</li>
-            <li><span class="i i-uitleg" aria-hidden="true"></span>Korte uitleg met voorbeelden</li>
-            <li><span class="i i-voortgang" aria-hidden="true"></span>Oefeningen die steeds iets moeilijker worden</li>
-            <li><span class="i i-vink" aria-hidden="true"></span>Meteen zien wat goed is, en waarom</li>
-          </ul>
-          <p class="komt">Komt later: woorden, meer spreken, opdrachten en je voortgang.</p>
-          <a class="knop" href="student.html">Open de Student Hub <span class="i i-pijl" aria-hidden="true"></span></a>
-        </article>
-
-      </div>
+    <!-- Deze twee stukken vult js/thuis.js, met echt materiaal uit materiaal.json -->
+    <section class="breed thuis" id="snelklaar" aria-labelledby="snelklaar-kop" hidden>
+      <div class="thuiskop"><h2 id="snelklaar-kop" lang="en">Ready in 10 minutes</h2><p>Lessen van hoogstens tien minuten.</p></div>
+      <ul class="matten" id="snelklaar-lijst"></ul>
+    </section>
+    <section class="breed thuis" id="nieuw" aria-labelledby="nieuw-kop" hidden>
+      <div class="thuiskop"><h2 id="nieuw-kop" lang="en">Recently added</h2><p id="nieuw-uitleg"></p></div>
+      <ul class="matten" id="nieuw-lijst"></ul>
     </section>
 
-    <!-- Naar ISK English, voor leerlingen die nog geen Nederlands kunnen lezen -->
-    <section class="breed sectie" id="isk-english">
-      <section class="iskstrook">
-        <div>
-          <h2 lang="en">ISK English</h2>
-          <p class="isksub" lang="en">English for new starters</p>
-          <p>Voor jongeren die nieuw zijn in Nederland. Je hoeft geen Nederlands te kennen om te beginnen.</p>
-          <ul class="isktalen" aria-label="Start in your language" lang="en"><li><a href="isk.html?taal=en" lang="en">English</a></li><li><a href="isk.html?taal=nl" lang="nl">Nederlands</a></li><li><a href="isk.html?taal=ar" lang="ar" dir="rtl">العربية</a></li><li><a href="isk.html?taal=fa-AF" lang="fa-AF" dir="rtl">دری</a></li><li><a href="isk.html?taal=tr" lang="tr">Türkçe</a></li><li><a href="isk.html?taal=uk" lang="uk">Українська</a></li></ul>
-          <a class="knop" href="isk.html" lang="en"><span class="i i-isk" aria-hidden="true"></span>Start here</a>
-        </div>
-        <img src="isk/plaatjes/ingang.svg" alt="" width="312" height="206">
-      </section>
-    </section>
-
-    <!-- Naar Vocational English, met een praktijkles bij elk profiel -->
-    <section class="breed sectie" id="vocational-english">
-      <section class="iskstrook werkstrook">
-        <div>
-          <h2 lang="en">Vocational English</h2>
-          <p class="isksub">Engels voor je profiel en stage</p>
-          <p>Voor het vmbo. Help een klant in het Engels en lever iets bruikbaars af, zoals een werkbon of een bevestiging. Bij elk profiel hoort een les, op A1, A2 en B1.</p>
-          <a class="knop" href="vocational.html"><span class="i i-werk" aria-hidden="true"></span>Kies je profiel</a>
-        </div>
-        <div class="werkbeeld">
-          <img src="vocational/plaatjes/dp.svg" alt="" width="320" height="200">
-          <img src="vocational/plaatjes/pie.svg" alt="" width="320" height="200">
-          <img src="vocational/plaatjes/hbr.svg" alt="" width="320" height="200">
-          <img src="vocational/plaatjes/mt.svg" alt="" width="320" height="200">
-        </div>
-      </section>
-    </section>
-
-    <!-- Wat is er gratis? De lijst zelf staat op gratis.html. -->
-    <section class="breed sectie" id="gratis">
-      <div class="kaart gratisstrook">
-        <div>
-          <h2>Gratis tools &amp; lessen</h2>
-          <p>Bekijk welke lessen en hulpmiddelen je zonder account kunt gebruiken.</p>
-        </div>
-        <a class="knop" href="gratis.html">Bekijk wat gratis is <span class="i i-pijl" aria-hidden="true"></span></a>
-      </div>
-    </section>
-
-    <!-- De route van Pre-A1 naar B2 -->
-    <section class="breed sectie" id="niveaus">
-      <h2>Van de eerste zinnen tot niveau B2</h2>
-      <ol class="ladder">
-        <li>
-          <h3>Pre-A1 en A1</h3>
-          <p>De basis: onder andere <span lang="en">to be</span>, <span lang="en">present simple</span> en <span lang="en">past simple</span>.</p>
-          <a class="link" href="a1.html" aria-label="Bekijk de 45 lessen van Pre-A1 en A1">Bekijk de 45 lessen</a>
+    <section class="breed thuis" aria-labelledby="collecties-kop">
+      <div class="thuiskop"><h2 id="collecties-kop">Voor een bepaalde klas</h2><p>Drie verzamelingen, met alles voor je klas bij elkaar.</p></div>
+      <ul class="collecties">
+        <li class="collectie" id="isk-english">
+          <img src="isk/plaatjes/ingang.svg" alt="" width="312" height="206" loading="lazy">
+          <h3 lang="en">ISK English</h3>
+          <p>Voor klassen met nieuwkomers. Zes onderwerpen, elk op drie niveaus, met hulp in zes talen.</p>
+          <details>
+            <summary>Open de lessen in een taal</summary>
+            <ul class="talen" lang="en"><li><a href="isk.html?taal=en" lang="en">English</a></li><li><a href="isk.html?taal=nl" lang="nl">Nederlands</a></li><li><a href="isk.html?taal=ar" lang="ar" dir="rtl">العربية</a></li><li><a href="isk.html?taal=fa-AF" lang="fa-AF" dir="rtl">دری</a></li><li><a href="isk.html?taal=tr" lang="tr">Türkçe</a></li><li><a href="isk.html?taal=uk" lang="uk">Українська</a></li></ul>
+          </details>
+          <div class="knoppen"><a class="knop lijn" href="isk-docent.html">Open<span class="verborgen"> ISK English</span></a></div>
         </li>
-        <li>
-          <h3>A2</h3>
-          <p>Een stap verder: onder andere <span lang="en">present perfect</span>, <span lang="en">conditionals</span> en <span lang="en">passive</span>.</p>
-          <a class="link" href="a2.html" aria-label="Bekijk de 62 lessen van A2">Bekijk de 62 lessen</a>
+        <li class="collectie" id="vocational-english">
+          <img src="vocational/plaatjes/hbr.svg" alt="" width="320" height="200" loading="lazy">
+          <h3 lang="en">Vocational English</h3>
+          <p>Voor het vmbo. Bij elk van de acht profielen hoort een praktijkles, op A1, A2 en B1.</p>
+          <div class="knoppen"><a class="knop lijn" href="vocational-docent.html">Open<span class="verborgen"> Vocational English</span></a></div>
         </li>
-        <li>
-          <h3>B1</h3>
-          <p>Gevorderd: onder andere <span lang="en">past perfect</span>, <span lang="en">reported speech</span> en <span lang="en">relative clauses</span>.</p>
-          <a class="link" href="b1.html" aria-label="Bekijk de 97 lessen van B1">Bekijk de 97 lessen</a>
+        <li class="collectie" id="taaldorp">
+          <img src="taaldorp/shop.svg" alt="" width="320" height="200" loading="lazy">
+          <h3>Taaldorp</h3>
+          <p>Vijftien gesprekken op A2, zoals in een winkel of bij de dokter. Print de rolkaarten en bordjes in één keer.</p>
+          <div class="knoppen"><a class="knop lijn" href="taaldorp-docent.html">Open<span class="verborgen"> het taaldorp</span></a></div>
         </li>
-        <li>
-          <h3>B2</h3>
-          <p>Vergevorderd: onder andere <span lang="en">future perfect</span>, <span lang="en">mixed conditionals</span> en <span lang="en">participle clauses</span>.</p>
-          <a class="link" href="b2.html" aria-label="Bekijk de 97 lessen van B2">Bekijk de 97 lessen</a>
-        </li>
-      </ol>
+      </ul>
     </section>
-
-    <!-- Waarom dit werkt in de klas -->
-    <section class="klas">
-      <div class="breed">
-        <img src="fotos/universiteit.webp" alt="Een oude Engelse universiteit met een groot grasveld" width="720" height="480" loading="lazy">
-        <div>
-          <h2>Gemaakt voor in de klas</h2>
-          <dl>
-            <div>
-              <dt>Duidelijke taal</dt>
-              <dd>Korte uitleg in eenvoudig Nederlands, met voorbeelden.</dd>
-            </div>
-            <div>
-              <dt>Goed leesbaar</dt>
-              <dd>Een rustig ontwerp en een prettig lettertype, ook als je dyslexie hebt.</dd>
-            </div>
-            <div>
-              <dt>Meteen feedback</dt>
-              <dd>Na elk antwoord lees je waarom het goed of fout is.</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- Onderkant -->
   <footer class="voet donker">
     <div class="breed">
-      <p>Je hebt geen account nodig. We slaan niets op een server op.</p>
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig en er wordt niets bewaard.</p>
       <ul>
-        <li><a href="teacher.html" lang="en">Teacher Hub</a></li>
-        <li><a href="student.html" lang="en">Student Hub</a></li>
-        <li><a href="gratis.html">Gratis tools &amp; lessen</a></li>
+        <li><a href="resources.html" lang="en">All resources</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Calculator</a></li>
         <li><a href="fotos.html">Foto's en lettertype</a></li>
       </ul>
     </div>

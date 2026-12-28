@@ -754,14 +754,14 @@ begin(async (overzicht) => {
   const code = new URLSearchParams(location.search).get('les');
   plaats = lessen.find((l) => l.code === code);
   if (!plaats) {
-    return toonMelding('Deze les bestaat niet', 'Misschien klopt de link niet helemaal. Kies zelf een les in de Student Hub.', 'student.html', 'Naar de Student Hub');
+    return toonMelding('Deze les bestaat niet', 'Misschien klopt de link niet helemaal. Kies zelf een les in de lijst.', NAAR.grammatica, 'Naar alle lessen');
   }
   les = await haal(`lessen/${code}.json`);
   aantalLessen = lessen.filter((l) => l.niveau === plaats.niveau).length;
   volgendeLes = lessen[lessen.indexOf(plaats) + 1];
 
   document.title = `Les ${plaats.nummer}: ${plaats.titel} - English Hub`;
-  document.getElementById('alle-lessen').href = `${plaats.niveau.id}.html#${plaats.groep.id}`;
+  zetWegTerug(`grammar/${plaats.niveau.id}/${plaats.id}`, `${plaats.niveau.id}.html#${plaats.groep.id}`);
   slideNummers = les.oefeningen.map(() => 1);
   toonScherm();
   window.addEventListener('hashchange', () => {

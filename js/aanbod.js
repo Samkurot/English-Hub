@@ -49,12 +49,13 @@
   const zetTekst = (element, tekst) => { if (element && tekst && plat(element.textContent) !== plat(tekst)) element.textContent = tekst; };
 
   function toonHomepage({ home, vrij }) {
-    zetTekst(document.querySelector('.held h1'), home.kop);
-    zetTekst(document.querySelector('.held h1 + p'), home.intro);
-    const klein = document.querySelector('.held .klein');
-    if (klein) { const inlog = klein.querySelector('.inlogregel'); const open = LESSEN.every((s) => vrij.includes(s)); klein.replaceChildren(open ? home.klein : zonderGratis(home.klein), ...(open && !/gratis/i.test(home.klein) ? [maak('br'), 'Gratis en zonder account.'] : []), ...(inlog ? [maak('br'), inlog] : [])); }
+    const vandaag = document.querySelector('.vandaag .breed');
+    if (!vandaag) return;
+    zetTekst(vandaag.querySelector('h1'), home.kop);
+    const open = LESSEN.every((s) => vrij.includes(s)), klein = open ? home.klein : zonderGratis(home.klein);
+    vandaag.querySelector('h1').after(maak('p', { class: 'thuisintro' }, home.intro));
+    vandaag.append(maak('p', { class: 'thuisklein' }, klein, open && !/gratis/i.test(home.klein) && ' Gratis en zonder account.'));
     const link = (adres, naam) => maak('li', {}, maak('a', { href: adres }, naam));
-    document.querySelector('.top nav ul')?.append(link('prijzen.html', 'Prijzen'));
     document.querySelector('.voet ul')?.append(link('prijzen.html', 'Prijzen'), link('prijzen.html#vragen', 'Veelgestelde vragen'), link('prijzen.html#contact', 'Contact'));
   }
 
@@ -75,13 +76,13 @@
   const LESSEN = ['verzameling:grammar', 'verzameling:reading', 'verzameling:writing'];
   const zonderGratis = (tekst) => (tekst.match(/[^.!?\n]+[.!?]?/g) ?? []).filter((zin) => !/gratis|zonder account/i.test(zin)).join('').trim();
   // Welke regel hoort bij deze pagina?
-  const HOORT_BIJ = [[/^(les|student|a1|a2|b1|b2)\.html/, 'verzameling:grammar'], [/^(lezen|leesles)\.html/, 'verzameling:reading'], [/^(schrijven|schrijfles|schrijfopdracht)\.html/, 'verzameling:writing'], [/^(luisteren|luisterles)\.html/, 'verzameling:listening'], [/^taaldorp(-docent)?\.html/, 'verzameling:taaldorp'], [/^isk(-docent)?\.html/, 'verzameling:isk'], [/^vocational(-docent)?\.html/, 'verzameling:vocational'], [/^powerpoints\.html/, 'verzameling:powerpoint'],
+  const HOORT_BIJ = [[/^(les|student|a1|a2|b1|b2|grammar)\.html/, 'verzameling:grammar'], [/^(lezen|leesles)\.html/, 'verzameling:reading'], [/^(schrijven|schrijfles|schrijfopdracht)\.html/, 'verzameling:writing'], [/^(luisteren|luisterles)\.html/, 'verzameling:listening'], [/^taaldorp(-docent)?\.html/, 'verzameling:taaldorp'], [/^isk(-docent)?\.html/, 'verzameling:isk'], [/^vocational(-docent)?\.html/, 'verzameling:vocational'], [/^powerpoints\.html/, 'verzameling:powerpoint'],
     [/^werkbladen\.html/, 'verzameling:werkbladen'], [/^lezen-docent\.html/, 'verzameling:leesbladen'], [/^schrijven-(docent|onderbouwing)\.html/, 'verzameling:schrijfbladen'], [/^generator\.html/, 'tool:generator-werkblad'], [/^generator-tekst\.html/, 'tool:generator-tekst']];
   async function toonToegang({ vrij }) {
     const sleutel = HOORT_BIJ.find(([pagina]) => pagina.test(hier))?.[1];
     const { ik } = await wie;
     // Een leerling krijgt geen prijzen en geen tips voor docenten te zien
-    if (ik?.rol === 'leerling' || ik?.soort === 'leerling') { document.getElementById('voor-docenten')?.remove(); for (const link of document.querySelectorAll('.top a[href^="prijzen.html"], .voet a[href^="prijzen.html"]')) link.parentElement.remove(); }
+    if (ik?.rol === 'leerling' || ik?.soort === 'leerling') { document.getElementById('voor-docenten')?.remove(); for (const link of document.querySelectorAll('.kop a[href^="prijzen.html"], .voet a[href^="prijzen.html"]')) link.parentElement.remove(); }
     if (!sleutel || vrij.includes(sleutel) || ik) return;
     for (const p of document.querySelectorAll('footer p')) if (/zonder account/.test(p.textContent)) p.textContent = 'Log in om dit onderdeel te gebruiken.';
   }
@@ -90,17 +91,17 @@
   // ==================== ONDERDELEN DIE UIT STAAN ====================
 
   const PAGINAS = {
-    reading: /^(lezen|lezen-docent|leesles)\.html/, writing: /^(schrijven|schrijven-docent|schrijfles|schrijfopdracht|schrijven-presentatie|schrijven-onderbouwing)\.html/,
-    grammar: /^((a1|a2|b1|b2|les|powerpoints|werkbladen)\.html|(teacher\.html)?#grammatica)/, generators: /^(generator|generator-tekst)\.html/, library: /^bibliotheek\.html/,
+    reading: /^((lezen|lezen-docent|leesles|reading)\.html|(materiaal|present)\.html\?id=reading\/)/, writing: /^((schrijven|schrijven-docent|schrijfles|schrijfopdracht|schrijven-presentatie|schrijven-onderbouwing|writing)\.html|(materiaal|present)\.html\?id=writing\/)/,
+    grammar: /^((a1|a2|b1|b2|les|powerpoints|werkbladen|grammar)\.html|(materiaal|present)\.html\?id=grammar\/|(teacher\.html)?#grammatica)/, generators: /^(generator|generator-tekst)\.html/, library: /^bibliotheek\.html/,
   };
   function zetModules({ modules }) {
     const uit = Object.keys(PAGINAS).filter((m) => !modules.includes(m));
     if (!uit.length) return;
     const isUit = (adres) => uit.some((m) => PAGINAS[m].test(adres));
-    const ruimOp = () => { for (const link of document.querySelectorAll('.zij nav a, .onderbalk a, .kaart > a.knop, .kaart .knoppen a, .omgeving a')) if (isUit(link.getAttribute('href') ?? '')) (link.closest('li, .onderbalk a') ?? link).remove(); };
+    const ruimOp = () => { for (const link of document.querySelectorAll('.zij nav a, .kopmenu a, a.ingang, .onderbalk a, .kaart > a.knop, .kaart .knoppen a, .omgeving a')) if (isUit(link.getAttribute('href') ?? '')) (link.closest('li, .onderbalk a') ?? link).remove(); };
     ruimOp();
     wie.then(() => setTimeout(ruimOp));   // het menu krijgt pas na het inloggen alle knoppen
-    if (isUit(hier)) hoofd.replaceChildren(maak('div', { class: 'kaart foutvak' }, maak('h1', {}, t('This part is switched off', 'Dit onderdeel staat uit')), maak('p', {}, t('You can use the other parts.', 'De andere onderdelen kun je gewoon gebruiken.')), maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: 'index.html' }, 'English Hub'))));
+    if (isUit(`${hier}${location.search}`)) hoofd.replaceChildren(maak('div', { class: 'kaart foutvak' }, maak('h1', {}, t('This part is switched off', 'Dit onderdeel staat uit')), maak('p', {}, t('You can use the other parts.', 'De andere onderdelen kun je gewoon gebruiken.')), maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: 'index.html' }, 'English Hub'))));
   }
 
 

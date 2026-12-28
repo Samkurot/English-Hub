@@ -2,6 +2,8 @@
 
 // ISK English voor docenten (isk-docent.html).
 //   isk-docent.html?thema=people      alles over een thema: doel, lesplan, transcript, antwoorden en printen
+//      &niveau=a1&blad=rollen         welke groep en welk blad er al gekozen zijn bij het printen
+//      #printen of #transcript        ga meteen naar dat stuk van de pagina
 //   isk-docent.html?bord=people       het digibord, zonder antwoorden. #2 opent scherm 2.
 //   isk-docent.html?deel=beheer       vertalingen nakijken, aantallen en geluid
 //
@@ -18,6 +20,7 @@
   const link = (adres, klas, ...binnen) => maak('a', { href: adres, class: klas }, ...binnen);
   const actie = (tekst, doe, { lijn = true, icoontje } = {}) => { const el = maak('button', { type: 'button', class: `knop${lijn ? ' lijn' : ''}` }, ...(icoontje ? [teken(icoontje)] : []), tekst); el.addEventListener('click', doe); return el; };
   const kaart = (kop, ...binnen) => maak('section', { class: 'kaart isk-dkaart' }, ...(kop ? [maak('h2', {}, kop)] : []), ...binnen);
+  const metNaam = (id, element) => { element.id = id; return element; };
   const uitklap = (kop, ...binnen) => maak('details', { class: 'isk-dopen' }, maak('summary', {}, teken('omlaag'), kop), ...binnen);
   const merkje = (niveau) => maak('span', { class: `isk-niveau n-${niveau.id}`, lang: 'en' }, niveau.naam);
   const lijst = (rijen, klas = 'isk-dlijst', soort = 'ul') => alsLijst(soort, rijen, klas);
@@ -50,6 +53,9 @@
       maak('h4', {}, 'Zinnen om te gebruiken'), maak('ul', { class: 'isk-dlijst', lang: 'en', dir: 'ltr' }, ...taak[0].zinnen.map((z) => maak('li', {}, z))));
   }
 
+  // Het niveau uit het adres, of anders de eerste groep
+  const gekozenNiveau = () => (Object.hasOwn(NIVEAU, vraag.get('niveau') ?? '') ? vraag.get('niveau') : 'pre-a1');
+
   const maakReacties = (rijen) => maak('table', { class: 'isk-dtabel' }, maak('thead', {}, maak('tr', {}, maak('th', { scope: 'col' }, 'De leerling'), maak('th', { scope: 'col' }, 'Zo kun je reageren'))), maak('tbody', {}, ...rijen.map((r) => maak('tr', {}, maak('td', {}, r.leerling), maak('td', {}, r.docent)))));
 
   function maakLesplan(d) {
@@ -75,9 +81,15 @@
         ...(d.lesplan ? [maakLesplan(d)] : []),
         maak('div', { class: 'isk-dtwee vol' }, kaart('Zo begin je samen', lijst(d.samen, 'isk-dlijst', 'ol')), kaart('Dit leg je klaar', lijst(d.materialen)),
           kaart('Tip voor leerlingen die nog leren lezen', maak('p', {}, d.leestip)), kaart('Let hierop', maak('p', {}, d.letop)), kaart('Zo sluit je samen af', maak('p', {}, d.einde))),
-        kaart('Transcript en antwoorden', maak('p', { class: 'zacht' }, 'Lees deze teksten zelf voor als er geen geluid is. De naam van de spreker lees je niet voor. Deze pagina is niet afgeschermd: een leerling kan haar ook openen. Gebruik de lessen dus om te oefenen, niet als toets.'), ...perNiveau(({ les }) => B.maakAntwoorden(les))),
+        metNaam('transcript', kaart('Transcript en antwoorden', maak('p', { class: 'zacht' }, 'Lees deze teksten zelf voor als er geen geluid is. De naam van de spreker lees je niet voor. Deze pagina is niet afgeschermd: een leerling kan haar ook openen. Gebruik de lessen dus om te oefenen, niet als toets.'), ...perNiveau(({ les }) => B.maakAntwoorden(les)))),
         kaart('Zo kan een leerling reageren', maak('p', { class: 'zacht' }, 'Dit zijn voorbeelden. Andere antwoorden die passen, zijn ook goed.'), ...perNiveau(({ les }) => maakReacties(d.reacties[les.niveau])))),
       maakPrinten(rij));
+
+    // Staat er een plek in het adres, zoals #transcript? Ga daar dan heen, en klap de goede groep open.
+    const doel = document.getElementById(location.hash.slice(1));
+    if (!doel || !vak.contains(doel)) return;
+    if (doel.id === 'transcript') doel.querySelectorAll('details')[rij.findIndex((x) => x.les.niveau === gekozenNiveau())].open = true;
+    doel.scrollIntoView();
   }
 
 
@@ -92,8 +104,8 @@
   const vinkje = (waarde, naam, kort, aan) => { const el = maak('input', { type: 'checkbox', value: waarde, autocomplete: 'off' }); el.checked = aan; return maak('label', { class: 'isk-dvink' }, el, maak('span', {}, maak('b', {}, naam), ...(kort ? [maak('span', { class: 'zacht' }, kort)] : []))); };
 
   function maakPrinten(rij) {
-    const niveaus = maak('fieldset', { class: 'isk-dgroep' }, maak('legend', {}, 'Welke groep?'), ...rij.map((x) => vinkje(x.les.niveau, `${NIVEAU[x.les.niveau]}: ${x.niveau.naam}`, '', x.les.niveau === 'pre-a1')));
-    const soorten = maak('fieldset', { class: 'isk-dgroep' }, maak('legend', {}, 'Wat wil je printen?'), ...SOORTEN.map((s) => vinkje(s.id, s.naam, s.kort, s.aan)));
+    const niveaus = maak('fieldset', { class: 'isk-dgroep' }, maak('legend', {}, 'Welke groep?'), ...rij.map((x) => vinkje(x.les.niveau, `${NIVEAU[x.les.niveau]}: ${x.niveau.naam}`, '', x.les.niveau === gekozenNiveau())));
+    const soorten = maak('fieldset', { class: 'isk-dgroep' }, maak('legend', {}, 'Wat wil je printen?'), ...SOORTEN.map((s) => vinkje(s.id, s.naam, s.kort, vraag.has('blad') ? vraag.get('blad') === s.id : s.aan)));
     const taal = maak('select', { id: 'isk-ptaal' }, maak('option', { value: 'en' }, 'Alleen Engels'), ...IskTaal.TALEN.filter(([c]) => c !== 'en').map(([c, naam]) => maak('option', { value: c, lang: c }, naam)));
     const tekst = vinkje('tekst', 'Luistertekst op het oefenblad', 'Voor leerlingen die willen meelezen. Het telt dan niet als luisteren.', false);
     const bladen = maak('div', { class: 'isk-bladen' }), aantal = maak('p', { class: 'zacht', role: 'status' }), print = actie('Print de bladen', () => window.print(), { lijn: false, icoontje: 'print' }), voorbeeld = maak('section', { class: 'isk-dvoorbeeld' }, maak('h2', { class: 'geenprint' }, 'Dit komt uit de printer'), bladen);

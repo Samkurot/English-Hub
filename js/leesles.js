@@ -472,7 +472,7 @@ function maakUitslag() {
       maak('div', { class: 'knoppen' }, knop([icoon('print'), 'Print of bewaar als pdf'], 'knop', () => print()))),
     maak('div', { class: 'knoppen' },
       ...(fout.length ? [knop('Maak de foute vragen opnieuw', 'knop', () => opnieuw(fout))] : []),
-      maak('a', { class: 'knop lijn', href: `lezen.html?niveau=${les.niveau}` }, 'Kies een andere tekst'),
+      maak('a', { class: 'knop lijn', href: `${NAAR.lezen}?niveau=${les.niveau}` }, 'Kies een andere tekst'),
       ...Object.keys(thema.lessen).filter((n) => n !== les.niveau).map((n) => maak('a', { class: 'knop lijn', href: `leesles.html?thema=${thema.land}/${thema.id}&niveau=${n}` }, `Dit thema op ${n.toUpperCase()}`))));
 }
 
@@ -541,9 +541,10 @@ addEventListener('beforeunload', (gebeurtenis) => {
 
 begin(async (overzicht) => {
   const gevonden = await haalLeesles(overzicht);
-  if (!gevonden) return toonMelding('Deze tekst is er niet', 'Kies een andere tekst in het overzicht.', 'lezen.html', 'Naar alle teksten');
+  if (!gevonden) return toonMelding('Deze tekst is er niet', 'Kies een andere tekst in het overzicht.', NAAR.lezen, 'Naar alle teksten');
   ({ les, thema, waar, kopfoto, fotos } = gevonden);
-  document.getElementById('alle-lessen').href = `lezen.html?niveau=${les.niveau}`;
+  const uitGenerator = new URLSearchParams(location.search).has('tekst');   // zo'n tekst heeft geen eigen docentpagina
+  zetWegTerug(uitGenerator ? null : `reading/${thema.land}/${thema.id}/${les.niveau}`, `${NAAR.lezen}?niveau=${les.niveau}`);
   addEventListener('hashchange', () => toonStap());
   toonStap(true);
 }, 'teksten/overzicht.json');
