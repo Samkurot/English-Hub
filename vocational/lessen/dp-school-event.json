@@ -1,0 +1,1103 @@
+{
+  "id": "dp-school-event",
+  "profiel": "dp",
+  "versie": 1,
+  "titel": "The school event",
+  "nl": "Een plek boeken op de open dag",
+  "taak": "Help een bezoeker aan een plek in een volle workshop.",
+  "eind": "een bevestiging met tijd, lokaal en aantal",
+  "werkplek": "De informatiebalie op de open dag van school",
+  "achtergrond": "zacht geroezemoes in een schoolhal",
+  "personen": { "alex": { "naam": "Alex", "rol": "Visitor", "stem": "m", "toon": 1.05 }, "sam": { "naam": "Sam", "rol": "Event assistant", "stem": "v", "toon": 1 } },
+  "jij": "sam",
+  "woorden": {
+    "room": { "en": "room", "nl": "lokaal", "zin": "The workshop is in Room 14.", "zinNl": "De workshop is in lokaal 14.", "beeld": "deur" },
+    "full": { "en": "full", "nl": "vol", "zin": "Sorry, this workshop is full.", "zinNl": "Sorry, deze workshop is vol.", "beeld": "vol" },
+    "places-left": { "en": "places left", "nl": "beschikbare plekken", "zin": "There are three places left.", "zinNl": "Er zijn nog drie plekken over.", "beeld": "stoel" },
+    "book": { "en": "to book", "nl": "boeken, reserveren", "zin": "Can we book three places?", "zinNl": "Kunnen we drie plekken boeken?", "beeld": "agenda" },
+    "starts-at": { "en": "it starts at …", "nl": "het begint om …", "zin": "It starts at 10:45.", "zinNl": "Het begint om kwart voor elf.", "beeld": "klok" },
+    "bring": { "en": "to bring", "nl": "meenemen", "zin": "Please bring a white T-shirt.", "zinNl": "Neem een wit T-shirt mee.", "beeld": "shirt" },
+    "join": { "en": "to join", "nl": "meedoen", "zin": "How many people want to join?", "zinNl": "Hoeveel mensen willen meedoen?" },
+    "leave": { "en": "to leave", "nl": "vertrekken", "zin": "When do you have to leave?", "zinNl": "Wanneer moeten jullie vertrekken?" },
+    "confirm": { "en": "to confirm", "nl": "bevestigen", "zin": "I’d like to confirm your booking.", "zinNl": "Ik wil je boeking graag bevestigen." },
+    "fit-in": { "en": "to fit someone in", "nl": "nog een plek voor iemand vinden", "zin": "I can fit you in at 10:45.", "zinNl": "Ik heb om kwart voor elf nog plek voor jullie." },
+    "waiting-list": { "en": "waiting list", "nl": "wachtlijst", "zin": "I can put you on the waiting list.", "zinNl": "Ik kan jullie op de wachtlijst zetten." },
+    "instead": { "en": "instead", "nl": "in plaats daarvan", "zin": "Would you like to make a poster instead?", "zinNl": "Willen jullie in plaats daarvan een poster maken?" },
+    "guarantee": { "en": "to guarantee", "nl": "garanderen", "zin": "I can’t guarantee a place.", "zinNl": "Ik kan geen plek garanderen." },
+    "stay-together": { "en": "to stay together", "nl": "bij elkaar blijven", "zin": "We want to stay together.", "zinNl": "We willen bij elkaar blijven." }
+  },
+  "versies": {
+    "a1": {
+      "id": "dp-a1",
+      "shift": {
+        "rol": "You are Sam. You work at the information desk.",
+        "probleem": "Alex wants to print T-shirts with friends. One workshop is full.",
+        "klaar": "Fill in the time, the room and the number of people.",
+        "nl": "Je bent Sam. Je werkt bij de informatiebalie. Alex wil met vrienden T-shirts bedrukken. Zoek een workshop met plek."
+      },
+      "woorden": [ "room", "full", "places-left", "book", "starts-at", "bring" ],
+      "zinnen": [
+        [ "Can we book …?", "Kunnen we … boeken?" ],
+        [ "There are … of us.", "We zijn met …" ],
+        [ "Which room?", "Welk lokaal?" ],
+        [ "How many of you are there?", "Met hoeveel zijn jullie?" ]
+      ],
+      "documenten": [
+        {
+          "id": "lijst",
+          "soort": "tabel",
+          "titel": "T-shirt printing",
+          "nl": "Boekingslijst: hier zie je waar nog plek is",
+          "kop": [ "Time", "Room", "Places" ],
+          "rijen": [ [ "10:30–11:00", "Room 12", { "beeld": "vol", "tekst": "Full" } ], [ "10:45–11:15", "Room 14", { "beeld": "stoel", "aantal": 3, "tekst": "3 places left" } ] ],
+          "onder": [ "Friday 14 May" ]
+        },
+        {
+          "id": "lijst-2",
+          "soort": "tabel",
+          "titel": "T-shirt printing",
+          "nl": "Boekingslijst voor ronde 2: er is iets veranderd",
+          "kop": [ "Time", "Room", "Places" ],
+          "rijen": [ [ "10:30–11:00", "Room 12", { "beeld": "stoel", "aantal": 2, "tekst": "2 places left" } ], [ "10:45–11:15", "Room 14", { "beeld": "vol", "tekst": "Full" } ] ],
+          "onder": [ "Friday 14 May" ]
+        }
+      ],
+      "toon": [ "lijst" ],
+      "gesprek": [
+        { "id": "r1", "wie": "alex", "regie": "friendly", "tekst": "Hello! Can we book the T-shirt workshop?" },
+        { "id": "r2", "wie": "sam", "regie": "welcoming", "tekst": "Hi! Yes, of course. How many of you are there?" },
+        { "id": "r3", "wie": "alex", "regie": "cheerful", "tekst": "There are three of us." },
+        { "id": "r4", "wie": "sam", "regie": "calm", "tekst": "Three. Okay." },
+        { "id": "r5", "wie": "alex", "regie": "hopeful", "tekst": "Is half past ten possible?" },
+        { "id": "r6", "wie": "sam", "regie": "helpful", "tekst": "One moment. Let me look at the list." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “full”?",
+          "opties": [
+            { "id": "a", "tekst": "Vol" },
+            { "id": "b", "tekst": "Gratis", "uitleg": "Gratis is “free”." },
+            { "id": "c", "tekst": "Leeg", "uitleg": "Leeg is het omgekeerde: “empty”." }
+          ],
+          "goed": "a",
+          "uitleg": "Full betekent dat er geen plek meer is.",
+          "woord": "full"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak de vraag van Alex. Hij wil drie plekken boeken.",
+          "delen": [ { "id": "1", "tekst": "Can we" }, { "id": "2", "tekst": "book" }, { "id": "3", "tekst": "full" }, { "id": "4", "tekst": "three places?" } ],
+          "goed": [ "1", "2", "4" ],
+          "uitleg": "Can we book three places? Zo vraag je of iets kan.",
+          "woord": "book"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat wil Alex?",
+          "opties": [
+            { "id": "a", "tekst": "Meedoen met een workshop" },
+            { "id": "b", "tekst": "Een T-shirt kopen", "uitleg": "Alex wil zelf een T-shirt maken. Luister naar de eerste zin." },
+            { "id": "c", "tekst": "Een lokaal schoonmaken", "uitleg": "Dat hoor je niet. Luister naar de eerste zin." }
+          ],
+          "goed": "a",
+          "uitleg": "Alex zegt: “Can we book the T-shirt workshop?”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Met hoeveel mensen komt Alex?",
+          "opties": [
+            { "id": "a", "tekst": "Drie" },
+            { "id": "b", "tekst": "Twee", "uitleg": "Luister naar: “There are … of us.”" },
+            { "id": "c", "tekst": "Vier", "uitleg": "Luister naar: “There are … of us.”" }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “There are three of us.” Alex telt zelf mee."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk op de lijst. Wanneer is er plek voor drie mensen?",
+          "opties": [
+            { "id": "a", "tekst": "10:30", "uitleg": "Bij 10:30 staat “Full”. Daar is geen plek meer." },
+            { "id": "b", "tekst": "11:15", "uitleg": "Dat is het einde van de tweede workshop." },
+            { "id": "c", "tekst": "10:45" }
+          ],
+          "goed": "c",
+          "uitleg": "Bij 10:45 staan drie vrije plekken."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "In welk lokaal is die workshop?",
+          "opties": [
+            { "id": "a", "tekst": "Room 12", "uitleg": "Room 12 staat op de regel van 10:30." },
+            { "id": "b", "tekst": "Room 10", "uitleg": "Dit lokaal staat niet op de lijst." },
+            { "id": "c", "tekst": "Room 14" }
+          ],
+          "goed": "c",
+          "uitleg": "Op dezelfde regel als 10:45 staat Room 14.",
+          "antwoordtaal": "en"
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "alex",
+            "zegt": "Can we come at half past ten?",
+            "vraag": "Kijk op de lijst. Wat zeg je tegen Alex?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, that one is full. We have places at 10:45.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Yes. There are places for you. See you at half past ten!", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "Sorry, no.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "alex",
+            "zegt": "Great! Are there three places?",
+            "vraag": "Kijk nog eens bij 10:30. Daar staat “Full”. Herstel je fout.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, my mistake. It is full. Is 10:45 okay?", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, no problem. You can come with three people.", "reactie": "Are you sure? The list says “Full”.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "alex",
+            "zegt": "Oh no. Is there another time?",
+            "vraag": "Alex wil weten wanneer het wel kan. Zoek een tijd met plek.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "I don’t know.", "reactie": "Can you look at the list, please?", "naar": "m1c" },
+              { "id": "b", "soort": "goed", "tekst": "Yes. We have three places at 10:45.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "alex",
+            "zegt": "10:45 is good. Which room is it?",
+            "vraag": "Zoek het lokaal op de lijst.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It is Room 14.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "It is Room 12.", "naar": "m2b" },
+              { "id": "c", "soort": "mis", "tekst": "Three people.", "reactie": "Yes, three people. But which room is it?", "naar": "m2" }
+            ]
+          },
+          "m2b": {
+            "wie": "alex",
+            "zegt": "Room 12? Is that right for 10:45?",
+            "vraag": "Kijk op de regel van 10:45. Zeg het goede lokaal.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, it is Room 14.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, Room 12.", "reactie": "Hmm. The list says Room 12 is for 10:30.", "naar": "m2b" }
+            ]
+          },
+          "eind": { "wie": "alex", "zegt": "Room 14 at 10:45, for three people. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Nieuwe klant, nieuwe lijst. Er komen nu minder mensen. Kijk goed welke workshop vrij is.",
+        "toon": [ "lijst-2" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "alex",
+            "zegt": "Hello! Can we book the T-shirt workshop?",
+            "vraag": "Je weet nog niet met hoeveel mensen Alex komt. Stel een vraag.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Hi! How many of you are there?", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "Hi! It is in Room 14.", "reactie": "Wait. You don’t know how many we are.", "naar": "s1" },
+              { "id": "c", "soort": "mis", "tekst": "Hi! What’s your favourite colour?", "reactie": "Blue! But can we book a place, please?", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "alex",
+            "zegt": "There are two of us.",
+            "vraag": "Zoek een workshop met twee plekken.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "We have two places at 10:45.", "reactie": "Really? The list says “Full” at 10:45.", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "We have two places at 10:30.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Sorry, everything is full.", "reactie": "But I can see two places on the list.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "alex",
+            "zegt": "Great! Which room is it?",
+            "vraag": "Zeg het lokaal.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It is Room 14. See you at 10:30!", "reactie": "Room 14? Is that right for 10:30?", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "It is Room 12. See you at 10:30!", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "It is free.", "reactie": "That’s nice. But where is it?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "alex", "zegt": "Room 12 at 10:30, for two people. Thanks!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [ "You are Alex.", "There are three of you.", "You want to print T-shirts.", "Ask: What time? Which room?" ],
+            "nl": "Jullie zijn met drie mensen. Vraag hoe laat het kan en in welk lokaal."
+          },
+          "b": {
+            "tekst": [ "You are Sam.", "Ask: How many of you are there?", "Look at the list. Find a free place.", "Say the time and the room." ],
+            "nl": "Vraag met hoeveel mensen Alex komt. Zoek een workshop met plek. Zeg de tijd en het lokaal.",
+            "toon": [ "lijst" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke workshop hebben jullie geboekt?",
+            "opties": [ { "id": "a", "tekst": "10:30 in Room 12", "uitleg": "Die workshop is vol. Praat nog even verder." }, { "id": "b", "tekst": "10:45 in Room 14" } ],
+            "goed": "b",
+            "uitleg": "Klopt. Daar zijn drie plekken."
+          }
+        },
+        {
+          "a": {
+            "tekst": [ "You are Alex.", "There are two of you now.", "You want to print T-shirts.", "Ask: What time? Which room?" ],
+            "nl": "Jullie zijn nu met twee mensen. Vraag hoe laat het kan en in welk lokaal."
+          },
+          "b": {
+            "tekst": [ "You are Sam.", "There is a new list.", "Ask: How many of you are there?", "Say the time and the room." ],
+            "nl": "Er is een nieuwe lijst. Vraag met hoeveel mensen Alex komt. Zeg de tijd en het lokaal.",
+            "toon": [ "lijst-2" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke workshop hebben jullie nu geboekt?",
+            "opties": [ { "id": "a", "tekst": "10:45 in Room 14", "uitleg": "Die workshop is nu vol. Kijk op de nieuwe lijst." }, { "id": "b", "tekst": "10:30 in Room 12" } ],
+            "goed": "b",
+            "uitleg": "Klopt. Daar zijn nu twee plekken."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Booking confirmation",
+        "nl": "Vul de bevestiging voor Alex in. Kijk naar de afspraak uit je gesprek.",
+        "aan": "Alex",
+        "velden": [
+          {
+            "id": "tijd",
+            "label": "Time",
+            "nl": "Tijd",
+            "opties": [ "10:30", "10:45", "11:15" ],
+            "goed": "10:45",
+            "tip": "Hoe laat begint de workshop met drie plekken?"
+          },
+          { "id": "lokaal", "label": "Room", "nl": "Lokaal", "opties": [ "12", "14" ], "goed": "14", "tip": "Kijk op de regel van 10:45." },
+          { "id": "aantal", "label": "Number of people", "nl": "Aantal mensen", "opties": [ "2", "3", "4" ], "goed": "3", "tip": "Alex telt zelf ook mee." }
+        ],
+        "mondeling": "Three places at 10:45 in Room 14."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "The workshop starts at …", "check": [ "De tijd", "Het lokaal", "Het aantal mensen" ] }
+    },
+    "a2": {
+      "id": "dp-a2",
+      "shift": {
+        "rol": "You are Sam. You work at the information desk at the school open day.",
+        "probleem": "Alex wants to join the T-shirt workshop with two friends. The first workshop is already full.",
+        "klaar": "Find a time that works for everyone and send a short confirmation.",
+        "nl": "Je bent Sam en werkt bij de informatiebalie. Alex wil met twee vrienden een T-shirt bedrukken, maar de eerste workshop is vol. Zoek een tijd die voor iedereen past en stuur een korte bevestiging."
+      },
+      "woorden": [ "places-left", "full", "join", "leave", "fit-in", "bring", "confirm", "stay-together" ],
+      "zinnen": [
+        [ "Let me check the list.", "Ik kijk even op de lijst." ],
+        [ "How many of you are there?", "Met hoeveel zijn jullie?" ],
+        [ "Would … work for you?", "Komt … jullie goed uit?" ],
+        [ "Please bring …", "Neem … mee." ]
+      ],
+      "documenten": [
+        {
+          "id": "lijst",
+          "soort": "tabel",
+          "titel": "T-shirt printing | Friday 14 May | 30 minutes per workshop",
+          "nl": "De boekingslijst van de medewerker",
+          "kop": [ "Time", "Room", "Places" ],
+          "rijen": [
+            [ "10:30–11:00", "Room 12", "0 places left" ],
+            [ "10:45–11:15", "Room 14", "3 places left" ],
+            [ "11:00–11:30", "Room 12", "2 places left" ],
+            [ "11:15–11:45", "Room 14", "6 places left" ]
+          ],
+          "onder": [ "Free entry. Bring a plain white T-shirt. Arrive five minutes early." ]
+        }
+      ],
+      "toon": [ "lijst" ],
+      "gesprek": [
+        { "id": "r1", "wie": "alex", "regie": "friendly, slightly out of breath", "tekst": "Hi! Are there any places left for T-shirt printing at half past ten?" },
+        { "id": "r2", "wie": "sam", "regie": "welcoming", "tekst": "Let me check. Is it just for you?" },
+        { "id": "r3", "wie": "alex", "regie": "light laugh", "tekst": "No, there are three of us. Me and two friends." },
+        { "id": "r4", "wie": "sam", "regie": "apologetic", "tekst": "Ah, sorry. That one’s full. Could you come a bit later?" },
+        { "id": "r5", "wie": "alex", "regie": "hesitant", "tekst": "Maybe. We’ve got to leave at half past eleven, though." },
+        { "id": "r6", "wie": "sam", "regie": "reassuring", "tekst": "Right. And do you all want to be in the same group?" },
+        { "id": "r7", "wie": "alex", "regie": "hopeful", "tekst": "Yes, please. Is that possible?" }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “places left” in dit gesprek?",
+          "opties": [
+            { "id": "a", "tekst": "De plek aan de linkerkant", "uitleg": "“Left” kan ook links zijn, maar hier gaat het over plekken die over zijn." },
+            { "id": "b", "tekst": "Mensen die weg zijn", "uitleg": "“They left” is: ze zijn weggegaan. Hier gaat het over plekken." },
+            { "id": "c", "tekst": "Beschikbare plekken" }
+          ],
+          "goed": "c",
+          "uitleg": "“Left” betekent hier: over. Er zijn nog plekken over.",
+          "woord": "places-left"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je wilt weten hoe groot de groep is. Welke vraag stel je?",
+          "opties": [
+            { "id": "a", "tekst": "How many of you are there?" },
+            { "id": "b", "tekst": "How old are you?", "uitleg": "Nu vraag je hoe oud iemand is." },
+            { "id": "c", "tekst": "How long are you staying?", "uitleg": "Nu vraag je hoelang iemand blijft." },
+            { "id": "d", "tekst": "How much is it?", "uitleg": "Nu vraag je naar de prijs." }
+          ],
+          "goed": "a",
+          "uitleg": "Met “How many …” vraag je naar een aantal.",
+          "woord": "join",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom komt Alex naar de balie?",
+          "opties": [
+            { "id": "a", "tekst": "Om een T-shirt te kopen", "uitleg": "Alex wil zelf een T-shirt bedrukken. Luister naar de eerste zin." },
+            { "id": "b", "tekst": "Om met vrienden een workshop te boeken" },
+            { "id": "c", "tekst": "Om vrienden te zoeken die kwijt zijn", "uitleg": "De vrienden willen ook meedoen. Ze zijn niet kwijt." }
+          ],
+          "goed": "b",
+          "uitleg": "Alex vraagt of er nog plek is bij T-shirt printing.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Hoeveel mensen willen meedoen?",
+          "opties": [
+            { "id": "a", "tekst": "Drie" },
+            { "id": "b", "tekst": "Twee", "uitleg": "Dat zijn alleen de vrienden. Alex doet zelf ook mee." },
+            { "id": "c", "tekst": "Vier", "uitleg": "Luister nog eens naar: “Me and two friends.”" }
+          ],
+          "goed": "a",
+          "uitleg": "Alex zegt: “There are three of us. Me and two friends.” Alex telt dus mee."
+        },
+        {
+          "id": "l2",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wanneer moeten ze vertrekken?",
+          "opties": [
+            { "id": "a", "tekst": "Om 10:30", "uitleg": "Dat is de tijd van de eerste workshop. Die is vol." },
+            { "id": "b", "tekst": "Om 11:00", "uitleg": "Luister naar: “We’ve got to leave at …”" },
+            { "id": "c", "tekst": "Om 11:30" }
+          ],
+          "goed": "c",
+          "uitleg": "“Half past eleven” is half twaalf. Het is de vertrektijd."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke workshop past bij alle voorwaarden?",
+          "opties": [
+            { "id": "a", "tekst": "11:00–11:30 in lokaal 12", "uitleg": "Om 11:00 zijn er maar twee plekken. Ze zijn met drie." },
+            { "id": "b", "tekst": "11:15–11:45 in lokaal 14", "uitleg": "Er is plek genoeg, maar deze workshop eindigt te laat." },
+            { "id": "c", "tekst": "10:30–11:00 in lokaal 12", "uitleg": "Bij deze workshop zijn nul plekken over." },
+            { "id": "d", "tekst": "10:45–11:15 in lokaal 14" }
+          ],
+          "goed": "d",
+          "uitleg": "Er zijn drie plekken, en de workshop is klaar voor half twaalf."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoe laat moeten ze bij het lokaal zijn?",
+          "opties": [
+            { "id": "a", "tekst": "Om 10:45", "uitleg": "Dan begint de workshop al. Lees de regel onder de lijst." },
+            { "id": "b", "tekst": "Om 10:40" },
+            { "id": "c", "tekst": "Om 10:50", "uitleg": "Dat is vijf minuten te laat." }
+          ],
+          "goed": "b",
+          "uitleg": "Onder de lijst staat: kom vijf minuten eerder. Dus vijf minuten voor 10:45."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "alex",
+            "zegt": "So, can you fit us in somewhere?",
+            "vraag": "Bied een workshop aan. Let op het aantal plekken en op de vertrektijd.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "I can fit you in at eleven.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Yes. I can fit all three of you in at a quarter to eleven.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "There’s lots of space at a quarter past eleven, for all of you.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "alex",
+            "zegt": "Great! Are there three places?",
+            "vraag": "Kijk naar de lijst: om 11:00 zijn er twee plekken. Herstel het beleefd.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Yes, I think so. It’s never really busy at eleven, so you’ll probably be fine together.",
+                "reactie": "You think so? Could you check the list, please?",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "I’m sorry, there are only two. But there are three places at a quarter to eleven.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "One of you can wait outside.", "reactie": "Oh. We’d really like to stay together.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "alex",
+            "zegt": "Hmm. We have to leave at half past eleven. When does it finish?",
+            "vraag": "Die workshop eindigt om 11:45. Zoek een tijd die wel past.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, that’s too late for you. What about a quarter to eleven? It finishes at a quarter past.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "You can leave a bit early.", "reactie": "But then our T-shirts aren’t finished!", "naar": "m1c" },
+              { "id": "c", "soort": "mis", "tekst": "It finishes at half past eleven.", "reactie": "Are you sure? The list says 11:45.", "naar": "m1c" }
+            ]
+          },
+          "m2": {
+            "wie": "alex",
+            "zegt": "Perfect! Do we need to bring anything?",
+            "vraag": "Lees de laatste regel van de boekingslijst.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes, please bring a plain white T-shirt each.", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "No, everything’s included.", "naar": "m2b" },
+              { "id": "c", "soort": "mis", "tekst": "Yes, please bring some money. You pay at the door.", "naar": "m2c" }
+            ]
+          },
+          "m2b": {
+            "wie": "alex",
+            "zegt": "Oh, nice. So you’ve got T-shirts for us?",
+            "vraag": "Kijk nog eens naar de laatste regel van de lijst. Herstel de fout beleefd.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Maybe. I’m not sure.", "reactie": "Could you have a look? We don’t want to come without one.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, I made a mistake. You do need to bring a plain white T-shirt.", "naar": "m3" }
+            ]
+          },
+          "m2c": {
+            "wie": "alex",
+            "zegt": "Oh. How much is it?",
+            "vraag": "Op de lijst staat “Free entry”. Wat moeten ze wel meenemen?",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Five euros each.", "reactie": "Five euros? The poster says “Free entry”.", "naar": "m2c" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, it’s free. You only need to bring a plain white T-shirt each.", "naar": "m3" }
+            ]
+          },
+          "m3": {
+            "wie": "alex",
+            "zegt": "No problem. And where do we have to go?",
+            "vraag": "Noem het lokaal en zeg hoe laat ze er moeten zijn.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Room 12, the same room as the first workshop. Please be there at 10:45.",
+                "reactie": "Room 12? I thought 10:45 was in another room.",
+                "naar": "m3"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Just follow the other people.", "reactie": "There are people everywhere! Which room is it?", "naar": "m3" },
+              { "id": "c", "soort": "goed", "tekst": "Room 14. Please be there at 10:40, five minutes early.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "alex", "zegt": "Room 14 at 10:40, with our own T-shirts. Thanks for your help!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er is een vriend bij gekomen, en de groep heeft nu meer tijd. Begin opnieuw met vragen. De oude afspraak telt niet meer.",
+        "toon": [ "lijst" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "alex",
+            "zegt": "Hi! We’d like to join the T-shirt workshop, please.",
+            "vraag": "Wat moet je eerst weten voordat je iets kunt aanbieden?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sure. How many of you are there, and when do you have to leave?", "naar": "s2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Sure. I’ve got you down for a quarter to eleven in Room 14, with three places.",
+                "reactie": "That’s quick! But you don’t know how many we are.",
+                "naar": "s1"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Sure. What’s your phone number?",
+                "reactie": "Er, do you need that for a workshop? Can you check the places first?",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "alex",
+            "zegt": "There are four of us now. We can stay until twelve.",
+            "vraag": "Zoek een workshop met vier plekken.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Then a quarter past eleven is perfect. There are six places left.", "naar": "s3" },
+              { "id": "b", "soort": "mis", "tekst": "Then a quarter to eleven is perfect.", "reactie": "Are there four places? I can only see three.", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "Then two of you can go at eleven.", "reactie": "And the other two? We want to stay together.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "alex",
+            "zegt": "Brilliant. When should we be there?",
+            "vraag": "Vijf minuten eerder, en in welk lokaal?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Please be at Room 14 at 10:40.", "reactie": "But that’s much too early for a quarter past eleven.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Please be at Room 12 at a quarter past eleven.",
+                "reactie": "Is it Room 12? Could you check the list?",
+                "naar": "s3"
+              },
+              { "id": "c", "soort": "goed", "tekst": "Please be at Room 14 at ten past eleven.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "alex", "zegt": "Room 14 at ten past eleven, with four of us. See you later!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Alex. You and two friends want to print your own T-shirts.",
+              "You arrive at 10:15. You have to leave at 11:30.",
+              "You want to stay together.",
+              "Find out if you need to bring a T-shirt. Make sure you know where to go."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Sam. Find out how many people want to join and when they have to leave.",
+              "Check your booking sheet. Offer a time that works for everyone.",
+              "Confirm the room and tell the visitor what to bring."
+            ],
+            "toon": [ "lijst" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke workshop hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "11:00–11:30 in lokaal 12", "uitleg": "Daar zijn maar twee plekken. Praat nog even verder." },
+              { "id": "b", "tekst": "11:15–11:45 in lokaal 14", "uitleg": "Dan zijn ze te laat klaar. Ze moeten om 11:30 weg." },
+              { "id": "c", "tekst": "10:45–11:15 in lokaal 14" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Drie plekken, en op tijd klaar."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Alex. Another friend wants to come too, so there are four of you now.",
+              "You can stay until 12:00.",
+              "You still want to stay together.",
+              "Ask what time you should be there."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Sam. The visitor has new plans, so start again with your questions.",
+              "Check your booking sheet. Offer a time that works for everyone.",
+              "Confirm the room and the time they should be there."
+            ],
+            "toon": [ "lijst" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke workshop hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "11:15–11:45 in lokaal 14" },
+              { "id": "b", "tekst": "10:45–11:15 in lokaal 14", "uitleg": "Daar zijn drie plekken. Ze zijn nu met vier." },
+              { "id": "c", "tekst": "11:00–11:30 in lokaal 12", "uitleg": "Daar zijn maar twee plekken." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Alleen hier zijn vier plekken. Ze moeten er om 11:10 zijn."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Booking form",
+        "nl": "Vul het boekingsformulier in. Schrijf daarna een korte bevestiging aan Alex.",
+        "aan": "Alex",
+        "velden": [
+          { "id": "aantal", "label": "Number of people", "goed": "3", "ook": [ "three" ], "tip": "Alex telt zelf ook mee." },
+          { "id": "tijd", "label": "Start time", "goed": "10:45", "tip": "Schrijf de begintijd zo: 10:30." },
+          { "id": "lokaal", "label": "Room", "goed": "14", "ook": [ "room 14" ], "tip": "Kijk op dezelfde regel als de tijd." },
+          { "id": "er-zijn", "label": "Be there at", "goed": "10:40", "tip": "Vijf minuten voor het begin." }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Stuur Alex een bevestiging. Zet erin: het aantal plekken, de dag, de tijd, het lokaal en wat ze moeten meenemen.",
+          "starters": [ "Hi Alex, I’ve booked …", "It starts at …", "Please be there at …", "Please bring …" ],
+          "check": [
+            "Ik noem het aantal plekken en de dag.",
+            "De tijd en het lokaal kloppen met de boekingslijst.",
+            "Alex weet hoe laat hij er moet zijn.",
+            "Alex weet wat hij moet meenemen.",
+            "Mijn bericht is vriendelijk en heeft een groet."
+          ]
+        }
+      },
+      "exit": {
+        "nl": "Een nieuwe bezoeker komt aan je balie. Schrijf één zin waarmee je vraagt met hoeveel mensen hij komt.",
+        "begin": "",
+        "check": [ "Wie en met hoeveel?", "Welke dag en hoe laat?", "Waar?", "Wat moeten ze meenemen?" ]
+      }
+    },
+    "b1": {
+      "id": "dp-b1",
+      "shift": {
+        "rol": "You are Sam. You run the information desk at the school open day.",
+        "probleem": "Alex wants three places in the 10:45 workshop. Just before you book them, someone else takes one of the places.",
+        "klaar": "Explain what has changed, discuss the options and send a clear message about what you agreed.",
+        "nl": "Net voor je boekt, neemt iemand anders een plek. Leg uit wat er is veranderd, bespreek de keuzes en schrijf op wat jullie afspreken."
+      },
+      "woorden": [ "waiting-list", "instead", "guarantee", "stay-together", "leave", "confirm", "fit-in", "join" ],
+      "zinnen": [
+        [ "I’m afraid something has changed.", "Er is helaas iets veranderd." ],
+        [ "The advantage is that …", "Het voordeel is dat …" ],
+        [ "It’s up to you.", "Jij mag het zeggen." ]
+      ],
+      "documenten": [
+        {
+          "id": "lijst",
+          "soort": "tabel",
+          "titel": "T-shirt printing | Friday 14 May | updated at 10:20",
+          "nl": "De boekingslijst, net bijgewerkt",
+          "kop": [ "Time", "Room", "Places" ],
+          "rijen": [
+            [ "10:30–11:00", "Room 12", "0 places left" ],
+            [ "10:45–11:15", "Room 14", "2 places left" ],
+            [ "11:00–11:30", "Room 12", "2 places left" ],
+            [ "11:15–11:45", "Room 14", "6 places left" ]
+          ],
+          "onder": [ "Free entry. Bring a plain white T-shirt. Arrive five minutes early." ]
+        },
+        {
+          "id": "extra",
+          "soort": "tabel",
+          "titel": "Extra options",
+          "nl": "Wat je nog meer kunt aanbieden",
+          "kop": [ "Option", "Details" ],
+          "rijen": [
+            [ "Waiting list 10:45", "You may get a place if someone does not come. No guarantee. Come back at 10:40." ],
+            [ "Poster design", "10:45–11:15, Room 9, 4 places left. Free. Paper and pens are there." ]
+          ]
+        }
+      ],
+      "toon": [ "lijst", "extra" ],
+      "gesprek": [
+        { "id": "r1", "wie": "alex", "regie": "cheerful", "tekst": "Hi, it’s Alex again. We’d like to do the workshop at a quarter to eleven, please." },
+        { "id": "r2", "wie": "sam", "regie": "friendly", "tekst": "For the three of you?" },
+        { "id": "r3", "wie": "alex", "regie": "relaxed", "tekst": "That’s right. We have to leave at half past eleven, so that’s perfect for us." },
+        { "id": "r4", "wie": "sam", "regie": "surprised, apologetic", "tekst": "Oh, I’m sorry. Someone has just booked one of those places." },
+        { "id": "r5", "wie": "alex", "regie": "disappointed", "tekst": "Really? We promised my friend we’d make T-shirts together. It’s his birthday." },
+        { "id": "r6", "wie": "sam", "regie": "sympathetic", "tekst": "I understand. What matters more to you, the T-shirts or staying together?" },
+        { "id": "r7", "wie": "alex", "regie": "thoughtful", "tekst": "Good question. Staying together, I think. But I’d like to hear all the options first." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Your colleague says: “I can’t guarantee a place.” What does that mean?",
+          "opties": [
+            { "id": "a", "tekst": "There is no place at all.", "uitleg": "Er kan nog wel een plek komen. Het is alleen niet zeker." },
+            { "id": "b", "tekst": "It is possible, but not certain." },
+            { "id": "c", "tekst": "The place is booked.", "uitleg": "Dan was het juist wel zeker." }
+          ],
+          "goed": "b",
+          "uitleg": "Zonder garantie is het dus nog niet zeker.",
+          "woord": "guarantee"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the sentence: “T-shirt printing is full. Would you like to make a poster …?”",
+          "opties": [
+            { "id": "a", "tekst": "already", "uitleg": "“Already” is al. Dat past niet in dit aanbod." },
+            { "id": "b", "tekst": "together", "uitleg": "“Together” is samen. Je biedt hier iets anders aan." },
+            { "id": "c", "tekst": "instead" }
+          ],
+          "goed": "c",
+          "uitleg": "“Instead” betekent: in plaats daarvan.",
+          "woord": "instead"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What is the problem?",
+          "opties": [
+            { "id": "a", "tekst": "Alex and his friends are too late.", "uitleg": "Ze zijn op tijd. Er is iets anders gebeurd." },
+            { "id": "b", "tekst": "The workshop has been cancelled.", "uitleg": "De workshop gaat door, maar er is een plek minder." },
+            { "id": "c", "tekst": "One of the three places has just gone." }
+          ],
+          "goed": "c",
+          "uitleg": "Sam zegt: “Someone has just booked one of those places.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What is most important to Alex?",
+          "opties": [
+            { "id": "a", "tekst": "Printing a T-shirt", "uitleg": "Dat wil hij ook graag, maar luister naar zijn antwoord op de laatste vraag van Sam." },
+            { "id": "b", "tekst": "Finishing before eleven", "uitleg": "Ze moeten om half twaalf weg, niet om elf uur." },
+            { "id": "c", "tekst": "Staying together" }
+          ],
+          "goed": "c",
+          "uitleg": "Alex zegt: “Staying together, I think.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Why is the 11:15 workshop not a good solution?",
+          "opties": [
+            { "id": "a", "tekst": "It finishes after they have to leave." },
+            { "id": "b", "tekst": "There are not enough places.", "uitleg": "Er zijn zes plekken. Kijk naar de eindtijd." },
+            { "id": "c", "tekst": "It is in a different room.", "uitleg": "Het lokaal is geen probleem. Kijk naar de eindtijd." }
+          ],
+          "goed": "a",
+          "uitleg": "De workshop eindigt om 11:45. Zij moeten om 11:30 weg."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Which option gives all three of them a definite place before 11:30?",
+          "opties": [
+            { "id": "a", "tekst": "The waiting list for 10:45", "uitleg": "Een wachtlijst is geen bevestigde plek." },
+            { "id": "b", "tekst": "T-shirt printing at 11:00", "uitleg": "Daar zijn maar twee plekken." },
+            { "id": "c", "tekst": "Poster design at 10:45" }
+          ],
+          "goed": "c",
+          "uitleg": "Daar zijn vier plekken en je bent klaar om 11:15."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "alex",
+            "zegt": "So the T-shirt workshop at a quarter to eleven is off?",
+            "vraag": "Leg uit wat er precies is veranderd. Wees eerlijk en vriendelijk.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "No, it’s fine. Just come with the three of you at 10:45. There’s always room for one more person.", "naar": "m1b" },
+              { "id": "b", "soort": "mis", "tekst": "Yes. You should have booked earlier.", "naar": "m1c" },
+              { "id": "c", "soort": "goed", "tekst": "Not completely. There are two places left, but you need three. I’m sorry about that.", "naar": "m2" }
+            ]
+          },
+          "m1b": {
+            "wie": "alex",
+            "zegt": "Oh, so there are three places after all?",
+            "vraag": "Er zijn twee plekken. Beloof niets wat je niet kunt waarmaken.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I’m sorry, that was wrong. There are only two places left, so we need another plan.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Three people will probably fit.",
+                "reactie": "Probably? I don’t want to disappoint my friend on his birthday.",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "alex",
+            "zegt": "That’s not very helpful. I’m asking you now, aren’t I?",
+            "vraag": "Alex is teleurgesteld. Toon begrip en leg uit wat er is.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right, I’m sorry. Two places are left. Let me show you what else we can do.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Well, those are the rules. People who book early get a place, and people who book late don’t.",
+                "reactie": "I understand the rules. I’d just like some help.",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "alex",
+            "zegt": "We want to stay together, and we have to leave at half past eleven. What are our options?",
+            "vraag": "Kies een aanbod en noem ook het nadeel. Er is meer dan één goede oplossing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I can put the three of you on the waiting list for 10:45, but I can’t guarantee a place.", "naar": "m3b" },
+              { "id": "b", "soort": "goed", "tekst": "You could all do Poster design at 10:45. There’s space for everyone, but you won’t make a T-shirt.", "naar": "m3a" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "You could do the T-shirt workshop at a quarter past eleven. There’s plenty of space, and you can stay together.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "alex",
+            "zegt": "But that one finishes at a quarter to twelve. We’ll miss our bus.",
+            "vraag": "Deze workshop eindigt te laat. Bied iets aan dat wel past.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right, that’s too late. Poster design at 10:45 has space for all three of you.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "You’re right, sorry. I can put you on the waiting list for 10:45, without a guarantee.", "naar": "m3b" },
+              { "id": "c", "soort": "mis", "tekst": "Can’t you take a later bus?", "reactie": "No, sorry. My mum is waiting for us.", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "alex",
+            "zegt": "Posters could be fun too. Is that a definite booking, or do we have to wait?",
+            "vraag": "Is deze boeking zeker? Kijk bij de extra opties.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "You’ll see when you get there.", "reactie": "I’d like to be sure, please. Can you book it now?", "naar": "m3a" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "It’s definite. Please go to Room 14 at 10:40, and you can start with your poster straight away.",
+                "reactie": "Room 14? Isn’t that the T-shirt workshop?",
+                "naar": "m3a"
+              },
+              { "id": "c", "soort": "goed", "tekst": "It’s definite. I’ll book three places in Room 9. Please be there at 10:40.", "naar": "eind-poster" }
+            ]
+          },
+          "m3b": {
+            "wie": "alex",
+            "zegt": "Okay, let’s take the risk. So we’ve got a place at 10:45?",
+            "vraag": "Een wachtlijst is geen bevestigde reservering. Maak dat duidelijk.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "Not yet. Come back at 10:40. If there still aren’t three places, you can do Poster design.",
+                "naar": "eind-wachtlijst"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Yes, you’re booked.", "reactie": "So it’s certain? You said there was no guarantee.", "naar": "m3b" },
+              { "id": "c", "soort": "mis", "tekst": "I don’t know. Just wait and see.", "reactie": "When should we come back? And what if it’s full?", "naar": "m3b" }
+            ]
+          },
+          "eind-poster": { "wie": "alex", "zegt": "Great. Three places for Poster design, Room 9, 10:40. My friend will like that. Thanks!", "einde": "poster" },
+          "eind-wachtlijst": { "wie": "alex", "zegt": "Fair enough. We’ll be back at 10:40, and we’ve got a plan B. Thanks for being honest!", "einde": "wachtlijst" }
+        }
+      },
+      "solo": {
+        "nl": "Laatste wijziging: de groep is kleiner geworden en wil eerder weg. Vraag door en kijk opnieuw op de lijst.",
+        "toon": [ "lijst", "extra" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "alex",
+            "zegt": "Hi, it’s me again. Our plans have changed. Can we still make T-shirts?",
+            "vraag": "Vraag precies wat er is veranderd voordat je iets belooft.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Of course. I’ll book three places at a quarter to eleven. You don’t have to do anything else.",
+                "reactie": "Hang on. We’re not three any more.",
+                "naar": "s1"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Let’s see. How many of you are there now, and what time do you have to leave?", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "No, I told you. It’s full.", "reactie": "But we’re a smaller group now. Could you check again?", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "alex",
+            "zegt": "Just the two of us. One friend went home. But we have to leave at twenty past eleven.",
+            "vraag": "Bij twee workshops zijn twee plekken. Welke is op tijd klaar?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Good news. There are two places at eleven o’clock.",
+                "reactie": "When does it finish? We have to leave at twenty past eleven.",
+                "naar": "s2"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "I can put you on the waiting list.",
+                "reactie": "Why? There are two of us and two places, aren’t there?",
+                "naar": "s2"
+              },
+              { "id": "c", "soort": "goed", "tekst": "Good news. The 10:45 workshop has two places, and it finishes at a quarter past eleven.", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "alex",
+            "zegt": "Fantastic. So it isn’t a waiting list this time?",
+            "vraag": "Bevestig de boeking en noem de laatste details.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Well, I can’t guarantee it.",
+                "reactie": "But there are two places left, and you’ve just booked them. Haven’t you?",
+                "naar": "s3"
+              },
+              { "id": "b", "soort": "goed", "tekst": "No, it’s a confirmed booking. Room 14 at 10:40, and bring a plain white T-shirt each.", "naar": "eind" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "No, it’s confirmed. Room 14 at 10:40. You don’t have to bring anything, because everything you need is there.",
+                "reactie": "Even the T-shirts? The list says something else.",
+                "naar": "s3"
+              }
+            ]
+          },
+          "eind": { "wie": "alex", "zegt": "Confirmed for two, Room 14, 10:40, with our own T-shirts. You’re a star!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Alex. You want three places in the T-shirt workshop at 10:45. One of your friends has his birthday today.",
+              "You have to leave at 11:30, because someone is waiting for you.",
+              "You want to make T-shirts, but you also want to stay together. Decide what matters more.",
+              "Ask what happens if something isn’t certain."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Sam. One of the places at 10:45 has just gone, so tell the visitor what has changed.",
+              "Ask what is most important. Discuss at least two options.",
+              "Explain the good and the bad side of each option. Don’t promise anything you can’t guarantee.",
+              "Repeat what you have agreed."
+            ],
+            "toon": [ "lijst", "extra" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which agreement did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "Poster design at 10:45, or the waiting list without a guarantee" },
+              { "id": "b", "tekst": "T-shirt printing at 11:00 for three people", "uitleg": "Om 11:00 zijn er twee plekken, niet drie." },
+              { "id": "c", "tekst": "T-shirt printing at 11:15", "uitleg": "Die eindigt om 11:45. Dat is te laat." }
+            ],
+            "goed": "a",
+            "uitleg": "Allebei kan. Bij de wachtlijst moet Alex weten dat het nog niet zeker is."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Alex. One friend has gone home, so there are only two of you now.",
+              "You have to leave at 11:20.",
+              "Now the T-shirts are the most important thing.",
+              "Make sure that your booking is definite."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Sam. The visitor’s plans have changed, so ask your questions again.",
+              "Check every start time and every finish time.",
+              "Say clearly if the booking is confirmed or not."
+            ],
+            "toon": [ "lijst", "extra" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which workshop works now?",
+            "opties": [
+              { "id": "a", "tekst": "T-shirt printing at 10:45" },
+              { "id": "b", "tekst": "T-shirt printing at 11:00", "uitleg": "Er is plek, maar deze eindigt pas om 11:30." },
+              { "id": "c", "tekst": "Poster design at 10:45", "uitleg": "Dit kan, maar nu kan een T-shirt ook. En dat wil Alex het liefst." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Twee plekken, en klaar om 11:15."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Booking form",
+        "nl": "Vul in wat jullie hebben afgesproken. Schrijf daarna een duidelijk bericht aan Alex.",
+        "aan": "Alex",
+        "uitkomsten": { "poster": "Poster design om 10:45", "wachtlijst": "De wachtlijst voor T-shirt printing" },
+        "velden": [
+          {
+            "id": "status",
+            "label": "Status",
+            "opties": [ "Confirmed", "Not confirmed yet" ],
+            "goed": { "poster": "Confirmed", "wachtlijst": "Not confirmed yet" },
+            "tip": "Is de plek zeker?"
+          },
+          { "id": "aantal", "label": "Number of people", "goed": "3", "ook": [ "three" ], "tip": "Alex en twee vrienden." },
+          { "id": "lokaal", "label": "Room", "goed": { "poster": "9", "wachtlijst": "14" }, "tip": "Kijk op de lijst of bij de extra opties." },
+          { "id": "er-zijn", "label": "Be there / come back at", "goed": "10:40", "tip": "Vijf minuten voor het begin." }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf Alex een beleefd bericht. Leg uit wat er is veranderd, wat jullie hebben gekozen en waarom. Zeg duidelijk of het zeker is.",
+          "starters": [ "I’m sorry that …", "You told me that …, so …", "Please note that …" ],
+          "check": [
+            "Ik leg uit wat er is veranderd.",
+            "Ik noem de keuze en de reden.",
+            "Het is duidelijk of de plek zeker is.",
+            "Tijd, lokaal en aantal kloppen.",
+            "Mijn toon is beleefd en vriendelijk."
+          ]
+        },
+        "model": {
+          "poster": "Hi Alex,\n\nI’m sorry that one of the places for T-shirt printing went just before I could book it. You told me that staying together is the most important thing, so I’ve booked three places at Poster design for you instead. This booking is confirmed.\n\nThe workshop is on Friday 14 May from 10:45 to 11:15 in Room 9, so you can leave in time. Please be there at 10:40. It’s free, and paper and pens are there. Have fun, and happy birthday to your friend!\n\nSam",
+          "wachtlijst": "Hi Alex,\n\nI’m sorry that one of the places for T-shirt printing went just before I could book it. You and your two friends are now on the waiting list for the workshop at 10:45 in Room 14. Please note that this is not a booking, so I can’t guarantee your places.\n\nPlease come back to the information desk at 10:40. If there aren’t three places, you can still do Poster design in Room 9 together. Don’t forget to bring a plain white T-shirt each.\n\nSam"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één beleefde Engelse zin waarin je zegt dat iets niet zeker is.",
+        "begin": "",
+        "check": [ "Wat is er veranderd?", "Wat hebben jullie gekozen?", "Is het zeker of niet?", "Waar en hoe laat?" ]
+      }
+    }
+  }
+}

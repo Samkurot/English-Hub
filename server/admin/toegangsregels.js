@@ -151,6 +151,7 @@ const PADEN = [
   [/^luisteren\/(?!overzicht\.)[a-z0-9-]+\.(?:json|mp3|pdf)$/, () => 'verzameling:listening'],
   [/^taaldorp\/(?!overzicht\.)[a-z-]+\.json$/, () => 'verzameling:taaldorp'],
   [/^isk\/(?:lessen|docent)\/[a-z0-9-]+\.json$/, () => 'verzameling:isk'],
+  [/^vocational\/(?:lessen|docent)\/[a-z0-9-]+\.json$/, () => 'verzameling:vocational'],
   [/^(?:generator\.html|js\/generator\.js)$/, () => 'tool:generator-werkblad'],
   [/^(?:generator-tekst\.html|js\/tekstgenerator\.js)$/, () => 'tool:generator-tekst'],
 ];

@@ -1,0 +1,1238 @@
+{
+  "id": "pie-missing-parts",
+  "profiel": "pie",
+  "versie": 1,
+  "titel": "The missing parts",
+  "nl": "Een levering die niet klopt",
+  "taak": "Zoek uit wat er ontbreekt en regel het met de leverancier.",
+  "eind": "een bericht met artikelcode, aantal en bezorgmoment",
+  "werkplek": "Het magazijn van het praktijklokaal",
+  "achtergrond": "zacht geluid van een werkplaats: een karretje, een doos die opengaat",
+  "personen": {
+    "ben": { "naam": "Ben", "rol": "Supplier, Toolbox Direct", "stem": "m", "toon": 0.95 },
+    "noor": { "naam": "Noor", "rol": "Stockroom assistant", "stem": "v", "toon": 1.05 }
+  },
+  "jij": "noor",
+  "woorden": {
+    "order": { "en": "order", "nl": "bestelling", "zin": "Our order is not complete.", "zinNl": "Onze bestelling is niet compleet.", "beeld": "doos" },
+    "switch": { "en": "light switch", "nl": "lichtschakelaar", "zin": "Two light switches are missing.", "zinNl": "Er ontbreken twee lichtschakelaars.", "beeld": "schakelaar" },
+    "bulb": { "en": "light bulb", "nl": "gloeilamp", "zin": "We ordered ten light bulbs.", "zinNl": "We hebben tien lampen besteld.", "beeld": "lamp" },
+    "gloves": {
+      "en": "safety gloves",
+      "nl": "veiligheidshandschoenen",
+      "zin": "The safety gloves are here.",
+      "zinNl": "De veiligheidshandschoenen zijn er.",
+      "beeld": "handschoen"
+    },
+    "missing": { "en": "missing", "nl": "ontbreekt, niet aanwezig", "zin": "What is missing?", "zinNl": "Wat ontbreekt er?", "beeld": "mist" },
+    "deliver": { "en": "to deliver", "nl": "bezorgen, leveren", "zin": "Can you deliver on Wednesday?", "zinNl": "Kunt u woensdag bezorgen?", "beeld": "bus" },
+    "item-code": { "en": "item code", "nl": "artikelcode", "zin": "The item code is SW-04.", "zinNl": "De artikelcode is SW-04." },
+    "order-form": { "en": "order form", "nl": "bestelbon", "zin": "I’ll check the order form.", "zinNl": "Ik kijk op de bestelbon." },
+    "delivery-note": { "en": "delivery note", "nl": "pakbon", "zin": "The delivery note says six.", "zinNl": "Op de pakbon staat zes." },
+    "compare": { "en": "to compare", "nl": "vergelijken", "zin": "I’ll compare the two lists.", "zinNl": "Ik vergelijk de twee lijsten." },
+    "received": { "en": "we received", "nl": "we hebben ontvangen", "zin": "We received six switches.", "zinNl": "We hebben zes schakelaars ontvangen." },
+    "in-stock": { "en": "in stock", "nl": "op voorraad", "zin": "We have two in stock.", "zinNl": "We hebben er twee op voorraad." },
+    "extra-cost": { "en": "extra cost", "nl": "extra kosten", "zin": "Is there an extra cost?", "zinNl": "Zijn er extra kosten?" },
+    "in-two-parts": { "en": "in two parts", "nl": "in twee delen", "zin": "You can deliver it in two parts.", "zinNl": "U kunt het in twee delen bezorgen." },
+    "can-wait": { "en": "it can wait", "nl": "het heeft geen haast", "zin": "The gloves can wait.", "zinNl": "De handschoenen hebben geen haast." }
+  },
+  "versies": {
+    "a1": {
+      "id": "pie-a1",
+      "shift": {
+        "rol": "You are Noor. You work in the school stockroom.",
+        "probleem": "A box is here, but something is missing.",
+        "klaar": "Fill in the item code, the number and the delivery day.",
+        "nl": "Je bent Noor en werkt in het magazijn van school. Er is een doos bezorgd, maar er ontbreekt iets. Bel de leverancier."
+      },
+      "woorden": [ "order", "switch", "bulb", "gloves", "missing", "deliver" ],
+      "zinnen": [
+        [ "… is missing.", "… ontbreekt." ],
+        [ "The code is …", "De code is …" ],
+        [ "Can you deliver on …?", "Kunt u op … bezorgen?" ],
+        [ "We need it on …", "We hebben het nodig op …" ]
+      ],
+      "documenten": [
+        {
+          "id": "bestelbon",
+          "soort": "tabel",
+          "titel": "Order form 2047",
+          "nl": "Bestelbon: dit is besteld",
+          "kop": [ "Item", "Code", "Ordered" ],
+          "rijen": [
+            [ { "beeld": "schakelaar", "tekst": "Light switch" }, "SW-04", "5" ],
+            [ { "beeld": "lamp", "tekst": "Light bulb" }, "LB-12", "10" ],
+            [ { "beeld": "handschoen", "tekst": "Safety gloves" }, "GL-08", "4" ]
+          ]
+        },
+        {
+          "id": "pakbon",
+          "soort": "tabel",
+          "titel": "Delivery note 2047",
+          "nl": "Pakbon: dit zit in de doos",
+          "kop": [ "Item", "Code", "In the box" ],
+          "rijen": [
+            [ { "beeld": "schakelaar", "tekst": "Light switch" }, "SW-04", "3" ],
+            [ { "beeld": "lamp", "tekst": "Light bulb" }, "LB-12", "10" ],
+            [ { "beeld": "handschoen", "tekst": "Safety gloves" }, "GL-08", "4" ]
+          ]
+        },
+        {
+          "id": "bestelbon-2",
+          "soort": "tabel",
+          "titel": "Order form 2051",
+          "nl": "Bestelbon voor ronde 2: school bestelt hetzelfde nog een keer",
+          "kop": [ "Item", "Code", "Ordered" ],
+          "rijen": [
+            [ { "beeld": "schakelaar", "tekst": "Light switch" }, "SW-04", "5" ],
+            [ { "beeld": "lamp", "tekst": "Light bulb" }, "LB-12", "10" ],
+            [ { "beeld": "handschoen", "tekst": "Safety gloves" }, "GL-08", "4" ]
+          ]
+        },
+        {
+          "id": "pakbon-2",
+          "soort": "tabel",
+          "titel": "Delivery note 2051",
+          "nl": "Pakbon voor ronde 2: een andere doos",
+          "kop": [ "Item", "Code", "In the box" ],
+          "rijen": [
+            [ { "beeld": "schakelaar", "tekst": "Light switch" }, "SW-04", "5" ],
+            [ { "beeld": "lamp", "tekst": "Light bulb" }, "LB-12", "7" ],
+            [ { "beeld": "handschoen", "tekst": "Safety gloves" }, "GL-08", "4" ]
+          ]
+        }
+      ],
+      "toon": [ "bestelbon", "pakbon" ],
+      "gesprek": [
+        { "id": "r1", "wie": "ben", "regie": "friendly", "tekst": "Toolbox Direct, this is Ben." },
+        { "id": "r2", "wie": "noor", "regie": "polite", "tekst": "Hello, this is Noor from the school. Our order is not complete." },
+        { "id": "r3", "wie": "ben", "regie": "concerned", "tekst": "Oh, sorry. What is missing?" },
+        { "id": "r4", "wie": "noor", "regie": "calm", "tekst": "Some light switches." },
+        { "id": "r5", "wie": "ben", "regie": "helpful", "tekst": "Okay. When do you need them?" },
+        { "id": "r6", "wie": "noor", "regie": "clear", "tekst": "On Thursday. We have a lesson." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “missing”?",
+          "opties": [
+            { "id": "a", "tekst": "Kapot", "uitleg": "Kapot is “broken”." },
+            { "id": "b", "tekst": "Klaar", "uitleg": "Klaar is “ready”." },
+            { "id": "c", "tekst": "Ontbreekt" }
+          ],
+          "goed": "c",
+          "uitleg": "Er zit iets niet in de doos dat er wel in moet zitten.",
+          "woord": "missing"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten of Ben op woensdag kan bezorgen.",
+          "delen": [ { "id": "1", "tekst": "Can you" }, { "id": "2", "tekst": "missing" }, { "id": "3", "tekst": "on Wednesday?" }, { "id": "4", "tekst": "deliver" } ],
+          "goed": [ "1", "4", "3" ],
+          "uitleg": "Can you deliver on Wednesday? Zo vraag je of iemand iets kan doen.",
+          "woord": "deliver"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom belt Noor?",
+          "opties": [
+            { "id": "a", "tekst": "Ze wil iets nieuws bestellen.", "uitleg": "Er is al een bestelling. Daar klopt iets niet aan." },
+            { "id": "b", "tekst": "Ze wil iets terugsturen.", "uitleg": "Noor zegt juist dat er iets te weinig is." },
+            { "id": "c", "tekst": "De bestelling is niet compleet." }
+          ],
+          "goed": "c",
+          "uitleg": "Noor zegt: “Our order is not complete.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wanneer is de les?",
+          "opties": [
+            { "id": "a", "tekst": "Op dinsdag", "uitleg": "Dinsdag is “Tuesday”. Luister naar de laatste zin." },
+            { "id": "b", "tekst": "Op woensdag", "uitleg": "Woensdag is “Wednesday”. Luister naar de laatste zin." },
+            { "id": "c", "tekst": "Op donderdag" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “On Thursday. We have a lesson.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Vergelijk de bestelbon en de pakbon. Wat ontbreekt er?",
+          "opties": [
+            { "id": "a", "tekst": "Light bulbs", "uitleg": "Tien besteld en tien in de doos. Die kloppen." },
+            { "id": "b", "tekst": "Light switches" },
+            { "id": "c", "tekst": "Safety gloves", "uitleg": "Vier besteld en vier in de doos. Die kloppen." }
+          ],
+          "goed": "b",
+          "uitleg": "Er zijn er vijf besteld, en er zitten er drie in de doos.",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoeveel ontbreken er?",
+          "opties": [
+            { "id": "a", "tekst": "3", "uitleg": "Drie zitten er al in de doos. Reken: 5 min 3." },
+            { "id": "b", "tekst": "5", "uitleg": "Vijf is het aantal dat is besteld. Reken: 5 min 3." },
+            { "id": "c", "tekst": "2" }
+          ],
+          "goed": "c",
+          "uitleg": "Vijf min drie is twee."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "ben",
+            "zegt": "What is missing?",
+            "vraag": "Vergelijk de twee bonnen. Noem het artikel en het aantal.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Two light switches. The code is SW-04.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Three light switches. The code is SW-04.", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "I don’t know.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "ben",
+            "zegt": "Three? I think three are in the box.",
+            "vraag": "Er zitten er drie in de doos. Hoeveel ontbreken er dan?",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, you are right. Two are missing.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Five are missing. The code is SW-04. Can you send five?",
+                "reactie": "Five? Then the box is empty. Please count again.",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "ben",
+            "zegt": "Can you look at the order form, please?",
+            "vraag": "Zoek de regel waar de aantallen niet gelijk zijn.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Everything is missing.", "reactie": "Everything? But you have a box, right?", "naar": "m1c" },
+              { "id": "b", "soort": "goed", "tekst": "Yes. Two light switches are missing. The code is SW-04.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "ben",
+            "zegt": "I can deliver on Wednesday or on Friday.",
+            "vraag": "De les is op donderdag. Welke dag kies je?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Friday, please. We are at school on Friday morning.", "naar": "m2b" },
+              { "id": "b", "soort": "mis", "tekst": "Thank you. Goodbye.", "reactie": "Wait! Wednesday or Friday?", "naar": "m2" },
+              { "id": "c", "soort": "goed", "tekst": "Wednesday, please. Our lesson is on Thursday.", "naar": "eind" }
+            ]
+          },
+          "m2b": {
+            "wie": "ben",
+            "zegt": "Friday? But your lesson is on Thursday.",
+            "vraag": "Vrijdag is te laat. Kies een andere dag.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, Friday is good.", "reactie": "Then you don’t have the switches on Thursday.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Oh, sorry. Wednesday, please.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "ben", "zegt": "Okay. Two switches, SW-04, on Wednesday. Bye!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er is een nieuwe levering, order 2051. Nu ontbreekt er iets anders.",
+        "toon": [ "bestelbon-2", "pakbon-2" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "ben",
+            "zegt": "Hello, Ben here. How can I help you?",
+            "vraag": "Vertel eerst waarom je belt.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Hello, this is Noor. Our order is not complete.", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "Hello. Wednesday, please.", "reactie": "Wednesday? What is the problem?", "naar": "s1" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Hello, this is Noor. Everything is fine with our order.",
+                "reactie": "That’s good! But why are you calling?",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "ben",
+            "zegt": "Sorry about that. What is missing?",
+            "vraag": "Vergelijk de bestelbon en de nieuwe pakbon.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Two light switches. The code is SW-04.",
+                "reactie": "Five switches are in the box. That is right, I think.",
+                "naar": "s2"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Three light bulbs. The code is LB-12.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Seven light bulbs. The code is LB-12.", "reactie": "Seven are in the box. How many are missing?", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "ben",
+            "zegt": "Okay. I can deliver on Thursday or on Monday. When is your lesson?",
+            "vraag": "De nieuwe les is op vrijdag. Kies een dag.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Our lesson is on Friday. Thursday, please.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Our lesson is on Friday. Can you come on Monday?", "reactie": "Monday is after Friday. Is that okay?", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "I like Mondays.", "reactie": "Me too! But when do you need the bulbs?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "ben", "zegt": "Three bulbs, LB-12, on Thursday. No problem!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [ "You are Ben. You work for Toolbox Direct.", "Ask: What is missing? How many?", "You can deliver on Wednesday or on Friday.", "Ask: Which day is good?" ],
+            "nl": "Je werkt bij de leverancier. Vraag wat er ontbreekt. Je kunt op woensdag of vrijdag bezorgen."
+          },
+          "b": {
+            "tekst": [
+              "You are Noor. You work at school.",
+              "Look at the two lists. Say what is missing.",
+              "Say the code and the number.",
+              "You need it for a lesson on Thursday."
+            ],
+            "nl": "Kijk op de bestelbon en de pakbon. Zeg wat er ontbreekt. Je hebt het donderdag nodig.",
+            "toon": [ "bestelbon", "pakbon" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "3 × SW-04, op woensdag", "uitleg": "De dag klopt. Tel het aantal nog een keer: 5 min 3." },
+              { "id": "b", "tekst": "2 × SW-04, op woensdag" },
+              { "id": "c", "tekst": "2 × SW-04, op vrijdag", "uitleg": "Het aantal klopt. Maar de les is al op donderdag." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Woensdag is voor de les op donderdag."
+          }
+        },
+        {
+          "a": {
+            "tekst": [ "You are Ben. You work for Toolbox Direct.", "Ask: What is missing? How many?", "You can deliver on Thursday or on Monday.", "Ask: Which day is good?" ],
+            "nl": "Er is een nieuwe doos. Vraag wat er ontbreekt. Je kunt nu op donderdag of maandag bezorgen."
+          },
+          "b": {
+            "tekst": [ "You are Noor. There is a new box.", "Look at the two lists. Say what is missing.", "Say the code and the number.", "You need it for a lesson on Friday." ],
+            "nl": "Er is een nieuwe pakbon. Zeg wat er ontbreekt. Je hebt het vrijdag nodig.",
+            "toon": [ "bestelbon-2", "pakbon-2" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "7 × LB-12, op donderdag", "uitleg": "Zeven lampen zitten al in de doos. Hoeveel ontbreken er?" },
+              { "id": "b", "tekst": "3 × LB-12, op maandag", "uitleg": "Maandag is te laat. De les is op vrijdag." },
+              { "id": "c", "tekst": "3 × LB-12, op donderdag" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Tien besteld, zeven in de doos, en op tijd voor vrijdag."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Missing items",
+        "nl": "Vul in wat Ben moet bezorgen.",
+        "aan": "Ben",
+        "velden": [
+          {
+            "id": "code",
+            "label": "Item code",
+            "nl": "Artikelcode",
+            "opties": [ "SW-04", "LB-12", "GL-08" ],
+            "goed": "SW-04",
+            "tip": "Zoek de regel waar de aantallen niet gelijk zijn."
+          },
+          { "id": "aantal", "label": "How many?", "nl": "Hoeveel?", "opties": [ "2", "3", "5" ], "goed": "2", "tip": "Besteld min bezorgd: 5 min 3." },
+          {
+            "id": "dag",
+            "label": "Delivery day",
+            "nl": "Bezorgdag",
+            "opties": [ "Wednesday", "Thursday", "Friday" ],
+            "goed": "Wednesday",
+            "tip": "Het moet er zijn voor de les op donderdag."
+          }
+        ],
+        "mondeling": "Two light switches, code SW-04, on Wednesday."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "Two … are missing.", "check": [ "De artikelcode", "Het aantal", "De bezorgdag" ] }
+    },
+    "a2": {
+      "id": "pie-a2",
+      "shift": {
+        "rol": "You are Noor. You look after the stockroom of the practical classroom.",
+        "probleem": "This morning you received an order from Toolbox Direct. It isn’t complete.",
+        "klaar": "Find out what is missing, agree on a delivery time and send the supplier a short message.",
+        "nl": "Je bent Noor en beheert het magazijn van het praktijklokaal. De bestelling van vanochtend is niet compleet. Zoek uit wat er ontbreekt, spreek een bezorgmoment af en stuur de leverancier een bericht."
+      },
+      "woorden": [ "item-code", "order-form", "delivery-note", "missing", "compare", "received", "deliver", "in-stock" ],
+      "zinnen": [
+        [ "We ordered …, but we received …", "We hebben … besteld, maar … ontvangen." ],
+        [ "The item code is …", "De artikelcode is …" ],
+        [ "Could you deliver … ?", "Kunt u … bezorgen?" ],
+        [ "We need them before …", "We hebben ze nodig voor …" ]
+      ],
+      "documenten": [
+        {
+          "id": "bestelbon",
+          "soort": "tabel",
+          "titel": "Order form 2047",
+          "nl": "Bestelbon: dit heeft school besteld",
+          "kop": [ "Item code", "Item", "Ordered" ],
+          "rijen": [ [ "LB-12", "LED bulb, 12 V", "20" ], [ "SW-04", "Light switch", "10" ], [ "CB-25", "Cable clip, 25 mm", "100" ], [ "GL-08", "Safety gloves, size 8", "12" ] ]
+        },
+        {
+          "id": "pakbon",
+          "soort": "tabel",
+          "titel": "Delivery note 2047",
+          "nl": "Pakbon: dit is geteld in de doos",
+          "kop": [ "Item code", "Item", "In the box" ],
+          "rijen": [ [ "LB-12", "LED bulb, 12 V", "20" ], [ "SW-04", "Light switch", "6" ], [ "CB-25", "Cable clip, 25 mm", "100" ], [ "GL-08", "Safety gloves, size 8", "12" ] ],
+          "onder": [ "Stockroom open: 8:30–12:00. We need everything before the lesson on Thursday 13 May at 9:00." ]
+        },
+        {
+          "id": "bestelbon-2",
+          "soort": "tabel",
+          "titel": "Order form 2063",
+          "nl": "Bestelbon voor ronde 2: school bestelt hetzelfde nog een keer",
+          "kop": [ "Item code", "Item", "Ordered" ],
+          "rijen": [ [ "LB-12", "LED bulb, 12 V", "20" ], [ "SW-04", "Light switch", "10" ], [ "CB-25", "Cable clip, 25 mm", "100" ], [ "GL-08", "Safety gloves, size 8", "12" ] ]
+        },
+        {
+          "id": "pakbon-2",
+          "soort": "tabel",
+          "titel": "Delivery note 2063",
+          "nl": "Pakbon voor ronde 2: een andere levering",
+          "kop": [ "Item code", "Item", "In the box" ],
+          "rijen": [ [ "LB-12", "LED bulb, 12 V", "20" ], [ "SW-04", "Light switch", "10" ], [ "CB-25", "Cable clip, 25 mm", "100" ], [ "GL-08", "Safety gloves, size 8", "9" ] ],
+          "onder": [ "Stockroom open: 8:30–12:00. We need everything before the lesson on Friday 14 May at 9:00." ]
+        }
+      ],
+      "toon": [ "bestelbon", "pakbon" ],
+      "gesprek": [
+        { "id": "r1", "wie": "ben", "regie": "friendly, professional", "tekst": "Good morning, Toolbox Direct. Ben speaking." },
+        { "id": "r2", "wie": "noor", "regie": "polite", "tekst": "Good morning, this is Noor from the school workshop. Our order arrived today, but it isn’t complete." },
+        { "id": "r3", "wie": "ben", "regie": "concerned", "tekst": "I’m sorry to hear that. What’s the order number?" },
+        { "id": "r4", "wie": "noor", "regie": "clear, slowly", "tekst": "It’s twenty forty-seven." },
+        { "id": "r5", "wie": "ben", "regie": "helpful", "tekst": "Thanks. Do you know what’s missing?" },
+        { "id": "r6", "wie": "noor", "regie": "calm", "tekst": "It’s one of the items, but there aren’t enough of them. I’m comparing the order form with the box now." },
+        { "id": "r7", "wie": "ben", "regie": "patient", "tekst": "Take your time. When do you need them?" },
+        { "id": "r8", "wie": "noor", "regie": "serious", "tekst": "Before our lesson on Thursday. It starts at nine." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat is een “delivery note”?",
+          "opties": [
+            { "id": "a", "tekst": "Een lijst van wat je hebt besteld", "uitleg": "Dat is de “order form”, de bestelbon." },
+            { "id": "b", "tekst": "Een briefje van de docent", "uitleg": "Het woord “delivery” gaat over bezorgen." },
+            { "id": "c", "tekst": "Een lijst van wat er in de doos zit" }
+          ],
+          "goed": "c",
+          "uitleg": "In het Nederlands heet dat een pakbon.",
+          "woord": "delivery-note"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je wilt vertellen dat er te weinig is bezorgd. Welke zin past?",
+          "opties": [
+            { "id": "a", "tekst": "We ordered ten, but we received six." },
+            { "id": "b", "tekst": "We ordered six, but we received ten.", "uitleg": "Nu zeg je dat er te veel is bezorgd." },
+            { "id": "c", "tekst": "We want to order ten more.", "uitleg": "Nu doe je een nieuwe bestelling." }
+          ],
+          "goed": "a",
+          "uitleg": "Je noemt eerst wat je hebt besteld, en daarna wat je hebt gekregen.",
+          "woord": "received",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom belt Noor naar Toolbox Direct?",
+          "opties": [
+            { "id": "a", "tekst": "Er is te weinig bezorgd." },
+            { "id": "b", "tekst": "De bestelling is er nog niet.", "uitleg": "De bestelling is er vandaag wel gekomen. Luister naar de tweede zin." },
+            { "id": "c", "tekst": "Ze heeft het verkeerde besteld.", "uitleg": "Noor zegt dat er van één artikel niet genoeg is." }
+          ],
+          "goed": "a",
+          "uitleg": "Noor zegt dat de bestelling niet compleet is.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Voor welk moment heeft Noor de spullen nodig?",
+          "opties": [
+            { "id": "a", "tekst": "Donderdag om 9:00" },
+            { "id": "b", "tekst": "Dinsdag om 9:00", "uitleg": "Dinsdag is “Tuesday”. Noor zegt “Thursday”." },
+            { "id": "c", "tekst": "Donderdag om 12:00", "uitleg": "De dag klopt. Luister nog eens naar de tijd." }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “Before our lesson on Thursday. It starts at nine.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welk artikel is niet compleet?",
+          "opties": [
+            { "id": "a", "tekst": "SW-04" },
+            { "id": "b", "tekst": "CB-25", "uitleg": "Honderd besteld en honderd in de doos. Dat klopt." },
+            { "id": "c", "tekst": "GL-08", "uitleg": "Twaalf besteld en twaalf in de doos. Dat klopt." }
+          ],
+          "goed": "a",
+          "uitleg": "Er zijn tien schakelaars besteld en zes bezorgd."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoeveel stuks ontbreken er?",
+          "opties": [
+            { "id": "a", "tekst": "4" },
+            { "id": "b", "tekst": "6", "uitleg": "Zes is het aantal dat al in de doos zit." },
+            { "id": "c", "tekst": "10", "uitleg": "Tien is het aantal dat is besteld." }
+          ],
+          "goed": "a",
+          "uitleg": "Tien min zes is vier."
+        },
+        {
+          "id": "d3",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Tot hoe laat kan iemand op school een doos aannemen?",
+          "opties": [
+            { "id": "a", "tekst": "Tot 9:00", "uitleg": "Om 9:00 begint de les op donderdag." },
+            { "id": "b", "tekst": "Tot 12:00" },
+            { "id": "c", "tekst": "Tot 17:00", "uitleg": "Dat staat nergens. Lees de regel onder de pakbon." }
+          ],
+          "goed": "b",
+          "uitleg": "Onder de pakbon staat dat het magazijn open is van 8:30 tot 12:00."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "ben",
+            "zegt": "So, what exactly is missing?",
+            "vraag": "Vergelijk de bestelbon met de pakbon. Ben wil een code en een aantal.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Four light switches. The item code is SW-04.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Six light switches are missing. The item code is SW-04.", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "Some switches, I think.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "ben",
+            "zegt": "Six? Our system says we sent you six. So how many are still missing?",
+            "vraag": "Zes is het aantal in de doos. Reken uit hoeveel er nog moeten komen.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, you’re right. We ordered ten and received six, so four are missing.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Then ten are missing. We ordered ten light switches, and we really need all ten of them.",
+                "reactie": "Ten is your whole order. Could you check the box again?",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "ben",
+            "zegt": "I can’t send “some switches”. I need a code and a number, please.",
+            "vraag": "Zoek de artikelcode op en reken het aantal uit.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "It’s item GL-08, and four are missing.",
+                "reactie": "GL-08? Those are gloves. I thought you needed switches.",
+                "naar": "m1c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Of course. It’s item SW-04, and four are missing.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "ben",
+            "zegt": "I can deliver on Tuesday between one and three, on Wednesday between nine and eleven, or on Thursday between ten and twelve.",
+            "vraag": "Denk aan de openingstijd van het magazijn en aan de les op donderdag.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Tuesday between one and three, please.", "naar": "m2b" },
+              { "id": "b", "soort": "mis", "tekst": "Thursday between ten and twelve, please. Our stockroom is open then.", "naar": "m2c" },
+              { "id": "c", "soort": "goed", "tekst": "Wednesday between nine and eleven, please.", "naar": "m3" }
+            ]
+          },
+          "m2b": {
+            "wie": "ben",
+            "zegt": "Fine. Is there someone in the stockroom at that time?",
+            "vraag": "Het magazijn sluit om 12:00. Vraag beleefd om een ander moment.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "No, but that’s not a problem. Just leave the box outside the door, and we’ll find it later.",
+                "reactie": "I’m afraid we can’t do that. Someone has to sign for it.",
+                "naar": "m2b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Actually, no. We close at twelve. Could you come on Wednesday morning instead?", "naar": "m3" }
+            ]
+          },
+          "m2c": {
+            "wie": "ben",
+            "zegt": "Okay. But doesn’t your lesson start at nine that day?",
+            "vraag": "Donderdag na tien uur is te laat. Kies een ander moment.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, you’re right. Wednesday between nine and eleven is better.", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "That’s fine. We can wait.", "reactie": "Are you sure? You said you need them before the lesson.", "naar": "m2c" }
+            ]
+          },
+          "m3": {
+            "wie": "ben",
+            "zegt": "No problem. Shall I repeat that for you, or will you do it?",
+            "vraag": "Herhaal de hele afspraak: aantal, code, dag en tijd.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I’ll do it. Four switches, SW-04, on Wednesday 12 May between nine and eleven.", "naar": "eind" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "I’ll do it. Six switches, SW-04, on Wednesday 12 May, as early as you can in the morning, please.",
+                "reactie": "Four switches, I think. And what time?",
+                "naar": "m3"
+              },
+              { "id": "c", "soort": "mis", "tekst": "No need. I’ll remember it.", "reactie": "I’d like to be sure. Can you repeat it, please?", "naar": "m3" }
+            ]
+          },
+          "eind": { "wie": "ben", "zegt": "That’s right. Could you send me a short message as well? Then I’ve got it in writing.", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Noor belt later over een andere levering, order 2063. School heeft hetzelfde nog een keer besteld. Kijk ook naar de nieuwe datum.",
+        "toon": [ "bestelbon-2", "pakbon-2" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "ben",
+            "zegt": "Toolbox Direct, Ben speaking. What can I do for you?",
+            "vraag": "Vertel wie je bent en wat het probleem is.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Hi Ben, it’s Noor. Order 2063 has arrived, but it isn’t complete.", "naar": "s2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Hi Ben, it’s Noor again. I need four light switches, just like last week.",
+                "reactie": "Is that a new order? The switches were all in the box this time.",
+                "naar": "s1"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Hi Ben. When can you deliver?",
+                "reactie": "Deliver what? Could you tell me what the problem is first?",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "ben",
+            "zegt": "Oh dear. What’s missing this time?",
+            "vraag": "Vergelijk de bestelbon met de nieuwe pakbon.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "We ordered twelve pairs of gloves, GL-08, but we received nine. Three are missing.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "We ordered nine pairs of gloves, GL-08, but we received twelve.",
+                "reactie": "Then you’ve got too many. Is that what you mean?",
+                "naar": "s2"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Nine pairs of gloves are missing. The code is GL-08.",
+                "reactie": "I think nine are in the box. Could you count again?",
+                "naar": "s2"
+              }
+            ]
+          },
+          "s3": {
+            "wie": "ben",
+            "zegt": "I can come on Wednesday between one and three, on Thursday between ten and twelve, or on Friday between nine and eleven.",
+            "vraag": "Het magazijn is open tot 12:00 en de les is op vrijdag om 9:00.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Thursday between ten and twelve, please. Our lesson is on Friday at nine.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Wednesday between one and three, please.", "reactie": "Is your stockroom open in the afternoon?", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Friday between nine and eleven, please.", "reactie": "Will that be in time for your lesson?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "ben", "zegt": "Three pairs of gloves, GL-08, on Thursday 13 May between ten and twelve. Sorry about the mistake!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Ben from Toolbox Direct. A customer calls about order 2047.",
+              "Find out which item is missing and how many. You need the item code.",
+              "You can deliver on Tuesday 13:00–15:00, Wednesday 9:00–11:00 or Thursday 10:00–12:00.",
+              "Ask the customer to repeat the agreement."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Noor. Your order isn’t complete.",
+              "Compare the order form with the delivery note.",
+              "Tell the supplier the item code and the number.",
+              "Choose a delivery time. Think of your opening hours and your lesson."
+            ],
+            "toon": [ "bestelbon", "pakbon" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "4 × SW-04, dinsdag 13:00–15:00", "uitleg": "Dan is het magazijn dicht. Kijk onder de pakbon." },
+              { "id": "b", "tekst": "4 × SW-04, woensdag 9:00–11:00" },
+              { "id": "c", "tekst": "6 × SW-04, woensdag 9:00–11:00", "uitleg": "De tijd klopt. Zes is het aantal dat al in de doos zit." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Het magazijn is open, en het is voor de les van donderdag."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Ben from Toolbox Direct. The customer calls about a new delivery, order 2063.",
+              "Find out which item is missing and how many.",
+              "You can deliver on Wednesday 13:00–15:00, Thursday 10:00–12:00 or Friday 9:00–11:00.",
+              "Say sorry for the mistake and repeat the agreement."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Noor. There is a new delivery note, so check all the numbers again.",
+              "Tell the supplier what is missing.",
+              "Choose a delivery time. Look at the new date of the lesson."
+            ],
+            "toon": [ "bestelbon-2", "pakbon-2" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "3 × GL-08, vrijdag 9:00–11:00", "uitleg": "De les begint vrijdag al om 9:00." },
+              { "id": "b", "tekst": "4 × SW-04, donderdag 10:00–12:00", "uitleg": "Dat was de vorige levering. Kijk op de nieuwe pakbon." },
+              { "id": "c", "tekst": "3 × GL-08, donderdag 10:00–12:00" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Twaalf besteld, negen ontvangen, en op tijd voor vrijdag."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Missing items report",
+        "nl": "Vul het formulier in. Schrijf daarna het bericht dat Ben graag wil hebben.",
+        "aan": "Ben",
+        "velden": [
+          { "id": "order", "label": "Order number", "goed": "2047", "tip": "Het nummer staat boven de bestelbon." },
+          { "id": "code", "label": "Item code", "goed": "SW-04", "ook": [ "sw04", "sw 04" ], "tip": "Zoek de regel waar de aantallen verschillen." },
+          { "id": "aantal", "label": "Number missing", "goed": "4", "ook": [ "four" ], "tip": "Besteld min ontvangen." },
+          {
+            "id": "dag",
+            "label": "Delivery day",
+            "opties": [ "Tuesday 11 May", "Wednesday 12 May", "Thursday 13 May" ],
+            "goed": "Wednesday 12 May",
+            "tip": "Voor de les, en als het magazijn open is."
+          }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Schrijf Ben een bericht. Zet erin: het ordernummer, wat er ontbreekt met de code, het aantal en het bezorgmoment.",
+          "starters": [ "Hi Ben, …", "We ordered …, but we received …", "Please deliver …", "Thank you for …" ],
+          "check": [
+            "Het ordernummer staat erin.",
+            "De artikelcode en het aantal kloppen met de twee bonnen.",
+            "De dag en de tijd van de bezorging staan erin.",
+            "Ik schrijf beleefd en ik sluit af met een groet."
+          ]
+        }
+      },
+      "exit": {
+        "nl": "Er is een andere levering niet compleet. Schrijf één Engelse zin waarin je zegt wat er ontbreekt.",
+        "begin": "",
+        "check": [ "Welk artikel, en welke code?", "Hoeveel stuks?", "Welke dag en hoe laat?" ]
+      }
+    },
+    "b1": {
+      "id": "pie-b1",
+      "shift": {
+        "rol": "You are Noor. You manage the stockroom of the practical classroom.",
+        "probleem": "Two items are not complete. Your class needs switches on Thursday, but your teacher doesn’t want to pay extra.",
+        "klaar": "Discuss the delivery options with the supplier, choose one and explain your choice in a message.",
+        "nl": "Twee artikelen zijn niet compleet. De klas heeft donderdag schakelaars nodig, maar je docent wil niets extra betalen. Weeg de opties af en leg je keuze uit."
+      },
+      "woorden": [ "in-two-parts", "extra-cost", "can-wait", "in-stock", "received", "item-code", "compare", "deliver" ],
+      "zinnen": [
+        [ "Would it be possible to …?", "Zou het mogelijk zijn om …?" ],
+        [ "The most important thing is …", "Het belangrijkste is …" ],
+        [ "I have to check that with my teacher.", "Dat moet ik met mijn docent overleggen." ]
+      ],
+      "documenten": [
+        {
+          "id": "bonnen",
+          "soort": "tabel",
+          "titel": "Order 2081: ordered and received",
+          "nl": "Bestelbon en pakbon naast elkaar",
+          "kop": [ "Item code", "Item", "Ordered", "In the box" ],
+          "rijen": [
+            [ "LB-12", "LED bulb, 12 V", "20", "20" ],
+            [ "SW-04", "Light switch", "10", "6" ],
+            [ "CB-25", "Cable clip, 25 mm", "100", "100" ],
+            [ "GL-08", "Safety gloves, size 8", "12", "10" ]
+          ]
+        },
+        {
+          "id": "briefje",
+          "soort": "regels",
+          "titel": "Note from your teacher",
+          "nl": "Briefje van je docent",
+          "regels": [
+            [ "Lesson", "Thursday 13 May, 9:00. We need at least 8 switches." ],
+            [ "Gloves", "They can wait. We have enough for this week." ],
+            [ "Money", "No extra costs without asking me first." ],
+            [ "Stockroom", "Open 8:30–12:00" ]
+          ]
+        },
+        {
+          "id": "briefje-2",
+          "soort": "regels",
+          "titel": "New note from your teacher",
+          "nl": "Nieuw briefje van je docent, voor ronde 2",
+          "regels": [
+            [ "Lesson", "Moved to Tuesday 18 May, 9:00. We need all 10 switches." ],
+            [ "Gloves", "We need them on Tuesday too." ],
+            [ "Money", "No extra costs, please." ],
+            [ "Stockroom", "Open 8:30–12:00" ]
+          ]
+        }
+      ],
+      "toon": [ "bonnen", "briefje" ],
+      "gesprek": [
+        { "id": "r1", "wie": "noor", "regie": "polite", "tekst": "Hi Ben, it’s Noor. I’m calling about order twenty eighty-one. Two items aren’t complete." },
+        { "id": "r2", "wie": "ben", "regie": "apologetic", "tekst": "I’m really sorry. We’re having a busy week. Which items?" },
+        { "id": "r3", "wie": "noor", "regie": "clear", "tekst": "Some switches and some gloves. The switches are urgent, because we’re using them on Thursday morning." },
+        { "id": "r4", "wie": "ben", "regie": "thinking aloud", "tekst": "Right. I’ve only got two switches in the shop. The rest arrive on Monday." },
+        { "id": "r5", "wie": "noor", "regie": "worried", "tekst": "Monday is too late for our lesson. Is there another way?" },
+        { "id": "r6", "wie": "ben", "regie": "helpful", "tekst": "I could send everything from another shop by express. That’s fifteen euros extra." },
+        { "id": "r7", "wie": "noor", "regie": "hesitant", "tekst": "Fifteen euros? I’m not allowed to decide that on my own." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Noor says: “The gloves can wait.” What does she mean?",
+          "opties": [
+            { "id": "a", "tekst": "She doesn’t need them any more.", "uitleg": "Ze wil ze nog wel hebben, maar later is ook goed." },
+            { "id": "b", "tekst": "They are already there.", "uitleg": "Een deel ontbreekt nog. Ze hoeven alleen niet snel te komen." },
+            { "id": "c", "tekst": "They are not urgent." }
+          ],
+          "goed": "c",
+          "uitleg": "Als iets kan wachten, heeft het geen haast.",
+          "woord": "can-wait"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the sentence: “There are two switches …, so I can send those now.”",
+          "opties": [
+            { "id": "a", "tekst": "in two parts", "uitleg": "“In two parts” is: in twee delen. Hier gaat het om wat er ligt." },
+            { "id": "b", "tekst": "in stock" },
+            { "id": "c", "tekst": "in order", "uitleg": "“In order” betekent: in de goede volgorde." }
+          ],
+          "goed": "b",
+          "uitleg": "“In stock” betekent: op voorraad.",
+          "woord": "in-stock"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What makes this situation difficult?",
+          "opties": [
+            { "id": "a", "tekst": "Ben doesn’t want to help.", "uitleg": "Ben zoekt juist naar een oplossing." },
+            { "id": "b", "tekst": "The fast solution costs extra money." },
+            { "id": "c", "tekst": "Noor doesn’t know what is missing.", "uitleg": "Noor noemt de schakelaars en de handschoenen." }
+          ],
+          "goed": "b",
+          "uitleg": "De snelle bezorging kost vijftien euro, en dat mag Noor niet zelf beslissen.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "How many switches does Ben have in the shop now?",
+          "opties": [
+            { "id": "a", "tekst": "Four", "uitleg": "Vier is het aantal dat ontbreekt. Luister naar wat er in de winkel ligt." },
+            { "id": "b", "tekst": "Two" },
+            { "id": "c", "tekst": "None", "uitleg": "Er liggen er nog een paar. Luister nog een keer." }
+          ],
+          "goed": "b",
+          "uitleg": "Ben zegt: “I’ve only got two switches in the shop.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "How many switches and gloves are missing?",
+          "opties": [
+            { "id": "a", "tekst": "6 switches and 10 pairs of gloves", "uitleg": "Dat zijn de aantallen die al in de doos zitten." },
+            { "id": "b", "tekst": "4 switches and 2 pairs of gloves" },
+            { "id": "c", "tekst": "4 switches and 12 pairs of gloves", "uitleg": "De schakelaars kloppen. Reken bij de handschoenen: 12 min 10." }
+          ],
+          "goed": "b",
+          "uitleg": "Tien min zes is vier, en twaalf min tien is twee."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Ben sends two switches on Wednesday. Is that enough for the lesson?",
+          "opties": [
+            { "id": "a", "tekst": "No, the class needs ten.", "uitleg": "Tien is besteld, maar op het briefje staat hoeveel er echt nodig zijn." },
+            { "id": "b", "tekst": "Yes, then there are eight." },
+            { "id": "c", "tekst": "No, two is never enough.", "uitleg": "Er liggen er al zes. Tel ze bij elkaar op." }
+          ],
+          "goed": "b",
+          "uitleg": "Zes plus twee is acht, en je docent heeft er minstens acht nodig."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "ben",
+            "zegt": "Let me make a list. What do you need, and what’s most urgent?",
+            "vraag": "Noem wat er ontbreekt en wat het eerst moet komen.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Everything is urgent. We need all the switches and all the gloves on Wednesday, and it has to be free.",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Four switches and two pairs of gloves. The switches are urgent. The gloves can wait.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "Two switches and four pairs of gloves, please.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "ben",
+            "zegt": "Okay, but I can’t send everything for free this week. What do you need first?",
+            "vraag": "Lees het briefje van je docent. Wat kan wachten?",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "The gloves. We need them on Thursday.",
+                "reactie": "Really? You said the switches were for Thursday.",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "The switches. We need at least eight on Thursday. The gloves can wait.", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "ben",
+            "zegt": "Four pairs of gloves? My list says ten pairs are in the box.",
+            "vraag": "De aantallen zijn omgewisseld. Reken ze opnieuw uit.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, I mixed them up. Four switches and two pairs of gloves are missing.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "That’s right, four pairs. We ordered twelve, so there are still four pairs missing, I think.",
+                "reactie": "You ordered twelve and you’ve got ten. Does that make four?",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "ben",
+            "zegt": "I see three options. Two switches on Wednesday morning and the rest on Monday, for free. Or everything by express on Wednesday, for fifteen euros. Or everything on Monday, for free.",
+            "vraag": "Weeg de les en de kosten tegen elkaar af. Er is meer dan één goede oplossing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Could you deliver in two parts? With two extra switches we have eight, and that’s enough.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "Express would be the easiest, but I have to ask my teacher about the cost first.", "naar": "m3b" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Everything on Monday is fine. It’s free, and then you only have to come to our school once. That’s easy.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "ben",
+            "zegt": "That’s the cheapest option. But will your lesson on Thursday be all right?",
+            "vraag": "Je hebt nu zes schakelaars. Je docent heeft er donderdag acht nodig.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right, it won’t. I’ll ask my teacher if we can pay for express.", "naar": "m3b" },
+              { "id": "b", "soort": "goed", "tekst": "No, we need two more by then. Could you bring two on Wednesday and the rest on Monday?", "naar": "m3a" },
+              { "id": "c", "soort": "mis", "tekst": "Yes, six switches is enough.", "reactie": "I thought you needed at least eight.", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "ben",
+            "zegt": "Sure. So I’ll bring two switches on Wednesday. What’s left for Monday?",
+            "vraag": "Reken uit wat er op maandag nog moet komen.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Four switches and two pairs of gloves. Please come on Monday morning, between nine and eleven.",
+                "reactie": "Four? I’m already bringing two on Wednesday.",
+                "naar": "m3a"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Only the gloves.", "reactie": "And the other two switches?", "naar": "m3a" },
+              { "id": "c", "soort": "goed", "tekst": "Two switches and two pairs of gloves. Please come between 8:30 and 12:00.", "naar": "eind-delen" }
+            ]
+          },
+          "m3b": {
+            "wie": "ben",
+            "zegt": "I understand. Shall I put it in the system already?",
+            "vraag": "Je mag dit niet zelf beslissen. Maak duidelijk dat het nog niet zeker is.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Not yet, please. I’ll ask her and call you back before three o’clock today.", "naar": "eind-express" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Yes, go ahead. She won’t mind, because fifteen euros isn’t a lot of money for a school.",
+                "reactie": "Are you sure? I’ll have to send you a bill.",
+                "naar": "m3b"
+              },
+              { "id": "c", "soort": "mis", "tekst": "I don’t know. Do what you want.", "reactie": "I’d rather have a clear answer. When can you tell me?", "naar": "m3b" }
+            ]
+          },
+          "eind-delen": {
+            "wie": "ben",
+            "zegt": "Two switches on Wednesday, two switches and two pairs of gloves on Monday 17 May. No extra cost. Can you send me that in a message?",
+            "einde": "delen"
+          },
+          "eind-express": { "wie": "ben", "zegt": "No problem. I’ll wait for your call. Could you send me a message with what we’ve discussed?", "einde": "express" }
+        }
+      },
+      "solo": {
+        "nl": "Je docent heeft de les verplaatst. Lees het nieuwe briefje. De beste oplossing is nu misschien anders.",
+        "toon": [ "bonnen", "briefje-2" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "ben",
+            "zegt": "Hi Noor. I was just going to pack your two switches. Is everything all right?",
+            "vraag": "Er is iets veranderd. Vertel dat meteen.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Something has changed. Our lesson has moved to Tuesday, and now we need all ten switches.", "naar": "s2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Yes, everything is fine. See you on Wednesday.",
+                "reactie": "Great. So eight switches are still enough for your lesson?",
+                "naar": "s1"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "No, I want to cancel everything.",
+                "reactie": "Cancel everything? But you’re still missing some items, aren’t you?",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "ben",
+            "zegt": "I see. I can still do two parts, or everything on Monday 17 May between nine and eleven. Express costs fifteen euros.",
+            "vraag": "Je hebt nu meer tijd, en je docent wil niets extra betalen.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Then express is best. We need them quickly.",
+                "reactie": "You can do that, but your lesson isn’t until Tuesday. Is it worth fifteen euros?",
+                "naar": "s2"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Then everything on Monday is best. It’s in time, and there’s no extra cost.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Then the week after is fine.", "reactie": "But that’s after your lesson on Tuesday, isn’t it?", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "ben",
+            "zegt": "Good choice. Could you repeat what I need to bring?",
+            "vraag": "Noem alles wat nog ontbreekt, met het moment.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Two switches, SW-04, and two pairs of gloves, GL-08, on Monday between nine and eleven, please.",
+                "reactie": "Two switches? I haven’t sent you any yet.",
+                "naar": "s3"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Just the usual things.", "reactie": "I need the codes and the numbers, please.", "naar": "s3" },
+              { "id": "c", "soort": "goed", "tekst": "Four switches, SW-04, and two pairs of gloves, GL-08, on Monday between nine and eleven.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "ben", "zegt": "Four times SW-04 and two times GL-08, on Monday 17 May. All in one box, free of charge!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Ben from Toolbox Direct. Order 2081 isn’t complete, and that’s your mistake.",
+              "You have only two switches in the shop. More switches and gloves arrive on Monday 17 May.",
+              "Free: two switches on Wednesday 9:00–11:00 and the rest on Monday. Express: everything on Wednesday, but it costs €15.",
+              "Find out what is most urgent. Ask for a clear decision."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Noor. Work out what is missing.",
+              "Read your teacher’s note. What is urgent, and what can wait?",
+              "Ask about all the options. Compare the cost and the delivery day.",
+              "Don’t accept extra costs without asking your teacher."
+            ],
+            "toon": [ "bonnen", "briefje" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which agreement did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "Everything on Monday", "uitleg": "Dan zijn er donderdag maar zes schakelaars. De klas heeft er acht nodig." },
+              { "id": "b", "tekst": "In two parts for free, or express after asking the teacher" },
+              { "id": "c", "tekst": "Express, and the school pays the €15", "uitleg": "Je docent wil dat eerst horen. Dit mag je nog niet beloven." }
+            ],
+            "goed": "b",
+            "uitleg": "Allebei kan. Bij express moet duidelijk zijn dat de docent nog moet beslissen."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Ben from Toolbox Direct. You are still working on order 2081.",
+              "Everything can come on Monday 17 May, 9:00–11:00, for free. Express is still €15.",
+              "Ask if anything has changed.",
+              "Make sure that the numbers and the codes are right."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Noor. There is a new note from your teacher.",
+              "Tell the supplier what has changed.",
+              "Choose the best option again. Repeat the codes, the numbers and the day."
+            ],
+            "toon": [ "bonnen", "briefje-2" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "What is the best agreement now?",
+            "opties": [
+              { "id": "a", "tekst": "Everything on Monday 17 May, for free" },
+              { "id": "b", "tekst": "Express on Wednesday for €15", "uitleg": "Dat is niet nodig. De les is pas op dinsdag." },
+              { "id": "c", "tekst": "Two switches on Wednesday, and that’s all", "uitleg": "Dan zijn er acht. De klas heeft er nu tien nodig." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Op tijd voor dinsdag, en zonder extra kosten."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Delivery agreement",
+        "nl": "Vul in wat jullie hebben besproken. Schrijf daarna een bericht aan Ben.",
+        "aan": "Ben",
+        "uitkomsten": { "delen": "In twee delen, zonder extra kosten", "express": "Express, als je docent het goedvindt" },
+        "velden": [
+          { "id": "schakelaars", "label": "Switches missing (SW-04)", "goed": "4", "ook": [ "four" ], "tip": "Besteld min ontvangen." },
+          { "id": "handschoenen", "label": "Gloves missing (GL-08)", "goed": "2", "ook": [ "two" ], "tip": "Besteld min ontvangen." },
+          { "id": "kosten", "label": "Extra cost", "opties": [ "€0", "€15" ], "goed": { "delen": "€0", "express": "€15" }, "tip": "Wat zei Ben over de kosten?" },
+          {
+            "id": "status",
+            "label": "Status",
+            "opties": [ "Agreed", "Waiting for my teacher" ],
+            "goed": { "delen": "Agreed", "express": "Waiting for my teacher" },
+            "tip": "Mag je dit zelf beslissen?"
+          }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf Ben een beleefd bericht. Noem wat er ontbreekt, wat jullie hebben besproken en waarom dit de beste oplossing is.",
+          "starters": [ "Thank you for …", "We still need …", "The switches are urgent because …" ],
+          "check": [
+            "De codes en de aantallen kloppen.",
+            "Ik leg uit wat haast heeft en waarom.",
+            "De bezorgdag en de kosten zijn duidelijk.",
+            "Je ziet of de afspraak al zeker is.",
+            "Mijn toon is beleefd."
+          ]
+        },
+        "model": {
+          "delen": "Hi Ben,\n\nThank you for your help today. Order 2081 is not complete. We still need four light switches (SW-04) and two pairs of safety gloves (GL-08).\n\nThe switches are urgent because we have a lesson on Thursday at 9:00. With two extra switches we have enough. Please deliver two switches on Wednesday 12 May between 9:00 and 11:00. The other two switches and the gloves can come on Monday 17 May between 8:30 and 12:00. We agreed that there is no extra cost.\n\nKind regards,\nNoor",
+          "express": "Hi Ben,\n\nThank you for your help today. Order 2081 is not complete. We still need four light switches (SW-04) and two pairs of safety gloves (GL-08).\n\nThe switches are urgent because we have a lesson on Thursday at 9:00. You can send everything by express on Wednesday 12 May, but that costs fifteen euros extra. I have to ask my teacher first, so please don’t send anything yet. I’ll call you before three o’clock today with our decision.\n\nKind regards,\nNoor"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één beleefde Engelse zin waarin je zegt dat je iets eerst moet overleggen.",
+        "begin": "",
+        "check": [ "Wat ontbreekt er, en hoeveel?", "Wat heeft haast?", "Wanneer komt het?", "Zijn er extra kosten?" ]
+      }
+    }
+  }
+}

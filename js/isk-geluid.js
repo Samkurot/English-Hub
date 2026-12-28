@@ -1,6 +1,7 @@
 'use strict';
 
 // ISK English: het geluid.
+// Vocational English gebruikt ditzelfde bestand, met een eigen map voor opnames.
 // Is er een eigen opname (isk/opnames/lijst.json)? Dan hoor je die. Anders leest een computerstem van je apparaat voor.
 // Er praat altijd maar één stem tegelijk. Geluid begint alleen na een klik, en stopt als je ergens anders heen gaat.
 //
@@ -10,7 +11,7 @@
 const IskGeluid = (() => {
   const praat = window.speechSynthesis ?? null, TE_LANG = 5000;   // zo lang wachten we op het eerste geluid
   const VROUW = /hazel|susan|sonia|libby|maisie|zira|aria|jenny|kate|serena|female|martha|stephanie/i, MAN = /george|ryan|thomas|david|mark|guy|daniel|arthur|oliver|\bmale|james/i;
-  let opnames = {}, personen = {}, aan = true, keuze = '', stuk = false, nu = null;
+  let map = 'isk', opnames = {}, personen = {}, aan = true, keuze = '', stuk = false, nu = null;
   const luisteraars = new Set(), meld = () => { for (const doe of luisteraars) doe(); };
 
   // ---------- Welke stem? ----------
@@ -52,7 +53,7 @@ const IskGeluid = (() => {
     const beurt = nu, regel = beurt.regels[beurt.plek], tempo = (regel.tempo ?? 1) * (beurt.traag ? 0.7 : 1);
     beurt.opStand?.('speelt', beurt.plek); const isNu = () => nu === beurt && !beurt.wacht;
     if (opnames[regel.id]) {
-      const band = beurt.band = new Audio(`isk/opnames/${opnames[regel.id]}`); band.playbackRate = tempo;
+      const band = beurt.band = new Audio(`${map}/opnames/${opnames[regel.id]}`); band.playbackRate = tempo;
       band.addEventListener('ended', () => { if (isNu()) volgende(); });
       band.addEventListener('error', () => { if (isNu()) { delete opnames[regel.id]; if (heeftStem()) zeg(); else mislukt(); } });
       band.play().catch(() => {}); return;
@@ -77,15 +78,15 @@ const IskGeluid = (() => {
   function pauze() { if (!nu || nu.wacht) return; nu.wacht = true; clearTimeout(nu.klok); if (nu.band) nu.band.pause(); praat?.cancel(); nu.opStand?.('pauze', nu.plek); }
   function verder() { if (!nu?.wacht) return; nu.wacht = false; if (nu.band && opnames[nu.regels[nu.plek].id]) { nu.opStand?.('speelt', nu.plek); nu.band.play().catch(() => {}); } else zeg(); }
 
-  async function begin(mensen) {
-    personen = mensen ?? {};
-    try { opnames = (await haal('isk/opnames/lijst.json')).opnames ?? {}; } catch { opnames = {}; }
+  async function begin(mensen, waar = 'isk') {
+    personen = mensen ?? {}; map = waar;
+    try { opnames = (await haal(`${map}/opnames/lijst.json`)).opnames ?? {}; } catch { opnames = {}; }
     praat?.addEventListener?.('voiceschanged', meld);
     addEventListener('pagehide', stop);
   }
 
   return {
-    begin, speel, pauze, verder, stop, kan,
+    begin, speel, pauze, verder, stop, kan, zetMensen(mensen) { personen = mensen ?? {}; },
     isOpname: (regel) => Boolean(opnames[regel?.id]), stemInTaal, stemmen: engels,
     zetAan(waarde) { aan = waarde; stuk = false; if (!waarde) stop(); meld(); }, zetStem(waarde) { keuze = waarde; stuk = false; meld(); },
     bijVerandering(doe) { luisteraars.add(doe); return () => luisteraars.delete(doe); },

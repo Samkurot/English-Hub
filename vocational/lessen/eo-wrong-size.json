@@ -1,0 +1,1094 @@
+{
+  "id": "eo-wrong-size",
+  "profiel": "eo",
+  "versie": 1,
+  "titel": "The wrong size",
+  "nl": "Een hoodie omruilen",
+  "taak": "Help een klant die een hoodie wil omruilen.",
+  "eind": "een korte afhaalbevestiging",
+  "werkplek": "De toonbank van een kledingwinkel",
+  "achtergrond": "zachte winkelgeluiden: kledinghangers en een deurbel",
+  "personen": {
+    "jordan": { "naam": "Jordan", "rol": "Customer", "stem": "m", "toon": 1.05 },
+    "mila": { "naam": "Mila", "rol": "Shop assistant, Northside Clothing", "stem": "v", "toon": 1 }
+  },
+  "jij": "mila",
+  "woorden": {
+    "size": { "en": "size", "nl": "maat", "zin": "What size do you need?", "zinNl": "Welke maat heb je nodig?", "beeld": "maat" },
+    "too-small": { "en": "too small", "nl": "te klein", "zin": "The hoodie is too small.", "zinNl": "De hoodie is te klein.", "beeld": "klein" },
+    "colour": { "en": "colour", "nl": "kleur", "zin": "Which colour do you want?", "zinNl": "Welke kleur wil je?", "beeld": "kleur" },
+    "receipt": { "en": "receipt", "nl": "kassabon", "zin": "Have you got the receipt?", "zinNl": "Heb je de kassabon?", "beeld": "bon" },
+    "pick-up": { "en": "to pick up", "nl": "ophalen", "zin": "You can pick it up on Saturday.", "zinNl": "Je kunt hem zaterdag ophalen.", "beeld": "tas" },
+    "change": { "en": "to change", "nl": "ruilen", "zin": "Can I change this hoodie?", "zinNl": "Kan ik deze hoodie ruilen?", "beeld": "ruil" },
+    "exchange": { "en": "to exchange", "nl": "omruilen", "zin": "You can exchange it within 30 days.", "zinNl": "Je kunt het binnen 30 dagen omruilen." },
+    "sold-out": { "en": "sold out", "nl": "uitverkocht", "zin": "Blue is sold out in large.", "zinNl": "Blauw is uitverkocht in maat L." },
+    "in-stock": { "en": "in stock", "nl": "op voorraad", "zin": "We have two in stock.", "zinNl": "We hebben er twee op voorraad." },
+    "put-aside": { "en": "to put aside", "nl": "apart leggen", "zin": "I’ll put it aside for you.", "zinNl": "Ik leg hem voor je apart." },
+    "price-tag": { "en": "price tag", "nl": "prijskaartje", "zin": "The price tag is still on it.", "zinNl": "Het prijskaartje zit er nog aan." },
+    "closed": { "en": "closed", "nl": "gesloten", "zin": "We’re closed on Sunday.", "zinNl": "Op zondag zijn we gesloten." },
+    "present": { "en": "present", "nl": "cadeau", "zin": "It’s a present for my brother.", "zinNl": "Het is een cadeau voor mijn broer." },
+    "reserve": { "en": "to reserve", "nl": "reserveren", "zin": "I can reserve one for you.", "zinNl": "Ik kan er een voor je reserveren." },
+    "in-time": { "en": "in time", "nl": "op tijd", "zin": "It won’t be here in time.", "zinNl": "Hij is er niet op tijd." },
+    "gift-card": { "en": "gift card", "nl": "cadeaukaart", "zin": "You could give him a gift card.", "zinNl": "Je zou hem een cadeaukaart kunnen geven." }
+  },
+  "versies": {
+    "a1": {
+      "id": "eo-a1",
+      "shift": {
+        "rol": "You are Mila. You work in a clothes shop.",
+        "probleem": "Jordan has a blue hoodie. It is too small.",
+        "klaar": "Fill in the new colour, the size and the day.",
+        "nl": "Je bent Mila en werkt in een kledingwinkel. Jordan heeft een blauwe hoodie die te klein is. Zoek een andere."
+      },
+      "woorden": [ "size", "too-small", "colour", "receipt", "pick-up", "change" ],
+      "zinnen": [
+        [ "What size do you need?", "Welke maat heb je nodig?" ],
+        [ "We have … in …", "We hebben … in …" ],
+        [ "Is … okay?", "Is … goed?" ],
+        [ "Can I change it?", "Kan ik hem ruilen?" ]
+      ],
+      "documenten": [
+        {
+          "id": "voorraad",
+          "soort": "tabel",
+          "titel": "Hoodies in the shop",
+          "nl": "De voorraad: wat ligt er in de winkel?",
+          "kop": [ "Colour", "Size M", "Size L" ],
+          "rijen": [ [ { "beeld": "hoodie-blauw", "tekst": "Blue" }, "2", "0" ], [ { "beeld": "hoodie-zwart", "tekst": "Black" }, "1", "3" ] ],
+          "onder": [ "Open: Monday to Saturday. Closed on Sunday." ]
+        },
+        {
+          "id": "voorraad-2",
+          "soort": "tabel",
+          "titel": "Hoodies in the shop",
+          "nl": "De voorraad voor ronde 2",
+          "kop": [ "Colour", "Size S", "Size M" ],
+          "rijen": [ [ { "beeld": "hoodie-blauw", "tekst": "Blue" }, "2", "1" ], [ { "beeld": "hoodie-zwart", "tekst": "Black" }, "0", "4" ] ],
+          "onder": [ "Open: Monday to Saturday. Closed on Sunday." ]
+        }
+      ],
+      "toon": [ "voorraad" ],
+      "gesprek": [
+        { "id": "r1", "wie": "jordan", "regie": "friendly", "tekst": "Hi. Can I change this hoodie?" },
+        { "id": "r2", "wie": "mila", "regie": "friendly", "tekst": "Hello. Of course. What’s the problem?" },
+        { "id": "r3", "wie": "jordan", "regie": "a little sorry", "tekst": "It’s too small." },
+        { "id": "r4", "wie": "mila", "regie": "helpful", "tekst": "Okay. What size do you need?" },
+        { "id": "r5", "wie": "jordan", "regie": "clear", "tekst": "Large, please." },
+        { "id": "r6", "wie": "mila", "regie": "calm", "tekst": "One moment. I’ll have a look." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “size”?",
+          "opties": [
+            { "id": "a", "tekst": "Prijs", "uitleg": "Prijs is “price”." },
+            { "id": "b", "tekst": "Kleur", "uitleg": "Kleur is “colour”." },
+            { "id": "c", "tekst": "Maat" }
+          ],
+          "goed": "c",
+          "uitleg": "S, M en L zijn maten.",
+          "woord": "size"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten welke maat de klant nodig heeft.",
+          "delen": [ { "id": "1", "tekst": "What size" }, { "id": "2", "tekst": "do you" }, { "id": "3", "tekst": "colour" }, { "id": "4", "tekst": "need?" } ],
+          "goed": [ "1", "2", "4" ],
+          "uitleg": "What size do you need? Zo vraag je naar de maat.",
+          "woord": "size"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat wil Jordan?",
+          "opties": [
+            { "id": "a", "tekst": "Een hoodie wassen", "uitleg": "Dat zegt hij niet. Luister naar de eerste vraag." },
+            { "id": "b", "tekst": "Zijn geld terug", "uitleg": "Hij wil een andere maat. Luister naar “change”." },
+            { "id": "c", "tekst": "Een hoodie ruilen" }
+          ],
+          "goed": "c",
+          "uitleg": "Jordan vraagt: “Can I change this hoodie?”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Welke maat heeft Jordan nodig?",
+          "opties": [
+            { "id": "a", "tekst": "Medium", "uitleg": "Luister naar het laatste antwoord van Jordan." },
+            { "id": "b", "tekst": "Small", "uitleg": "“Too small” is het probleem. Welke maat wil hij?" },
+            { "id": "c", "tekst": "Large" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “Large, please.”",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk naar de voorraad. Is er een blauwe hoodie in maat L?",
+          "opties": [
+            { "id": "a", "tekst": "Nee" },
+            { "id": "b", "tekst": "Ja, twee", "uitleg": "Die twee zijn maat M. Kijk onder Size L." },
+            { "id": "c", "tekst": "Ja, drie", "uitleg": "Die drie zijn zwart. Kijk op de regel van Blue." }
+          ],
+          "goed": "a",
+          "uitleg": "Bij Blue staat onder Size L een 0."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke kleur is er wel in maat L?",
+          "opties": [
+            { "id": "a", "tekst": "Blue", "uitleg": "Bij Blue staat onder Size L een 0." },
+            { "id": "b", "tekst": "Black" },
+            { "id": "c", "tekst": "Green", "uitleg": "Groen staat niet op de lijst." }
+          ],
+          "goed": "b",
+          "uitleg": "Er zijn drie zwarte hoodies in maat L.",
+          "antwoordtaal": "en"
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "jordan",
+            "zegt": "Have you got a blue one in large?",
+            "vraag": "Kijk naar de voorraad. Bied iets aan dat er echt is.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, we have. Blue, size L. You can have it now.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "No, sorry. But we have a black one in large.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "No. Goodbye.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "jordan",
+            "zegt": "Great! Where is it?",
+            "vraag": "Bij Blue, maat L staat 0. Herstel je fout.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, sorry. Blue is not here in large. Is black okay?", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "It is here. Size M.", "reactie": "M is too small for me. I need a large.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "jordan",
+            "zegt": "Wait. Is there another colour?",
+            "vraag": "Kijk welke kleur er wel is in maat L.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "I don’t know.", "reactie": "Can you have a look, please?", "naar": "m1c" },
+              { "id": "b", "soort": "goed", "tekst": "Yes, sorry. We have black in large.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "jordan",
+            "zegt": "Black is nice. Can I pick it up on Sunday?",
+            "vraag": "Wanneer is de winkel open?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, we are closed on Sunday. Is Saturday okay?", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, on Sunday. You can come in the morning, okay?", "naar": "m2b" },
+              { "id": "c", "soort": "mis", "tekst": "Yes, it is black.", "reactie": "I know! But is Sunday okay?", "naar": "m2" }
+            ]
+          },
+          "m2b": {
+            "wie": "jordan",
+            "zegt": "Is the shop open on Sunday?",
+            "vraag": "Lees de regel onder de voorraad.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, every day.", "reactie": "Hmm. The door says: closed on Sunday.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "No, sorry. Come on Saturday, please.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "jordan", "zegt": "Saturday is good. A black hoodie, size L. Thanks!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er komt een andere klant. Nu is de hoodie te groot. Kijk op de nieuwe voorraad.",
+        "toon": [ "voorraad-2" ],
+        "wie": { "jordan": "Customer" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "jordan",
+            "zegt": "Hi. This hoodie is too big.",
+            "vraag": "Vraag wat de klant nodig heeft.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Oh, okay. Here is a large one for you.", "reactie": "Large? But this one is too big!", "naar": "s1" },
+              { "id": "b", "soort": "mis", "tekst": "Oh. It looks nice.", "reactie": "Thank you, but it doesn’t fit.", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "Oh, okay. What size do you need?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "jordan",
+            "zegt": "I need a small, please. Is there a black one?",
+            "vraag": "Zoek maat S op de nieuwe voorraad.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "No, sorry. But we have a blue one in small.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Yes, we have four. You can have a black one today.",
+                "reactie": "Four in small? I think that is medium.",
+                "naar": "s2"
+              },
+              { "id": "c", "soort": "mis", "tekst": "No, we have nothing in small.", "reactie": "Really? I can see two blue ones.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "jordan",
+            "zegt": "Blue is okay. Can I come on Monday?",
+            "vraag": "Is de winkel open op maandag?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes, we are open on Monday.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "No, we are closed on Monday.", "reactie": "Are you sure? The door says: Monday to Saturday.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "I like Mondays.", "reactie": "Me too. But is the shop open?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "jordan", "zegt": "Great. A blue one, size S, on Monday. Bye!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [ "You are Jordan. You have a blue hoodie.", "It is too small. You need size L.", "You like blue. Black is okay, too.", "Ask: Can I pick it up on Sunday?" ],
+            "nl": "Je blauwe hoodie is te klein. Je hebt maat L nodig. Zwart mag ook. Vraag of je zondag kunt komen."
+          },
+          "b": {
+            "tekst": [ "You are Mila. You work in the shop.", "Ask: What size do you need?", "Look at the list. What colour do you have?", "Say when the shop is open." ],
+            "nl": "Vraag welke maat de klant nodig heeft. Kijk welke kleur er is. Zeg wanneer de winkel open is.",
+            "toon": [ "voorraad" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke hoodie hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Blue, size L, op zaterdag", "uitleg": "Blauw is er niet in maat L." },
+              { "id": "b", "tekst": "Black, size L, op zaterdag" },
+              { "id": "c", "tekst": "Black, size L, op zondag", "uitleg": "De hoodie klopt, maar op zondag is de winkel dicht." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Zwart is er in maat L, en zondag is de winkel dicht."
+          }
+        },
+        {
+          "a": {
+            "tekst": [ "You are Jordan. This is a different hoodie.", "It is too big. You need size S.", "You like black. Blue is okay, too.", "Ask: Can I come on Monday?" ],
+            "nl": "Deze hoodie is te groot. Je hebt maat S nodig. Blauw mag ook. Vraag of je maandag kunt komen."
+          },
+          "b": {
+            "tekst": [ "You are Mila. There is a new list.", "Ask: What size do you need?", "Look at the list. What colour do you have?", "Say when the shop is open." ],
+            "nl": "Er is een nieuwe voorraad. Vraag opnieuw naar de maat en kijk wat er is.",
+            "toon": [ "voorraad-2" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke hoodie hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Black, size S, op maandag", "uitleg": "Zwart is er niet in maat S." },
+              { "id": "b", "tekst": "Black, size L, op zaterdag", "uitleg": "Dat was de vorige klant." },
+              { "id": "c", "tekst": "Blue, size S, op maandag" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. In maat S is alleen blauw er nog."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Pick-up card",
+        "nl": "Vul het kaartje voor Jordan in.",
+        "aan": "Jordan",
+        "velden": [
+          { "id": "kleur", "label": "Colour", "nl": "Kleur", "opties": [ "Blue", "Black" ], "goed": "Black", "tip": "Welke kleur is er in maat L?" },
+          { "id": "maat", "label": "Size", "nl": "Maat", "opties": [ "S", "M", "L" ], "goed": "L", "tip": "Jordan zegt: “Large, please.”" },
+          { "id": "dag", "label": "Pick-up day", "nl": "Afhaaldag", "opties": [ "Saturday", "Sunday" ], "goed": "Saturday", "tip": "Wanneer is de winkel dicht?" }
+        ],
+        "mondeling": "A black hoodie, size L, on Saturday."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "We have … in size …", "check": [ "De kleur", "De maat", "De dag" ] }
+    },
+    "a2": {
+      "id": "eo-a2",
+      "shift": {
+        "rol": "You are Mila. You work at Northside Clothing.",
+        "probleem": "Jordan bought a hoodie, but it’s too small. He wants to exchange it for the right size.",
+        "klaar": "Check the shop rules and the stock, agree on a hoodie and a pick-up time, and send a short confirmation.",
+        "nl": "Je bent Mila en werkt bij Northside Clothing. Jordan wil zijn hoodie omruilen voor een andere maat. Controleer de regels en de voorraad, en spreek af wanneer hij de hoodie ophaalt."
+      },
+      "woorden": [ "exchange", "receipt", "sold-out", "in-stock", "put-aside", "price-tag", "closed", "size" ],
+      "zinnen": [
+        [ "Have you got the receipt?", "Heb je de kassabon?" ],
+        [ "… is sold out, but we have …", "… is uitverkocht, maar we hebben …" ],
+        [ "I’ll put it aside for you.", "Ik leg hem voor je apart." ],
+        [ "Please bring …", "Neem … mee." ]
+      ],
+      "documenten": [
+        {
+          "id": "voorraad",
+          "soort": "tabel",
+          "titel": "Stock: Street hoodie, €34.95",
+          "nl": "De voorraad in de winkel",
+          "kop": [ "Colour", "S", "M", "L", "XL" ],
+          "rijen": [ [ "Blue", "2", "4", "0", "1" ], [ "Black", "0", "3", "2", "0" ], [ "Green", "1", "0", "3", "2" ] ]
+        },
+        {
+          "id": "regels",
+          "soort": "regels",
+          "titel": "Shop rules",
+          "nl": "De regels van de winkel",
+          "regels": [
+            [ "Exchange", "Within 30 days, with the receipt" ],
+            [ "The item", "Not worn, price tag still on" ],
+            [ "Pick-up", "We keep your item for 3 days" ],
+            [ "Opening hours", "Mon–Fri 9:30–17:30, Sat 10:00–17:00, Sun closed" ]
+          ]
+        },
+        {
+          "id": "bon",
+          "soort": "regels",
+          "titel": "Receipt 5512",
+          "nl": "De kassabon van Jordan",
+          "regels": [ [ "Date", "Saturday 1 May" ], [ "Item", "Street hoodie, blue, size M" ], [ "Price", "€34.95" ], [ "Last day to exchange", "Monday 31 May" ] ]
+        }
+      ],
+      "toon": [ "voorraad", "regels", "bon" ],
+      "gesprek": [
+        { "id": "r1", "wie": "jordan", "regie": "friendly", "tekst": "Hi, I bought this hoodie two weeks ago, but it’s too small." },
+        { "id": "r2", "wie": "mila", "regie": "helpful", "tekst": "No problem. Have you got the receipt?" },
+        { "id": "r3", "wie": "jordan", "regie": "pleased", "tekst": "Yes, here it is. I haven’t worn it, and the price tag is still on." },
+        { "id": "r4", "wie": "mila", "regie": "friendly", "tekst": "Perfect. What size do you need?" },
+        { "id": "r5", "wie": "jordan", "regie": "clear", "tekst": "A large, please." },
+        { "id": "r6", "wie": "mila", "regie": "curious", "tekst": "And would you like the same colour?" },
+        { "id": "r7", "wie": "jordan", "regie": "relaxed", "tekst": "Blue, if you’ve got it. If not, black is fine, too. I don’t really like green." },
+        { "id": "r8", "wie": "mila", "regie": "calm", "tekst": "Okay. Let me check our stock." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “sold out”?",
+          "opties": [
+            { "id": "a", "tekst": "In de uitverkoop", "uitleg": "Dat is “on sale”. De prijs is dan lager." },
+            { "id": "b", "tekst": "Uitverkocht" },
+            { "id": "c", "tekst": "Buiten verkocht", "uitleg": "“Out” hoort hier bij “sold”: helemaal op." }
+          ],
+          "goed": "b",
+          "uitleg": "Alles is verkocht. Er is niets meer.",
+          "woord": "sold-out"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Een klant wil een hoodie later ophalen. Wat zeg je?",
+          "opties": [
+            { "id": "a", "tekst": "I’ll put it on for you.", "uitleg": "“Put on” betekent: aantrekken." },
+            { "id": "b", "tekst": "I’ll put it aside for you." },
+            { "id": "c", "tekst": "I’ll throw it away for you.", "uitleg": "“Throw away” betekent: weggooien." }
+          ],
+          "goed": "b",
+          "uitleg": "“Put aside” betekent: apart leggen.",
+          "woord": "put-aside",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom is Jordan in de winkel?",
+          "opties": [
+            { "id": "a", "tekst": "Zijn hoodie is kapot.", "uitleg": "Er is niets kapot. Luister naar de eerste zin." },
+            { "id": "b", "tekst": "Zijn hoodie heeft de verkeerde maat." },
+            { "id": "c", "tekst": "Hij wil een tweede hoodie kopen.", "uitleg": "Hij wil de hoodie omruilen, niet een extra kopen." }
+          ],
+          "goed": "b",
+          "uitleg": "Jordan zegt: “It’s too small.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Welke kleur wil Jordan als blauw er niet is?",
+          "opties": [
+            { "id": "a", "tekst": "Zwart" },
+            { "id": "b", "tekst": "Groen", "uitleg": "Over groen zegt hij juist: “I don’t really like green.”" },
+            { "id": "c", "tekst": "Geen andere kleur", "uitleg": "Er is nog een kleur die hij goed vindt." }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “If not, black is fine, too.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke hoodie kun je Jordan het beste aanbieden?",
+          "opties": [
+            { "id": "a", "tekst": "Blauw, maat L", "uitleg": "Bij blauw staat onder L een 0." },
+            { "id": "b", "tekst": "Groen, maat L", "uitleg": "Die is er wel, maar groen vindt hij niet mooi." },
+            { "id": "c", "tekst": "Zwart, maat L" }
+          ],
+          "goed": "c",
+          "uitleg": "Er zijn er twee op voorraad, en zwart vindt hij ook goed."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Mag Jordan de hoodie op 15 mei nog omruilen?",
+          "opties": [
+            { "id": "a", "tekst": "Nee, dat kon tot 1 mei", "uitleg": "1 mei is de dag waarop hij de hoodie kocht." },
+            { "id": "b", "tekst": "Nee, dat kan alleen binnen drie dagen", "uitleg": "Drie dagen is hoelang de winkel iets apart legt." },
+            { "id": "c", "tekst": "Ja, dat kan tot en met 31 mei" }
+          ],
+          "goed": "c",
+          "uitleg": "Op de bon staat de laatste dag om te ruilen."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "jordan",
+            "zegt": "So, have you got my hoodie in a large?",
+            "vraag": "Kijk naar de voorraad. Denk ook aan de kleuren die hij wel en niet wil.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, no problem. I’ll put a blue one aside for you, and you can pick it up this week.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Blue is sold out in large, but we’ve got black. Would you like that one?", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "We’ve only got green in large.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "jordan",
+            "zegt": "Perfect! So there’s a blue one in large?",
+            "vraag": "Bij blauw staat onder L een 0. Herstel het beleefd.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "No, sorry, but there’s one in extra large. It’s a bit big, but that’s really comfortable.",
+                "reactie": "Extra large is too big for me. What about another colour?",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "I’m sorry, I was too quick. Blue is sold out in large. Is black all right?", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "jordan",
+            "zegt": "Hmm, I don’t really like green. Is there nothing else?",
+            "vraag": "Groen is niet de enige kleur in maat L. Kijk nog eens.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Green looks good on everyone.", "reactie": "That’s nice of you, but I’d never wear it.", "naar": "m1c" },
+              { "id": "b", "soort": "goed", "tekst": "There is! We’ve got two black ones in large.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "jordan",
+            "zegt": "Black is fine. I’ve got to run now. Can I pick it up on Friday at six?",
+            "vraag": "Kijk bij de openingstijden.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I’m afraid we close at half past five on Friday. Can you come on Saturday?", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "Sure. I’ll put your name on it and leave it at the till. See you on Friday at six!", "naar": "m2b" },
+              { "id": "c", "soort": "mis", "tekst": "No, you can’t.", "naar": "m2c" }
+            ]
+          },
+          "m2b": {
+            "wie": "jordan",
+            "zegt": "Great. And you’re still open at six?",
+            "vraag": "De winkel sluit eerder. Bied een andere tijd aan.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, I think so.", "reactie": "You think so? The sign on the door says half past five.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Oh, sorry, we aren’t. We close at half past five. Is Saturday possible?", "naar": "m3" }
+            ]
+          },
+          "m2c": {
+            "wie": "jordan",
+            "zegt": "Oh. So when can I come?",
+            "vraag": "Leg uit waarom niet, en geef een tijd die wel kan.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, we close at half past five on Friday. We’re open on Saturday from ten to five.", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "When we’re open.", "reactie": "Yes, but when is that?", "naar": "m2c" }
+            ]
+          },
+          "m3": {
+            "wie": "jordan",
+            "zegt": "Saturday at eleven is good for me. What do I need to bring?",
+            "vraag": "Lees de regels voor omruilen.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Nothing. We know you now, so just come to the shop and we’ll give you the black one.",
+                "reactie": "Not even the old hoodie? And the receipt?",
+                "naar": "m3"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Please bring your receipt and the blue hoodie, with the price tag still on.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "Please bring €34.95.", "reactie": "I’ve already paid. It’s the same price, isn’t it?", "naar": "m3" }
+            ]
+          },
+          "eind": { "wie": "jordan", "zegt": "Got it. A black hoodie in large, on Saturday at eleven. Thanks a lot!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er belt een andere klant over dezelfde hoodie. De maat en de wensen zijn nu anders. Vraag alles opnieuw.",
+        "toon": [ "voorraad", "regels" ],
+        "wie": { "jordan": "Customer" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "jordan",
+            "zegt": "Hello, I’ve got a hoodie in the wrong size. Can you help me?",
+            "vraag": "Vraag eerst wat je nodig hebt om te helpen.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Of course. I’ll put a black one in large aside.", "reactie": "Large? I haven’t told you my size yet.", "naar": "s1" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "No, I’m sorry. You bought it, so it’s yours. We never take clothes back.",
+                "reactie": "But your website says I can exchange it within thirty days.",
+                "naar": "s1"
+              },
+              { "id": "c", "soort": "goed", "tekst": "Of course. Have you got the receipt, and what size do you need?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "jordan",
+            "zegt": "Yes, I’ve got it. I need an extra large. Black would be great, but green is fine, too. I’ve already got a blue one.",
+            "vraag": "Zoek XL op en denk aan de kleur.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "We’ve got a black one in extra large.", "reactie": "Really? Your website says it’s sold out.", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "Black is sold out in extra large, but we’ve got two green ones.", "naar": "s3" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "We’ve got one blue one left in extra large. That’s perfect for you, isn’t it?",
+                "reactie": "I’ve already got a blue one. What about green?",
+                "naar": "s2"
+              }
+            ]
+          },
+          "s3": {
+            "wie": "jordan",
+            "zegt": "Green it is! Can I come on Sunday, or on Monday at five?",
+            "vraag": "Vergelijk met de openingstijden.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Sunday is fine. See you then!", "reactie": "Are you open on Sunday? That’s good to know. Or is it?", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "We’re closed on Sunday, but Monday at five is fine. We close at half past five.", "naar": "eind" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Sorry, both days are impossible.",
+                "reactie": "Monday, too? I thought you were open until half past five.",
+                "naar": "s3"
+              }
+            ]
+          },
+          "eind": { "wie": "jordan", "zegt": "Monday at five, then. A green one in extra large. See you!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Jordan. Your blue hoodie, size M, is too small. You need a large.",
+              "You’d like blue again. Black is fine, too, but you don’t like green.",
+              "You want to pick it up on Friday at 18:00. Saturday at 11:00 is also possible.",
+              "Ask what you have to bring."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Mila. Find out what is wrong and ask for the receipt.",
+              "Check the stock. Offer a hoodie that the customer will like.",
+              "Agree on a pick-up time. Check your opening hours.",
+              "Say what the customer has to bring."
+            ],
+            "toon": [ "voorraad", "regels" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Zwart, maat L, zaterdag om 11:00" },
+              { "id": "b", "tekst": "Zwart, maat L, vrijdag om 18:00", "uitleg": "De hoodie klopt. Vrijdag sluit de winkel om 17:30." },
+              { "id": "c", "tekst": "Groen, maat L, zaterdag om 11:00", "uitleg": "De tijd klopt, maar groen vindt Jordan niet mooi." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Blauw is op in maat L, en vrijdag om 18:00 is de winkel dicht."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Jordan, but you’re calling about a different hoodie. It’s too small, and you need size XL.",
+              "Black is your favourite. Green is fine, too. You’ve already got a blue one.",
+              "You can come on Sunday, or on Monday at 17:00.",
+              "You still have the receipt."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Mila. This is a new customer, so ask all your questions again.",
+              "Check the stock for the right size and colour.",
+              "Agree on a pick-up time and check your opening hours."
+            ],
+            "toon": [ "voorraad", "regels" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Groen, maat XL, maandag om 17:00" },
+              { "id": "b", "tekst": "Zwart, maat XL, maandag om 17:00", "uitleg": "Zwart is op in XL." },
+              { "id": "c", "tekst": "Groen, maat XL, zondag", "uitleg": "De hoodie klopt, maar op zondag is de winkel dicht." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Zwart is op in XL, en zondag is de winkel dicht."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Pick-up note",
+        "nl": "Vul het afhaalbriefje in. Stuur Jordan daarna een korte bevestiging.",
+        "aan": "Jordan",
+        "velden": [
+          { "id": "kleur", "label": "New colour", "goed": "Black", "tip": "Wat is er in maat L, en wat vindt Jordan goed?" },
+          { "id": "maat", "label": "New size", "goed": "L", "ook": [ "large" ], "tip": "Welke maat vraagt Jordan?" },
+          { "id": "dag", "label": "Pick-up day", "goed": "Saturday", "ook": [ "saturday 15 may", "sat" ], "tip": "Vrijdag om zes uur is de winkel dicht." },
+          { "id": "tijd", "label": "Pick-up time", "goed": "11:00", "ook": [ "11", "11 am", "11 o’clock" ], "tip": "Wat stelt Jordan voor?" }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Stuur Jordan een afhaalbevestiging. Zet erin: welke hoodie klaarligt, wanneer hij hem kan ophalen en wat hij moet meenemen.",
+          "starters": [ "Hi Jordan, …", "I’ve put … aside for you.", "You can pick it up on …", "Please bring …" ],
+          "check": [
+            "Kleur en maat staan erin.",
+            "De dag en de tijd kloppen met de openingstijden.",
+            "Jordan weet wat hij moet meenemen.",
+            "Mijn bericht is vriendelijk en heeft een groet."
+          ]
+        }
+      },
+      "exit": {
+        "nl": "Een klant wil iets dat uitverkocht is. Schrijf één beleefde Engelse zin waarin je iets anders aanbiedt.",
+        "begin": "",
+        "check": [ "Welke kleur en maat?", "Welke dag en hoe laat?", "Wat moet Jordan meenemen?" ]
+      }
+    },
+    "b1": {
+      "id": "eo-b1",
+      "shift": {
+        "rol": "You are Mila. You work at Northside Clothing.",
+        "probleem": "Jordan needs a blue hoodie in large for a birthday on Saturday. It’s sold out, and the new ones arrive after the party.",
+        "klaar": "Compare the options, agree on the best one and write a polite message to the customer.",
+        "nl": "Jordan heeft voor een verjaardag op zaterdag een blauwe hoodie in L nodig. Die is uitverkocht en komt pas na het feest. Bespreek de opties en schrijf een beleefd bericht."
+      },
+      "woorden": [ "present", "reserve", "in-time", "gift-card", "exchange", "sold-out", "put-aside", "price-tag" ],
+      "zinnen": [
+        [ "Unfortunately, …", "Helaas …" ],
+        [ "What matters most to you?", "Wat is voor u het belangrijkst?" ],
+        [ "Another option would be …", "Een andere mogelijkheid is …" ]
+      ],
+      "documenten": [
+        {
+          "id": "voorraad",
+          "soort": "tabel",
+          "titel": "Stock: Street hoodie, €34.95",
+          "nl": "De voorraad in de winkel",
+          "kop": [ "Colour", "M", "L", "XL", "New stock" ],
+          "rijen": [ [ "Blue", "4", "0", "1", "Tuesday 18 May" ], [ "Black", "3", "2", "0", "Not known yet" ], [ "Green", "0", "3", "2", "Not known yet" ] ]
+        },
+        {
+          "id": "regels",
+          "soort": "regels",
+          "titel": "Shop rules",
+          "nl": "De regels van de winkel",
+          "regels": [
+            [ "Exchange", "Until 31 May, with the receipt. Price tag still on. You can exchange an item twice." ],
+            [ "Reserve", "We can reserve new stock for you. It’s free." ],
+            [ "Gift card", "You can choose any amount from €10. It is ready straight away." ],
+            [ "Money back", "Only within 7 days" ],
+            [ "Opening hours", "Mon–Fri 9:30–17:30, Sat 10:00–17:00, Sun closed" ]
+          ]
+        }
+      ],
+      "toon": [ "voorraad", "regels" ],
+      "gesprek": [
+        { "id": "r1", "wie": "jordan", "regie": "worried", "tekst": "Hi, I bought this blue hoodie for my brother, but I’ve got the wrong size. He needs a large." },
+        { "id": "r2", "wie": "mila", "regie": "sympathetic", "tekst": "Oh no. Is it a present?" },
+        { "id": "r3", "wie": "jordan", "regie": "nervous", "tekst": "Yes, it’s his birthday on Saturday. The party starts at two o’clock." },
+        { "id": "r4", "wie": "mila", "regie": "careful", "tekst": "I see. The problem is that blue is sold out in large at the moment." },
+        { "id": "r5", "wie": "jordan", "regie": "disappointed", "tekst": "Really? He loves blue. When will you have it again?" },
+        { "id": "r6", "wie": "mila", "regie": "honest", "tekst": "On Tuesday. So it won’t be here in time for the party." },
+        { "id": "r7", "wie": "jordan", "regie": "unsure", "tekst": "Hmm. I don’t want to give him nothing. And I don’t want to pay more than I’ve already paid." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "“It won’t be here in time.” What does that mean?",
+          "opties": [
+            { "id": "a", "tekst": "It will arrive today.", "uitleg": "Door “won’t” is het juist niet op tijd." },
+            { "id": "b", "tekst": "It has no clock.", "uitleg": "“In time” gaat over op tijd komen." },
+            { "id": "c", "tekst": "It will arrive too late." }
+          ],
+          "goed": "c",
+          "uitleg": "“In time” betekent: op tijd. Hier staat er “won’t” bij.",
+          "woord": "in-time"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the sentence: “New hoodies arrive on Tuesday. I can … one for you.”",
+          "opties": [
+            { "id": "a", "tekst": "exchange", "uitleg": "“Exchange” is omruilen. Er is nu nog niets om te ruilen." },
+            { "id": "b", "tekst": "receive", "uitleg": "“Receive” is ontvangen. Jij houdt er juist een vrij." },
+            { "id": "c", "tekst": "reserve" }
+          ],
+          "goed": "c",
+          "uitleg": "“Reserve” betekent: vasthouden voor iemand.",
+          "woord": "reserve"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What is Jordan’s problem?",
+          "opties": [
+            { "id": "a", "tekst": "His brother doesn’t like the hoodie.", "uitleg": "Zijn broer houdt juist van blauw." },
+            { "id": "b", "tekst": "The right hoodie won’t be there before the party." },
+            { "id": "c", "tekst": "He has lost the hoodie.", "uitleg": "Hij heeft de hoodie bij zich, maar in de verkeerde maat." }
+          ],
+          "goed": "b",
+          "uitleg": "De blauwe hoodie in L komt pas op dinsdag, en het feest is op zaterdag.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What does Jordan say about money?",
+          "opties": [
+            { "id": "a", "tekst": "He wants his money back.", "uitleg": "Dat vraagt hij niet. Luister naar zijn laatste zin." },
+            { "id": "b", "tekst": "He doesn’t want to pay extra." },
+            { "id": "c", "tekst": "He has no money.", "uitleg": "Dat zegt hij niet. Luister naar zijn laatste zin." }
+          ],
+          "goed": "b",
+          "uitleg": "Je hoort: “I don’t want to pay more than I’ve already paid.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Jordan takes a black hoodie on Friday. Can he exchange it for a blue one later?",
+          "opties": [
+            { "id": "a", "tekst": "No, you can only exchange once", "uitleg": "Lees de regel “Exchange” nog eens helemaal." },
+            { "id": "b", "tekst": "Yes, but he has to pay €10", "uitleg": "Tien euro is het laagste bedrag voor een cadeaukaart." },
+            { "id": "c", "tekst": "Yes, until 31 May" }
+          ],
+          "goed": "c",
+          "uitleg": "Je mag een artikel twee keer omruilen, tot en met 31 mei."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "When does the blue hoodie in large arrive?",
+          "opties": [
+            { "id": "a", "tekst": "On Saturday 15 May", "uitleg": "Zaterdag is het feest." },
+            { "id": "b", "tekst": "On Tuesday 18 May" },
+            { "id": "c", "tekst": "On Monday 31 May", "uitleg": "Dat is de laatste dag om te ruilen." }
+          ],
+          "goed": "b",
+          "uitleg": "Dat staat in de laatste kolom, op de regel van blauw."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "jordan",
+            "zegt": "His party is on Saturday, so what do I do now?",
+            "vraag": "Toon begrip en zoek uit wat voor Jordan het belangrijkst is.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Don’t worry. The blue one will be here on Saturday morning, so you can pick it up before the party.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "I understand. What matters most: the colour, or giving him a hoodie on the day?", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "You should have checked the size first.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "jordan",
+            "zegt": "On Saturday? You’ve just said Tuesday!",
+            "vraag": "Beloof niets wat niet kan. Kijk bij “New stock”.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right, I’m sorry. It arrives on Tuesday 18 May. Let’s look at the other options.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Maybe it will be early. Sometimes new clothes arrive a few days before the date, so just call me on Friday.",
+                "reactie": "Maybe isn’t good enough. It’s his birthday!",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "jordan",
+            "zegt": "I know that now. Can you help me, or not?",
+            "vraag": "Jordan is gestrest. Bied hulp aan.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, of course I can. Is it more important that it’s blue, or that he gets it on Saturday?", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "I’m only telling you.", "reactie": "That doesn’t really help me before Saturday.", "naar": "m1c" }
+            ]
+          },
+          "m2": {
+            "wie": "jordan",
+            "zegt": "He really loves blue. But he needs something to open on Saturday. What can you offer?",
+            "vraag": "Leg een optie uit, met het voordeel en het nadeel. Er is meer dan één goede oplossing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Take a black large now. If he’d rather have blue, he can exchange it until 31 May.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "I can reserve a blue one for Tuesday. On Saturday, you give him a card with a photo of it.", "naar": "m3b" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Take the blue one in extra large. It’s the right colour, and you can take it with you today. He’ll grow.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "jordan",
+            "zegt": "He’s nineteen. I don’t think he’ll grow any more!",
+            "vraag": "Een verkeerde maat is geen oplossing. Bied iets anders aan.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right! What about a black large now? He can still exchange it for a blue one later.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "You’re right! Shall I reserve a blue large for Tuesday, so you can give him a card on Saturday?", "naar": "m3b" },
+              { "id": "c", "soort": "mis", "tekst": "Big clothes are in fashion.", "reactie": "Not with my brother, they aren’t.", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "jordan",
+            "zegt": "That could work. What does he have to do if he wants to exchange it?",
+            "vraag": "Lees de regels voor omruilen goed.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "He can just come to the shop with the hoodie. He doesn’t need a receipt, because I’ll remember you.",
+                "reactie": "Are you sure? I thought you always needed the receipt.",
+                "naar": "m3a"
+              },
+              { "id": "b", "soort": "mis", "tekst": "He has to pay a bit extra.", "reactie": "Why? It’s the same price, isn’t it?", "naar": "m3a" },
+              { "id": "c", "soort": "goed", "tekst": "He needs the receipt, and the price tag has to stay on. Blue is back on Tuesday.", "naar": "eind-zwart" }
+            ]
+          },
+          "m3b": {
+            "wie": "jordan",
+            "zegt": "I like that idea. Does it cost anything, and when can he pick it up?",
+            "vraag": "Kijk bij “Reserve” en bij de openingstijden.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It’s free. New stock arrives on Tuesday 18 May, and we’re open until half past five.", "naar": "eind-reserveren" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "It costs ten euros to reserve it. He can come on Tuesday 18 May, and we’re open until half past five.",
+                "reactie": "Ten euros? I don’t want to pay more.",
+                "naar": "m3b"
+              },
+              { "id": "c", "soort": "mis", "tekst": "It’s free. He can pick it up on Sunday.", "reactie": "On Sunday? I thought you were closed then.", "naar": "m3b" }
+            ]
+          },
+          "eind-zwart": { "wie": "jordan", "zegt": "Perfect. A black large for Saturday, and he can still choose blue. You’ve saved my weekend!", "einde": "zwart" },
+          "eind-reserveren": { "wie": "jordan", "zegt": "Great. I’ll make a funny card, and he’ll get the real thing on Tuesday. Thank you!", "einde": "reserveren" }
+        }
+      },
+      "solo": {
+        "nl": "Jordan belt terug: het feest is verplaatst. Vraag naar de nieuwe datum en kijk of de beste oplossing nu anders is.",
+        "toon": [ "voorraad", "regels" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "jordan",
+            "zegt": "Hi, it’s Jordan again. The party has moved.",
+            "vraag": "Je hebt één belangrijk gegeven nodig.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Oh. Then you don’t need a hoodie any more?", "reactie": "I do! I’m still giving him a present.", "naar": "s1" },
+              { "id": "b", "soort": "mis", "tekst": "Okay. I’ll keep the black one for you.", "reactie": "Wait. Maybe we don’t need the black one now.", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "Oh, that might help us. What’s the new date?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "jordan",
+            "zegt": "It’s on Wednesday the nineteenth now. What would you do?",
+            "vraag": "Wanneer komt blauw binnen? Vergelijk de data.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Then I’d still take the black one. It’s in the shop now, so you don’t have to worry about it.",
+                "reactie": "But he loves blue. Won’t it be here by then?",
+                "naar": "s2"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Then you’ll need a gift card.", "reactie": "Why? I’d rather give him the hoodie he wants.", "naar": "s2" },
+              { "id": "c", "soort": "goed", "tekst": "Then I’d wait. Blue arrives on Tuesday the eighteenth, one day before the party.", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "jordan",
+            "zegt": "Brilliant. How do we make sure that there’s one for me?",
+            "vraag": "Wat kan de winkel doen? Noem ook wat Jordan moet meenemen.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I’ll reserve one for you. Please bring the receipt and the old hoodie, with the price tag on.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Just come early. There’ll probably be enough.", "reactie": "Probably? Could you keep one for me?", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "I’ll reserve one for you. That’s ten euros.", "reactie": "I thought that was free.", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "jordan", "zegt": "I’ll be there on Tuesday afternoon with the receipt and the old one. You’re the best!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Jordan. You bought a blue hoodie, but it’s the wrong size. Your brother needs a large.",
+              "It’s a birthday present. The party is on Saturday 15 May at 14:00.",
+              "He loves blue, but you also want to give him something on the day. Decide what matters more.",
+              "You don’t want to pay extra. You still have the receipt."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Mila. Find out who the hoodie is for and when it is needed.",
+              "Check the stock. Explain the problem honestly.",
+              "Discuss at least two options. What is good about them, and what isn’t?",
+              "Check the shop rules before you promise anything."
+            ],
+            "toon": [ "voorraad", "regels" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which agreement did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "A blue large on Saturday", "uitleg": "Blauw in maat L komt pas op dinsdag 18 mei." },
+              { "id": "b", "tekst": "A black large now, or a blue one reserved for Tuesday" },
+              { "id": "c", "tekst": "Money back", "uitleg": "Dat kan alleen binnen zeven dagen." }
+            ],
+            "goed": "b",
+            "uitleg": "Allebei kan. Bij zwart hoort de uitleg over omruilen tot 31 mei."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Jordan. The party has moved to Wednesday 19 May.",
+              "Your brother still wants a blue hoodie in large.",
+              "You don’t want to pay extra.",
+              "Make sure that there will be a hoodie for you."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Mila. The customer has some news, so ask about it.",
+              "Compare the new date with your stock list.",
+              "Agree on the best solution and say what the customer has to bring."
+            ],
+            "toon": [ "voorraad", "regels" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "What is the best solution now?",
+            "opties": [
+              { "id": "a", "tekst": "A black large today", "uitleg": "Dat kan, maar nu is blauw ook op tijd." },
+              { "id": "b", "tekst": "Reserve a blue large for Tuesday 18 May" },
+              { "id": "c", "tekst": "A gift card", "uitleg": "Dat kan, maar Jordan geeft liever de hoodie zelf." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Dat is één dag voor het feest, en het kost niets."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Customer agreement",
+        "nl": "Vul de afspraak in. Schrijf daarna een beleefd bericht aan Jordan.",
+        "aan": "Jordan",
+        "uitkomsten": { "zwart": "Nu een zwarte hoodie, later ruilen kan", "reserveren": "Een blauwe hoodie reserveren voor dinsdag" },
+        "velden": [
+          {
+            "id": "kleur",
+            "label": "Colour",
+            "opties": [ "Blue", "Black", "Green" ],
+            "goed": { "zwart": "Black", "reserveren": "Blue" },
+            "tip": "Welke hoodie hebben jullie afgesproken?"
+          },
+          { "id": "maat", "label": "Size", "goed": "L", "ook": [ "large" ], "tip": "Welke maat heeft zijn broer nodig?" },
+          {
+            "id": "klaar",
+            "label": "Ready",
+            "opties": [ "Today", "Tuesday 18 May" ],
+            "goed": { "zwart": "Today", "reserveren": "Tuesday 18 May" },
+            "tip": "Is hij nu op voorraad?"
+          },
+          {
+            "id": "ruilen",
+            "label": "Last day to exchange",
+            "goed": "31 May",
+            "ook": [ "31 mei", "monday 31 may", "may 31", "31" ],
+            "tip": "Kijk bij de regels van de winkel."
+          }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf Jordan een beleefd bericht. Leg het probleem uit, noem de oplossing en de reden, en zeg wat er nu moet gebeuren.",
+          "starters": [ "I’m sorry that …", "You told me that …, so …", "If your brother …, he can …" ],
+          "check": [
+            "Ik leg uit waarom blauw nu niet kan.",
+            "De oplossing en de reden zijn duidelijk.",
+            "Kleur, maat en dag kloppen.",
+            "Jordan weet wat hij moet doen of meenemen.",
+            "Mijn toon is beleefd en vriendelijk."
+          ]
+        },
+        "model": {
+          "zwart": "Hi Jordan,\n\nI’m sorry that the blue hoodie is sold out in large. New ones arrive on Tuesday 18 May, but that’s after your brother’s birthday. You told me that he needs something to open on Saturday, so we agreed on a black hoodie in large. It’s ready for you now, and you don’t have to pay extra.\n\nIf your brother would rather have a blue one, he can exchange it until 31 May. Please keep the receipt, and don’t take off the price tag. Have a great party!\n\nMila",
+          "reserveren": "Hi Jordan,\n\nI’m sorry that the blue hoodie is sold out in large. New ones arrive on Tuesday 18 May, but that’s after your brother’s birthday on Saturday. You told me that he really loves blue, so I’ve reserved one for him. This is free, and you don’t have to pay extra.\n\nYou can give him a card with a photo on Saturday. The hoodie will be ready on Tuesday. We’re open until 17:30. Please bring the receipt and the old hoodie, with the price tag still on.\n\nMila"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één beleefde Engelse zin waarin je slecht nieuws geeft en meteen een oplossing noemt.",
+        "begin": "",
+        "check": [ "Wat is het probleem?", "Wat hebben jullie gekozen, en waarom?", "Wanneer is het klaar?", "Wat moet Jordan doen?" ]
+      }
+    }
+  }
+}

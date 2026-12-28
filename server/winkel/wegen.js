@@ -29,22 +29,22 @@ const Spreekpagina = require('./spreekpagina');
 const Rechten = require('../admin/rechten');
 const Generator = require('./generatorkoppeling');
 
-// Wat iedereen mag ophalen: opmaak, letters, de kleine foto's in de lijst, het gratis taaldorp en ISK English. Nooit een lesbestand uit de bibliotheek.
-const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$|^\/fotos\/klein\/[\w-]+\.webp$|^\/taaldorp\/[a-z-]+\.(json|svg)$|^\/isk\/([a-z]+\/)?[\w-]+\.(json|svg|csv|mp3)$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
+// Wat iedereen mag ophalen: opmaak, letters, de kleine foto's in de lijst, het gratis taaldorp, ISK English en Vocational English. Nooit een lesbestand uit de bibliotheek.
+const KLEDING = /^\/(css|js|lettertype)\/|^\/icoon\.svg$|^\/fotos\/klein\/[\w-]+\.webp$|^\/taaldorp\/[a-z-]+\.(json|svg)$|^\/(isk|vocational)\/([a-z]+\/)?[\w-]+\.(json|svg|csv|mp3)$/, DEUREN = new Set(['/inloggen.html', '/meedoen.html', '/admin', '/admin/', '/admin.html']);
 // De scripts waarmee de vorige website lesmateriaal maakt. In de docentenbibliotheek krijgt alleen iemand die is ingelogd ze.
 const MAKERS = new Set(['generator', 'werkbladmaker', 'wordmaker', 'tekstgenerator', 'tekstmaker', 'schrijfbladen', 'schrijfdias', 'puzzels', 'lesmaker'].map((n) => `${n}.js`));
 // [pagina, mag ook in de vorige weergave, bewaren mag niet]
 const PAGINAS = {
   // Lesmateriaal, lespakketten, C1 & C2 en gratis: dezelfde bibliotheek, met een andere ingang
   ...Object.fromEntries(Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern).map((plek) => [plek, [(r, z) => P.lijst(z, r, plek)]])),
-  '/grade-studio': [(r, z) => P.gradeStudio(z, r)], '/taaldorp': [(r) => P.dorp(r)], '/taaldorp-docent': [(r) => P.dorpDocent(r)], '/isk': [(r) => P.isk(r)], '/isk-docent': [(r) => P.iskDocent(r)],
+  '/grade-studio': [(r, z) => P.gradeStudio(z, r)], '/taaldorp': [(r) => P.dorp(r)], '/taaldorp-docent': [(r) => P.dorpDocent(r)], '/isk': [(r) => P.isk(r)], '/isk-docent': [(r) => P.iskDocent(r)], '/vocational': [(r) => P.beroep(r)], '/vocational-docent': [(r) => P.beroepDocent(r)],
   '/': [(r) => P.home(r)], '/lesmateriaal': [(r, z) => P.lijst(z, r)], '/prijzen': [(r) => P.prijzen(r)], '/bewaard': [(r, z) => P.bewaard(z, r)], '/over': [(r) => P.over(r)],
   '/afrekenen': [(r, z) => P.afrekenen(z, r) ?? P.nietGevonden(r), false, true], '/al-betaald': [(r, z) => P.alBetaald(z, r), true, true], '/open': [(r) => P.open(r), true, true], '/mijn-toegang': [(r, z) => P.mijn(z, r), true, true], '/fotos': [(r) => P.fotos(r)], ...Generator.paginas(), '/abonnement': [(r) => P.abonnement(r), true, true],
   '/herroepen': [(r) => P.herroepen(r), true, true], '/vragen': [(r) => P.vragen(r), true], '/contact': [(r) => P.contact(r), true], '/gebruiksvoorwaarden': [(r) => P.gebruiksvoorwaarden(r), true], '/verkoopvoorwaarden': [(r) => P.verkoopvoorwaarden(r), true], '/privacy': [(r) => P.privacy(r), true],
 };
 
 function sitemap() {
-  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern && Zoeken.opPlek(plek).length), ...Object.keys(Generator.paginas()), '/grade-studio', '/taaldorp', '/taaldorp-docent', '/isk', '/isk-docent', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
+  const { adres } = instellingen, w = Instel.winkel(), alle = C.online(), vast = ['/', '/lesmateriaal', ...Object.keys(Zoeken.PLEKKEN).filter((plek) => plek !== '/lesmateriaal' && !Zoeken.PLEKKEN[plek].intern && Zoeken.opPlek(plek).length), ...Object.keys(Generator.paginas()), '/grade-studio', '/taaldorp', '/taaldorp-docent', '/isk', '/isk-docent', '/vocational', '/vocational-docent', '/prijzen', '/over', '/vragen', '/contact', ...[['gebruik', '/gebruiksvoorwaarden'], ['voorwaarden', '/verkoopvoorwaarden'], ['privacy', '/privacy']].filter(([k]) => w.goedgekeurd[k]).map(([, p]) => p)];
   const vaardig = Pakket.VAARDIGHEDEN.filter((v) => alle.some((x) => x.p.vaardigheden.includes(v))).map((v) => `/lesmateriaal?${new URLSearchParams([['vaardigheid', v]])}`);
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...vast, ...vaardig].map((p) => `<url><loc>${adres}${p}</loc></url>`).join('\n')}\n${alle.map((x) => `<url><loc>${adres}/lesmateriaal/${x.slug}</loc><lastmod>${new Date(x.gewijzigd).toISOString().slice(0, 10)}</lastmod></url>`).join('\n')}\n</urlset>\n`;
 }
@@ -207,7 +207,7 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
   if (ik) { antwoord.setHeader('X-Robots-Tag', 'noindex'); return false; }
   // Een oude link naar een les gaat naar dezelfde les in de bibliotheek
   if (['/grade-studio.html', '/tools/grade-studio.html', '/tools/grade-studio'].includes(pad)) return ga('/grade-studio', 301);
-  if (['/taaldorp.html', '/taaldorp-docent.html', '/isk.html', '/isk-docent.html'].includes(pad)) return ga(pad.slice(0, -5) + url.search, 301);
+  if (['/taaldorp.html', '/taaldorp-docent.html', '/isk.html', '/isk-docent.html', '/vocational.html', '/vocational-docent.html'].includes(pad)) return ga(pad.slice(0, -5) + url.search, 301);
   const oud = oudeLes(pad, url.searchParams);
   if (oud) return ga(`/lesmateriaal/${oud.slug}`);
   return /\.(?!html$)[a-z0-9]+$/i.test(pad) ? stuur(404, 'text/plain; charset=utf-8', 'Niet gevonden', { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' }) : html(404, /\.html$/.test(pad) ? P.oudeLink(rechten()) : P.nietGevonden(rechten()), true);

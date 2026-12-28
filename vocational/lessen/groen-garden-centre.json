@@ -1,0 +1,1134 @@
+{
+  "id": "groen-garden-centre",
+  "profiel": "groen",
+  "versie": 1,
+  "titel": "At the garden centre",
+  "nl": "Advies geven over een plant",
+  "taak": "Help een klant aan een plant die past bij de plek en de verzorging.",
+  "eind": "een kort verzorgingskaartje voor thuis",
+  "werkplek": "De plantenafdeling van een tuincentrum",
+  "achtergrond": "rustig tuincentrum met zacht stromend water",
+  "personen": {
+    "brooks": { "naam": "Mr Brooks", "rol": "Customer", "stem": "m", "toon": 0.9 },
+    "eva": { "naam": "Eva", "rol": "Assistant, Green Corner", "stem": "v", "toon": 1.05 }
+  },
+  "jij": "eva",
+  "woorden": {
+    "plant": { "en": "plant", "nl": "plant", "zin": "I need a plant for my hall.", "zinNl": "Ik zoek een plant voor mijn gang.", "beeld": "plant-varen" },
+    "water": { "en": "water", "nl": "water", "zin": "This plant needs water.", "zinNl": "Deze plant heeft water nodig.", "beeld": "druppel" },
+    "sun": { "en": "sun", "nl": "zon", "zin": "A cactus likes the sun.", "zinNl": "Een cactus houdt van de zon.", "beeld": "zon" },
+    "dark": { "en": "dark", "nl": "donker", "zin": "My hall is dark.", "zinNl": "Mijn gang is donker.", "beeld": "maan" },
+    "week": { "en": "week", "nl": "week", "zin": "Water it once a week.", "zinNl": "Geef één keer per week water.", "beeld": "agenda" },
+    "cheap": { "en": "cheap", "nl": "goedkoop", "zin": "This plant is cheap.", "zinNl": "Deze plant is goedkoop.", "beeld": "geld" },
+    "light": { "en": "light", "nl": "licht", "zin": "There isn’t much light in my hall.", "zinNl": "Er is niet veel licht in mijn gang." },
+    "care": { "en": "care", "nl": "verzorging", "zin": "This plant needs little care.", "zinNl": "Deze plant heeft weinig verzorging nodig." },
+    "once-a": { "en": "once a week", "nl": "één keer per week", "zin": "Water the plant once a week.", "zinNl": "Geef de plant één keer per week water." },
+    "every": { "en": "every two days", "nl": "om de dag", "zin": "It needs water every two days.", "zinNl": "Hij heeft om de dag water nodig." },
+    "spot": { "en": "spot", "nl": "plek", "zin": "Is it a sunny spot?", "zinNl": "Is het een zonnige plek?" },
+    "enough": { "en": "enough", "nl": "genoeg", "zin": "Is there enough light?", "zinNl": "Is er genoeg licht?" },
+    "recommend": { "en": "to recommend", "nl": "aanraden", "zin": "I’d recommend this plant.", "zinNl": "Ik zou deze plant aanraden." },
+    "forget": { "en": "to forget", "nl": "vergeten", "zin": "I often forget to water my plants.", "zinNl": "Ik vergeet mijn planten vaak water te geven." },
+    "safe": { "en": "safe", "nl": "veilig", "zin": "Is this plant safe for cats?", "zinNl": "Is deze plant veilig voor katten?" },
+    "poisonous": { "en": "poisonous", "nl": "giftig", "zin": "This plant is poisonous for pets.", "zinNl": "Deze plant is giftig voor huisdieren." },
+    "although": { "en": "although", "nl": "hoewel", "zin": "Although it’s small, it’s expensive.", "zinNl": "Hoewel hij klein is, is hij duur." },
+    "low-care": { "en": "easy to look after", "nl": "makkelijk te verzorgen", "zin": "It’s easy to look after.", "zinNl": "Hij is makkelijk te verzorgen." }
+  },
+  "versies": {
+    "a1": {
+      "id": "groen-a1",
+      "shift": {
+        "rol": "You are Eva. You work at a garden centre.",
+        "probleem": "Mr Brooks wants a plant. His hall is dark.",
+        "klaar": "Fill in the plant, the price and the water.",
+        "nl": "Je bent Eva en werkt bij een tuincentrum. Meneer Brooks zoekt een plant. Zijn gang is donker. Welke plant past?"
+      },
+      "woorden": [ "plant", "water", "sun", "dark", "week", "cheap" ],
+      "zinnen": [
+        [ "Is it sunny or dark?", "Is het er zonnig of donker?" ],
+        [ "This plant is good for …", "Deze plant is goed voor …" ],
+        [ "It needs water …", "Hij heeft … water nodig." ],
+        [ "It is … euros.", "Hij kost … euro." ]
+      ],
+      "documenten": [
+        {
+          "id": "kaartjes",
+          "soort": "kaarten",
+          "titel": "Two plants",
+          "nl": "Twee plantenkaartjes",
+          "kaarten": [
+            { "beeld": "plant-cactus", "kop": "Cactus", "regels": [ [ "Price", "€6" ], [ "Light", "Sun" ], [ "Water", "Once a month" ] ] },
+            { "beeld": "plant-varen", "kop": "Fern", "regels": [ [ "Price", "€10" ], [ "Light", "Dark is okay" ], [ "Water", "Three times a week" ] ] }
+          ]
+        }
+      ],
+      "toon": [ "kaartjes" ],
+      "gesprek": [
+        { "id": "r1", "wie": "eva", "regie": "friendly", "tekst": "Hello! Can I help you?" },
+        { "id": "r2", "wie": "brooks", "regie": "friendly", "tekst": "Yes, please. I want a plant." },
+        { "id": "r3", "wie": "eva", "regie": "helpful", "tekst": "Nice! For what room?" },
+        { "id": "r4", "wie": "brooks", "regie": "clear", "tekst": "For the hall. It is dark there." },
+        { "id": "r5", "wie": "eva", "regie": "thoughtful", "tekst": "Okay. There is no sun?" },
+        { "id": "r6", "wie": "brooks", "regie": "calm", "tekst": "No, there is no sun." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “dark”?",
+          "opties": [
+            { "id": "a", "tekst": "Zonnig", "uitleg": "Zonnig is “sunny”." },
+            { "id": "b", "tekst": "Donker" },
+            { "id": "c", "tekst": "Duur", "uitleg": "Duur is “expensive”." }
+          ],
+          "goed": "b",
+          "uitleg": "Op een donkere plek is weinig licht.",
+          "woord": "dark"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten of er zon is op die plek.",
+          "delen": [ { "id": "1", "tekst": "sunny?" }, { "id": "2", "tekst": "it" }, { "id": "3", "tekst": "Is" }, { "id": "4", "tekst": "Are" } ],
+          "goed": [ "3", "2", "1" ],
+          "uitleg": "Is it sunny? Zo vraag je of er zon is.",
+          "woord": "sun"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat wil meneer Brooks?",
+          "opties": [
+            { "id": "a", "tekst": "Een plant kopen" },
+            { "id": "b", "tekst": "Een lamp kopen", "uitleg": "Het is donker in de gang, maar hij vraagt om een plant." },
+            { "id": "c", "tekst": "Bloemen terugbrengen", "uitleg": "Dat zegt hij niet. Luister naar zijn eerste zin." }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “I want a plant.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waar komt de plant te staan?",
+          "opties": [
+            { "id": "a", "tekst": "In de tuin", "uitleg": "Dat is “garden”. Luister nog eens." },
+            { "id": "b", "tekst": "In de keuken", "uitleg": "Dat is “kitchen”. Luister nog eens." },
+            { "id": "c", "tekst": "In de gang" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “For the hall.” “Hall” is hier gang."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk op de kaartjes. Welke plant past in de gang?",
+          "opties": [
+            { "id": "a", "tekst": "Cactus", "uitleg": "Een cactus heeft zon nodig. In de gang is geen zon." },
+            { "id": "b", "tekst": "Fern" },
+            { "id": "c", "tekst": "Geen van de twee", "uitleg": "Kijk nog eens bij “Light”." }
+          ],
+          "goed": "b",
+          "uitleg": "Bij de varen staat “Dark is okay”."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoe vaak heeft die plant water nodig?",
+          "opties": [
+            { "id": "a", "tekst": "Drie keer per week" },
+            { "id": "b", "tekst": "Eén keer per maand", "uitleg": "Dat staat bij de cactus." },
+            { "id": "c", "tekst": "Elke dag", "uitleg": "Kijk op het kaartje van de varen bij “Water”." }
+          ],
+          "goed": "a",
+          "uitleg": "“Three times a week” is drie keer per week."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "brooks",
+            "zegt": "I like the cactus. Is it good for my hall?",
+            "vraag": "De gang is donker. Kijk op het kaartje.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, it is good. A cactus is okay in a dark hall.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "No, sorry. A cactus needs sun. The fern is good.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "I don’t know.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "brooks",
+            "zegt": "Great! So it doesn’t need sun?",
+            "vraag": "Bij de cactus staat “Sun”. Herstel je fout.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, sorry. It needs sun. The fern is good for a dark hall.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "You can open the door. Then there is a lot of light in your hall.",
+                "reactie": "Haha! But my hall is still dark.",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "brooks",
+            "zegt": "Can you look at the card, please?",
+            "vraag": "Lees bij “Light”.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes. The cactus needs sun. The fern is okay in the dark.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "The card is green.", "reactie": "Yes, but what does it say?", "naar": "m1c" }
+            ]
+          },
+          "m2": {
+            "wie": "brooks",
+            "zegt": "The fern is nice. How much is it?",
+            "vraag": "Zoek de prijs van de varen.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It is ten euros.", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "It is six euros.", "reactie": "Six? I think that is the cactus.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "It is green.", "reactie": "Yes, but what is the price?", "naar": "m2" }
+            ]
+          },
+          "m3": {
+            "wie": "brooks",
+            "zegt": "Okay. Does it need a lot of water?",
+            "vraag": "Zoek hoe vaak de varen water nodig heeft.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It needs water once a month.", "reactie": "Only once a month? Can you check, please?", "naar": "m3" },
+              { "id": "b", "soort": "goed", "tekst": "It needs water three times a week.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "brooks", "zegt": "Three times a week. I can do that. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er komt een andere klant. Vraag eerst naar de plek voor de plant.",
+        "toon": [ "kaartjes" ],
+        "wie": { "brooks": "Customer" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "brooks",
+            "zegt": "Hello. I want a plant for my room.",
+            "vraag": "Wat moet je weten over de kamer?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Take the fern. It is for dark rooms.", "reactie": "My room isn’t dark.", "naar": "s1" },
+              { "id": "b", "soort": "goed", "tekst": "Is it sunny or dark in your room?", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "Is your room big?", "reactie": "Yes, it is. Is that important for the plant?", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "brooks",
+            "zegt": "It is very sunny!",
+            "vraag": "Welke plant houdt van zon?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "The fern is good. It is a nice green plant.", "reactie": "Does the fern like the sun?", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "The cactus is good. It likes the sun.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "No plant is good.", "reactie": "Really? I can see a cactus there.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "brooks",
+            "zegt": "I like it. What about water?",
+            "vraag": "Kijk op het kaartje van de cactus.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It needs water once a month.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "It needs water three times a week.", "reactie": "A cactus? That is a lot of water!", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "It is six euros.", "reactie": "That is cheap. But what about water?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "brooks", "zegt": "Once a month! That is easy. Thanks!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You are Mr Brooks. You want a plant for your hall.",
+              "Your hall is dark. There is no sun.",
+              "You like the cactus.",
+              "Ask: How much is it? Does it need a lot of water?"
+            ],
+            "nl": "Je zoekt een plant voor een donkere gang. Vraag naar de prijs en het water."
+          },
+          "b": {
+            "tekst": [ "You are Eva. You work here.", "Ask: Is it sunny or dark?", "Look at the cards. Choose the right plant.", "Say the price. Say how much water it needs." ],
+            "nl": "Vraag of het zonnig of donker is. Kies de goede plant. Vertel de prijs en het water.",
+            "toon": [ "kaartjes" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke plant hebben jullie gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Cactus, €6, één keer per maand water", "uitleg": "Een cactus heeft zon nodig." },
+              { "id": "b", "tekst": "Fern, €10, drie keer per week water" },
+              { "id": "c", "tekst": "Fern, €10, één keer per maand water", "uitleg": "De plant klopt. Kijk nog eens bij “Water”." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. De varen kan tegen een donkere plek."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You are a new customer. You want a plant for your room.",
+              "Your room is very sunny.",
+              "You have eight euros.",
+              "Ask: How much is it? Does it need a lot of water?"
+            ],
+            "nl": "Je bent een nieuwe klant. Je kamer is heel zonnig. Je hebt acht euro."
+          },
+          "b": {
+            "tekst": [
+              "You are Eva. This is a new customer.",
+              "Ask: Is it sunny or dark?",
+              "Look at the cards. Choose the right plant.",
+              "Say the price. Say how much water it needs."
+            ],
+            "nl": "Dit is een nieuwe klant. Vraag opnieuw naar de plek.",
+            "toon": [ "kaartjes" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke plant hebben jullie nu gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Fern, €10, drie keer per week water", "uitleg": "Deze klant heeft een zonnige kamer en maar acht euro." },
+              { "id": "b", "tekst": "Cactus, €10, één keer per maand water", "uitleg": "De plant klopt. Kijk nog eens naar de prijs." },
+              { "id": "c", "tekst": "Cactus, €6, één keer per maand water" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. De cactus houdt van zon en past bij acht euro."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Care card",
+        "nl": "Vul het kaartje voor meneer Brooks in.",
+        "aan": "Mr Brooks",
+        "velden": [
+          { "id": "plant", "label": "Plant", "nl": "Plant", "opties": [ "Cactus", "Fern" ], "goed": "Fern", "tip": "Welke plant kan in een donkere gang?" },
+          { "id": "prijs", "label": "Price", "nl": "Prijs", "opties": [ "€6", "€10" ], "goed": "€10", "tip": "Kijk op het kaartje van de plant." },
+          {
+            "id": "water",
+            "label": "Water",
+            "nl": "Water",
+            "opties": [ "Once a month", "Three times a week", "Every day" ],
+            "goed": "Three times a week",
+            "tip": "Kijk op het kaartje van de plant."
+          }
+        ],
+        "mondeling": "The fern is ten euros. It needs water three times a week."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "This plant needs water …", "check": [ "De plant", "De prijs", "Het water" ] }
+    },
+    "a2": {
+      "id": "groen-a2",
+      "shift": {
+        "rol": "You are Eva. You give advice at Green Corner garden centre.",
+        "probleem": "Mr Brooks is looking for a plant for a spot with little light. He isn’t at home very often.",
+        "klaar": "Ask good questions, compare three product cards, give advice and write a short care card for him to take home.",
+        "nl": "Je bent Eva en geeft advies bij tuincentrum Green Corner. Meneer Brooks zoekt een plant voor een plek met weinig licht. Hij is niet vaak thuis. Vergelijk drie kaartjes, geef advies en schrijf een kort kaartje voor thuis."
+      },
+      "woorden": [ "light", "care", "once-a", "every", "spot", "enough", "recommend", "forget" ],
+      "zinnen": [
+        [ "How much light is there?", "Hoeveel licht is er?" ],
+        [ "I’d recommend … because …", "Ik zou … aanraden, omdat …" ],
+        [ "It only needs …", "Hij heeft alleen … nodig." ],
+        [ "Water it once a week.", "Geef één keer per week water." ]
+      ],
+      "documenten": [
+        {
+          "id": "kaartjes",
+          "soort": "kaarten",
+          "titel": "Product cards",
+          "nl": "De productkaartjes",
+          "kaarten": [
+            { "beeld": "plant-blad", "kop": "Cast-iron plant", "regels": [ [ "Price", "€13.50" ], [ "Light", "Little light is fine" ], [ "Water", "Once a week" ] ] },
+            { "beeld": "plant-varen", "kop": "Fern", "regels": [ [ "Price", "€9.95" ], [ "Light", "Little light is fine" ], [ "Water", "Every two days" ] ] },
+            { "beeld": "plant-cactus", "kop": "Cactus", "regels": [ [ "Price", "€6.50" ], [ "Light", "Full sun" ], [ "Water", "Once a month" ] ] }
+          ]
+        }
+      ],
+      "toon": [ "kaartjes" ],
+      "gesprek": [
+        { "id": "r1", "wie": "eva", "regie": "friendly", "tekst": "Good afternoon. Are you looking for anything special?" },
+        { "id": "r2", "wie": "brooks", "regie": "friendly", "tekst": "Yes, I’d like a plant for my hall. Something green would be nice." },
+        { "id": "r3", "wie": "eva", "regie": "interested", "tekst": "Lovely. How much light is there in your hall?" },
+        { "id": "r4", "wie": "brooks", "regie": "thoughtful", "tekst": "Not much. There’s only one small window." },
+        { "id": "r5", "wie": "eva", "regie": "helpful", "tekst": "Okay. And how much would you like to spend?" },
+        { "id": "r6", "wie": "brooks", "regie": "practical", "tekst": "No more than fifteen euros, please." },
+        { "id": "r7", "wie": "eva", "regie": "curious", "tekst": "Do you have time to look after it?" },
+        { "id": "r8", "wie": "brooks", "regie": "apologetic", "tekst": "Well, I travel a lot for work. I’m only at home at weekends." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Op een kaartje staat: “Water every two days.” Hoe vaak is dat?",
+          "opties": [
+            { "id": "a", "tekst": "Om de dag" },
+            { "id": "b", "tekst": "Twee keer per dag", "uitleg": "Dat is “twice a day”." },
+            { "id": "c", "tekst": "Eén keer per twee weken", "uitleg": "Er staat “days”, niet “weeks”." }
+          ],
+          "goed": "a",
+          "uitleg": "De ene dag wel, de andere dag niet.",
+          "woord": "every"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je wilt een klant een plant aanraden. Welke zin past?",
+          "opties": [
+            { "id": "a", "tekst": "I’d remember this one.", "uitleg": "“To remember” betekent: onthouden." },
+            { "id": "b", "tekst": "I’d return this one.", "uitleg": "“To return” betekent: terugbrengen." },
+            { "id": "c", "tekst": "I’d recommend this one." }
+          ],
+          "goed": "c",
+          "uitleg": "“To recommend” betekent: aanraden.",
+          "woord": "recommend",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarvoor zoekt meneer Brooks een plant?",
+          "opties": [
+            { "id": "a", "tekst": "Voor een zonnige tuin", "uitleg": "De plant is voor de gang, en daar is weinig licht." },
+            { "id": "b", "tekst": "Voor een plek met weinig licht" },
+            { "id": "c", "tekst": "Als cadeau voor een collega", "uitleg": "Hij wil de plant voor zijn eigen gang." }
+          ],
+          "goed": "b",
+          "uitleg": "In zijn gang is “only one small window”.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wanneer is meneer Brooks thuis?",
+          "opties": [
+            { "id": "a", "tekst": "Elke avond", "uitleg": "Hij reist veel voor zijn werk. Luister naar de laatste zin." },
+            { "id": "b", "tekst": "Alleen in het weekend" },
+            { "id": "c", "tekst": "Alleen doordeweeks", "uitleg": "Het is juist andersom." }
+          ],
+          "goed": "b",
+          "uitleg": "Je hoort: “I’m only at home at weekends.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke plant past bij alle wensen van meneer Brooks?",
+          "opties": [
+            { "id": "a", "tekst": "Fern", "uitleg": "Het licht en de prijs kloppen, maar hij heeft om de dag water nodig." },
+            { "id": "b", "tekst": "Cactus", "uitleg": "Weinig water, maar hij heeft volle zon nodig." },
+            { "id": "c", "tekst": "Cast-iron plant" }
+          ],
+          "goed": "c",
+          "uitleg": "Weinig licht is goed, één keer per week water en onder de €15.",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoeveel houdt meneer Brooks over van zijn €15?",
+          "opties": [
+            { "id": "a", "tekst": "€1.50" },
+            { "id": "b", "tekst": "€5.05", "uitleg": "Dat is bij de varen." },
+            { "id": "c", "tekst": "€2.50", "uitleg": "Reken nog eens: €15 min €13.50." }
+          ],
+          "goed": "a",
+          "uitleg": "€15 − €13.50 = €1.50."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "brooks",
+            "zegt": "So, which plant would you choose?",
+            "vraag": "Denk aan het licht, het water en de prijs.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "I’d recommend the fern. It’s fine with little light, it’s cheap, and a lot of people buy it for their hall.",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "I’d recommend the cast-iron plant. It’s fine with little light, and you only water it once a week.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "I’d recommend the cactus. It needs very little water.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "brooks",
+            "zegt": "It looks lovely. How often do I have to water it?",
+            "vraag": "Hij is alleen in het weekend thuis. Kijk bij de varen.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, every two days. That’s too often for you. The cast-iron plant only needs water once a week.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Every two days, but that’s not a problem. You can ask your neighbours to do it when you’re not at home.",
+                "reactie": "I’d rather have a plant that I can look after myself.",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "brooks",
+            "zegt": "That sounds easy. But does it like a dark hall?",
+            "vraag": "Kijk bij de cactus naar het licht.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "It’ll be fine for a few weeks.",
+                "reactie": "Only a few weeks? I’d like to keep it longer than that.",
+                "naar": "m1c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "You’re right, it doesn’t. It needs full sun. The cast-iron plant is much better for your hall.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "brooks",
+            "zegt": "A cast-iron plant? I’ve never heard of it. What does it cost?",
+            "vraag": "Zoek de prijs en vergelijk die met zijn budget.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It’s thirty euros fifty.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "It’s thirteen euros fifty, so it’s under fifteen euros.", "naar": "m3" },
+              { "id": "c", "soort": "mis", "tekst": "It’s nine euros ninety-five, so it’s the cheapest plant in the shop.", "naar": "m2b" }
+            ]
+          },
+          "m2b": {
+            "wie": "brooks",
+            "zegt": "Are you sure? That’s not what the card says.",
+            "vraag": "Lees de prijs op het kaartje nog eens hardop.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "The card is old.", "reactie": "Hmm. Could you ask somebody to check it, then?", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, you’re right. It’s thirteen euros fifty.", "naar": "m3" }
+            ]
+          },
+          "m3": {
+            "wie": "brooks",
+            "zegt": "Good. I often forget to water my plants. Do you have a tip?",
+            "vraag": "Hij is in het weekend thuis. Geef een tip die daarbij past.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Water it every day. If you do it in the morning, you won’t forget.",
+                "reactie": "But I’m only at home at weekends.",
+                "naar": "m3"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Don’t water it at all.", "reactie": "Not at all? The card says once a week.", "naar": "m3" },
+              { "id": "c", "soort": "goed", "tekst": "Water it every Saturday. Then you won’t forget.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "brooks", "zegt": "Every Saturday, that’s easy. Could you write that on a card for me?", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Meneer Brooks komt terug. Hij zoekt nu een plant voor een andere plek, en zijn budget is kleiner. Vraag opnieuw naar het licht.",
+        "toon": [ "kaartjes" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "brooks",
+            "zegt": "Hello again! My plant is doing well. Now I’d like one for the kitchen.",
+            "vraag": "Stel de belangrijkste vraag over de plek.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "That’s great to hear! Then take another cast-iron plant for your kitchen.",
+                "reactie": "Maybe. But my kitchen isn’t dark at all.",
+                "naar": "s1"
+              },
+              { "id": "b", "soort": "mis", "tekst": "What colour is your kitchen?", "reactie": "It’s white. Does that matter for a plant?", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "That’s great to hear! How much light is there in your kitchen?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "brooks",
+            "zegt": "Lots! It’s for the windowsill, and it’s in the sun all day. I can spend ten euros.",
+            "vraag": "Welke plant houdt van volle zon en kost minder dan €10?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Then I’d recommend the cactus. It loves the sun, and it’s only six euros fifty.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Then I’d recommend the fern. It’s nine euros ninety-five, and it looks nice in every kitchen.",
+                "reactie": "The price is right, but does a fern like full sun?",
+                "naar": "s2"
+              },
+              { "id": "c", "soort": "mis", "tekst": "Then I’d recommend the cast-iron plant.", "reactie": "Isn’t that more than ten euros?", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "brooks",
+            "zegt": "A cactus, why not? And I still forget to water my plants, I’m afraid.",
+            "vraag": "Kijk hoe vaak een cactus water nodig heeft.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It needs water once a week.", "reactie": "Is that the cactus, or my other plant?", "naar": "s3" },
+              { "id": "b", "soort": "mis", "tekst": "Then you shouldn’t buy a plant.", "reactie": "Oh, come on! Isn’t there an easy one?", "naar": "s3" },
+              { "id": "c", "soort": "goed", "tekst": "No problem! It only needs water once a month.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "brooks", "zegt": "Once a month. Even I can do that! I’ll take it.", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Mr Brooks. You want a green plant for your hall.",
+              "There is only one small window, so there isn’t much light.",
+              "You can spend €15.",
+              "You travel a lot. You’re only at home at weekends. Ask how you have to look after the plant."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Eva. Ask where the plant is going, and how much light there is.",
+              "Find out how much the customer wants to spend, and how much time he has.",
+              "Compare the product cards and give your advice. Say why.",
+              "Give the customer a tip about water."
+            ],
+            "toon": [ "kaartjes" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke plant hebben jullie gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Fern, €9.95", "uitleg": "De varen heeft om de dag water nodig. Meneer Brooks is alleen in het weekend thuis." },
+              { "id": "b", "tekst": "Cast-iron plant, €13.50" },
+              { "id": "c", "tekst": "Cactus, €6.50", "uitleg": "De cactus heeft volle zon nodig." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Weinig licht en één keer per week water."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Mr Brooks. You’re back for another plant.",
+              "It’s for your kitchen windowsill. The sun shines there all day.",
+              "You can only spend €10 this time.",
+              "You often forget to water your plants."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Eva. The customer is back, but it’s for a different spot.",
+              "Ask about the light and the price again.",
+              "Compare the product cards and give your advice. Say why.",
+              "Explain how much water the plant needs."
+            ],
+            "toon": [ "kaartjes" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke plant hebben jullie nu gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Fern, €9.95", "uitleg": "De varen past niet in de volle zon en heeft veel water nodig." },
+              { "id": "b", "tekst": "Cast-iron plant, €13.50", "uitleg": "Dat is meer dan €10." },
+              { "id": "c", "tekst": "Cactus, €6.50" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Volle zon, weinig water en onder de €10."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Care card",
+        "nl": "Vul het kaartje in. Schrijf daarna een korte tekst voor thuis.",
+        "aan": "Mr Brooks",
+        "velden": [
+          { "id": "plant", "label": "Plant", "opties": [ "Cast-iron plant", "Fern", "Cactus" ], "goed": "Cast-iron plant", "tip": "Denk aan licht, water en prijs." },
+          { "id": "prijs", "label": "Price", "goed": "13.50", "ook": [ "€13.50", "13,50", "€13,50", "€ 13,50", "€ 13.50" ], "tip": "Kijk op het kaartje." },
+          { "id": "licht", "label": "Light", "opties": [ "Little light is fine", "Full sun" ], "goed": "Little light is fine", "tip": "Wat staat er bij “Light”?" },
+          {
+            "id": "water",
+            "label": "Water",
+            "goed": "once a week",
+            "ook": [ "1 time a week", "every saturday", "one time a week", "every week", "weekly" ],
+            "tip": "Hoe vaak heeft de plant water nodig?"
+          }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Schrijf een kaartje voor thuis. Zet erin: welke plant het is, waarom die bij hem past, waar hij kan staan en hoe vaak hij water nodig heeft.",
+          "starters": [ "Dear Mr Brooks, …", "This plant is a good choice because …", "You can put it …", "Water it …" ],
+          "check": [
+            "De naam van de plant staat erin.",
+            "Ik geef een reden die bij meneer Brooks past.",
+            "De plek en het water kloppen met het kaartje.",
+            "Mijn tekst is kort en vriendelijk."
+          ]
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één Engelse zin waarin je een klant iets aanraadt en zegt waarom.",
+        "begin": "",
+        "check": [ "Welke plant?", "Waarom past die?", "Hoe vaak water?" ]
+      }
+    },
+    "b1": {
+      "id": "groen-b1",
+      "shift": {
+        "rol": "You are Eva. You give advice at Green Corner garden centre.",
+        "probleem": "Mr Brooks wants a cheap plant for a dark spot, but he also has a cat that eats everything.",
+        "klaar": "Compare three plants, explain what is good and bad about them and write clear advice for him to take home.",
+        "nl": "Meneer Brooks zoekt een goedkope plant voor een donkere plek. Maar hij heeft ook een kat die overal van eet. Vergelijk drie planten, bespreek de voordelen en nadelen en schrijf een duidelijk advies."
+      },
+      "woorden": [ "safe", "poisonous", "although", "low-care", "recommend", "enough", "spot", "forget" ],
+      "zinnen": [
+        [ "Although …, …", "Hoewel …, …" ],
+        [ "It’s cheaper, but it needs more care.", "Hij is goedkoper, maar heeft meer verzorging nodig." ],
+        [ "I wouldn’t recommend … because …", "Ik zou … niet aanraden, omdat …" ]
+      ],
+      "documenten": [
+        {
+          "id": "kaartjes",
+          "soort": "kaarten",
+          "titel": "Product cards",
+          "nl": "De productkaartjes",
+          "kaarten": [
+            {
+              "beeld": "plant-lelie",
+              "kop": "Peace lily",
+              "regels": [ [ "Price", "€12.95" ], [ "Light", "Little light is fine" ], [ "Water", "Once a week" ], [ "Pets", "Not safe for cats and dogs" ] ]
+            },
+            {
+              "beeld": "plant-blad",
+              "kop": "Cast-iron plant",
+              "regels": [ [ "Price", "€19.50" ], [ "Light", "Little light is fine" ], [ "Water", "Every ten days" ], [ "Pets", "Safe for cats and dogs" ] ]
+            },
+            {
+              "beeld": "plant-varen",
+              "kop": "Boston fern",
+              "regels": [ [ "Price", "€9.95" ], [ "Light", "Some light, no full sun" ], [ "Water", "Every two days" ], [ "Pets", "Safe for cats and dogs" ] ]
+            }
+          ],
+          "onder": [ "Tip: a self-watering pot costs €4. A fern can then go five days without extra water." ]
+        }
+      ],
+      "toon": [ "kaartjes" ],
+      "gesprek": [
+        { "id": "r1", "wie": "eva", "regie": "friendly", "tekst": "Hello! That’s a peace lily you’re looking at. Beautiful, isn’t it?" },
+        { "id": "r2", "wie": "brooks", "regie": "pleased", "tekst": "It is! It’s for my living room. There’s a corner without much light." },
+        { "id": "r3", "wie": "eva", "regie": "helpful", "tekst": "Then the light isn’t a problem. Is there anything else I should know?" },
+        { "id": "r4", "wie": "brooks", "regie": "amused", "tekst": "Well, I’ve got a cat. Leo eats everything, even my homework when I was at evening school." },
+        { "id": "r5", "wie": "eva", "regie": "suddenly serious", "tekst": "Ah. Then I have to warn you. This plant isn’t safe for cats." },
+        { "id": "r6", "wie": "brooks", "regie": "shocked", "tekst": "Oh! I’m glad that you asked. What else have you got?" },
+        { "id": "r7", "wie": "eva", "regie": "thoughtful", "tekst": "Two other plants. What’s your budget, and how much time do you have?" },
+        {
+          "id": "r8",
+          "wie": "brooks",
+          "regie": "practical",
+          "tekst": "I was thinking of fifteen euros, but I could spend a little more for the right plant. I’m at home most evenings, although I’m a bit forgetful."
+        }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "A plant is “poisonous for pets”. What does that mean?",
+          "opties": [
+            { "id": "a", "tekst": "Animals like to sleep near it.", "uitleg": "“Poisonous” betekent giftig, niet gezellig." },
+            { "id": "b", "tekst": "Animals can get ill if they eat it." },
+            { "id": "c", "tekst": "It smells bad to animals.", "uitleg": "Het gaat niet om de geur, maar om gif." }
+          ],
+          "goed": "b",
+          "uitleg": "“Poisonous” betekent: giftig.",
+          "woord": "poisonous"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the sentence: “… it’s more expensive, it needs very little care.”",
+          "opties": [
+            { "id": "a", "tekst": "Because", "uitleg": "“Because” betekent omdat. Dan zou het dure prijskaartje de reden zijn." },
+            { "id": "b", "tekst": "Until", "uitleg": "“Until” betekent totdat. Dat past niet." },
+            { "id": "c", "tekst": "Although" }
+          ],
+          "goed": "c",
+          "uitleg": "“Although” betekent: hoewel. Je zet twee dingen tegenover elkaar.",
+          "woord": "although"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Why can’t Mr Brooks take the peace lily?",
+          "opties": [
+            { "id": "a", "tekst": "It needs too much light.", "uitleg": "Weinig licht is goed voor deze plant." },
+            { "id": "b", "tekst": "It’s too expensive.", "uitleg": "De prijs is geen probleem. Luister naar wat Eva over Leo zegt." },
+            { "id": "c", "tekst": "It’s dangerous for his cat." }
+          ],
+          "goed": "c",
+          "uitleg": "Eva zegt: “This plant isn’t safe for cats.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What does Mr Brooks say about his budget?",
+          "opties": [
+            { "id": "a", "tekst": "Exactly €15 and no more", "uitleg": "Luister verder na “fifteen euros, but …”." },
+            { "id": "b", "tekst": "About €15, but a little more is possible" },
+            { "id": "c", "tekst": "The price doesn’t matter", "uitleg": "Hij noemt wel een bedrag." }
+          ],
+          "goed": "b",
+          "uitleg": "Je hoort: “I could spend a little more for the right plant.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Which plants are safe for Leo?",
+          "opties": [
+            { "id": "a", "tekst": "The cast-iron plant and the Boston fern" },
+            { "id": "b", "tekst": "Only the Boston fern", "uitleg": "Kijk ook bij de cast-iron plant." },
+            { "id": "c", "tekst": "The peace lily and the Boston fern", "uitleg": "Bij de peace lily staat “Not safe”." }
+          ],
+          "goed": "a",
+          "uitleg": "Bij allebei staat “Safe for cats and dogs”."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "What does the Boston fern cost with a self-watering pot?",
+          "opties": [
+            { "id": "a", "tekst": "€13.95" },
+            { "id": "b", "tekst": "€9.95", "uitleg": "Dat is alleen de plant." },
+            { "id": "c", "tekst": "€23.50", "uitleg": "Dat is de cast-iron plant met de pot." }
+          ],
+          "goed": "a",
+          "uitleg": "€9.95 + €4 = €13.95."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "brooks",
+            "zegt": "I do love that peace lily, though. What if I put it on a high shelf?",
+            "vraag": "De kat eet alles. Wees eerlijk over het risico.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "I wouldn’t recommend that. Cats can climb, and it could make Leo ill. Let me show you two safe plants.",
+                "naar": "m2"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Good idea! If you put it on the highest shelf in the room, he can’t reach it, and then nothing can happen.",
+                "naar": "m1b"
+              },
+              { "id": "c", "soort": "mis", "tekst": "It’s your cat, so it’s your problem.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "brooks",
+            "zegt": "Are you sure? Leo can jump onto any shelf in the house.",
+            "vraag": "Je kunt niet beloven dat het veilig is. Herstel je advies.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "He’ll only try it once.", "reactie": "Once is too often! I don’t want him to get ill.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Then no, I’m sorry. That was bad advice. Let’s choose a plant that’s safe for cats.", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "brooks",
+            "zegt": "That’s not very helpful. I came here for advice.",
+            "vraag": "Bied excuses aan en help verder.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "My advice is simple: buy a plastic plant. It’s safe, it’s cheap, and you never have to water it.",
+                "reactie": "I’d like a real one, please.",
+                "naar": "m1c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "I’m sorry, you’re right. I can recommend two plants that are safe for Leo.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "brooks",
+            "zegt": "So which one is better for me?",
+            "vraag": "Vergelijk prijs en verzorging. Er is meer dan één goede oplossing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "The Boston fern. It’s only €9.95, but it needs water every two days, so you have to remember that.", "naar": "m3b" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "The Boston fern. It’s only €9.95, it’s safe for Leo, and it hardly needs any water, so it’s perfect for you.",
+                "naar": "m2b"
+              },
+              { "id": "c", "soort": "goed", "tekst": "The cast-iron plant. Although it’s €19.50, it only needs water every ten days, so it’s very easy.", "naar": "m3a" }
+            ]
+          },
+          "m2b": {
+            "wie": "brooks",
+            "zegt": "Hardly any water? The card says every two days.",
+            "vraag": "Lees het kaartje nog eens. Wat past bij iemand die vergeetachtig is?",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, you’re right. It does need water every two days, but a self-watering pot could help you.", "naar": "m3b" },
+              {
+                "id": "b",
+                "soort": "goed",
+                "tekst": "Oh, you’re right. If you’re forgetful, the cast-iron plant is easier. It needs water every ten days.",
+                "naar": "m3a"
+              },
+              { "id": "c", "soort": "mis", "tekst": "That’s not important.", "reactie": "It is for a plant, I think!", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "brooks",
+            "zegt": "It’s more than I wanted to spend. Why is it worth it?",
+            "vraag": "Geef redenen die bij meneer Brooks passen.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Because it’s the most expensive one we’ve got. If a plant costs more, it’s always a better plant.",
+                "reactie": "That’s not a reason! What makes it good for me?",
+                "naar": "m3a"
+              },
+              {
+                "id": "b",
+                "soort": "goed",
+                "tekst": "It’s safe for Leo, it’s fine in a dark corner, and it won’t die if you forget it for a week.",
+                "naar": "eind-castiron"
+              },
+              { "id": "c", "soort": "mis", "tekst": "Because it loves the sun.", "reactie": "But my corner is dark.", "naar": "m3a" }
+            ]
+          },
+          "m3b": {
+            "wie": "brooks",
+            "zegt": "I like the price. But I’m forgetful. What can I do about that?",
+            "vraag": "Lees de tip onder de kaartjes.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "Take a self-watering pot for four euros. Together, that’s €13.95. And put it where there’s some light.",
+                "naar": "eind-varen"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Just give it a lot of water once a week.",
+                "reactie": "Is that good for a fern? The card says every two days.",
+                "naar": "m3b"
+              },
+              { "id": "c", "soort": "mis", "tekst": "Take a self-watering pot. It’s free.", "reactie": "Free? The tip says four euros.", "naar": "m3b" }
+            ]
+          },
+          "eind-castiron": { "wie": "brooks", "zegt": "You’ve convinced me. The cast-iron plant it is. Leo and I both thank you!", "einde": "castiron" },
+          "eind-varen": { "wie": "brooks", "zegt": "A fern with a clever pot, and still under fifteen euros. I’ll put it closer to the window. Thank you!", "einde": "varen" }
+        }
+      },
+      "solo": {
+        "nl": "Meneer Brooks komt terug voor een vriendin. Haar huis is anders dan het zijne. Vraag door voordat je advies geeft.",
+        "toon": [ "kaartjes" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "brooks",
+            "zegt": "Hello, Eva! Today I need a plant for a friend. It’s a present.",
+            "vraag": "Welke dingen moet je weten over de plek en het huis?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "How kind! Then take the same plant as last time. You know it, and it’s easy to look after.",
+                "reactie": "Maybe, but her house is very different from mine.",
+                "naar": "s1"
+              },
+              { "id": "b", "soort": "mis", "tekst": "How kind! What’s her address?", "reactie": "I don’t think you need that. It’s about the plant.", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "How kind! Is there much light in her house, and does she have any pets?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "brooks",
+            "zegt": "No pets, and it’s quite dark. She likes white flowers, and I can spend fifteen euros.",
+            "vraag": "Welke plant past nu het beste, en mag die hier wel?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Then the cast-iron plant is perfect. It’s €19.50, and it’s fine in a house without much light.",
+                "reactie": "But that’s nearly twenty euros!",
+                "naar": "s2"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Then the Boston fern is perfect.", "reactie": "Does it have white flowers?", "naar": "s2" },
+              { "id": "c", "soort": "goed", "tekst": "Then the peace lily is perfect. It’s €12.95, and it’s fine with little light.", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "brooks",
+            "zegt": "The peace lily! But you said that it was dangerous.",
+            "vraag": "Leg uit waarom het nu wel kan, en geef een waarschuwing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Only for cats and dogs. If she ever gets a pet, she should put it somewhere else.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "No, I never said that.", "reactie": "You did! That’s why I didn’t buy it.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "It isn’t dangerous any more.", "reactie": "Plants don’t change like that, do they?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "brooks", "zegt": "That makes sense. I’ll take it, and I’ll tell her about the water: once a week, right? Thank you!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Mr Brooks. You want a plant for a dark corner in your living room.",
+              "You love the peace lily. You have a cat, Leo, and he eats everything.",
+              "You want to spend about €15, but a little more is possible.",
+              "You’re at home most evenings, but you’re forgetful. Decide what matters more: price or easy care."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Eva. Find out about the spot, the budget and the time that the customer has.",
+              "Ask if there are any pets. Give a clear warning if you need to.",
+              "Compare two safe plants. Give one advantage and one disadvantage of each.",
+              "Explain how to look after the plant."
+            ],
+            "toon": [ "kaartjes" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which plant did you choose? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "The peace lily", "uitleg": "Die is niet veilig voor katten." },
+              { "id": "b", "tekst": "The cast-iron plant, or the Boston fern" },
+              { "id": "c", "tekst": "The peace lily on a high shelf", "uitleg": "Katten kunnen klimmen. Dat is niet veilig." }
+            ],
+            "goed": "b",
+            "uitleg": "Allebei kan. Ze zijn veilig voor Leo. Het gaat om jullie uitleg."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Mr Brooks. You want a plant for a friend.",
+              "Her house is quite dark, and she doesn’t have any pets.",
+              "She likes white flowers.",
+              "You can spend €15. Ask if the plant is safe."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Eva. The customer is back, but the plant is for a different house.",
+              "Ask about the light, the budget and pets again.",
+              "Give your advice and explain why it’s different this time.",
+              "Tell the customer what his friend should know."
+            ],
+            "toon": [ "kaartjes" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which plant is the best choice now?",
+            "opties": [
+              { "id": "a", "tekst": "The cast-iron plant, €19.50", "uitleg": "Dat is meer dan €15." },
+              { "id": "b", "tekst": "The peace lily, €12.95" },
+              { "id": "c", "tekst": "The Boston fern, €9.95", "uitleg": "Dat kan, maar hij heeft geen witte bloemen." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Er zijn geen huisdieren, en hij past bij €15."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Care card",
+        "nl": "Vul het kaartje in. Schrijf daarna een duidelijk advies voor thuis.",
+        "aan": "Mr Brooks",
+        "uitkomsten": { "castiron": "De cast-iron plant", "varen": "De Boston fern met een speciale pot" },
+        "velden": [
+          {
+            "id": "plant",
+            "label": "Plant",
+            "opties": [ "Peace lily", "Cast-iron plant", "Boston fern" ],
+            "goed": { "castiron": "Cast-iron plant", "varen": "Boston fern" },
+            "tip": "Welke plant hebben jullie gekozen?"
+          },
+          {
+            "id": "prijs",
+            "label": "Total price",
+            "goed": { "castiron": "19.50", "varen": "13.95" },
+            "ook": { "castiron": [ "€19.50", "19,50", "€19,50" ], "varen": [ "€13.95", "13,95", "€13,95" ] },
+            "tip": "Tel bij de varen de pot erbij."
+          },
+          {
+            "id": "water",
+            "label": "Water",
+            "opties": [ "Every two days", "Once a week", "Every ten days", "At least every five days" ],
+            "goed": { "castiron": "Every ten days", "varen": "At least every five days" },
+            "tip": "Kijk op het kaartje. Lees bij de varen ook de tip."
+          },
+          { "id": "dieren", "label": "Pets", "opties": [ "Safe for cats", "Not safe for cats" ], "goed": "Safe for cats", "tip": "Wat staat er bij “Pets”?" }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf een duidelijk advies voor meneer Brooks. Leg uit welke plant hij krijgt, waarom die past, wat een nadeel is en hoe hij de plant verzorgt.",
+          "starters": [ "Dear Mr Brooks, …", "Although …, …", "The peace lily isn’t …, so …", "If you forget …, …" ],
+          "check": [
+            "Ik noem de plant en twee goede redenen.",
+            "Ik leg uit waarom de peace lily niet kan.",
+            "Ik noem eerlijk een nadeel.",
+            "De verzorging klopt met het kaartje.",
+            "Mijn toon is vriendelijk en duidelijk."
+          ]
+        },
+        "model": {
+          "castiron": "Dear Mr Brooks,\n\nThank you for visiting Green Corner. The peace lily isn’t safe for Leo, so I’ve recommended the cast-iron plant for you. It’s fine with little light, so you can put it in your dark corner.\n\nAlthough it costs €19.50, which is a little more than you planned, it’s very easy to look after. You only need to water it every ten days. If you forget it for a few days, don’t worry. It’s a strong plant, and it’s safe for cats. Enjoy your new plant!\n\nEva",
+          "varen": "Dear Mr Brooks,\n\nThank you for visiting Green Corner. The peace lily isn’t safe for Leo, so I’ve recommended the Boston fern for you. It’s safe for cats, and it’s cheap. With the self-watering pot, the total is €13.95.\n\nThe disadvantage is that a fern needs more care. It normally needs water every two days, but with this pot it can go five days without extra water. It also needs some light, so please don’t put it in the darkest corner. Enjoy your new plant!\n\nEva"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één Engelse zin met “although” waarin je een voordeel en een nadeel van een product noemt.",
+        "begin": "",
+        "check": [ "Welke plant, en waarom?", "Is die veilig?", "Wat is het nadeel?", "Hoe verzorg je hem?" ]
+      }
+    }
+  }
+}

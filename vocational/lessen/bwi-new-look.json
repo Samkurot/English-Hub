@@ -1,0 +1,1159 @@
+{
+  "id": "bwi-new-look",
+  "profiel": "bwi",
+  "versie": 1,
+  "titel": "A new look for the room",
+  "nl": "Een kamer opnieuw inrichten",
+  "taak": "Kies met een klant een verfkleur en meubels die passen bij de kamer en het budget.",
+  "eind": "een korte offerte met prijzen",
+  "werkplek": "De adviesbalie van een woonwinkel",
+  "achtergrond": "rustige showroom, in de verte een rolwagen",
+  "personen": { "chloe": { "naam": "Chloe", "rol": "Customer", "stem": "v", "toon": 1.1 }, "finn": { "naam": "Finn", "rol": "Assistant, Room & Colour", "stem": "m", "toon": 1 } },
+  "jij": "finn",
+  "woorden": {
+    "wall": { "en": "wall", "nl": "muur", "zin": "I want a green wall.", "zinNl": "Ik wil een groene muur.", "beeld": "muur" },
+    "paint": { "en": "paint", "nl": "verf", "zin": "The paint is 24 euros.", "zinNl": "De verf kost 24 euro.", "beeld": "verf" },
+    "rug": { "en": "rug", "nl": "vloerkleed", "zin": "I like the grey rug.", "zinNl": "Ik vind het grijze kleed mooi.", "beeld": "kleed" },
+    "price": { "en": "price", "nl": "prijs", "zin": "What is the price?", "zinNl": "Wat is de prijs?", "beeld": "geld" },
+    "colour": { "en": "colour", "nl": "kleur", "zin": "What colour do you like?", "zinNl": "Welke kleur vind je mooi?", "beeld": "kleur" },
+    "together": { "en": "together", "nl": "samen", "zin": "Together, it is 69 euros.", "zinNl": "Samen is het 69 euro.", "beeld": "plus" },
+    "budget": { "en": "budget", "nl": "budget", "zin": "My budget is 160 euros.", "zinNl": "Mijn budget is 160 euro." },
+    "sketch": { "en": "sketch", "nl": "schets", "zin": "I made a sketch of my room.", "zinNl": "Ik heb een schets van mijn kamer gemaakt." },
+    "fit": { "en": "to fit", "nl": "passen", "zin": "Does the desk fit here?", "zinNl": "Past het bureau hier?" },
+    "wide": { "en": "wide", "nl": "breed", "zin": "The desk is 100 centimetres wide.", "zinNl": "Het bureau is 100 centimeter breed." },
+    "delivery": { "en": "delivery", "nl": "levering", "zin": "Delivery takes three days.", "zinNl": "De levering duurt drie dagen." },
+    "in-stock": { "en": "in stock", "nl": "op voorraad", "zin": "The grey rug is in stock.", "zinNl": "Het grijze kleed is op voorraad." },
+    "total": { "en": "total", "nl": "totaal", "zin": "The total is 158 euros.", "zinNl": "Het totaal is 158 euro." },
+    "desk": { "en": "desk", "nl": "bureau", "zin": "I need a desk for school.", "zinNl": "Ik heb een bureau nodig voor school." },
+    "quote": { "en": "quote", "nl": "offerte", "zin": "I’ll write a quote for you.", "zinNl": "Ik schrijf een offerte voor u." },
+    "express": { "en": "express delivery", "nl": "spoedlevering", "zin": "Express delivery costs 25 euros.", "zinNl": "Spoedlevering kost 25 euro." },
+    "extra": { "en": "extra costs", "nl": "extra kosten", "zin": "Are there any extra costs?", "zinNl": "Zijn er extra kosten?" },
+    "worth": { "en": "worth it", "nl": "het waard", "zin": "It’s more expensive, but it’s worth it.", "zinNl": "Het is duurder, maar het is het waard." }
+  },
+  "versies": {
+    "a1": {
+      "id": "bwi-a1",
+      "shift": {
+        "rol": "You are Finn. You work in a shop for paint and rugs.",
+        "probleem": "Chloe wants a green wall and a new rug. She has 70 euros.",
+        "klaar": "Fill in the paint, the rug and the total price.",
+        "nl": "Je bent Finn en werkt in een woonwinkel. Chloe wil een groene muur en een nieuw kleed. Ze heeft 70 euro. Wat past?"
+      },
+      "woorden": [ "wall", "paint", "rug", "price", "colour", "together" ],
+      "zinnen": [
+        [ "What colour do you like?", "Welke kleur vind je mooi?" ],
+        [ "The … is … euros.", "De/het … kost … euro." ],
+        [ "Together, it is …", "Samen is het …" ],
+        [ "Is that okay?", "Is dat goed?" ]
+      ],
+      "documenten": [
+        {
+          "id": "prijzen",
+          "soort": "tabel",
+          "titel": "Paint and rugs",
+          "nl": "De prijslijst",
+          "kop": [ "Item", "Price" ],
+          "rijen": [
+            [ { "beeld": "verf-groen", "tekst": "Green paint" }, "€24" ],
+            [ { "beeld": "kleed-grijs", "tekst": "Grey rug" }, "€45" ],
+            [ { "beeld": "kleed-groen", "tekst": "Green rug" }, "€59" ]
+          ]
+        }
+      ],
+      "toon": [ "prijzen" ],
+      "gesprek": [
+        { "id": "r1", "wie": "finn", "regie": "friendly", "tekst": "Hi! Can I help you?" },
+        { "id": "r2", "wie": "chloe", "regie": "cheerful", "tekst": "Yes, please. I want a new look for my room." },
+        { "id": "r3", "wie": "finn", "regie": "interested", "tekst": "Nice! What colour do you like?" },
+        { "id": "r4", "wie": "chloe", "regie": "happy", "tekst": "Green. I want a green wall and a new rug." },
+        { "id": "r5", "wie": "finn", "regie": "helpful", "tekst": "Okay. What is your budget?" },
+        { "id": "r6", "wie": "chloe", "regie": "clear", "tekst": "I have seventy euros." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat is een “rug”?",
+          "opties": [
+            { "id": "a", "tekst": "Een rugzak", "uitleg": "Een rugzak is “a backpack” of “a school bag”." },
+            { "id": "b", "tekst": "Je rug", "uitleg": "Je rug is in het Engels “your back”." },
+            { "id": "c", "tekst": "Een vloerkleed" }
+          ],
+          "goed": "c",
+          "uitleg": "Een “rug” ligt op de vloer.",
+          "woord": "rug"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten welke kleur de klant mooi vindt.",
+          "delen": [ { "id": "1", "tekst": "do you" }, { "id": "2", "tekst": "What colour" }, { "id": "3", "tekst": "like?" }, { "id": "4", "tekst": "are you" } ],
+          "goed": [ "2", "1", "3" ],
+          "uitleg": "What colour do you like? Zo vraag je naar een kleur.",
+          "woord": "colour"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat wil Chloe?",
+          "opties": [
+            { "id": "a", "tekst": "Een nieuwe kamer huren", "uitleg": "Ze heeft al een kamer. Die wil ze veranderen." },
+            { "id": "b", "tekst": "Een groene jas kopen", "uitleg": "Het gaat over haar kamer, niet over kleren." },
+            { "id": "c", "tekst": "Een nieuwe kleur en een nieuw kleed voor haar kamer" }
+          ],
+          "goed": "c",
+          "uitleg": "Ze zegt: “I want a green wall and a new rug.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Hoeveel geld heeft Chloe?",
+          "opties": [
+            { "id": "a", "tekst": "€17", "uitleg": "Zeventien is “seventeen”. Luister naar het einde van het woord." },
+            { "id": "b", "tekst": "€60", "uitleg": "Zestig is “sixty”." },
+            { "id": "c", "tekst": "€70" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort “seventy”: zeventig."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk naar de prijslijst. Wat kosten de groene verf en het grijze kleed samen?",
+          "opties": [
+            { "id": "a", "tekst": "€69" },
+            { "id": "b", "tekst": "€83", "uitleg": "Dat is de verf met het groene kleed." },
+            { "id": "c", "tekst": "€45", "uitleg": "Dat is alleen het grijze kleed." }
+          ],
+          "goed": "a",
+          "uitleg": "€24 + €45 = €69. Dat past bij €70."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Waarom past het groene kleed niet?",
+          "opties": [
+            { "id": "a", "tekst": "Het is samen te duur." },
+            { "id": "b", "tekst": "Het is de verkeerde kleur.", "uitleg": "Chloe houdt juist van groen. Reken de prijs uit." },
+            { "id": "c", "tekst": "Het staat niet op de lijst.", "uitleg": "Het staat er wel. Kijk naar de prijs." }
+          ],
+          "goed": "a",
+          "uitleg": "€24 + €59 = €83. Chloe heeft €70."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "chloe",
+            "zegt": "I like the green rug. Can I have the paint and the green rug?",
+            "vraag": "Reken eerst: €24 + €59. Chloe heeft €70.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Together, that is 83 euros. The grey rug is cheaper.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, you can. Green paint and a green rug is a good idea.", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "No, you can’t.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "chloe",
+            "zegt": "Great! Is it 70 euros?",
+            "vraag": "Tel de prijzen op. Het is te duur.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, sorry. No, it is 83 euros. The grey rug is cheaper.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, 70 euros.", "reactie": "Are you sure? 24 and 59 is more than 70.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "chloe",
+            "zegt": "Oh. Why not?",
+            "vraag": "Leg het uit en bied iets anders aan.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "I don’t like green. Blue is a very nice colour.",
+                "reactie": "But I like green! Is there another problem?",
+                "naar": "m1c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "It is 83 euros. But the grey rug is 45 euros.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "chloe",
+            "zegt": "Okay, the grey rug and the green paint. How much is it?",
+            "vraag": "Tel op: €24 + €45.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It is 45 euros.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Together, it is 69 euros.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "It is 83 euros.", "naar": "m2b" }
+            ]
+          },
+          "m2b": {
+            "wie": "chloe",
+            "zegt": "Hmm. Is that the paint and the grey rug?",
+            "vraag": "Tel nog eens op: €24 + €45.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry. The paint and the grey rug are 69 euros.", "naar": "eind" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Yes, I think so. The paint and the grey rug are 45 euros.",
+                "reactie": "Can you check the prices, please?",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "eind": { "wie": "chloe", "zegt": "69 euros. That’s okay! Green paint and a grey rug, please.", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er komt een andere klant. Vraag weer naar het budget. Wat past er nu?",
+        "toon": [ "prijzen" ],
+        "wie": { "chloe": "Customer" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "chloe",
+            "zegt": "Hi. I want green paint and a rug.",
+            "vraag": "Wat moet je eerst weten?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Hello! What is your address?", "reactie": "My address? I only want paint and a rug.", "naar": "s1" },
+              { "id": "b", "soort": "goed", "tekst": "Hello! What is your budget?", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "Hello! You want the grey rug.", "reactie": "No, I don’t like grey.", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "chloe",
+            "zegt": "I have 90 euros. I love the green rug.",
+            "vraag": "Reken: €24 + €59. Past dat bij €90?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "That’s okay. Together, it is 83 euros.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Sorry, that is too much. You only have 90 euros.",
+                "reactie": "Really? 24 and 59 is not more than 90.",
+                "naar": "s2"
+              },
+              { "id": "c", "soort": "mis", "tekst": "The grey rug is 45 euros.", "reactie": "But I love the green rug.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "chloe",
+            "zegt": "Great! So what do I get?",
+            "vraag": "Herhaal wat de klant koopt.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Green paint and a grey rug.", "reactie": "Not grey! I want the green rug.", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "Green paint and a green rug.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "You get 90 euros.", "reactie": "Haha, that would be nice! But what do I buy?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "chloe", "zegt": "Green paint and a green rug for 83 euros. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You are Chloe. You want a new look for your room.",
+              "You want a green wall and a rug.",
+              "You like the green rug. The grey rug is okay, too.",
+              "You have 70 euros. Ask: How much is it together?"
+            ],
+            "nl": "Je wilt een groene muur en een kleed. Je hebt 70 euro. Vraag wat het samen kost."
+          },
+          "b": {
+            "tekst": [
+              "You are Finn. You work in the shop.",
+              "Ask: What colour do you like? What is your budget?",
+              "Look at the prices. Add them up.",
+              "Say what fits the budget."
+            ],
+            "nl": "Vraag naar de kleur en het budget. Tel de prijzen op. Zeg wat past.",
+            "toon": [ "prijzen" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Green paint and green rug, €83", "uitleg": "Dat is meer dan €70." },
+              { "id": "b", "tekst": "Green paint and grey rug, €69" },
+              { "id": "c", "tekst": "Grey rug, €45", "uitleg": "De verf voor de groene muur ontbreekt." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Dat past bij €70."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You are a new customer.",
+              "You want a green wall and a rug.",
+              "You love the green rug. You don’t like grey.",
+              "You have 90 euros. Ask: How much is it together?"
+            ],
+            "nl": "Je bent een nieuwe klant. Je wilt het groene kleed. Je hebt 90 euro."
+          },
+          "b": {
+            "tekst": [
+              "You are Finn. This is a new customer.",
+              "Ask: What colour do you like? What is your budget?",
+              "Look at the prices. Add them up.",
+              "Say what fits the budget."
+            ],
+            "nl": "Dit is een nieuwe klant. Vraag weer naar de kleur en het budget.",
+            "toon": [ "prijzen" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Green paint and grey rug, €69", "uitleg": "Deze klant houdt niet van grijs." },
+              { "id": "b", "tekst": "Green paint and green rug, €69", "uitleg": "Het klopt bijna. Tel de prijzen nog eens op." },
+              { "id": "c", "tekst": "Green paint and green rug, €83" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Nu past het groene kleed wel."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Shopping list",
+        "nl": "Vul het lijstje voor Chloe in.",
+        "aan": "Chloe",
+        "velden": [
+          { "id": "verf", "label": "Paint", "nl": "Verf", "opties": [ "Green", "Grey", "Blue" ], "goed": "Green", "tip": "Welke muur wil Chloe?" },
+          { "id": "kleed", "label": "Rug", "nl": "Kleed", "opties": [ "Grey", "Green" ], "goed": "Grey", "tip": "Welk kleed past bij €70?" },
+          { "id": "totaal", "label": "Total", "nl": "Totaal", "opties": [ "€45", "€69", "€83" ], "goed": "€69", "tip": "Tel de twee prijzen op." }
+        ],
+        "mondeling": "Green paint and a grey rug. Together, it is 69 euros."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "Together, it is …", "check": [ "De verf", "Het kleed", "Het totaal" ] }
+    },
+    "a2": {
+      "id": "bwi-a2",
+      "shift": {
+        "rol": "You are Finn. You help customers at Room & Colour.",
+        "probleem": "Chloe wants green walls, a desk and a rug. Her room is small, and so is her budget.",
+        "klaar": "Choose items that fit the room, the budget and the delivery time. Then write a short quote.",
+        "nl": "Je bent Finn en helpt klanten bij Room & Colour. Chloe wil groene muren, een bureau en een kleed. Haar kamer is klein en haar budget ook. Kies wat past en schrijf een korte offerte."
+      },
+      "woorden": [ "budget", "sketch", "fit", "wide", "delivery", "in-stock", "total", "desk" ],
+      "zinnen": [
+        [ "How wide is …?", "Hoe breed is …?" ],
+        [ "What’s your budget?", "Wat is je budget?" ],
+        [ "The … fits, but the … doesn’t.", "De/het … past, maar de/het … niet." ],
+        [ "The total is …", "Het totaal is …" ]
+      ],
+      "documenten": [
+        {
+          "id": "schets",
+          "soort": "beeld",
+          "titel": "Chloe’s sketch",
+          "nl": "De schets van de kamer",
+          "plaat": "schets-110",
+          "alt": "Schets van een kamer van bovenaf. Tussen het raam en de kast is een plek van 110 centimeter voor een bureau. Voor het bed is plek voor een kleed."
+        },
+        {
+          "id": "catalogus",
+          "soort": "tabel",
+          "titel": "Catalogue: Room & Colour",
+          "nl": "De catalogus",
+          "kop": [ "Item", "Size", "Price", "Delivery" ],
+          "rijen": [
+            [ { "staal": "groen", "tekst": "Soft green paint" }, "One room", "€24", "2 days" ],
+            [ { "staal": "wit", "tekst": "Warm white paint" }, "One room", "€20", "In stock" ],
+            [ "Oak desk", "120 cm wide", "€139", "10 days" ],
+            [ "White desk", "100 cm wide", "€89", "3 days" ],
+            [ { "staal": "grijs", "tekst": "Grey rug" }, "80 × 150 cm", "€45", "In stock" ],
+            [ { "staal": "mos", "tekst": "Green rug" }, "80 × 150 cm", "€59", "12 days" ]
+          ]
+        }
+      ],
+      "toon": [ "schets", "catalogus" ],
+      "gesprek": [
+        { "id": "r1", "wie": "finn", "regie": "friendly", "tekst": "Hi there! What can I do for you?" },
+        { "id": "r2", "wie": "chloe", "regie": "enthusiastic", "tekst": "Hi! I want to change my room. I’ve brought a sketch." },
+        { "id": "r3", "wie": "finn", "regie": "interested", "tekst": "Great, that helps a lot. What would you like?" },
+        { "id": "r4", "wie": "chloe", "regie": "happy", "tekst": "Green walls, a desk for my homework and a rug." },
+        { "id": "r5", "wie": "finn", "regie": "attentive", "tekst": "Nice. How much space is there for the desk?" },
+        { "id": "r6", "wie": "chloe", "regie": "clear", "tekst": "A hundred and ten centimetres, between the window and the wardrobe." },
+        { "id": "r7", "wie": "finn", "regie": "practical", "tekst": "And what’s your budget?" },
+        {
+          "id": "r8",
+          "wie": "chloe",
+          "regie": "a little unsure",
+          "tekst": "A hundred and sixty euros. And I’d like to have everything within a week, because my friends are coming."
+        }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "“The desk doesn’t fit.” Wat betekent dat?",
+          "opties": [
+            { "id": "a", "tekst": "Het bureau is niet sportief.", "uitleg": "“Fit” kan over sport gaan, maar niet bij een bureau." },
+            { "id": "b", "tekst": "Het bureau is niet mooi.", "uitleg": "Het gaat om de maat, niet om de smaak." },
+            { "id": "c", "tekst": "Het bureau past niet." }
+          ],
+          "goed": "c",
+          "uitleg": "“To fit” gaat over passen: is er genoeg plek?",
+          "woord": "fit"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je wilt weten hoeveel plek er is. Welke vraag past?",
+          "opties": [
+            { "id": "a", "tekst": "How old is the space?", "uitleg": "Nu vraag je naar de leeftijd." },
+            { "id": "b", "tekst": "How wide is the space?" },
+            { "id": "c", "tekst": "How much is the space?", "uitleg": "Met “how much” vraag je naar de prijs." }
+          ],
+          "goed": "b",
+          "uitleg": "“Wide” is breed. Zo vraag je naar de breedte.",
+          "woord": "wide",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom is Chloe in de winkel?",
+          "opties": [
+            { "id": "a", "tekst": "Ze wil een bureau terugbrengen.", "uitleg": "Ze heeft nog geen bureau. Luister naar haar eerste zin." },
+            { "id": "b", "tekst": "Ze zoekt werk in de winkel.", "uitleg": "Dat zegt ze niet. Luister naar haar eerste zin." },
+            { "id": "c", "tekst": "Ze wil haar kamer opnieuw inrichten." }
+          ],
+          "goed": "c",
+          "uitleg": "Ze zegt: “I want to change my room.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wanneer wil Chloe alles hebben?",
+          "opties": [
+            { "id": "a", "tekst": "Over een maand", "uitleg": "Ze heeft haast. Luister naar de laatste zin." },
+            { "id": "b", "tekst": "Vandaag nog", "uitleg": "Zo snel hoeft het niet. Luister naar de laatste zin." },
+            { "id": "c", "tekst": "Binnen een week" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “within a week”."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welk bureau past in de kamer?",
+          "opties": [
+            { "id": "a", "tekst": "Het witte bureau" },
+            { "id": "b", "tekst": "Het eiken bureau", "uitleg": "120 cm is te breed voor 110 cm. En het komt pas over 10 dagen." },
+            { "id": "c", "tekst": "Allebei de bureaus", "uitleg": "Vergelijk de breedte met de schets." }
+          ],
+          "goed": "a",
+          "uitleg": "100 cm past in de ruimte van 110 cm."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Wat kosten groene verf, het witte bureau en het grijze kleed samen?",
+          "opties": [
+            { "id": "a", "tekst": "€172", "uitleg": "Dat is met het groene kleed. Dat komt pas over 12 dagen." },
+            { "id": "b", "tekst": "€158" },
+            { "id": "c", "tekst": "€134", "uitleg": "Je bent de verf vergeten." }
+          ],
+          "goed": "b",
+          "uitleg": "€24 + €89 + €45 = €158. Dat past bij €160."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "chloe",
+            "zegt": "I love the oak desk! Can I have that one?",
+            "vraag": "Vergelijk de maat met de schets en kijk naar de levertijd.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It’s beautiful, but it’s 120 centimetres wide. The white desk fits, and it’s cheaper.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Of course. It’s our most popular desk, so I’ll put it on the list. You’ll get it in ten days.", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "No, that one isn’t for you.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "chloe",
+            "zegt": "Wonderful! And it fits between the window and the wardrobe?",
+            "vraag": "De ruimte is 110 cm breed. Herstel het.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, I’m sorry, it doesn’t. It’s ten centimetres too wide. The white desk does fit.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "It’s a bit too big, but you can push it a little. A few centimetres don’t really matter, I think.",
+                "reactie": "I can’t push a wall! Is there a smaller one?",
+                "naar": "m1b"
+              }
+            ]
+          },
+          "m1c": {
+            "wie": "chloe",
+            "zegt": "Oh. Why isn’t it for me?",
+            "vraag": "Leg vriendelijk uit wat het probleem is.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It’s for people with more money.", "reactie": "That’s not very kind. What’s the real problem?", "naar": "m1c" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, I mean that it’s too wide for your room. The white desk is 100 centimetres, so it fits.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "chloe",
+            "zegt": "Okay, the white one, then. And I’d like the green rug.",
+            "vraag": "Kijk naar de levertijd en tel de prijzen op.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "The green rug takes twelve days, and it’s over your budget. The grey one is in stock.", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "Good choice! It’s the same colour as the walls, and you’ll have it this week with the other things.", "naar": "m2b" },
+              { "id": "c", "soort": "mis", "tekst": "Good choice! That’s 172 euros in total.", "naar": "m2c" }
+            ]
+          },
+          "m2b": {
+            "wie": "chloe",
+            "zegt": "Great, so it’s here before my friends come?",
+            "vraag": "Het groene kleed komt pas over 12 dagen.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "I hope so.", "reactie": "You hope so? What does the catalogue say?", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "No, sorry, I made a mistake. It takes twelve days. We’ve got the grey one in stock.", "naar": "m3" }
+            ]
+          },
+          "m2c": {
+            "wie": "chloe",
+            "zegt": "172? But I’ve only got 160.",
+            "vraag": "Zoek een kleed waarmee het totaal onder €160 blijft.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "No problem. You can pay 160 euros now and the rest later, when you have more money.",
+                "reactie": "I’d rather stay within my budget.",
+                "naar": "m2c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "You’re right, sorry. With the grey rug, it’s 158 euros. And it’s in stock.", "naar": "m3" }
+            ]
+          },
+          "m3": {
+            "wie": "chloe",
+            "zegt": "Grey is nice with green, actually. What’s the total, and when can I have everything?",
+            "vraag": "Tel op en zoek de langste levertijd.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It’s 158 euros, and you’ll have everything in three days.", "naar": "eind" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "It’s 158 euros, and you can have everything today.",
+                "reactie": "Today? I thought the desk took a few days.",
+                "naar": "m3"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "It’s 134 euros, and you’ll have everything in three days. That’s cheap!",
+                "reactie": "Is that with the paint, too?",
+                "naar": "m3"
+              }
+            ]
+          },
+          "eind": { "wie": "chloe", "zegt": "Yes! Green walls, a white desk and a grey rug. Can you write that down for me?", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Chloe belt een dag later. Haar budget en de datum zijn veranderd. De schets is hetzelfde. Reken opnieuw.",
+        "toon": [ "schets", "catalogus" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "chloe",
+            "zegt": "Hi Finn, it’s Chloe. My friends are coming later, and I’ve got a bit more money.",
+            "vraag": "Vraag naar de twee nieuwe gegevens.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Great, then you can have the oak desk. It’s the most beautiful one in our catalogue.",
+                "reactie": "But that one was too wide, wasn’t it?",
+                "naar": "s1"
+              },
+              { "id": "b", "soort": "goed", "tekst": "That’s good news! What’s your new budget, and when do you need everything?", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "Okay. Your total is still 158 euros.", "reactie": "Yes, but maybe I can have the green rug now.", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "chloe",
+            "zegt": "It’s 180 euros now, and two weeks is fine. I’d still love the green rug.",
+            "vraag": "Reken: verf, wit bureau en groen kleed. Kijk ook naar de levertijd.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Sorry, the green rug is still too expensive.", "reactie": "Are you sure? Could you add it up again?", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "Then the green rug is possible. It takes twelve days, and the total is 172 euros.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Sorry, twelve days is too long.", "reactie": "But I’ve got two weeks now.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "chloe",
+            "zegt": "Yes! So what am I getting?",
+            "vraag": "Herhaal de hele bestelling.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Soft green paint, the white desk and the grey rug.",
+                "reactie": "Not the grey one! I’ve changed my mind.",
+                "naar": "s3"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Soft green paint, the white desk and the green rug.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "The green rug.", "reactie": "And the paint and the desk, I hope?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "chloe", "zegt": "That’s it. 172 euros, and everything is here within two weeks. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Chloe. You want green walls, a desk and a rug.",
+              "There are 110 centimetres between the window and the wardrobe. That’s where the desk goes.",
+              "Your budget is €160. You need everything within a week.",
+              "You love the oak desk and the green rug, but you can choose something else."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Finn. Ask what the customer wants, and look at the sketch.",
+              "Find out what the budget is and when she needs everything.",
+              "Check the size, the price and the delivery time. Explain why something doesn’t work.",
+              "Add up the prices and repeat the order."
+            ],
+            "toon": [ "schets", "catalogus" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Groene verf, wit bureau, groen kleed: €172", "uitleg": "Dat is te duur, en het kleed komt pas over 12 dagen." },
+              { "id": "b", "tekst": "Groene verf, wit bureau, grijs kleed: €158" },
+              { "id": "c", "tekst": "Groene verf, eiken bureau, grijs kleed: €208", "uitleg": "Het bureau is te breed en het totaal is te hoog." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Het past, het is op tijd en het blijft onder €160."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Chloe. You’ve got some news.",
+              "Your budget is €180 now, and two weeks is fine.",
+              "You’d still love the green rug.",
+              "The space for the desk is the same."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Finn. The customer’s plans have changed.",
+              "Ask for the new budget and the new date.",
+              "Check the catalogue again and add up the prices.",
+              "Repeat the new order."
+            ],
+            "toon": [ "schets", "catalogus" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Groene verf, wit bureau, grijs kleed: €158", "uitleg": "Dat kan, maar nu is het groene kleed ook mogelijk." },
+              { "id": "b", "tekst": "Groene verf, eiken bureau, grijs kleed: €208", "uitleg": "Het bureau is nog steeds te breed." },
+              { "id": "c", "tekst": "Groene verf, wit bureau, groen kleed: €172" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Het past bij €180 en is er binnen twee weken."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Quote",
+        "nl": "Vul de offerte in. Schrijf daarna een kort bericht aan Chloe.",
+        "aan": "Chloe",
+        "velden": [
+          { "id": "verf", "label": "Paint", "opties": [ "Soft green, €24", "Warm white, €20" ], "goed": "Soft green, €24", "tip": "Welke muren wil Chloe?" },
+          { "id": "bureau", "label": "Desk", "opties": [ "Oak desk, €139", "White desk, €89" ], "goed": "White desk, €89", "tip": "De ruimte is 110 cm breed." },
+          { "id": "kleed", "label": "Rug", "opties": [ "Grey rug, €45", "Green rug, €59" ], "goed": "Grey rug, €45", "tip": "Kijk naar de levertijd en het budget." },
+          { "id": "totaal", "label": "Total in euros", "goed": "158", "ook": [ "€158", "158 euros", "€ 158", "158,00", "158.00" ], "tip": "Tel de drie prijzen op." }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Schrijf Chloe een kort bericht bij de offerte. Zet erin: wat ze krijgt, waarom je dit bureau aanraadt, het totaal en de levertijd.",
+          "starters": [ "Hi Chloe, …", "I suggest … because …", "The total is …", "You’ll have everything in …" ],
+          "check": [ "De drie spullen staan erin.", "Ik geef een reden voor het bureau.", "Het totaal klopt en past bij het budget.", "De levertijd staat erin." ]
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één Engelse zin waarin je een klant vertelt dat iets niet past, en waarom.",
+        "begin": "",
+        "check": [ "Past het in de ruimte?", "Past het bij het budget?", "Is het op tijd?" ]
+      }
+    },
+    "b1": {
+      "id": "bwi-b1",
+      "shift": {
+        "rol": "You are Finn. You help customers at Room & Colour.",
+        "probleem": "Chloe wants an oak desk before Saturday 22 May, but the normal delivery is too late. She also wants to save some money.",
+        "klaar": "Compare two solutions, explain the costs and write a quote with a clear message.",
+        "nl": "Chloe wil een eiken bureau voor zaterdag 22 mei, maar de gewone levering is te laat. Ze wil ook geld overhouden. Vergelijk twee oplossingen, leg de kosten uit en schrijf een offerte."
+      },
+      "woorden": [ "quote", "express", "extra", "worth", "budget", "fit", "delivery", "total" ],
+      "zinnen": [
+        [ "It’s more expensive, but …", "Het is duurder, maar …" ],
+        [ "If you choose …, you’ll …", "Als je voor … kiest, dan …" ],
+        [ "What matters more to you: … or …?", "Wat is voor jou belangrijker: … of …?" ]
+      ],
+      "documenten": [
+        {
+          "id": "schets",
+          "soort": "beeld",
+          "titel": "Chloe’s sketch",
+          "nl": "De schets van de kamer",
+          "plaat": "schets-125",
+          "alt": "Schets van een kamer van bovenaf. Tussen het raam en de kast is een plek van 125 centimeter voor een bureau. Voor het bed is plek voor een kleed."
+        },
+        {
+          "id": "catalogus",
+          "soort": "tabel",
+          "titel": "Catalogue: Room & Colour | today is Thursday 13 May",
+          "nl": "De catalogus. Vandaag is het donderdag 13 mei.",
+          "kop": [ "Item", "Size", "Price", "Delivery" ],
+          "rijen": [
+            [ { "staal": "blauw", "tekst": "Dark blue paint" }, "One wall", "€24", "2 days" ],
+            [ "Oak desk", "120 cm wide", "€139", "10 days: Sunday 23 May" ],
+            [ "White desk", "100 cm wide", "€89", "3 days: Sunday 16 May" ],
+            [ { "staal": "grijs", "tekst": "Grey rug" }, "80 × 150 cm", "€45", "In stock" ]
+          ],
+          "onder": [ "Express delivery for desks: €25 extra. Then it takes 5 days: Tuesday 18 May." ]
+        }
+      ],
+      "toon": [ "schets", "catalogus" ],
+      "gesprek": [
+        {
+          "id": "r1",
+          "wie": "finn",
+          "regie": "friendly",
+          "tekst": "Hi! I’ve got your sketch here. A dark blue wall, a grey rug and an oak desk. That’s going to look great."
+        },
+        {
+          "id": "r2",
+          "wie": "chloe",
+          "regie": "excited",
+          "tekst": "Thanks! I can’t wait. My cousins are staying from Saturday the twenty-second, so I want it to be ready by then."
+        },
+        { "id": "r3", "wie": "finn", "regie": "careful", "tekst": "Ah. That could be a problem. The oak desk normally takes ten days." },
+        { "id": "r4", "wie": "chloe", "regie": "worried", "tekst": "So when would it be here?" },
+        { "id": "r5", "wie": "finn", "regie": "honest", "tekst": "On Sunday the twenty-third. One day too late, I’m afraid." },
+        { "id": "r6", "wie": "chloe", "regie": "disappointed", "tekst": "Oh no. I really love that desk." },
+        { "id": "r7", "wie": "finn", "regie": "practical", "tekst": "There may be a way. What’s the most that you can spend?" },
+        { "id": "r8", "wie": "chloe", "regie": "thoughtful", "tekst": "Two hundred and fifty euros for everything. But I’d also like to keep some money for a lamp." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "What is a “quote” in a shop?",
+          "opties": [
+            { "id": "a", "tekst": "A list of items and prices before you buy" },
+            { "id": "b", "tekst": "A famous sentence", "uitleg": "“Quote” kan ook een citaat zijn, maar niet in deze situatie." },
+            { "id": "c", "tekst": "A receipt after you’ve paid", "uitleg": "Een kassabon heet “receipt”." }
+          ],
+          "goed": "a",
+          "uitleg": "In een winkel is een “quote” een offerte.",
+          "woord": "quote"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the sentence: “It’s 25 euros more, but you’ll have it in time. I think it’s … it.”",
+          "opties": [
+            { "id": "a", "tekst": "worth" },
+            { "id": "b", "tekst": "price", "uitleg": "“Price” is prijs. Dat past niet in deze zin." },
+            { "id": "c", "tekst": "cost", "uitleg": "“Cost” is kosten. Dat past niet in deze zin." }
+          ],
+          "goed": "a",
+          "uitleg": "“Worth it” betekent: het waard.",
+          "woord": "worth"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What is the problem with the oak desk?",
+          "opties": [
+            { "id": "a", "tekst": "It’s too big for the room.", "uitleg": "De maat is geen probleem. Luister naar de datum." },
+            { "id": "b", "tekst": "It arrives one day too late." },
+            { "id": "c", "tekst": "Chloe doesn’t like it any more.", "uitleg": "Ze zegt juist: “I really love that desk.”" }
+          ],
+          "goed": "b",
+          "uitleg": "Het bureau komt op zondag 23 mei. De logees komen op zaterdag 22 mei.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "What does Chloe want to do with the money that is left?",
+          "opties": [
+            { "id": "a", "tekst": "Buy a second desk", "uitleg": "Dat zegt ze niet. Luister naar haar laatste zin." },
+            { "id": "b", "tekst": "Go out with her cousins", "uitleg": "Dat zegt ze niet. Luister naar haar laatste zin." },
+            { "id": "c", "tekst": "Buy a lamp" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “I’d also like to keep some money for a lamp.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "What is the total with the oak desk and express delivery?",
+          "opties": [
+            { "id": "a", "tekst": "€208", "uitleg": "Dat is zonder de spoedlevering van €25." },
+            { "id": "b", "tekst": "€233" },
+            { "id": "c", "tekst": "€258", "uitleg": "Je hebt de spoedlevering twee keer geteld." }
+          ],
+          "goed": "b",
+          "uitleg": "€24 + €139 + €45 + €25 = €233."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "What is the total with the white desk?",
+          "opties": [
+            { "id": "a", "tekst": "€183", "uitleg": "Het witte bureau komt al na drie dagen. Spoed is niet nodig." },
+            { "id": "b", "tekst": "€158" },
+            { "id": "c", "tekst": "€134", "uitleg": "Je bent de verf vergeten." }
+          ],
+          "goed": "b",
+          "uitleg": "€24 + €89 + €45 = €158. Er is geen spoedlevering nodig."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "chloe",
+            "zegt": "So is there any way to have the oak desk before Saturday the twenty-second?",
+            "vraag": "Lees de regel onder de catalogus. Wees duidelijk over de kosten.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Yes, I’m sure it’ll be a day early. Our drivers are very fast, so it will probably be here on Saturday morning.",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "mis", "tekst": "No, that’s impossible.", "naar": "m1c" },
+              { "id": "c", "soort": "goed", "tekst": "Yes, with express delivery. It arrives on Tuesday the eighteenth, but it costs 25 euros extra.", "naar": "m2" }
+            ]
+          },
+          "m1b": {
+            "wie": "chloe",
+            "zegt": "Really? But you’ve just said Sunday. Can you promise that?",
+            "vraag": "Beloof niets wat niet in de catalogus staat.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "No, I’m sorry, I can’t. But with express delivery, it’s here on Tuesday the eighteenth. It costs 25 euros.",
+                "naar": "m2"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Almost certainly.", "reactie": "“Almost” isn’t good enough. I need to be sure.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "chloe",
+            "zegt": "Impossible? What does it say about express delivery at the bottom?",
+            "vraag": "Kijk onder de tabel.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right, I missed that. It’s 25 euros extra, and then it arrives on Tuesday the eighteenth.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "That’s only for paint. For a desk you always have to wait ten days, and I can’t do anything about that, sorry.",
+                "reactie": "It says “for desks”, doesn’t it?",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "chloe",
+            "zegt": "Hmm, 25 euros. I love oak, but I also want that lamp. What would you do?",
+            "vraag": "Vergelijk de twee mogelijkheden. Er is meer dan één goede oplossing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "If oak matters most, take the express delivery. It’s 233 euros, so you’ll have 17 euros left.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "If you want to save money, take the white desk. It’s 158 euros, so you’ll have 92 euros left.", "naar": "m3b" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Take the oak desk without express delivery. You’ll save 25 euros, and your cousins can wait for one more day.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "chloe",
+            "zegt": "They’re coming on Saturday, whatever we do. I don’t want an empty corner.",
+            "vraag": "De datum staat vast. Kies iets dat op tijd is.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Of course. The white desk is here in three days, and the total is only 158 euros.", "naar": "m3b" },
+              { "id": "b", "soort": "goed", "tekst": "Of course. Then express delivery is the way to get your oak desk in time. The total is 233 euros.", "naar": "m3a" },
+              { "id": "c", "soort": "mis", "tekst": "You can put a plant there.", "reactie": "Finn! I need a desk.", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "chloe",
+            "zegt": "I think it’s worth it. But does it really fit?",
+            "vraag": "Vergelijk de schets met de maat in de catalogus.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "I think so. It looks okay.", "reactie": "Could you check the sketch, just to be sure?", "naar": "m3a" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "No, it’s too wide. A desk of this size never fits between a window and a wardrobe.",
+                "reactie": "Really? I’ve got 125 centimetres. How wide is the desk?",
+                "naar": "m3a"
+              },
+              { "id": "c", "soort": "goed", "tekst": "Yes, it does. The desk is 120 centimetres wide, and you’ve got 125.", "naar": "eind-spoed" }
+            ]
+          },
+          "m3b": {
+            "wie": "chloe",
+            "zegt": "That’s a big difference. When will it be here, and does it look small?",
+            "vraag": "Noem de datum. Vergelijk ook de maat met de schets.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "It arrives on Tuesday the eighteenth.",
+                "reactie": "Isn’t that the express delivery for the oak desk?",
+                "naar": "m3b"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "It’s in stock, so you can take it now.",
+                "reactie": "The catalogue says three days. Which one is right?",
+                "naar": "m3b"
+              },
+              {
+                "id": "c",
+                "soort": "goed",
+                "tekst": "It arrives on Sunday the sixteenth. It’s 100 centimetres wide, so there’s 25 centimetres left for a bin or a plant.",
+                "naar": "eind-wit"
+              }
+            ]
+          },
+          "eind-spoed": { "wie": "chloe", "zegt": "Then I’ll take the oak desk with express delivery. The lamp can wait!", "einde": "spoed" },
+          "eind-wit": { "wie": "chloe", "zegt": "Then I’ll take the white desk. And I’ll buy a really nice lamp!", "einde": "wit" }
+        }
+      },
+      "solo": {
+        "nl": "Chloe belt terug. Haar logees komen later, en haar budget is ook veranderd. Reken opnieuw.",
+        "toon": [ "schets", "catalogus" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "chloe",
+            "zegt": "Hi Finn. My cousins aren’t coming on the twenty-second after all.",
+            "vraag": "Vraag naar wat er nu verandert.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, that could make things easier. When are they coming, and is your budget the same?", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "Oh, then you don’t need a desk.", "reactie": "I still do! I’ve got homework every day.", "naar": "s1" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Then I’ll order the express delivery now, so you’ll have your oak desk as soon as possible.",
+                "reactie": "Wait. Maybe I don’t need that any more.",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "chloe",
+            "zegt": "They’re coming on the first of June. And I can only spend 210 euros now.",
+            "vraag": "Is spoed nog nodig? Reken het totaal zonder spoed uit.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Then the oak desk is too expensive.", "reactie": "Even without the express delivery?", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "Then normal delivery is fine. With the oak desk, the total is 208 euros.", "naar": "s3" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Then it’s 233 euros with express delivery, so you only need 23 euros more than you have.",
+                "reactie": "That’s over my budget. Do I still need express?",
+                "naar": "s2"
+              }
+            ]
+          },
+          "s3": {
+            "wie": "chloe",
+            "zegt": "So I can have the oak desk after all! When will it be here?",
+            "vraag": "Zoek de gewone leverdatum op.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "On Tuesday the eighteenth of May.", "reactie": "Isn’t that the express date?", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "On Sunday the twenty-third of May, more than a week before your cousins come.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "On the first of June.", "reactie": "That’s when my cousins come. What does the catalogue say?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "chloe", "zegt": "Brilliant. The oak desk, the blue wall and the grey rug for 208 euros. Thanks, Finn!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Chloe. You want a dark blue wall, a grey rug and the oak desk.",
+              "Your cousins arrive on Saturday 22 May. Everything has to be there before that day.",
+              "You can spend €250, but you’d like to keep some money for a lamp. Decide what matters more.",
+              "You have 125 centimetres for the desk. Make sure that it fits."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Finn. Find out when the customer needs everything and what she can spend.",
+              "Explain the problem with the oak desk.",
+              "Compare two solutions. Give the total price and the delivery date of each one.",
+              "Check the size and repeat the order."
+            ],
+            "toon": [ "schets", "catalogus" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which agreement did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "The oak desk without express delivery (€208)", "uitleg": "Dan komt het bureau op zondag 23 mei. Dat is een dag te laat." },
+              { "id": "b", "tekst": "The oak desk with express delivery (€208)", "uitleg": "Bijna. Tel de €25 voor spoed er nog bij." },
+              { "id": "c", "tekst": "The oak desk with express delivery (€233), or the white desk (€158)" }
+            ],
+            "goed": "c",
+            "uitleg": "Allebei kan. Beide zijn op tijd en blijven onder €250."
+          }
+        },
+        {
+          "a": {
+            "tekst": [ "You’re Chloe. Your cousins are coming later, on 1 June.", "You can only spend €210 now.", "You’d still love the oak desk.", "Ask when it will arrive." ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Finn. Something has changed, so ask about the date and the budget.",
+              "Check if express delivery is still necessary.",
+              "Give the new total and the delivery date."
+            ],
+            "toon": [ "schets", "catalogus" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "What is the best solution now?",
+            "opties": [
+              { "id": "a", "tekst": "The oak desk with express delivery, €233", "uitleg": "Dat is te duur, en spoed is niet meer nodig." },
+              { "id": "b", "tekst": "The white desk, €158", "uitleg": "Dat kan, maar nu past het bureau dat Chloe het mooist vindt." },
+              { "id": "c", "tekst": "The oak desk with normal delivery, €208" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Het komt op 23 mei en past bij €210."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Quote",
+        "nl": "Vul de offerte in. Schrijf daarna een duidelijk bericht aan Chloe.",
+        "aan": "Chloe",
+        "uitkomsten": { "spoed": "Het eiken bureau met spoed", "wit": "Het witte bureau" },
+        "velden": [
+          {
+            "id": "bureau",
+            "label": "Desk",
+            "opties": [ "Oak desk, €139", "White desk, €89" ],
+            "goed": { "spoed": "Oak desk, €139", "wit": "White desk, €89" },
+            "tip": "Welk bureau hebben jullie gekozen?"
+          },
+          {
+            "id": "levering",
+            "label": "Extra costs",
+            "opties": [ "Express delivery, €25", "No extra costs" ],
+            "goed": { "spoed": "Express delivery, €25", "wit": "No extra costs" },
+            "tip": "Is spoed nodig bij dit bureau?"
+          },
+          {
+            "id": "totaal",
+            "label": "Total in euros",
+            "goed": { "spoed": "233", "wit": "158" },
+            "ook": { "spoed": [ "€233", "€ 233", "233 euros" ], "wit": [ "€158", "€ 158", "158 euros" ] },
+            "tip": "Vergeet de verf en het kleed niet."
+          },
+          {
+            "id": "datum",
+            "label": "Desk arrives on",
+            "opties": [ "Sunday 16 May", "Tuesday 18 May", "Sunday 23 May" ],
+            "goed": { "spoed": "Tuesday 18 May", "wit": "Sunday 16 May" },
+            "tip": "Kijk bij de levertijd."
+          }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf Chloe een beleefd bericht bij de offerte. Leg uit wat je aanraadt, waarom, wat het kost en wanneer het komt.",
+          "starters": [ "Hi Chloe, …", "You told me that …, so I suggest …", "It’s more expensive / cheaper, but …" ],
+          "check": [
+            "De spullen en het totaal staan erin.",
+            "Ik leg uit waarom deze keuze bij Chloe past.",
+            "Ik noem ook een nadeel.",
+            "De leverdatum klopt en is op tijd.",
+            "Mijn toon is beleefd en vriendelijk."
+          ]
+        },
+        "model": {
+          "spoed": "Hi Chloe,\n\nThank you for visiting Room & Colour. Here is the quote for your room. You told me that you really love the oak desk, so I suggest express delivery. It costs 25 euros extra, but the desk will arrive on Tuesday 18 May, in time for your cousins. It fits, because you have 125 centimetres.\n\nWith the dark blue paint and the grey rug, the total is 233 euros. You’ll have 17 euros left, so the lamp may have to wait. Please let me know today if you agree.\n\nFinn",
+          "wit": "Hi Chloe,\n\nThank you for visiting Room & Colour. Here is the quote for your room. You told me that you’d like to save some money, so I suggest the white desk. It isn’t oak, but it’s 50 euros cheaper, and you don’t need express delivery. It will arrive on Sunday 16 May, almost a week before your cousins come.\n\nWith the dark blue paint and the grey rug, the total is 158 euros. You’ll have 92 euros left for a nice lamp. Please let me know if you agree.\n\nFinn"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één Engelse zin waarin je twee keuzes vergelijkt op prijs of levertijd.",
+        "begin": "",
+        "check": [ "Wat kiest Chloe, en waarom?", "Wat is het totaal?", "Wanneer komt het?", "Past het in de ruimte?" ]
+      }
+    }
+  }
+}

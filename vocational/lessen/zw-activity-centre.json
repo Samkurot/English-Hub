@@ -1,0 +1,1073 @@
+{
+  "id": "zw-activity-centre",
+  "profiel": "zw",
+  "versie": 1,
+  "titel": "Welcome to the activity centre",
+  "nl": "Een bezoeker helpen kiezen",
+  "taak": "Ontdek wat een bezoeker leuk vindt en kies samen een activiteit.",
+  "eind": "een kaartje met de activiteit, de tijd en de plek",
+  "werkplek": "De ontvangstbalie van een activiteitencentrum",
+  "achtergrond": "rustige ontvangsthal, in de verte zacht kopjes en stemmen",
+  "personen": { "hill": { "naam": "Mrs Hill", "rol": "Visitor", "stem": "v", "toon": 0.9 }, "daan": { "naam": "Daan", "rol": "Reception assistant", "stem": "m", "toon": 1.05 } },
+  "jij": "daan",
+  "woorden": {
+    "activity": { "en": "activity", "nl": "activiteit", "zin": "This is a nice activity.", "zinNl": "Dit is een leuke activiteit.", "beeld": "agenda" },
+    "quiet": { "en": "quiet", "nl": "rustig, stil", "zin": "I’d like something quiet.", "zinNl": "Ik wil graag iets rustigs.", "beeld": "stil" },
+    "loud": { "en": "loud", "nl": "luid, hard", "zin": "The music is loud.", "zinNl": "De muziek is hard.", "beeld": "luid" },
+    "chair": { "en": "chair", "nl": "stoel", "zin": "There is a chair for you.", "zinNl": "Er is een stoel voor u.", "beeld": "stoel" },
+    "painting": { "en": "painting", "nl": "schilderen", "zin": "Painting starts at 10:30.", "zinNl": "Schilderen begint om half elf.", "beeld": "verf" },
+    "outside": { "en": "outside", "nl": "buiten", "zin": "The walk is outside.", "zinNl": "De wandeling is buiten.", "beeld": "boom" },
+    "sit-down": { "en": "to sit down", "nl": "gaan zitten", "zin": "Would you like to sit down?", "zinNl": "Wilt u gaan zitten?" },
+    "next-to": { "en": "next to", "nl": "naast", "zin": "Room 3 is next to the lift.", "zinNl": "Kamer 3 is naast de lift." },
+    "prefer": { "en": "to prefer", "nl": "liever willen", "zin": "Do you prefer inside or outside?", "zinNl": "Bent u liever binnen of buiten?" },
+    "pick-up": { "en": "to pick someone up", "nl": "iemand ophalen", "zin": "My son picks me up at twelve.", "zinNl": "Mijn zoon haalt mij om twaalf uur op." },
+    "last-until": { "en": "it lasts until …", "nl": "het duurt tot …", "zin": "It lasts until half past eleven.", "zinNl": "Het duurt tot half twaalf." },
+    "join": { "en": "to join in", "nl": "meedoen", "zin": "Would you like to join in?", "zinNl": "Wilt u meedoen?" },
+    "company": { "en": "company", "nl": "gezelschap", "zin": "She enjoys company.", "zinNl": "Ze houdt van gezelschap." },
+    "suit": { "en": "it suits you", "nl": "het past bij u", "zin": "Does that suit both of you?", "zinNl": "Past dat bij u allebei?" },
+    "separately": { "en": "separately", "nl": "apart van elkaar", "zin": "You can also go separately.", "zinNl": "U kunt ook apart gaan." },
+    "suggest": { "en": "to suggest", "nl": "voorstellen", "zin": "Can I suggest something else?", "zinNl": "Mag ik iets anders voorstellen?" }
+  },
+  "versies": {
+    "a1": {
+      "id": "zw-a1",
+      "shift": {
+        "rol": "You are Daan. You work at the activity centre.",
+        "probleem": "Mrs Hill wants to do something nice. She likes quiet places.",
+        "klaar": "Fill in the activity, the time and the room.",
+        "nl": "Je bent Daan en werkt bij een activiteitencentrum. Mevrouw Hill zoekt iets leuks. Ze houdt van rust. Help haar kiezen."
+      },
+      "woorden": [ "activity", "quiet", "loud", "chair", "painting", "outside" ],
+      "zinnen": [ [ "What do you like?", "Wat vindt u leuk?" ], [ "Do you like …?", "Houdt u van …?" ], [ "It starts at …", "Het begint om …" ], [ "It is in …", "Het is in …" ] ],
+      "documenten": [
+        {
+          "id": "programma",
+          "soort": "tabel",
+          "titel": "Programme: this morning",
+          "nl": "Het programma van vanochtend",
+          "kop": [ "Activity", "Time", "Place", "What is it like?" ],
+          "rijen": [
+            [ { "beeld": "boom", "tekst": "Walking" }, "10:00", "Outside", "You walk a lot" ],
+            [ { "beeld": "verf", "tekst": "Painting" }, "10:30", "Room 3", "Quiet, with chairs" ],
+            [ { "beeld": "luid", "tekst": "Music" }, "11:00", "Hall", "Loud, with chairs" ]
+          ]
+        }
+      ],
+      "toon": [ "programma" ],
+      "gesprek": [
+        { "id": "r1", "wie": "daan", "regie": "friendly", "tekst": "Good morning! Welcome." },
+        { "id": "r2", "wie": "hill", "regie": "warm", "tekst": "Good morning. What can I do today?" },
+        { "id": "r3", "wie": "daan", "regie": "helpful", "tekst": "We have three activities. What do you like?" },
+        { "id": "r4", "wie": "hill", "regie": "friendly", "tekst": "I like quiet things. I don’t like loud music." },
+        { "id": "r5", "wie": "daan", "regie": "kind", "tekst": "Okay. Would you like a chair?" },
+        { "id": "r6", "wie": "hill", "regie": "grateful", "tekst": "Yes, please." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “quiet”?",
+          "opties": [
+            { "id": "a", "tekst": "Hard", "uitleg": "Dat is juist “loud”." },
+            { "id": "b", "tekst": "Rustig" },
+            { "id": "c", "tekst": "Snel", "uitleg": "Snel is “fast” of “quick”." }
+          ],
+          "goed": "b",
+          "uitleg": "Op een rustige plek is weinig geluid.",
+          "woord": "quiet"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten wat mevrouw Hill leuk vindt.",
+          "delen": [ { "id": "1", "tekst": "do you" }, { "id": "2", "tekst": "What" }, { "id": "3", "tekst": "is" }, { "id": "4", "tekst": "like?" } ],
+          "goed": [ "2", "1", "4" ],
+          "uitleg": "What do you like? Zo vraag je wat iemand leuk vindt.",
+          "woord": "activity"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat zoekt mevrouw Hill?",
+          "opties": [
+            { "id": "a", "tekst": "Iets leuks om te doen" },
+            { "id": "b", "tekst": "Een kopje koffie", "uitleg": "Dat zegt ze niet. Luister naar haar eerste vraag." },
+            { "id": "c", "tekst": "De uitgang", "uitleg": "Ze komt juist binnen. Luister naar haar eerste vraag." }
+          ],
+          "goed": "a",
+          "uitleg": "Ze vraagt: “What can I do today?”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat vindt ze niet leuk?",
+          "opties": [
+            { "id": "a", "tekst": "Rustige dingen", "uitleg": "Daar houdt ze juist wel van: “I like quiet things.”" },
+            { "id": "b", "tekst": "Stoelen", "uitleg": "Ze wil graag een stoel." },
+            { "id": "c", "tekst": "Harde muziek" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “I don’t like loud music.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk op het programma. Welke activiteit past bij haar?",
+          "opties": [
+            { "id": "a", "tekst": "Music", "uitleg": "Bij muziek staat “loud”. Dat vindt ze niet leuk." },
+            { "id": "b", "tekst": "Walking", "uitleg": "Dan loop je veel. Mevrouw Hill wil graag zitten." },
+            { "id": "c", "tekst": "Painting" }
+          ],
+          "goed": "c",
+          "uitleg": "Schilderen is rustig en er zijn stoelen.",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoe laat begint die activiteit?",
+          "opties": [
+            { "id": "a", "tekst": "10:00", "uitleg": "Om 10:00 begint de wandeling." },
+            { "id": "b", "tekst": "11:00", "uitleg": "Om 11:00 begint de muziek." },
+            { "id": "c", "tekst": "10:30" }
+          ],
+          "goed": "c",
+          "uitleg": "Op de regel van Painting staat 10:30."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "hill",
+            "zegt": "What can I do today?",
+            "vraag": "Ze houdt van rust en wil graag zitten. Wat kies je?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "You can go to the music.", "naar": "m1b" },
+              { "id": "b", "soort": "mis", "tekst": "You can go for a walk. It is nice outside.", "naar": "m1c" },
+              { "id": "c", "soort": "goed", "tekst": "You can do painting. It is quiet.", "naar": "m2" }
+            ]
+          },
+          "m1b": {
+            "wie": "hill",
+            "zegt": "Oh. Is it loud?",
+            "vraag": "Kijk op het programma. Bij muziek staat “loud”.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, very loud. It is great! You can sing, too.", "reactie": "Loud music is not for me.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Yes, it is. Sorry. Painting is quiet.", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "hill",
+            "zegt": "A walk? But I would like a chair.",
+            "vraag": "Kies een activiteit met stoelen, en zonder hard geluid.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry. Painting has chairs. It is quiet, too.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "There is a chair outside.", "reactie": "Hmm. Do you have something inside?", "naar": "m1c" }
+            ]
+          },
+          "m2": {
+            "wie": "hill",
+            "zegt": "Painting? That sounds nice. Where is it?",
+            "vraag": "Zoek de plek op het programma.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It is in the hall. It starts at 11:00.", "naar": "m2b" },
+              { "id": "b", "soort": "mis", "tekst": "It is nice.", "reactie": "Good! But where do I go?", "naar": "m2" },
+              { "id": "c", "soort": "goed", "tekst": "It is in Room 3. It starts at 10:30.", "naar": "eind" }
+            ]
+          },
+          "m2b": {
+            "wie": "hill",
+            "zegt": "The hall? I can hear music there.",
+            "vraag": "De hal is voor de muziek. Waar is het schilderen?",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry! Painting is in Room 3, at 10:30.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, music is good for painting.", "reactie": "But I don’t like loud music.", "naar": "m2b" }
+            ]
+          },
+          "eind": { "wie": "hill", "zegt": "Room 3, half past ten. Thank you, dear.", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er komt een andere bezoeker. Zij houdt juist wel van muziek. Vraag eerst wat ze leuk vindt.",
+        "toon": [ "programma" ],
+        "wie": { "hill": "Mrs Reed" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "hill",
+            "zegt": "Hello. I am new here.",
+            "vraag": "Wat vraag je eerst?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Welcome! Painting is in Room 3.", "reactie": "Painting? No, that’s not for me.", "naar": "s1" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Welcome! You can have a coffee and wait here.",
+                "reactie": "A coffee is nice. But what can I do here?",
+                "naar": "s1"
+              },
+              { "id": "c", "soort": "goed", "tekst": "Welcome! What do you like?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "hill",
+            "zegt": "I love music! And I like to sit.",
+            "vraag": "Zoek op het programma wat hierbij past.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "We have painting. It is quiet.", "reactie": "I don’t want quiet. I want music!", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "We have a walk outside.", "reactie": "I would like to sit, please.", "naar": "s2" },
+              { "id": "c", "soort": "goed", "tekst": "We have music in the hall. There are chairs.", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "hill",
+            "zegt": "Wonderful! What time is it?",
+            "vraag": "Zeg hoe laat de muziek begint.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "It starts at 11:00.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "It starts at 10:00.", "reactie": "At ten? Can you check the programme?", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "It is in the hall.", "reactie": "Yes, the hall. But what time?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "hill", "zegt": "Music in the hall at eleven. See you there!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You are Mrs Hill. You are at the activity centre.",
+              "You like quiet things. You want a chair.",
+              "You don’t like loud music.",
+              "Ask: What can I do? Where is it? What time?"
+            ],
+            "nl": "Je houdt van rust en wilt graag zitten. Vraag wat je kunt doen, waar het is en hoe laat."
+          },
+          "b": {
+            "tekst": [ "You are Daan. You work here.", "Ask: What do you like?", "Look at the programme. Choose one activity.", "Say the time and the place." ],
+            "nl": "Vraag wat de bezoeker leuk vindt. Kies een activiteit. Zeg de tijd en de plek.",
+            "toon": [ "programma" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke activiteit hebben jullie gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Music, 11:00, hall", "uitleg": "Dat is te hard voor mevrouw Hill." },
+              { "id": "b", "tekst": "Painting, 10:30, Room 3" },
+              { "id": "c", "tekst": "Walking, 10:00, outside", "uitleg": "Dan kan mevrouw Hill niet zitten." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Het is rustig en er zijn stoelen."
+          }
+        },
+        {
+          "a": {
+            "tekst": [ "You are Mrs Reed. You are new here.", "You love music. You want to sit.", "You don’t like painting.", "Ask: What can I do? Where is it? What time?" ],
+            "nl": "Je bent een andere bezoeker. Je houdt van muziek en wilt graag zitten."
+          },
+          "b": {
+            "tekst": [ "You are Daan. This is a new visitor.", "Ask: What do you like?", "Look at the programme. Choose one activity.", "Say the time and the place." ],
+            "nl": "Dit is een nieuwe bezoeker. Vraag opnieuw wat ze leuk vindt.",
+            "toon": [ "programma" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke activiteit hebben jullie nu gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Painting, 10:30, Room 3", "uitleg": "Deze bezoeker houdt niet van schilderen." },
+              { "id": "b", "tekst": "Music, 11:00, hall" },
+              { "id": "c", "tekst": "Walking, 10:00, outside", "uitleg": "Dan kan ze niet zitten." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Muziek, en er zijn stoelen."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Activity card",
+        "nl": "Vul het kaartje voor mevrouw Hill in.",
+        "aan": "Mrs Hill",
+        "velden": [
+          {
+            "id": "activiteit",
+            "label": "Activity",
+            "nl": "Activiteit",
+            "opties": [ "Walking", "Painting", "Music" ],
+            "goed": "Painting",
+            "tip": "Ze houdt van rust en wil zitten."
+          },
+          { "id": "tijd", "label": "Time", "nl": "Tijd", "opties": [ "10:00", "10:30", "11:00" ], "goed": "10:30", "tip": "Kijk op de regel van de activiteit." },
+          { "id": "plek", "label": "Place", "nl": "Plek", "opties": [ "Outside", "Room 3", "Hall" ], "goed": "Room 3", "tip": "Kijk op de regel van de activiteit." }
+        ],
+        "mondeling": "Painting starts at 10:30 in Room 3."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "Painting starts at …", "check": [ "De activiteit", "De tijd", "De plek" ] }
+    },
+    "a2": {
+      "id": "zw-a2",
+      "shift": {
+        "rol": "You are Daan. You welcome visitors at the activity centre.",
+        "probleem": "Mrs Hill is here for the first time. She wants something quiet and a place to sit.",
+        "klaar": "Find out what suits her, choose an activity together and write a friendly card with the details.",
+        "nl": "Je bent Daan en ontvangt bezoekers. Mevrouw Hill is hier voor het eerst. Ze zoekt iets rustigs en wil kunnen zitten. Zoek uit wat bij haar past en schrijf een vriendelijk kaartje."
+      },
+      "woorden": [ "quiet", "sit-down", "prefer", "next-to", "pick-up", "last-until", "join", "activity" ],
+      "zinnen": [
+        [ "Do you prefer … or …?", "Heeft u liever … of …?" ],
+        [ "How about …?", "Wat vindt u van …?" ],
+        [ "It lasts until …", "Het duurt tot …" ],
+        [ "It’s next to …", "Het is naast …" ]
+      ],
+      "documenten": [
+        {
+          "id": "programma",
+          "soort": "tabel",
+          "titel": "Programme for Tuesday 11 May",
+          "nl": "Het programma van vandaag",
+          "kop": [ "Activity", "Time", "Place", "Good to know" ],
+          "rijen": [
+            [ "Walking group", "10:00–11:00", "Front door", "Outside, no seats" ],
+            [ "Painting", "10:30–11:30", "Room 3, next to the lift", "Quiet, chairs at the tables" ],
+            [ "Singing together", "11:00–12:00", "Main hall", "Loud and cheerful, chairs" ],
+            [ "Board games", "13:30–14:30", "Café", "Busy, chairs" ],
+            [ "Reading circle", "14:00–15:00", "Library corner", "Quiet, soft chairs" ]
+          ],
+          "onder": [ "All activities are free. New visitors are always welcome." ]
+        }
+      ],
+      "toon": [ "programma" ],
+      "gesprek": [
+        { "id": "r1", "wie": "hill", "regie": "friendly, a little shy", "tekst": "Good morning. It’s my first time here. Is there anything nice to do today?" },
+        { "id": "r2", "wie": "daan", "regie": "warm", "tekst": "Good morning, and welcome! There are five activities today. What do you enjoy?" },
+        { "id": "r3", "wie": "hill", "regie": "thoughtful", "tekst": "Something quiet, please. I don’t like loud music." },
+        { "id": "r4", "wie": "daan", "regie": "attentive", "tekst": "I understand. Do you prefer inside or outside?" },
+        { "id": "r5", "wie": "hill", "regie": "clear", "tekst": "Inside. And I’d like to sit down. I can’t stand for very long." },
+        { "id": "r6", "wie": "daan", "regie": "kind", "tekst": "No problem. How long can you stay?" },
+        { "id": "r7", "wie": "hill", "regie": "cheerful", "tekst": "My son picks me up at a quarter past twelve." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Iemand zegt: “I prefer inside.” Wat bedoelt die persoon?",
+          "opties": [
+            { "id": "a", "tekst": "Ik ben al binnen.", "uitleg": "Dat is “I’m already inside.”" },
+            { "id": "b", "tekst": "Ik mag niet naar binnen.", "uitleg": "Het gaat om een keuze, niet om een verbod." },
+            { "id": "c", "tekst": "Ik ben liever binnen." }
+          ],
+          "goed": "c",
+          "uitleg": "Met “prefer” zeg je wat je liever wilt.",
+          "woord": "prefer"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je wilt weten wat de bezoeker leuk vindt. Welke vraag past?",
+          "opties": [
+            { "id": "a", "tekst": "What do you do for work?", "uitleg": "Nu vraag je naar iemands werk." },
+            { "id": "b", "tekst": "What do you enjoy?" },
+            { "id": "c", "tekst": "Why are you here?", "uitleg": "Dat klinkt onvriendelijk tegen een nieuwe bezoeker." }
+          ],
+          "goed": "b",
+          "uitleg": "Met “enjoy” vraag je naar wat iemand fijn vindt.",
+          "woord": "activity",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat voor activiteit zoekt mevrouw Hill?",
+          "opties": [
+            { "id": "a", "tekst": "Een vrolijke activiteit met muziek", "uitleg": "Van harde muziek houdt ze juist niet." },
+            { "id": "b", "tekst": "Een activiteit buiten", "uitleg": "Ze zegt dat ze liever binnen is." },
+            { "id": "c", "tekst": "Een rustige activiteit waarbij ze kan zitten" }
+          ],
+          "goed": "c",
+          "uitleg": "Ze zegt “something quiet” en “I’d like to sit down”.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Hoe laat haalt haar zoon haar op?",
+          "opties": [
+            { "id": "a", "tekst": "Om 11:45", "uitleg": "Dat is “a quarter to twelve”. Luister naar “past”." },
+            { "id": "b", "tekst": "Om 12:30", "uitleg": "Dat is “half past twelve”." },
+            { "id": "c", "tekst": "Om 12:15" }
+          ],
+          "goed": "c",
+          "uitleg": "“A quarter past twelve” is kwart over twaalf."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke activiteit past bij alle wensen van mevrouw Hill?",
+          "opties": [
+            { "id": "a", "tekst": "Painting" },
+            { "id": "b", "tekst": "Reading circle", "uitleg": "Ook rustig, maar pas om 14:00. Dan is ze al opgehaald." },
+            { "id": "c", "tekst": "Singing together", "uitleg": "Er zijn stoelen, maar het is luid." },
+            { "id": "d", "tekst": "Walking group", "uitleg": "Dat is buiten en er zijn geen stoelen." }
+          ],
+          "goed": "a",
+          "uitleg": "Rustig, met stoelen, binnen, en klaar om 11:30.",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Waar moet mevrouw Hill heen?",
+          "opties": [
+            { "id": "a", "tekst": "Naar de grote zaal", "uitleg": "In de “main hall” wordt gezongen." },
+            { "id": "b", "tekst": "Naar de hoek van de bibliotheek", "uitleg": "Daar is de leeskring, vanmiddag pas." },
+            { "id": "c", "tekst": "Naar de kamer naast de lift" }
+          ],
+          "goed": "c",
+          "uitleg": "“Room 3, next to the lift”: kamer 3, naast de lift."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "hill",
+            "zegt": "So, what would you suggest?",
+            "vraag": "Zoek iets rustigs met stoelen dat voor 12:15 klaar is.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "How about singing together? It’s really cheerful, and you’ll make lots of new friends.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "How about painting? It’s quiet, and there are chairs at the tables.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "How about the reading circle? It’s very quiet.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "hill",
+            "zegt": "Singing? Isn’t that a bit loud?",
+            "vraag": "Lees wat er bij “Singing together” staat. Bied iets anders aan.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "You’ll get used to it.", "reactie": "I don’t think I will, dear. Is there anything quieter?", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "You’re right, it is. Painting is much quieter, and you can sit down.", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "hill",
+            "zegt": "That sounds lovely. When does it start?",
+            "vraag": "Kijk naar de tijd. Haar zoon komt om 12:15.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, it starts at two, so that’s too late for you. Painting starts at 10:30 and it’s quiet, too.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "At two o’clock this afternoon. That’s no problem, because your son can wait for you in the café.",
+                "reactie": "No, he has to go back to work.",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "hill",
+            "zegt": "Painting! I haven’t done that for years. How long does it last?",
+            "vraag": "Zoek de eindtijd op het programma.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It lasts until half past twelve, so you’ll have lots of time to finish a whole painting.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "It lasts until half past eleven, so you’ll be ready before your son comes.", "naar": "m3" },
+              { "id": "c", "soort": "mis", "tekst": "Not very long.", "reactie": "My son comes at a quarter past twelve. Will I be ready?", "naar": "m2" }
+            ]
+          },
+          "m2b": {
+            "wie": "hill",
+            "zegt": "Oh dear. Then I have to leave early.",
+            "vraag": "De tijd klopt niet. Kijk nog eens bij Painting.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, that’s a pity.", "reactie": "Could you check the time for me, please?", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, I made a mistake. It finishes at half past eleven.", "naar": "m3" }
+            ]
+          },
+          "m3": {
+            "wie": "hill",
+            "zegt": "Perfect. And how do I get there?",
+            "vraag": "Zeg duidelijk waar het is, en bied hulp aan.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "It’s in the main hall, next to the front door. You’ll hear where it is.",
+                "reactie": "I can see singers there. Is it really in the hall?",
+                "naar": "m3"
+              },
+              { "id": "b", "soort": "mis", "tekst": "You can’t miss it.", "reactie": "It’s my first time here, so I might!", "naar": "m3" },
+              { "id": "c", "soort": "goed", "tekst": "It’s in Room 3, next to the lift. Shall I walk with you?", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "hill", "zegt": "That’s very kind of you. Room 3, next to the lift. Could you write that down for me?", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Een week later komt mevrouw Hill na de lunch. Ze kan nu langer blijven. Het programma is hetzelfde, maar de beste keuze is anders.",
+        "toon": [ "programma" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "hill",
+            "zegt": "Hello again! I’m a bit later today.",
+            "vraag": "Vraag door voordat je iets voorstelt.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Welcome back! Painting is in Room 3.", "reactie": "Isn’t that finished already? It’s one o’clock.", "naar": "s1" },
+              { "id": "b", "soort": "goed", "tekst": "Welcome back! How long can you stay this time?", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "You’re too late for everything.", "reactie": "Oh no, really? Is there nothing this afternoon?", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "hill",
+            "zegt": "Until half past three. And I’d still like something quiet, with a good chair.",
+            "vraag": "Wat is er vanmiddag, en wat is rustig?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Then the reading circle is just right. It’s quiet, and the chairs are soft.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Then board games are just right. Everyone loves them, and you can have a coffee with it.",
+                "reactie": "Is it quiet in the café? It looks busy.",
+                "naar": "s2"
+              },
+              { "id": "c", "soort": "mis", "tekst": "Then the walking group is just right.", "reactie": "That’s outside, isn’t it? And I’d like to sit.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "hill",
+            "zegt": "Wonderful, I love reading. When and where is it?",
+            "vraag": "Noem de tijd en de plek.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It’s from two to three in the café.", "reactie": "In the café? I thought the games were there.", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "It’s from two to three in the library corner.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "It’s from half past one in the library corner.", "reactie": "Half past one? Could you check that?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "hill", "zegt": "Two o’clock in the library corner. I’ll have a cup of tea first. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Mrs Hill. It’s 10:15, and it’s your first time at the activity centre.",
+              "You like quiet activities. You don’t like loud music.",
+              "You want to be inside and you want to sit down.",
+              "Your son picks you up at 12:15. Ask where you have to go."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Daan. Welcome the visitor and ask what she likes.",
+              "Find out how long she can stay.",
+              "Check the programme. Suggest one activity and say why it suits her.",
+              "Explain when it starts and where it is."
+            ],
+            "toon": [ "programma" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke activiteit hebben jullie gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Reading circle, 14:00, library corner", "uitleg": "Dan is mevrouw Hill al weg." },
+              { "id": "b", "tekst": "Painting, 10:30, Room 3" },
+              { "id": "c", "tekst": "Singing together, 11:00, main hall", "uitleg": "Dat is te luid voor haar." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Rustig, met stoelen, en klaar voor 12:15."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Mrs Hill. This time you arrive at 13:00, after lunch.",
+              "You can stay until 15:30.",
+              "You still like quiet activities, and you want a comfortable chair.",
+              "You don’t like busy places."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Daan. The visitor is back, but it’s a different time of day.",
+              "Ask how long she can stay this time.",
+              "Check the programme again and suggest an activity.",
+              "Explain when it starts and where it is."
+            ],
+            "toon": [ "programma" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke activiteit hebben jullie nu gekozen?",
+            "opties": [
+              { "id": "a", "tekst": "Board games, 13:30, café", "uitleg": "In het café is het druk." },
+              { "id": "b", "tekst": "Reading circle, 14:00, library corner" },
+              { "id": "c", "tekst": "Painting, 10:30, Room 3", "uitleg": "Dat was vanochtend al." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Rustig, met zachte stoelen."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Activity card",
+        "nl": "Vul het kaartje in. Schrijf daarna een vriendelijke tekst voor mevrouw Hill.",
+        "aan": "Mrs Hill",
+        "velden": [
+          { "id": "activiteit", "label": "Activity", "goed": "Painting", "tip": "Rustig, zittend en voor de middag." },
+          { "id": "begin", "label": "Starts at", "goed": "10:30", "tip": "Schrijf de tijd zo: 10:00." },
+          { "id": "einde", "label": "Finishes at", "goed": "11:30", "tip": "De tweede tijd op het programma." },
+          { "id": "plek", "label": "Room", "goed": "3", "ook": [ "room 3" ], "tip": "Naast de lift." }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Schrijf een vriendelijk kaartje voor mevrouw Hill. Zet erin: de activiteit, waarom die bij haar past, de tijd en de plek.",
+          "starters": [ "Dear Mrs Hill, …", "You are going to …", "It starts at … and it finishes at …", "You can find … next to …" ],
+          "check": [
+            "De activiteit en de reden staan erin.",
+            "De begintijd en de eindtijd kloppen.",
+            "Mevrouw Hill weet waar ze heen moet.",
+            "Mijn toon is vriendelijk en beleefd."
+          ]
+        }
+      },
+      "exit": {
+        "nl": "Er komt een nieuwe bezoeker binnen. Schrijf één vriendelijke Engelse vraag waarmee je ontdekt wat die persoon leuk vindt.",
+        "begin": "",
+        "check": [ "Welke activiteit?", "Waarom past die?", "Hoe laat begint en eindigt het?", "Waar is het?" ]
+      }
+    },
+    "b1": {
+      "id": "zw-b1",
+      "shift": {
+        "rol": "You are Daan. You help visitors to choose an activity.",
+        "probleem": "Mrs Hill has brought her sister. They want to do something together, but they like different things. Painting is almost full.",
+        "klaar": "Compare the options, help them to decide and write a message that explains the plan.",
+        "nl": "Mevrouw Hill heeft haar zus bij zich. Ze willen iets samen doen, maar ze houden van andere dingen. En schilderen is bijna vol. Help ze kiezen en schrijf het plan op."
+      },
+      "woorden": [ "company", "suit", "separately", "suggest", "prefer", "last-until", "join", "pick-up" ],
+      "zinnen": [
+        [ "On the one hand …, on the other hand …", "Aan de ene kant …, aan de andere kant …" ],
+        [ "Would that suit both of you?", "Zou dat bij u allebei passen?" ],
+        [ "Can I suggest something else?", "Mag ik iets anders voorstellen?" ]
+      ],
+      "documenten": [
+        {
+          "id": "programma",
+          "soort": "tabel",
+          "titel": "Programme for Tuesday 11 May | updated at 10:10",
+          "nl": "Het programma, net bijgewerkt",
+          "kop": [ "Activity", "Time", "Place", "Good to know", "Places left" ],
+          "rijen": [
+            [ "Painting", "10:30–11:30", "Room 3", "Quiet, chairs at the tables", "1" ],
+            [ "Board games", "10:30–11:30", "Café", "People talk and laugh. There is a quieter table by the window.", "5" ],
+            [ "Singing together", "11:00–12:00", "Main hall", "Loud and cheerful, chairs", "12" ],
+            [ "Reading circle", "14:00–15:00", "Library corner", "Quiet, soft chairs", "6" ]
+          ],
+          "onder": [ "The café is open all day. All activities are free." ]
+        }
+      ],
+      "toon": [ "programma" ],
+      "gesprek": [
+        { "id": "r1", "wie": "hill", "regie": "cheerful", "tekst": "Good morning, Daan! This is my sister Rose. We’d like to do something together today." },
+        { "id": "r2", "wie": "daan", "regie": "warm", "tekst": "Good morning, and welcome, Rose. Would you both like to go painting?" },
+        { "id": "r3", "wie": "hill", "regie": "happy", "tekst": "I’d love to. It was so nice and quiet last week." },
+        { "id": "r4", "wie": "daan", "regie": "careful", "tekst": "The problem is that there’s only one place left for painting this morning." },
+        {
+          "id": "r5",
+          "wie": "hill",
+          "regie": "surprised",
+          "tekst": "Oh, that’s a pity. And to be honest, Rose finds it a bit too quiet. She enjoys company and a good laugh."
+        },
+        { "id": "r6", "wie": "daan", "regie": "thoughtful", "tekst": "I see. And how long can you stay?" },
+        { "id": "r7", "wie": "hill", "regie": "calm", "tekst": "Our taxi comes at a quarter past twelve." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Rose “enjoys company”. What does that mean?",
+          "opties": [
+            { "id": "a", "tekst": "She likes working in an office.", "uitleg": "“Company” kan ook bedrijf zijn, maar hier gaat het om mensen om je heen." },
+            { "id": "b", "tekst": "She likes being alone.", "uitleg": "Dat is juist het omgekeerde." },
+            { "id": "c", "tekst": "She likes being with other people." }
+          ],
+          "goed": "c",
+          "uitleg": "“Company” betekent hier: gezelschap.",
+          "woord": "company"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the question: “The café is a bit busy. Would that … both of you?”",
+          "opties": [
+            { "id": "a", "tekst": "join", "uitleg": "“Join” is meedoen. Dat past hier niet in de zin." },
+            { "id": "b", "tekst": "suit" },
+            { "id": "c", "tekst": "last", "uitleg": "“Last” is duren. Dat past hier niet in de zin." }
+          ],
+          "goed": "b",
+          "uitleg": "“Would that suit you?” betekent: zou dat voor u goed zijn?",
+          "woord": "suit"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Why is it difficult to choose an activity?",
+          "opties": [
+            { "id": "a", "tekst": "The sisters don’t want to do anything together.", "uitleg": "Ze willen juist graag iets samen doen." },
+            { "id": "b", "tekst": "The sisters like different things, and painting has only one place." },
+            { "id": "c", "tekst": "There are no activities this morning.", "uitleg": "Er zijn vanochtend drie activiteiten." }
+          ],
+          "goed": "b",
+          "uitleg": "Mevrouw Hill houdt van rust, Rose van gezelligheid. En er is maar één plek bij het schilderen.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "When do they have to leave?",
+          "opties": [
+            { "id": "a", "tekst": "At 12:15" },
+            { "id": "b", "tekst": "At 11:45", "uitleg": "Dat is “a quarter to twelve”. Luister naar “past”." },
+            { "id": "c", "tekst": "At 12:30", "uitleg": "Dat is “half past twelve”." }
+          ],
+          "goed": "a",
+          "uitleg": "De taxi komt om “a quarter past twelve”."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Why isn’t the reading circle a good choice today?",
+          "opties": [
+            { "id": "a", "tekst": "There are not enough places.", "uitleg": "Er zijn zes plekken. Kijk naar de tijd." },
+            { "id": "b", "tekst": "It starts after their taxi comes." },
+            { "id": "c", "tekst": "There are no chairs.", "uitleg": "Er zijn juist zachte stoelen. Kijk naar de tijd." }
+          ],
+          "goed": "b",
+          "uitleg": "De leeskring begint om 14:00. De taxi komt om 12:15."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Which activity can they do together this morning, at a quieter table?",
+          "opties": [
+            { "id": "a", "tekst": "Painting", "uitleg": "Daar is maar één plek over." },
+            { "id": "b", "tekst": "Board games" },
+            { "id": "c", "tekst": "Singing together", "uitleg": "Er is plek genoeg, maar daar is het luid." }
+          ],
+          "goed": "b",
+          "uitleg": "Bij het raam is een rustigere tafel, en er zijn vijf plekken."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "hill",
+            "zegt": "Only one place? What do you think we should do?",
+            "vraag": "Je weet al wat mevrouw Hill wil. Wat moet je de zussen nog vragen?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "You go painting, and Rose can wait here. There are some chairs in the corridor, so that’s fine.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "That depends. Is it more important to be together, or to do what you each like best?", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "I’ll put two people on the list for painting. Nobody will notice.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "hill",
+            "zegt": "Wait here for an hour? That’s not very nice for her.",
+            "vraag": "Denk ook aan Rose. Zij houdt van gezelschap.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "She can read a magazine.", "reactie": "She came here to meet people, Daan.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "You’re right, I’m sorry. What would you both enjoy? Is being together important to you?", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "hill",
+            "zegt": "But then there won’t be a chair for one of us, will there?",
+            "vraag": "Er is één plek. Zoek een eerlijke oplossing.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "No, that wouldn’t work. Let’s look at what suits both of you. Do you want to stay together?", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "You can share a chair, or one of you can stand. It’s only an hour, so I’m sure you’ll both be all right.",
+                "reactie": "At our age? I don’t think so!",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "hill",
+            "zegt": "We’d like to be together, but we also want to enjoy ourselves. What are the options?",
+            "vraag": "Noem een optie met een voordeel en een nadeel. Er is meer dan één goede oplossing.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You could go separately: you paint, Rose sings, and you meet in the café at twelve.", "naar": "m3b" },
+              {
+                "id": "b",
+                "soort": "goed",
+                "tekst": "You could play board games together. It’s not as quiet as painting, but there’s a calm table by the window.",
+                "naar": "m3a"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "You could both go to the reading circle. It’s quiet, the chairs are soft, and there’s plenty of space for two people.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "hill",
+            "zegt": "That’s this afternoon, isn’t it? Our taxi comes at a quarter past twelve.",
+            "vraag": "De leeskring is te laat. Bied iets aan voor vanochtend.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, you’re right. You could paint while Rose sings, and then have a coffee together.", "naar": "m3b" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, you’re right. Board games start at 10:30, and there’s a quieter table by the window.", "naar": "m3a" },
+              { "id": "c", "soort": "mis", "tekst": "You can take a later taxi.", "reactie": "We’ve already booked it, I’m afraid.", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "hill",
+            "zegt": "Games by the window, that sounds fun. But I’m a little worried about the noise.",
+            "vraag": "Neem haar zorg serieus. Bied een oplossing als het te druk wordt.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Don’t worry, it’s completely silent. Nobody ever says a word when they’re playing board games here.",
+                "reactie": "Silent? You just said that people talk and laugh there.",
+                "naar": "m3a"
+              },
+              { "id": "b", "soort": "goed", "tekst": "I understand. I’ll keep the window table free for you. If it’s too loud, come and see me.", "naar": "eind-samen" },
+              { "id": "c", "soort": "mis", "tekst": "Then you shouldn’t go.", "reactie": "Oh. I just wanted to know if you could help.", "naar": "m3a" }
+            ]
+          },
+          "m3b": {
+            "wie": "hill",
+            "zegt": "That could work. So when does everything finish, and where do we meet?",
+            "vraag": "Kijk goed naar de eindtijden en noem een plek.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Painting finishes at 11:30, and singing at twelve. You can meet in the café at twelve.", "naar": "eind-apart" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Everything finishes at twelve. Just look for each other.",
+                "reactie": "Painting too? And where do we look? It’s a big building.",
+                "naar": "m3b"
+              },
+              { "id": "c", "soort": "mis", "tekst": "You meet at half past twelve in the café.", "reactie": "But our taxi comes before that!", "naar": "m3b" }
+            ]
+          },
+          "eind-samen": { "wie": "hill", "zegt": "Lovely. Board games at half past ten, at the table by the window. Rose is smiling already!", "einde": "samen" },
+          "eind-apart": { "wie": "hill", "zegt": "So I paint, Rose sings, and we have a coffee at twelve. What a good plan!", "einde": "apart" }
+        }
+      },
+      "solo": {
+        "nl": "De plannen zijn veranderd: Rose is vandaag niet meegekomen. Vraag opnieuw wat belangrijk is.",
+        "toon": [ "programma" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "hill",
+            "zegt": "Good morning, Daan. I’m on my own today, after all.",
+            "vraag": "Er is iets veranderd. Vraag door.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Good. Then it’s board games for two.", "reactie": "For two? Rose isn’t here today.", "naar": "s1" },
+              { "id": "b", "soort": "goed", "tekst": "Good to see you! What would you like to do now that you’re on your own?", "naar": "s2" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Oh, that’s sad. It isn’t much fun to be here on your own. Do you want to go home?",
+                "reactie": "No, no! I’d like to do something nice.",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "hill",
+            "zegt": "Something really quiet this time. And I’m going home at noon.",
+            "vraag": "Wat is rustig, klaar voor twaalf uur, en heeft nog plek?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Then singing is a good choice.", "reactie": "That’s not quiet at all, Daan!", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "You’re lucky. There’s one place left for painting, and it finishes at half past eleven.", "naar": "s3" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Then the reading circle is a good choice.",
+                "reactie": "I love reading, but it starts at two, doesn’t it?",
+                "naar": "s2"
+              }
+            ]
+          },
+          "s3": {
+            "wie": "hill",
+            "zegt": "Just one place? Can I still have it?",
+            "vraag": "Bevestig het duidelijk, met de tijd en de plek.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Maybe. Go and have a look.", "reactie": "I’d like to be sure before I walk over there.", "naar": "s3" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Yes, it’s yours. It’s in the main hall, and it starts at half past ten.",
+                "reactie": "Isn’t that where they sing?",
+                "naar": "s3"
+              },
+              { "id": "c", "soort": "goed", "tekst": "Yes, it’s yours now. It starts at half past ten in Room 3.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "hill", "zegt": "Half past ten, Room 3, and the last chair is mine. Thank you so much!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Mrs Hill. You’re here with your sister Rose, and it’s 10:15.",
+              "You like quiet activities, but Rose enjoys company and a good laugh.",
+              "You want to do something together, and you both want to enjoy it. Decide what matters more.",
+              "Your taxi comes at 12:15. Ask about anything that worries you."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Daan. Tell the visitors that painting has only one place left.",
+              "Find out what each of them likes and when they have to leave.",
+              "Discuss two options. Say what is good and what isn’t so good about each one.",
+              "Repeat the plan with all the times and places."
+            ],
+            "toon": [ "programma" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which plan did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "Board games together, or painting and singing separately" },
+              { "id": "b", "tekst": "Painting together", "uitleg": "Er is maar één plek over." },
+              { "id": "c", "tekst": "The reading circle together", "uitleg": "Die begint pas om 14:00. Dan zijn ze al weg." }
+            ],
+            "goed": "a",
+            "uitleg": "Allebei kan. Het gaat erom dat jullie de voordelen en nadelen hebben besproken."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Mrs Hill. Your sister has stayed at home, so you’re on your own.",
+              "You want something really quiet today.",
+              "You have to leave at 12:00.",
+              "Make sure that there is still a place for you."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Daan. Something has changed, so ask your questions again.",
+              "Check the times and the places left.",
+              "Say clearly if there is a place, and where she has to go."
+            ],
+            "toon": [ "programma" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which activity is best now?",
+            "opties": [
+              { "id": "a", "tekst": "Board games at 10:30", "uitleg": "Dat kan, maar mevrouw Hill wil nu iets echt rustigs." },
+              { "id": "b", "tekst": "Painting at 10:30" },
+              { "id": "c", "tekst": "Singing together at 11:00", "uitleg": "Dat is luid." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Eén plek is nu genoeg, en het is rustig."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Plan for today",
+        "nl": "Vul het plan in. Schrijf daarna een duidelijk bericht voor de twee zussen.",
+        "aan": "Mrs Hill and Rose",
+        "uitkomsten": { "samen": "Samen naar de spelletjes", "apart": "Ieder iets anders, en daarna samen koffie" },
+        "velden": [
+          {
+            "id": "hill",
+            "label": "Mrs Hill goes to",
+            "opties": [ "Painting", "Board games", "Singing together" ],
+            "goed": { "samen": "Board games", "apart": "Painting" },
+            "tip": "Wat hebben jullie afgesproken?"
+          },
+          {
+            "id": "rose",
+            "label": "Rose goes to",
+            "opties": [ "Painting", "Board games", "Singing together" ],
+            "goed": { "samen": "Board games", "apart": "Singing together" },
+            "tip": "Wat hebben jullie afgesproken?"
+          },
+          { "id": "begin", "label": "Mrs Hill starts at", "goed": "10:30", "tip": "Kijk op het programma." },
+          {
+            "id": "klaar",
+            "label": "They are both ready at",
+            "goed": { "samen": "11:30", "apart": "12:00" },
+            "ook": [ "12", "twelve" ],
+            "tip": "Kijk naar de laatste eindtijd."
+          }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf een beleefd bericht voor mevrouw Hill en Rose. Leg uit wat ze gaan doen, waarom dit bij hen past en wat ze kunnen doen als het tegenvalt.",
+          "starters": [ "Dear Mrs Hill and Rose, …", "Because you …, I suggest …", "If it is too …, you can …" ],
+          "check": [
+            "Voor allebei staat erin wat ze gaan doen.",
+            "Ik geef een reden die past bij hun wensen.",
+            "De tijden en de plekken kloppen.",
+            "Ze zijn klaar voor de taxi van 12:15.",
+            "Mijn toon is vriendelijk en beleefd."
+          ]
+        },
+        "model": {
+          "samen": "Dear Mrs Hill and Rose,\n\nWelcome to our activity centre! You would like to do something together this morning. Painting has only one place left, so I suggest board games in the café. Rose can enjoy the company, and I’ll keep the quieter table by the window free for you both.\n\nThe games start at 10:30 and finish at 11:30, so you have time for a coffee before your taxi comes at 12:15. If it is too loud for you, please come and see me at the reception desk. Have a lovely morning!\n\nDaan",
+          "apart": "Dear Mrs Hill and Rose,\n\nWelcome to our activity centre! You like different things, so I suggest that you go separately this morning and meet again afterwards. Mrs Hill can take the last place for painting. It’s nice and quiet there. Painting is in Room 3 from 10:30 to 11:30. Rose can join the singers in the main hall from 11:00 to 12:00.\n\nYou can meet in the café at 12:00 and have a coffee before your taxi comes at 12:15. If you can’t find each other, please come to the reception desk.\n\nDaan"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één Engelse zin waarin je een voordeel én een nadeel van een activiteit noemt.",
+        "begin": "",
+        "check": [ "Wat gaan ze doen?", "Waarom past dat?", "Hoe laat en waar?", "Zijn ze op tijd klaar?" ]
+      }
+    }
+  }
+}

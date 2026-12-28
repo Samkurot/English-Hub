@@ -1,0 +1,1148 @@
+{
+  "id": "mt-at-the-garage",
+  "profiel": "mt",
+  "versie": 1,
+  "titel": "At the garage",
+  "nl": "Een afspraak in de werkplaats",
+  "taak": "Neem een klant aan de telefoon aan en plan een afspraak die past bij de werkplaats.",
+  "eind": "een ingevulde werkbon en een bericht aan de klant",
+  "werkplek": "De receptie van een garage",
+  "achtergrond": "rustige garagereceptie, in de verte zacht gereedschap",
+  "personen": {
+    "carter": { "naam": "Ms Carter", "rol": "Customer", "stem": "v", "toon": 0.95 },
+    "omar": { "naam": "Omar", "rol": "Receptionist, Greenway Garage", "stem": "m", "toon": 1 }
+  },
+  "jij": "omar",
+  "woorden": {
+    "car": { "en": "car", "nl": "auto", "zin": "My car has a problem.", "zinNl": "Mijn auto heeft een probleem.", "beeld": "auto" },
+    "light": { "en": "light", "nl": "lamp, licht", "zin": "The left light doesn’t work.", "zinNl": "De linkerlamp doet het niet.", "beeld": "koplamp" },
+    "left": { "en": "left", "nl": "links", "zin": "It is on the left.", "zinNl": "Het is aan de linkerkant.", "beeld": "links" },
+    "door": { "en": "door", "nl": "deur, portier", "zin": "The door doesn’t close.", "zinNl": "Het portier gaat niet dicht.", "beeld": "portier" },
+    "free": { "en": "free", "nl": "vrij", "zin": "One o’clock is free.", "zinNl": "Eén uur is vrij.", "beeld": "agenda" },
+    "today": { "en": "today", "nl": "vandaag", "zin": "Can I come today?", "zinNl": "Kan ik vandaag komen?", "beeld": "klok" },
+    "appointment": { "en": "appointment", "nl": "afspraak", "zin": "I’d like to make an appointment.", "zinNl": "Ik wil graag een afspraak maken." },
+    "noise": { "en": "noise", "nl": "geluid, lawaai", "zin": "My car is making a strange noise.", "zinNl": "Mijn auto maakt een raar geluid." },
+    "bring": { "en": "to bring in", "nl": "langsbrengen", "zin": "When can you bring the car in?", "zinNl": "Wanneer kunt u de auto brengen?" },
+    "collect": { "en": "to collect", "nl": "ophalen", "zin": "You can collect it at half past two.", "zinNl": "U kunt hem om half drie ophalen." },
+    "ready": { "en": "ready", "nl": "klaar", "zin": "Your car will be ready at two.", "zinNl": "Uw auto is om twee uur klaar." },
+    "front": { "en": "at the front", "nl": "aan de voorkant", "zin": "The noise is at the front.", "zinNl": "Het geluid komt van de voorkant." },
+    "plate": { "en": "number plate", "nl": "kenteken", "zin": "What’s your number plate?", "zinNl": "Wat is uw kenteken?" },
+    "spell": { "en": "to spell", "nl": "spellen", "zin": "Could you spell that, please?", "zinNl": "Kunt u dat spellen?" },
+    "courtesy": { "en": "courtesy car", "nl": "leenauto", "zin": "You can use a courtesy car.", "zinNl": "U kunt een leenauto gebruiken." },
+    "licence": { "en": "driving licence", "nl": "rijbewijs", "zin": "Please bring your driving licence.", "zinNl": "Neem uw rijbewijs mee." },
+    "cancel": { "en": "to cancel", "nl": "annuleren, laten vervallen", "zin": "We have to cancel this time.", "zinNl": "Deze tijd kan niet doorgaan." },
+    "return": { "en": "to return", "nl": "terugbrengen", "zin": "Please return the car before six.", "zinNl": "Breng de auto voor zes uur terug." },
+    "inconvenience": { "en": "inconvenience", "nl": "ongemak", "zin": "We’re sorry for the inconvenience.", "zinNl": "Sorry voor het ongemak." }
+  },
+  "versies": {
+    "a1": {
+      "id": "mt-a1",
+      "shift": {
+        "rol": "You are Omar. You work at a garage.",
+        "probleem": "Ms Carter calls. One light on her car doesn’t work.",
+        "klaar": "Fill in the day, the time and the problem.",
+        "nl": "Je bent Omar en werkt bij een garage. Mevrouw Carter belt. Een lamp van haar auto doet het niet. Maak een afspraak."
+      },
+      "woorden": [ "car", "light", "left", "door", "free", "today" ],
+      "zinnen": [
+        [ "What is the problem?", "Wat is het probleem?" ],
+        [ "The … doesn’t work.", "De/het … doet het niet." ],
+        [ "Can you come at …?", "Kunt u om … komen?" ],
+        [ "… is free.", "… is vrij." ]
+      ],
+      "documenten": [
+        {
+          "id": "agenda",
+          "soort": "tabel",
+          "titel": "Garage diary: Thursday",
+          "nl": "De agenda van donderdag",
+          "kop": [ "Time", "Free or full?" ],
+          "rijen": [ [ "9:00", { "beeld": "vol", "tekst": "Full" } ], [ "13:00", { "beeld": "agenda", "tekst": "Free" } ] ]
+        },
+        {
+          "id": "agenda-2",
+          "soort": "tabel",
+          "titel": "Garage diary: Friday",
+          "nl": "De agenda van vrijdag, voor ronde 2",
+          "kop": [ "Time", "Free or full?" ],
+          "rijen": [ [ "9:00", { "beeld": "agenda", "tekst": "Free" } ], [ "13:00", { "beeld": "vol", "tekst": "Full" } ] ]
+        }
+      ],
+      "toon": [ "agenda" ],
+      "gesprek": [
+        { "id": "r1", "wie": "omar", "regie": "friendly", "tekst": "Greenway Garage, hello. This is Omar." },
+        { "id": "r2", "wie": "carter", "regie": "friendly", "tekst": "Hello. I have a problem with my car." },
+        { "id": "r3", "wie": "omar", "regie": "helpful", "tekst": "Okay. What is the problem?" },
+        { "id": "r4", "wie": "carter", "regie": "clear", "tekst": "The left light doesn’t work." },
+        { "id": "r5", "wie": "omar", "regie": "calm", "tekst": "The left light. Can you come on Thursday?" },
+        { "id": "r6", "wie": "carter", "regie": "friendly", "tekst": "Yes, Thursday is good." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “left” in “the left light”?",
+          "opties": [
+            { "id": "a", "tekst": "Links" },
+            { "id": "b", "tekst": "Rechts", "uitleg": "Rechts is “right”." },
+            { "id": "c", "tekst": "Laatste", "uitleg": "Laatste is “last”." }
+          ],
+          "goed": "a",
+          "uitleg": "“Left” is links, “right” is rechts.",
+          "woord": "left"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten wat er mis is.",
+          "delen": [ { "id": "1", "tekst": "What" }, { "id": "2", "tekst": "are" }, { "id": "3", "tekst": "is" }, { "id": "4", "tekst": "the problem?" } ],
+          "goed": [ "1", "3", "4" ],
+          "uitleg": "What is the problem? Zo vraag je wat er mis is.",
+          "woord": "car"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom belt mevrouw Carter?",
+          "opties": [
+            { "id": "a", "tekst": "Ze wil een auto kopen.", "uitleg": "Ze heeft al een auto. Luister naar haar eerste zin." },
+            { "id": "b", "tekst": "Ze zoekt de weg.", "uitleg": "Dat zegt ze niet. Luister naar haar eerste zin." },
+            { "id": "c", "tekst": "Ze heeft een probleem met haar auto." }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “I have a problem with my car.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat is er mis?",
+          "opties": [
+            { "id": "a", "tekst": "De linkerlamp doet het niet." },
+            { "id": "b", "tekst": "De rechterlamp doet het niet.", "uitleg": "Luister nog eens: “left” of “right”?" },
+            { "id": "c", "tekst": "Een portier gaat niet dicht.", "uitleg": "Ze zegt “light”, niet “door”." }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “The left light doesn’t work.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk in de agenda. Hoe laat is er plek op donderdag?",
+          "opties": [
+            { "id": "a", "tekst": "Om 9:00", "uitleg": "Bij 9:00 staat “Full”." },
+            { "id": "b", "tekst": "Om 13:00" },
+            { "id": "c", "tekst": "Er is geen plek", "uitleg": "Kijk nog eens naar 13:00." }
+          ],
+          "goed": "b",
+          "uitleg": "Bij 13:00 staat “Free”."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Wat zeg je tegen de klant?",
+          "opties": [
+            { "id": "a", "tekst": "Can you come at three o’clock?", "uitleg": "Three o’clock is 15:00." },
+            { "id": "b", "tekst": "Can you come at nine o’clock?", "uitleg": "Om 9:00 is het vol." },
+            { "id": "c", "tekst": "Can you come at one o’clock?" }
+          ],
+          "goed": "c",
+          "uitleg": "13:00 is “one o’clock”.",
+          "antwoordtaal": "en"
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "carter",
+            "zegt": "Can I come on Thursday at nine?",
+            "vraag": "Kijk in de agenda.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, nine is okay. See you on Thursday, Ms Carter!", "naar": "m1b" },
+              { "id": "b", "soort": "mis", "tekst": "No, sorry.", "naar": "m1c" },
+              { "id": "c", "soort": "goed", "tekst": "Sorry, nine is full. One o’clock is free.", "naar": "m2" }
+            ]
+          },
+          "m1b": {
+            "wie": "carter",
+            "zegt": "Good! So nine o’clock is free?",
+            "vraag": "Bij 9:00 staat “Full”. Herstel je fout.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes. We have one car at nine.", "reactie": "One car? So you are full!", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Oh, sorry. It is full. Can you come at one?", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "carter",
+            "zegt": "Oh. What time is free?",
+            "vraag": "Noem de tijd die vrij is.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "One o’clock is free.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "I’m busy on Thursday. I have a lot of cars.", "reactie": "Can you look in your diary, please?", "naar": "m1c" }
+            ]
+          },
+          "m2": {
+            "wie": "carter",
+            "zegt": "One o’clock is good. Do you know what the problem is?",
+            "vraag": "Herhaal wat de klant heeft gezegd.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes. The left light doesn’t work.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Yes. The right light doesn’t work.", "naar": "m2b" },
+              { "id": "c", "soort": "mis", "tekst": "Yes. The door doesn’t close.", "naar": "m2b" }
+            ]
+          },
+          "m2b": {
+            "wie": "carter",
+            "zegt": "No, that is not right. Listen: the left light.",
+            "vraag": "Herhaal het goed.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "The left door doesn’t close. Okay, thank you.", "reactie": "Not the door. The light!", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry! The left light doesn’t work.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "carter", "zegt": "That’s right. Thursday at one o’clock. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er belt een andere klant, voor vrijdag. Luister goed naar het probleem.",
+        "toon": [ "agenda-2" ],
+        "wie": { "carter": "Customer" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "carter",
+            "zegt": "Hello, is this the garage?",
+            "vraag": "Vraag wat er aan de hand is.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes. Is it the left light?", "reactie": "No, my lights are okay.", "naar": "s1" },
+              { "id": "b", "soort": "mis", "tekst": "No, this is Omar.", "reactie": "Hello, Omar. Do you work at the garage?", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "Yes, it is. What is the problem?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "carter",
+            "zegt": "My car door doesn’t close. Can I come on Friday at one?",
+            "vraag": "Kijk in de agenda van vrijdag.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, one o’clock is free. See you on Friday!", "reactie": "Are you sure? Can you look again?", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "Can you come on Thursday?", "reactie": "No, only on Friday, please.", "naar": "s2" },
+              { "id": "c", "soort": "goed", "tekst": "Sorry, one is full. Nine o’clock is free.", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "carter",
+            "zegt": "Nine is okay. What do you write down?",
+            "vraag": "Herhaal het probleem.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Friday, nine o’clock. The door doesn’t close.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "Friday, one o’clock. The door doesn’t close.", "reactie": "Not one o’clock. Nine!", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Friday, nine o’clock. The light doesn’t work.", "reactie": "The light is okay. It’s the door.", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "carter", "zegt": "Perfect. Thank you, Omar!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You are Ms Carter. You call the garage.",
+              "The left light on your car doesn’t work.",
+              "You want to come on Thursday at nine. One o’clock is okay, too.",
+              "Listen. Does Omar know the problem?"
+            ],
+            "nl": "De linkerlamp van je auto doet het niet. Je wilt donderdag om negen uur komen, maar één uur kan ook."
+          },
+          "b": {
+            "tekst": [ "You are Omar. You work at the garage.", "Ask: What is the problem?", "Look in the diary. What time is free?", "Say the problem again." ],
+            "nl": "Vraag wat het probleem is. Kijk welke tijd vrij is. Herhaal het probleem.",
+            "toon": [ "agenda" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Donderdag om 13:00, de linkerlamp" },
+              { "id": "b", "tekst": "Donderdag om 9:00, de linkerlamp", "uitleg": "Om 9:00 is het vol." },
+              { "id": "c", "tekst": "Donderdag om 13:00, de rechterlamp", "uitleg": "De tijd klopt, maar “left” is links." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Alleen 13:00 is vrij."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You are a new customer. You call the garage.",
+              "Your car door doesn’t close.",
+              "You want to come on Friday at one. Nine o’clock is okay, too.",
+              "Listen. Does Omar know the problem?"
+            ],
+            "nl": "Je bent een nieuwe klant. Het portier van je auto gaat niet dicht. Je wilt vrijdag komen."
+          },
+          "b": {
+            "tekst": [ "You are Omar. This is a new customer.", "Ask: What is the problem?", "Look in the new diary. What time is free?", "Say the problem again." ],
+            "nl": "Dit is een nieuwe klant en een nieuwe agenda. Vraag alles opnieuw.",
+            "toon": [ "agenda-2" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Wat hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Vrijdag om 13:00, het portier", "uitleg": "Om 13:00 is het vol op vrijdag." },
+              { "id": "b", "tekst": "Donderdag om 13:00, de lamp", "uitleg": "Dat was de vorige klant." },
+              { "id": "c", "tekst": "Vrijdag om 9:00, het portier" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Op vrijdag is alleen 9:00 vrij."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Work order",
+        "nl": "Vul de werkbon voor mevrouw Carter in.",
+        "aan": "Ms Carter",
+        "velden": [
+          { "id": "dag", "label": "Day", "nl": "Dag", "opties": [ "Thursday", "Friday" ], "goed": "Thursday", "tip": "Welke dag noemt Omar?" },
+          { "id": "tijd", "label": "Time", "nl": "Tijd", "opties": [ "9:00", "13:00", "15:00" ], "goed": "13:00", "tip": "Welke tijd is vrij?" },
+          { "id": "probleem", "label": "Problem", "nl": "Probleem", "opties": [ "Left light", "Right light", "Door" ], "goed": "Left light", "tip": "Wat doet het niet?" }
+        ],
+        "mondeling": "Thursday at one o’clock. The left light doesn’t work."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "Can you come at …?", "check": [ "De dag", "De tijd", "Het probleem" ] }
+    },
+    "a2": {
+      "id": "mt-a2",
+      "shift": {
+        "rol": "You are Omar. You answer the phone at Greenway Garage.",
+        "probleem": "Ms Carter’s car is making a strange noise. She needs it back at three o’clock.",
+        "klaar": "Find a time that works, repeat her problem in your own words, fill in the work order and confirm the appointment.",
+        "nl": "Je bent Omar en neemt de telefoon op bij Greenway Garage. De auto van mevrouw Carter maakt een raar geluid. Om drie uur heeft ze hem weer nodig. Vind een tijd, herhaal haar melding en vul de werkbon in. Wat er kapot is, zoekt de monteur later uit."
+      },
+      "woorden": [ "appointment", "noise", "bring", "collect", "ready", "front", "plate", "spell" ],
+      "zinnen": [
+        [ "Could you tell me what the problem is?", "Kunt u vertellen wat het probleem is?" ],
+        [ "So you hear …, is that right?", "Dus u hoort …, klopt dat?" ],
+        [ "Could you spell that, please?", "Kunt u dat spellen?" ],
+        [ "It’ll be ready at …", "Hij is klaar om …" ]
+      ],
+      "documenten": [
+        {
+          "id": "agenda",
+          "soort": "tabel",
+          "titel": "Garage diary: Thursday 20 May",
+          "nl": "De werkplaatsagenda",
+          "kop": [ "Time", "Status", "Note" ],
+          "rijen": [ [ "8:30–10:00", "Free", "" ], [ "10:00–12:00", "Full", "Two cars" ], [ "13:00–14:30", "Free", "" ], [ "15:00–16:30", "Free", "" ] ],
+          "onder": [ "A first check takes 90 minutes. The garage is closed from 12:00 to 13:00." ]
+        },
+        {
+          "id": "regels",
+          "soort": "regels",
+          "titel": "At the reception desk",
+          "nl": "Werkafspraken voor de receptie",
+          "regels": [
+            [ "Always ask", "Name, number plate, problem, when the customer needs the car back" ],
+            [ "Always do", "Repeat the problem in your own words" ],
+            [ "Never do", "Say what is broken. The mechanic checks that." ]
+          ]
+        }
+      ],
+      "toon": [ "agenda", "regels" ],
+      "gesprek": [
+        { "id": "r1", "wie": "omar", "regie": "professional, friendly", "tekst": "Greenway Garage, good morning. Omar speaking. How can I help?" },
+        { "id": "r2", "wie": "carter", "regie": "a little worried", "tekst": "Good morning, this is Ms Carter. My car is making a strange noise." },
+        { "id": "r3", "wie": "omar", "regie": "attentive", "tekst": "I’m sorry to hear that. When do you hear it?" },
+        { "id": "r4", "wie": "carter", "regie": "thoughtful", "tekst": "When I drive slowly. It comes from the front, on the right." },
+        { "id": "r5", "wie": "omar", "regie": "calm", "tekst": "Okay. What’s your number plate, please?" },
+        { "id": "r6", "wie": "carter", "regie": "slow and clear", "tekst": "It’s H, U, B, two, seven." },
+        { "id": "r7", "wie": "omar", "regie": "friendly", "tekst": "Thank you. Could you bring the car in on Thursday?" },
+        {
+          "id": "r8",
+          "wie": "carter",
+          "regie": "careful",
+          "tekst": "Yes, but not in the morning. I’m at work until twelve. And I have to pick up my daughter at three, so I need the car back by then."
+        }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "De klant kan de auto “collect at half past two”. Wat betekent “collect” hier?",
+          "opties": [
+            { "id": "a", "tekst": "Verzamelen", "uitleg": "“Collect” kan ook verzamelen zijn, maar niet bij een auto in de garage." },
+            { "id": "b", "tekst": "Ophalen" },
+            { "id": "c", "tekst": "Repareren", "uitleg": "Repareren is “to repair”." }
+          ],
+          "goed": "b",
+          "uitleg": "De klant komt de auto weer halen.",
+          "woord": "collect"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je hebt het kenteken niet goed gehoord. Wat vraag je?",
+          "opties": [
+            { "id": "a", "tekst": "Could you write that, please?", "uitleg": "De klant is aan de telefoon. Schrijven helpt dan niet." },
+            { "id": "b", "tekst": "Could you sell that, please?", "uitleg": "“Sell” is verkopen. Je zoekt “spell”." },
+            { "id": "c", "tekst": "Could you spell that, please?" }
+          ],
+          "goed": "c",
+          "uitleg": "“Spell” betekent: letter voor letter zeggen.",
+          "woord": "spell",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom belt mevrouw Carter de garage?",
+          "opties": [
+            { "id": "a", "tekst": "Haar auto is gestolen.", "uitleg": "Dat zegt ze niet. Luister naar haar eerste zin." },
+            { "id": "b", "tekst": "Ze wil haar auto verkopen.", "uitleg": "Dat zegt ze niet. Luister naar haar eerste zin." },
+            { "id": "c", "tekst": "Haar auto maakt een raar geluid." }
+          ],
+          "goed": "c",
+          "uitleg": "Ze zegt: “My car is making a strange noise.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waar komt het geluid vandaan?",
+          "opties": [
+            { "id": "a", "tekst": "Van voren, rechts" },
+            { "id": "b", "tekst": "Van achteren, rechts", "uitleg": "“Front” is de voorkant." },
+            { "id": "c", "tekst": "Van voren, links", "uitleg": "“On the right” is rechts." }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “from the front, on the right”."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke tijd past bij mevrouw Carter en bij de agenda?",
+          "opties": [
+            { "id": "a", "tekst": "8:30–10:00", "uitleg": "Dan is ze aan het werk." },
+            { "id": "b", "tekst": "13:00–14:30" },
+            { "id": "c", "tekst": "15:00–16:30", "uitleg": "Om drie uur moet ze haar dochter al ophalen." }
+          ],
+          "goed": "b",
+          "uitleg": "Ze werkt tot twaalf uur, en om drie uur heeft ze de auto weer nodig."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "De klant vraagt: “Is it something serious?” Wat doe je volgens de werkafspraken?",
+          "opties": [
+            { "id": "a", "tekst": "Zeggen dat de monteur het eerst bekijkt" },
+            { "id": "b", "tekst": "Zeggen dat het de remmen zijn", "uitleg": "Dat weet je niet. De monteur controleert dat." },
+            { "id": "c", "tekst": "Zeggen dat er niets aan de hand is", "uitleg": "Ook dat weet je nog niet." }
+          ],
+          "goed": "a",
+          "uitleg": "De receptie zegt nooit wat er kapot is."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "carter",
+            "zegt": "So what time can I bring it in?",
+            "vraag": "Ze werkt tot twaalf uur en heeft de auto om drie uur weer nodig.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Could you come at one o’clock? It’ll be ready at half past two.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Could you come at three o’clock? The garage is open until half past four.", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "Could you come at half past eight in the morning?", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "carter",
+            "zegt": "At three? But that’s when I have to pick up my daughter.",
+            "vraag": "Zoek een tijd die eerder klaar is.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Of course, sorry. What about one o’clock? Then it’ll be ready at half past two.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Can’t she take the bus?", "reactie": "She’s six years old, so no.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "carter",
+            "zegt": "I’m at work in the morning. I’m free after twelve.",
+            "vraag": "Kijk naar de tijden na 12:00.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, you told me that. One o’clock is free. Does that work for you?", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "That’s a pity. What about ten o’clock? That’s a bit later, so you can ask your boss.",
+                "reactie": "That’s still in the morning. And aren’t you busy then?",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "carter",
+            "zegt": "One o’clock is perfect. Do you need any more details?",
+            "vraag": "Herhaal het probleem in je eigen woorden. Zeg niet wat er kapot is.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Let me check. You hear a noise at the front, on the right, when you drive slowly. Is that right?", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "No, it’s the brakes. I’m sure.", "naar": "m2b" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Let me check. You hear a noise at the back, on the right, when you drive fast on the motorway. Is that right?",
+                "naar": "m2c"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "carter",
+            "zegt": "The brakes? How do you know? You haven’t seen the car.",
+            "vraag": "De monteur bekijkt de auto. Herstel het.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It’s always the brakes.", "reactie": "I’d like somebody to look at it first, please.", "naar": "m2b" },
+              {
+                "id": "b",
+                "soort": "goed",
+                "tekst": "You’re right, sorry. Our mechanic will check it first. You hear a noise at the front when you drive slowly, right?",
+                "naar": "m3"
+              }
+            ]
+          },
+          "m2c": {
+            "wie": "carter",
+            "zegt": "No, that’s not what I said.",
+            "vraag": "Luister of lees het gesprek nog eens. Waar en wanneer hoort ze het geluid?",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "It doesn’t matter.", "reactie": "I think it does. The mechanic needs to know.", "naar": "m2c" },
+              { "id": "b", "soort": "goed", "tekst": "I’m sorry. It’s at the front, on the right, when you drive slowly. Is that correct?", "naar": "m3" }
+            ]
+          },
+          "m3": {
+            "wie": "carter",
+            "zegt": "Exactly. So is it something serious?",
+            "vraag": "Wees eerlijk: dat weet je nog niet.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I can’t say yet. Our mechanic will have a look, and we’ll call you.", "naar": "eind" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "No, don’t worry. It’s nothing. A lot of cars make a noise like that when they get older.",
+                "reactie": "How can you be so sure?",
+                "naar": "m3"
+              },
+              { "id": "c", "soort": "mis", "tekst": "Yes, it’s very serious.", "reactie": "Oh no! But nobody has looked at it yet.", "naar": "m3" }
+            ]
+          },
+          "eind": { "wie": "carter", "zegt": "Fair enough. Thursday at one, and back at half past two. Could you text me the details?", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Een week later belt mevrouw Carter weer. Haar rooster is nu anders. De agenda is hetzelfde. Vraag door.",
+        "toon": [ "agenda", "regels" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "carter",
+            "zegt": "Good morning, it’s Ms Carter. I need another appointment for Thursday, please.",
+            "vraag": "Welke twee dingen moet je over de tijd weten?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Of course, no problem. I’ll write down one o’clock on Thursday, just like last time.",
+                "reactie": "No, that doesn’t work this week.",
+                "naar": "s1"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Sorry, we’re full on Thursday.", "reactie": "All day? Could you check your diary?", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "Of course. When can you bring the car in, and when do you need it back?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "carter",
+            "zegt": "I can bring it in at eight, but I need it back at half past twelve.",
+            "vraag": "Kijk wat er ’s ochtends vrij is.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Then ten o’clock is best.", "reactie": "Isn’t your diary full from ten to twelve?", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "Then half past eight is best. It’ll be ready at ten.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Then one o’clock is best.", "reactie": "But I need the car back at half past twelve!", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "carter",
+            "zegt": "Great. This time, one of the back doors doesn’t open.",
+            "vraag": "Herhaal de melding in je eigen woorden.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "So the lock is broken.", "reactie": "Maybe. But isn’t that for the mechanic to say?", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "So you can’t open one of the doors at the back. Is that right?", "naar": "eind" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "So the front door on the right doesn’t open from the inside. Is that correct?",
+                "reactie": "No, it’s a door at the back.",
+                "naar": "s3"
+              }
+            ]
+          },
+          "eind": { "wie": "carter", "zegt": "That’s right. Thursday at half past eight, then. Thank you, Omar!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Ms Carter. Your car is making a strange noise.",
+              "You hear it at the front, on the right, when you drive slowly.",
+              "You’re at work until 12:00. You need the car back at 15:00 to pick up your daughter.",
+              "Your number plate is HUB 27. Ask if it is serious."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Omar. Answer the phone politely and ask what the problem is.",
+              "Ask for the number plate, and ask when the customer needs the car back.",
+              "Check the diary and offer a time.",
+              "Repeat the problem in your own words. Don’t say what is broken."
+            ],
+            "toon": [ "agenda", "regels" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke afspraak hebben jullie gemaakt?",
+            "opties": [
+              { "id": "a", "tekst": "Donderdag van 13:00 tot 14:30" },
+              { "id": "b", "tekst": "Donderdag van 15:00 tot 16:30", "uitleg": "Om 15:00 moet ze haar dochter ophalen." },
+              { "id": "c", "tekst": "Donderdag van 8:30 tot 10:00", "uitleg": "Dan is ze aan het werk." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Na haar werk, en ruim voor 15:00 klaar."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Ms Carter. You need a new appointment on Thursday.",
+              "One of the back doors doesn’t open.",
+              "You can bring the car in at 8:00. You need it back at 12:30.",
+              "Your number plate is HUB 27."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Omar. The customer has a different problem this time.",
+              "Ask when she can bring the car in and when she needs it back.",
+              "Check the diary again and offer a time.",
+              "Repeat the new problem in your own words."
+            ],
+            "toon": [ "agenda", "regels" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke afspraak hebben jullie nu?",
+            "opties": [
+              { "id": "a", "tekst": "Donderdag van 8:30 tot 10:00" },
+              { "id": "b", "tekst": "Donderdag van 10:00 tot 12:00", "uitleg": "Dan is de agenda vol." },
+              { "id": "c", "tekst": "Donderdag van 13:00 tot 14:30", "uitleg": "Ze heeft de auto om 12:30 weer nodig." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. Ze kan vroeg komen, en de auto is op tijd klaar."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Work order",
+        "nl": "Vul de werkbon in. Stuur mevrouw Carter daarna een kort bericht.",
+        "aan": "Ms Carter",
+        "velden": [
+          { "id": "kenteken", "label": "Number plate", "goed": "HUB 27", "ook": [ "hub27", "hub-27", "h u b 2 7" ], "tip": "Ze spelt het in het gesprek." },
+          { "id": "brengen", "label": "Bring in at", "goed": "13:00", "ook": [ "1 pm", "1:00", "1 o’clock", "one o’clock" ], "tip": "Schrijf de tijd zo: 10:00." },
+          { "id": "klaar", "label": "Ready at", "goed": "14:30", "ook": [ "2:30", "2:30 pm", "half past two" ], "tip": "Een controle duurt 90 minuten." },
+          {
+            "id": "melding",
+            "label": "Customer’s report",
+            "opties": [ "Noise at the front when driving slowly", "Noise at the back when driving fast", "The brakes are broken" ],
+            "goed": "Noise at the front when driving slowly",
+            "tip": "Schrijf op wat de klant hoort, niet wat er kapot is."
+          }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Stuur mevrouw Carter een bevestiging. Zet erin: de dag, de tijd van brengen, de tijd van ophalen, haar melding in jouw woorden en wat er daarna gebeurt.",
+          "starters": [ "Dear Ms Carter, …", "Please bring your car in on …", "It’ll be ready at …", "Our mechanic will check …" ],
+          "check": [ "De dag en beide tijden staan erin.", "Ik beschrijf het geluid in mijn eigen woorden.", "Ik zeg niet wat er kapot is.", "Mijn bericht is beleefd." ]
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één Engelse zin waarin je herhaalt wat een klant heeft verteld, en controleer of het klopt.",
+        "begin": "",
+        "check": [ "Welke dag en hoe laat brengen?", "Hoe laat is de auto klaar?", "Wat hoort de klant, en waar?" ]
+      }
+    },
+    "b1": {
+      "id": "mt-b1",
+      "shift": {
+        "rol": "You are Omar. You answer the phone at Greenway Garage.",
+        "probleem": "You have to call Ms Carter back, because her appointment at one o’clock can’t go ahead. She needs a car at three, and she wants the noise checked before the weekend.",
+        "klaar": "Explain the change, compare two solutions and write a polite message to confirm the new plan.",
+        "nl": "Je moet mevrouw Carter terugbellen: haar afspraak om één uur gaat niet door. Ze heeft om drie uur een auto nodig en wil dat de garage het geluid voor het weekend bekijkt. Bespreek twee oplossingen en bevestig de nieuwe afspraak."
+      },
+      "woorden": [ "courtesy", "licence", "cancel", "return", "inconvenience", "appointment", "ready", "collect" ],
+      "zinnen": [
+        [ "I’m afraid there’s been a change.", "Helaas is er iets veranderd." ],
+        [ "We could either … or …", "We kunnen … of …" ],
+        [ "Which would you prefer?", "Wat heeft uw voorkeur?" ]
+      ],
+      "documenten": [
+        {
+          "id": "agenda",
+          "soort": "tabel",
+          "titel": "Garage diary | updated at 9:15",
+          "nl": "De werkplaatsagenda, net bijgewerkt",
+          "kop": [ "Day", "Time", "Status", "Note" ],
+          "rijen": [
+            [ "Thu 20 May", "13:00–14:30", "Cancelled", "Mechanic is ill" ],
+            [ "Thu 20 May", "15:00–16:30", "Free", "One courtesy car available from 14:30" ],
+            [ "Fri 21 May", "8:30–10:00", "Free", "No courtesy car" ],
+            [ "Sat 22 May", "", "Closed", "" ]
+          ]
+        },
+        {
+          "id": "leenauto",
+          "soort": "regels",
+          "titel": "Courtesy car",
+          "nl": "De regels voor de leenauto",
+          "regels": [ [ "Price", "Free" ], [ "Please bring", "Your driving licence" ], [ "Return", "Before 18:00 on the same day" ] ]
+        }
+      ],
+      "toon": [ "agenda", "leenauto" ],
+      "gesprek": [
+        {
+          "id": "r1",
+          "wie": "omar",
+          "regie": "polite, a little nervous",
+          "tekst": "Good morning, Ms Carter. It’s Omar from Greenway Garage. I’m afraid there’s been a change to your appointment on Thursday."
+        },
+        { "id": "r2", "wie": "carter", "regie": "surprised", "tekst": "Oh? What’s happened?" },
+        { "id": "r3", "wie": "omar", "regie": "apologetic", "tekst": "Our mechanic is ill, so we can’t see your car at one o’clock." },
+        { "id": "r4", "wie": "carter", "regie": "worried", "tekst": "That’s a problem. I have to pick up my daughter at three." },
+        { "id": "r5", "wie": "omar", "regie": "understanding", "tekst": "I understand. Could we look at another time?" },
+        {
+          "id": "r6",
+          "wie": "carter",
+          "regie": "firm",
+          "tekst": "Well, it has to be this week. On Saturday, we’re driving to the coast, and I want to be sure that the car is safe."
+        },
+        { "id": "r7", "wie": "omar", "regie": "practical", "tekst": "And what does your Friday look like?" },
+        { "id": "r8", "wie": "carter", "regie": "hesitant", "tekst": "I start work at nine. There’s a bus from your garage, but I’d have to leave the car early." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "What is a “courtesy car”?",
+          "opties": [
+            { "id": "a", "tekst": "A very polite car driver", "uitleg": "“Courtesy” heeft met beleefdheid te maken, maar het gaat hier om een leenauto." },
+            { "id": "b", "tekst": "A car that you win", "uitleg": "Je leent de auto. Daarna breng je hem terug." },
+            { "id": "c", "tekst": "A car that you can use while yours is at the garage" }
+          ],
+          "goed": "c",
+          "uitleg": "“Courtesy car” betekent: leenauto.",
+          "woord": "courtesy"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "You cancel an appointment. Which sentence is the most polite?",
+          "opties": [
+            { "id": "a", "tekst": "It’s not our problem.", "uitleg": "Dat klinkt onbeleefd. De garage zegt immers af." },
+            { "id": "b", "tekst": "We’re sorry for the inconvenience." },
+            { "id": "c", "tekst": "You have to come back.", "uitleg": "Dat is een bevel, geen excuus." }
+          ],
+          "goed": "b",
+          "uitleg": "“Inconvenience” is ongemak. Dit is een beleefde, vaste zin.",
+          "woord": "inconvenience"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Why does Omar call Ms Carter?",
+          "opties": [
+            { "id": "a", "tekst": "Her car is ready.", "uitleg": "De auto is nog niet eens in de garage geweest." },
+            { "id": "b", "tekst": "Her appointment can’t go ahead at one o’clock." },
+            { "id": "c", "tekst": "She forgot her appointment.", "uitleg": "De garage verandert iets, niet mevrouw Carter." }
+          ],
+          "goed": "b",
+          "uitleg": "De monteur is ziek. Daarom gaat 13:00 niet door.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Why does it have to be this week?",
+          "opties": [
+            { "id": "a", "tekst": "She’s selling the car on Saturday.", "uitleg": "Dat zegt ze niet. Luister naar “to the coast”." },
+            { "id": "b", "tekst": "Her daughter is ill.", "uitleg": "De monteur is ziek, niet de dochter." },
+            { "id": "c", "tekst": "She’s going on a trip on Saturday." }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “On Saturday, we’re driving to the coast.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "She takes the 15:00 appointment on Thursday. How can she pick up her daughter?",
+          "opties": [
+            { "id": "a", "tekst": "With her own car", "uitleg": "Die staat dan in de garage." },
+            { "id": "b", "tekst": "With the courtesy car" },
+            { "id": "c", "tekst": "She can’t", "uitleg": "Lees de laatste kolom bij 15:00." }
+          ],
+          "goed": "b",
+          "uitleg": "De leenauto is er vanaf 14:30."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "What does she have to do with the courtesy car?",
+          "opties": [
+            { "id": "a", "tekst": "Return it before 18:00 and show her driving licence" },
+            { "id": "b", "tekst": "Pay for it when she returns it", "uitleg": "De leenauto is gratis." },
+            { "id": "c", "tekst": "Return it on Friday morning", "uitleg": "De auto moet dezelfde dag terug zijn." }
+          ],
+          "goed": "a",
+          "uitleg": "Dat staat bij “Return” en “Please bring”."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "carter",
+            "zegt": "So what do we do now?",
+            "vraag": "Laat merken dat je beide wensen hebt begrepen, en bied hulp aan.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Just drive to the coast. Most cars make a strange noise sometimes, so it’ll be fine. You can come and see us after the weekend.",
+                "naar": "m1b"
+              },
+              {
+                "id": "b",
+                "soort": "goed",
+                "tekst": "I’m sorry for the inconvenience. You need a car at three, and you want it checked before Saturday. We’ve got two options.",
+                "naar": "m2"
+              },
+              { "id": "c", "soort": "mis", "tekst": "You can come on Saturday.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "carter",
+            "zegt": "You can’t know that. You haven’t even seen the car.",
+            "vraag": "Je mag niet zeggen of de auto in orde is. Bied een nieuwe tijd aan.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "You’re right, I shouldn’t say that. Our mechanic has to check it first. Let’s find a time this week.",
+                "naar": "m2"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Most noises are nothing.", "reactie": "I don’t want to take that risk with my daughter in the car.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "carter",
+            "zegt": "On Saturday we’re leaving. And aren’t you closed?",
+            "vraag": "Kijk in de agenda naar zaterdag.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Maybe we can open for you. I’ll ask my boss, and then you can just come and see if we’re there.",
+                "reactie": "Maybe? I need a real appointment.",
+                "naar": "m1c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Yes, we are. I’m sorry. We do have two options before the weekend.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "carter",
+            "zegt": "Two options? Tell me.",
+            "vraag": "Leg er één uit, met de voorwaarde die erbij hoort. Er is meer dan één goede oplossing.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "On Friday at half past eight, you leave your car here. We don’t have a courtesy car then, but you could take the bus to work.",
+                "naar": "m3b"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "On Friday at half past eight, you leave your car here. Then you can take our courtesy car to work and bring it back before six o’clock.",
+                "naar": "m2b"
+              },
+              {
+                "id": "c",
+                "soort": "goed",
+                "tekst": "On Thursday at three, you leave your car here and take our courtesy car. You’ll need your driving licence.",
+                "naar": "m3a"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "carter",
+            "zegt": "Great! So the courtesy car is free on Friday, too?",
+            "vraag": "Kijk bij vrijdag in de laatste kolom.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "No, sorry, only on Thursday. On Thursday at three, you could use it to pick up your daughter.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "No, sorry, I mixed that up. On Friday you’d have to take the bus to work.", "naar": "m3b" },
+              { "id": "c", "soort": "mis", "tekst": "I think so.", "reactie": "I need to be sure, or I’ll be late for work.", "naar": "m2b" }
+            ]
+          },
+          "m3a": {
+            "wie": "carter",
+            "zegt": "That would work. When do I have to be back with your car?",
+            "vraag": "Kijk bij de regels van de leenauto en in de agenda.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "You can keep it until Friday. We’re not very busy this week, so there’s no need to hurry.",
+                "reactie": "Until Friday? What do your rules say?",
+                "naar": "m3a"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Before six o’clock. Your own car will be ready at half past four.", "naar": "eind-leenauto" },
+              { "id": "c", "soort": "mis", "tekst": "At half past two.", "reactie": "But that’s before I even bring my car in!", "naar": "m3a" }
+            ]
+          },
+          "m3b": {
+            "wie": "carter",
+            "zegt": "The bus is all right. But I have to be at work at nine. Can I leave as soon as I get there?",
+            "vraag": "Bedenk wat de klant nodig heeft: snel weer weg kunnen.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "No, you have to wait until ten.", "reactie": "Then I’ll be an hour late. Do I really have to stay?", "naar": "m3b" },
+              {
+                "id": "b",
+                "soort": "goed",
+                "tekst": "Yes, just give us the key and go. Your car will be ready at ten, and you can collect it after work.",
+                "naar": "eind-vrijdag"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Yes, you can wait here if you like. The check is very quick, so your car will be ready at nine o’clock.",
+                "reactie": "In half an hour? I thought a check took ninety minutes.",
+                "naar": "m3b"
+              }
+            ]
+          },
+          "eind-leenauto": { "wie": "carter", "zegt": "Thursday at three, then. I’ll bring my licence, and I’ll be back before six. Thank you!", "einde": "leenauto" },
+          "eind-vrijdag": { "wie": "carter", "zegt": "Friday at half past eight, then. I’ll take the bus and collect the car after work. Thank you!", "einde": "vrijdag" }
+        }
+      },
+      "solo": {
+        "nl": "Woensdag bel je mevrouw Carter nog een keer: de leenauto is er donderdag niet. Leg het uit en kom samen tot een nieuwe afspraak.",
+        "toon": [ "agenda" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "carter",
+            "zegt": "Hello, Omar. Don’t tell me there’s another change!",
+            "vraag": "Breng het slechte nieuws beleefd en duidelijk. De leenauto kan niet.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I’m really sorry, there is. The courtesy car isn’t available on Thursday any more.", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "No, everything’s fine.", "reactie": "Good! So why are you calling?", "naar": "s1" },
+              { "id": "c", "soort": "mis", "tekst": "Yes. Bad luck!", "reactie": "That’s not very funny. What’s changed?", "naar": "s1" }
+            ]
+          },
+          "s2": {
+            "wie": "carter",
+            "zegt": "Oh no. Then I can’t pick up my daughter. What else is possible?",
+            "vraag": "Welke tijd is er nog, voor het weekend?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "You can come on Thursday at one o’clock, just like we agreed the first time. That’s still in the diary.",
+                "reactie": "I thought your mechanic was ill then.",
+                "naar": "s2"
+              },
+              { "id": "b", "soort": "goed", "tekst": "We can still check your car on Friday at half past eight. Would that be possible?", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "You can come next week.", "reactie": "But we’re driving to the coast on Saturday!", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "carter",
+            "zegt": "Yes, I’ll take the bus to work. When can I collect the car?",
+            "vraag": "Kijk naar de eindtijd op vrijdag.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "You can collect it on Saturday morning.", "reactie": "Aren’t you closed on Saturday?", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "It’ll be ready at ten, so you can collect it after work.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "It’ll be ready at half past eight.", "reactie": "But that’s when I bring it in!", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "carter", "zegt": "Friday at half past eight it is. Thanks for calling me yourself, Omar.", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Ms Carter. You have an appointment at the garage on Thursday at 13:00.",
+              "You have to pick up your daughter by car on Thursday at 15:00.",
+              "You’re driving to the coast on Saturday, so you want the noise checked before that.",
+              "On Friday you start work at 9:00. There’s a bus. Decide which solution you like best."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Omar. Call Ms Carter. Her appointment at 13:00 can’t go ahead, because the mechanic is ill.",
+              "Apologise and ask what she needs.",
+              "Compare two options. Explain what she has to do for each one.",
+              "Don’t say what is wrong with the car. Repeat the new plan."
+            ],
+            "toon": [ "agenda", "leenauto" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which agreement did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "Thursday 13:00", "uitleg": "De monteur is ziek." },
+              { "id": "b", "tekst": "Friday 8:30 with the courtesy car", "uitleg": "Op vrijdag is er geen leenauto." },
+              { "id": "c", "tekst": "Thursday 15:00 with the courtesy car, or Friday 8:30" }
+            ],
+            "goed": "c",
+            "uitleg": "Allebei kan. Bij de leenauto horen het rijbewijs en de tijd van terugbrengen."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Ms Carter. You planned to use the courtesy car on Thursday.",
+              "You still have to pick up your daughter by car at 15:00 on Thursday.",
+              "The car has to be checked before Saturday.",
+              "Ask when you can collect it."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Omar. Call Ms Carter again. The courtesy car isn’t available any more.",
+              "Apologise and explain the problem.",
+              "Check the diary for another time before the weekend.",
+              "Repeat the new plan."
+            ],
+            "toon": [ "agenda" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "What is the only good solution now?",
+            "opties": [
+              { "id": "a", "tekst": "Thursday from 15:00 to 16:30", "uitleg": "Dan kan ze haar dochter niet ophalen." },
+              { "id": "b", "tekst": "Saturday morning", "uitleg": "Zaterdag is de garage dicht, en dan gaat ze al naar de kust." },
+              { "id": "c", "tekst": "Friday from 8:30 to 10:00" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Zonder leenauto is donderdag om 15:00 onmogelijk."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Work order",
+        "nl": "Vul de werkbon in. Schrijf daarna een beleefd bericht aan mevrouw Carter.",
+        "aan": "Ms Carter",
+        "uitkomsten": { "leenauto": "Donderdag om 15:00, met de leenauto", "vrijdag": "Vrijdag om 8:30, met de bus naar het werk" },
+        "velden": [
+          {
+            "id": "dag",
+            "label": "Day",
+            "opties": [ "Thursday 20 May", "Friday 21 May" ],
+            "goed": { "leenauto": "Thursday 20 May", "vrijdag": "Friday 21 May" },
+            "tip": "Welke dag hebben jullie gekozen?"
+          },
+          {
+            "id": "brengen",
+            "label": "Bring in at",
+            "goed": { "leenauto": "15:00", "vrijdag": "8:30" },
+            "ook": { "leenauto": [ "3 pm", "3:00", "3 o’clock" ], "vrijdag": [ "8:30 am", "half past eight" ] },
+            "tip": "Schrijf de tijd zo: 13:00."
+          },
+          {
+            "id": "klaar",
+            "label": "Ready at",
+            "goed": { "leenauto": "16:30", "vrijdag": "10:00" },
+            "ook": { "leenauto": [ "4:30", "4:30 pm", "half past four" ], "vrijdag": [ "10 am", "10 o’clock" ] },
+            "tip": "Een controle duurt 90 minuten."
+          },
+          {
+            "id": "vervoer",
+            "label": "Customer travels by",
+            "opties": [ "Courtesy car", "Bus" ],
+            "goed": { "leenauto": "Courtesy car", "vrijdag": "Bus" },
+            "tip": "Hoe gaat ze verder als haar auto in de garage staat?"
+          }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf mevrouw Carter een beleefd bericht. Bied excuses aan, leg uit wat er is veranderd, bevestig de nieuwe afspraak en vertel wat ze moet doen.",
+          "starters": [ "Dear Ms Carter, …", "I’m sorry that …", "As we agreed, …", "Please remember to …" ],
+          "check": [
+            "Ik bied excuses aan en leg de reden uit.",
+            "De dag en de tijden kloppen.",
+            "Mevrouw Carter weet wat ze moet meenemen of doen.",
+            "Ik zeg niet wat er kapot is.",
+            "Mijn toon is beleefd."
+          ]
+        },
+        "model": {
+          "leenauto": "Dear Ms Carter,\n\nI’m sorry that we had to cancel your appointment at 13:00 on Thursday. Our mechanic is ill. As we agreed, you can bring your car in on Thursday 20 May at 15:00 instead. It will be ready at 16:30, so it’ll be checked before your trip on Saturday.\n\nYou can use our courtesy car to pick up your daughter. It’s free and ready from 14:30. Please bring your driving licence, and return the car before 18:00.\n\nWe’re sorry for the inconvenience.\n\nOmar\nGreenway Garage",
+          "vrijdag": "Dear Ms Carter,\n\nI’m sorry that we had to cancel your appointment at 13:00 on Thursday. Our mechanic is ill. As we agreed, you can bring your car in on Friday 21 May at 8:30 instead. Just give us the key, so you can take the bus and be at work in time.\n\nThe car will be ready at 10:00. You can collect it after work. Our mechanic will call you about the noise, so you’ll know more before your trip on Saturday.\n\nWe’re sorry for the inconvenience.\n\nOmar\nGreenway Garage"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één beleefde Engelse zin waarin je een afspraak verzet en je excuses aanbiedt.",
+        "begin": "",
+        "check": [ "Wat is er veranderd?", "Welke dag en hoe laat?", "Hoe reist de klant verder?", "Wat moet ze meenemen of doen?" ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1126 @@
+{
+  "id": "hbr-table-for-six",
+  "profiel": "hbr",
+  "versie": 1,
+  "titel": "A table for six",
+  "nl": "Een reservering aannemen",
+  "taak": "Neem een reservering aan voor zes personen, terwijl het druk is.",
+  "eind": "een ingevulde reservering en een bevestiging voor de gast",
+  "werkplek": "De ontvangstbalie van een restaurant",
+  "achtergrond": "zacht restaurantgeluid: bestek en stemmen op de achtergrond",
+  "personen": { "priya": { "naam": "Priya", "rol": "Guest", "stem": "v", "toon": 1.05 }, "luca": { "naam": "Luca", "rol": "Host, The Corner Kitchen", "stem": "m", "toon": 1 } },
+  "jij": "luca",
+  "woorden": {
+    "table": { "en": "table", "nl": "tafel", "zin": "We have a table at six.", "zinNl": "We hebben een tafel om zes uur.", "beeld": "tafel" },
+    "book": { "en": "to book", "nl": "reserveren", "zin": "I’d like to book a table.", "zinNl": "Ik wil graag een tafel reserveren.", "beeld": "agenda" },
+    "people": { "en": "people", "nl": "mensen", "zin": "There are six people.", "zinNl": "We zijn met zes mensen.", "beeld": "mensen" },
+    "full": { "en": "full", "nl": "vol", "zin": "The table is full.", "zinNl": "De tafel is vol.", "beeld": "vol" },
+    "free": { "en": "free", "nl": "vrij", "zin": "This table is free.", "zinNl": "Deze tafel is vrij.", "beeld": "stoel" },
+    "name": { "en": "name", "nl": "naam", "zin": "What’s your name, please?", "zinNl": "Wat is uw naam?", "beeld": "naam" },
+    "reservation": { "en": "reservation", "nl": "reservering", "zin": "I’ve got your reservation here.", "zinNl": "Ik heb uw reservering hier." },
+    "available": { "en": "available", "nl": "beschikbaar, vrij", "zin": "The large table is available at six.", "zinNl": "De grote tafel is om zes uur vrij." },
+    "earlier": { "en": "earlier", "nl": "eerder", "zin": "Could you come a bit earlier?", "zinNl": "Kunt u iets eerder komen?" },
+    "together": { "en": "together", "nl": "samen, bij elkaar", "zin": "We’d like to sit together.", "zinNl": "We willen graag bij elkaar zitten." },
+    "vegetarian": { "en": "vegetarian", "nl": "vegetarisch", "zin": "One of us is vegetarian.", "zinNl": "Een van ons eet vegetarisch." },
+    "until": { "en": "until", "nl": "tot", "zin": "The table is yours until eight.", "zinNl": "U hebt de tafel tot acht uur." },
+    "inside": { "en": "inside", "nl": "binnen", "zin": "Would you rather sit inside?", "zinNl": "Zit u liever binnen?" },
+    "promise": { "en": "to promise", "nl": "beloven", "zin": "I can’t promise good weather.", "zinNl": "Ik kan geen mooi weer beloven." },
+    "close-to": { "en": "close to each other", "nl": "dicht bij elkaar", "zin": "The tables are close to each other.", "zinNl": "De tafels staan dicht bij elkaar." },
+    "join-later": { "en": "to join later", "nl": "later aansluiten", "zin": "Your cousin can join you later.", "zinNl": "Uw neef kan later aansluiten." }
+  },
+  "versies": {
+    "a1": {
+      "id": "hbr-a1",
+      "shift": {
+        "rol": "You are Luca. You work in a restaurant.",
+        "probleem": "Priya calls. She wants a table for six people.",
+        "klaar": "Fill in the time, the table and the number of people.",
+        "nl": "Je bent Luca en werkt in een restaurant. Priya belt. Ze wil een tafel voor zes mensen. Kijk welke tafel groot genoeg is."
+      },
+      "woorden": [ "table", "book", "people", "full", "free", "name" ],
+      "zinnen": [
+        [ "How many people?", "Met hoeveel mensen?" ],
+        [ "We have a table at …", "We hebben een tafel om …" ],
+        [ "Is … okay?", "Is … goed?" ],
+        [ "What’s your name, please?", "Wat is uw naam?" ]
+      ],
+      "documenten": [
+        {
+          "id": "tafels",
+          "soort": "tabel",
+          "titel": "Free tables: Saturday",
+          "nl": "De vrije tafels op zaterdag",
+          "kop": [ "Time", "Table", "Chairs" ],
+          "rijen": [
+            [ "18:00", "Table 8", { "beeld": "stoel", "aantal": 6, "tekst": "6 chairs" } ],
+            [ "19:00", "Table 3", { "beeld": "stoel", "aantal": 4, "tekst": "4 chairs" } ],
+            [ "20:00", { "beeld": "vol", "tekst": "Full" }, "0 chairs" ]
+          ]
+        }
+      ],
+      "toon": [ "tafels" ],
+      "gesprek": [
+        { "id": "r1", "wie": "luca", "regie": "friendly", "tekst": "Hello, The Corner Kitchen. This is Luca." },
+        { "id": "r2", "wie": "priya", "regie": "cheerful", "tekst": "Hi. I’d like to book a table for Saturday." },
+        { "id": "r3", "wie": "luca", "regie": "helpful", "tekst": "Great. How many people?" },
+        { "id": "r4", "wie": "priya", "regie": "clear", "tekst": "There are six of us." },
+        { "id": "r5", "wie": "luca", "regie": "calm", "tekst": "Six people. What time?" },
+        { "id": "r6", "wie": "priya", "regie": "hopeful", "tekst": "At seven o’clock, please." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “to book a table”?",
+          "opties": [
+            { "id": "a", "tekst": "Een tafel reserveren" },
+            { "id": "b", "tekst": "Een boek op tafel leggen", "uitleg": "“Book” is hier geen boek, maar reserveren." },
+            { "id": "c", "tekst": "Een tafel kopen", "uitleg": "Kopen is “to buy”." }
+          ],
+          "goed": "a",
+          "uitleg": "“To book” is hier een werkwoord: reserveren.",
+          "woord": "book"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "bouw",
+          "vraag": "Maak een vraag. Je wilt weten met hoeveel mensen de gast komt.",
+          "delen": [ { "id": "1", "tekst": "much" }, { "id": "2", "tekst": "many" }, { "id": "3", "tekst": "people?" }, { "id": "4", "tekst": "How" } ],
+          "goed": [ "4", "2", "3" ],
+          "uitleg": "How many people? “Many” gebruik je bij dingen die je kunt tellen.",
+          "woord": "people"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Waarom belt Priya?",
+          "opties": [
+            { "id": "a", "tekst": "Ze wil een tafel reserveren." },
+            { "id": "b", "tekst": "Ze wil eten laten bezorgen.", "uitleg": "Dat zegt ze niet. Luister naar haar eerste zin." },
+            { "id": "c", "tekst": "Ze zoekt een baan.", "uitleg": "Dat zegt ze niet. Luister naar haar eerste zin." }
+          ],
+          "goed": "a",
+          "uitleg": "Je hoort: “I’d like to book a table for Saturday.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Met hoeveel mensen komt ze?",
+          "opties": [
+            { "id": "a", "tekst": "Zeven", "uitleg": "Zeven is de tijd: “at seven o’clock”." },
+            { "id": "b", "tekst": "Vier", "uitleg": "Luister nog eens naar “There are … of us”." },
+            { "id": "c", "tekst": "Zes" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “There are six of us.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Kijk naar de vrije tafels. Welke tafel is groot genoeg?",
+          "opties": [
+            { "id": "a", "tekst": "Table 3", "uitleg": "Tafel 3 heeft vier stoelen. Er komen zes mensen." },
+            { "id": "b", "tekst": "Table 8" },
+            { "id": "c", "tekst": "Geen enkele tafel", "uitleg": "Kijk nog eens naar 18:00." }
+          ],
+          "goed": "b",
+          "uitleg": "Tafel 8 heeft zes stoelen."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Hoe laat is die tafel vrij?",
+          "opties": [
+            { "id": "a", "tekst": "Om 19:00", "uitleg": "Dan is alleen de kleine tafel vrij." },
+            { "id": "b", "tekst": "Om 20:00", "uitleg": "Dan is het vol." },
+            { "id": "c", "tekst": "Om 18:00" }
+          ],
+          "goed": "c",
+          "uitleg": "Tafel 8 staat op de regel van 18:00."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "priya",
+            "zegt": "Do you have a table for six at seven?",
+            "vraag": "Tel de stoelen. Welke tafel past?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Sorry, no. But we have a table for six at six o’clock.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "Yes, we have. You can have table 3 at seven o’clock, okay?", "naar": "m1b" },
+              { "id": "c", "soort": "mis", "tekst": "No, we are full.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "priya",
+            "zegt": "Great! Are there six chairs?",
+            "vraag": "Tafel 3 heeft vier stoelen. Zoek een grotere tafel.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, sorry. No, there are four. Table 8 has six chairs, at six o’clock.", "naar": "m2" },
+              { "id": "b", "soort": "mis", "tekst": "No, four chairs. Is that okay?", "reactie": "Four chairs? But there are six of us.", "naar": "m1b" }
+            ]
+          },
+          "m1c": {
+            "wie": "priya",
+            "zegt": "Oh no. Is there another time?",
+            "vraag": "Kijk nog eens op de lijst.",
+            "herstel": true,
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "No, sorry. We are full on Saturday. You can come on Sunday.",
+                "reactie": "Wait! Can you check six o’clock, please?",
+                "naar": "m1c"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Yes, sorry. We have a table at six o’clock.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "priya",
+            "zegt": "Six o’clock is okay. Is it one big table?",
+            "vraag": "Kijk naar de tafel van 18:00.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, it is. Table 3 is a nice big table.", "reactie": "Table 3? Is that a big table?", "naar": "m2" },
+              { "id": "b", "soort": "goed", "tekst": "Yes, it is. Table 8 has six chairs.", "naar": "m3" },
+              { "id": "c", "soort": "mis", "tekst": "No, it is a small table.", "reactie": "Hmm. How many chairs are there?", "naar": "m2" }
+            ]
+          },
+          "m3": {
+            "wie": "priya",
+            "zegt": "Perfect. Do you need my name?",
+            "vraag": "Vraag netjes naar de naam.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes, please. What’s your name?", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "No, thank you.", "reactie": "Are you sure? How do you find my table?", "naar": "m3" }
+            ]
+          },
+          "eind": { "wie": "priya", "zegt": "It’s Priya. Six people, on Saturday at six. See you then!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er belt een andere gast. Vraag met hoeveel mensen hij of zij komt en hoe laat.",
+        "toon": [ "tafels" ],
+        "wie": { "priya": "Guest" },
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "priya",
+            "zegt": "Hello. A table for Saturday, please.",
+            "vraag": "Wat moet je eerst weten?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Hello! You are six people.", "reactie": "Six? No, we are not six.", "naar": "s1" },
+              { "id": "b", "soort": "mis", "tekst": "Hello! We are open on Saturday.", "reactie": "Good! But I want to book a table.", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "Hello! How many people?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "priya",
+            "zegt": "Four people. At seven o’clock, please.",
+            "vraag": "Is er dan een goede tafel?",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes, table 3 is free. It has four chairs.", "naar": "s3" },
+              { "id": "b", "soort": "mis", "tekst": "Sorry, we are full at seven.", "reactie": "Really? Can you check the list?", "naar": "s2" },
+              { "id": "c", "soort": "mis", "tekst": "Table 8 is free at eight.", "reactie": "At eight? I said seven.", "naar": "s2" }
+            ]
+          },
+          "s3": {
+            "wie": "priya",
+            "zegt": "Lovely. So what time is our table?",
+            "vraag": "Herhaal de tijd en de tafel.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "At six o’clock, table 8.", "reactie": "At six? I asked for seven.", "naar": "s3" },
+              { "id": "b", "soort": "goed", "tekst": "At seven o’clock, table 3.", "naar": "eind" },
+              { "id": "c", "soort": "mis", "tekst": "On Saturday.", "reactie": "Yes, on Saturday. But what time?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "priya", "zegt": "Seven o’clock, table 3, four people. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You are Priya. You call the restaurant.",
+              "You want a table for six people on Saturday.",
+              "You want to come at seven. Six o’clock is okay, too.",
+              "Ask: Is it one big table?"
+            ],
+            "nl": "Je wilt een tafel voor zes mensen. Het liefst om zeven uur, maar zes uur is ook goed."
+          },
+          "b": {
+            "tekst": [ "You are Luca. You work in the restaurant.", "Ask: How many people? What time?", "Look at the free tables. Count the chairs.", "Ask for the name." ],
+            "nl": "Vraag met hoeveel mensen en hoe laat. Tel de stoelen. Vraag de naam.",
+            "toon": [ "tafels" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke tafel hebben jullie afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Table 3, 19:00", "uitleg": "Deze tafel heeft maar vier stoelen." },
+              { "id": "b", "tekst": "Table 8, 18:00" },
+              { "id": "c", "tekst": "Een tafel om 20:00", "uitleg": "Dan is het vol." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Alleen deze tafel heeft zes stoelen."
+          }
+        },
+        {
+          "a": {
+            "tekst": [ "You are a new guest.", "You want a table for four people on Saturday.", "You want to come at seven o’clock.", "Ask: How many chairs are there?" ],
+            "nl": "Je bent een nieuwe gast. Je komt met vier mensen, om zeven uur."
+          },
+          "b": {
+            "tekst": [ "You are Luca. This is a new guest.", "Ask: How many people? What time?", "Look at the free tables. Count the chairs.", "Ask for the name." ],
+            "nl": "Dit is een nieuwe gast. Vraag alles opnieuw.",
+            "toon": [ "tafels" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke tafel hebben jullie nu afgesproken?",
+            "opties": [
+              { "id": "a", "tekst": "Table 8, 18:00", "uitleg": "Dat was de tafel van de vorige gast." },
+              { "id": "b", "tekst": "Table 3, 19:00" },
+              { "id": "c", "tekst": "Een tafel om 20:00", "uitleg": "Dan is het vol." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. Vier mensen, vier stoelen, om zeven uur."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Reservation",
+        "nl": "Vul de reservering van Priya in.",
+        "aan": "Priya",
+        "velden": [
+          { "id": "tijd", "label": "Time", "nl": "Tijd", "opties": [ "18:00", "19:00", "20:00" ], "goed": "18:00", "tip": "Wanneer is er een tafel met zes stoelen?" },
+          { "id": "mensen", "label": "People", "nl": "Aantal mensen", "opties": [ "4", "6", "7" ], "goed": "6", "tip": "Priya zegt: “There are six of us.”" },
+          { "id": "tafel", "label": "Table", "nl": "Tafel", "opties": [ "Table 3", "Table 8" ], "goed": "Table 8", "tip": "Tel de stoelen." }
+        ],
+        "mondeling": "Six people, at six o’clock, table 8."
+      },
+      "exit": { "nl": "Maak de zin af. Je mag hem opschrijven of hardop zeggen.", "begin": "We have a table for … at …", "check": [ "Het aantal mensen", "De tijd", "De tafel" ] }
+    },
+    "a2": {
+      "id": "hbr-a2",
+      "shift": {
+        "rol": "You are Luca. You take the reservations at The Corner Kitchen.",
+        "probleem": "Priya wants a table for six at seven o’clock, but only small tables are free then.",
+        "klaar": "Find out what is important to her, offer a table that works and write a confirmation.",
+        "nl": "Je bent Luca en neemt de reserveringen aan bij The Corner Kitchen. Priya wil om zeven uur een tafel voor zes, maar dan zijn alleen kleine tafels vrij. Zoek een oplossing en bevestig de reservering."
+      },
+      "woorden": [ "reservation", "available", "earlier", "together", "vegetarian", "until", "book", "people" ],
+      "zinnen": [
+        [ "Could you come at …?", "Kunt u om … komen?" ],
+        [ "The table is yours until …", "U hebt de tafel tot …" ],
+        [ "Would you like to sit together?", "Wilt u bij elkaar zitten?" ],
+        [ "Is there anything else we should know?", "Is er nog iets dat we moeten weten?" ]
+      ],
+      "documenten": [
+        {
+          "id": "tafels",
+          "soort": "tabel",
+          "titel": "Table plan: Saturday 15 May",
+          "nl": "Het tafelplan van zaterdag",
+          "kop": [ "Time", "Table", "Seats", "Where" ],
+          "rijen": [
+            [ "18:00–20:00", "8", "6", "By the window" ],
+            [ "19:00–21:00", "3", "4", "Near the door" ],
+            [ "19:00–21:00", "4", "2", "At the back" ],
+            [ "20:30–22:30", "8", "6", "By the window" ]
+          ],
+          "onder": [ "Tables 3 and 4 are not next to each other. We can’t move them." ]
+        },
+        {
+          "id": "menu",
+          "soort": "tabel",
+          "titel": "Menu: main courses",
+          "nl": "De hoofdgerechten",
+          "kop": [ "Dish", "Price", "Good to know" ],
+          "rijen": [
+            [ "Fish and chips", "€15", "Contains fish" ],
+            [ "Chicken pie", "€14", "Contains meat" ],
+            [ "Vegetable curry", "€13", "Vegetarian" ],
+            [ "Pasta with tomatoes", "€12", "Vegetarian" ]
+          ]
+        }
+      ],
+      "toon": [ "tafels", "menu" ],
+      "gesprek": [
+        { "id": "r1", "wie": "luca", "regie": "warm", "tekst": "Good afternoon, The Corner Kitchen. Luca speaking." },
+        { "id": "r2", "wie": "priya", "regie": "cheerful", "tekst": "Hello, my name’s Priya Shah. I’d like to book a table for Saturday evening." },
+        { "id": "r3", "wie": "luca", "regie": "friendly", "tekst": "Of course. How many people are coming?" },
+        { "id": "r4", "wie": "priya", "regie": "clear", "tekst": "Six. We’d like to come at seven, if that’s possible." },
+        { "id": "r5", "wie": "luca", "regie": "apologetic", "tekst": "Let me see. At seven, I’ve only got smaller tables left. Would you like to sit together?" },
+        { "id": "r6", "wie": "priya", "regie": "firm but friendly", "tekst": "Yes, definitely. It’s my dad’s birthday." },
+        { "id": "r7", "wie": "luca", "regie": "helpful", "tekst": "I understand. What time do you have to leave?" },
+        { "id": "r8", "wie": "priya", "regie": "thoughtful", "tekst": "At a quarter past eight. We’re going to a concert at nine." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Een tafel is “available”. Wat betekent dat?",
+          "opties": [
+            { "id": "a", "tekst": "De tafel is bezet.", "uitleg": "Dat is juist het omgekeerde." },
+            { "id": "b", "tekst": "De tafel is duur.", "uitleg": "Duur is “expensive”." },
+            { "id": "c", "tekst": "De tafel is vrij." }
+          ],
+          "goed": "c",
+          "uitleg": "“Available” betekent: beschikbaar.",
+          "woord": "available"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Je wilt weten of een andere tijd ook kan. Welke vraag is beleefd?",
+          "opties": [
+            { "id": "a", "tekst": "Why don’t you come on time?", "uitleg": "Dat klinkt boos. De gast is niet te laat." },
+            { "id": "b", "tekst": "Could you come a bit earlier?" },
+            { "id": "c", "tekst": "Come at six!", "uitleg": "Dat is een bevel, geen vraag." }
+          ],
+          "goed": "b",
+          "uitleg": "“Could you …?” is een beleefde vraag.",
+          "woord": "earlier",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat is het probleem met de reservering?",
+          "opties": [
+            { "id": "a", "tekst": "Het restaurant is zaterdag gesloten.", "uitleg": "Het restaurant is open. Luister naar wat Luca over zeven uur zegt." },
+            { "id": "b", "tekst": "Priya weet niet met hoeveel mensen ze komt.", "uitleg": "Dat weet ze wel: “Six.”" },
+            { "id": "c", "tekst": "Om zeven uur zijn er alleen kleinere tafels." }
+          ],
+          "goed": "c",
+          "uitleg": "Luca zegt: “At seven, I’ve only got smaller tables left.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Hoe laat moet de groep weer weg?",
+          "opties": [
+            { "id": "a", "tekst": "Om 21:00", "uitleg": "Om negen uur begint het concert." },
+            { "id": "b", "tekst": "Om 19:45", "uitleg": "Dat is “a quarter to eight”. Luister naar “past”." },
+            { "id": "c", "tekst": "Om 20:15" }
+          ],
+          "goed": "c",
+          "uitleg": "“A quarter past eight” is kwart over acht."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke tafel past bij alle wensen?",
+          "opties": [
+            { "id": "a", "tekst": "Tafel 8 van 18:00 tot 20:00" },
+            { "id": "b", "tekst": "Tafel 3 en 4 van 19:00 tot 21:00", "uitleg": "Samen zes stoelen, maar de tafels staan niet bij elkaar." },
+            { "id": "c", "tekst": "Tafel 8 van 20:30 tot 22:30", "uitleg": "De tafel is groot genoeg, maar dan zijn ze al naar het concert." }
+          ],
+          "goed": "a",
+          "uitleg": "Zes stoelen bij elkaar, en op tijd klaar voor 20:15."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Een van de gasten eet vegetarisch. Wat kun je aanraden?",
+          "opties": [
+            { "id": "a", "tekst": "Chicken pie", "uitleg": "In dit gerecht zit vlees." },
+            { "id": "b", "tekst": "Fish and chips", "uitleg": "In dit gerecht zit vis." },
+            { "id": "c", "tekst": "Vegetable curry" }
+          ],
+          "goed": "c",
+          "uitleg": "Bij dit gerecht staat “Vegetarian”.",
+          "antwoordtaal": "en"
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "priya",
+            "zegt": "So what can you offer us?",
+            "vraag": "Zes mensen, samen aan één tafel, en om 20:15 weg.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "You can sit together at seven. No problem! I’ll write it down, and we’ll see you on Saturday evening.",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "mis", "tekst": "I’ve got a big table at half past eight.", "naar": "m1c" },
+              { "id": "c", "soort": "goed", "tekst": "I’ve got a table for six by the window at six o’clock. Could you come a bit earlier?", "naar": "m2" }
+            ]
+          },
+          "m1b": {
+            "wie": "priya",
+            "zegt": "Wonderful! So there is a table for six at seven?",
+            "vraag": "Dat staat niet in het tafelplan. Herstel het beleefd.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, but it’s two tables.", "reactie": "Two tables? Then we’re not together.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "I’m sorry, I was wrong. We only have two separate tables at seven. At six, there’s a table for six.", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "priya",
+            "zegt": "Half past eight? But our concert starts at nine.",
+            "vraag": "Denk aan het concert. Is er een eerdere tijd?",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Of course, that’s too late. There’s also a table for six at six o’clock.", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "That’s no problem. The kitchen is fast, and you can eat quickly, so you’ll be at the concert by nine.",
+                "reactie": "On my dad’s birthday? I don’t think so.",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "priya",
+            "zegt": "Six o’clock could work. How long can we stay?",
+            "vraag": "Kijk naar de eindtijd van tafel 8.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "As long as you like. You can stay for coffee and cake, and there’s no need to hurry.", "naar": "m2b" },
+              { "id": "b", "soort": "goed", "tekst": "The table is yours until eight, so you’ll be in time for your concert.", "naar": "m3" },
+              { "id": "c", "soort": "mis", "tekst": "Until nine o’clock.", "naar": "m2b" }
+            ]
+          },
+          "m2b": {
+            "wie": "priya",
+            "zegt": "Are you sure? It’s a Saturday evening. Isn’t it busy?",
+            "vraag": "Tafel 8 heeft een eindtijd. Kijk nog eens.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "You’re right, sorry. The table is yours until eight o’clock.", "naar": "m3" },
+              { "id": "b", "soort": "mis", "tekst": "It’s never busy here.", "reactie": "But you said that you only had small tables left at seven.", "naar": "m2b" }
+            ]
+          },
+          "m3": {
+            "wie": "priya",
+            "zegt": "That’s fine. One of us is vegetarian. Is that a problem?",
+            "vraag": "Kijk op het menu.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Not at all. We’ve got a vegetable curry and pasta with tomatoes.", "naar": "eind" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "No, that’s fine. We’ve got a nice chicken pie, and there isn’t much meat in it.",
+                "reactie": "Chicken isn’t vegetarian, is it?",
+                "naar": "m3"
+              },
+              { "id": "c", "soort": "mis", "tekst": "Yes, that’s a problem.", "reactie": "Oh. Is there nothing without meat or fish on the menu?", "naar": "m3" }
+            ]
+          },
+          "eind": { "wie": "priya", "zegt": "Great! So that’s Saturday at six, a table for six. Could you send me a confirmation?", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "De volgende dag belt Priya terug. Er is iets veranderd. Vraag door en kijk opnieuw in het tafelplan.",
+        "toon": [ "tafels", "menu" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "priya",
+            "zegt": "Hi, it’s Priya Shah. I’m calling about my reservation. The concert is off, so we want to change it.",
+            "vraag": "Wat moet je eerst weten?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Okay, I’ll cancel everything.", "reactie": "No, wait! We’re still coming.", "naar": "s1" },
+              { "id": "b", "soort": "mis", "tekst": "Your table is at six o’clock.", "reactie": "I know, but we’d like a different time now.", "naar": "s1" },
+              { "id": "c", "soort": "goed", "tekst": "No problem. How many people are coming, and what time would you like?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "priya",
+            "zegt": "There are five of us now, and we can’t be there before eight.",
+            "vraag": "Welke tijd en tafel passen nu?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "You can have table 3 at seven.",
+                "reactie": "At seven? We can’t be there before eight. And that’s only four seats.",
+                "naar": "s2"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "No problem. Table 8 is yours until eight o’clock, so there’s enough space for five.",
+                "reactie": "But we’re not there before eight!",
+                "naar": "s2"
+              },
+              { "id": "c", "soort": "goed", "tekst": "We’ve got a table for six at half past eight. Is that all right?", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "priya",
+            "zegt": "Half past eight is perfect. Can we sit at one table?",
+            "vraag": "Kijk naar het aantal stoelen van tafel 8.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Yes, table 8 has six seats. It’s by the window.", "naar": "eind" },
+              { "id": "b", "soort": "mis", "tekst": "No, you need two tables.", "reactie": "Really? You said it was a table for six.", "naar": "s3" },
+              { "id": "c", "soort": "mis", "tekst": "Yes, it’s table 3, near the door.", "reactie": "Is that one big enough for five people?", "naar": "s3" }
+            ]
+          },
+          "eind": { "wie": "priya", "zegt": "Lovely. Five people, half past eight, by the window. Thank you, Luca!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Priya Shah. You want to book a table for Saturday 15 May.",
+              "There are six of you. You’d like to come at 19:00, but 18:00 is also possible.",
+              "You want to sit together, because it’s your dad’s birthday.",
+              "You have to leave at 20:15. One of you is vegetarian. Ask about the food."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Luca. Answer the phone politely.",
+              "Find out how many people are coming, and what is important to them.",
+              "Check the table plan. Offer a table that works, and say how long they can stay.",
+              "Answer the question about the menu. Repeat the reservation."
+            ],
+            "toon": [ "tafels", "menu" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke reservering hebben jullie gemaakt?",
+            "opties": [
+              { "id": "a", "tekst": "Tafel 3 en 4 om 19:00, voor zes personen", "uitleg": "De tafels staan niet bij elkaar." },
+              { "id": "b", "tekst": "Tafel 8 om 20:30, voor zes personen", "uitleg": "De groep moet om 20:15 weg." },
+              { "id": "c", "tekst": "Tafel 8 om 18:00, voor zes personen" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Iedereen zit samen en is op tijd weg."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Priya Shah. Your plans have changed.",
+              "There are five of you now.",
+              "You can’t be there before 20:00. You don’t have to leave early any more.",
+              "You still want to sit together."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Luca. The guest wants to change the reservation.",
+              "Ask for the new number of people and the new time.",
+              "Check the table plan again and offer a table.",
+              "Repeat the new reservation."
+            ],
+            "toon": [ "tafels", "menu" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke reservering hebben jullie nu?",
+            "opties": [
+              { "id": "a", "tekst": "Tafel 8 om 18:00, voor vijf personen", "uitleg": "Voor 20:00 kan de groep er niet zijn." },
+              { "id": "b", "tekst": "Tafel 8 om 20:30, voor vijf personen" },
+              { "id": "c", "tekst": "Tafel 3 om 19:00, voor vijf personen", "uitleg": "Te vroeg, en er zijn maar vier stoelen." }
+            ],
+            "goed": "b",
+            "uitleg": "Klopt. De tafel heeft zes stoelen, en het is na 20:00."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Reservation form",
+        "nl": "Vul de reservering in. Stuur Priya daarna een bevestiging.",
+        "aan": "Priya Shah",
+        "velden": [
+          { "id": "tijd", "label": "Time", "goed": "18:00", "ook": [ "6 pm", "6:00", "6 o’clock" ], "tip": "Schrijf de tijd zo: 19:00." },
+          { "id": "personen", "label": "Number of people", "goed": "6", "ook": [ "six" ], "tip": "Met hoeveel mensen komt Priya?" },
+          { "id": "tafel", "label": "Table number", "goed": "8", "ook": [ "table 8", "eight" ], "tip": "Welke tafel heeft zes stoelen?" },
+          {
+            "id": "wens",
+            "label": "Special request",
+            "opties": [ "One guest is vegetarian", "Two separate tables", "A table at the back" ],
+            "goed": "One guest is vegetarian",
+            "tip": "Waar vroeg Priya naar?"
+          }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Stuur Priya een bevestiging. Zet erin: de dag, de tijd, het aantal personen, tot hoe laat ze kunnen blijven en iets over het vegetarische eten.",
+          "starters": [ "Dear Priya, …", "Your table for … is booked for …", "The table is yours until …", "For your vegetarian guest, …" ],
+          "check": [
+            "De dag en de tijd kloppen.",
+            "Het aantal personen staat erin.",
+            "Priya weet tot hoe laat ze kan blijven.",
+            "Ik noem het vegetarische eten.",
+            "Mijn bericht is beleefd."
+          ]
+        }
+      },
+      "exit": {
+        "nl": "Een gast wil een tijd die niet meer vrij is. Schrijf één beleefde Engelse vraag waarmee je een andere tijd voorstelt.",
+        "begin": "",
+        "check": [ "Hoeveel personen?", "Welke dag en hoe laat?", "Welke tafel?", "Tot hoe laat?" ]
+      }
+    },
+    "b1": {
+      "id": "hbr-b1",
+      "shift": {
+        "rol": "You are Luca. You take the reservations at The Corner Kitchen.",
+        "probleem": "Priya wants to celebrate her grandmother’s birthday with six people. Her cousin arrives late, and her grandmother wants to sit inside.",
+        "klaar": "Compare the tables, explain what is good and bad about them, and write a confirmation.",
+        "nl": "Priya viert de verjaardag van haar oma met zes personen. Haar neef komt later aan, en oma wil binnen zitten. Vergelijk de tafels, leg uit wat de gevolgen zijn en bevestig de reservering."
+      },
+      "woorden": [ "inside", "promise", "close-to", "join-later", "available", "together", "earlier", "until" ],
+      "zinnen": [
+        [ "The advantage is that …", "Het voordeel is dat …" ],
+        [ "The only problem is that …", "Het enige probleem is dat …" ],
+        [ "Would you rather … or …?", "Wilt u liever … of …?" ]
+      ],
+      "documenten": [
+        {
+          "id": "tafels",
+          "soort": "tabel",
+          "titel": "Table plan: Saturday 15 May",
+          "nl": "Het tafelplan van zaterdag",
+          "kop": [ "Time", "Table", "Seats", "Good to know" ],
+          "rijen": [
+            [ "18:00–20:00", "8", "6", "Inside, by the window. Guests can join later. Last main course at 19:15." ],
+            [ "19:00–21:00", "3 and 4", "4 + 2", "Inside. Two tables, close to each other. We can’t put them together." ],
+            [ "19:30–21:30", "12", "8", "Outside, one large table. We can’t promise a table inside if it rains." ]
+          ],
+          "onder": [ "We can keep a birthday cake in the kitchen." ]
+        }
+      ],
+      "toon": [ "tafels" ],
+      "gesprek": [
+        { "id": "r1", "wie": "luca", "regie": "warm", "tekst": "Good afternoon, The Corner Kitchen. Luca speaking." },
+        {
+          "id": "r2",
+          "wie": "priya",
+          "regie": "cheerful",
+          "tekst": "Hi, it’s Priya Shah. I’d like a table for six on Saturday, at seven if possible. It’s my grandmother’s birthday."
+        },
+        {
+          "id": "r3",
+          "wie": "luca",
+          "regie": "friendly",
+          "tekst": "How lovely! At seven, I’ve only got two smaller tables. Or there’s a large table on the terrace at half past seven."
+        },
+        { "id": "r4", "wie": "priya", "regie": "doubtful", "tekst": "Hmm. My grandmother gets cold easily, so she’d really like to sit inside." },
+        { "id": "r5", "wie": "luca", "regie": "thoughtful", "tekst": "I see. Would six o’clock be an option?" },
+        { "id": "r6", "wie": "priya", "regie": "unsure", "tekst": "For most of us, yes. But my cousin’s train doesn’t arrive until a quarter to seven." },
+        { "id": "r7", "wie": "luca", "regie": "interested", "tekst": "And how far is the station from here?" },
+        { "id": "r8", "wie": "priya", "regie": "calm", "tekst": "About fifteen minutes on foot. And we’d love to sit together, of course." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "“We can’t promise a table inside.” What does the restaurant mean?",
+          "opties": [
+            { "id": "a", "tekst": "It isn’t sure that there will be a table inside." },
+            { "id": "b", "tekst": "There is always a table inside.", "uitleg": "Door “can’t” is het juist niet zeker." },
+            { "id": "c", "tekst": "It’s forbidden to sit inside.", "uitleg": "Het gaat niet om een verbod." }
+          ],
+          "goed": "a",
+          "uitleg": "“Promise” is beloven. Het restaurant kan het niet zeker zeggen.",
+          "woord": "promise"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Complete the sentence: “Please start without him. My cousin will … later.”",
+          "opties": [
+            { "id": "a", "tekst": "leave us", "uitleg": "“Leave” is weggaan. De neef komt juist." },
+            { "id": "b", "tekst": "join us" },
+            { "id": "c", "tekst": "book us", "uitleg": "“Book” is reserveren. Dat past hier niet." }
+          ],
+          "goed": "b",
+          "uitleg": "“Join us” betekent: bij ons komen, meedoen.",
+          "woord": "join-later"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Why is it hard to find a good table?",
+          "opties": [
+            { "id": "a", "tekst": "The guests have different wishes, and one of them arrives later." },
+            { "id": "b", "tekst": "Priya doesn’t know which day she wants.", "uitleg": "Ze weet het precies: zaterdag." },
+            { "id": "c", "tekst": "The restaurant is closed on Saturday.", "uitleg": "Er zijn zaterdag drie mogelijkheden." }
+          ],
+          "goed": "a",
+          "uitleg": "Oma wil binnen zitten, en de neef is er niet om zes uur.",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Around what time can the cousin be at the restaurant?",
+          "opties": [
+            { "id": "a", "tekst": "Around 19:00" },
+            { "id": "b", "tekst": "Around 18:00", "uitleg": "Dan zit hij nog in de trein." },
+            { "id": "c", "tekst": "Around 18:45", "uitleg": "Dan komt de trein aan. Hij moet nog een kwartier lopen." }
+          ],
+          "goed": "a",
+          "uitleg": "De trein komt om 18:45 aan, en het is een kwartier lopen."
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "What is the risk of table 12?",
+          "opties": [
+            { "id": "a", "tekst": "If it rains, there may be no table inside." },
+            { "id": "b", "tekst": "It has only six seats.", "uitleg": "Tafel 12 heeft acht stoelen." },
+            { "id": "c", "tekst": "It is only free until 20:00.", "uitleg": "Tafel 12 is vrij tot 21:30." }
+          ],
+          "goed": "a",
+          "uitleg": "Het restaurant kan geen tafel binnen beloven."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "The cousin joins at 19:00 at table 8. Can he still order a main course?",
+          "opties": [
+            { "id": "a", "tekst": "No, it’s too late", "uitleg": "Lees “Last main course” nog eens." },
+            { "id": "b", "tekst": "Yes, until 19:15" },
+            { "id": "c", "tekst": "Yes, until 20:00", "uitleg": "Om 20:00 moet de tafel vrij zijn." }
+          ],
+          "goed": "b",
+          "uitleg": "Het laatste hoofdgerecht kan om 19:15."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "priya",
+            "zegt": "It’s a bit of a puzzle, isn’t it?",
+            "vraag": "Wat moet je weten voordat je een tafel aanraadt?",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "Not at all. Take the big table on the terrace. It never rains here, so you don’t have to worry about that.",
+                "naar": "m1b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "We’ll find something. What matters most: one table, or starting at the same time?", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "Yes. Maybe you should go to another restaurant.", "naar": "m1c" }
+            ]
+          },
+          "m1b": {
+            "wie": "priya",
+            "zegt": "You can’t know that! And my grandmother wants to be inside.",
+            "vraag": "Je kunt het weer niet beloven. Vraag wat voor hen belangrijk is.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "She can wear a coat.", "reactie": "On her birthday? I’d like something better for her.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "You’re right, I can’t promise that. Is it more important to share one table, or to start together?", "naar": "m2" }
+            ]
+          },
+          "m1c": {
+            "wie": "priya",
+            "zegt": "Oh. I was hoping that you could help me.",
+            "vraag": "Bied hulp aan in plaats van de gast weg te sturen.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "I’m sorry, of course I can. What’s most important for you and your grandmother?", "naar": "m2" },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "It’s very busy on Saturday, and everybody wants a table at seven. You should have called last week.",
+                "reactie": "I understand, but what is possible?",
+                "naar": "m1c"
+              }
+            ]
+          },
+          "m2": {
+            "wie": "priya",
+            "zegt": "I’d like one table, but I also want my cousin to be there. What would you suggest?",
+            "vraag": "Geef één voordeel en één nadeel. Er is meer dan één goede oplossing.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "Two tables at seven. Everyone is there from the start, but you’ll be at separate tables, close to each other.",
+                "naar": "m3b"
+              },
+              { "id": "b", "soort": "goed", "tekst": "Table 8 at six. You’ll sit together inside, and your cousin can join you around seven.", "naar": "m3a" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Table 12 at half past seven. It’s one big table outside for everyone, and if it rains, you can simply move inside.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m2b": {
+            "wie": "priya",
+            "zegt": "So you’ll have a table inside for us if it rains?",
+            "vraag": "Lees wat er bij tafel 12 staat.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Actually, no, I can’t promise that. Table 8 at six is inside, and your cousin can join later.", "naar": "m3a" },
+              { "id": "b", "soort": "goed", "tekst": "Actually, no. But at seven there are two tables inside, close to each other.", "naar": "m3b" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Probably. We’ll see on Saturday.",
+                "reactie": "I need to know now. I can’t let my grandmother sit in the rain.",
+                "naar": "m2b"
+              }
+            ]
+          },
+          "m3a": {
+            "wie": "priya",
+            "zegt": "That sounds good. But can he still eat with us if he comes at seven?",
+            "vraag": "Kijk naar de tijd van het laatste hoofdgerecht en de eindtijd.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "goed",
+                "tekst": "Yes, he can order his main course until a quarter past seven. The table is yours until eight.",
+                "naar": "eind-acht"
+              },
+              {
+                "id": "b",
+                "soort": "mis",
+                "tekst": "Yes, that’s no problem. He can order all evening, and you can stay for as long as you like, because it’s a birthday.",
+                "reactie": "All evening? You said that the table was only free until eight.",
+                "naar": "m3a"
+              },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "No, he’ll have to eat somewhere else.",
+                "reactie": "That’s a shame. Isn’t there any way he can still eat with us?",
+                "naar": "m3a"
+              }
+            ]
+          },
+          "m3b": {
+            "wie": "priya",
+            "zegt": "Two tables. Can’t you just push them together?",
+            "vraag": "Lees de regel bij tafel 3 en 4. Wees eerlijk, en bied iets aardigs aan.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Sure, we’ll do that.", "reactie": "Great! So why did you say that they were separate?", "naar": "m3b" },
+              { "id": "b", "soort": "mis", "tekst": "No.", "reactie": "Just no? Is there anything that you can do for the birthday?", "naar": "m3b" },
+              {
+                "id": "c",
+                "soort": "goed",
+                "tekst": "I’m afraid we can’t. But they’re close to each other, and we can bring the cake to both tables.",
+                "naar": "eind-twee"
+              }
+            ]
+          },
+          "eind-acht": { "wie": "priya", "zegt": "Perfect. We’ll start at six, and my cousin will be there for the main course. Thank you!", "einde": "acht" },
+          "eind-twee": { "wie": "priya", "zegt": "All right, two tables at seven. We’ll change seats when the cake comes. Thank you!", "einde": "twee" }
+        }
+      },
+      "solo": {
+        "nl": "Priya belt op zaterdagochtend. Er is iets veranderd. Zoek uit wat, en kijk of de beste keuze nu anders is.",
+        "toon": [ "tafels" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "priya",
+            "zegt": "Good morning, it’s Priya. My cousin can’t come after all.",
+            "vraag": "Vraag wat dit betekent voor de reservering.",
+            "opties": [
+              { "id": "a", "soort": "goed", "tekst": "Oh, I’m sorry to hear that. How many of you are coming, and what time suits you now?", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "So you want to cancel?", "reactie": "No, not at all. The birthday is still on!", "naar": "s1" },
+              {
+                "id": "c",
+                "soort": "mis",
+                "tekst": "Okay, then nothing changes. I’ll keep the reservation as it is, and we’ll see you on Saturday evening.",
+                "reactie": "Well, we don’t have to wait for his train any more.",
+                "naar": "s1"
+              }
+            ]
+          },
+          "s2": {
+            "wie": "priya",
+            "zegt": "There are five of us, and six o’clock is fine for everyone. I’d love to have one table inside.",
+            "vraag": "Welke tafel past nu het beste?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Then you need the two tables at seven.", "reactie": "Why two tables? There are only five of us.", "naar": "s2" },
+              { "id": "b", "soort": "mis", "tekst": "Then table 12 is ideal. It’s the biggest.", "reactie": "That one’s outside, isn’t it?", "naar": "s2" },
+              { "id": "c", "soort": "goed", "tekst": "Then table 8 at six is ideal. It’s inside, by the window, and you’ll all sit together.", "naar": "s3" }
+            ]
+          },
+          "s3": {
+            "wie": "priya",
+            "zegt": "Great. We’re bringing a cake. Is that all right? And how long can we stay?",
+            "vraag": "Beantwoord allebei de vragen.",
+            "opties": [
+              {
+                "id": "a",
+                "soort": "mis",
+                "tekst": "No, I’m sorry, you can’t bring any food. You can order a dessert from our menu instead.",
+                "reactie": "Oh. I thought your website said that it was possible.",
+                "naar": "s3"
+              },
+              { "id": "b", "soort": "mis", "tekst": "Yes, that’s fine.", "reactie": "Thanks! And how long can we have the table?", "naar": "s3" },
+              { "id": "c", "soort": "goed", "tekst": "Of course, we’ll keep it in the kitchen. The table is yours until eight.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "priya", "zegt": "Five people at six, one table, and a cake in your kitchen. See you tonight!", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [
+              "You’re Priya Shah. You want a table for six on Saturday, at 19:00 if possible.",
+              "It’s your grandmother’s birthday. She gets cold easily, so she wants to sit inside.",
+              "Your cousin can’t be there before 19:00. The others can come at 18:00.",
+              "You’d like one table. Decide what matters more to you, and ask about the cake."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Luca. Find out what is important to this group.",
+              "Explain which tables you have. Be honest about the terrace.",
+              "Discuss two options, with one advantage and one disadvantage each.",
+              "Repeat the reservation and say how long they can stay."
+            ],
+            "toon": [ "tafels" ]
+          },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Which reservation did you make? More than one answer can be right.",
+            "opties": [
+              { "id": "a", "tekst": "Table 12 at 19:30, with a sure place inside", "uitleg": "Een plek binnen kan het restaurant niet beloven." },
+              { "id": "b", "tekst": "Table 8 at 18:00, or tables 3 and 4 at 19:00" },
+              { "id": "c", "tekst": "Table 8 at 19:00", "uitleg": "Tafel 8 is vrij vanaf 18:00, en om 20:00 moet hij leeg zijn." }
+            ],
+            "goed": "b",
+            "uitleg": "Allebei kan. Bij tafel 8 hoort de afspraak dat de neef later aansluit."
+          }
+        },
+        {
+          "a": {
+            "tekst": [
+              "You’re Priya Shah. Your cousin can’t come, so there are five of you now.",
+              "Everyone can be there at 18:00.",
+              "You want one table inside.",
+              "You’re bringing a birthday cake. Ask if that is all right."
+            ]
+          },
+          "b": {
+            "tekst": [
+              "You’re Luca. The guest has some news, so ask what has changed.",
+              "Check the table plan again.",
+              "Offer the best table and explain why it’s better now.",
+              "Repeat the reservation."
+            ],
+            "toon": [ "tafels" ]
+          },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "What is the best reservation now?",
+            "opties": [
+              { "id": "a", "tekst": "Tables 3 and 4 at 19:00 for five people", "uitleg": "Nu is één grote tafel mogelijk. Dat wil Priya liever." },
+              { "id": "b", "tekst": "Table 12 at 19:30 for five people", "uitleg": "Die tafel staat buiten." },
+              { "id": "c", "tekst": "Table 8 at 18:00 for five people" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Eén tafel, binnen, en iedereen is er vanaf het begin."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Reservation form",
+        "nl": "Vul de reservering in. Schrijf daarna een beleefde bevestiging.",
+        "aan": "Priya Shah",
+        "uitkomsten": { "acht": "Eén tafel om 18:00, de neef komt later", "twee": "Twee tafels bij elkaar in de buurt om 19:00" },
+        "velden": [
+          {
+            "id": "tijd",
+            "label": "Time",
+            "goed": { "acht": "18:00", "twee": "19:00" },
+            "ook": { "acht": [ "6 pm", "6:00", "6 o’clock" ], "twee": [ "7 pm", "7:00", "7 o’clock" ] },
+            "tip": "Schrijf de tijd zo: 20:00."
+          },
+          {
+            "id": "tafel",
+            "label": "Table",
+            "opties": [ "Table 8", "Tables 3 and 4", "Table 12" ],
+            "goed": { "acht": "Table 8", "twee": "Tables 3 and 4" },
+            "tip": "Welke tafel hebben jullie afgesproken?"
+          },
+          {
+            "id": "tot",
+            "label": "Until",
+            "goed": { "acht": "20:00", "twee": "21:00" },
+            "ook": { "acht": [ "8 pm", "8:00", "8 o’clock" ], "twee": [ "9 pm", "9:00", "9 o’clock" ] },
+            "tip": "Kijk naar de tweede tijd in het tafelplan."
+          },
+          {
+            "id": "let-op",
+            "label": "Please note",
+            "opties": [ "One guest joins at 19:00", "Two tables, close to each other", "A table outside" ],
+            "goed": { "acht": "One guest joins at 19:00", "twee": "Two tables, close to each other" },
+            "tip": "Wat moeten je collega’s weten?"
+          }
+        ],
+        "bericht": {
+          "woorden": [ 70, 100 ],
+          "opdracht": "Schrijf Priya een beleefde bevestiging. Herhaal de reservering, leg uit wat het nadeel is en vertel wat jullie daaraan doen.",
+          "starters": [ "Dear Priya, …", "As we discussed, …", "The only disadvantage is that …, but …" ],
+          "check": [
+            "De tijd, de tafel en het aantal personen kloppen.",
+            "Ik leg het nadeel eerlijk uit.",
+            "Ik zeg wat het restaurant daaraan doet.",
+            "Priya weet tot hoe laat ze kan blijven.",
+            "Mijn toon is beleefd en warm."
+          ]
+        },
+        "model": {
+          "acht": "Dear Priya,\n\nThank you for your call. As we discussed, I’ve booked table 8 for you on Saturday 15 May, for six people at 18:00. It’s inside, by the window, so your grandmother won’t get cold.\n\nI know that your cousin can’t be there at the start. He can join you at about 19:00, and he can order a main course until 19:15. The table is yours until 20:00. If you’re bringing a birthday cake, we’ll keep it in the kitchen for you.\n\nWe look forward to seeing you!\n\nLuca\nThe Corner Kitchen",
+          "twee": "Dear Priya,\n\nThank you for your call. As we discussed, I’ve booked tables 3 and 4 for you on Saturday 15 May, for six people at 19:00. Both tables are inside, so your grandmother won’t get cold, and your cousin can be there from the start.\n\nThe only disadvantage is that we can’t put the tables together. They’re close to each other, though, and we’ll bring the birthday cake to both tables. You can stay until 21:00.\n\nWe look forward to seeing you!\n\nLuca\nThe Corner Kitchen"
+        }
+      },
+      "exit": {
+        "nl": "Schrijf één beleefde Engelse zin waarin je eerlijk zegt wat je niet kunt beloven, en wat er wel kan.",
+        "begin": "",
+        "check": [ "Welke tafel, en waarom?", "Hoe laat, en tot hoe laat?", "Wat is het nadeel?", "Wat doet het restaurant daaraan?" ]
+      }
+    }
+  }
+}

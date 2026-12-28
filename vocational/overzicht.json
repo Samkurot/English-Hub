@@ -1,0 +1,248 @@
+{
+  "id": "vocational",
+  "versie": 1,
+  "titel": "Vocational English",
+  "ondertitel": "Engels voor je profiel en stage",
+  "standaard": { "niveau": "a2", "duur": "45" },
+  "niveaus": [
+    {
+      "id": "a1",
+      "naam": "A1",
+      "en": "With help",
+      "nl": "Met hulp",
+      "uitleg": "Een kort gesprek en drie gegevens invullen.",
+      "steun": "Plaatjes, een kleine woordbank en zinnen om aan te klikken. Je mag je antwoord ook hardop zeggen.",
+      "eind": "Drie gegevens op een kaart, en de afspraak hardop."
+    },
+    {
+      "id": "a2",
+      "naam": "A2",
+      "en": "On the job",
+      "nl": "Op het werk",
+      "uitleg": "Een echt gesprek, doorvragen en een kort bericht schrijven.",
+      "steun": "Een woordenlijst en zinsstarters. Nederlandse hulp kun je aanzetten.",
+      "eind": "Een ingevuld formulier en een bericht van ongeveer 35 tot 60 woorden."
+    },
+    {
+      "id": "b1",
+      "naam": "B1",
+      "en": "Extra challenge",
+      "nl": "Extra uitdaging",
+      "uitleg": "Twee wensen die botsen. Jij kiest en legt uit waarom.",
+      "steun": "Een woordenlijst en enkele zinsstarters. De vragen zijn in het Engels.",
+      "eind": "Een ingevuld formulier en een bericht van ongeveer 70 tot 100 woorden."
+    }
+  ],
+  "duren": [
+    { "id": "45", "naam": "45 minuten", "nl": "De hele les, met rollenspel en eindtaak." },
+    { "id": "15", "naam": "15 minuten", "nl": "De situatie, het gesprek, het werkdocument en de afspraak." }
+  ],
+  "stappen": [
+    {
+      "id": "shift",
+      "en": "Your shift",
+      "nl": "Wie ben je en wat moet af?",
+      "min": { "15": 3, "45": 3 },
+      "docent": "Open het digibord. Vraag: wie ben je, wat is het probleem en wat moet er straks af zijn? Laat een leerling het kort herhalen."
+    },
+    {
+      "id": "woorden",
+      "en": "Words at work",
+      "nl": "Woorden die je nodig hebt",
+      "min": { "45": 7 },
+      "docent": "Leerlingen beluisteren de woorden en maken de vragen. Loop rond. Wie klaar is, test zichzelf op alle woorden."
+    },
+    {
+      "id": "luisteren",
+      "en": "Listen & check",
+      "nl": "Luister en controleer",
+      "min": { "15": 5, "45": 8 },
+      "docent": "Speel het gesprek één keer zonder tekst en bespreek de hoofdvraag. Speel het daarna nog een keer. Nu gebruiken de leerlingen ook het werkdocument."
+    },
+    {
+      "id": "zeggen",
+      "en": "What would you say?",
+      "nl": "Wat zou jij zeggen?",
+      "min": { "15": 4, "45": 5 },
+      "docent": "Laat leerlingen eerst hardop zeggen wat zij zouden zeggen. Daarna kiezen ze. Een foute keuze mag: de klant reageert en ze herstellen het."
+    },
+    {
+      "id": "rollen",
+      "en": "Role play",
+      "nl": "Voer het gesprek",
+      "min": { "45": 12 },
+      "docent": "Maak tweetallen. Rol A en rol B zien elkaars kaart niet. Na ongeveer 5 minuten wisselen ze van rol en begint ronde 2. Luister mee en gebruik de beoordeling."
+    },
+    {
+      "id": "afronden",
+      "en": "Finish the job",
+      "nl": "Maak het af",
+      "min": { "15": 3, "45": 7 },
+      "docent": "Leerlingen vullen het formulier in en maken de eindtaak. Kijk of de gegevens passen bij de afspraak van ronde 1."
+    },
+    {
+      "id": "exit",
+      "en": "Exit ticket",
+      "nl": "Laat zien wat je kunt",
+      "min": { "45": 3 },
+      "docent": "Iedereen zegt of schrijft één zin. Daarna controleren ze of de afspraak compleet is. Luister naar een paar zinnen."
+    }
+  ],
+  "vaardigheden": [
+    { "id": "woorden", "naam": "Woorden" },
+    { "id": "luisteren", "naam": "Luisteren" },
+    { "id": "lezen", "naam": "Lezen" },
+    { "id": "spreken", "naam": "Spreken" },
+    { "id": "schrijven", "naam": "Schrijven" }
+  ],
+  "profielen": [
+    { "id": "dp", "nr": "01", "kort": "D&P", "nl": "Dienstverlening & Producten", "en": "Services & Products", "plaat": "dp", "lessen": [ "dp-school-event" ] },
+    {
+      "id": "pie",
+      "nr": "02",
+      "kort": "PIE",
+      "nl": "Produceren, Installeren & Energie",
+      "en": "Production, Installation & Energy",
+      "plaat": "pie",
+      "lessen": [ "pie-missing-parts" ]
+    },
+    { "id": "zw", "nr": "03", "kort": "Z&W", "nl": "Zorg & Welzijn", "en": "Care & Welfare", "plaat": "zw", "lessen": [ "zw-activity-centre" ] },
+    { "id": "eo", "nr": "04", "kort": "E&O", "nl": "Economie & Ondernemen", "en": "Business & Retail", "plaat": "eo", "lessen": [ "eo-wrong-size" ] },
+    {
+      "id": "hbr",
+      "nr": "05",
+      "kort": "HBR",
+      "nl": "Horeca, Bakkerij & Recreatie",
+      "en": "Hospitality, Bakery & Recreation",
+      "plaat": "hbr",
+      "lessen": [ "hbr-table-for-six" ]
+    },
+    { "id": "bwi", "nr": "06", "kort": "BWI", "nl": "Bouwen, Wonen & Interieur", "en": "Building, Living & Interior", "plaat": "bwi", "lessen": [ "bwi-new-look" ] },
+    { "id": "mt", "nr": "07", "kort": "M&T", "nl": "Mobiliteit & Transport", "en": "Mobility & Transport", "plaat": "mt", "lessen": [ "mt-at-the-garage" ] },
+    { "id": "groen", "nr": "08", "kort": "Groen", "nl": "Groen", "en": "Plants & Nature", "plaat": "groen", "lessen": [ "groen-garden-centre" ] }
+  ],
+  "lessen": [
+    {
+      "id": "dp-school-event",
+      "profiel": "dp",
+      "titel": "The school event",
+      "nl": "Een plek boeken op de open dag",
+      "taak": "Help een bezoeker aan een plek in een volle workshop.",
+      "eind": "een bevestiging met tijd, lokaal en aantal",
+      "werkplek": "De informatiebalie op de open dag van school",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "pie-missing-parts",
+      "profiel": "pie",
+      "titel": "The missing parts",
+      "nl": "Een levering die niet klopt",
+      "taak": "Zoek uit wat er ontbreekt en regel het met de leverancier.",
+      "eind": "een bericht met artikelcode, aantal en bezorgmoment",
+      "werkplek": "Het magazijn van het praktijklokaal",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "zw-activity-centre",
+      "profiel": "zw",
+      "titel": "Welcome to the activity centre",
+      "nl": "Een bezoeker helpen kiezen",
+      "taak": "Ontdek wat een bezoeker leuk vindt en kies samen een activiteit.",
+      "eind": "een kaartje met de activiteit, de tijd en de plek",
+      "werkplek": "De ontvangstbalie van een activiteitencentrum",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "eo-wrong-size",
+      "profiel": "eo",
+      "titel": "The wrong size",
+      "nl": "Een hoodie omruilen",
+      "taak": "Help een klant die een hoodie wil omruilen.",
+      "eind": "een korte afhaalbevestiging",
+      "werkplek": "De toonbank van een kledingwinkel",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "hbr-table-for-six",
+      "profiel": "hbr",
+      "titel": "A table for six",
+      "nl": "Een reservering aannemen",
+      "taak": "Neem een reservering aan voor zes personen, terwijl het druk is.",
+      "eind": "een ingevulde reservering en een bevestiging voor de gast",
+      "werkplek": "De ontvangstbalie van een restaurant",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "bwi-new-look",
+      "profiel": "bwi",
+      "titel": "A new look for the room",
+      "nl": "Een kamer opnieuw inrichten",
+      "taak": "Kies met een klant een verfkleur en meubels die passen bij de kamer en het budget.",
+      "eind": "een korte offerte met prijzen",
+      "werkplek": "De adviesbalie van een woonwinkel",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "mt-at-the-garage",
+      "profiel": "mt",
+      "titel": "At the garage",
+      "nl": "Een afspraak in de werkplaats",
+      "taak": "Neem een klant aan de telefoon aan en plan een afspraak die past bij de werkplaats.",
+      "eind": "een ingevulde werkbon en een bericht aan de klant",
+      "werkplek": "De receptie van een garage",
+      "niveaus": [ "a1", "a2", "b1" ]
+    },
+    {
+      "id": "groen-garden-centre",
+      "profiel": "groen",
+      "titel": "At the garden centre",
+      "nl": "Advies geven over een plant",
+      "taak": "Help een klant aan een plant die past bij de plek en de verzorging.",
+      "eind": "een kort verzorgingskaartje voor thuis",
+      "werkplek": "De plantenafdeling van een tuincentrum",
+      "niveaus": [ "a1", "a2", "b1" ]
+    }
+  ],
+  "rubric": [
+    {
+      "id": "taak",
+      "naam": "Taakuitvoering",
+      "vraag": "Is de afspraak goed en compleet?",
+      "punten": [
+        "De afspraak klopt niet, of er missen twee of meer gegevens.",
+        "De afspraak klopt grotendeels. Eén belangrijk gegeven mist of is fout.",
+        "De afspraak klopt en alle gevraagde gegevens zijn er."
+      ]
+    },
+    {
+      "id": "begrijpelijk",
+      "naam": "Begrijpelijkheid",
+      "vraag": "Begrijpt de ander de boodschap?",
+      "punten": [
+        "De ander begrijpt de boodschap niet, ook niet na herhaling.",
+        "De boodschap is te volgen, maar de ander moet soms om uitleg vragen.",
+        "De boodschap is meteen duidelijk. Kleine fouten storen niet."
+      ]
+    },
+    {
+      "id": "interactie",
+      "naam": "Interactie",
+      "vraag": "Reageert de leerling op de ander?",
+      "punten": [
+        "De leerling leest alleen de kaart voor en reageert niet op de ander.",
+        "De leerling stelt minstens één vraag of reageert één keer passend.",
+        "De leerling vraagt door, reageert op de ander en controleert de afspraak."
+      ]
+    },
+    {
+      "id": "taal",
+      "naam": "Passend taalgebruik",
+      "vraag": "Past het Engels bij de situatie?",
+      "punten": [
+        "De leerling gebruikt bijna geen Engels dat bij de situatie past.",
+        "De leerling gebruikt enkele passende woorden uit de les. De toon is soms te direct.",
+        "De leerling gebruikt woorden en beleefde zinnen uit de les, passend bij het gekozen niveau."
+      ]
+    }
+  ]
+}

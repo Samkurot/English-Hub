@@ -1,0 +1,252 @@
+{
+  "id": "voorbeeld-lost-bag",
+  "profiel": "dp",
+  "versie": 1,
+  "titel": "The lost bag",
+  "nl": "Een gevonden tas teruggeven",
+  "taak": "Help een bezoeker die een tas kwijt is.",
+  "eind": "een ingevuld ophaalbriefje",
+  "werkplek": "De receptie van een school",
+  "achtergrond": "rustige schoolhal",
+  "personen": { "bo": { "naam": "Bo", "rol": "Visitor", "stem": "v", "toon": 1 }, "kim": { "naam": "Kim", "rol": "Receptionist", "stem": "m", "toon": 1 } },
+  "jij": "kim",
+  "woorden": {
+    "bag": { "en": "bag", "nl": "tas", "zin": "I’ve lost my bag.", "zinNl": "Ik ben mijn tas kwijt." },
+    "lost": { "en": "lost", "nl": "kwijt", "zin": "Is your phone lost?", "zinNl": "Is je telefoon kwijt?" },
+    "found": { "en": "found", "nl": "gevonden", "zin": "We found it in the hall.", "zinNl": "We hebben het in de hal gevonden." },
+    "shelf": { "en": "shelf", "nl": "plank", "zin": "It’s on the top shelf.", "zinNl": "Het ligt op de bovenste plank." },
+    "collect": { "en": "to collect", "nl": "ophalen", "zin": "You can collect it today.", "zinNl": "Je kunt het vandaag ophalen." },
+    "describe": { "en": "to describe", "nl": "beschrijven", "zin": "Could you describe your bag?", "zinNl": "Kun je je tas beschrijven?" }
+  },
+  "versies": {
+    "a2": {
+      "id": "voorbeeld-a2",
+      "shift": {
+        "rol": "You are Kim. You work at the school reception.",
+        "probleem": "Bo has lost a bag. There are three bags in the cupboard.",
+        "klaar": "Find the right bag and send a short message.",
+        "nl": "Je bent Kim en werkt bij de receptie. Bo is een tas kwijt. Zoek uit welke tas van Bo is."
+      },
+      "woorden": [ "bag", "lost", "found", "shelf", "collect", "describe" ],
+      "zinnen": [ [ "Could you describe it?", "Kun je het beschrijven?" ], [ "You can collect it until …", "Je kunt het ophalen tot …" ] ],
+      "documenten": [
+        {
+          "id": "lijst",
+          "soort": "tabel",
+          "titel": "Lost property",
+          "nl": "De lijst met gevonden spullen",
+          "kop": [ "Shelf", "Item", "Found in" ],
+          "rijen": [ [ "1", "Black bag, small", "Gym" ], [ "2", "Black bag, large", "Hall" ], [ "3", "Red bag, large", "Hall" ] ],
+          "onder": [ "The reception closes at 16:30." ]
+        }
+      ],
+      "toon": [ "lijst" ],
+      "gesprek": [
+        { "id": "r1", "wie": "bo", "regie": "worried", "tekst": "Hello, I’ve lost my bag." },
+        { "id": "r2", "wie": "kim", "regie": "friendly", "tekst": "Oh no. Could you describe it?" },
+        { "id": "r3", "wie": "bo", "regie": "clear", "tekst": "It’s black, and it’s quite large." },
+        { "id": "r4", "wie": "kim", "regie": "helpful", "tekst": "Where did you have it last?" },
+        { "id": "r5", "wie": "bo", "regie": "unsure", "tekst": "I think I left it in the hall." }
+      ],
+      "vragen": [
+        {
+          "id": "w1",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Wat betekent “to describe”?",
+          "opties": [
+            { "id": "a", "tekst": "Beschrijven" },
+            { "id": "b", "tekst": "Opschrijven", "uitleg": "Opschrijven is “to write down”." },
+            { "id": "c", "tekst": "Verliezen", "uitleg": "Verliezen is “to lose”." }
+          ],
+          "goed": "a",
+          "uitleg": "Je vertelt hoe iets eruitziet.",
+          "woord": "describe"
+        },
+        {
+          "id": "w2",
+          "deel": "woorden",
+          "soort": "kies",
+          "vraag": "Iemand kan een tas ophalen. Wat zeg je?",
+          "opties": [
+            { "id": "a", "tekst": "You can collect it." },
+            { "id": "b", "tekst": "You can describe it.", "uitleg": "“Describe” is beschrijven." },
+            { "id": "c", "tekst": "You can lose it.", "uitleg": "“Lose” is verliezen." }
+          ],
+          "goed": "a",
+          "uitleg": "“Collect” is hier ophalen.",
+          "woord": "collect",
+          "antwoordtaal": "en"
+        },
+        {
+          "id": "h1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Wat is het probleem van Bo?",
+          "opties": [
+            { "id": "a", "tekst": "Bo is te laat.", "uitleg": "Dat zegt Bo niet." },
+            { "id": "b", "tekst": "Bo zoekt een lokaal.", "uitleg": "Dat zegt Bo niet." },
+            { "id": "c", "tekst": "Bo is een tas kwijt." }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “I’ve lost my bag.”",
+          "hoofd": true
+        },
+        {
+          "id": "l1",
+          "deel": "luisteren",
+          "soort": "kies",
+          "vraag": "Hoe ziet de tas eruit?",
+          "opties": [
+            { "id": "a", "tekst": "Zwart en klein", "uitleg": "De kleur klopt. Luister nog eens naar de maat." },
+            { "id": "b", "tekst": "Rood en groot", "uitleg": "De maat klopt. Luister nog eens naar de kleur." },
+            { "id": "c", "tekst": "Zwart en groot" }
+          ],
+          "goed": "c",
+          "uitleg": "Je hoort: “It’s black, and it’s quite large.”"
+        },
+        {
+          "id": "d1",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Welke tas is van Bo?",
+          "opties": [
+            { "id": "a", "tekst": "De tas op plank 2" },
+            { "id": "b", "tekst": "De tas op plank 1", "uitleg": "Die is klein en lag in de gymzaal." },
+            { "id": "c", "tekst": "De tas op plank 3", "uitleg": "Die is rood." }
+          ],
+          "goed": "a",
+          "uitleg": "Zwart, groot en gevonden in de hal."
+        },
+        {
+          "id": "d2",
+          "deel": "document",
+          "soort": "kies",
+          "vraag": "Tot hoe laat kan Bo de tas ophalen?",
+          "opties": [
+            { "id": "a", "tekst": "Tot 17:30", "uitleg": "Lees de regel onder de lijst nog eens." },
+            { "id": "b", "tekst": "Tot 14:30", "uitleg": "Lees de regel onder de lijst nog eens." },
+            { "id": "c", "tekst": "Tot 16:30" }
+          ],
+          "goed": "c",
+          "uitleg": "Dan sluit de receptie."
+        }
+      ],
+      "dialoog": {
+        "start": "m1",
+        "punten": {
+          "m1": {
+            "wie": "bo",
+            "zegt": "Have you found my bag?",
+            "vraag": "Kijk op de lijst.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, here is a small black bag.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Yes, I think so. There’s a large black bag on shelf 2.", "naar": "m2" },
+              { "id": "c", "soort": "mis", "tekst": "No, we haven’t.", "reactie": "Could you check the list again, please?", "naar": "m1" }
+            ]
+          },
+          "m1b": {
+            "wie": "bo",
+            "zegt": "Hmm, my bag is bigger than that.",
+            "vraag": "Zoek een grotere tas.",
+            "herstel": true,
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Are you sure?", "reactie": "Yes, I’m sure. It’s a large bag.", "naar": "m1b" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, here is the large one from the hall.", "naar": "m2" }
+            ]
+          },
+          "m2": {
+            "wie": "bo",
+            "zegt": "That’s the one! Can I collect it at five?",
+            "vraag": "Hoe laat sluit de receptie?",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, at five is fine.", "reactie": "Are you still open at five?", "naar": "m2" },
+              { "id": "b", "soort": "goed", "tekst": "Sorry, we close at half past four. Can you come earlier?", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "bo", "zegt": "Okay, I’ll be there at four. Thank you!", "einde": "afspraak" }
+        }
+      },
+      "solo": {
+        "nl": "Er komt een nieuwe bezoeker. Het gaat om een andere tas.",
+        "toon": [ "lijst" ],
+        "start": "s1",
+        "punten": {
+          "s1": {
+            "wie": "bo",
+            "zegt": "Hi, have you found a bag?",
+            "vraag": "Vraag door.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Yes, here you are.", "reactie": "That one isn’t mine.", "naar": "s1" },
+              { "id": "b", "soort": "goed", "tekst": "We’ve got three. Could you describe yours?", "naar": "s2" }
+            ]
+          },
+          "s2": {
+            "wie": "bo",
+            "zegt": "It’s red, and I left it in the hall.",
+            "vraag": "Kijk op de lijst.",
+            "opties": [
+              { "id": "a", "soort": "mis", "tekst": "Then it’s the bag on shelf 2.", "reactie": "That one is black. Mine is red.", "naar": "s2" },
+              { "id": "b", "soort": "goed", "tekst": "Then it’s the bag on shelf 3.", "naar": "eind" }
+            ]
+          },
+          "eind": { "wie": "bo", "zegt": "Yes, that’s mine! Thank you.", "einde": "afspraak" }
+        }
+      },
+      "rondes": [
+        {
+          "a": {
+            "tekst": [ "You’re Bo. You’ve lost your bag.", "It’s black and large. You left it in the hall.", "You want to collect it at 17:00, but 16:00 is also possible." ]
+          },
+          "b": { "tekst": [ "You’re Kim. Ask what the bag looks like.", "Check the list and find the right bag.", "Agree on a time." ], "toon": [ "lijst" ] },
+          "controle": {
+            "id": "c1",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke tas hebben jullie gevonden?",
+            "opties": [
+              { "id": "a", "tekst": "De tas op plank 1", "uitleg": "Die is klein." },
+              { "id": "b", "tekst": "De tas op plank 3", "uitleg": "Die is rood." },
+              { "id": "c", "tekst": "De tas op plank 2" }
+            ],
+            "goed": "c",
+            "uitleg": "Klopt. Zwart, groot en uit de hal."
+          }
+        },
+        {
+          "a": { "tekst": [ "You’re Bo. This time, your bag is red.", "It’s large. You left it in the hall.", "You can come at 15:00." ] },
+          "b": { "tekst": [ "You’re Kim. This is a different bag, so ask again.", "Check the list and find the right bag.", "Agree on a time." ], "toon": [ "lijst" ] },
+          "controle": {
+            "id": "c2",
+            "deel": "afspraak",
+            "soort": "kies",
+            "vraag": "Welke tas hebben jullie nu gevonden?",
+            "opties": [
+              { "id": "a", "tekst": "De tas op plank 3" },
+              { "id": "b", "tekst": "De tas op plank 1", "uitleg": "Die is zwart." },
+              { "id": "c", "tekst": "De tas op plank 2", "uitleg": "Die is zwart. Dat was de vorige tas." }
+            ],
+            "goed": "a",
+            "uitleg": "Klopt. De rode tas."
+          }
+        }
+      ],
+      "taak": {
+        "titel": "Pick-up note",
+        "nl": "Vul het briefje in. Stuur Bo daarna een kort bericht.",
+        "aan": "Bo",
+        "velden": [
+          { "id": "plank", "label": "Shelf", "goed": "2", "tip": "Zwart, groot en uit de hal." },
+          { "id": "sluit", "label": "Collect before", "goed": "16:30", "ook": [ "4:30", "4:30 pm", "half past four" ], "tip": "Hoe laat sluit de receptie?" }
+        ],
+        "bericht": {
+          "woorden": [ 35, 60 ],
+          "opdracht": "Schrijf Bo een kort bericht: welke tas, waar en tot hoe laat.",
+          "starters": [ "Hi Bo, …", "We’ve found …", "You can collect it …" ],
+          "check": [ "De kleur en de maat staan erin.", "De tijd klopt.", "Mijn bericht is vriendelijk." ]
+        }
+      },
+      "exit": { "nl": "Schrijf één Engelse vraag waarmee je iemand vraagt om iets te beschrijven.", "begin": "", "check": [ "Welke tas?", "Waar?", "Tot hoe laat?" ] }
+    }
+  }
+}
