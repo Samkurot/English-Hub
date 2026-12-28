@@ -11,6 +11,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { maakGelijk, duur } = require('../server/winkel/mp3');
+const Logo = require('../server/winkel/logo');
 
 const bron = process.argv[2], doel = path.join(__dirname, '..', 'luisteren');
 if (!bron || !fs.existsSync(path.join(bron, 'manifest.json'))) { console.error('Geef de map mee waar manifest.json in staat.'); process.exit(1); }
@@ -42,7 +43,9 @@ const lessen = leesJson('manifest.json').lessons.map((l) => {
   fs.mkdirSync(doel, { recursive: true });
   fs.writeFileSync(path.join(doel, `${slug}.json`), `${JSON.stringify(les, null, 2)}\n`);
   fs.writeFileSync(path.join(doel, `${slug}.mp3`), gelijk);
-  fs.copyFileSync(path.join(bron, pak(l.files.worksheetPdf, /^leerling\/[\w-]+\.pdf$/)), path.join(doel, `${slug}-werkblad.pdf`));
+  // Op het werkblad komt het logo van de website. De rest van het blad blijft precies gelijk.
+  const blad = fs.readFileSync(path.join(bron, pak(l.files.worksheetPdf, /^leerling\/[\w-]+\.pdf$/)));
+  fs.writeFileSync(path.join(doel, `${slug}-werkblad.pdf`), Logo.zet(blad, 'pdf').inhoud);
   console.log(`${les.titel}: ${les.vragen.length} vragen, opname ${les.opname} (${(gelijk.length / 1e6).toFixed(1)} MB)`);
   return { id: slug, titel: les.titel, uitleg: l.summary, niveau: les.niveau, voor: les.voor, minuten: les.minuten, opname: les.opname, vragen: les.vragen.length };
 });

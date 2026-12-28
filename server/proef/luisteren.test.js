@@ -43,6 +43,15 @@ test('P2. Het werkblad komt door de controle voor leerlingen', () => {
   for (const { id } of lessen) { const uit = Keur.keur(lees(`${id}-werkblad.pdf`)); assert.deepEqual([uit.goed, uit.soort, uit.redenen], [true, 'leerling', []], id); }
 });
 
+test('P2b. Op elke bladzijde van het werkblad staat het logo van de website', () => {
+  const Knip = require('../winkel/pdfknip'), Logo = require('../winkel/logo');
+  for (const { id } of lessen) {
+    const blad = lees(`${id}-werkblad.pdf`), pdf = Knip.open(blad); let logos = 0;
+    Knip.vervang(pdf, (tekst) => { logos += tekst.split('.145098 .376471 .768627 rg').length - 1; return tekst; });
+    assert.equal(logos, pdf.paginas.length, id); assert.equal(Logo.zet(blad, 'pdf').aantal, 0, `${id}: er hoeft geen logo meer bij`);
+  }
+});
+
 test('P3. De schoolserver stuurt een opname in stukken, zodat je kunt springen', async () => {
   const adres = `${hub.adres}/luisteren/${lessen[0].id}.mp3`, echt = lees(`${lessen[0].id}.mp3`), vraag = (range) => fetch(adres, { headers: range ? { range } : {} });
   const heel = await vraag(), stuk = await vraag('bytes=1000-1999'), eind = await vraag(`bytes=${echt.length - 10}-`), mis = await vraag(`bytes=${echt.length}-`);
