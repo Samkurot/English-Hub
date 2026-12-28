@@ -1,6 +1,6 @@
 'use strict';
 
-// English Hub: een lesmap met luisterlessen inlezen, zoals English-Hub-Listening-3BK of English-Hub-Listening-A2-19-21.
+// English Hub: een lesmap met luisterlessen inlezen, zoals English-Hub-Listening-3BK, English-Hub-Listening-A2-19-21 of English-Hub-A1-Lang.
 //
 //   node hulp/luisterlessen-lezen.js                       zoekt de map zelf, naast de projectmap en op de gewone plekken in Windows
 //   node hulp/luisterlessen-lezen.js "C:\pad\naar\de\map"  leest precies deze map
@@ -10,6 +10,7 @@
 // Nog een keer starten geeft nooit een dubbele les, en verandert niets aan wat jij zelf hebt aangepast. De map zelf verandert niet.
 
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 
 const woorden = process.argv.slice(2), vlag = (naam) => woorden.includes(naam), invoer = woorden.find((w) => !w.startsWith('--')) ?? null;
@@ -21,13 +22,15 @@ async function maakVoorbeelden(map) {
   const { MAP, LIJST, browser, maakPlaten, alsJpg } = require('./collectie-maken'), werk = Luisterlessen.voorVoorbeelden(map);
   if (!werk.length || process.platform !== 'win32') return 0;
   fs.mkdirSync(path.join(MAP, 'voorbeelden'), { recursive: true });
-  const { kijkInInhoud } = require('../server/winkel/pakket'), regels = [], nieuw = [];
+  const { kijkInInhoud } = require('../server/winkel/pakket'), regels = [], nieuw = [], kladmap = fs.mkdtempSync(path.join(os.tmpdir(), 'eh-voorbeeld-'));
   for (const l of werk) {
-    const aantal = kijkInInhoud(fs.readFileSync(l.pad), 'pdf').paginas ?? 1, platen = [];
-    for (let n = 1; n <= Math.min(2, aantal); n++) { const bestand = `${l.id}-${n}.jpg`; regels.push(`${path.win32.normalize(l.pad)}|${n}|${path.join(MAP, 'voorbeelden', bestand)}`); platen.push({ bestand, tekst: `${n === 1 ? 'De eerste' : 'De tweede'} bladzijde van het werkblad` }); }
+    // Is het logo op de kopie vervangen? Dan maken we het plaatje van die kopie, en niet van het bestand in de lesmap.
+    const bron = l.met ? path.join(kladmap, `${l.id}.pdf`) : l.pad; if (l.met) fs.writeFileSync(bron, l.met);
+    const aantal = kijkInInhoud(fs.readFileSync(bron), 'pdf').paginas ?? 1, platen = [];
+    for (let n = 1; n <= Math.min(2, aantal); n++) { const bestand = `${l.id}-${n}.jpg`; regels.push(`${path.win32.normalize(bron)}|${n}|${path.join(MAP, 'voorbeelden', bestand)}`); platen.push({ bestand, tekst: `${n === 1 ? 'De eerste' : 'De tweede'} bladzijde van het werkblad` }); }
     nieuw.push([l.sleutel, { van: { pdf: l.afdruk }, platen }]);
   }
-  await maakPlaten(regels);
+  try { await maakPlaten(regels); } finally { fs.rmSync(kladmap, { recursive: true, force: true }); }
   const scherm = await browser();
   try { for (const r of regels) { const pad = r.split('|')[2]; fs.writeFileSync(pad, Buffer.from(await scherm.js(alsJpg(fs.readFileSync(pad), 'jpeg', 760, 0.74)), 'base64')); } } finally { await scherm.sluit(); }
   let klaar = {}; try { klaar = JSON.parse(fs.readFileSync(LIJST, 'utf8')); } catch { /* er was nog geen lijst */ }
@@ -44,13 +47,14 @@ async function maakVoorbeelden(map) {
   if (!eigenaar) { console.log('Start eerst een keer de schoolserver. Dan is er een eigenaar bij wie de lessen horen.'); process.exitCode = 1; return; }
 
   const gevonden = invoer ? [invoer] : Luisterlessen.stand().plekken;
-  if (!gevonden.length) { console.log(`Er is geen lesmap gevonden.\nPak de zip uit, zodat dit bestand bestaat:\n  ${path.join(Luisterlessen.stand().advies, Luisterlessen.LIJST)}\nOf geef de plek mee: node hulp/luisterlessen-lezen.js "C:\\pad\\naar\\${Luisterlessen.NAAM}"`); process.exitCode = 1; return; }
+  if (!gevonden.length) { console.log(`Er is geen lesmap gevonden.\nPak de zip uit naast de projectmap, of in Downloads. Zo heet de map bijvoorbeeld:\n  ${Luisterlessen.stand().advies}\nOf geef de plek mee: node hulp/luisterlessen-lezen.js "C:\\pad\\naar\\${Luisterlessen.NAAM}"`); process.exitCode = 1; return; }
   if (gevonden.length > 1) { console.log(`Er zijn meer lesmappen gevonden. Kies er zelf een:\n${gevonden.map((m) => `  node hulp/luisterlessen-lezen.js "${m}"`).join('\n')}`); process.exitCode = 1; return; }
 
   const WAT = { nieuw: 'nieuw', aanvullen: 'er ontbreekt iets', veranderd: 'de bron is anders', zelfde: 'staat er al', dubbel: 'lijkt op een andere les', fout: 'NIET GOED' };
   const k = Luisterlessen.kijk(gevonden[0]);
   console.log(`Lesmap: ${k.map}`);
   for (const l of k.rijen) { console.log(`  ${l.titel}  (${l.voor}, opname ${l.opname}, ${l.bestanden} bestanden): ${WAT[l.stand]}`); for (const f of [...l.fout, ...l.let_op.map((t) => `Let op: ${t}`)]) console.log(`      ${f}`); }
+  if (k.logos) console.log(`  Logo: op ${k.logos} bestanden zetten we bij het inlezen het logo van de website. De lesmap verandert niet.`);
   if (vlag('--alleen-kijken')) { console.log('Er is niets veranderd.'); return; }
   if (!k.goed) { console.log('Er is geen les die we kunnen inlezen.'); process.exitCode = 1; return; }
 

@@ -121,7 +121,8 @@ function versie(id) { const v = rij('SELECT * FROM bibliotheekversies WHERE id =
 
 const lijstje = (delen) => delen.length < 2 ? delen.join('') : `${delen.slice(0, -1).join(', ')} en ${delen.at(-1)}`;
 // "vmbo-kb, klas 3" of "ISK en vmbo-gl/tl, klas 1 en 2"
-const scholen = (p) => ((p.luister || p.spreek || p.werkvormen.includes('Kort vertellen')) && p.schoolsoorten.join() === 'vmbo-bb,vmbo-kb' ? 'vmbo basis/kader' : lijstje(p.schoolsoorten.map((s) => Pakket.KORT[s])));
+const VMBO = { 'vmbo-bb,vmbo-kb': 'vmbo basis/kader', 'vmbo-bb,vmbo-kb,vmbo-gt': 'vmbo' };
+const scholen = (p) => ((p.luister || p.spreek || p.werkvormen.includes('Kort vertellen')) && VMBO[p.schoolsoorten.join()]) || lijstje(p.schoolsoorten.map((s) => Pakket.KORT[s]));
 const voorWie = (p) => [scholen(p), p.leerjaren.length && `klas ${lijstje(p.leerjaren.map(String))}`].filter(Boolean).join(', ');
 const hoeLang = (p) => (!p.duur ? '' : p.lessen > 1 ? `${p.lessen} lessen van ${p.duur} minuten` : `${p.duur} minuten`);
 const niveauVan = (p) => (p.erk.length > 1 ? `${p.erk[0]}–${p.erk.at(-1)}` : p.erk[0] ?? '');

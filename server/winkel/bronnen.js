@@ -19,8 +19,8 @@ const Knip = require('./pdfknip');
 // Hoeveel lessen verwachten we? Dit is de telling van de eigenaar, niet van de computer. Klopt het niet, dan zie je dat in het beheer.
 const COLLECTIES = {
   grammar: { naam: 'Grammar', verwacht: 301 }, reading: { naam: 'Reading', verwacht: 40 }, writing: { naam: 'Writing', verwacht: 13 },
-  // Deze drie komen uit een eigen map van de eigenaar, niet van de website. Listening: twee lesmappen met elk drie lessen.
-  listening: { naam: 'Listening', verwacht: 6, los: true }, speaking: { naam: 'Speaking', verwacht: 15, los: true }, c1c2: { naam: 'C1 & C2', verwacht: 6, los: true },
+  // Deze drie komen uit een eigen map van de eigenaar, niet van de website. Listening: twee lesmappen met elk drie lessen op A2, en een map met vijftien lessen op A1.
+  listening: { naam: 'Listening', verwacht: 21, los: true }, speaking: { naam: 'Speaking', verwacht: 15, los: true }, c1c2: { naam: 'C1 & C2', verwacht: 6, los: true },
 };
 const op = (pad) => path.join(website, pad), is = (pad) => fs.existsSync(op(pad)), leesJson = (pad) => JSON.parse(fs.readFileSync(op(pad), 'utf8'));
 const zonderTekens = (t) => String(t ?? '').replace(/[*~^_]/g, '').replace(/\s+/g, ' ').trim();

@@ -5,12 +5,14 @@
 // Er zijn meer lesmappen: English-Hub-Listening-3BK, English-Hub-Listening-A2-19-21, en later misschien nog meer. Ze werken allemaal hetzelfde.
 // In elke map staat manifest.json. Dat is de lijst met lessen. Bij elke les horen zeven bestanden: de opname, het werkblad en de
 // docentenhandleiding (elk in pdf en Word), en twee lijsten met gegevens: de vragen voor de leerling, en apart daarvan de antwoorden.
+// Een map zoals English-Hub-A1-Lang heeft geen manifest.json, maar twee lijsten voor alle lessen samen. Die zet luisterset.js eerst om.
 //
 //   1. kijk    controleert alles en zegt wat er niet klopt. Er verandert niets.
 //   2. lees    zet de lessen die er nog niet zijn klaar als concept.
 //
 // Staat een les er al? Dan zetten we er alleen bij wat we nog nooit hebben ingelezen. Wat jij zelf hebt veranderd, blijft altijd staan.
 // We nemen kopieën van de bestanden over, naast de database. Daarna mag de map weg of ergens anders staan.
+// Staat er een oud logo in een pdf? Dan zetten we op de kopie het logo van de website (logo.js).
 // De map blijft buiten de website en buiten GitHub. Een verwijzing die buiten de map wijst, lezen we nooit.
 
 const crypto = require('node:crypto');
@@ -25,6 +27,8 @@ const Bronnen = require('./bronnen');
 const C = require('./catalogus');
 const Collectie = require('./collectie');
 const Keuring = require('./keuring');
+const Logo = require('./logo');
+const Luisterset = require('./luisterset');
 const Mp3 = require('./mp3');
 const Pakket = require('./pakket');
 const { inMap, gewonePlekken, kap } = require('./startset');
@@ -48,13 +52,14 @@ const STEMMEN = 'Zelf ontwikkeld lesmateriaal. De gesprekken en de geluiden zijn
 
 // ==================== DE MAP VINDEN ====================
 
-const heeftLijst = (map) => { try { return fs.statSync(path.join(map, LIJST)).isFile(); } catch { return false; } };
+const heeftManifest = (map) => { try { return fs.statSync(path.join(map, LIJST)).isFile(); } catch { return false; } };
+const heeftLijst = (map) => heeftManifest(map) || Luisterset.lijsten(map) !== null;
 // Uitpakken in Windows geeft soms een map in een map met dezelfde naam
 const echteMap = (map) => [map, path.join(map, path.basename(map)), path.join(map, NAAM)].find(heeftLijst) ?? null;
 function plekken() {
   const uit = new Set();
   for (const map of gewonePlekken()) {
-    let namen = []; try { namen = fs.readdirSync(map, { withFileTypes: true }).filter((d) => d.isDirectory() && /^English-Hub-Listening/i.test(d.name)).map((d) => d.name); } catch { continue; }
+    let namen = []; try { namen = fs.readdirSync(map, { withFileTypes: true }).filter((d) => d.isDirectory() && /^English-Hub-(?:Listening|[ABC][12]-)/i.test(d.name)).map((d) => d.name); } catch { continue; }
     for (const n of namen) { const m = echteMap(path.join(map, n)); if (m && !inMap(m, website)) uit.add(m); }
   }
   return [...uit];
@@ -63,9 +68,9 @@ const advies = () => path.join(path.dirname(website), NAAM);
 function leesMap(invoer) {
   const tekst = String(invoer ?? '').trim().replace(/^"(.*)"$/, '$1');
   if (!tekst || tekst.length > 400 || tekst.includes('\0') || !path.isAbsolute(tekst)) throw mis(`Vul het hele adres van de map in. Bijvoorbeeld: ${advies()}`);
-  // Je mag ook het bestand manifest.json zelf aanwijzen
-  const map = path.resolve(path.basename(tekst).toLowerCase() === LIJST ? path.dirname(tekst) : tekst), echt = echteMap(map);
-  if (!echt) throw mis(`In deze map staat geen ${LIJST}. Is de zip al uitgepakt? Kies de map waar ${LIJST} in staat.`);
+  // Je mag ook de lijst zelf aanwijzen, zoals manifest.json, of de map Leerlingen of Docent
+  const vanaf = path.resolve(/\.json$/i.test(tekst) ? path.dirname(tekst) : tekst), map = [Luisterset.LEERLING, Luisterset.DOCENT].includes(path.basename(vanaf)) ? path.dirname(vanaf) : vanaf, echt = echteMap(map);
+  if (!echt) throw mis(`In deze map staan geen luisterlessen. Is de zip al uitgepakt? Kies de map waar ${LIJST} in staat, of de map waar Leerlingen en Docent in staan.`);
   const vast = fs.realpathSync(echt);
   if (inMap(vast, fs.realpathSync(website))) throw mis('Deze map staat in de map van de website. Dan kan iedereen bij de antwoorden. Zet de map ernaast en kies hem opnieuw.');
   return vast;
@@ -83,13 +88,14 @@ function leesBestand(map, pad, [plek, soort, wat]) {
   const staat = fs.statSync(echt);
   if (!staat.isFile() || !staat.size) throw new Error(`“${pad}” is leeg.`);
   if (staat.size > GROOTST) throw new Error(`“${pad}” is groter dan 20 MB.`);
-  const inhoud = fs.readFileSync(echt);
+  let inhoud = fs.readFileSync(echt), logo = false;
+  if (soort === 'pdf') try { const met = Logo.zet(inhoud, soort); logo = met.aantal > 0; inhoud = met.inhoud; } catch { /* kunnen we de pdf niet lezen, dan blijft hij zoals hij is. De controle hieronder meldt het */ }
   if (soort !== 'json') { const open = Bestanden.opent(inhoud, soort); if (open && open.goed === false) throw new Error(`“${pad}” opent niet goed: ${open.uitleg}`); }
-  return { pad, op: echt, soort, inhoud, afdruk: crypto.createHash('sha256').update(inhoud).digest('hex') };
+  return { pad, op: echt, soort, inhoud, logo, afdruk: crypto.createHash('sha256').update(inhoud).digest('hex') };
 }
 
 // De gegevens moeten precies kloppen, want de pagina op het scherm gebruikt ze zonder ze te veranderen
-const VERBODEN = ['answers', 'correctchoice', 'explanation', 'modelanswer', 'acceptedanswers', 'transcript', 'teachernotes'];
+const VERBODEN = ['answers', 'correctchoice', 'explanation', 'modelanswer', 'acceptedanswers', 'transcript', 'teachernotes', 'solution', 'solutions'];
 const namenIn = (x) => (x && typeof x === 'object' ? [...(Array.isArray(x) ? [] : Object.keys(x)), ...Object.values(x).flatMap(namenIn)] : []);
 const isTekst = (x) => typeof x === 'string' && x.trim() !== '';
 const isStuk = (x, einde) => Number.isInteger(x?.startMs) && Number.isInteger(x?.endMs) && x.startMs >= 0 && x.startMs < x.endMs && x.endMs <= einde;
@@ -99,13 +105,15 @@ function keurVragen(l, s, d) {
   eis(!namenIn(s).some((k) => VERBODEN.includes(k.toLowerCase())), 'In de gegevens voor de leerling staan ook antwoorden.');
   eis(vragen.length > 0 && nummers.every((n, i) => n === i + 1) && new Set(ids).size === vragen.length, 'De nummers van de vragen kloppen niet.');
   eis(Array.isArray(s.instructions) && s.instructions.length > 0 && s.instructions.every((r) => Number.isInteger(r?.round) && isTekst(r.text) && Array.isArray(r.questionNumbers)) && JSON.stringify(s.instructions.flatMap((r) => r.questionNumbers)) === JSON.stringify(nummers), 'De luisterrondes passen niet bij de vragen.');
-  eis(isTekst(s.before) && ['title', 'task', 'help', 'extra', 'exitQuestion', 'reflection'].every((k) => isTekst(s.after?.[k])), 'Er ontbreekt een tekst voor of na het luisteren.');
+  // Na het luisteren: een gesprek op twee niveaus met een slotvraag, of een zin met een korte spreektaak (luisterset.js)
+  eis(isTekst(s.before) && (s.after?.target ? ['target', 'meaning', 'task', 'tone'] : ['title', 'task', 'help', 'extra', 'exitQuestion', 'reflection']).every((k) => isTekst(s.after?.[k])) && (!s.after.target || isStuk(s.after.toneReplay, l.audioDurationMs)), 'Er ontbreekt een tekst voor of na het luisteren.');
   eis(tekst.length > 1 && tekst.every((r) => isTekst(r?.speaker) && isTekst(r.text) && isStuk(r, l.audioDurationMs)), 'De luistertekst of de tijden daarin kloppen niet.');
-  eis(d.teacherNotes && typeof d.teacherNotes === 'object' && !Array.isArray(d.teacherNotes) && Object.entries(d.teacherNotes).every(([k, v]) => (k === 'replaySeconds' ? Array.isArray(v) && v.length === 2 && v.every(Number.isFinite) : typeof v === 'string')), 'De tips voor de docent kloppen niet.');
+  eis(d.teacherNotes && typeof d.teacherNotes === 'object' && !Array.isArray(d.teacherNotes) && Object.entries(d.teacherNotes).every(([k, v]) => (k.endsWith('Seconds') ? Array.isArray(v) && v.length === 2 && v.every(Number.isFinite) : typeof v === 'string')), 'De tips voor de docent kloppen niet.');
   eis(antwoorden.length === vragen.length, `Er zijn ${tel(vragen.length, 'vraag', 'vragen')} en ${tel(antwoorden.length, 'antwoord', 'antwoorden')}.`);
   for (const [i, q] of vragen.entries()) {
     const nr = `Vraag ${i + 1}`, x = antwoorden.filter((a) => a?.questionId === q?.id);
     if (!q || !isTekst(q.question) || !isTekst(q.id) || !['single-choice', 'short-answer'].includes(q.kind)) { fout.push(`${nr} is niet compleet.`); continue; }
+    eis([q.note, q.placeholder].every((t) => t === undefined || isTekst(t)), `${nr}: de aanwijzing ontbreekt.`);
     eis(q.points === 1, `${nr} is geen 1 punt waard.`);
     eis(isStuk(q.replay, l.audioDurationMs), `${nr} heeft geen goede tijd om terug te luisteren.`);
     if (x.length !== 1 || !isTekst(x[0].explanation)) { fout.push(`${nr} heeft geen antwoord met uitleg.`); continue; }
@@ -116,28 +124,38 @@ function keurVragen(l, s, d) {
   return fout;
 }
 
-function leesLes(map, x) {
-  const l = x && typeof x === 'object' ? x : {}, id = String(l.id ?? ''), titel = String(l.title ?? '').trim(), fout = [], vak = {};
+//   set   alleen bij een map met twee lijsten: de vragen en de antwoorden die luisterset.js al heeft omgezet
+function leesLes(map, x, set = null) {
+  const l = x && typeof x === 'object' ? x : {}, id = String(l.id ?? ''), titel = String(l.title ?? '').trim(), fout = [...(set?.fout ?? [])], vak = {};
   const eis = (goed, tekst) => { if (!goed) fout.push(tekst); };
   eis(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id) && id.length <= 100, 'Het ID van deze les klopt niet.');
   eis(titel && titel.length <= 140, 'De titel ontbreekt of is te lang.');
   eis(l.skill === 'listening', 'Dit is geen luisterles.');
   eis(Pakket.ERK.includes(l.cefr), 'Het ERK-niveau ontbreekt.');
-  eis(l.schoolType === 'vmbo' && Array.isArray(l.tracks) && l.tracks.length > 0 && l.tracks.every((t) => Object.hasOwn(RICHTING, t)) && [1, 2, 3, 4].includes(l.year), 'De schoolsoort of de klas klopt niet.');
+  if (set && !set.docent) return { id: id.slice(0, 100) || 'zonder ID', titel, l, fout, vak };
+  eis(l.schoolType === 'vmbo' && Array.isArray(l.tracks) && l.tracks.length > 0 && l.tracks.every((t) => Object.hasOwn(RICHTING, t)) && (set ? l.year === null : [1, 2, 3, 4].includes(l.year)), 'De schoolsoort of de klas klopt niet.');
   eis(l.language === 'nl' && l.audioLanguage === 'en', 'De taal van de les of de opname klopt niet.');
   eis(Number.isInteger(l.durationMinutes) && l.durationMinutes > 0 && l.durationMinutes <= 240 && Number.isInteger(l.audioDurationMs) && l.audioDurationMs >= 1000, 'De lestijd of de lengte van de opname ontbreekt.');
   eis(isTekst(l.summary) && isTekst(l.objective), 'De samenvatting of het leerdoel ontbreekt.');
-  for (const [soort, deel] of Object.entries(DELEN)) try { vak[soort] = leesBestand(map, l.files?.[soort], deel); } catch (f) { fout.push(f.message); }
+  for (const [soort, deel] of Object.entries(set ? Luisterset.DELEN : DELEN)) try { vak[soort] = leesBestand(map, l.files?.[soort], deel); } catch (f) { fout.push(f.message); }
   if (vak.audio) { const ms = Math.round(Mp3.duur(vak.audio.inhoud) ?? 0); if (Math.abs(ms - l.audioDurationMs) > 500) fout.push(`De opname duurt ${C.klok(ms)}, maar in de lijst staat ${C.klok(l.audioDurationMs || 0)}.`); }
+  if (set) {
+    if (namenIn(set.bron).some((k) => VERBODEN.includes(k.toLowerCase()))) fout.push('In de gegevens voor de leerling staan ook antwoorden.');
+    for (const [soort, gegevens_] of [['studentData', set.leerling], ['teacherData', set.docent]]) { const inhoud = Buffer.from(JSON.stringify(gegevens_), 'utf8'); vak[soort] = { pad: `${id}/${soort}`, op: null, soort: 'json', inhoud, afdruk: crypto.createHash('sha256').update(inhoud).digest('hex') }; }
+  }
   if (vak.studentData && vak.teacherData) { let s, d; try { s = alsJson(vak.studentData.inhoud); d = alsJson(vak.teacherData.inhoud); } catch { fout.push('De vragen of de antwoorden zijn beschadigd.'); } if (s && d) fout.push(...keurVragen(l, s, d)); }
   return { id: id.slice(0, 100) || 'zonder ID', titel, l, fout, vak };
 }
+function haalLijst(map, pad) {
+  const op = fs.realpathSync(path.join(map, pad)), naam = path.basename(pad);
+  if (!inMap(op, map)) throw mis(`${naam} wijst naar een plek buiten de map.`);
+  if (fs.statSync(op).size > 2 * 1024 * 1024) throw mis(`${naam} is te groot. Dit is niet de lijst die we verwachten.`);
+  try { return alsJson(fs.readFileSync(op)); } catch { throw mis(`${naam} is beschadigd. De computer kan de lijst niet lezen.`); }
+}
 function leesLijst(map) {
-  const op = path.join(map, LIJST); let bron;
-  if (fs.statSync(op).size > 2 * 1024 * 1024) throw mis(`${LIJST} is te groot. Dit is niet de lijst die we verwachten.`);
-  try { bron = alsJson(fs.readFileSync(op)); } catch { throw mis(`${LIJST} is beschadigd. De computer kan de lijst niet lezen.`); }
-  if (bron?.schema !== SCHEMA || !Array.isArray(bron.lessons) || !bron.lessons.length) throw mis(`Dit is geen lesmap met luisterlessen. In ${LIJST} staan andere gegevens dan we verwachten.`);
-  const lessen = bron.lessons.slice(0, 60).map((x) => leesLes(map, x)), ids = lessen.map((l) => l.id), paden = lessen.flatMap((l) => Object.values(l.vak).map((b) => b.pad));
+  const paar = heeftManifest(map) ? null : Luisterset.lijsten(map), bron = haalLijst(map, paar ? paar[0] : LIJST), set = paar && Luisterset.lees(bron, haalLijst(map, paar[1]));
+  if (paar ? !set : bron?.schema !== SCHEMA || !Array.isArray(bron.lessons) || !bron.lessons.length) throw mis(`Dit is geen lesmap met luisterlessen. In ${paar ? path.basename(paar[0]) : LIJST} staan andere gegevens dan we verwachten.`);
+  const lessen = set ? set.slice(0, 60).map((x) => leesLes(map, x.l, x)) : bron.lessons.slice(0, 60).map((x) => leesLes(map, x)), ids = lessen.map((l) => l.id), paden = lessen.flatMap((l) => Object.values(l.vak).map((b) => b.pad));
   for (const l of lessen) {
     if (ids.filter((x) => x === l.id).length > 1) l.fout.push('Dit ID staat twee keer in de lijst.');
     if (Object.values(l.vak).some((b) => paden.filter((p) => p === b.pad).length > 1)) l.fout.push('Een bestand van deze les hoort ook bij een andere les.');
@@ -150,7 +168,7 @@ function leesLijst(map) {
 
 const sleutelVan = (id) => `listening/${id}`, bron = (id) => Collectie.bronRij(sleutelVan(id));
 const net = (l) => `${Collectie.naamDeel(l.titel)} (${l.l.cefr})`;
-const delenVan = (l) => Object.entries(DELEN).filter(([, d]) => d[3]).map(([soort, [, , , rol, naam]]) => ({ sleutel: `${rol}:${naam}`, rol, naam: `${net(l)} - ${naam}`, inhoud: l.vak[soort].inhoud }));
+const delenVan = (l) => Object.entries(DELEN).filter(([soort, d]) => d[3] && l.vak[soort]).map(([soort, [, , , rol, naam]]) => ({ sleutel: `${rol}:${naam}`, rol, naam: `${net(l)} - ${naam}`, inhoud: l.vak[soort].inhoud }));
 // De voorbeelden horen bij het werkblad. Is dat veranderd, dan gebruiken we de oude plaatjes niet.
 const platenVan = (l) => { const v = Collectie.klaar(sleutelVan(l.id)); return v && v.van.pdf === l.vak.worksheetPdf.afdruk ? v.platen.map((p, i) => ({ sleutel: `voorbeeld:${i + 1}`, naam: `${l.id}-${i + 1}.jpg`, tekst: p.tekst, inhoud: Collectie.extra(`voorbeelden/${p.bestand}`) })).filter((p) => p.inhoud) : []; };
 const merk = (l) => crypto.createHash('sha256').update(JSON.stringify([l.l, Object.entries(l.vak).map(([soort, b]) => [soort, b.afdruk])])).digest('hex').slice(0, 32);
@@ -177,17 +195,17 @@ function stap(l) {
 function kijk(invoer) {
   const map = leesMap(invoer), lessen = leesLijst(map);
   Collectie.vergeet();
-  const uit = lessen.map((l) => ({ id: l.id, titel: l.titel, voor: [l.l.cefr, l.l.schoolType, (l.l.tracks ?? []).join('/'), l.l.year && `klas ${l.l.year}`].filter(Boolean).join(', '), opname: l.l.audioDurationMs ? C.klok(l.l.audioDurationMs) : '', bestanden: Object.keys(l.vak).length, vragen: l.fout.length ? 0 : l.l.maxScore, fout: l.fout, ...stap(l) }));
-  return { map, rijen: uit, bestanden: uit.reduce((n, r) => n + r.bestanden, 0), goed: uit.filter((r) => r.stand !== 'fout').length };
+  const uit = lessen.map((l) => ({ id: l.id, titel: l.titel, voor: [l.l.cefr, l.l.schoolType, l.l.tracks?.length < 3 && l.l.tracks.join('/'), l.l.year && `klas ${l.l.year}`].filter(Boolean).join(', '), opname: l.l.audioDurationMs ? C.klok(l.l.audioDurationMs) : '', bestanden: Object.values(l.vak).filter((b) => b.op).length, vragen: l.fout.length ? 0 : l.l.maxScore, fout: l.fout, ...stap(l) }));
+  return { map, rijen: uit, bestanden: uit.reduce((n, r) => n + r.bestanden, 0), goed: uit.filter((r) => r.stand !== 'fout').length, logos: lessen.flatMap((l) => Object.values(l.vak)).filter((b) => b.logo).length };
 }
 
 
 // ==================== INLEZEN ====================
 
 const gegevens = ({ l }) => ({
-  soort: 'les', erk: [l.cefr], vaardigheden: ['Listening'], schoolsoorten: [...new Set(l.tracks.map((t) => RICHTING[t]))], leerjaren: [l.year], lessen: 1, duur: l.durationMinutes, punten: l.maxScore,
+  soort: 'les', erk: [l.cefr], vaardigheden: ['Listening'], schoolsoorten: [...new Set(l.tracks.map((t) => RICHTING[t]))], leerjaren: l.year ? [l.year] : [], lessen: 1, duur: l.durationMinutes, punten: l.maxScore,
   samenvatting: kap(l.summary.trim(), 220), doelen: [kap(l.objective.trim(), 200)], zoekwoorden: [...(Array.isArray(l.searchTerms) ? l.searchTerms : []).filter(isTekst).map((t) => kap(t.trim(), 200)), 'luisteren', 'luisterles', 'dialogue'].slice(0, 20),
-  fasen: FASEN.reduce((n, [, min]) => n + min, 0) === l.durationMinutes ? FASEN.map(([naam, min, wat]) => ({ naam, min, wat, les: 1 })) : [], werkvormen: ['Tweetallen', 'Klassikaal', 'Rollenspel'],
+  fasen: FASEN.reduce((n, [, min]) => n + min, 0) === l.durationMinutes ? FASEN.map(([naam, min, wat]) => ({ naam, min, wat, les: 1 })) : [], werkvormen: l.werkvormen ?? ['Tweetallen', 'Klassikaal', 'Rollenspel'],
   nodig: 'Geluid in de klas. Een werkblad per leerling, of de vragen op het scherm.', rechten: { maker: 'English Hub', bron: STEMMEN, akkoord: false },
 });
 // Na publicatie is het werkblad gratis voor leerlingen, maar alleen als de pdf door de controle komt. Voor de rest zetten we niets: dan blijft de
@@ -226,9 +244,9 @@ function lees(ik, invoer) {
   return uit;
 }
 // Van welke werkbladen zijn er nog geen plaatjes? Dit gebruikt hulp/luisterlessen-lezen.js.
-const voorVoorbeelden = (invoer) => leesLijst(leesMap(invoer)).filter((l) => !l.fout.length && !platenVan(l).length).map((l) => ({ sleutel: sleutelVan(l.id), id: l.id, titel: l.titel, pad: l.vak.worksheetPdf.op, afdruk: l.vak.worksheetPdf.afdruk }));
+const voorVoorbeelden = (invoer) => leesLijst(leesMap(invoer)).filter((l) => !l.fout.length && !platenVan(l).length).map((l) => ({ sleutel: sleutelVan(l.id), id: l.id, titel: l.titel, pad: l.vak.worksheetPdf.op, met: l.vak.worksheetPdf.logo ? l.vak.worksheetPdf.inhoud : null, afdruk: l.vak.worksheetPdf.afdruk }));
 // Zijn er meer lesmappen? Dan staat de map met de meeste nieuwe lessen vooraan.
-const aantalNieuw = (map) => { try { return alsJson(fs.readFileSync(path.join(map, LIJST))).lessons.filter((l) => !bron(l?.id)).length; } catch { return 0; } };
+const aantalNieuw = (map) => { try { const paar = heeftManifest(map) ? null : Luisterset.lijsten(map), lijst = haalLijst(map, paar ? paar[0] : LIJST); return (paar ? Luisterset.ids(lijst) : lijst.lessons.map((l) => l?.id)).filter((id) => !bron(id)).length; } catch { return 0; } };
 const stand = () => ({ plekken: plekken().map((map) => [map, aantalNieuw(map)]).sort((a, b) => b[1] - a[1]).map(([map]) => map), advies: advies(), aantal: rij("SELECT COUNT(*) AS n FROM winkel_bronnen WHERE collectie = 'listening'").n, verwacht: Bronnen.COLLECTIES.listening.verwacht });
 const zin = (uit) => [uit.nieuw.length && `${tel(uit.nieuw.length, 'luisterles', 'luisterlessen')} erbij als concept`, uit.aangevuld.length && `${tel(uit.aangevuld.length, 'les', 'lessen')} aangevuld`, uit.zelfde.length && `${tel(uit.zelfde.length, 'les was', 'lessen waren')} er al`, uit.conflicten.length && `${tel(uit.conflicten.length, 'les', 'lessen')} met rust gelaten, want de les in de bibliotheek is anders`, uit.fouten.length && `${tel(uit.fouten.length, 'les', 'lessen')} niet ingelezen`].filter(Boolean).join(', ');
 

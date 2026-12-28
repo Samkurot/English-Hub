@@ -44,11 +44,16 @@ const stukknop = (van, tot, waarvan) => h`<button type="button" class="knop lijn
 // ==================== VOOR IN DE KLAS ====================
 
 function vraag(q) {
-  const nr = h`<span class="lnr">${q.number}</span>`;
+  const nr = h`<span class="lnr">${q.number}</span>`, tip = q.note && h`<p class="ltip">${q.note}</p>`;   // een aanwijzing die ook voor de vragen eronder geldt
   return q.kind === 'single-choice'
-    ? h`<li class="lvraag" data-nr="${q.number}"><fieldset><legend>${nr}<span>${q.question}</span></legend>${Object.entries(q.options).map(([letter, tekst]) => h`<label class="wkeuze"><input type="radio" name="vraag-${q.number}" value="${letter}" autocomplete="off"><span><b>${letter}</b> <span class="lkeuzetekst">${tekst}</span></span></label>`)}</fieldset></li>`
-    : h`<li class="lvraag" data-nr="${q.number}"><label class="lkort" for="vraag-${q.number}">${nr}<span>${q.question}</span></label><input type="text" id="vraag-${q.number}" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Kort antwoord"></li>`;
+    ? h`<li class="lvraag" data-nr="${q.number}">${tip}<fieldset><legend>${nr}<span>${q.question}</span></legend>${Object.entries(q.options).map(([letter, tekst]) => h`<label class="wkeuze"><input type="radio" name="vraag-${q.number}" value="${letter}" autocomplete="off"><span><b>${letter}</b> <span class="lkeuzetekst">${tekst}</span></span></label>`)}</fieldset></li>`
+    : h`<li class="lvraag" data-nr="${q.number}">${tip}<label class="lkort" for="vraag-${q.number}">${nr}<span>${q.question}</span></label><input type="text" id="vraag-${q.number}" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${q.placeholder ?? 'Kort antwoord'}"></li>`;
 }
+// Na het luisteren. Een les heeft een gesprek op twee niveaus met een slotvraag, of een zin uit het gesprek met een korte spreektaak.
+const oefenen = (a) => (a.target
+  ? h`<div class="loefen"><div class="kaart"><h3>Zeg het in het Engels</h3><p class="lzin"><strong lang="en">${a.target}</strong> <span>${a.meaning}</span></p><p>${a.task}</p></div><div class="kaart"><h3>Extra: luister naar de toon</h3><p>${a.tone}</p>${a.toneReplay && stukknop(a.toneReplay.startMs, a.toneReplay.endMs, 'de extra vraag')}</div></div>`
+  : h`<h3>${a.title}</h3><div class="loefen"><div class="kaart"><h4>Basis</h4><p>${a.task}</p><p><strong>Hulp:</strong> ${a.help}</p></div><div class="kaart"><h4>Extra uitdaging</h4><p>${a.extra}</p></div></div>
+      <h3>Tot slot</h3><ul class="punten"><li>${a.exitQuestion}</li><li>${a.reflection}</li></ul>`);
 const RONDE = { 1: ['Eerste keer luisteren', 'Waar gaat het over?'], 2: ['Tweede keer luisteren', 'Let op de details'] };
 
 function les(item, mag, rechten, waar) {
@@ -68,8 +73,7 @@ function les(item, mag, rechten, waar) {
     ${stappen.length > 0 && h`<nav class="lstappen" aria-label="Stappen van de les" hidden><ol>${stappen.map((s, n) => h`<li><button type="button" data-naar="${n + 1}"><span class="lstapnr">${n + 1}</span><span>${s}</span></button></li>`)}</ol></nav>`}
     ${rondes.map((r, n) => stap(n + 1, RONDE[r.round]?.[1], h`<p class="lopdracht">${r.text}</p>${heel()}<ol class="lvragen">${o.questions.filter((q) => r.questionNumbers.includes(q.number)).map(vraag)}</ol>`))}
     ${mag.opdracht && stap(rondes.length + 1, 'Vergelijk je antwoorden. Twijfel je? Luister het stukje terug.', h`<ol class="lvragen">${o.questions.map((q) => h`<li class="lvraag lnabespreken"><div><p class="lkort"><span class="lnr">${q.number}</span><span>${q.question}</span></p><p class="ljij" data-antwoord="${q.number}" hidden></p></div>${stukknop(q.replay.startMs, q.replay.endMs, `vraag ${q.number}`)}</li>`)}</ol>`)}
-    ${mag.opdracht && stap(rondes.length + 2, null, h`<h3>${a.title}</h3><div class="loefen"><div class="kaart"><h4>Basis</h4><p>${a.task}</p><p><strong>Hulp:</strong> ${a.help}</p></div><div class="kaart"><h4>Extra uitdaging</h4><p>${a.extra}</p></div></div>
-      <h3>Tot slot</h3><ul class="punten"><li>${a.exitQuestion}</li><li>${a.reflection}</li></ul>`)}
+    ${mag.opdracht && stap(rondes.length + 2, a.target && 'Werk in tweetallen', oefenen(a))}
     <p class="lstemmen">De gesprekken zijn nagespeeld met computerstemmen${p.luister.accent && ` (${p.luister.accent.replace(/^Verschillende/, 'verschillende')})`}. Wat je hier invult, blijft op dit apparaat en is weg als je de pagina sluit.</p>
     ${mag.docent && h`<p class="ldocentlink"><a class="link" href="${waar.plek}/docent">Voor de docent: antwoorden, tips en luistertekst ${i('pijl')}</a></p>`}
   </div>` });
@@ -77,18 +81,22 @@ function les(item, mag, rechten, waar) {
 
 // ==================== VOOR DE DOCENT ====================
 
-// De koppen zijn dezelfde als in de docentenhandleiding op papier
-const TIPS = [['kind', 'Over de opname'], ['focus', 'Luisterdoel'], ['coach', 'Na de eerste keer luisteren'], ['support', 'Hulp voor basis'], ['tips', 'Gericht terugluisteren'], ['feedback', 'Nabespreking'], ['plus', 'Extra voor kader'], ['slot', 'Slotvraag'], ['sample', 'Voorbeeld in het Engels']];
+// De koppen zijn dezelfde als in de docentenhandleiding op papier. De eerste zes zijn van de lessen met twee lijsten (luisterset.js).
+const TIPS = [['start', 'Voor het luisteren'], ['eerste', 'Eerste keer luisteren'], ['tweede', 'Tweede keer luisteren'], ['terug', 'Terugluisteren'], ['toon', 'Extra: de toon'], ['oefen', 'Samen oefenen'],
+  ['kind', 'Over de opname'], ['focus', 'Luisterdoel'], ['coach', 'Na de eerste keer luisteren'], ['support', 'Hulp voor basis'], ['tips', 'Gericht terugluisteren'], ['feedback', 'Nabespreking'], ['plus', 'Extra voor kader'], ['slot', 'Slotvraag'], ['sample', 'Voorbeeld in het Engels']];
 
 function docent(item, mag, rechten, waar) {
   const o = L.opdracht(item), d = L.docent(item), { p } = item, n = d.teacherNotes, max = o.questions.reduce((s, q) => s + q.points, 0), bij = new Map(d.answers.map((x) => [x.questionId, x]));
-  const [van, tot] = Array.isArray(n.replaySeconds) ? n.replaySeconds : [], bestanden = item.bestanden.filter((b) => waar.concept || T.bestandenVoor(rechten, item).has(b.id));
+  // Waar begint een zin? We schrijven de tijd net zo op als op het papier van deze les: gewoon afgerond, of naar beneden.
+  const begin = (ms) => C.klok(d.floorTimes ? Math.floor(ms / 1000) * 1000 : ms);
+  // Bij twee tips hoort een stukje uit de opname
+  const terug = (k) => { const [van, tot] = { tips: n.replaySeconds, toon: n.toonSeconds }[k] ?? []; return Number.isFinite(van) && mag.opname && stukknop(van * 1000, tot * 1000, `${begin(van * 1000)} tot ${C.klok(tot * 1000)}`); }, bestanden = item.bestanden.filter((b) => waar.concept || T.bestandenVoor(rechten, item).has(b.id));
   const antwoord = (q) => {
     const x = bij.get(q.id), ook = (x.acceptedAnswers ?? []).filter((t) => t !== x.modelAnswer);
     return h`<li class="lvraag lantwoord"><div><p class="lkort"><span class="lnr">${q.number}</span><span>${q.question}</span></p>
         <p class="lgoed"><strong>${x.correctChoice ? h`${x.correctChoice}. ${q.options[x.correctChoice]}` : x.modelAnswer}</strong></p>
         ${ook.length > 0 && h`<p class="look"><span>Ook goed:</span> ${ook.join(', ')}</p>`}
-        <p class="zacht">${x.explanation} (${C.klok(q.replay.startMs)} tot ${C.klok(q.replay.endMs)})</p></div>
+        <p class="zacht">${x.explanation} (${begin(q.replay.startMs)} tot ${C.klok(q.replay.endMs)})</p></div>
       <div class="lnakijk">${mag.opname && stukknop(q.replay.startMs, q.replay.endMs, `vraag ${q.number}`)}<label class="wkeuze lvink" hidden><input type="checkbox" data-punten="${q.points}" autocomplete="off"><span>Goed<span class="verborgen">: vraag ${q.number}</span></span></label></div></li>`;
   };
   return pagina({ titel: `${item.titel}: voor de docent | English Hub`, pad: `${waar.plek}/docent`, noindex: true, rechten, klas: 'wluister', stijl: STIJL, scripts: SCRIPT, actief: bijVak('Listening'), inhoud: h`<div class="breed" id="luisterles">
@@ -106,12 +114,12 @@ function docent(item, mag, rechten, waar) {
       <noscript><p><a class="knop" href="${waar.cijfer}">Reken punten om in Grade Studio</a></p></noscript></section>
     <section class="wsectie" id="lesverloop" aria-labelledby="k-verloop"><h2 id="k-verloop">Lesverloop en tips</h2>
       ${p.fasen.length > 0 && h`<ol class="wfasen">${p.fasen.map((f) => h`<li><span class="wmin"><strong>${f.min}</strong> min</span><div><h3>${f.naam}</h3><p>${f.wat}</p></div></li>`)}</ol>`}
-      <dl class="ltips">${TIPS.filter(([k]) => n[k]).map(([k, kop]) => h`<div><dt>${kop}</dt><dd><p${k === 'sample' && h` lang="en"`}>${n[k]}</p>${k === 'tips' && Number.isFinite(van) && mag.opname && stukknop(van * 1000, tot * 1000, `${C.klok(van * 1000)} tot ${C.klok(tot * 1000)}`)}</dd></div>`)}</dl></section>
+      <dl class="ltips">${TIPS.filter(([k]) => n[k]).map(([k, kop]) => h`<div><dt>${kop}</dt><dd><p${k === 'sample' && h` lang="en"`}>${n[k]}</p>${terug(k)}</dd></div>`)}</dl></section>
     <section class="wsectie" id="luistertekst" aria-labelledby="k-tekst"><h2 id="k-tekst">Engelse luistertekst</h2><p>Laat de tekst pas na het luisteren zien.</p>
-      <ol class="ltekst" lang="en">${d.transcript.map((r) => h`<li><span class="ltekst-tijd">${C.klok(r.startMs)}</span><strong>${r.speaker}</strong><span>${r.text}</span></li>`)}</ol></section>
+      <ol class="ltekst" lang="en">${d.transcript.map((r) => h`<li><span class="ltekst-tijd">${begin(r.startMs)}</span><strong>${r.speaker}</strong><span>${r.text}</span></li>`)}</ol></section>
     <section class="wsectie" id="bestanden" aria-labelledby="k-best"><h2 id="k-best">Bestanden</h2>
       <ul class="wbestanden">${bestanden.map((b) => h`<li><div><p class="bnaam">${b.wat || b.naam}</p><p class="bmaat">${[C.NAAM[b.soort], b.paginas && meervoud(b.paginas, 'pagina', 'pagina’s'), C.mb(b.grootte)].filter(Boolean).join(', ')}</p></div><a class="knop lijn" href="${waar.bestand(b)}" download aria-label="Download ${b.wat || b.naam}, ${C.NAAM[b.soort]}">${i('download')}Download</a></li>`)}</ul></section>
-    <p class="lstemmen">De stemmen en de geluiden om de gesprekken heen zijn met de computer gemaakt. De accenten zijn oefenvoorbeelden.</p>
+    <p class="lstemmen">De stemmen en de geluiden om de gesprekken heen zijn met de computer gemaakt.${p.luister.accent && ' De accenten zijn oefenvoorbeelden.'}</p>
   </div>` });
 }
 

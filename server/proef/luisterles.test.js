@@ -209,6 +209,9 @@ test('L10. Zonder jouw keuze is een opname nooit open. Ook niet als je hem verva
 
 test('L11. De speler krijgt een kopie met hetzelfde geluid. Deelverzoeken worden goed gelezen', () => {
   const bron = stilte(20, 5), gelijk = Mp3.maakGelijk(bron); assert.equal(Mp3.duur(gelijk), Mp3.duur(bron)); assert.equal(Mp3.maakGelijk(Buffer.from('geen geluid')), null);
+  // Een kleiner soort mp3 (MPEG 2), met een titel ervoor en een druk stukje dat ruimte leent van het stukje ervoor
+  const klein = stilte2(20, 5), titel = Buffer.concat([Buffer.from([0x49, 0x44, 0x33, 4, 0, 0, 0, 0, 2, 0]), Buffer.alloc(256)]), kopie = Mp3.maakGelijk(Buffer.concat([titel, klein])); assert.equal(Mp3.duur(klein), 19992); assert.equal(Mp3.duur(kopie), 19992);
+  const half = Buffer.from(klein); half[192 * 3 + 4] = 40; const m = Mp3.lees(half); assert.equal(m.stukken[3].begin, 3 * (192 - 13) - 40, 'acht bits zeggen hoeveel het leent'); assert.equal(Mp3.lees(Buffer.concat([klein.subarray(0, 192), stilte(1)])), null, 'twee soorten door elkaar lezen we niet');
   assert.deepEqual([L.deel('bytes=0-9', 100), L.deel('bytes=90-', 100), L.deel('bytes=-5', 100), L.deel('bytes=50-500', 100), L.deel(undefined, 100), L.deel('bytes=0-1,5-6', 100), L.deel('bytes=100-', 100), L.deel('bytes=9-3', 100)], [[0, 9], [90, 99], [95, 99], [50, 99], null, null, false, false]);
 });
 
@@ -226,4 +229,88 @@ test('L12. Een tweede lesmap komt naast de eerste te staan. De eerste lessen ver
   await publiceer(l); assert.match(slug(l), /^mila-in-het-cafe/); assert.deepEqual(await vind('cafe', '/'), [slug(l)]);
   const b = await metKop(hub.bezoeker(), `/werkblad/${slug(l)}.pdf`); assert.equal(b.status, 200); assert.ok(b.koppen.get('content-disposition').includes(encodeURIComponent('Mila in het café')));
   for (const rol of ['audio', 'handleiding', 'handleiding-docx', 'werkblad-docx']) assert.ok((await metKop(hub.bezoeker(), `/download/${versie(l)}/${bestandVan(l, rol)}`)).status >= 300, rol);
+});
+
+// ==================== EEN MAP MET TWEE LIJSTEN ====================
+
+// Een ander soort pakket, zoals English-Hub-A1-Lang: geen manifest.json, maar één lijst met vragen en één lijst met antwoorden.
+// De opnames zijn van het kleinere soort mp3 (MPEG 2). In de pdf's staat het oude logo.
+const SET = [{ nr: '01', titel: 'Een nieuwe kat?', soorten: ['choice', 'short', 'choice'] }, { nr: '02', titel: 'De zolder', soorten: ['choice', 'match', 'match', 'match'] }, { nr: '03', titel: 'Soep maken', soorten: ['choice', 'order', 'order'] }].map((l) => ({ ...l, id: `a1-proef-${l.nr}`, map: `${l.nr}-${l.titel.replace(/[^a-z]+/gi, '-').replace(/-$/, '')}` }));
+const BAK = ['Onder het raam', 'Op de kast', 'In de doos', 'Naast de deur'];
+function stilte2(seconden, extra) { const blok = Buffer.alloc(192); blok.set([0xff, 0xf3, 0x84, 0xc0]); blok[60] = extra; return Buffer.concat(Array(Math.round(seconden * 24000 / 576)).fill(blok)); }
+const VORM = 'n\n1 2 m\n9 2 l\n9.5 2 10 2.5 10 3 c\nh\n', OUD_LOGO = `q\n.098039 .298039 .619608 rg\n${VORM}f*\nQ\nq\n0 .423529 .388235 rg\n1 1 1 RG\n1 w\n${VORM}B*\nQ\nq\n1 1 1 RG\n1.3 w\nn 3 4 m 8 4 l S\nQ\n.066667 .176471 .278431 rg\nBT 1 0 0 1 56 780 Tm /F1 12.4 Tf 14.88 TL (English Hub) Tj T* ET\n`;
+const pdfMetLogo = (tekst) => pdf(`${tekst}) Tj ET\n${OUD_LOGO}BT /F1 9 Tf 60 40 Td (einde`);
+function maakSet(doel, verander = {}) {
+  const lessen = SET.map((l, n) => {
+    const vragen = l.soorten.map((kind, i) => ({ number: i + 1, prompt: `Proefvraag ${l.nr}.${i + 1}`, kind, options: kind === 'choice' ? ['Een kat', 'Een vis', 'Het regent.'] : [] }));
+    const zinnen = Array.from({ length: 6 }, (_, i) => ({ speaker: i % 2 ? 'Kim' : 'Sam', text: `GEHEIM line ${i + 1} of ${l.nr}.`, begin: 1.64 + i * 3, end: 3.8 + i * 3 }));
+    const s = { number: l.nr, id: `A1-Proef-${l.nr}`, title: l.titel, aim: 'Ik herken een plek in een kort gesprek.', tactic: 'Let op de plek.', starter: 'Wat zie je op zolder?', target: 'Can you help me?', help: 'Kun je me helpen?', transfer: 'Vraag je buur om hulp.', tonePrompt: 'Hoe klinkt Sam?', audio: `${l.map}/A1-Proef-${l.nr}.mp3`, worksheet: `${l.map}/A1-Proef-${l.nr}-Werkblad.pdf`, durationSeconds: 20.02, questions: vragen, ...(l.soorten.includes('match') && { bank: BAK }), ...(l.soorten.includes('order') && { order: 'Schrijf bij vraag 2 en 3 een 1 of 2.' }) };
+    const d = { id: s.id, title: l.titel, teacherSheet: `Per-gesprek/A1-Proef-${l.nr}-Docent.pdf`, tone: { prompt: s.tonePrompt, time: 1.64, example: 'GEHEIM Sam klinkt blij.' }, transcript: zinnen, answers: vragen.map((q, i) => ({ number: q.number, startSeconds: zinnen[i].begin, solution: q.kind === 'choice' ? (i ? 'C. Het regent.' : 'B. Een vis') : q.kind === 'match' ? `${'DAC'[i - 1]}. ${BAK['DAC'.charCodeAt(i - 1) - 65]}.` : 'GEHEIM drie. Ook goed is 3.' })) };
+    verander.leerling?.(s, n); verander.docent?.(d, n);
+    for (const m of [`Leerlingen/${l.map}`, 'Docent/Per-gesprek']) fs.mkdirSync(path.join(doel, m), { recursive: true });
+    fs.writeFileSync(path.join(doel, 'Leerlingen', l.map, `A1-Proef-${l.nr}.mp3`), stilte2(20, n + 1)); fs.writeFileSync(path.join(doel, 'Leerlingen', l.map, `A1-Proef-${l.nr}-Werkblad.pdf`), pdfMetLogo(`Werkblad proef ${l.nr}`)); fs.writeFileSync(path.join(doel, 'Docent/Per-gesprek', `A1-Proef-${l.nr}-Docent.pdf`), pdfMetLogo(`GEHEIM blad ${l.nr}`));
+    return [s, d];
+  });
+  const kop = { level: 'A1', skill: 'listening', audioLanguage: 'en', instructionLanguage: 'nl' };
+  fs.writeFileSync(path.join(doel, 'Leerlingen/Listening-A1-opdrachten.json'), JSON.stringify({ ...kop, lessons: lessen.map(([s]) => s) })); fs.writeFileSync(path.join(doel, 'Docent/Listening-A1-antwoorden.json'), JSON.stringify({ ...kop, lessons: lessen.map(([, d]) => d) }));
+  return doel;
+}
+const setLes = (l) => ({ id: l.id });
+
+test('L13. Een map met twee lijsten wordt omgezet naar gewone luisterlessen. Er komt niets bij en er valt niets weg', async () => {
+  const set = maakSet(path.join(plek, 'English-Hub-A1-Proef')), geteld = telling(), k = await ik.maak('winkel/luisterlessen/kijk', { map: set });
+  assert.deepEqual(k.rijen.map((r) => [r.titel, r.stand, r.voor, r.opname, r.bestanden, r.vragen]), SET.map((l) => [l.titel, 'nieuw', 'A1, vmbo', '0:20', 3, l.soorten.length])); assert.equal(k.logos, 6); assert.equal(telling(), geteld);
+  // Je mag ook een van de lijsten aanwijzen, of de map Leerlingen of Docent
+  for (const pad of ['Leerlingen', 'Docent', 'Leerlingen/Listening-A1-opdrachten.json']) assert.equal(Lessen.kijk(path.join(set, pad)).goed, 3, pad);
+  const uit = Lessen.lees(wie, set); assert.deepEqual([uit.nieuw.length, uit.fouten, uit.conflicten, uit.nieuw.flatMap((x) => x.let_op)], [3, [], [], []]); const na = telling(); assert.equal(Lessen.lees(wie, set).zelfde.length, 3); assert.equal(telling(), na);
+  const les = (l) => { const w = werkVan(setLes(l)), p = w.pakket; return { w, p, o: JSON.parse(Bestanden.lees(p.luister.leerling)), d: JSON.parse(Bestanden.lees(p.luister.docent)) }; };
+  for (const [n, l] of SET.entries()) {
+    const { p, o, d } = les(l), s = JSON.parse(fs.readFileSync(path.join(set, 'Leerlingen/Listening-A1-opdrachten.json'))).lessons[n], a = JSON.parse(fs.readFileSync(path.join(set, 'Docent/Listening-A1-antwoorden.json'))).lessons[n];
+    assert.deepEqual([p.erk, p.schoolsoorten, p.leerjaren, p.punten, p.fasen, p.rechten.akkoord], [['A1'], ['vmbo-bb', 'vmbo-kb', 'vmbo-gt'], [], l.soorten.length, [], false], 'de klas staat niet in de bron, dus vullen we die niet in');
+    assert.deepEqual(Object.values(p.rollen).sort(), ['audio', 'handleiding', 'werkblad-pdf']); assert.deepEqual(p.doelen, [s.aim]);
+    assert.deepEqual([o.before, o.after.target, o.after.meaning, o.after.task, o.after.tone], [s.starter, s.target, s.help, s.transfer, s.tonePrompt]); assert.deepEqual(o.questions.map((q) => [q.number, q.question]), s.questions.map((q) => [q.number, q.prompt]));
+    assert.deepEqual(d.transcript, a.transcript.map((r) => ({ speaker: r.speaker, text: r.text, startMs: Math.round(r.begin * 1000), endMs: Math.round(r.end * 1000) })));
+    for (const [i, q] of o.questions.entries()) { const x = d.answers[i], bron = a.answers[i].solution; assert.equal(x.explanation, `Je hoort: “${a.transcript[i].text}”`); assert.deepEqual(q.replay, { startMs: 1640 + i * 3000, endMs: 4100 + i * 3000 }); if (q.options) assert.equal(`${x.correctChoice}. ${q.options[x.correctChoice]}`.replace(/\.$/, ''), bron.replace(/\.$/, '')); else assert.equal(x.modelAnswer, bron); }
+    assert.ok(!/GEHEIM|solution|correctChoice|transcript/.test(JSON.stringify(o)), 'bij de vragen zit geen antwoord');
+  }
+  const [een, twee, drie] = SET.map((l) => les(l).o.questions);
+  assert.deepEqual(Object.values(een[0].options), ['Een kat', 'Een vis', 'Het regent.']); assert.ok(twee.slice(1).every((q) => JSON.stringify(Object.values(q.options)) === JSON.stringify(BAK))); assert.deepEqual(drie.map((q) => [q.kind, q.note]), [['single-choice', undefined], ['short-answer', 'Schrijf bij vraag 2 en 3 een 1 of 2.'], ['short-answer', undefined]]);
+});
+
+test('L14. Op de kopieën staat het logo van de website. De lesmap zelf verandert niet, en de opname is precies dezelfde', () => {
+  const Logo = require('../winkel/logo'), set = path.join(plek, 'English-Hub-A1-Proef'), [l] = SET, vak = path.join(set, 'Leerlingen', l.map), haal = (rol) => Bestanden.lees(require('../winkel/pakket').bestandRij(bestandVan(setLes(l), rol)).afdruk), blad = fs.readFileSync(path.join(vak, `A1-Proef-${l.nr}-Werkblad.pdf`));
+  assert.match(blad.toString('latin1'), /\.098039 \.298039/, 'in de lesmap staat het oude logo nog'); assert.equal(Logo.zet(blad, 'pdf').aantal, 1);
+  for (const rol of ['werkblad-pdf', 'handleiding']) assert.equal(Logo.zet(haal(rol), 'pdf').aantal, 0, rol); assert.ok(haal('werkblad-pdf').equals(Logo.zet(blad, 'pdf').inhoud));
+  assert.ok(haal('audio').equals(fs.readFileSync(path.join(vak, `A1-Proef-${l.nr}.mp3`))));
+  // Heeft iemand het logo al in de lesmap zelf vervangen? Dan is het nog steeds dezelfde les.
+  const zelf = maakSet(path.join(plek, 'English-Hub-A1-Zelf')); for (const x of SET) for (const pad of [`Leerlingen/${x.map}/A1-Proef-${x.nr}-Werkblad.pdf`, `Docent/Per-gesprek/A1-Proef-${x.nr}-Docent.pdf`]) { const op = path.join(zelf, pad); fs.writeFileSync(op, Logo.zet(fs.readFileSync(op), 'pdf').inhoud); }
+  const k = Lessen.kijk(zelf); assert.deepEqual([k.logos, ...k.rijen.map((r) => r.stand)], [0, 'zelfde', 'zelfde', 'zelfde']);
+});
+
+test('L15. Op het scherm: alle soorten vragen, een toonvraag met een stukje geluid, en alleen bij de docent de antwoorden', async () => {
+  const pagina = async (pad) => { const a = await metKop(ik, pad); assert.equal(a.status, 200, pad); return a.inhoud.toString('utf8'); }, id = (n) => lesId(setLes(SET[n]));
+  const zolder = await pagina(`/voorvertoning/${id(1)}/luisterles`); assert.ok(!/GEHEIM/.test(zolder)); assert.equal([...zolder.matchAll(/<input type="radio" name="vraag-/g)].length, 3 + 3 * 4); assert.match(zolder, /Can you help me\?/); assert.match(zolder, /Hoe klinkt Sam\?/); assert.match(zolder, /data-van="1640" data-tot="4100" data-wat="de extra vraag"/); assert.ok(!/undefined|Extra uitdaging|Tot slot/.test(zolder));
+  const soep = await pagina(`/voorvertoning/${id(2)}/luisterles`); assert.equal([...soep.matchAll(/class="ltip"/g)].length, 1); assert.equal([...soep.matchAll(/placeholder="Nummer"/g)].length, 2);
+  const doc = await pagina(`/voorvertoning/${id(0)}/luisterles/docent`); assert.match(doc, /GEHEIM drie\. Ook goed is 3\./); assert.match(doc, /GEHEIM Sam klinkt blij/); assert.match(doc, /\(0:04 tot 0:07\)/, 'net als op het docentenblad: 0:04,6 is daar 0:04'); assert.ok(!/undefined|Ook goed:<|oefenvoorbeelden/.test(doc));
+  assert.equal([...doc.matchAll(/\/api\/beheer\/bestanden\/[\w-]+\/download/g)].length, 3); assert.match(await pagina(`/voorvertoning/${id(0)}`), /<dd[^>]*>vmbo<|>vmbo</);
+  // Voor een bezoeker bestaat de les nog niet
+  for (const deel of ['', '/docent', '/opname.mp3']) assert.ok((await metKop(hub.bezoeker(), `/voorvertoning/${id(0)}/luisterles${deel}`)).status >= 300, deel);
+  // De opname van dit kleinere soort mp3 springt ook precies
+  const geluid = await metKop(ik, `/voorvertoning/${id(0)}/luisterles/opname.mp3`); assert.equal(geluid.koppen.get('content-type'), 'audio/mpeg'); assert.ok(Math.abs(Mp3.duur(geluid.inhoud) - 20000) < 100); const m = Mp3.lees(geluid.inhoud); assert.ok(m.info, 'de kopie is gemaakt'); assert.equal(m.hz, 24000);
+});
+
+test('L16. Klopt er iets niet in de twee lijsten? Dan komt die les er niet in', () => {
+  const geteld = telling(), stuk = (naam, verander, tekst) => { const r = Lessen.kijk(maakSet(path.join(plek, `set-${naam}`), verander)).rijen[0]; assert.equal(r.stand, 'fout', naam); assert.ok(r.fout.some((f) => tekst.test(f)), `${naam}: ${r.fout.join(' | ')}`); }, eerste = (doe) => (x, n) => { if (n === 0) doe(x); };
+  stuk('mist', { docent: eerste((d) => { d.id = 'A1-Proef-99'; }) }, /niet in de lijst met antwoorden/);
+  stuk('titel', { docent: eerste((d) => { d.title = 'Iets anders'; }) }, /andere titel/);
+  stuk('letter', { docent: eerste((d) => { d.answers[0].solution = 'A. Een vis'; }) }, /past niet bij de keuzes/);
+  stuk('tijd', { docent: eerste((d) => { d.answers[1].startSeconds = 3.3; }) }, /tijd hoort niet bij een zin/);
+  stuk('toon', { docent: eerste((d) => { d.tone.time = 99; }) }, /toon klopt niet/);
+  stuk('lek', { leerling: eerste((s) => { s.questions[1].solution = 'drie'; }) }, /ook antwoorden/);
+  stuk('soort', { leerling: eerste((s) => { s.questions[1].kind = 'essay'; }) }, /soort vraag die we niet kennen/);
+  stuk('duur', { leerling: eerste((s) => { s.durationSeconds = 65; }) }, /duurt 0:20, maar in de lijst staat 1:05/);
+  stuk('buiten', { leerling: eerste((s) => { s.audio = '../../goed/audio/01-Sound-camping.mp3'; }) }, /verwijzing die niet klopt/);
+  stuk('bak', { leerling: (s, n) => { if (n === 1) s.bank = BAK.slice(0, 2); if (n === 0) s.title = ''; } }, /titel/); assert.match(Lessen.kijk(path.join(plek, 'set-bak')).rijen[1].fout.join(' '), /past niet bij de keuzes/);
+  fs.writeFileSync(path.join(plek, 'set-bak/Docent/Listening-A1-antwoorden.json'), '{"level":"A2","lessons":[]}'); assert.throws(() => Lessen.kijk(path.join(plek, 'set-bak')), (f) => /geen lesmap met luisterlessen/.test(f.nl));
+  assert.equal(telling(), geteld);
 });
