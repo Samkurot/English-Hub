@@ -44,6 +44,13 @@ circle.wijzer { fill: #0c2340; stroke: #fff; }
 .schrijfrij td { height: 3rem; }
 .alleenprint { display: none; }
 
+#landenproject { margin-top: 2.5rem; }
+.projectvak { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; align-items: start; margin-top: 1rem; }
+.projectvak :is(h3, h4) { margin-top: 0; }
+.projectvak .knop { margin-block: 0.75rem 1.1rem; }
+.boekenlijst { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr)); gap: 0 1rem; list-style: none; padding: 0; margin: 0.4rem 0 0; }
+.boekenlijst a { display: flex; align-items: center; min-height: 2.75rem; text-decoration: underline; text-underline-offset: 0.2em; }
+
 @media (min-width: 68rem) {
   .landenvlak { grid-template-columns: 1fr; }
   .landzij { grid-template-columns: 1fr 1.15fr; }
@@ -51,7 +58,7 @@ circle.wijzer { fill: #0c2340; stroke: #fff; }
 }
 
 @media print {
-  .paginakop, .landenvlak, .vergelijkkop, .vergelijkvelden, .bronregel, .kop, .voet, .sla-over { display: none !important; }
+  .paginakop, .landenvlak, .vergelijkkop, .vergelijkvelden, #landenproject, .bronregel, .kop, .voet, .sla-over { display: none !important; }
   .alleenprint { display: block; }
   .printkop.alleenprint { display: grid; grid-template-columns: auto 1fr 14rem 8rem; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
   .printkop span { border-bottom: 1.5px solid #333; }
