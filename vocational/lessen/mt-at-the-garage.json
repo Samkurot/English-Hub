@@ -769,7 +769,7 @@
           "soort": "kies",
           "vraag": "What is a “courtesy car”?",
           "opties": [
-            { "id": "a", "tekst": "A very polite car driver", "uitleg": "“Courtesy” heeft met beleefdheid te maken, maar het gaat hier om een leenauto." },
+            { "id": "a", "tekst": "A driver who is always friendly to other people", "uitleg": "“Courtesy” heeft met beleefdheid te maken, maar het gaat hier om een leenauto." },
             { "id": "b", "tekst": "A car that you win", "uitleg": "Je leent de auto. Daarna breng je hem terug." },
             { "id": "c", "tekst": "A car that you can use while yours is at the garage" }
           ],
@@ -797,7 +797,7 @@
           "soort": "kies",
           "vraag": "Why does Omar call Ms Carter?",
           "opties": [
-            { "id": "a", "tekst": "Her car is ready.", "uitleg": "De auto is nog niet eens in de garage geweest." },
+            { "id": "a", "tekst": "Her car is ready, so she can collect it at one o’clock.", "uitleg": "De auto is nog niet eens in de garage geweest." },
             { "id": "b", "tekst": "Her appointment can’t go ahead at one o’clock." },
             { "id": "c", "tekst": "She forgot her appointment.", "uitleg": "De garage verandert iets, niet mevrouw Carter." }
           ],
@@ -812,7 +812,7 @@
           "vraag": "Why does it have to be this week?",
           "opties": [
             { "id": "a", "tekst": "She’s selling the car on Saturday.", "uitleg": "Dat zegt ze niet. Luister naar “to the coast”." },
-            { "id": "b", "tekst": "Her daughter is ill.", "uitleg": "De monteur is ziek, niet de dochter." },
+            { "id": "b", "tekst": "Her daughter is ill and has to stay at home.", "uitleg": "De monteur is ziek, niet de dochter." },
             { "id": "c", "tekst": "She’s going on a trip on Saturday." }
           ],
           "goed": "c",
@@ -919,7 +919,7 @@
               {
                 "id": "c",
                 "soort": "goed",
-                "tekst": "On Thursday at three, you leave your car here and take our courtesy car. You’ll need your driving licence.",
+                "tekst": "On Thursday, you bring your car in at half past two and take our courtesy car. You’ll need your driving licence.",
                 "naar": "m3a"
               }
             ]
@@ -948,7 +948,7 @@
                 "naar": "m3a"
               },
               { "id": "b", "soort": "goed", "tekst": "Before six o’clock. Your own car will be ready at half past four.", "naar": "eind-leenauto" },
-              { "id": "c", "soort": "mis", "tekst": "At half past two.", "reactie": "But that’s before I even bring my car in!", "naar": "m3a" }
+              { "id": "c", "soort": "mis", "tekst": "At half past two.", "reactie": "But that’s when I bring my own car in!", "naar": "m3a" }
             ]
           },
           "m3b": {
@@ -972,7 +972,7 @@
               }
             ]
           },
-          "eind-leenauto": { "wie": "carter", "zegt": "Thursday at three, then. I’ll bring my licence, and I’ll be back before six. Thank you!", "einde": "leenauto" },
+          "eind-leenauto": { "wie": "carter", "zegt": "Thursday at half past two, then. I’ll bring my licence, and I’ll be back before six. Thank you!", "einde": "leenauto" },
           "eind-vrijdag": { "wie": "carter", "zegt": "Friday at half past eight, then. I’ll take the bus and collect the car after work. Thank you!", "einde": "vrijdag" }
         }
       },
@@ -1090,7 +1090,7 @@
         "titel": "Work order",
         "nl": "Vul de werkbon in. Schrijf daarna een beleefd bericht aan mevrouw Carter.",
         "aan": "Ms Carter",
-        "uitkomsten": { "leenauto": "Donderdag om 15:00, met de leenauto", "vrijdag": "Vrijdag om 8:30, met de bus naar het werk" },
+        "uitkomsten": { "leenauto": "Donderdag om 15:00, met de leenauto vanaf 14:30", "vrijdag": "Vrijdag om 8:30, met de bus naar het werk" },
         "velden": [
           {
             "id": "dag",
@@ -1102,8 +1102,8 @@
           {
             "id": "brengen",
             "label": "Bring in at",
-            "goed": { "leenauto": "15:00", "vrijdag": "8:30" },
-            "ook": { "leenauto": [ "3 pm", "3:00", "3 o’clock" ], "vrijdag": [ "8:30 am", "half past eight" ] },
+            "goed": { "leenauto": "14:30", "vrijdag": "8:30" },
+            "ook": { "leenauto": [ "2:30", "2:30 pm", "half past two" ], "vrijdag": [ "8:30 am", "half past eight" ] },
             "tip": "Schrijf de tijd zo: 13:00."
           },
           {
@@ -1134,7 +1134,7 @@
           ]
         },
         "model": {
-          "leenauto": "Dear Ms Carter,\n\nI’m sorry that we had to cancel your appointment at 13:00 on Thursday. Our mechanic is ill. As we agreed, you can bring your car in on Thursday 20 May at 15:00 instead. It will be ready at 16:30, so it’ll be checked before your trip on Saturday.\n\nYou can use our courtesy car to pick up your daughter. It’s free and ready from 14:30. Please bring your driving licence, and return the car before 18:00.\n\nWe’re sorry for the inconvenience.\n\nOmar\nGreenway Garage",
+          "leenauto": "Dear Ms Carter,\n\nI’m sorry that we had to cancel your appointment at 13:00 on Thursday. Our mechanic is ill. As we agreed, you can bring your car in on Thursday 20 May at 14:30 instead. Our mechanic will check it at 15:00. It will be ready at 16:30, so it’ll be checked before your trip on Saturday.\n\nYou can use our courtesy car to pick up your daughter. It’s free, and you can take it straight away. Please bring your driving licence, and return the car before 18:00.\n\nWe’re sorry for the inconvenience.\n\nOmar\nGreenway Garage",
           "vrijdag": "Dear Ms Carter,\n\nI’m sorry that we had to cancel your appointment at 13:00 on Thursday. Our mechanic is ill. As we agreed, you can bring your car in on Friday 21 May at 8:30 instead. Just give us the key, so you can take the bus and be at work in time.\n\nThe car will be ready at 10:00. You can collect it after work. Our mechanic will call you about the noise, so you’ll know more before your trip on Saturday.\n\nWe’re sorry for the inconvenience.\n\nOmar\nGreenway Garage"
         }
       },

@@ -114,7 +114,7 @@ const Blad = (() => {
   const antwoordtekst = (v) => (v.keuzes && /^[A-Z](, ?[A-Z])*$/.test(v.antwoord) ? v.antwoord.split(/, ?/).map((l) => `${l} · ${v.keuzes[LETTERS.indexOf(l)]}`).join('  ') : [v.antwoord].flat().join(' / '));
 
   function maakBlok(sleutel, b, hulp, { naam, eerste } = {}) {
-    const taal = b.taal ?? 'en', kop = b.kop ?? naam ?? '', basis = { sleutel, naam: naam ?? b.naam ?? kop, kop: opmaak(kop), kopnaam: kop.replace(/\*/g, ''), taal: b.koptaal ?? taal, stoftaal: taal };
+    const taal = b.taal ?? 'en', kop = b.kop ?? naam ?? '', basis = { sleutel, naam: naam ?? b.naam ?? kop, kop: opmaak(kop), kopnaam: kop.replace(/\*/g, ''), taal: b.koptaal ?? taal, stoftaal: taal, apart: b.apart };   // apart: op papier een eigen bladzijde, zoals bij een rolkaart
     const uit = [];
     if (b.inhoud) uit.push({ ...basis, soort: 'uitleg', eerste, maak: () => teken(b.inhoud, hulp) });
     if (b.vragen) {

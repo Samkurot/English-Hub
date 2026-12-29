@@ -122,3 +122,6 @@
 .lesuur h4 { font-size: 1.1875rem; }
 .lesuur p { margin-top: 0.3rem; }
 @media print { .lesuur { padding: 0; background: none; } }
+
+/* Een rolkaart krijgt op papier een eigen bladzijde. Zo geef je elke leerling alleen de eigen bron. */
+@media print { .blok.apart, .blok.apart + .blok:not(.apart) { break-before: page; } .blok.apart:first-child { break-before: auto; } }

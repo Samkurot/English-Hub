@@ -203,7 +203,7 @@ function vocational() {
 // ==================== ACTIVITEITEN ====================
 // Elke activiteit is één bestand: activiteiten/<soort>/<naam>.json. De lestijd tellen we op uit de stappen, die staat dus maar op één plek.
 
-const SOORTEN = ['starter', 'les', 'inval', 'spel', 'project', 'land', 'film', 'examen', 'woorden', 'literatuur'];
+const SOORTEN = ['starter', 'les', 'inval', 'spel', 'project', 'land', 'film', 'examen', 'woorden', 'literatuur', 'worlddesk'];
 function activiteitbestanden() {
   return SOORTEN.flatMap((soort) => { const map = path.join(WEBSITE, 'activiteiten', soort); return fs.existsSync(map) ? fs.readdirSync(map).filter((n) => n.endsWith('.json')).sort().map((n) => ({ soort, naam: n.slice(0, -5), a: Blad.vul(lees(`activiteiten/${soort}/${n}`)) })) : []; });
 }
@@ -213,7 +213,7 @@ function activiteiten() {
     const minuten = uniek(routes.map((r) => r.minuten).filter(Boolean));
     return {
       id, soort, titel: a.titel, nl: a.nl, zin: a.zin, onderdeel: a.onderdeel ?? [], niveaus: a.niveaus, minuten: a.lessen ? [45] : minuten.length ? minuten : a.minuten, lesuren: a.lessen?.length ?? a.lesuren, werkvormen: a.werkvormen, doelgroepen: a.doelgroepen, leerjaren: a.leerjaren,
-      printer: a.printer, apparaat: a.apparaat, steun: Blad.heeft(a, 'support') || undefined, punten: punten || a.rubricpunten || undefined, themas: a.themas, feiten: a.feiten, land: a.land, groep: a.groep, kijktijd: a.kijktijd, gevoelig: a.gevoelig, toegang: a.toegang, titeltaal: a.titeltaal, onderwerpen: a.onderwerpen,
+      printer: a.printer, apparaat: a.apparaat, steun: Blad.heeft(a, 'support') || undefined, punten: punten || a.rubricpunten || undefined, themas: a.themas, feiten: a.feiten, land: a.land, groep: a.groep, kijktijd: a.kijktijd, gevoelig: a.gevoelig, toegang: a.toegang, desk: a.desk && { landen: a.desk.landen, thema: a.desk.thema }, titeltaal: a.titeltaal, onderwerpen: a.onderwerpen,
       delen: [['werkblad', 'Leerlingblad', `${blad}#klas`], ...(Blad.heeft(a.blokken ?? {}, 'rollen') ? [['rolkaarten', 'Rolkaarten', `${blad}#klas`]] : []), ['lesplan', 'Docentblad', `${blad}#voorbereiden`], ...(vragen && Blad.heeft(a.blokken, 'antwoord') ? [['antwoorden', 'Antwoorden', `${blad}#nakijken`]] : []), ...((a.nakijken ?? []).some((n) => /rubric|beoordel/i.test(n.kop)) ? [['rubric', 'Rubric', `${blad}#nakijken`]] : [])],
       familie: a.familie, zoek: [a.zoek, ...(a.themas ?? [])].filter(Boolean).join(' '), adres: a.adres ?? blad,
     };

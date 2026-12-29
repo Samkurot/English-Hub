@@ -1,0 +1,58 @@
+/* English Hub: de pagina World Desk, met de keuzes, de opdracht en de bladen om te printen. */
+
+.worlddesk .deskregel { font-size: 1.25rem; font-weight: 700; }
+#desk { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
+.deskkeuze h2, #opdracht h2 { margin-top: 0; }
+.deskvelden { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 1rem; margin-top: 0.8rem; }
+.deskvelden label { display: grid; gap: 0.35rem; align-content: start; font-weight: 700; }
+.deskvelden label[hidden] { display: none; }
+.deskvelden select { width: 100%; min-height: 2.75rem; padding: 0.3rem 0.6rem; border: 1.5px solid var(--rand); border-radius: 10px; background: #fff; color: var(--inkt); font: inherit; }
+#keuzemelding:empty { display: none; }
+.deskvraag { margin: 0.6rem 0 0; padding: 1rem 1.2rem; border-left: 5px solid var(--blauw); border-radius: 0 10px 10px 0; background: var(--blauw-licht); font-size: 1.2rem; font-weight: 700; }
+.deskdelen { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem 2rem; margin-top: 1.25rem; }
+.deskdelen h3 { margin: 0 0 0.4rem; }
+.deskfeiten { display: grid; gap: 0.4rem; margin: 0; }
+.deskfeiten > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.75rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--lijn); }
+.deskfeiten dt { color: var(--zacht); }
+.deskfeiten dd { margin: 0; }
+.deskactie { margin-top: 1.5rem; }
+.deskactie h3 { margin: 1.1rem 0 0.4rem; }
+.deskactie .knoppen { margin-top: 0.4rem; }
+.deskactie .zacht, .deskdelen .zacht { margin-top: 0.6rem; }
+.deskactie .knoppen .knop small { display: block; font-weight: 400; }
+
+/* Alle landenparen onder elkaar */
+.deskparen { display: grid; margin: 0.8rem 0 0; padding: 0; list-style: none; }
+.deskparen li { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr) 7.5rem; gap: 0 1rem; align-items: center; padding: 0.35rem 0; border-top: 1px solid var(--lijn); }
+.deskparen a { display: flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+.deskparen a, .deskkeuze p a, .deskactie p a, .worlddesk section > p a { color: var(--blauw); text-decoration: underline; text-underline-offset: 0.2em; }
+#opdracht { scroll-margin-top: 1rem; }
+#opdracht:focus { outline: none; }
+@media (max-width: 45rem) { .deskparen li { grid-template-columns: 1fr; padding-bottom: 0.7rem; } }
+
+@media (max-width: 30rem) { .deskfeiten > div { grid-template-columns: 1fr; gap: 0; } }
+
+/* Op papier staat alleen het gekozen blad */
+.bladkop { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem; }
+@page { size: A4; margin: 12mm 14mm; }
+@media print {
+  body { background: #fff; }
+  .kop, .voet, .sla-over, .paginakop, #desk, #laden { display: none !important; }
+  #blad { display: block !important; font-size: 11pt; line-height: 1.35; }
+  #blad .bladtabel { width: 100%; table-layout: fixed; }
+  .bladkop img { width: 8mm; height: 8mm; }
+  .bladkop .naam { display: flex; align-items: flex-end; gap: 2mm; margin-left: auto; }
+  .bladkop .naam i { width: 45mm; border-bottom: 1px solid #555; }
+  .bladkop .naam i:last-child { width: 18mm; }
+  .bladdeel { margin-top: 4mm; }
+  .bladdeel > * + * { margin-top: 2mm; }
+  #blad ol.punten li { margin-block: 2mm; }
+  .bladdeel > h2 { margin: 0 0 2mm; font-size: 14pt; break-after: avoid; }
+  #blad .bronvak, #blad .rol, #blad .rollen { break-inside: avoid; }
+  #blad .lesvraag { display: flex; gap: 3mm; margin-top: 3mm; break-inside: avoid; }
+  #blad .lesvraag > div { flex: 1; }
+  #blad ol.vragenlijst { list-style: none; padding: 0; margin: 0; }
+  .tijdtabel { width: 100%; border-collapse: collapse; }
+  .tijdtabel :is(td, th) { padding: 1.5mm 2mm; border: 1px solid #888; text-align: left; vertical-align: top; }
+  .tijdtabel tr { break-inside: avoid; }
+}

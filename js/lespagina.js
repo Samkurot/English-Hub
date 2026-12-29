@@ -56,7 +56,7 @@
       knop.addEventListener('click', () => { sets.set(blok, (setVan(blok) + 1) % blok.sets); toon(); zeg(); for (const el of document.querySelectorAll('.antwoorden')) if (el.dataset.blok === `${i}`) el.leeg(); });
       return [vak, maak('div', { class: 'knoppen geenprint' }, knop, stand)];
     };
-    return uitklap(kop, binnen, { open: i === 0, stijl: 'blok' });
+    return uitklap(kop, binnen, { open: i === 0, stijl: blok.apart ? 'blok apart' : 'blok' });
   }
 
   const maakAntwoorden = (blok) => blok.vragen(setVan(blok)).filter((v) => v.antwoord).map((v) => maak('li', { class: 'lesvraag' }, maak('span', { class: 'nr' }, `${v.nr}`), maak('div', {}, maak('p', {}, ...(v.open ? [maak('span', { class: 'zacht' }, 'Voorbeeld: ')] : []), ...v.antwoord(), ...(v.punten ? [maak('span', { class: 'zacht' }, ` · ${v.punten} ${v.punten === 1 ? 'punt' : 'punten'}`)] : [])), ...(v.uitleg().length ? [maak('p', { class: 'zacht' }, ...v.uitleg())] : []))));

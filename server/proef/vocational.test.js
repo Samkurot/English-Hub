@@ -137,7 +137,9 @@ test('V7. BWI, M&T en Groen zijn op te lossen met de catalogus, de agenda en de 
 
   const mt = 'mt-at-the-garage', vrij = rijen(mt, 'a2', 'agenda').filter((r) => r[1] === 'Free'), tussen = (van, tot) => vrij.filter(([tijd]) => vanTot(tijd)[0] >= min(van) && vanTot(tijd)[1] <= min(tot)); for (const [tijd] of vrij) assert.equal(vanTot(tijd)[1] - vanTot(tijd)[0], 90, 'een controle duurt 90 minuten');
   assert.equal(een(tussen('12:00', '15:00'), 'M&T ronde 1')[0], '13:00–14:30'); assert.equal(een(tussen('8:00', '12:30'), 'M&T ronde 2')[0], '8:30–10:00'); assert.match(goed(mt, 'a2', 1), /13:00 tot 14:30/); assert.match(goed(mt, 'a2', 2), /8:30 tot 10:00/); assert.deepEqual([veld(mt, 'a2', 'brengen'), veld(mt, 'a2', 'klaar')], ['13:00', '14:30']);
-  assert.deepEqual(rijen(mt, 'b1', 'agenda').filter((r) => r[2] === 'Free').map((r) => vanTot(r[1])[0]), [min(veld(mt, 'b1', 'brengen', 'leenauto')), min(veld(mt, 'b1', 'brengen', 'vrijdag'))]);
+  // B1: met de leenauto brengt mevrouw Carter haar auto zodra de leenauto er is. Dat moet vóór de afspraak zijn, en vóór 15:00, want dan haalt ze haar dochter op.
+  const plekB1 = rijen(mt, 'b1', 'agenda').filter((r) => r[2] === 'Free'), leenVanaf = min(/from (\d+:\d+)/.exec(plekB1[0][3])[1]), brengen = (uitkomst) => min(veld(mt, 'b1', 'brengen', uitkomst));
+  assert.deepEqual([brengen('leenauto'), brengen('vrijdag')], [leenVanaf, vanTot(plekB1[1][1])[0]]); assert.ok(leenVanaf < min('15:00') && leenVanaf <= vanTot(plekB1[0][1])[0]); assert.deepEqual(plekB1.map((r) => vanTot(r[1])[1]), [min(veld(mt, 'b1', 'klaar', 'leenauto')), min(veld(mt, 'b1', 'klaar', 'vrijdag'))]);
 
   const groen = 'groen-garden-centre', kaart = (niveau) => doc(groen, niveau, 'kaartjes').kaarten.map((k) => ({ naam: k.kop, ...Object.fromEntries(k.regels) })), weinig = (k) => /Little light|Dark/.test(k.Light), vaak = (k) => /month|week|ten days/.test(k.Water) && !/Three/.test(k.Water), eur = (k) => getal(k.Price);
   assert.equal(een(kaart('a1').filter(weinig), 'Groen A1')['naam'], 'Fern'); assert.equal(een(kaart('a1').filter((k) => k.Light === 'Sun' && eur(k) <= 8), 'Groen A1, ronde 2').naam, 'Cactus');

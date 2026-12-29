@@ -11,7 +11,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ADRES = 'https://samkurot.github.io/English-Hub/';
-const VAST = ['index.html', 'resources.html', 'grammar.html', 'reading.html', 'listening.html', 'writing.html', 'speaking.html', 'vocabulary.html', 'starters.html', 'inval.html', 'film.html', 'literatuur.html', 'kalender.html', 'landen.html', 'projecten.html', 'examens.html', 'spellen.html', 'tools.html', 'grade-studio.html', 'ten-past-news.html', 'isk.html', 'vocational.html', 'taaldorp.html', 'prijzen.html', 'fotos.html'];
+const VAST = ['index.html', 'resources.html', 'grammar.html', 'reading.html', 'listening.html', 'writing.html', 'speaking.html', 'vocabulary.html', 'starters.html', 'inval.html', 'film.html', 'literatuur.html', 'kalender.html', 'landen.html', 'world-desk.html', 'projecten.html', 'examens.html', 'spellen.html', 'tools.html', 'grade-studio.html', 'ten-past-news.html', 'isk.html', 'vocational.html', 'taaldorp.html', 'prijzen.html', 'fotos.html'];
 
 function maak(lijst) {
   const veilig = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'), regel = (adres, sinds) => `  <url><loc>${veilig(new URL(adres === 'index.html' ? './' : adres, ADRES).href)}</loc>${sinds ? `<lastmod>${sinds}</lastmod>` : ''}</url>`;

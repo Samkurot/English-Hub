@@ -561,7 +561,7 @@
         { "soort": "typen", "opdracht": "Het stukje met ✗ ervoor is fout. Typ het goede stukje.", "vragen": [
           {"foutWoord":"on","zin":"My sister was born ___ March.","antwoord":"in","vertaling":"Mijn zus is geboren in maart.","waarom":3,"fout":{"at":4,"on":1}},
           {"foutWoord":"over","zin":"We'll be back ___ ten minutes.","antwoord":"in","vertaling":"Wij zijn over tien minuten terug.","waarom":7,"fout":{"at":4,"on":1}},
-          {"foutWoord":"on","zin":"Emma isn't ___ school.","antwoord":"at","vertaling":"Emma is niet op school.","waarom":10,"fout":{"on":1,"in":2}},
+          {"foutWoord":"on","zin":"Emma isn't ___ school.","antwoord":"at","vertaling":"Emma is niet op school.","waarom":10,"ookGoed":{"in":23},"fout":{"on":1}},
           {"foutWoord":"in","zin":"They visit family ___ Christmas.","antwoord":"at","ookGoed":{"on":22},"vertaling":"Zij gaan met Kerstmis op familiebezoek.","waarom":13,"fout":{"in":2}},
           {"foutWoord":"on","zin":"Omar lives ___ a small village.","antwoord":"in","vertaling":"Omar woont in een klein dorp.","waarom":15,"fout":{"at":4,"on":17}},
           {"foutWoord":"on","zin":"They get up ___ half past six.","antwoord":"at","vertaling":"Zij staan om half zeven op.","waarom":0,"fout":{"on":1,"in":2}},
@@ -647,7 +647,7 @@
           {"zin":"There's a photo ___ the wall.","antwoord":"on","vertaling":"Er hangt een foto aan de muur.","waarom":9,"fout":{"at":4,"in":2}},
           {"zin":"The girls play tennis ___ Tuesday.","antwoord":"on","vertaling":"De meisjes tennissen op dinsdag.","waarom":5,"fout":{"at":4,"in":2}}] },
         { "soort": "typen", "opdracht": "Typ *at*, *on* of *in*.", "vragen": [
-          {"zin":"He isn't ___ school.","antwoord":"at","vertaling":"Hij is niet op school.","waarom":10,"fout":{"on":1,"in":2}},
+          {"zin":"He isn't ___ school.","antwoord":"at","vertaling":"Hij is niet op school.","waarom":10,"ookGoed":{"in":23},"fout":{"on":1}},
           {"zin":"We heard it ___ TV.","antwoord":"on","vertaling":"Wij hoorden het op tv.","waarom":18,"fout":{"at":4,"in":2}},
           {"zin":"My friend is waiting ___ the school gate.","antwoord":"at","vertaling":"Mijn vriend staat bij het schoolhek te wachten.","waarom":10,"fout":{"on":1,"in":2}},
           {"zin":"Emma isn't ___ home.","antwoord":"at","vertaling":"Emma is niet thuis.","waarom":10,"fout":{"on":1,"in":2}},
@@ -683,7 +683,7 @@
           {"zin":"We live ___ the top floor.","antwoord":"on","vertaling":"Wij wonen op de bovenste verdieping.","waarom":9,"fout":{"at":4,"in":2}},
           {"zin":"We like reading ___ the evening.","antwoord":"in","vertaling":"Wij lezen graag 's avonds.","waarom":14,"fout":{"at":4,"on":1}},
           {"zin":"I like reading ___ the evening.","antwoord":"in","vertaling":"Ik lees graag 's avonds.","waarom":14,"fout":{"at":4,"on":1}},
-          {"zin":"My brother isn't ___ school.","antwoord":"at","vertaling":"Mijn broer is niet op school.","waarom":10,"fout":{"on":1,"in":2}},
+          {"zin":"My brother isn't ___ school.","antwoord":"at","vertaling":"Mijn broer is niet op school.","waarom":10,"ookGoed":{"in":23},"fout":{"on":1}},
           {"zin":"Omar is waiting ___ the school gate.","antwoord":"at","vertaling":"Omar staat bij het schoolhek te wachten.","waarom":10,"fout":{"on":1,"in":2}},
           {"zin":"They visit family ___ Easter.","antwoord":"at","ookGoed":{"on":22},"vertaling":"Zij gaan met Pasen op familiebezoek.","waarom":13,"fout":{"in":2}},
           {"zin":"She lives ___ a small village.","antwoord":"in","vertaling":"Zij woont in een klein dorp.","waarom":15,"fout":{"at":4,"on":17}},
@@ -753,7 +753,7 @@
           {"zin":"The film starts ___ noon.","antwoord":"at","vertaling":"De film begint om twaalf uur 's middags.","waarom":0,"fout":{"on":1,"in":2}},
           {"zin":"There's a photo ___ the wall.","antwoord":"on","vertaling":"Er hangt een foto aan de muur.","waarom":9,"fout":{"at":4,"in":2}},
           {"zin":"The girls play tennis ___ Tuesday.","antwoord":"on","vertaling":"De meisjes tennissen op dinsdag.","waarom":5,"fout":{"at":4,"in":2}},
-          {"zin":"He isn't ___ school.","antwoord":"at","vertaling":"Hij is niet op school.","waarom":10,"fout":{"on":1,"in":2}},
+          {"zin":"He isn't ___ school.","antwoord":"at","vertaling":"Hij is niet op school.","waarom":10,"ookGoed":{"in":23},"fout":{"on":1}},
           {"zin":"We heard it ___ TV.","antwoord":"on","vertaling":"Wij hoorden het op tv.","waarom":18,"fout":{"at":4,"in":2}},
           {"zin":"My friend is waiting ___ the school gate.","antwoord":"at","vertaling":"Mijn vriend staat bij het schoolhek te wachten.","waarom":10,"fout":{"on":1,"in":2}},
           {"zin":"Emma isn't ___ home.","antwoord":"at","vertaling":"Emma is niet thuis.","waarom":10,"fout":{"on":1,"in":2}},
@@ -971,6 +971,7 @@
     "Bij *last*, *next*, *this* en *every* staat er geen voorzetsel voor.",
     "Er staat al een woord zoals *last* of *next*. Hoort er dan nog een voorzetsel voor?",
     "Dat hoor je soms ook. Meestal zeg je *on*.",
-    "Dat hoor je in Amerika. In Engeland zeg je *at*."
+    "Dat hoor je in Amerika. In Engeland zeg je *at*.",
+    "*in school* kan ook, vooral in Amerika. In deze les oefen je *at school*."
   ]
 }

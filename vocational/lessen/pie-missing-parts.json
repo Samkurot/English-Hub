@@ -118,11 +118,11 @@
           "soort": "kies",
           "vraag": "Wat betekent “missing”?",
           "opties": [
-            { "id": "a", "tekst": "Kapot", "uitleg": "Kapot is “broken”." },
-            { "id": "b", "tekst": "Klaar", "uitleg": "Klaar is “ready”." },
-            { "id": "c", "tekst": "Ontbreekt" }
+            { "id": "a", "tekst": "Ontbreekt" },
+            { "id": "b", "tekst": "Kapot", "uitleg": "Kapot is “broken”." },
+            { "id": "c", "tekst": "Klaar", "uitleg": "Klaar is “ready”." }
           ],
-          "goed": "c",
+          "goed": "a",
           "uitleg": "Er zit iets niet in de doos dat er wel in moet zitten.",
           "woord": "missing"
         },
@@ -157,10 +157,10 @@
           "vraag": "Wanneer is de les?",
           "opties": [
             { "id": "a", "tekst": "Op dinsdag", "uitleg": "Dinsdag is “Tuesday”. Luister naar de laatste zin." },
-            { "id": "b", "tekst": "Op woensdag", "uitleg": "Woensdag is “Wednesday”. Luister naar de laatste zin." },
-            { "id": "c", "tekst": "Op donderdag" }
+            { "id": "b", "tekst": "Op donderdag" },
+            { "id": "c", "tekst": "Op woensdag", "uitleg": "Woensdag is “Wednesday”. Luister naar de laatste zin." }
           ],
-          "goed": "c",
+          "goed": "b",
           "uitleg": "Je hoort: “On Thursday. We have a lesson.”"
         },
         {
@@ -183,11 +183,11 @@
           "soort": "kies",
           "vraag": "Hoeveel ontbreken er?",
           "opties": [
-            { "id": "a", "tekst": "3", "uitleg": "Drie zitten er al in de doos. Reken: 5 min 3." },
+            { "id": "a", "tekst": "2" },
             { "id": "b", "tekst": "5", "uitleg": "Vijf is het aantal dat is besteld. Reken: 5 min 3." },
-            { "id": "c", "tekst": "2" }
+            { "id": "c", "tekst": "3", "uitleg": "Drie zitten er al in de doos. Reken: 5 min 3." }
           ],
-          "goed": "c",
+          "goed": "a",
           "uitleg": "Vijf min drie is twee."
         }
       ],
@@ -497,11 +497,11 @@
           "soort": "kies",
           "vraag": "Voor welk moment heeft Noor de spullen nodig?",
           "opties": [
-            { "id": "a", "tekst": "Donderdag om 9:00" },
-            { "id": "b", "tekst": "Dinsdag om 9:00", "uitleg": "Dinsdag is “Tuesday”. Noor zegt “Thursday”." },
+            { "id": "a", "tekst": "Dinsdag om 9:00", "uitleg": "Dinsdag is “Tuesday”. Noor zegt “Thursday”." },
+            { "id": "b", "tekst": "Donderdag om 9:00" },
             { "id": "c", "tekst": "Donderdag om 12:00", "uitleg": "De dag klopt. Luister nog eens naar de tijd." }
           ],
-          "goed": "a",
+          "goed": "b",
           "uitleg": "Je hoort: “Before our lesson on Thursday. It starts at nine.”"
         },
         {
@@ -523,11 +523,11 @@
           "soort": "kies",
           "vraag": "Hoeveel stuks ontbreken er?",
           "opties": [
-            { "id": "a", "tekst": "4" },
-            { "id": "b", "tekst": "6", "uitleg": "Zes is het aantal dat al in de doos zit." },
-            { "id": "c", "tekst": "10", "uitleg": "Tien is het aantal dat is besteld." }
+            { "id": "a", "tekst": "6", "uitleg": "Zes is het aantal dat al in de doos zit." },
+            { "id": "b", "tekst": "10", "uitleg": "Tien is het aantal dat is besteld." },
+            { "id": "c", "tekst": "4" }
           ],
-          "goed": "a",
+          "goed": "c",
           "uitleg": "Tien min zes is vier."
         },
         {
@@ -903,11 +903,11 @@
           "soort": "kies",
           "vraag": "What makes this situation difficult?",
           "opties": [
-            { "id": "a", "tekst": "Ben doesn’t want to help.", "uitleg": "Ben zoekt juist naar een oplossing." },
-            { "id": "b", "tekst": "The fast solution costs extra money." },
+            { "id": "a", "tekst": "The fast solution costs extra money." },
+            { "id": "b", "tekst": "Ben doesn’t want to help.", "uitleg": "Ben zoekt juist naar een oplossing." },
             { "id": "c", "tekst": "Noor doesn’t know what is missing.", "uitleg": "Noor noemt de schakelaars en de handschoenen." }
           ],
-          "goed": "b",
+          "goed": "a",
           "uitleg": "De snelle bezorging kost vijftien euro, en dat mag Noor niet zelf beslissen.",
           "hoofd": true
         },
@@ -931,10 +931,10 @@
           "vraag": "How many switches and gloves are missing?",
           "opties": [
             { "id": "a", "tekst": "6 switches and 10 pairs of gloves", "uitleg": "Dat zijn de aantallen die al in de doos zitten." },
-            { "id": "b", "tekst": "4 switches and 2 pairs of gloves" },
-            { "id": "c", "tekst": "4 switches and 12 pairs of gloves", "uitleg": "De schakelaars kloppen. Reken bij de handschoenen: 12 min 10." }
+            { "id": "b", "tekst": "4 switches and 12 pairs of gloves", "uitleg": "De schakelaars kloppen. Reken bij de handschoenen: 12 min 10." },
+            { "id": "c", "tekst": "4 switches and 2 pairs of gloves" }
           ],
-          "goed": "b",
+          "goed": "c",
           "uitleg": "Tien min zes is vier, en twaalf min tien is twee."
         },
         {
@@ -1155,10 +1155,10 @@
             "vraag": "Which agreement did you make? More than one answer can be right.",
             "opties": [
               { "id": "a", "tekst": "Everything on Monday", "uitleg": "Dan zijn er donderdag maar zes schakelaars. De klas heeft er acht nodig." },
-              { "id": "b", "tekst": "In two parts for free, or express after asking the teacher" },
-              { "id": "c", "tekst": "Express, and the school pays the €15", "uitleg": "Je docent wil dat eerst horen. Dit mag je nog niet beloven." }
+              { "id": "b", "tekst": "Express, and the school pays the €15", "uitleg": "Je docent wil dat eerst horen. Dit mag je nog niet beloven." },
+              { "id": "c", "tekst": "In two parts for free, or express after asking the teacher" }
             ],
-            "goed": "b",
+            "goed": "c",
             "uitleg": "Allebei kan. Bij express moet duidelijk zijn dat de docent nog moet beslissen."
           }
         },

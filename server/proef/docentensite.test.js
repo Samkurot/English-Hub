@@ -36,8 +36,10 @@ test('D1. De lijst met materiaal is nieuw en klopt', () => {
 });
 
 test('D2. In de lijst staan geen antwoorden en geen transcripten', () => {
-  const velden = new Set(['id', 'soort', 'titel', 'titeltaal', 'nl', 'zin', 'zintaal', 'voorbeeld', 'onderdeel', 'niveaus', 'onderwerpen', 'minuten', 'lesuren', 'werkvormen', 'doelgroepen', 'leerjaren', 'printer', 'apparaat', 'steun', 'punten', 'themas', 'feiten', 'vraagtypen', 'delen', 'plek', 'familie', 'zoek', 'adres', 'sinds', 'land', 'groep', 'kijktijd', 'gevoelig', 'toegang']);
+  const velden = new Set(['id', 'soort', 'titel', 'titeltaal', 'nl', 'zin', 'zintaal', 'voorbeeld', 'onderdeel', 'niveaus', 'onderwerpen', 'minuten', 'lesuren', 'werkvormen', 'doelgroepen', 'leerjaren', 'printer', 'apparaat', 'steun', 'punten', 'themas', 'feiten', 'vraagtypen', 'delen', 'plek', 'familie', 'zoek', 'adres', 'sinds', 'land', 'groep', 'kijktijd', 'gevoelig', 'toegang', 'desk']);
   for (const x of materiaal) for (const veld of Object.keys(x)) assert.ok(velden.has(veld), `${x.id}: ${veld}`);
+  // World Desk: alleen de twee landen en het thema, niets uit de opdracht zelf
+  for (const x of materiaal.filter((y) => y.desk || y.soort === 'worlddesk')) { assert.deepEqual(Object.keys(x.desk), ['landen', 'thema'], x.id); assert.equal(x.desk.landen.length, 2, x.id); }
   const tekst = lees('materiaal.json');
   for (const x of materiaal) for (const deel of x.delen ?? []) { assert.equal(deel.length, 3, x.id); assert.ok(deel[1].length < 40, `${x.id}: ${deel[1]}`); }
   // Wat een spreker zegt en wat het goede antwoord is, staat er nergens in

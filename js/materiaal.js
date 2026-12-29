@@ -9,10 +9,10 @@
 const Materiaal = (() => {
   const ONDERDELEN = { grammar: ['Grammar', 'grammatica'], reading: ['Reading', 'lezen'], listening: ['Listening', 'luisteren'], writing: ['Writing', 'schrijven'], speaking: ['Speaking', 'spreken'], vocabulary: ['Vocabulary', 'woorden'] };
   // Deze soorten staan elk in een eigen bestand in de map activiteiten. js/blad.js maakt er een les van.
-  const ACTIVITEITEN = ['starter', 'les', 'inval', 'spel', 'project', 'land', 'film', 'examen', 'woorden', 'literatuur'];
+  const ACTIVITEITEN = ['starter', 'les', 'inval', 'spel', 'project', 'land', 'film', 'examen', 'woorden', 'literatuur', 'worlddesk'];
   // Hoe noem je dit materiaal in het Nederlands?
   const SOORTEN = { grammar: 'Grammaticales', reading: 'Leesles', writing: 'Schrijfles', opdracht: 'Schrijfopdracht', listening: 'Luisterles', taaldorp: 'Gesprek uit het taaldorp', isk: 'ISK English', los: 'ISK English', vocational: 'Vocational English', eigen: 'Lesmateriaal', tool: 'Hulpmiddel',
-    starter: 'Starter of afsluiter', les: 'Complete les', inval: 'Invalles', spel: 'Spel', project: 'Project', land: 'Land', film: 'Film en serie', examen: 'Examentraining', woorden: 'Woordenlijst', literatuur: 'Literatuur', nieuws: 'Ten Past News' };
+    starter: 'Starter of afsluiter', les: 'Complete les', inval: 'Invalles', spel: 'Spel', project: 'Project', land: 'Land', film: 'Film en serie', examen: 'Examentraining', woorden: 'Woordenlijst', literatuur: 'Literatuur', worlddesk: 'World Desk', nieuws: 'Ten Past News' };
   const DELEN = { werkblad: 'werkblad', presentatie: 'PowerPoint', lesplan: 'lesplan', audio: 'audio', transcript: 'transcript', rolkaarten: 'rolkaarten', antwoorden: 'antwoorden', voorbeeldtekst: 'voorbeeldtekst', rubric: 'rubric' };
 
   let lijst = null;
@@ -23,7 +23,7 @@ const Materiaal = (() => {
   const laad = async () => (lijst ??= await Promise.all([haal('materiaal.json'), haal('nieuws/overzicht.json').catch(() => ({ edities: [] }))]).then(([alles, nieuws]) => [...alles, ...(nieuws.edities.length ? nieuws.edities.map(alsNieuws) : [VOORBEELDNIEUWS])]));
 
   // De verzamelpagina van een soort. Daar brengt de knop 'terug' je naartoe.
-  const COLLECTIE = { starter: ['starters.html', 'Alle starters en afsluiters'], inval: ['inval.html', 'Alle invallessen'], spel: ['spellen.html', 'Alle spellen'], project: ['projecten.html', 'Alle projecten'], land: ['landen.html', 'Alle landen'], film: ['film.html', 'Alle film- en serielessen'], examen: ['examens.html', 'Alle examentraining'], woorden: ['vocabulary.html', 'Alle woordenlijsten'], literatuur: ['literatuur.html', 'Alles bij literatuur'] };
+  const COLLECTIE = { starter: ['starters.html', 'Alle starters en afsluiters'], inval: ['inval.html', 'Alle invallessen'], spel: ['spellen.html', 'Alle spellen'], project: ['projecten.html', 'Alle projecten'], land: ['landen.html', 'Alle landen'], film: ['film.html', 'Alle film- en serielessen'], examen: ['examens.html', 'Alle examentraining'], woorden: ['vocabulary.html', 'Alle woordenlijsten'], literatuur: ['literatuur.html', 'Alles bij literatuur'], worlddesk: ['world-desk.html', 'World Desk'] };
 
   // De lespagina van dit materiaal. Een hulpmiddel, een los bestand of een nieuwsles heeft een eigen pagina.
   const ZONDER_LESPAGINA = ['tool', 'los', 'eigen', 'nieuws'];

@@ -114,6 +114,7 @@ Een blok zonder vragen heeft `inhoud`. Dat is een rijtje. Een gewone zin mag zo.
 | film | zet `kijktijd` apart. Zo telt die niet mee in de lestijd. Noem geen tijdcodes die je niet zelf hebt gemeten. |
 | literatuur | gebruik alleen je eigen teksten, of teksten waar geen auteursrecht meer op zit |
 | woorden, examen | kijk eerst naar een bestaand bestand. Gebruik geen echte examenvragen. |
+| worlddesk | een opdracht met twee landenboekjes, voor `world-desk.html`. Zet bij `desk` de twee landen, het thema en de centrale vraag. Zet bij `boekjes` per rol het bestand, de bladzijde, het hoofdstuk en de kopjes. Het blok van rol A en het blok van rol B krijgen elk alleen de eigen bron. Kijk naar `january-suitcase-a2.json`. |
 
 ## Eén keer per jaar
 
