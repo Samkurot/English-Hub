@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vocabulary - English Hub</title>
+  <meta name="description" content="Woordenlijsten met voorbeeldzinnen, oefeningen en flitskaarten. Je eigen woorden kunnen er ook bij.">
+  <link rel="canonical" href="vocabulary.html">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/zoeken.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/overzicht.js" defer></script>
+</head>
+<body data-onderdeel="vocabulary">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht" tabindex="-1">
+    <div class="paginakop">
+      <h1 lang="en">Vocabulary</h1>
+      <p>Woordenlijsten met voorbeeldzinnen, oefeningen en flitskaarten. Je eigen woorden kunnen er ook bij.</p>
+    </div>
+
+    <form class="zoekvorm" id="zoekvorm" role="search" action="vocabulary.html">
+      <label for="zoek" class="verborgen">Zoek op onderwerp, niveau of werkvorm</label>
+      <span class="i i-zoek" aria-hidden="true"></span>
+      <input type="search" id="zoek" name="q" placeholder="Zoek een onderwerp, zoals false friends" autocomplete="off" spellcheck="false" maxlength="120">
+      <button class="knop" type="submit">Zoek</button>
+    </form>
+    <ul class="snelrij kort">
+      <li><a href="woordenlijst.html?lijst=thematic-vocabulary&amp;doe=kaarten"><span class="i i-woorden" aria-hidden="true"></span><span><b>Flitskaarten</b><span>Voor op het digibord of om te knippen</span></span></a></li>
+      <li><a href="woordenlijst.html?doe=dictee"><span class="i i-schrijven" aria-hidden="true"></span><span><b>Dictee</b><span>Met een blad om voor te lezen</span></span></a></li>
+      <li><a href="woordenlijst.html?doe=toets"><span class="i i-toets" aria-hidden="true"></span><span><b>Woordentoets</b><span>Met een antwoordblad</span></span></a></li>
+      <li><a href="woordenlijst.html?nieuw"><span class="i i-plus" aria-hidden="true"></span><span><b>Je eigen lijst</b><span>Plak woorden of open een CSV-bestand</span></span></a></li>
+    </ul>
+    <nav aria-label="Soorten woorden"><ul class="vormen" lang="en">
+      <li><a href="materiaal.html?id=woorden/thematic-vocabulary">Thematic vocabulary</a></li>
+      <li><a href="materiaal.html?id=woorden/irregular-verbs">Irregular verbs</a></li>
+      <li><a href="materiaal.html?id=woorden/phrasal-verbs">Phrasal verbs</a></li>
+      <li><a href="materiaal.html?id=woorden/idioms">Idioms</a></li>
+      <li><a href="materiaal.html?id=woorden/collocations">Collocations</a></li>
+      <li><a href="materiaal.html?id=woorden/false-friends">False friends</a></li>
+      <li><a href="materiaal.html?id=woorden/synonyms-antonyms">Synonyms and antonyms</a></li>
+      <li><a href="materiaal.html?id=woorden/academic-vocabulary">Academic vocabulary</a></li>
+      <li><a href="materiaal.html?id=woorden/exam-vocabulary">Exam vocabulary</a></li>
+      <li><a href="materiaal.html?id=woorden/british-american">British and American English</a></li>
+      <li><a href="materiaal.html?id=woorden/confused-words">Commonly confused words</a></li>
+      <li><a href="materiaal.html?id=woorden/spelling">Spelling</a></li>
+      <li><a href="materiaal.html?id=woorden/linking-words">Linking words</a></li>
+      <li><a href="materiaal.html?id=woorden/classroom-english">Classroom English</a></li>
+    </ul></nav>
+
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="laden" class="laden"><p>Het materiaal wordt geladen.</p></div>
+
+    <!-- Alles hieronder wordt gevuld door js/overzicht.js -->
+    <div class="metfilters" id="vlak" hidden>
+      <button type="button" class="knop lijn filterknop" id="filterknop" aria-expanded="false" aria-controls="filterpaneel"><span class="i i-vaardigheden" aria-hidden="true"></span><span id="filterknop-tekst">Filters</span></button>
+      <section class="filterpaneel" id="filterpaneel" aria-label="Filters" tabindex="-1">
+        <div class="paneelkop"><h2>Filters</h2><button type="button" class="knop lijn paneelsluit" id="paneel-sluit"><span class="i i-sluit" aria-hidden="true"></span>Sluit</button></div>
+        <div id="filters"></div>
+        <details class="meerfilters" id="meerfilters"><summary>Meer filters</summary><div id="filters-meer"></div></details>
+        <div class="toonbalk"><button type="button" class="knop" id="toon-knop">Toon de resultaten</button></div>
+      </section>
+
+      <section class="uitkomst" aria-label="Resultaten">
+        <div class="keuzes" id="keuzes" hidden></div>
+        <p class="zoekmelding" id="melding" hidden></p>
+        <div class="uitkomstkop">
+          <p id="aantal" role="status" tabindex="-1"></p>
+          <label class="sorteer">Volgorde <select id="volgorde" autocomplete="off"></select></label>
+          <div class="weergave" role="group" aria-label="Weergave"><button type="button" value="lijst"><span class="i i-lijst" aria-hidden="true"></span>Lijst</button><button type="button" value="raster"><span class="i i-raster" aria-hidden="true"></span>Raster</button></div>
+        </div>
+        <div id="snel" hidden></div>
+        <ul class="matten rij" id="resultaten"></ul>
+        <div id="niets" class="niets" hidden></div>
+        <div id="meer" class="meer" hidden><p class="zacht" id="meer-aantal"></p><button type="button" class="knop lijn" id="meer-knop">Toon meer</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

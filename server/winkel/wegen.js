@@ -104,7 +104,7 @@ async function behandel(vraag, antwoord, pad, { VEILIG, wieIsDit, leesBytes }) {
     if (pad === '/voorvertoning/lesmateriaal') return toon(() => P.lijst(url.searchParams, r, pad));
     try {
       const item = Materiaal.alsNu(ik, id);
-      if (!wat) return toon(() => P.les(item, r, { terug: `/admin.html#lespakket/${id}/publiceren` }));
+      if (!wat) return toon(() => P.les(item, r, { terug: `/admin.html#lespakket/${id}/publiceren`, koper: url.searchParams.get('als') === 'koper' }));
       if (item.p.luister) {
         const mag = { opname: Boolean(Luister.opnameVan(item)), opdracht: true, docent: true }, waar = Luisterpagina.vanConcept(item);
         if (wat === 'luisterles') return toon(() => Luisterpagina.les(item, mag, r, waar));

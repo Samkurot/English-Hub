@@ -1,0 +1,157 @@
+{
+  "titel": "New Zealand",
+  "nl": "Nieuw-Zeeland",
+  "zin": "Twee grote eilanden, een vogel die niet kan vliegen en een taal die terugkomt.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "themas": ["landen","cultuur"],
+  "familie": "land",
+  "zoek": "land country study cultuur geschiedenis eten school tradities engelssprekend wereld maori wellington auckland haka kiwi aotearoa",
+  "feiten": ["8 onderwerpen","Quiz met 8 vragen"],
+  "land": {
+    "vlag": "nz",
+    "hoofdstad": "Wellington",
+    "inwoners": "5.36 million (December 2026)",
+    "talen": "English, Māori and New Zealand Sign Language",
+    "geld": "New Zealand dollar ($)"
+  },
+  "doelen": [
+    "Ik kan informatie over een land in een tekst vinden.",
+    "Ik kan een ander in het Engels vertellen wat ik heb gelezen.",
+    "Ik kan uitleggen welke talen mensen spreken en waarom."
+  ],
+  "product": "Een ingevuld landenblad en een eigen onderzoeksvraag.",
+  "nodig": ["Digibord","Landenboekje, geprint of op het bord"],
+  "letop": [
+    "Heeft een leerling familie in dit land? Laat die leerling zelf kiezen of die iets vertelt. Vraag er niet naar in de klas.",
+    "In elk land wonen heel verschillende mensen. Zeg liever *many people* dan *all people*.",
+    "Laat leerlingen geen haka nadoen als grapje. Kijk liever naar de betekenis."
+  ],
+  "drietal": "Vier teksten, vier leerlingen per groep. Bij drie leerlingen doe je tekst 4 samen met de klas. Bij vijf delen twee leerlingen een tekst.",
+  "snelle": "Snelle leerlingen bedenken drie extra quizvragen, met het antwoord.",
+  "bron": [
+    { "naam":"Wikipedia (Engels): New Zealand","adres":"https://en.wikipedia.org/wiki/New_Zealand","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Treaty of Waitangi","adres":"https://en.wikipedia.org/wiki/Treaty_of_Waitangi","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Matariki","adres":"https://en.wikipedia.org/wiki/Matariki","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Aoraki / Mount Cook","adres":"https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Haka","adres":"https://en.wikipedia.org/wiki/Haka","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Hāngī","adres":"https://en.wikipedia.org/wiki/H%C4%81ng%C4%AB","bij":"bekeken op 29 december 2026" },
+    { "naam":"Kaart: Natural Earth","adres":"https://www.naturalearthdata.com/","bij":"publiek domein" }
+  ],
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":6,"kop":"De kaart","doe":"Laat de kaart en de feiten zien. Vraag wat leerlingen al weten.","zeg":"What is a kiwi? There are three answers.","blok":"kaart" },
+        { "min":13,"kop":"Vier teksten","doe":"Elke leerling in een groepje leest één tekst en onderstreept drie dingen die hij wil vertellen.","zeg":"You are the expert. Choose three things to tell your group.","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":11,"kop":"Vertellen","doe":"Leerlingen vertellen om de beurt, zonder voor te lezen. De anderen vullen het schema in.","zeg":"Tell your group. Don’t read it out.","blok":"schema","kern":true },
+        { "min":8,"kop":"Quiz","doe":"Groepjes schrijven eerst hun antwoorden op. Daarna klik je ze open.","zeg":"Write down your answers first.","blok":"quiz","kern":true },
+        { "min":7,"kop":"Eigen onderzoek","doe":"Leerlingen kiezen een onderzoeksvraag en bedenken hoe ze het antwoord kunnen vinden.","zeg":"What would you like to find out?","blok":"onderzoek" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":4,"kop":"De kaart","doe":"Laat de kaart en de feiten zien.","zeg":"What is a kiwi? There are three answers.","blok":"kaart" },
+        { "min":8,"kop":"Eén tekst","doe":"Kies met de klas één tekst en lees die samen.","zeg":"Which text shall we read?","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":8,"kop":"Quiz","doe":"Doe de vragen die bij jullie tekst passen.","zeg":"Which questions can you answer now?","blok":"quiz","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "kaart": {
+      "kop": "Where is New Zealand?",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/kaart/new-zealand.svg","alt":"Kaart van Nieuw-Zeeland met Wellington, Auckland, Waitangi, Christchurch en Queenstown"} },
+        { "tabel":{"kop":["Facts",""],"rijen":[["Capital","Wellington"],["People","5.36 million (December 2026)"],["Languages","English, Māori and New Zealand Sign Language"],["Money","New Zealand dollar ($)"]]} }
+      ]
+    },
+    "tekst1": {
+      "kop": "Text 1: Place and past",
+      "inhoud": [
+        { "kop":"The place" },
+        "New Zealand has two large islands, the *North Island* and the *South Island*, and many small ones. In Māori the country is called *Aotearoa*. There are volcanoes in the north and high mountains in the south. The highest is *Aoraki*, or Mount Cook: 3,724 metres.",
+        { "kop":"The past" },
+        "Māori arrived in large canoes about 700 years ago. Europeans came much later. On *6 February 1840* Māori leaders and the British signed the *Treaty of Waitangi*. But the Māori text and the English text didn’t say the same thing. People still talk about that difference today.",
+        "In 1893 New Zealand was the first nation in the world where all women could vote."
+      ]
+    },
+    "tekst2": {
+      "kop": "Text 2: Everyday life",
+      "inhoud": [
+        { "kop":"Culture" },
+        "A *haka* is a Māori performance with strong movements and shouting. People do it to welcome guests, at weddings, at funerals and to show respect. The national rugby team made it famous. Rugby is the most popular sport in the country.",
+        { "kop":"Food" },
+        "A *hāngī* is a meal that is cooked under the ground on hot stones. It takes hours, so it is something for a large group. There is meat, fish, pumpkin and *kūmara*, a sweet potato.",
+        { "kop":"School" },
+        "The school year starts around the beginning of February. Many children learn some Māori words, songs and customs. There are also schools where every lesson is in Māori."
+      ]
+    },
+    "tekst3": {
+      "kop": "Text 3: Things to see and to celebrate",
+      "inhoud": [
+        { "kop":"Places to visit" },
+        "In *Rotorua* you can see hot water and mud coming out of the ground. *Milford Sound*, in the south, has steep mountains that rise straight out of the sea. Many scenes of *The Lord of the Rings* were filmed in New Zealand.",
+        { "kop":"Traditions" },
+        "*Matariki* is the Māori New Year. It begins when a small group of stars returns to the morning sky in the middle of winter, in June or July. People remember those who have died and look forward to the new year. It has been a national holiday since 2022. *Waitangi Day* is on 6 February."
+      ]
+    },
+    "tekst4": {
+      "kop": "Text 4: Language and surprising facts",
+      "inhoud": [
+        { "kop":"Language" },
+        "Māori became an official language in 1987, and New Zealand Sign Language in 2006. English was used everywhere, but it only became official by law in 2026.",
+        "Many Māori words are part of everyday English: *kia ora* means hello, *whānau* means family and *kai* means food. In the 1970s fewer and fewer children spoke Māori. Then parents and grandparents started playgroups in Māori. Now you hear the language on TV, at school and on the news.",
+        { "kop":"Did you know?" },
+        { "lijst":["A *kiwi* can be a bird or a person from New Zealand. The fruit is called a *kiwifruit* there.","The kiwi bird can’t fly.","New Zealand is one of the first countries to see the new day."] }
+      ]
+    },
+    "schema": {
+      "kop": "What did you hear?",
+      "inhoud": [
+        { "tabel":{"kop":["Topic","What I want to remember"],"rijen":[["Place and past"," "],["Culture, food and school"," "],["Places and traditions"," "],["Language and facts"," "]]} },
+        { "support":["In … you can … . Many people … . A long time ago … . I didn’t know that …"] },
+        { "challenge":["Which fact changed your idea of this country? What did you think before?"] }
+      ]
+    },
+    "quiz": {
+      "kop": "Country quiz",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"What is the Māori name for New Zealand?","antwoord":"Aotearoa","uitleg":"Veel mensen gebruiken beide namen." },
+        { "vraag":"What went wrong with the Treaty of Waitangi?","keuzes":["nobody signed it","the two texts were different","it was lost"],"antwoord":"B","uitleg":"De Māori-tekst en de Engelse tekst zeiden niet hetzelfde." },
+        { "vraag":"What happened in 1893?","antwoord":"All women could vote (for the first time in any country).","uitleg":"Nieuw-Zeeland was het eerste land." },
+        { "vraag":"How do you cook a hāngī?","keuzes":["on hot stones under the ground","in a pan of oil","over a candle"],"antwoord":"A","uitleg":"Dat duurt uren." },
+        { "vraag":"When do people do a haka? Name one moment.","antwoord":"to welcome guests / at a wedding / at a funeral / before a rugby match","uitleg":"Een haka is dus meer dan een sportritueel." },
+        { "vraag":"What is Matariki?","keuzes":["the Māori New Year","a volcano","a sweet potato"],"antwoord":"A","uitleg":"Het begint als een groepje sterren weer te zien is." },
+        { "vraag":"Which language became official in 2006?","antwoord":"New Zealand Sign Language","uitleg":"Māori was al officieel sinds 1987." },
+        { "vraag":"How did people save the Māori language?","antwoord":"They started playgroups and schools in Māori.","uitleg":"Ouders en grootouders begonnen ermee." }
+      ]
+    },
+    "onderzoek": {
+      "kop": "Your own research",
+      "inhoud": [
+        "Choose one question, or think of your own.",
+        { "lijst":["What do the different movements in a haka mean?","Why are there so many birds in New Zealand that can’t fly?","What do schools do during Matariki?"] },
+        { "stappen":["Write your question. It starts with *how*, *why* or *what*.","Find two sources. Who wrote them? When?","Write the answer in 60 to 80 words, in your own words.","Say where you found it."] },
+        { "support":["Our question is … . We found out that … . We read this on … , written by … ."] },
+        { "challenge":["Find something on which your two sources don’t agree. Which one do you believe, and why?"] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordeling van het onderzoek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Vraag",{"nl":"Een open vraag die past bij het land."},{"nl":"Een vraag met een antwoord van één woord."},{"nl":"Geen duidelijke vraag."}],["Bronnen",{"nl":"Twee bronnen, met naam en datum."},{"nl":"Eén bron, of een naam of datum ontbreekt."},{"nl":"Geen bron."}],["Eigen woorden",{"nl":"Zelf geschreven en goed te volgen."},{"nl":"Soms bijna overgeschreven."},{"nl":"Overgeschreven."}]]} }
+      ]
+    }
+  ]
+}

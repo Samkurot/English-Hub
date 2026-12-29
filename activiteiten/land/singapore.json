@@ -1,0 +1,164 @@
+{
+  "titel": "Singapore",
+  "nl": "Singapore",
+  "zin": "Eén stad, één eiland en vier officiële talen.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "themas": ["landen","cultuur"],
+  "familie": "land",
+  "zoek": "land country study cultuur geschiedenis eten school tradities engelssprekend wereld azië stad singlish hawker wolkenkrabbers chinees maleis tamil",
+  "feiten": ["8 onderwerpen","Quiz met 8 vragen"],
+  "land": {
+    "vlag": "sg",
+    "hoofdstad": "Singapore (the country is one city)",
+    "inwoners": "6.11 million (2025)",
+    "talen": "Malay, English, Mandarin Chinese and Tamil",
+    "geld": "Singapore dollar ($)"
+  },
+  "doelen": [
+    "Ik kan informatie over een land in een tekst vinden.",
+    "Ik kan een ander in het Engels vertellen wat ik heb gelezen.",
+    "Ik kan uitleggen welke talen mensen spreken en waarom."
+  ],
+  "product": "Een ingevuld landenblad en een eigen onderzoeksvraag.",
+  "nodig": ["Digibord","Landenboekje, geprint of op het bord"],
+  "letop": [
+    "Heeft een leerling familie in dit land? Laat die leerling zelf kiezen of die iets vertelt. Vraag er niet naar in de klas.",
+    "In elk land wonen heel verschillende mensen. Zeg liever *many people* dan *all people*."
+  ],
+  "drietal": "Vier teksten, vier leerlingen per groep. Bij drie leerlingen doe je tekst 4 samen met de klas. Bij vijf delen twee leerlingen een tekst.",
+  "snelle": "Snelle leerlingen bedenken drie extra quizvragen, met het antwoord.",
+  "bron": [
+    { "naam":"Wikipedia (Engels): Singapore","adres":"https://en.wikipedia.org/wiki/Singapore","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Singlish","adres":"https://en.wikipedia.org/wiki/Singlish","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Hawker centre","adres":"https://en.wikipedia.org/wiki/Hawker_centre","bij":"bekeken op 29 december 2026" },
+    {
+      "naam": "Wikipedia (Engels): Languages of Singapore",
+      "adres": "https://en.wikipedia.org/wiki/Languages_of_Singapore",
+      "bij": "bekeken op 29 december 2026"
+    },
+    {
+      "naam": "Wikipedia (Engels): Chewing gum sales ban in Singapore",
+      "adres": "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore",
+      "bij": "bekeken op 29 december 2026"
+    },
+    { "naam":"Wikipedia (Engels): Bukit Timah Hill","adres":"https://en.wikipedia.org/wiki/Bukit_Timah_Hill","bij":"bekeken op 29 december 2026" },
+    { "naam":"Kaart: Natural Earth","adres":"https://www.naturalearthdata.com/","bij":"publiek domein" }
+  ],
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":6,"kop":"De kaart","doe":"Laat de kaart en de feiten zien. Vraag wat leerlingen al weten.","zeg":"Can a city be a country?","blok":"kaart" },
+        { "min":13,"kop":"Vier teksten","doe":"Elke leerling in een groepje leest één tekst en onderstreept drie dingen die hij wil vertellen.","zeg":"You are the expert. Choose three things to tell your group.","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":11,"kop":"Vertellen","doe":"Leerlingen vertellen om de beurt, zonder voor te lezen. De anderen vullen het schema in.","zeg":"Tell your group. Don’t read it out.","blok":"schema","kern":true },
+        { "min":8,"kop":"Quiz","doe":"Groepjes schrijven eerst hun antwoorden op. Daarna klik je ze open.","zeg":"Write down your answers first.","blok":"quiz","kern":true },
+        { "min":7,"kop":"Eigen onderzoek","doe":"Leerlingen kiezen een onderzoeksvraag en bedenken hoe ze het antwoord kunnen vinden.","zeg":"What would you like to find out?","blok":"onderzoek" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":4,"kop":"De kaart","doe":"Laat de kaart en de feiten zien.","zeg":"Can a city be a country?","blok":"kaart" },
+        { "min":8,"kop":"Eén tekst","doe":"Kies met de klas één tekst en lees die samen.","zeg":"Which text shall we read?","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":8,"kop":"Quiz","doe":"Doe de vragen die bij jullie tekst passen.","zeg":"Which questions can you answer now?","blok":"quiz","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "kaart": {
+      "kop": "Where is Singapore?",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/kaart/singapore.svg","alt":"Kaart van Singapore, een klein eiland tussen Maleisië en Indonesië"} },
+        { "tabel":{"kop":["Facts",""],"rijen":[["Capital","Singapore (the country is one city)"],["People","6.11 million (2025)"],["Languages","Malay, English, Mandarin Chinese and Tamil"],["Money","Singapore dollar ($)"]]} }
+      ]
+    },
+    "tekst1": {
+      "kop": "Text 1: Place and past",
+      "inhoud": [
+        { "kop":"The place" },
+        "Singapore is a country and a city at the same time. It lies just south of Malaysia and has one main island and many small ones. It is only 744 square kilometres. That is about the size of a large Dutch municipality. It is hot and it rains all year round, because the equator is very near.",
+        { "kop":"The past" },
+        "For centuries traders from many places met here. In 1819 the British started a trading post, and people came from China, India and the islands around it to work. The city grew quickly.",
+        "For two years Singapore was part of Malaysia. On *9 August 1965* it became an independent country. It had hardly any land, water or oil of its own. Today it is one of the richest countries in the world, with one of the busiest harbours."
+      ]
+    },
+    "tekst2": {
+      "kop": "Text 2: Everyday life",
+      "inhoud": [
+        { "kop":"Culture" },
+        "People with Chinese, Malay, Indian and other roots live close together. Most people live in tall blocks of flats that the government built. There are rules for almost everything: you can’t buy normal chewing gum, for example. Some people like the clean streets, others find the rules strict.",
+        { "kop":"Food" },
+        "In a *hawker centre*, dozens of small kitchens share one roof. You can eat chicken rice, noodles, curry or roti at the same table. It is cheap, and everybody goes there. Since 2020 hawker culture has been on a UNESCO list.",
+        { "kop":"School" },
+        "Lessons are in English, but all children also learn a *mother tongue*, such as Mandarin, Malay or Tamil. At the end of primary school, when they are about twelve, students take an important national exam. Many families find that a stressful time."
+      ]
+    },
+    "tekst3": {
+      "kop": "Text 3: Things to see and to celebrate",
+      "inhoud": [
+        { "kop":"Places to visit" },
+        "At *Gardens by the Bay* there are metal “trees” of up to 50 metres high with real plants on them. At night they light up. *Bukit Timah Hill* is the highest natural point: only 164 metres. Around it is a rainforest, in the middle of the city.",
+        { "kop":"Traditions" },
+        "On *National Day*, 9 August, there is a big parade with fireworks. Because there are so many cultures, there are many holidays: *Chinese New Year*, *Hari Raya* at the end of Ramadan, *Deepavali* and Christmas are all days off."
+      ]
+    },
+    "tekst4": {
+      "kop": "Text 4: Language and surprising facts",
+      "inhoud": [
+        { "kop":"Language" },
+        "Singapore has four official languages. *Malay* is the national language: the national anthem is in Malay. *English* is the language of schools, shops and the government, so people from different families can talk to each other.",
+        "With friends, many people speak *Singlish*: English mixed with words and grammar from Malay and Chinese languages. *Can lah!* means: yes, of course! The government would like people to use standard English more often. Many people are proud of both.",
+        { "kop":"Did you know?" },
+        { "lijst":["*Singapura* comes from words that mean *lion city*. But there were probably never any lions.","Since 2004 you can buy chewing gum for your teeth in a pharmacy.","Part of the country is new: people made extra land in the sea."] }
+      ]
+    },
+    "schema": {
+      "kop": "What did you hear?",
+      "inhoud": [
+        { "tabel":{"kop":["Topic","What I want to remember"],"rijen":[["Place and past"," "],["Culture, food and school"," "],["Places and traditions"," "],["Language and facts"," "]]} },
+        { "support":["In … you can … . Many people … . A long time ago … . I didn’t know that …"] },
+        { "challenge":["Which fact changed your idea of this country? What did you think before?"] }
+      ]
+    },
+    "quiz": {
+      "kop": "Country quiz",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"What is special about Singapore on the map?","antwoord":"It is a country and a city at the same time.","uitleg":"Het hele land is ongeveer zo groot als een grote gemeente." },
+        { "vraag":"Which of these is the national language?","keuzes":["English","Malay","Mandarin"],"antwoord":"B","uitleg":"Het volkslied is in het Maleis." },
+        { "vraag":"What is a hawker centre?","antwoord":"a place with many small kitchens under one roof","uitleg":"Iedereen eet er." },
+        { "vraag":"When did Singapore become independent?","keuzes":["1819","1945","1965"],"antwoord":"C","uitleg":"Op 9 augustus." },
+        { "vraag":"In which language are most lessons?","keuzes":["English","Tamil","Malay"],"antwoord":"A","uitleg":"Daarnaast leren kinderen een moedertaal." },
+        { "vraag":"What is Singlish?","antwoord":"English mixed with words and grammar from Malay and Chinese languages","uitleg":"Mensen spreken het vooral met vrienden." },
+        { "vraag":"How high is Bukit Timah Hill?","keuzes":["164 metres","1,085 metres","3,724 metres"],"antwoord":"A","uitleg":"Het is het hoogste natuurlijke punt." },
+        { "vraag":"Why are there so many different holidays?","antwoord":"Because people with many cultures and religions live there.","uitleg":"Elk van de grote groepen heeft vrije feestdagen." }
+      ]
+    },
+    "onderzoek": {
+      "kop": "Your own research",
+      "inhoud": [
+        "Choose one question, or think of your own.",
+        { "lijst":["Which rules in Singapore surprise you? Why do they exist?","How does a small country get enough water?","How can one school teach four mother tongues?"] },
+        { "stappen":["Write your question. It starts with *how*, *why* or *what*.","Find two sources. Who wrote them? When?","Write the answer in 60 to 80 words, in your own words.","Say where you found it."] },
+        { "support":["Our question is … . We found out that … . We read this on … , written by … ."] },
+        { "challenge":["Find something on which your two sources don’t agree. Which one do you believe, and why?"] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordeling van het onderzoek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Vraag",{"nl":"Een open vraag die past bij het land."},{"nl":"Een vraag met een antwoord van één woord."},{"nl":"Geen duidelijke vraag."}],["Bronnen",{"nl":"Twee bronnen, met naam en datum."},{"nl":"Eén bron, of een naam of datum ontbreekt."},{"nl":"Geen bron."}],["Eigen woorden",{"nl":"Zelf geschreven en goed te volgen."},{"nl":"Soms bijna overgeschreven."},{"nl":"Overgeschreven."}]]} }
+      ]
+    }
+  ]
+}

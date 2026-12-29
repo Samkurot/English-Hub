@@ -94,11 +94,30 @@
   }
 
 
+  // ==================== DE OPENBARE WEBSITE ====================
+  // Zonder schoolserver is er niets te koop. Dan zeggen we eerlijk wat nu gratis is, en wat er later komt. We noemen geen bedragen.
+
+  function toonOpenbaar() {
+    document.querySelector('.held h1').textContent = 'Prijzen'; document.querySelector('.held p').textContent = 'Alles op deze website is nu gratis. Je hebt geen account nodig.';
+    const punt = (tekst) => maak('li', {}, icoon('vink'), maak('span', {}, tekst)), later = (tekst) => maak('li', {}, icoon('planner'), maak('span', {}, tekst));
+    vlak.replaceChildren(
+      sectie('gratis', 'Wat kost het?', maak('div', { class: 'prijskaarten' },
+        maak('div', { class: 'kaart prijskaart' }, maak('h3', {}, 'Nu: gratis'), maak('p', { class: 'bedrag' }, maak('b', {}, euro(0))), maak('ul', {}, ['Alle lessen, starters en invallessen op deze website', 'Digibord, werkbladen en antwoorden', 'Grade Studio en de andere hulpmiddelen', 'De nieuwste les van Ten Past News, op vier niveaus'].map(punt)), maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: 'resources.html' }, 'Bekijk het lesmateriaal'))),
+        maak('div', { class: 'kaart prijskaart' }, maak('h3', {}, 'Later: premium'), maak('p', {}, 'Er is nog niets te koop. Daarom staat hier ook nog geen bedrag. Dit zijn de plannen:'), maak('ul', {}, ['Complete lespakketten met een uitgebreide docentenhandleiding', 'Extra audio en toetsversies', 'Een grammaticagenerator die steeds nieuwe, gelijkwaardige versies maakt', 'Oudere lessen van Ten Past News met extra opdrachten'].map(later)), maak('p', { class: 'zacht' }, 'Je kunt dan kiezen: één les of pakket kopen, of een abonnement.')))),
+      sectie('afspraken', 'Onze afspraken', maak('div', { class: 'kaart vraaglijst' }, [
+        ['Blijft gratis materiaal gratis?', 'Wat je gratis hebt gedownload, mag je in je eigen lessen blijven gebruiken. Dat verandert niet als er later ook premium lessen komen.'],
+        ['Blijft Ten Past News gratis?', 'De nieuwste les is altijd gratis, met alle vier de niveaus en de antwoorden. Over de oudere lessen beslissen we later. We zeggen het hier voordat er iets verandert.'],
+        ['Krijgt mijn school een licentie?', 'Dat kan straks. Een school met een eigen schoolserver van English Hub ziet op deze pagina de prijslijst en kan daar een offerte aanvragen.']].map(([v, a]) => maak('details', {}, maak('summary', {}, v), maak('p', {}, a))))),
+      sectie('aankoop', 'Aankoop openen', maak('div', { class: 'kaart' }, maak('p', {}, 'Op deze website is nog niets verkocht. Er valt hier dus nog niets te openen. Heb je iets gekocht in de bibliotheek van je schoolserver? Open dan de link uit je bevestiging, of ga op die server naar “Mijn toegang”.'))));
+    if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+
+
   // ==================== START ====================
 
   async function start() {
     const { fout } = await School.wie;
-    if (fout) return vlak.replaceChildren(maak('div', { class: 'kaart foutvak' }, maak('h2', {}, 'De prijzen zijn hier niet te zien'), maak('p', {}, 'Deze pagina hoort bij de schoolserver van English Hub. Op de openbare website staan de gratis lessen.'), maak('div', { class: 'knoppen' }, maak('a', { class: 'knop', href: 'index.html' }, 'Naar English Hub'))));
+    if (fout) return toonOpenbaar();
     const [prijzen, site, gratis] = await Promise.all([vraag('GET', '/api/prijzen'), vraag('GET', '/api/website'), vraag('GET', '/api/gratis')]);
     const { pakketten } = prijzen;
     vlak.replaceChildren(...[

@@ -1,0 +1,72 @@
+{
+  "titel": "Lighthouse",
+  "nl": "Raad het woord, letter voor letter",
+  "zin": "Raad het woord voordat de vuurtoren af is.",
+  "onderdeel": ["vocabulary"],
+  "niveaus": ["A1","A2","B1","B2"],
+  "doelgroepen": ["vmbo","vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "werkvormen": ["groepjes","klassikaal"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["taalspel"],
+  "feiten": ["Met je eigen woordenlijst"],
+  "zoek": "spel spelletje game klassenspel teams wedstrijd letters raden galgje hangman spelling vuurtoren",
+  "taal": "en",
+  "doelen": ["Ik kan Engelse woorden goed spellen.","Ik kan de letters van het alfabet in het Engels zeggen."],
+  "product": "De klas raadt vijf woorden.",
+  "nodig": ["Digibord of een groot scherm"],
+  "letop": [
+    "De woorden komen uit de woordenlijsten van English Hub. Je kunt ook je eigen lijst kiezen. Die maak je bij Vocabulary.",
+    "Je kunt ook op de letters van je toetsenbord drukken."
+  ],
+  "stappen": [
+    {
+      "min": 3,
+      "kop": "Leg het spel uit",
+      "doe": "Maak de teams. Speel de voorbeeldronde op het beginscherm van het spel.",
+      "zeg": "We are going to play a game. Speak English, please.",
+      "blok": "regels"
+    },
+    {
+      "min": 10,
+      "kop": "Speel het spel",
+      "doe": "Klik op *Speel het spel*. Op het scherm staat wie aan de beurt is.",
+      "zeg": "Which team would like to start?",
+      "blok": "spel",
+      "kern": true
+    },
+    {
+      "min": 2,
+      "kop": "Sluit af",
+      "doe": "Vraag elk team om één woord of zin die nieuw was. Schrijf die op het bord.",
+      "zeg": "Tell me one thing that you learned."
+    }
+  ],
+  "spel": {
+    "vorm": "lijst",
+    "uitleg": [
+      "Teams kiezen om de beurt een letter. Ze zeggen de letter in het Engels.",
+      "Zit de letter in het woord? Dan krijgt het team één punt per keer dat de letter erin zit.",
+      "Zit de letter er niet in? Dan komt er een stuk van de vuurtoren bij. Na acht stukken gaat het licht aan en zie je het woord.",
+      "Een team dat het hele woord weet, krijgt drie punten extra."
+    ],
+    "regels": [
+      "Say a letter in English.",
+      "If the letter is in the word, you get a point each time you see it.",
+      "If it isn’t, the lighthouse grows. After eight pieces the light goes on and the round is over.",
+      "If you know the word, say it. You get three extra points."
+    ],
+    "voorbeeld": [
+      ["The board","_ _ _ _ _ _"],
+      ["Team 1","“Is there an I?” Yes: _ _ I _ _ _. One point."],
+      ["Team 2","“Is there an A?” No. The first piece of the lighthouse appears."],
+      ["Team 1","“It’s *bridge*!” Three extra points."]
+    ],
+    "sets": [
+      { "naam":"A1 tot A2: wonen, weer en gevoelens","lijst":"thematic-vocabulary" },
+      { "naam":"B1: woorden uit examenvragen","lijst":"exam-vocabulary" },
+      { "naam":"B2: academische woorden","lijst":"academic-vocabulary" }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "titel": "Mystery Object",
+  "nl": "Het geheime voorwerp",
+  "zin": "De klas krijgt steeds één hint en raadt wat het is.",
+  "onderdeel": ["speaking","vocabulary"],
+  "niveaus": ["B2"],
+  "doelgroepen": ["havo","vwo"],
+  "leerjaren": [4,5,6],
+  "werkvormen": ["klassikaal","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["voorwerpen"],
+  "familie": "starter/mystery-object",
+  "zoek": "starter warmer opwarmer begin van de les afsluiter finisher raden hint raadsel voorwerp guess",
+  "taal": "en",
+  "doelen": ["Ik kan een voorwerp beschrijven zonder het te verklappen, ook met een dubbele betekenis."],
+  "product": "Elk tweetal schrijft een raadsel van vier regels.",
+  "nodig": ["Digibord, of schrijf het op het bord"],
+  "letop": ["Laat de hints één voor één zien. Verklap het antwoord niet te vroeg."],
+  "snelle": "Snelle leerlingen maken een vierde hint die in het begin niets verklapt.",
+  "stappen": [
+    {
+      "min": 4,
+      "kop": "Raden",
+      "doe": "Laat steeds één hint zien. Na elke hint leggen leerlingen uit welke gok nu afvalt.",
+      "zeg": "Which guesses can we rule out now? Why?",
+      "blok": "hints",
+      "kern": true
+    },
+    {
+      "min": 4,
+      "kop": "Schrijf een raadsel",
+      "doe": "Tweetallen schrijven een raadsel van vier regels over een gewoon voorwerp. Minstens één regel heeft een dubbele betekenis.",
+      "zeg": "Write a riddle of four lines. One line must have a double meaning.",
+      "blok": "zelf",
+      "kern": true
+    },
+    { "min":2,"kop":"Voorlezen","doe":"Lees er twee voor. De klas zegt welke regel het slimst misleidt.","zeg":"Which line misled you most?" }
+  ],
+  "blokken": {
+    "hints": {
+      "kop": "What is it?",
+      "inhoud": [
+        { "stapvoorstap":{"knop":"Next clue","lijst":["Gardeners often consider it a nuisance.","It is at its most fragile just before it succeeds.","It relies entirely on the wind to travel.","Children destroy it in order to make a wish.","It starts life as something yellow."]} },
+        { "toon":{"knop":"Show the object","inhoud":[{"beeld":{"adres":"fotos/b1-als.webp","alt":"Een hand houdt een uitgebloeide paardenbloem vast. De witte pluisjes vormen een ronde bol tegen een donkere achtergrond."}},{"groot":"It’s a dandelion (a dandelion clock)!"}]} }
+      ]
+    },
+    "zelf": {
+      "kop": "Your own mystery object",
+      "inhoud": [
+        { "citaat":["I have a face but never smile,","two hands that cannot hold.","I run all day and stand quite still,","and tell you that you’re old."] },
+        { "toon":{"knop":"Show the answer","inhoud":["A clock."]} },
+        "Now write your own riddle about an everyday object."
+      ]
+    }
+  },
+  "nakijken": [
+    { "kop":"Het voorwerp","inhoud":["*It’s a dandelion (a dandelion clock)!*",{"nl":"een paardenbloem die uitgebloeid is"}] },
+    {
+      "kop": "Het voorbeeldraadsel",
+      "inhoud": [
+        { "nl":"Het antwoord is een klok. De dubbele betekenissen zijn *face* (gezicht en wijzerplaat), *hands* (handen en wijzers) en *run* (rennen en lopen)." }
+      ]
+    }
+  ]
+}

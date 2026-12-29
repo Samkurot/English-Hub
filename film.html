@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Film en series in de les Engels - English Hub</title>
+  <meta name="description" content="Complete lessen bij een aflevering en een documentaire, en een eigen verhaal zonder scherm.">
+  <link rel="canonical" href="film.html">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="stylesheet" href="css/lesstof.css">
+  <link rel="stylesheet" href="css/literatuur.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/film.js" defer></script>
+</head>
+<body>
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht film" tabindex="-1">
+    <div class="paginakop">
+      <h1>Film en series in de les</h1>
+      <p>Bij elke les hoort een opdracht voor, tijdens en na het kijken, met een woordenlijst, een schrijftaak en een voorbeeld voor jou.</p>
+    </div>
+
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="laden" class="laden"><p>De filmlessen worden geladen.</p></div>
+    <ul class="filmlijst" id="filmlijst"></ul>
+
+    <section class="lesdeel kaart" aria-labelledby="vooraf-kop">
+      <h2 id="vooraf-kop">Zo bereid je een filmles voor</h2>
+      <ol class="genummerd">
+        <li>Bekijk zelf eerst alles. Bij elke les staan de onderwerpen die gevoelig kunnen liggen.</li>
+        <li>Zoek het leeftijdsadvies op bij <a href="https://www.kijkwijzer.nl/">Kijkwijzer</a> of in de streamingdienst.</li>
+        <li>Zorg voor toegang tot de film, en vraag op school wat je in de les mag laten zien.</li>
+        <li>Plan het kijken en de les apart. De lestijd is alleen voor de opdrachten.</li>
+        <li>Zet een les zonder scherm klaar voor leerlingen die niet kijken.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

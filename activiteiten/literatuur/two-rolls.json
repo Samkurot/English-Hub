@@ -1,0 +1,102 @@
+{
+  "groep": "verhaal",
+  "familie": "verhaal",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "werkvormen": ["alleen","tweetallen"],
+  "onderdeel": ["reading","speaking"],
+  "titel": "Two Rolls, Please",
+  "nl": "Een kort verhaal over een vaste klant",
+  "zin": "Elke zaterdag koopt meneer Bell twee broodjes. Dan komt hij een keer niet.",
+  "niveaus": ["A2"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3],
+  "themas": ["verhalen","werk"],
+  "onderwerpen": ["past-tenses"],
+  "zoek": "short story kort verhaal a2 lezen bakkerij bijbaan literature",
+  "feiten": ["Eigen verhaal van 300 woorden","8 vragen"],
+  "doelen": ["Ik kan een verhaal in de verleden tijd volgen.","Ik kan uitleggen waarom een personage iets doet."],
+  "product": "Een briefje van zes zinnen.",
+  "nodig": ["Het verhaal, geprint of op het bord"],
+  "letop": ["Stop bij de zin over het lege zakje. Laat leerlingen eerst raden."],
+  "drietal": "In een groepje van drie leest de derde leerling de zinnen van de buschauffeur.",
+  "snelle": "Snelle leerlingen vertellen het verhaal vanuit de buschauffeur.",
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":5,"kop":"Vooraf","doe":"Leerlingen bedenken voor wie het tweede broodje is.","zeg":"Why does he buy two?","blok":"vooraf" },
+        { "min":11,"kop":"Lezen","doe":"Leerlingen lezen alleen, of je leest voor.","zeg":"Read for the big idea first.","blok":"verhaal","kern":true },
+        { "min":11,"kop":"Vragen","doe":"Leerlingen maken de vragen en wijzen de zin aan.","zeg":"Which sentence tells you that?","blok":"vragen","kern":true },
+        { "min":8,"kop":"Praten","doe":"Groepjes van drie bespreken twee vragen.","zeg":"Why did Jaden do that?","blok":"gesprek","kern":true },
+        { "min":8,"kop":"Schrijven","doe":"Leerlingen schrijven het briefje van Jaden.","zeg":"Write six sentences.","blok":"schrijven","kern":true },
+        { "min":2,"kop":"Afsluiten","doe":"Vraag wie weleens iets aardigs doet zonder het te zeggen. Niemand hoeft een naam te noemen.","zeg":"What is a kind thing that costs nothing?" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":9,"kop":"Lezen","doe":"Lees het verhaal voor.","zeg":"Why does he buy two?","blok":"verhaal","kern":true },
+        { "min":8,"kop":"Vragen","doe":"Doe de vragen met de klas.","zeg":"Which sentence tells you that?","blok":"vragen","kern":true },
+        { "min":3,"kop":"Praten","doe":"Bespreek één vraag.","zeg":"What would you do?","blok":"gesprek" }
+      ]
+    }
+  ],
+  "blokken": {
+    "vooraf": {
+      "kop": "Before you read",
+      "inhoud": [
+        "A man lives alone. Every Saturday at half past six in the morning, he buys *two* rolls.",
+        { "lijst":["Who is the second roll for? Think of three possible answers.","Which answer would make a good story?"] }
+      ]
+    },
+    "verhaal": {
+      "kop": "Two Rolls, Please",
+      "inhoud": [
+        { "tekst":{"kop":"Two Rolls, Please","genre":"Short story","alineas":["Jaden worked at the bakery on Saturdays. He started at six o’clock, and he hated the first hour. It was dark, he was tired, and there was only one customer.","That customer was Mr Bell. He was about eighty years old, and he always wore a green hat. “Two rolls, please,” he said every week. “One with cheese and one without.”","“For your wife?” Jaden asked once.","“I live alone,” said Mr Bell, and he smiled.","One Saturday in January, Mr Bell didn’t come. Jaden looked at the door until seven o’clock. The next week, he didn’t come again.","“He lives above the bike shop,” said Jaden’s boss. “Take him his rolls. I’ll stay here.”","Mr Bell opened the door in his dressing gown. His foot was in plaster. “The ice,” he said. Then he saw the paper bag. “Oh, you’re a good boy! But what time is it?”","“Ten to seven.”","“Then you must run,” said Mr Bell. He gave the bag back. “Keep the one without cheese. Take the other one to bus 12. It leaves at seven.”","Jaden didn’t understand, but he ran.","The driver of bus 12 was a young woman with a grey scarf. When she saw the bag, she put her hand on her heart. “Is he all right?” she asked. “I start at five, and I never have time for breakfast. Last winter I waited for him when he was late for the hospital. Since then, he has brought me a roll every Saturday. He never even gets on the bus.”","“He broke his foot,” said Jaden.","The driver looked at her watch. Then she looked at the bike shop, at the end of the street.","“Ladies and gentlemen,” she said to the four people on the bus, “today we leave three minutes late.”"]} },
+        { "support":[{"woorden":[["a roll","een broodje"],["a customer","een klant"],["a dressing gown","een ochtendjas"],["in plaster","in het gips"],["to be late for","te laat zijn voor"],["a scarf","een sjaal"]]}] }
+      ]
+    },
+    "vragen": {
+      "kop": "What happened?",
+      "opdracht": "Answer the questions. Point to the sentence in the story.",
+      "vragen": [
+        { "vraag":"Why did Jaden hate the first hour?","antwoord":"It was dark, he was tired and there was only one customer." },
+        { "vraag":"What was different about the two rolls?","antwoord":"One had cheese and one didn’t." },
+        { "vraag":"How many Saturdays did Mr Bell miss?","keuzes":["one","two","three"],"antwoord":"B","uitleg":"*One Saturday … The next week, he didn’t come again.*" },
+        { "vraag":"Why didn’t Mr Bell come to the bakery?","antwoord":"He fell on the ice and broke his foot.","uitleg":"Hij zegt alleen: *The ice.* De rest begrijp je door het gips." },
+        { "vraag":"Why does Mr Bell say “You must run”?","keuzes":["The bakery is very busy.","The bus leaves at seven.","The roll is getting cold."],"antwoord":"B","uitleg":"*It leaves at seven*, en het is tien voor zeven." },
+        { "vraag":"What did the driver do for Mr Bell last winter?","antwoord":"She waited for him when he was late for the hospital." },
+        { "vraag":"“He never even gets on the bus.” What does this tell you about Mr Bell?","antwoord":"He goes there only to say thank you. He doesn’t want anything back.","open":true },
+        { "vraag":"Why does the bus leave three minutes late?","antwoord":"The driver goes to see Mr Bell first.","uitleg":"Dit staat er niet precies. Je begrijpt het omdat ze naar de fietsenwinkel kijkt.","open":true }
+      ]
+    },
+    "gesprek": {
+      "kop": "Talk about the story",
+      "inhoud": [
+        { "abc":["Who is the kindest person in this story? Give a reason.","Four people on the bus have to wait. Is that fair?","What does Jaden learn on this day?","Which small detail did you like?"] },
+        { "support":[{"invul":["I think … is the kindest person, because …","It is fair / not fair, because …","He learns that …"]}] },
+        { "challenge":["The writer never says “Mr Bell was a kind man.” How do you know it?"] }
+      ]
+    },
+    "schrijven": {
+      "kop": "Write a note",
+      "inhoud": [
+        "Mr Bell can’t walk for six weeks. Jaden writes a note for the other people who work in the bakery. Write *six sentences*.",
+        { "lijst":["Who is Mr Bell?","What does he order?","Where do the rolls have to go, and what time?","Why is it important?"] },
+        { "support":[{"invul":["There is a customer who …","Every Saturday he …","Please take …","It is important, because …"]}] },
+        { "challenge":["Add one sentence that makes people smile."] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Voorbeeld van een briefje",
+      "inhoud": [
+        { "tekst":{"alineas":["Hi everyone,","We have a customer who lives above the bike shop. His name is Mr Bell, and he always orders two rolls: one with cheese and one without. He broke his foot, so he can’t come to the shop. Please take the plain roll to him. The roll with cheese is for the driver of bus 12, and she leaves at seven. Don’t be late, because she hasn’t had breakfast!","Jaden"]} }
+      ]
+    }
+  ]
+}

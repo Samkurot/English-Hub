@@ -40,8 +40,8 @@ Nog een bestand erbij? Zet dan een komma na de laatste `}` en begin een nieuw bl
 | naam | ja | kleine letters, cijfers en streepjes. Verander dit later niet meer. |
 | titel | ja | de titel op de kaart |
 | zin | ja | één zin over wat de klas doet |
-| onderdeel | ja | grammar, reading, listening, writing of speaking |
-| niveaus | ja | Pre-A1, A1, A2, B1 of B2 |
+| onderdeel | ja | grammar, reading, listening, writing, speaking of vocabulary |
+| niveaus | ja | Pre-A1, A1, A2, B1, B2, C1 of C2 |
 | bestanden | ja | soort: werkblad, presentatie, lesplan, audio, transcript, rolkaarten, antwoorden, voorbeeldtekst of rubric |
 | nl | nee | de Nederlandse naam |
 | minuten | nee | de lestijd. Vul dit alleen in als je het weet. |
@@ -63,16 +63,10 @@ De lessen van Grammar, Reading, Listening, Writing, Taaldorp, ISK English en Voc
 
 Het hele menu staat in `js/kop.js`, bij `MENU`. Alle pagina's volgen vanzelf.
 
-## Later uitbreiden
+## Een starter, les, spel of project toevoegen
 
-Deze groepen staan nog niet in het menu, want er is nog geen of te weinig materiaal voor. Zet een groep er pas bij als er echt iets te openen is.
+Dat staat in `hulp/activiteit-toevoegen.md`, met een compleet voorbeeld.
 
-| Groep | Wat hoort erin? | Waar komt het? |
-| --- | --- | --- |
-| Vocabulary | woordenlijsten per thema, irregular verbs, idioms en phrasal verbs, om te printen | eigen plek in het hoofdmenu |
-| Activities | starters, exit tickets, energisers en spreekspellen, met instructie, tijd en benodigdheden | onder Resources |
-| Assessment | toetsen, rubrics, mock exams, antwoordmodellen en nakijkinstructies | eigen plek in het hoofdmenu |
-| Topics | cultuur, landen, actualiteit, verhalen en projecten met andere vakken | onder Resources |
-| Extra tools | lesplanner, timer, toetsgenerator | onder Tools |
+## Toetsen
 
 Echte toetsen horen niet op een openbare website. Regel daarvoor eerst toegang met een controle op de server.

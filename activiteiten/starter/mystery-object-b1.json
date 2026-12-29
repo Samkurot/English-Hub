@@ -1,0 +1,57 @@
+{
+  "titel": "Mystery Object",
+  "nl": "Het geheime voorwerp",
+  "zin": "De klas krijgt steeds één hint en raadt wat het is.",
+  "onderdeel": ["speaking","vocabulary"],
+  "niveaus": ["B1"],
+  "doelgroepen": ["vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [3,4],
+  "werkvormen": ["klassikaal","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["voorwerpen"],
+  "familie": "starter/mystery-object",
+  "zoek": "starter warmer opwarmer begin van de les afsluiter finisher raden hint raadsel voorwerp guess",
+  "taal": "en",
+  "doelen": ["Ik kan hints opbouwen van vaag naar duidelijk."],
+  "product": "Elk tweetal maakt zelf drie hints.",
+  "nodig": ["Digibord, of schrijf het op het bord"],
+  "letop": ["Laat de hints één voor één zien. Verklap het antwoord niet te vroeg."],
+  "snelle": "Snelle leerlingen maken een vierde hint die in het begin niets verklapt.",
+  "stappen": [
+    {
+      "min": 4,
+      "kop": "Raden",
+      "doe": "Laat steeds één hint zien. Groepjes overleggen en geven per hint één gok, met een reden.",
+      "zeg": "It could be a …, because …",
+      "blok": "hints",
+      "kern": true
+    },
+    {
+      "min": 4,
+      "kop": "Zelf vijf hints",
+      "doe": "Groepjes maken vijf hints. De eerste is vaag, de laatste verraadt bijna alles.",
+      "zeg": "Start vague. End with a clue that nearly gives it away.",
+      "blok": "zelf",
+      "kern": true
+    },
+    { "min":2,"kop":"Uitproberen","doe":"Twee groepjes spelen het tegen elkaar.","zeg":"Try your clues on another group." }
+  ],
+  "blokken": {
+    "hints": {
+      "kop": "What is it?",
+      "inhoud": [
+        { "stapvoorstap":{"knop":"Next clue","lijst":["It was a common sight in offices for almost a century.","It makes a sharp noise every time you touch it.","It has letters, but no screen.","If you make a mistake, you can’t simply delete it.","Your computer keyboard still has the same order of letters."]} },
+        { "toon":{"knop":"Show the object","inhoud":[{"beeld":{"adres":"fotos/b2-vroeger.webp","alt":"Een deel van een oude zwarte typemachine met ronde toetsen."}},{"groot":"It’s a typewriter!"}]} }
+      ]
+    },
+    "zelf": {
+      "kop": "Your own mystery object",
+      "inhoud": [
+        "Write five clues. Use at least two of these:",
+        { "lijst":["*It is used for* …*-ing*","*It was invented* …","*Unlike a* …, *it* …","*Without it, you would* …"] }
+      ]
+    }
+  },
+  "nakijken": [{"kop":"Het voorwerp","inhoud":["*It’s a typewriter!*",{"nl":"een typemachine"}]}]
+}

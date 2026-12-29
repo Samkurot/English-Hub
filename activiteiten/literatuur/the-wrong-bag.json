@@ -1,0 +1,100 @@
+{
+  "groep": "verhaal",
+  "familie": "verhaal",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "werkvormen": ["alleen","tweetallen"],
+  "onderdeel": ["reading","speaking"],
+  "titel": "The Wrong Bag",
+  "nl": "Een kort verhaal over twee dezelfde tassen",
+  "zin": "Noor opent op school haar tas. Er zit een blauw doosje in, en dat is niet van haar.",
+  "niveaus": ["A1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2],
+  "themas": ["verhalen","school"],
+  "onderwerpen": ["present-tenses","possessives"],
+  "zoek": "short story kort verhaal a1 lezen tas trein literature",
+  "feiten": ["Eigen verhaal van 215 woorden","8 vragen"],
+  "doelen": ["Ik kan een kort verhaal in het Engels begrijpen.","Ik kan vertellen van wie iets is."],
+  "product": "Een nagespeeld telefoongesprek.",
+  "nodig": ["Het verhaal, geprint of op het bord"],
+  "letop": ["Lees het verhaal eerst een keer voor. Leerlingen lezen mee.","Vraag niet wat leerlingen zelf in hun tas hebben. Gebruik de tas uit het verhaal."],
+  "drietal": "In een groepje van drie is de derde leerling de verteller.",
+  "snelle": "Snelle leerlingen schrijven wat er in de tas van Milan zit.",
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":5,"kop":"Vooraf","doe":"Laat de vijf dingen zien. Leerlingen raden wie de eigenaar is.","zeg":"Whose bag is this?","blok":"vooraf" },
+        { "min":10,"kop":"Lezen","doe":"Lees het verhaal voor. Daarna lezen leerlingen het zelf nog een keer.","zeg":"Listen and read.","blok":"verhaal","kern":true },
+        { "min":12,"kop":"Vragen","doe":"Leerlingen maken de vragen alleen en vergelijken daarna.","zeg":"Show me the sentence in the story.","blok":"vragen","kern":true },
+        { "min":8,"kop":"Praten","doe":"Tweetallen praten over het verhaal.","zeg":"What do you think?","blok":"gesprek","kern":true },
+        { "min":8,"kop":"Naspelen","doe":"Tweetallen spelen het telefoongesprek met een andere tas.","zeg":"Hello? Do you have my bag?","blok":"spelen" },
+        { "min":2,"kop":"Afsluiten","doe":"Vraag wat een goede naam voor een hond is.","zeg":"What is a good name for a dog?" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":8,"kop":"Lezen","doe":"Lees het verhaal voor.","zeg":"Listen and read.","blok":"verhaal","kern":true },
+        { "min":9,"kop":"Vragen","doe":"Maak de vragen met de klas.","zeg":"Show me the sentence.","blok":"vragen","kern":true },
+        { "min":3,"kop":"Praten","doe":"Bespreek één vraag.","zeg":"What do you think?","blok":"gesprek" }
+      ]
+    }
+  ],
+  "blokken": {
+    "vooraf": {
+      "kop": "What is in the bag?",
+      "inhoud": [
+        { "lijst":["a small blue box","a banana","a key","a photo of a dog","a train ticket"] },
+        "Who has this bag? What do you know about this person?",
+        { "support":[{"invul":["I think it’s a boy / a girl.","He has … / She has …"]}] }
+      ]
+    },
+    "verhaal": {
+      "kop": "The Wrong Bag",
+      "inhoud": [
+        { "tekst":{"kop":"The Wrong Bag","genre":"Short story","alineas":["Noor takes the train to school every day. She has a red bag. Today the train is very full. A boy stands next to her. He has a red bag too.","At school, Noor opens her bag. There is no maths book. There is no pen. There is a small blue box, a banana and a key.","“This isn’t my bag!” she says.","She opens the box. There is a photo of a brown dog. On the back there is a phone number. Noor calls the number.","“Hello?” says a boy.","“Hello, my name is Noor. Do you have my bag?”","“Yes! I have your maths book. It’s very boring.”","Noor laughs. “I have your banana,” she says.","They meet at the station at four o’clock. The boy’s name is Milan.","“Here is your key,” says Noor.","“Thank you! It’s the key to my grandma’s house. She’s in hospital, and her dog is alone all day.”","“Is that the dog in the photo?”","“Yes. His name is Button. I’m going to him now. Do you want to come?”","Noor looks at the clock. There is a train at five.","“OK,” she says. “But first, give me my bag.”","“And my banana?” asks Milan.","Noor looks at her shoes. “It was a very long day,” she says."]} },
+        { "support":[{"woorden":[["full","vol"],["to call a number","een nummer bellen"],["the key to the house","de sleutel van het huis"],["alone","alleen"],["in hospital","in het ziekenhuis"]]}] }
+      ]
+    },
+    "vragen": {
+      "kop": "What do you know?",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"What colour is Noor’s bag?","antwoord":"red" },
+        { "vraag":"Why does she take the wrong bag?","keuzes":["It is on the floor.","A boy has a red bag too.","She doesn’t like her own bag."],"antwoord":"B","uitleg":"*He has a red bag too.*" },
+        { "vraag":"Where is the phone number?","keuzes":["on the back of a photo","in a book","on the bag"],"antwoord":"A","uitleg":"*On the back there is a phone number.*" },
+        { "vraag":"What does Milan say about the maths book?","antwoord":"It’s very boring." },
+        { "vraag":"Where do they meet, and when?","antwoord":"At the station, at four o’clock." },
+        { "vraag":"Whose house is the key for?","antwoord":"Milan’s grandma’s house.","uitleg":"Let op de *’s*: *grandma’s house*." },
+        { "vraag":"Who is Button?","antwoord":"The dog." },
+        { "vraag":"Where is the banana now?","antwoord":"Noor ate it.","uitleg":"Dit staat er niet. Je begrijpt het door haar laatste zin.","open":true }
+      ]
+    },
+    "gesprek": {
+      "kop": "Talk about the story",
+      "inhoud": [
+        { "abc":["Is Milan nice? How do you know?","Is it OK to open the box? Why, or why not?","Noor goes with Milan to the dog. What do you do in her place?"] },
+        { "support":[{"invul":["I think Milan is …, because …","It’s OK, because …","It’s not OK, because …"]}] },
+        { "challenge":["What happens at grandma’s house? Tell your partner in four sentences."] }
+      ]
+    },
+    "spelen": {
+      "kop": "Play the phone call",
+      "inhoud": [
+        { "rollen":[{"naam":"Student A","inhoud":["You have the wrong bag. In the bag: *a lunch box, a football shirt and a book about space*. You call the number."]},{"naam":"Student B","inhoud":["It is your bag. You are happy. Ask where and when you can meet. You have A’s bag. There is *a cat toy* in it."]}] },
+        { "invul":["Hello, my name is …","Do you have …?","Yes, I have your …","Can we meet at …?"] }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Waar let je op bij het naspelen?",
+      "inhoud": [
+        { "lijst":[{"nl":"De leerling noemt een plaats en een tijd: *at the station, at four o’clock*."},{"nl":"De leerling gebruikt *my* en *your* goed."},{"nl":"Uitspraak: *bag* klinkt als “beg” met de mond verder open. Een *back* is een rug."}] }
+      ]
+    }
+  ]
+}

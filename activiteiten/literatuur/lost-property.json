@@ -1,0 +1,102 @@
+{
+  "groep": "verhaal",
+  "familie": "verhaal",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "werkvormen": ["alleen","tweetallen"],
+  "onderdeel": ["reading","speaking"],
+  "titel": "Lost Property",
+  "nl": "Een kort verhaal over een schrift dat niemand kwijt is",
+  "zin": "Tijdens haar stage vindt Isra een schrift in de bus. Op de eerste bladzijde staat: please don’t give this back.",
+  "niveaus": ["B1"],
+  "doelgroepen": ["vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [2,3,4],
+  "themas": ["verhalen","werk"],
+  "onderwerpen": ["past-tenses","modal-verbs"],
+  "zoek": "short story kort verhaal b1 lezen stage gevonden voorwerpen literature",
+  "feiten": ["Eigen verhaal van 420 woorden","8 vragen"],
+  "doelen": ["Ik kan een langer verhaal begrijpen, ook wat er niet letterlijk staat.","Ik kan een keuze van een personage beoordelen."],
+  "product": "Een eigen bladzijde voor het schrift, 80 tot 120 woorden.",
+  "nodig": ["Het verhaal, geprint of op het bord"],
+  "letop": ["Leerlingen schrijven een bladzijde voor een vreemde. Die mag verzonnen zijn. Lees niets voor zonder toestemming."],
+  "drietal": "In een groepje van drie is de derde leerling de baas, die de regel uitlegt.",
+  "snelle": "Snelle leerlingen schrijven wat de volgende vinder in het schrift zet.",
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":5,"kop":"Vooraf","doe":"Lees alleen de eerste zin van het schrift voor. Wat zou jij doen?","zeg":"Would you read it?","blok":"vooraf" },
+        { "min":12,"kop":"Lezen","doe":"Leerlingen lezen het verhaal. Stop na *Three months, says the rule*.","zeg":"What are her options?","blok":"verhaal","kern":true },
+        { "min":11,"kop":"Vragen","doe":"Leerlingen maken de vragen in tweetallen.","zeg":"What does the writer not say?","blok":"vragen","kern":true },
+        { "min":7,"kop":"Praten","doe":"Groepjes kiezen een kant: regel of verhaal.","zeg":"Was she right?","blok":"gesprek","kern":true },
+        { "min":8,"kop":"Schrijven","doe":"Leerlingen schrijven een bladzijde voor een vreemde.","zeg":"Write to somebody you will never meet.","blok":"schrijven","kern":true },
+        { "min":2,"kop":"Afsluiten","doe":"Wie wil, leest één zin voor.","zeg":"One sentence, if you like." }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":11,"kop":"Lezen","doe":"Lees het verhaal voor of laat het lezen.","zeg":"What would you do?","blok":"verhaal","kern":true },
+        { "min":9,"kop":"Praten","doe":"Bespreek vraag A en B.","zeg":"Was she right?","blok":"gesprek","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "vooraf": {
+      "kop": "Before you read",
+      "inhoud": [
+        { "citaat":"If you are reading this, please don’t give it back." },
+        { "lijst":["You find a notebook on a bus. This is the first sentence. What do you do?","Who could write something like this? Why?"] }
+      ]
+    },
+    "verhaal": {
+      "kop": "Lost Property",
+      "inhoud": [
+        { "tekst":{"kop":"Lost Property","genre":"Short story","alineas":["Isra had hoped for a week at a radio station. Instead, she got the lost property office of the bus company: a room without windows, full of umbrellas.","“Everything gets a number,” said Mr Hopkins, who had worked there for nineteen years. “You write down what it is, where it was found and when. Then it goes on the shelf. After three months, it goes away. That’s the rule.”","By Wednesday, Isra had written down forty-one umbrellas, nine single gloves, a trumpet and somebody’s teeth.","On Thursday, there was a notebook. It was green, with a soft cover. She opened it to look for a name.","*If you are reading this, please don’t give it back,* it said. *Write one page. Write something true, or something you wish were true. Then leave it on another bus.*","Isra turned the page. Somebody had written about a job interview. Somebody else had drawn a map of the garden where they grew up. A nurse had written: *Tonight a man of ninety asked me to dance, so we danced.* There were twenty-six pages, in twenty-six kinds of handwriting. The last one said only: *I told her. She said yes!!!*","She read them all. Her tea went cold.","“What have you got there?” asked Mr Hopkins.","“A notebook.”","“Number 312, then. On the shelf, please.”","Three months, says the rule. And then the green notebook would go into a big grey bin, with the gloves and the umbrellas and the man who danced.","“It isn’t really lost,” said Isra slowly.","Mr Hopkins looked at her over his glasses. He looked for quite a long time. Then he picked up his coat. “I’m going to get a sandwich,” he said. “It usually takes me twenty minutes. I can’t see what happens in here when I’m getting a sandwich.”","Isra wrote until her hand hurt.","At five o’clock she took the number 9, although she always took the 14. She sat at the back. When she got off, her bag was a little lighter.","The next morning, the list on the desk was open at Thursday. There was no number 312. After 311, a black umbrella, came 313, a black umbrella. It was Mr Hopkins’s handwriting.","“Morning,” he said. There was green ink on his thumb.","“Morning,” said Isra. She thought about the last page, and about the pen that she had left inside the cover: a green one. She had left it there at five o’clock.","She counted back. The number 9. He took the number 9 home."]} },
+        { "support":[{"woorden":[["lost property","gevonden voorwerpen"],["a shelf","een plank"],["a notebook","een schrift"],["handwriting","handschrift"],["a job interview","een sollicitatiegesprek"],["to get off","uitstappen"],["ink","inkt"],["a thumb","een duim"]]}] }
+      ]
+    },
+    "vragen": {
+      "kop": "Read between the lines",
+      "opdracht": "Answer in your own words.",
+      "vragen": [
+        { "vraag":"What did Isra think of her work placement at first? How do you know?","antwoord":"She was disappointed. She had hoped for a radio station, and got a room without windows.","open":true },
+        { "vraag":"What are the three things you have to write down for every object?","antwoord":"What it is, where it was found and when." },
+        { "vraag":"What must a finder do with the notebook?","antwoord":"Write one page and leave it on another bus." },
+        { "vraag":"What does “Her tea went cold” tell you?","keuzes":["The room was cold.","She was so interested that she forgot everything else.","She didn’t like tea."],"antwoord":"B","uitleg":"De schrijver laat zien dat ze heel lang las, zonder het te zeggen." },
+        { "vraag":"Why does Mr Hopkins go to get a sandwich?","keuzes":["He is hungry.","He is angry with Isra.","He gives her time to decide without breaking the rule himself."],"antwoord":"C","uitleg":"*I can’t see what happens in here when I’m getting a sandwich.*" },
+        { "vraag":"Why is there no number 312 on the list?","antwoord":"Mr Hopkins left it out, so nobody will look for the notebook.","open":true },
+        { "vraag":"Why does Mr Hopkins have green ink on his thumb?","antwoord":"He found the notebook on the number 9 and wrote a page with Isra’s pen.","open":true },
+        { "vraag":"Find a sentence that shows that the work is boring. Which words do that?","antwoord":"“After 311, a black umbrella, came 313, a black umbrella.” The writer repeats the same words.","open":true }
+      ]
+    },
+    "gesprek": {
+      "kop": "Talk about the story",
+      "inhoud": [
+        { "abc":["Isra broke a rule. Was she right?","Is Mr Hopkins a good boss?","Which page from the notebook would you like to read? Why?","Is it easier to tell something true to a stranger? Why?"] },
+        { "invul":["She should have …, because …","A rule is there to …, but …","He could have …"] },
+        { "challenge":["How would the story change if Mr Hopkins told it?"] }
+      ]
+    },
+    "schrijven": {
+      "kop": "Write your page",
+      "inhoud": [
+        "Write *80 to 120 words* for the green notebook. Write something true, or something you wish were true.",
+        { "lijst":["Don’t use real names.","Start in the middle of a moment.","End with a short sentence."] },
+        { "support":[{"invul":["Yesterday I saw …","Nobody knows that …","I wish I could …","That is all. It is your turn now."]}] },
+        { "challenge":["Show a feeling without naming it, like the cold tea in the story."] },
+        { "oppapier":14 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Voorbeeld van een bladzijde",
+      "inhoud": [
+        { "tekst":{"alineas":["There is a piano at the station. Nobody plays it, because everyone thinks that somebody else plays better.","Last Friday my train was late. I sat down and played the only song I know. It has eleven notes. I made four mistakes.","A little girl stopped and listened. When I finished, she said: “Again.” So I played it again, and this time I made five mistakes, and she danced anyway.","My train left without me. I saw it go.","I didn’t mind."],"noot":"Ongeveer 80 woorden"} },
+        { "nl":"Let bij het nakijken op het verhaal, niet op het geheim. Een leerling hoeft niet te vertellen of het echt gebeurd is." }
+      ]
+    }
+  ]
+}

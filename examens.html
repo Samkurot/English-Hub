@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examentraining - English Hub</title>
+  <meta name="description" content="Oefensets en oefentoetsen met punten en een nakijkmodel. Alles is eigen oefenmateriaal, dus geen officieel examen.">
+  <link rel="canonical" href="examens.html">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/zoeken.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/overzicht.js" defer></script>
+</head>
+<body data-soort="examen">
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht" tabindex="-1">
+    <div class="paginakop">
+      <h1>Examentraining</h1>
+      <p>Oefensets en oefentoetsen met punten en een nakijkmodel. Alles is eigen oefenmateriaal, dus geen officieel examen.</p>
+    </div>
+
+    <form class="zoekvorm" id="zoekvorm" role="search" action="examens.html">
+      <label for="zoek" class="verborgen">Zoek op onderwerp, niveau of werkvorm</label>
+      <span class="i i-zoek" aria-hidden="true"></span>
+      <input type="search" id="zoek" name="q" placeholder="Zoek examentraining, zoals havo" autocomplete="off" spellcheck="false" maxlength="120">
+      <button class="knop" type="submit">Zoek</button>
+    </form>
+    <div class="wegen">
+      <section class="weg" aria-labelledby="nl-kop">
+        <h2 id="nl-kop">Nederlandse examens</h2>
+        <p>Leesvaardigheid, met vragen zoals je die in Nederland krijgt.</p>
+        <ul class="wegrijen">
+          <li><b>vmbo-bb</b><span><a href="materiaal.html?id=examen/vmbo-bb-set">Oefenset</a><a href="materiaal.html?id=examen/vmbo-bb-toets">Oefentoets</a></span></li>
+          <li><b>vmbo-kb</b><span><a href="materiaal.html?id=examen/vmbo-kb-set">Oefenset</a><a href="materiaal.html?id=examen/vmbo-kb-toets">Oefentoets</a></span></li>
+          <li><b>vmbo-gl/tl</b><span><a href="materiaal.html?id=examen/vmbo-gltl-set">Oefenset</a><a href="materiaal.html?id=examen/vmbo-gltl-toets">Oefentoets</a></span></li>
+          <li><b>havo</b><span><a href="materiaal.html?id=examen/havo-set">Oefenset</a><a href="materiaal.html?id=examen/havo-toets">Oefentoets</a></span></li>
+          <li><b>vwo</b><span><a href="materiaal.html?id=examen/vwo-set">Oefenset</a><a href="materiaal.html?id=examen/vwo-toets">Oefentoets</a></span></li>
+        </ul>
+        <p><a class="link" href="https://www.examenblad.nl/2027/examenrooster" rel="noopener">Het officiële examenrooster van 2027 op Examenblad.nl</a></p>
+      </section>
+      <section class="weg" aria-labelledby="ca-kop">
+        <h2 id="ca-kop">Training voor Cambridge</h2>
+        <p>Een aparte route: eigen opgaven in de taakvormen van deze vier examens.</p>
+        <ul class="wegrijen">
+          <li><b lang="en">B1 Preliminary</b><span><a href="materiaal.html?id=examen/b1-preliminary-set" lang="nl">Oefenset</a><a href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/preliminary/format/" lang="nl">Officiële opbouw</a></span></li>
+          <li><b lang="en">B2 First</b><span><a href="materiaal.html?id=examen/b2-first-set" lang="nl">Oefenset</a><a href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/" lang="nl">Officiële opbouw</a></span></li>
+          <li><b lang="en">C1 Advanced</b><span><a href="materiaal.html?id=examen/c1-advanced-set" lang="nl">Oefenset</a><a href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/" lang="nl">Officiële opbouw</a></span></li>
+          <li><b lang="en">C2 Proficiency</b><span><a href="materiaal.html?id=examen/c2-proficiency-set" lang="nl">Oefenset</a><a href="https://www.cambridgeenglish.org/exams-and-tests/qualifications/proficiency/format/" lang="nl">Officiële opbouw</a></span></li>
+        </ul>
+        <p>English Hub hoort niet bij Cambridge. De officiële opbouw staat op hun eigen website.</p>
+      </section>
+    </div>
+    <ul class="vormen">
+      <li><a href="materiaal.html?id=examen/exam-skills">Wat vraagt de vraag? Een les over examenvragen</a></li>
+      <li><a href="materiaal.html?id=woorden/exam-vocabulary" lang="en">Exam Vocabulary Bank</a></li>
+      <li><a href="materiaal.html?id=woorden/linking-words">Signaalwoorden</a></li>
+    </ul>
+
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="laden" class="laden"><p>Het materiaal wordt geladen.</p></div>
+
+    <!-- Alles hieronder wordt gevuld door js/overzicht.js -->
+    <div class="metfilters" id="vlak" hidden>
+      <button type="button" class="knop lijn filterknop" id="filterknop" aria-expanded="false" aria-controls="filterpaneel"><span class="i i-vaardigheden" aria-hidden="true"></span><span id="filterknop-tekst">Filters</span></button>
+      <section class="filterpaneel" id="filterpaneel" aria-label="Filters" tabindex="-1">
+        <div class="paneelkop"><h2>Filters</h2><button type="button" class="knop lijn paneelsluit" id="paneel-sluit"><span class="i i-sluit" aria-hidden="true"></span>Sluit</button></div>
+        <div id="filters"></div>
+        <details class="meerfilters" id="meerfilters"><summary>Meer filters</summary><div id="filters-meer"></div></details>
+        <div class="toonbalk"><button type="button" class="knop" id="toon-knop">Toon de resultaten</button></div>
+      </section>
+
+      <section class="uitkomst" aria-label="Resultaten">
+        <div class="keuzes" id="keuzes" hidden></div>
+        <p class="zoekmelding" id="melding" hidden></p>
+        <div class="uitkomstkop">
+          <p id="aantal" role="status" tabindex="-1"></p>
+          <label class="sorteer">Volgorde <select id="volgorde" autocomplete="off"></select></label>
+          <div class="weergave" role="group" aria-label="Weergave"><button type="button" value="lijst"><span class="i i-lijst" aria-hidden="true"></span>Lijst</button><button type="button" value="raster"><span class="i i-raster" aria-hidden="true"></span>Raster</button></div>
+        </div>
+        <div id="snel" hidden></div>
+        <ul class="matten rij" id="resultaten"></ul>
+        <div id="niets" class="niets" hidden></div>
+        <div id="meer" class="meer" hidden><p class="zacht" id="meer-aantal"></p><button type="button" class="knop lijn" id="meer-knop">Toon meer</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

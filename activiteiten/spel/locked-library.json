@@ -1,0 +1,85 @@
+{
+  "titel": "The Locked Library",
+  "nl": "Escaperoom met vijf sloten",
+  "zin": "De klas zit opgesloten in de bibliotheek. Los vijf puzzels op en open de deur.",
+  "onderdeel": ["reading","grammar"],
+  "niveaus": ["A2","B1","B2"],
+  "doelgroepen": ["vmbo","vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "werkvormen": ["groepjes","klassikaal"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["raadsels","taalspel"],
+  "feiten": ["2 verhalen","10 puzzels"],
+  "zoek": "spel spelletje game klassenspel teams wedstrijd escape room escaperoom puzzel code slot ontsnappen",
+  "taal": "en",
+  "doelen": ["Ik kan een korte tekst precies lezen.","Ik kan met mijn groepje een puzzel oplossen in het Engels."],
+  "product": "De klas vindt de code van vijf cijfers.",
+  "nodig": ["Digibord of een groot scherm","Papier en een pen per groepje"],
+  "letop": ["De antwoorden en de hints staan bij Nakijken. Wil je groepjes apart laten werken? Print dan de puzzels."],
+  "snelle": "Een groepje dat snel klaar is, mag alleen helpen met een vraag, niet met het antwoord.",
+  "korter": "Doe de eerste drie sloten en geef de laatste twee cijfers cadeau.",
+  "stappen": [
+    {
+      "min": 3,
+      "kop": "Leg het spel uit",
+      "doe": "Maak de teams. Speel de voorbeeldronde op het beginscherm van het spel.",
+      "zeg": "We are going to play a game. Speak English, please.",
+      "blok": "regels"
+    },
+    {
+      "min": 30,
+      "kop": "Speel het spel",
+      "doe": "Klik op *Speel het spel*. Op het scherm staat wie aan de beurt is.",
+      "zeg": "Which team would like to start?",
+      "blok": "spel",
+      "kern": true
+    },
+    {
+      "min": 2,
+      "kop": "Sluit af",
+      "doe": "Vraag elk team om één woord of zin die nieuw was. Schrijf die op het bord.",
+      "zeg": "Tell me one thing that you learned."
+    }
+  ],
+  "spel": {
+    "vorm": "sloten",
+    "uitleg": [
+      "Verdeel de klas in groepjes. Elk groepje denkt na over hetzelfde slot.",
+      "Heeft een groepje een antwoord? Dan leggen ze eerst uit waarom. Typ het daarna in.",
+      "Klopt het? Dan gaat het slot open en krijgt de klas een cijfer.",
+      "Na vijf sloten staat de klas voor de deur. Daar maken de vijf cijfers samen de code.",
+      "Zit de klas vast? Bij elk slot zijn twee hints."
+    ],
+    "regels": [
+      "Work in small groups. Read every word.",
+      "Tell the class your answer and explain why.",
+      "A right answer opens the lock and gives you a number.",
+      "Five numbers open the door. You can ask for a hint."
+    ],
+    "voorbeeld": [
+      ["A lock","These words are in the wrong order: “your / at / look / shoes”."],
+      ["Group 1","“Look at your shoes!”"],
+      ["The teacher","Types the answer. Click! The lock is open."],
+      ["The class","“Number 7! Write it down.”"]
+    ],
+    "sets": [
+      {
+        "naam": "A2: The Locked Library",
+        "titel": "The Locked Library",
+        "verhaal": ["You are reading in the school library. It is very quiet. Then you look up. The lights are low and the door is locked!","On the desk there is a note from Mrs Finch, the librarian: “Five puzzles, five numbers. The numbers open the door. Good luck!”"],
+        "sloten": [{"naam":"The poster","inhoud":[{"tabel":{"kop":["Day","Library opening hours"],"rijen":[["Monday","9.00 to 17.00"],["Tuesday","10.00 to 16.00"],["Wednesday","closed"],["Thursday","9.00 to 19.00"],["Friday","9.00 to 15.00"],["Saturday","10.00 to 13.00"],["Sunday","closed"]]}}],"vraag":"On which day is the library open the longest?","antwoord":["Thursday","on Thursday"],"hints":["Count the hours for each day.","It is a day with a very late closing time."],"cijfer":5,"gevonden":"Behind the poster you find a number. The library is open on five days."},{"naam":"The mixed-up message","inhoud":["The words of this message fell on the floor.",{"groot":"door / the / look / green / behind"}],"vraag":"Put the words in the right order and type the message.","antwoord":["Look behind the green door"],"hints":["The message tells you to do something. It starts with a verb.","After “look” comes the word “behind”."],"cijfer":2,"gevonden":"You look behind the green door. There is a number on the wall."},{"naam":"The diary","inhoud":["Mrs Finch wrote about yesterday, but the verbs are wrong. Write them in the past simple.",{"stappen":["I (go) … to the shop.","I (eat) … an apple.","I (leave) … my bag on the bus.","I (lose) … my keys."]},"The first letters of the four verbs make a word."],"vraag":"Which word do the first letters make?","antwoord":["wall","the wall"],"hints":["The first verb is “went”.","Went, ate, …, lost."],"cijfer":8,"gevonden":"You look at the wall. Somebody wrote a number there in pencil."},{"naam":"The old books","inhoud":["There are four books on the table: a red one, a blue one, a green one and a yellow one.",{"lijst":["The blue book is older than the red book.","The green book is the newest.","The yellow book is the oldest."]}],"vraag":"Which book is the second oldest?","antwoord":["blue","the blue book","the blue one","blue book"],"hints":["Put the books in a line, from old to new. The yellow book is first and the green book is last.","Only red and blue are left. Which one is older?"],"cijfer":3,"gevonden":"You open the blue book. There is a number on page one."},{"naam":"The strange sound","inhoud":["Listen! Say these four words out loud.",{"groot":"bread – head – bead – said"}],"vraag":"Three words rhyme. Which word sounds different?","antwoord":["bead"],"hints":["Don’t look at the letters. Listen to the sound in the middle.","One word sounds like “need”."],"cijfer":6,"gevonden":"A small box opens. The last number is inside."}],
+        "deur": { "vraag":"You have five numbers. Put them in order, from the smallest to the biggest. What is the code?","code":"23568","hints":["Your numbers are 5, 2, 8, 3 and 6.","Start with 2."] },
+        "einde": "The door opens. Mrs Finch is waiting outside with a cup of tea. “Well done! Same time tomorrow?”"
+      },
+      {
+        "naam": "B1 tot B2: The Archive",
+        "titel": "The Archive",
+        "verhaal": ["Under the library there is an old archive. You wanted to stay for five minutes. Now the door has closed behind you.","There is a card on the table: “You can only leave if you read carefully, think clearly and trust your grammar.”"],
+        "sloten": [{"naam":"The email","inhoud":[{"vak":{"kop":"From: Mrs Finch. To: Tom.","inhoud":["Hi Tom,","I had planned to meet you on Tuesday, as usual. Unfortunately, the painter is coming that day, so the archive will be closed. Let’s meet the day after instead. We could start at the normal time, but please bring your lunch: it may take longer than you think.","Best wishes, Mrs Finch"]}}],"vraag":"On which day are Mrs Finch and Tom going to meet?","antwoord":["Wednesday","on Wednesday"],"hints":["The first plan was Tuesday. What has changed?","They will meet “the day after”."],"cijfer":3,"gevonden":"It is the third day of the week. You write down the number 3."},{"naam":"The missing links","inhoud":["Choose the right word for each sentence. The letters make a word.",{"tabel":{"kop":["Sentence","Choose"],"rijkop":false,"rijen":[["… it was late, nobody went home.","L = Although, M = Despite, N = However"],["She took a taxi … she wouldn’t be late.","O = so that, P = because of, R = in spite of"],["He failed the test … he had studied hard.","S = because, T = unless, C = even though"],["I’ll wait here … you come back.","K = until, E = during, A = by"]]}}],"vraag":"Which word do the four letters make?","antwoord":["lock","the lock"],"hints":["The first letter is L. After “despite” you can’t use a whole sentence.","It is something that you can open with a key."],"cijfer":7,"gevonden":"You look at the old lock on the cupboard. There is a number under it."},{"naam":"The only honest sentence","inhoud":["Four of these sentences have a mistake. One sentence is right.",{"stappen":["I have seen her yesterday.","He suggested to take the bus.","She is working here since May.","If I were you, I would tell the truth.","The informations are on the website."]}],"vraag":"What is the number of the right sentence?","antwoord":["4","four","number 4","sentence 4"],"hints":["Look at the word “yesterday” in sentence 1. Which tense do you need?","“Information” has no plural, “suggest” takes -ing, and with “since” you need the present perfect."],"cijfer":4,"gevonden":"A drawer opens. It has the same number as the sentence."},{"naam":"The definitions","inhoud":["Find the five words. Then read the first letters from top to bottom.",{"stappen":["quiet and nervous with new people: s _ _","the opposite of to love: to h _ _ _","the day before Christmas is Christmas _ _ _","the opposite of early: l _ _ _","the American word for autumn: f _ _ _"]}],"vraag":"Which word do the first letters make?","antwoord":["shelf","the shelf"],"hints":["The first two words are “shy” and “hate”.","You put books on it."],"cijfer":9,"gevonden":"On the shelf there is one book without a title. The number is on the back."},{"naam":"The last visitor","inhoud":["Four people were in the archive last night. One of them took the key.",{"lijst":["Ana was the first to leave.","The key was still on the desk when Ben left.","Dev left after Ben, but before Chloe.","When Chloe locked the door, the key had already gone. She had been upstairs all evening."]}],"vraag":"Who must have taken the key?","antwoord":["Dev","it was Dev","Dev did"],"hints":["Who was still there after Ben had left?","Chloe was upstairs, so she can’t have taken it."],"cijfer":1,"gevonden":"Dev left a note: “Sorry! The key was in my pocket.” There is a number on the back."}],
+        "deur": { "vraag":"You have five numbers. First comes the only even number. Then come the odd numbers, from high to low. What is the code?","code":"49731","hints":["Your numbers are 3, 7, 4, 9 and 1. An even number is 2, 4, 6 or 8.","Start with 4, and then 9."] },
+        "einde": "The door opens slowly. The evening air has never felt so fresh. Nobody has noticed that you were gone."
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "titel": "Ireland",
+  "nl": "Ierland",
+  "zin": "Een groen eiland met een eigen taal, snelle sport en een heel oud graf.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "themas": ["landen","cultuur"],
+  "familie": "land",
+  "zoek": "land country study cultuur geschiedenis eten school tradities engelssprekend wereld dublin iers gaelic st patrick keltisch",
+  "feiten": ["8 onderwerpen","Quiz met 8 vragen"],
+  "land": { "vlag":"ie","hoofdstad":"Dublin","inwoners":"5.53 million (April 2026)","talen":"Irish and English","geld":"euro (€)" },
+  "doelen": [
+    "Ik kan informatie over een land in een tekst vinden.",
+    "Ik kan een ander in het Engels vertellen wat ik heb gelezen.",
+    "Ik kan uitleggen welke talen mensen spreken en waarom."
+  ],
+  "product": "Een ingevuld landenblad en een eigen onderzoeksvraag.",
+  "nodig": ["Digibord","Landenboekje, geprint of op het bord"],
+  "letop": [
+    "Heeft een leerling familie in dit land? Laat die leerling zelf kiezen of die iets vertelt. Vraag er niet naar in de klas.",
+    "In elk land wonen heel verschillende mensen. Zeg liever *many people* dan *all people*."
+  ],
+  "drietal": "Vier teksten, vier leerlingen per groep. Bij drie leerlingen doe je tekst 4 samen met de klas. Bij vijf delen twee leerlingen een tekst.",
+  "snelle": "Snelle leerlingen bedenken drie extra quizvragen, met het antwoord.",
+  "bron": [
+    { "naam":"Wikipedia (Engels): Republic of Ireland","adres":"https://en.wikipedia.org/wiki/Republic_of_Ireland","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Newgrange","adres":"https://en.wikipedia.org/wiki/Newgrange","bij":"bekeken op 29 december 2026" },
+    {
+      "naam": "Wikipedia (Engels): Great Famine (Ireland)",
+      "adres": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+      "bij": "bekeken op 29 december 2026"
+    },
+    { "naam":"Wikipedia (Engels): Hurling","adres":"https://en.wikipedia.org/wiki/Hurling","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Transition Year","adres":"https://en.wikipedia.org/wiki/Transition_Year","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Cliffs of Moher","adres":"https://en.wikipedia.org/wiki/Cliffs_of_Moher","bij":"bekeken op 29 december 2026" },
+    { "naam":"Kaart: Natural Earth","adres":"https://www.naturalearthdata.com/","bij":"publiek domein" }
+  ],
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":6,"kop":"De kaart","doe":"Laat de kaart en de feiten zien. Vraag wat leerlingen al weten.","zeg":"Which part of the island is a different country?","blok":"kaart" },
+        { "min":13,"kop":"Vier teksten","doe":"Elke leerling in een groepje leest één tekst en onderstreept drie dingen die hij wil vertellen.","zeg":"You are the expert. Choose three things to tell your group.","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":11,"kop":"Vertellen","doe":"Leerlingen vertellen om de beurt, zonder voor te lezen. De anderen vullen het schema in.","zeg":"Tell your group. Don’t read it out.","blok":"schema","kern":true },
+        { "min":8,"kop":"Quiz","doe":"Groepjes schrijven eerst hun antwoorden op. Daarna klik je ze open.","zeg":"Write down your answers first.","blok":"quiz","kern":true },
+        { "min":7,"kop":"Eigen onderzoek","doe":"Leerlingen kiezen een onderzoeksvraag en bedenken hoe ze het antwoord kunnen vinden.","zeg":"What would you like to find out?","blok":"onderzoek" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":4,"kop":"De kaart","doe":"Laat de kaart en de feiten zien.","zeg":"Which part of the island is a different country?","blok":"kaart" },
+        { "min":8,"kop":"Eén tekst","doe":"Kies met de klas één tekst en lees die samen.","zeg":"Which text shall we read?","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":8,"kop":"Quiz","doe":"Doe de vragen die bij jullie tekst passen.","zeg":"Which questions can you answer now?","blok":"quiz","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "kaart": {
+      "kop": "Where is Ireland?",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/kaart/ireland.svg","alt":"Kaart van Ierland met Dublin, Cork, Galway, Newgrange en de Cliffs of Moher","bij":"Het blauwe deel is de republiek Ierland."} },
+        { "tabel":{"kop":["Facts",""],"rijen":[["Capital","Dublin"],["People","5.53 million (April 2026)"],["Languages","Irish and English"],["Money","euro (€)"]]} }
+      ]
+    },
+    "tekst1": {
+      "kop": "Text 1: Place and past",
+      "inhoud": [
+        { "kop":"The place" },
+        "The island of Ireland has two parts. Most of it is the *Republic of Ireland*, an independent country in the European Union. *Northern Ireland*, in the north-east, is part of the United Kingdom. It rains a lot, so the land is very green.",
+        { "kop":"The past" },
+        "*Newgrange* is a huge grave that people built about 5,000 years ago. It is older than the pyramids of Giza in Egypt. On the shortest days of the year, the morning sun shines right into it.",
+        "Between 1845 and 1852 the potato harvest failed again and again. About a million people died, and at least a million left the country. Many went to America. For centuries Britain ruled Ireland. In 1922 most of the island became free, and in 1949 it became a republic."
+      ]
+    },
+    "tekst2": {
+      "kop": "Text 2: Everyday life",
+      "inhoud": [
+        { "kop":"Culture" },
+        "Music is everywhere. In a *session*, people bring a violin, a flute or a drum to a café and play together without a plan. *Hurling* is one of the oldest and fastest team sports in the world. Players hit a small ball with a wooden stick.",
+        { "kop":"Food" },
+        "*Irish stew* is made with meat, potatoes and carrots. *Soda bread* is quick to make, because it doesn’t need yeast. People also drink a lot of tea.",
+        { "kop":"School" },
+        "After three years of secondary school, many students do a *Transition Year*. There is no big exam that year. They do projects, work in a company for a few weeks or learn something completely new."
+      ]
+    },
+    "tekst3": {
+      "kop": "Text 3: Things to see and to celebrate",
+      "inhoud": [
+        { "kop":"Places to visit" },
+        "The *Cliffs of Moher* rise up to 214 metres above the Atlantic Ocean. In Dublin, visitors look at the *Book of Kells*, a book that monks wrote and painted by hand about 1,200 years ago.",
+        { "kop":"Traditions" },
+        "*St Patrick’s Day* is on 17 March. There are parades, music and green clothes. People with Irish families celebrate it all over the world. Many people think that *Halloween* partly comes from *Samhain*, an old Celtic festival at the end of the harvest."
+      ]
+    },
+    "tekst4": {
+      "kop": "Text 4: Language and surprising facts",
+      "inhoud": [
+        { "kop":"Language" },
+        "Irish is the first official language, but most people speak English at home. All children learn Irish at school. In some places in the west, people use it every day. Such an area is called a *Gaeltacht*. Road signs are in both languages.",
+        "English in Ireland has its own sentences. *I’m after eating* means: I have just eaten. And *What’s the craic?* means: what’s going on, is there any fun?",
+        { "kop":"Did you know?" },
+        { "lijst":["*Dublin* comes from Irish words that mean *black pool*.","There are no wild snakes in Ireland.","The harp is the national symbol. You can see it on Irish euro coins."] }
+      ]
+    },
+    "schema": {
+      "kop": "What did you hear?",
+      "inhoud": [
+        { "tabel":{"kop":["Topic","What I want to remember"],"rijen":[["Place and past"," "],["Culture, food and school"," "],["Places and traditions"," "],["Language and facts"," "]]} },
+        { "support":["In … you can … . Many people … . A long time ago … . I didn’t know that …"] },
+        { "challenge":["Which fact changed your idea of this country? What did you think before?"] }
+      ]
+    },
+    "quiz": {
+      "kop": "Country quiz",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"Which part of the island belongs to the United Kingdom?","antwoord":"Northern Ireland","uitleg":"De rest is de republiek Ierland." },
+        { "vraag":"How old is Newgrange?","keuzes":["about 500 years","about 1,200 years","about 5,000 years"],"antwoord":"C","uitleg":"Het is ouder dan de piramides van Gizeh." },
+        { "vraag":"Why did so many people leave Ireland around 1850?","antwoord":"Because the potato harvest failed and people were hungry.","uitleg":"Dit heet in het Engels *the Great Famine*." },
+        { "vraag":"What do students do in a Transition Year?","keuzes":["they take a big exam","projects and work experience","they go to university"],"antwoord":"B","uitleg":"Er is dat jaar geen groot examen." },
+        { "vraag":"What is hurling?","keuzes":["a dance","a sport","a kind of bread"],"antwoord":"B","uitleg":"Je speelt het met een houten stick en een kleine bal." },
+        { "vraag":"What is a Gaeltacht?","antwoord":"an area where people speak Irish every day","uitleg":"De meeste liggen in het westen." },
+        { "vraag":"*I’m after eating* means …","keuzes":["I want to eat.","I have just eaten.","I never eat."],"antwoord":"B","uitleg":"Deze zin komt uit de grammatica van het Iers." },
+        { "vraag":"When is St Patrick’s Day?","antwoord":"on 17 March","uitleg":"Hij is de beschermheilige van Ierland." }
+      ]
+    },
+    "onderzoek": {
+      "kop": "Your own research",
+      "inhoud": [
+        "Choose one question, or think of your own.",
+        { "lijst":["What do students really do in Transition Year? Find two examples.","How do people in a Gaeltacht keep their language alive?","Why do so many Americans say that they are Irish?"] },
+        { "stappen":["Write your question. It starts with *how*, *why* or *what*.","Find two sources. Who wrote them? When?","Write the answer in 60 to 80 words, in your own words.","Say where you found it."] },
+        { "support":["Our question is … . We found out that … . We read this on … , written by … ."] },
+        { "challenge":["Find something on which your two sources don’t agree. Which one do you believe, and why?"] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordeling van het onderzoek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Vraag",{"nl":"Een open vraag die past bij het land."},{"nl":"Een vraag met een antwoord van één woord."},{"nl":"Geen duidelijke vraag."}],["Bronnen",{"nl":"Twee bronnen, met naam en datum."},{"nl":"Eén bron, of een naam of datum ontbreekt."},{"nl":"Geen bron."}],["Eigen woorden",{"nl":"Zelf geschreven en goed te volgen."},{"nl":"Soms bijna overgeschreven."},{"nl":"Overgeschreven."}]]} }
+      ]
+    }
+  ]
+}

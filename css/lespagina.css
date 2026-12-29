@@ -25,6 +25,26 @@
 .feiten div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.75rem; padding-block: 0.5rem; border-top: 1px solid var(--lijn); }
 .feiten dt { color: var(--zacht); }
 
+/* Lestijd en steun kiezen */
+.keuzevak { display: grid; gap: 0.75rem; margin-top: 1rem; padding: 0.9rem 1.1rem; border-radius: 14px; background: var(--blauw-licht); }
+.kiesrij { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.kiesnaam { flex: 0 0 9.5rem; font-weight: 700; }
+@media (max-width: 40rem) { .kiesnaam { flex-basis: 100%; } }   /* op een telefoon staan de keuzes onder hun naam */
+.kiesrij button { min-height: 2.75rem; padding: 0.3rem 1rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); font-weight: 700; }
+.kiesrij [aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: #fff; }
+
+/* De tijdlijn van een activiteit */
+.tijdlijn { display: grid; gap: 0.9rem; }
+.tijdlijn li + li { padding-top: 0.9rem; border-top: 1px solid var(--lijn); }
+.tijdkop { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.7rem; }
+.tijdvak { min-width: 4.3rem; padding: 0.05rem 0.6rem; border-radius: 7px; background: var(--navy); color: #fff; font-weight: 700; text-align: center; white-space: nowrap; }
+.kernstap { padding: 0.05rem 0.6rem; border-radius: 7px; background: var(--ww-licht); color: var(--ww); }
+.tijdlijn p + p { margin-top: 0.3rem; }
+.zeg q { color: var(--blauw-donker); }
+.alleenprint { display: none; }
+@media screen { .matkop > span:has(+ .alleenprint:last-child)::after { content: none !important; } }
+.leskop .favoriet { border: 1.5px solid var(--rand); background: var(--wit); }
+
 /* De bestanden en onderdelen bij een les */
 .bestanden { display: grid; gap: 0; }
 .bestanden li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; padding-block: 0.35rem; }
@@ -42,6 +62,7 @@
 .uit { border: 1px solid var(--lijn); border-radius: 14px; background: var(--wit); }
 .uit > summary { display: flex; align-items: center; gap: 0.75rem; min-height: 3.25rem; padding: 0.6rem 1.1rem; border-radius: 14px; font-size: 1.125rem; font-weight: 700; line-height: 1.35; list-style: none; cursor: pointer; }
 .uit > summary::-webkit-details-marker { display: none; }
+.uit > summary h3 { margin: 0; font: inherit; }
 .uit > summary .i { color: var(--blauw); transform: rotate(-90deg); }
 .uit[open] > summary .i { transform: none; }
 .bloknaam { margin-right: 0.35rem; color: var(--blauw-donker); }
@@ -70,6 +91,9 @@
 
 @media print {
   html { font-size: 11pt; }
+  .alleenprint { display: inline; }
+  .tijdvak, .kernstap { padding: 0; background: none; color: #000; }
+  .tijdlijn li { break-inside: avoid; }
   .printmerk { display: flex; align-items: center; gap: 2.5mm; margin-bottom: 6mm; }
   .printmerk img { width: 8mm; height: 8mm; }
   .printnaam { display: flex; align-items: flex-end; gap: 2mm; margin-left: auto; }
@@ -92,3 +116,9 @@
   .foto img { max-height: 60mm; }
   .tweekolom { display: block; }
 }
+
+/* Een project met meer lessen: elke les begint met een eigen kop */
+.lesuur { margin-bottom: 0.9rem; padding: 0.9rem 1.1rem; border-radius: 12px; background: var(--mist); }
+.lesuur h4 { font-size: 1.1875rem; }
+.lesuur p { margin-top: 0.3rem; }
+@media print { .lesuur { padding: 0; background: none; } }

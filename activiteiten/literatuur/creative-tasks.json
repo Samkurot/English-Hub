@@ -1,0 +1,48 @@
+{
+  "groep": "boek",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "titel": "Creative Book Tasks",
+  "nl": "Twaalf creatieve opdrachten bij elk boek",
+  "zin": "Leerlingen kiezen zelf: een brief, een hoofdstuk erbij, een route, een gesprek of iets om te maken.",
+  "onderdeel": ["writing","speaking"],
+  "niveaus": ["A2","B1","B2"],
+  "werkvormen": ["alleen","tweetallen","groepjes"],
+  "themas": ["boeken","creatief"],
+  "zoek": "creatieve opdracht boek verwerking keuzemenu brief dagboek poster literature fictie",
+  "feiten": ["12 opdrachten om uit te kiezen"],
+  "doelen": ["Ik kan laten zien dat ik een boek begrijp door er iets nieuws mee te maken."],
+  "product": "Eén uitgewerkte opdracht met een korte uitleg.",
+  "nodig": ["Een boek of kort verhaal dat leerlingen gelezen hebben","Papier en pen"],
+  "letop": ["Beoordeel de taal en het begrip, niet de tekening. Niemand hoeft goed te kunnen tekenen."],
+  "snelle": "Snelle leerlingen kiezen een tweede opdracht uit een andere kolom.",
+  "stappen": [
+    { "min":5,"kop":"Kiezen","doe":"Laat het menu zien. Iedereen kiest één opdracht.","zeg":"Choose one task.","blok":"menu","kern":true },
+    { "min":28,"kop":"Maken","doe":"Leerlingen werken aan hun opdracht. Loop rond.","zeg":"What does this show about the book?","blok":"menu","kern":true },
+    { "min":7,"kop":"Uitleggen","doe":"Leerlingen schrijven drie zinnen uitleg.","zeg":"Why did you make it like this?","blok":"uitleg","kern":true },
+    { "min":5,"kop":"Bekijken","doe":"Leg het werk neer. Leerlingen lopen rond en schrijven één vraag op.","zeg":"Write one question for somebody." }
+  ],
+  "blokken": {
+    "menu": {
+      "kop": "Choose one task",
+      "inhoud": [
+        { "tabel":{"kop":["Write","Speak","Make"],"rijen":[["A letter from one character to another","An interview with the main character","A map of the places in the story"],["A diary page for the worst day in the book","A phone call that is *not* in the book","A new cover, with a text for the back"],["The chapter that comes after the end","A one-minute radio advert for the book","A timeline with six moments and six feelings"],["The same scene, told by somebody else","A trial: is this character guilty?","A box or a bag with five objects, and why they matter"]],"rijkop":false} },
+        { "support":["Work with a partner, and choose a scene of one page."] },
+        { "challenge":["Use the style of the writer: long or short sentences, much or little dialogue."] }
+      ]
+    },
+    "uitleg": { "kop":"Explain your work","inhoud":[{"invul":["I chose this task because …","In the book you can read that …","That is why I …"]}] }
+  },
+  "nakijken": [
+    {
+      "kop": "Waar let je op?",
+      "inhoud": [
+        { "lijst":[{"nl":"Klopt het werk met het boek? Zoek één detail dat je kunt nakijken."},{"nl":"Laat de leerling iets zien dat niet letterlijk in het boek staat, maar er wel bij past?"},{"nl":"Is de uitleg te begrijpen en heeft die een reden?"}] },
+        { "nl":"Voor een cijfer kun je de rubric van *Book Report* gebruiken. Laat dan *Presentation* weg en reken met 12 punten." }
+      ]
+    }
+  ]
+}

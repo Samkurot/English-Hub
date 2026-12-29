@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Themakalender - English Hub</title>
+  <meta name="description" content="Per maand een thema met een les die klaarstaat: van Back to School tot International Youth Day.">
+  <link rel="canonical" href="kalender.html">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="stylesheet" href="css/kalender.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/kalendergegevens.js" defer></script>
+  <script src="js/kalender.js" defer></script>
+  <script src="js/kalenderpagina.js" defer></script>
+</head>
+<body>
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht kalender" tabindex="-1">
+    <div class="paginakop">
+      <h1>Themakalender</h1>
+      <p>Bij elk thema staat een les klaar. Je kunt ze ook in een andere maand gebruiken.</p>
+    </div>
+
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="laden" class="laden"><p>De kalender wordt geladen.</p></div>
+
+    <!-- js/kalenderpagina.js vult de maand en het jaaroverzicht. De thema's staan in js/kalendergegevens.js. -->
+    <div id="kalendervlak" hidden>
+      <div class="maandbalk">
+        <button type="button" class="knop lijn" id="vorige"><span class="i i-pijl" aria-hidden="true"></span><span></span></button>
+        <div class="maandtitel" role="status"><h2 id="maandkop" tabindex="-1"></h2><span class="nu" id="maandnu" hidden>deze maand</span></div>
+        <button type="button" class="knop lijn" id="volgende"><span></span><span class="i i-pijl" aria-hidden="true"></span></button>
+      </div>
+      <div class="themas" id="themas"></div>
+      <section class="lesdeel" aria-labelledby="jaar-kop"><h2 id="jaar-kop">Het hele schooljaar</h2><ul class="jaar" id="jaar"></ul></section>
+    </div>
+
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "groep": "boek",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "titel": "Character Analysis",
+  "nl": "Een personage onderzoeken",
+  "zin": "Wat zegt, doet en denkt iemand, en wat weet je dan? Met een voorbeeld uit een eigen verhaal.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1","B2"],
+  "werkvormen": ["tweetallen","alleen"],
+  "themas": ["boeken","identiteit"],
+  "onderwerpen": ["adjectives"],
+  "zoek": "character analysis personage karakter eigenschappen bewijs citaat boek literature fictie",
+  "feiten": ["Past bij elk boek"],
+  "doelen": ["Ik kan een personage beschrijven en dat bewijzen met iets uit de tekst."],
+  "product": "Een ingevuld schema en drie zinnen over één personage.",
+  "nodig": ["Een boek of een kort verhaal dat de klas kent"],
+  "letop": ["Laat leerlingen steeds eerst iets uit de tekst aanwijzen. Daarna pas het woord erbij."],
+  "drietal": "De derde leerling zoekt het tegenbewijs.",
+  "snelle": "Snelle leerlingen beschrijven hoe het personage verandert.",
+  "stappen": [
+    {
+      "min": 5,
+      "kop": "Voorbeeld",
+      "doe": "Lees het voorbeeld. Wat staat er, en wat denk je dan?",
+      "zeg": "What does he do? What does that show?",
+      "blok": "voorbeeld"
+    },
+    { "min":4,"kop":"Woorden","doe":"Leerlingen kiezen woorden die bij hun personage passen.","zeg":"Choose three words.","blok":"woorden" },
+    { "min":10,"kop":"Schema","doe":"Tweetallen vullen het schema in.","zeg":"Find the place in the text.","blok":"schema","kern":true },
+    { "min":6,"kop":"Zinnen","doe":"Leerlingen schrijven drie zinnen met bewijs.","zeg":"Word, proof, explanation.","blok":"zinnen","kern":true }
+  ],
+  "blokken": {
+    "voorbeeld": {
+      "kop": "An example: Mr Hopkins",
+      "inhoud": [
+        { "tabel":{"kop":["What we see","What it shows"],"rijen":[["*He says:* “That’s the rule.”","He likes order."],["*He does:* he goes to get a sandwich for twenty minutes.","He gives Isra a chance. He is kinder than he looks."],["*Others:* Isra is a bit afraid of him at first.","He seems strict."],["*He changes:* there is green ink on his thumb.","He joins in with something that is against his own rule."]]} },
+        { "nl":"Mr Hopkins komt uit ons verhaal *Lost Property*." }
+      ]
+    },
+    "woorden": {
+      "kop": "Words for people",
+      "inhoud": [
+        { "woorden":[["brave","moedig"],["careful","voorzichtig"],["generous","gul, vrijgevig"],["honest","eerlijk"],["jealous","jaloers"],["lonely","eenzaam"],["loyal","trouw"],["proud","trots"],["selfish","egoïstisch"],["stubborn","koppig"],["strict","streng"],["curious","nieuwsgierig"]] }
+      ]
+    },
+    "schema": {
+      "kop": "My character",
+      "inhoud": [
+        "*Name:* ______________________________",
+        { "tabel":{"kop":["Look for","What I found (page)","What it shows"],"rijen":[["*Says*"," "," "],["*Does*"," "," "],["*Thinks or feels*"," "," "],["*What others say*"," "," "],["*Changes*"," "," "]]} }
+      ]
+    },
+    "zinnen": {
+      "kop": "Write three sentences",
+      "inhoud": [
+        { "groot":"word → proof → explanation" },
+        "*Mr Hopkins is loyal. He leaves number 312 out of the list. He does that to protect Isra.*",
+        { "support":[{"invul":["… is …","You can see that when he / she / they …","This shows that …"]}] },
+        { "challenge":["Find something in the text that does *not* fit your description. How do you explain it?"] },
+        { "oppapier":6 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Waar let je op?",
+      "inhoud": [
+        { "lijst":[{"nl":"Elk woord heeft een bewijs uit de tekst, met een bladzijde of een citaat."},{"nl":"De uitleg gaat verder dan het bewijs. *He is kind because he is kind* telt niet."},{"nl":"Meer dan één mening kan goed zijn. Het bewijs beslist."}] }
+      ]
+    }
+  ]
+}

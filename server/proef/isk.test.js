@@ -113,7 +113,7 @@ test('I8. Het menu wijst de weg naar ISK English', () => {
   // De pagina's van de schoolserver hebben een zijmenu. Alle andere pagina's hebben de balk van js/kop.js.
   assert.ok(leerling >= 5 && docent >= 6, `${leerling} pagina's voor leerlingen, ${docent} voor docenten`);
   assert.ok(JSON.stringify(require('../../js/kop.js').MENU).includes('"adres":"isk-docent.html"')); assert.match(lees('index.html'), /href="isk-docent\.html"/);
-  for (const naam of ['index.html', 'student.html']) for (const code of ['en', 'nl', 'ar', 'fa-AF', 'tr', 'uk']) assert.match(lees(naam), new RegExp(`href="isk\\.html\\?taal=${code}" lang="${code}"`), naam);
+  for (const naam of ['student.html']) for (const code of ['en', 'nl', 'ar', 'fa-AF', 'tr', 'uk']) assert.match(lees(naam), new RegExp(`href="isk\\.html\\?taal=${code}" lang="${code}"`), naam);
 });
 
 test('I9. In de docentenbibliotheek werkt ISK English ook', async () => {

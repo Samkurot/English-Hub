@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landen waar mensen Engels spreken - English Hub</title>
+  <meta name="description" content="Tien landen waar veel mensen Engels gebruiken, met een kaart, een les, een quiz en een onderzoeksopdracht.">
+  <link rel="canonical" href="landen.html">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="stylesheet" href="css/lesstof.css">
+  <link rel="stylesheet" href="css/landen.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/blad.js" defer></script>
+  <script src="js/landen.js" defer></script>
+</head>
+<body>
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht landen" tabindex="-1">
+    <div class="paginakop">
+      <h1>Landen waar mensen Engels spreken</h1>
+      <p>Kies een land op de kaart of in de lijst. Bij elk land hoort een les van 45 minuten met vier korte teksten, een quiz en een onderzoeksopdracht.</p>
+    </div>
+
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="laden" class="laden"><p>De landen worden geladen.</p></div>
+
+    <!-- De kaart en de lijst. js/landen.js vult ze. -->
+    <div class="landenvlak" id="landenvlak" hidden>
+      <div class="kaartrol" id="kaartrol" tabindex="0" role="group" aria-label="Wereldkaart met tien landen. Dezelfde landen staan in de lijst hieronder.">
+        <div class="kaartvlak" id="kaartvlak"></div>
+      </div>
+      <p id="kaartmis" hidden>De kaart kon niet laden. Kies een land in de lijst.</p>
+      <p class="verborgen" id="landmelding" role="status"></p>
+      <div class="landzij">
+        <section class="kaart" aria-labelledby="lijst-kop"><h2 id="lijst-kop">Kies een land</h2><ul class="landenlijst" id="landenlijst"></ul></section>
+        <section class="kaart" id="landkaartje" aria-label="Het gekozen land"></section>
+      </div>
+    </div>
+
+    <section class="lesdeel" id="vergelijk">
+      <div class="vergelijkkop">
+        <h2>Zet twee landen naast elkaar</h2>
+        <p>Een opdracht voor tweetallen van ongeveer 25 minuten. Iedere leerling leest eerst de teksten over één land. <a href="materiaal.html?id=land/compare-two-countries">Bekijk de lesopzet</a>.</p>
+      </div>
+      <div class="vergelijkvelden">
+        <label>Eerste land <select id="land-a" lang="en" autocomplete="off"></select></label>
+        <label>Tweede land <select id="land-b" lang="en" autocomplete="off"></select></label>
+        <label class="vink"><input type="checkbox" id="zonder-feiten"> Laat de feiten weg</label>
+        <button type="button" class="knop lijn" id="print-vergelijk"><span class="i i-print" aria-hidden="true"></span>Print het blad</button>
+      </div>
+      <p id="zelfde" role="status" hidden>Kies twee verschillende landen.</p>
+      <div class="kaart vergelijkblad lesstof" id="vergelijkblad" lang="en"></div>
+    </section>
+
+    <p class="zacht bronregel">Kaart: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, versie 4.1, publiek domein. De kaart toont de feitelijke grenzen. Over sommige grenzen zijn landen het niet eens. De vlaggen komen van flag-icons. De bronnen van de feiten staan bij elke les.</p>
+
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

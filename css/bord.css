@@ -1,9 +1,9 @@
 /* English Hub: een les op het digibord (present.html). Grote letters, veel rust, en knoppen die je op een bord goed raakt.
    De uitleg en de vragen krijgen hun vorm uit lesstof.css. De maten daar staan in em, dus hier wordt alles groter. */
 
-html, body { height: 100%; }
+html:has(body.bord), body.bord { height: 100%; }
 .bord { background: var(--wit); }
-#inhoud { display: flex; flex-direction: column; height: 100dvh; }
+body.bord #inhoud { display: flex; flex-direction: column; height: 100dvh; }
 #laden { padding: 2rem; }
 
 .bbalk { display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem max(1rem, env(safe-area-inset-left)); border-bottom: 1px solid var(--lijn); background: var(--mist); }
@@ -50,4 +50,17 @@ html, body { height: 100%; }
   .bbalk audio { order: 5; flex: 1 1 100%; max-width: none; }
 }
 @media (hover: hover) and (pointer: fine) { .bknop:hover { border-color: var(--blauw); background: var(--blauw-licht); } .bknop.hoofd:hover { background: var(--blauw-donker); color: #fff; } }
-@media print { .bbalk, .bknop { display: none !important; } #inhoud { display: block; height: auto; } .bvlak { overflow: visible; font-size: 14pt; } }
+@media print { .bbalk, .bknop { display: none !important; } body.bord #inhoud { display: block; height: auto; } .bvlak { overflow: visible; font-size: 14pt; } }
+
+/* De klok zelf staat in css/huisstijl.css */
+@media (max-width: 47.99rem) { .bbalk .klok { order: 5; flex: 1 1 100%; justify-content: center; } }
+
+/* De leesinstellingen klappen over het bord heen open */
+.bbalk .leesstand { margin-top: 0; }
+.bbalk .leesstand > summary { min-height: 3.25rem; }
+.bbalk .leestekst { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.bbalk .leesvak { position: absolute; z-index: 5; right: 0; width: min(34rem, calc(100vw - 2rem)); box-shadow: 0 24px 60px rgb(12 35 64 / 0.3); }
+@media (max-width: 47.99rem) { .bbalk .leesstand { position: static; } .bbalk .leesstand > summary { min-height: 3rem; } .bbalk .leesvak { left: 1rem; right: 1rem; width: auto; } }
+
+/* Op het bord schrijft niemand op een lijntje. De klas schrijft in het schrift of op het blad. */
+.bord .lesvraag .schrijflijnen, .bvlak .lesvraag .schrijflijnen { display: none; }

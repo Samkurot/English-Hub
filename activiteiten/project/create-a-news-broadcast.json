@@ -1,0 +1,165 @@
+{
+  "onderdeel": ["speaking","reading","writing"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [2,3,4,5],
+  "werkvormen": ["groepjes"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "titel": "Create a News Broadcast",
+  "nl": "Maak een nieuwsuitzending",
+  "zin": "Van losse aantekeningen naar een journaal. Wat is een feit, wat is een mening en wat weten we nog niet?",
+  "niveaus": ["A2","B1","B2"],
+  "themas": ["nieuws","media"],
+  "onderwerpen": ["past-tenses","passive","reported-speech"],
+  "zoek": "project groepswerk eindproduct nieuws journaal uitzending verslaggever presentator feit mening nepnieuws bron ooggetuige weerbericht",
+  "doelen": [
+    "Ik kan een feit van een mening onderscheiden.",
+    "Ik kan een kort nieuwsbericht schrijven met de vijf W’s.",
+    "Ik kan duidelijk presenteren en overgaan naar een collega."
+  ],
+  "product": "Een uitzending van vier minuten met drie berichten, een ooggetuige en het weer.",
+  "nodig": ["Leerlingboekje, geprint of op het bord","Alleen als je wilt opnemen: één schoolapparaat per team"],
+  "letop": ["Alle berichten in dit project zijn verzonnen. Zeg dat ook tegen de klas. Neem je op? Zet het niet online."],
+  "noot": "Wil je met echt nieuws werken? Kijk dan bij Ten Past News.",
+  "drietal": "Werk in groepjes van vier of vijf. Bij drie leerlingen speelt de weerpresentator ook de ooggetuige.",
+  "snelle": "Snelle teams schrijven een rectificatie: gisteren zei het journaal iets dat niet klopte.",
+  "korter": "Heb je twee lessen? Laat elk team twee berichten kiezen en sla het weer over.",
+  "rubricpunten": 12,
+  "lessen": [
+    {
+      "naam": "From notes to news",
+      "product": "Drie gekozen berichten met de vijf W’s.",
+      "controle": "Heeft het team de geruchten weggelaten of er *we don’t know yet* bij gezet?",
+      "stappen": [
+        { "min":6,"kop":"Wat is nieuws?","doe":"Lees drie zinnen voor. Is dit nieuws?","zeg":"Is this news? Why, or why not?","blok":["nieuws"] },
+        { "min":7,"kop":"Feit, mening of gerucht","doe":"Sorteer de zinnen samen.","zeg":"Can you check it?","blok":["feit"],"kern":true },
+        { "min":6,"kop":"De opdracht","doe":"Leg de opdracht uit en verdeel de rollen.","zeg":"You are the newsroom of Saltby Tonight.","blok":["opdracht","teamrollen"] },
+        { "min":19,"kop":"Op de redactie","doe":"Teams lezen de aantekeningen, kiezen drie berichten en vullen de vijf W’s in.","zeg":"Choose three stories. Use facts only.","blok":["aantekeningen","vijfw"],"kern":true },
+        { "min":7,"kop":"Controlepunt","doe":"Elk team noemt één ding dat het níet uitzendt en waarom.","zeg":"What did you leave out?" }
+      ]
+    },
+    {
+      "naam": "Writing for the ear",
+      "product": "Een script met drie berichten en de overgangen.",
+      "controle": "Zijn de zinnen kort genoeg om in één adem te lezen?",
+      "stappen": [
+        { "min":8,"kop":"Het voorbeeld","doe":"Lees het voorbeeldbericht voor. Zoek de vijf W’s.","zeg":"Who, what, where, when, why?","blok":["voorbeeld"] },
+        { "min":5,"kop":"Overgangen","doe":"Oefen hoe je naar een verslaggever gaat.","zeg":"Over to our reporter in the harbour.","blok":["overgang"] },
+        { "min":20,"kop":"Het script","doe":"Teams schrijven de berichten, de ooggetuige en het weer.","zeg":"One idea per sentence.","blok":["script","weer"],"kern":true },
+        { "min":12,"kop":"Controlepunt","doe":"Lees hardop. De *Editor* vergelijkt elk feit met de aantekeningen.","zeg":"Is that really in our notes?","kern":true }
+      ]
+    },
+    {
+      "naam": "Live at ten",
+      "product": "De uitzending.",
+      "controle": "Kan een kijker van elk bericht vertellen wat er is gebeurd?",
+      "stappen": [
+        { "min":9,"kop":"Generale repetitie","doe":"Teams oefenen één keer helemaal. Let op oogcontact en tempo.","zeg":"Look up at the end of every sentence." },
+        { "min":26,"kop":"De uitzendingen","doe":"Elk team zendt vier minuten uit. Heb je meer dan vijf teams? Laat dan twee groepen naast elkaar werken.","zeg":"Saltby Tonight starts in five, four, three …","blok":["kijker"],"kern":true },
+        { "min":6,"kop":"Nabespreken","doe":"Vergelijk: twee teams kozen hetzelfde bericht. Wat was er anders?","zeg":"Same story, different choices. What was different?" },
+        { "min":4,"kop":"Terugkijken","doe":"Vul het logboek in.","zeg":"How do you know that something is true?" }
+      ]
+    }
+  ],
+  "blokken": {
+    "opdracht": {
+      "kop": "Your project",
+      "inhoud": [
+        "You work for *Saltby Tonight*, a local news programme. Your broadcast takes *four minutes*.",
+        { "lijst":["*Three stories* from the notes","*One eyewitness*","*The weather*","A clear *opening* and *ending*"] }
+      ]
+    },
+    "nieuws": {
+      "kop": "Is this news?",
+      "inhoud": [
+        { "wissel":{"papier":true,"knop":"Next one","lijst":["A shop that has been open for a hundred years closes tomorrow.","The sun came up this morning.","A dog walked home alone. It took eleven days.","Our presenter had soup for lunch."]} }
+      ]
+    },
+    "feit": {
+      "kop": "Fact, opinion or rumour?",
+      "opdracht": "Choose the right word.",
+      "vragen": [
+        { "vraag":"The bridge was closed at 7.15.","keuzes":["fact","opinion","rumour"],"antwoord":"A","uitleg":"Je kunt het controleren." },
+        { "vraag":"The council should be ashamed.","keuzes":["fact","opinion","rumour"],"antwoord":"B","uitleg":"*Should* laat zien wat iemand vindt." },
+        { "vraag":"People say that the owner has left the country.","keuzes":["fact","opinion","rumour"],"antwoord":"C","uitleg":"*People say* betekent: niemand heeft het bevestigd." }
+      ]
+    },
+    "aantekeningen": {
+      "kop": "Notes from the newsroom",
+      "inhoud": [
+        { "kaartjes":[["The swan","Swan sat on railway line near Saltby station, this morning 7.40. All trains stopped for 50 minutes. Station worker put a coat over it and carried it to the river. Swan is fine. A passenger: “Best reason ever for being late.” Somebody online: “It was a trick to hide a strike.”"],["The bakery","Fire in bakery in Mill Street, last night, 11 p.m. Nobody hurt. Oven was still on, says fire service. Neighbours gave the baker their kitchens this morning: 200 loaves baked in nine houses. Rumour: owner started it himself for the money."],["The skate park","Council decided yesterday, 9 votes against 6: a skate park next to the library. Opens in spring. Cost: £85,000. Library visitor: “It will be terribly loud.” Student Amir (15): “We asked for this for four years.”"],["The painting","Woman (71) bought an old painting for £4 at a market in May. Museum says: real, 300 years old. She doesn’t want to sell it: “It hides a hole in my wall.” Newspaper thinks it is worth “maybe millions”. Museum won’t name a price."],["The power cut","No electricity in west Saltby yesterday from 6 to 9 p.m., about 2,000 homes. Reason: not known yet. Company says: answer on Friday. Many people cooked together in the street. Someone says it was a squirrel."]] }
+      ]
+    },
+    "vijfw": {
+      "kop": "The five Ws",
+      "inhoud": [
+        { "tabel":{"kop":["","Story 1","Story 2","Story 3"],"rijen":[["Who?"," "," "," "],["What?"," "," "," "],["Where?"," "," "," "],["When?"," "," "," "],["Why?"," "," "," "],["What don’t we know yet?"," "," "," "]]} }
+      ]
+    },
+    "overgang": {
+      "kop": "Passing it on",
+      "inhoud": [
+        { "tabel":{"kop":["Presenter","Reporter"],"rijen":[["*Good evening. This is Saltby Tonight.*"," "],["*Our reporter is at the station. Kim, what happened?*","*Good evening. Well, …*"],["*Do we know why?*","*Not yet. The company says that …*"],["*Thank you, Kim. Now the weather.*"," "]]} }
+      ]
+    },
+    "script": {
+      "kop": "Our script",
+      "inhoud": [
+        { "tabel":{"kop":["Item","Who speaks?","Text"],"rijen":[["Opening (20 sec.)"," "," "],["Story 1 with eyewitness (70 sec.)"," "," "],["Story 2 (45 sec.)"," "," "],["Story 3 (45 sec.)"," "," "],["Weather (30 sec.)"," "," "],["Ending (20 sec.)"," "," "]]} },
+        { "support":["Last night there was a … in … . Nobody was … . The reason is … .","I was walking to work when I saw … ."] },
+        { "challenge":["Use the passive for people we don’t know (*The bird was carried to the river*) and reported speech for one quote (*A passenger said that …*)."] }
+      ]
+    },
+    "weer": {
+      "kop": "The weather",
+      "inhoud": [
+        { "tabel":{"kop":["Tonight","Tomorrow morning","Tomorrow afternoon"],"rijen":[["clear, 3°C, some fog near the river","rain from the west, 7°C","dry, with some sun, 11°C, strong wind on the coast"]]} },
+        "It *will be* cold tonight. Tomorrow *will start* with rain."
+      ]
+    },
+    "kijker": {
+      "kop": "Viewer’s card",
+      "inhoud": [
+        { "tabel":{"kop":["Team","The story I remember","One fact","Did I hear a rumour as if it was true?"],"rijen":[[" "," "," ","yes / no"],[" "," "," ","yes / no"],[" "," "," ","yes / no"],[" "," "," ","yes / no"]]} }
+      ]
+    },
+    "teamrollen": {
+      "kop": "Team roles",
+      "inhoud": [
+        { "tabel":{"kop":["Role","Your job"],"rijen":[["*Presenter*","opens, introduces every item and closes"],["*Reporter*","reports from the scene"],["*Eyewitness*","tells what he or she saw"],["*Editor*","checks every fact and keeps the time"],["*Weather presenter*","explains the weather in thirty seconds"]]} },
+        "Everybody speaks and everybody writes. Your role is something extra."
+      ]
+    },
+    "voorbeeld": {
+      "kop": "An example: a news item",
+      "inhoud": [
+        { "tekst":{"kop":"Library book returned after 61 years","genre":"News item","alineas":["*Presenter:* A library book has come home after sixty-one years. It was found in a garden shed in Saltby on Monday. Our reporter is at the library. Dev, who had it?","*Reporter:* A man who has just turned seventy. He borrowed the book when he was nine and forgot about it. This morning he brought it back himself.","*Eyewitness:* I was standing at the desk. He put the book down and said: “Sorry, I’m a bit late.” Everybody laughed.","*Reporter:* The library doesn’t want any money. We asked how much it could have been, but nobody has worked it out yet."]} },
+        { "nl":"Je hoort alle vijf de W’s. En de verslaggever zegt eerlijk wat nog niet bekend is." }
+      ]
+    },
+    "logboek": {
+      "kop": "Team log",
+      "inhoud": [
+        { "tabel":{"kop":["Lesson","This is what we made","Who did what?","Next time we need to …"],"rijen":[["1. From notes to news"," "," "," "],["2. Writing for the ear"," "," "," "],["3. Live at ten"," "," "," "]]} }
+      ]
+    },
+    "rubric": {
+      "kop": "How your project is marked",
+      "inhoud": [
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*Facts*","Everything is correct, and unknown things are called unknown.","One small mistake with a fact.","Rumours or opinions are told as facts."],["*The stories*","Short, clear, with all five Ws.","Clear, but one W is missing in a story.","We don’t understand what happened."],["*Presenting*","Clear voice, eye contact, smooth changes.","Clear voice, but mostly read out.","Hard to hear or follow."],["*English*","The past tense is almost always right.","Some mistakes, but clear.","Mistakes change what happened."]]} },
+        "Nothing to show for a part? Then you get no points for it. The most you can get is *12 points*."
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordelen",
+      "inhoud": [
+        { "nl":"De geruchten zijn: de staking bij de zwaan, de brandstichting door de bakker, *maybe millions* bij het schilderij en de eekhoorn bij de stroomstoring. Noemt een team een gerucht wel, maar zegt het erbij dat het niet bevestigd is? Dan is dat goed." },
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*Facts*","Everything is correct, and unknown things are called unknown.","One small mistake with a fact.","Rumours or opinions are told as facts."],["*The stories*","Short, clear, with all five Ws.","Clear, but one W is missing in a story.","We don’t understand what happened."],["*Presenting*","Clear voice, eye contact, smooth changes.","Clear voice, but mostly read out.","Hard to hear or follow."],["*English*","The past tense is almost always right.","Some mistakes, but clear.","Mistakes change what happened."]]} },
+        { "nl":"Tel de punten op. Het hoogste aantal is 12. Met Grade Studio reken je dat om naar een cijfer." }
+      ]
+    }
+  ]
+}

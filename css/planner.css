@@ -1,0 +1,139 @@
+/* English Hub: Mijn les (mijn-les.html), op het scherm en op papier. */
+
+.planveld { display: grid; gap: 0.25rem; }
+.planveld > span { font-weight: 700; }
+.planveld textarea { width: 100%; padding: 0.6rem 0.9rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); }
+.planvelden { display: grid; gap: 0.75rem 1rem; }
+.planboven { display: grid; gap: 1rem; margin-top: 1.25rem; padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+.planacties { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.losse:not(:empty) { margin-top: 1rem; padding: 1rem 1.2rem; border-radius: 14px; background: var(--blauw-licht); }
+.losse a { color: var(--blauw); font-weight: 700; text-decoration: underline; }
+.planwaarschuwing { margin-top: 1rem; padding: 0.9rem 1.2rem; border: 1.5px solid #b7791f; border-radius: 12px; background: #fdf1d7; }
+
+.plankolommen { display: grid; gap: 1.5rem 2rem; margin-top: 1.5rem; }
+.plankop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
+.plankop h2, .planzoeker h2, .planbewaren h2 { font-size: 1.5rem; }
+.plankop .knop:disabled { border-color: var(--lijn); color: var(--zacht); cursor: default; }
+.plantotaal { margin-top: 0.75rem; padding: 0.9rem 1.1rem 1rem; border-radius: 14px; background: var(--blauw-licht); }
+.plantotaal.goed { background: var(--ww-licht); }
+.plantotaal.teveel { background: #fbe4e2; }
+.totaalregel { font-size: 1.125rem; }
+.tijdbalk { position: relative; height: 1.1rem; margin-top: 0.6rem; border-radius: 6px; background: var(--wit); overflow: hidden; }
+.tijdbalk i { position: absolute; top: 0; bottom: 0; background: var(--blauw); border-right: 2px solid var(--wit); }
+.tijdbalk .groepdeel { background: var(--hulpww); }
+.tijdbalk b { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -3px; background: var(--inkt); }
+.voorstel { display: grid; gap: 0.4rem; margin-top: 0.8rem; }
+.voorstel p { font-weight: 700; }
+.voorstelknop { display: flex; align-items: center; gap: 0.7rem; min-height: 2.75rem; padding: 0.45rem 0.9rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); line-height: 1.35; text-align: left; }
+.voorstelknop .i { flex: none; color: var(--blauw); }
+.plantotaal > .knop { margin-top: 0.8rem; background: var(--wit); }
+.planmelding:not(:empty) { margin-top: 0.75rem; font-weight: 700; }
+
+.plandelen { display: grid; gap: 0.6rem; margin-top: 0.9rem; }
+.plandeel { display: grid; grid-template-columns: auto 1fr auto; gap: 0.4rem 0.8rem; align-items: start; padding: 0.8rem 0.9rem; border: 1px solid var(--lijn); border-radius: 14px; background: var(--wit); }
+.plandeel.samen { border-color: var(--hulpww); background: var(--hulpww-licht); }
+.plandeel.kies { outline: 3px solid var(--blauw); }
+.plandeel.hierheen { border-color: var(--blauw); background: var(--blauw-licht); }
+.greep { display: none; }
+.plantijd { min-width: 4rem; padding: 0.15rem 0.5rem; border-radius: 7px; background: var(--navy); color: #fff; text-align: center; white-space: nowrap; }
+.plannaam a { font-size: 1.125rem; font-weight: 700; text-decoration: underline; text-decoration-color: var(--blauw-midden); text-underline-offset: 0.2em; }
+.samenregel { color: var(--hulpww); font-weight: 700; }
+.planoot { margin-top: 0.3rem; white-space: pre-line; }
+.planmin { display: flex; align-items: center; gap: 0.4rem; }
+.planmin input { width: 4.6rem; min-height: 2.75rem; padding-inline: 0.5rem; text-align: center; }
+.planknoppen { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.planknop { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1.5px solid var(--lijn); border-radius: 10px; color: var(--blauw-donker); }
+.planknop:disabled { opacity: 0.35; cursor: default; }
+.planknop.metnaam { display: flex; align-items: center; gap: 0.5rem; width: auto; padding-inline: 0.8rem; font-weight: 700; }
+.planknop[aria-expanded="true"] { border-color: var(--blauw); background: var(--blauw-licht); }
+.plandeel > .planvelden { grid-column: 1 / -1; padding-block: 0.4rem; }
+.eigendeel { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.6rem; margin-top: 1rem; }
+.eigendeel .planveld { flex: 1 1 14rem; }
+.eigendeel .smal { flex: 0 0 6rem; }
+
+.zoekvorm.klein { margin-top: 0.6rem; }
+.planresultaten { margin-top: 0.75rem; }
+.planresultaten ul { margin-top: 0.4rem; }
+.planresultaten li { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-block: 0.55rem; border-top: 1px solid var(--lijn); }
+.planresultaten a { display: inline-block; padding-block: 0.2rem; font-weight: 700; }
+.planresultaten .knop { flex: none; min-height: 2.75rem; padding: 0.3rem 0.8rem; }
+.planbewaren { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--lijn); }
+.planbewaren > * + * { margin-top: 0.75rem; }
+.planbewaren .planveld { max-width: 26rem; }
+
+.planvenster { width: min(38rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.4rem 1.5rem 1.5rem; border: 0; border-radius: 18px; color: var(--inkt); }
+.planvenster::backdrop { background: rgb(12 35 64 / 0.55); }
+.planvenster > * + * { margin-top: 1rem; }
+.minder > * + * { margin-top: 0.5rem; }
+.minder h3 { margin-top: 1.1rem; font-size: 1.125rem; }
+
+@media (max-width: 45.99rem) { .plandeel { grid-template-columns: 1fr auto; } .plantijd { justify-self: start; align-self: center; } .plannaam { grid-column: 1 / -1; grid-row: 2; } .planacties .knop { flex: 1 1 auto; } }
+@media (min-width: 46rem) { .kopvelden { grid-template-columns: 2fr 1.2fr 0.9fr; } .kopvelden .planveld:last-child { grid-column: 1 / -1; } .plandeel > .planvelden { grid-template-columns: 1fr 1fr; } .plandeel > .planvelden .planveld:last-child { grid-column: 1 / -1; } }
+@media (min-width: 62rem) {
+  .plankolommen { grid-template-columns: 1.5fr 1fr; align-items: start; }
+  .planzoeker { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); padding: 1.1rem 1.2rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); overflow-y: auto; }
+  .plandeel { grid-template-columns: auto auto 1fr auto; }
+  .greep { display: block; padding: 0.3rem 0.2rem; color: var(--zacht); font-size: 1.25rem; line-height: 1; cursor: grab; }
+}
+@media (hover: hover) and (pointer: fine) { .voorstelknop:hover, .planknop:not(:disabled):hover { border-color: var(--blauw); background: var(--blauw-licht); } }
+
+/* Het pakket maak je pas als je print. Op het scherm zie je het niet. */
+@media screen { .pakket { display: none; } }
+@media print {
+  body[data-pakket] :is(.paginakop, #vlak, .kop, .voet, .sla-over) { display: none !important; }
+  body[data-pakket] main { padding: 0; }
+  .pakmerk { display: flex; align-items: center; gap: 2.5mm; }
+  .pakmerk span { margin-left: auto; }
+  .paktitel { margin-top: 4mm; font-size: 20pt; }
+  .paknaam { display: flex; align-items: flex-end; gap: 2mm; margin-top: 4mm; }
+  .paknaam i { width: 55mm; border-bottom: 1px solid #555; }
+  .pakdeel { margin-top: 8mm; }
+  .pakdeel > * + * { margin-top: 2.5mm; }
+  .pakdeel h2 { font-size: 15pt; break-after: avoid; }
+  .pakdeel h3 { margin-top: 5mm; font-size: 12.5pt; break-after: avoid; }
+  .pakblok { margin-top: 6mm; }
+  .pakblok > * + * { margin-top: 2.5mm; }
+  .pakblok .keuzes-abc { display: flex; flex-wrap: wrap; gap: 1mm 9mm; }
+  body[data-pakket] main { padding-right: 1px; }
+  .pakstappen { display: grid; gap: 3mm; }
+  .pakstappen li, .rol, .lesvraag, .bronvak, .bladtabel tr, .punten li { break-inside: avoid; }
+  .paknoot { padding: 2mm 3mm; border: 1px solid #777; }
+}
+
+
+/* ---------- Ik heb nú een les nodig (inval.html) ---------- */
+.invalvorm { display: grid; gap: 1rem 2rem; margin-top: 1.25rem; padding: 1.1rem 1.2rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+.invalkeuze { margin: 0; padding: 0; border: 0; }
+.invalkeuze legend { padding: 0; font-weight: 700; }
+.invalkeuze > div { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+.invalkeuze label { position: relative; display: inline-flex; }
+.invalkeuze input { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; opacity: 0; cursor: pointer; }
+.invalkeuze span { display: grid; place-items: center; min-width: 3.5rem; min-height: 2.75rem; padding: 0.3rem 1rem; border: 1.5px solid var(--rand); border-radius: 10px; font-weight: 700; }
+.invalkeuze input:checked + span { border-color: var(--navy); background: var(--navy); color: #fff; }
+.invalkeuze input:focus-visible + span { outline: 3px solid var(--blauw); outline-offset: 2px; }
+.invalmeer { grid-column: 1 / -1; }
+.invalmeer > summary { min-height: 2.75rem; padding-block: 0.6rem; color: var(--blauw); font-weight: 700; cursor: pointer; }
+.invalmeer > div { display: grid; gap: 1rem 2rem; padding-top: 0.4rem; }
+.invalgetal { display: grid; gap: 0.3rem; justify-items: start; }
+.invalgetal label { font-weight: 700; }
+.invalgetal input { width: 7rem; }
+.invalacties { margin-top: 1.25rem; }
+.invaltip:not(:empty), .invalmelding:not(:empty) { margin-top: 0.8rem; }
+.invalmelding { font-weight: 700; }
+@media (min-width: 46rem) { .invalvorm { grid-template-columns: 1fr 1.4fr; } .invalmeer > div { grid-template-columns: 1fr 1fr; } }
+@media screen {
+  .invalkaart { margin-top: 1.25rem; padding: 1.4rem 1.5rem 1.8rem; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); }
+  .invalkaart .pakmerk { display: none; }
+  .invalkaart .paktitel { font-size: clamp(1.6rem, 4vw, 2.1rem); }
+  .invalkaart .pakdeel { margin-top: 1.25rem; }
+  .invalkaart .pakdeel > h2 { font-size: 1.375rem; }
+  .invalkaart .pakdeel > h3 { margin-top: 1.6rem; font-size: 1.1875rem; }
+  .invalkaart .pakdeel > h3 + * { margin-top: 0.5rem; }
+  .invalkaart .pakstappen { display: grid; gap: 0.9rem; max-width: 46rem; }
+  .invalkaart .pakstappen q { color: var(--blauw-donker); font-weight: 700; }
+  .invalkaart .pakblok { margin-top: 0.8rem; padding: 1rem 1.2rem 1.2rem; border-radius: 14px; background: var(--mist); }
+  .invalkaart .pakblok > h3 { font-size: 1.125rem; }
+  .invalkaart .pakblok > * + * { margin-top: 0.6rem; }
+  .invalkaart .pakdeel > ol + p { margin-top: 1rem; }
+  .invalkaart .schrijflijnen { display: none; }
+}

@@ -1,0 +1,160 @@
+{
+  "titel": "Australia",
+  "nl": "Australië",
+  "zin": "Een land zo groot als een werelddeel, met les via de radio en Kerst in de zomer.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "themas": ["landen","cultuur"],
+  "familie": "land",
+  "zoek": "land country study cultuur geschiedenis eten school tradities engelssprekend wereld sydney canberra aboriginal outback koala down under",
+  "feiten": ["8 onderwerpen","Quiz met 8 vragen"],
+  "land": {
+    "vlag": "au",
+    "hoofdstad": "Canberra",
+    "inwoners": "28.0 million (June 2026)",
+    "talen": "English. More than 250 Indigenous languages existed in 1788",
+    "geld": "Australian dollar ($)"
+  },
+  "doelen": [
+    "Ik kan informatie over een land in een tekst vinden.",
+    "Ik kan een ander in het Engels vertellen wat ik heb gelezen.",
+    "Ik kan uitleggen welke talen mensen spreken en waarom."
+  ],
+  "product": "Een ingevuld landenblad en een eigen onderzoeksvraag.",
+  "nodig": ["Digibord","Landenboekje, geprint of op het bord"],
+  "letop": [
+    "Heeft een leerling familie in dit land? Laat die leerling zelf kiezen of die iets vertelt. Vraag er niet naar in de klas.",
+    "In elk land wonen heel verschillende mensen. Zeg liever *many people* dan *all people*."
+  ],
+  "drietal": "Vier teksten, vier leerlingen per groep. Bij drie leerlingen doe je tekst 4 samen met de klas. Bij vijf delen twee leerlingen een tekst.",
+  "snelle": "Snelle leerlingen bedenken drie extra quizvragen, met het antwoord.",
+  "bron": [
+    { "naam":"Wikipedia (Engels): Australia","adres":"https://en.wikipedia.org/wiki/Australia","bij":"bekeken op 29 december 2026" },
+    {
+      "naam": "Wikipedia (Engels): Aboriginal Australians",
+      "adres": "https://en.wikipedia.org/wiki/Aboriginal_Australians",
+      "bij": "bekeken op 29 december 2026"
+    },
+    { "naam":"Wikipedia (Engels): Uluru","adres":"https://en.wikipedia.org/wiki/Uluru","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): School of the Air","adres":"https://en.wikipedia.org/wiki/School_of_the_Air","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Great Barrier Reef","adres":"https://en.wikipedia.org/wiki/Great_Barrier_Reef","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Anzac Day","adres":"https://en.wikipedia.org/wiki/Anzac_Day","bij":"bekeken op 29 december 2026" },
+    { "naam":"Kaart: Natural Earth","adres":"https://www.naturalearthdata.com/","bij":"publiek domein" }
+  ],
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":6,"kop":"De kaart","doe":"Laat de kaart en de feiten zien. Vraag wat leerlingen al weten.","zeg":"It is Christmas in Australia. What is the weather like?","blok":"kaart" },
+        { "min":13,"kop":"Vier teksten","doe":"Elke leerling in een groepje leest één tekst en onderstreept drie dingen die hij wil vertellen.","zeg":"You are the expert. Choose three things to tell your group.","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":11,"kop":"Vertellen","doe":"Leerlingen vertellen om de beurt, zonder voor te lezen. De anderen vullen het schema in.","zeg":"Tell your group. Don’t read it out.","blok":"schema","kern":true },
+        { "min":8,"kop":"Quiz","doe":"Groepjes schrijven eerst hun antwoorden op. Daarna klik je ze open.","zeg":"Write down your answers first.","blok":"quiz","kern":true },
+        { "min":7,"kop":"Eigen onderzoek","doe":"Leerlingen kiezen een onderzoeksvraag en bedenken hoe ze het antwoord kunnen vinden.","zeg":"What would you like to find out?","blok":"onderzoek" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":4,"kop":"De kaart","doe":"Laat de kaart en de feiten zien.","zeg":"It is Christmas in Australia. What is the weather like?","blok":"kaart" },
+        { "min":8,"kop":"Eén tekst","doe":"Kies met de klas één tekst en lees die samen.","zeg":"Which text shall we read?","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":8,"kop":"Quiz","doe":"Doe de vragen die bij jullie tekst passen.","zeg":"Which questions can you answer now?","blok":"quiz","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "kaart": {
+      "kop": "Where is Australia?",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/kaart/australia.svg","alt":"Kaart van Australië met Canberra, Sydney, Melbourne, Perth, Alice Springs en Cairns"} },
+        { "tabel":{"kop":["Facts",""],"rijen":[["Capital","Canberra"],["People","28.0 million (June 2026)"],["Languages","English. More than 250 Indigenous languages existed in 1788"],["Money","Australian dollar ($)"]]} }
+      ]
+    },
+    "tekst1": {
+      "kop": "Text 1: Place and past",
+      "inhoud": [
+        { "kop":"The place" },
+        "Australia is a country and a continent. It has six states. Most people live near the coast, because the middle is very dry. That middle part is called the *outback*. The *Great Barrier Reef*, in the north-east, is more than 2,300 kilometres long.",
+        { "kop":"The past" },
+        "Aboriginal people have lived in Australia for at least 50,000 years. Their cultures are among the oldest living cultures in the world. In 1788 the British started a colony near Sydney. Many of the first people on the ships were prisoners. The British took land that belonged to others, and many Aboriginal people died.",
+        "On 1 January 1901 the colonies became one country."
+      ]
+    },
+    "tekst2": {
+      "kop": "Text 2: Everyday life",
+      "inhoud": [
+        { "kop":"Culture" },
+        "The beach is part of life for many Australians. Volunteers called *surf lifesavers* watch over swimmers. In art, Aboriginal painters tell stories about the land with dots, lines and symbols. Some of these stories may only be told by certain families.",
+        { "kop":"Food" },
+        "A barbecue, or *barbie*, is popular all year. Many children have *Vegemite* on their toast: a very salty, dark brown paste. Food from Asia is a normal part of the week, especially in the cities.",
+        { "kop":"School" },
+        "The school year starts at the end of January or in February, after the summer holidays. Some children live hundreds of kilometres from a school. Since 1951 they have had lessons through the *School of the Air*: first by radio, now online."
+      ]
+    },
+    "tekst3": {
+      "kop": "Text 3: Things to see and to celebrate",
+      "inhoud": [
+        { "kop":"Places to visit" },
+        "*Uluru* is a huge red rock in the middle of the country. It is a holy place for the Anangu, the people of that land. Since October 2019 visitors may no longer climb it. The *Sydney Opera House* was designed by an architect from Denmark. It opened in 1973.",
+        { "kop":"Traditions" },
+        "On 25 April, *Anzac Day*, people remember the soldiers who fought in 1915 and in later wars. They often come together before the sun rises. *Australia Day* is on 26 January. For many Aboriginal people it is a sad day, because it is the day that the British colony began."
+      ]
+    },
+    "tekst4": {
+      "kop": "Text 4: Language and surprising facts",
+      "inhoud": [
+        { "kop":"Language" },
+        "Australians love short words: *arvo* is afternoon, *brekkie* is breakfast and *mozzie* is a mosquito. *Thongs* are flip-flops!",
+        "In 1788 people here spoke more than 250 different languages. Today only a small number are learned by young children, but many communities are working hard to bring their language back. Words such as *kangaroo* and *boomerang* come from Aboriginal languages.",
+        { "kop":"Did you know?" },
+        { "lijst":["The capital isn’t Sydney or Melbourne. Canberra was built as a new city between the two.","In Australia the longest day of the year is in December.","The School of the Air started in Alice Springs."] }
+      ]
+    },
+    "schema": {
+      "kop": "What did you hear?",
+      "inhoud": [
+        { "tabel":{"kop":["Topic","What I want to remember"],"rijen":[["Place and past"," "],["Culture, food and school"," "],["Places and traditions"," "],["Language and facts"," "]]} },
+        { "support":["In … you can … . Many people … . A long time ago … . I didn’t know that …"] },
+        { "challenge":["Which fact changed your idea of this country? What did you think before?"] }
+      ]
+    },
+    "quiz": {
+      "kop": "Country quiz",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"Why do most people live near the coast?","antwoord":"Because the middle of the country is very dry.","uitleg":"Dat deel heet de *outback*." },
+        { "vraag":"What is the capital?","keuzes":["Sydney","Melbourne","Canberra"],"antwoord":"C","uitleg":"Canberra is speciaal als hoofdstad gebouwd." },
+        { "vraag":"How long have Aboriginal people lived in Australia?","keuzes":["since 1788","for about 1,000 years","for at least 50,000 years"],"antwoord":"C","uitleg":"Hun culturen horen bij de oudste levende culturen." },
+        { "vraag":"How do children in faraway places go to school?","antwoord":"They have lessons through the School of the Air (radio, now online).","uitleg":"Dat bestaat sinds 1951." },
+        { "vraag":"Why can’t you climb Uluru?","keuzes":["it is too hot","it is a holy place","it is broken"],"antwoord":"B","uitleg":"Het is een heilige plek voor de Anangu." },
+        { "vraag":"What is an *arvo*?","antwoord":"an afternoon","uitleg":"Australiërs maken woorden graag korter." },
+        { "vraag":"When does the school year start?","keuzes":["in September","at the end of January or in February","in May"],"antwoord":"B","uitleg":"Dan is de zomervakantie net voorbij." },
+        { "vraag":"Why is 26 January a sad day for many Aboriginal people?","antwoord":"It is the day that the British colony began.","uitleg":"Daarna raakten ze hun land kwijt." }
+      ]
+    },
+    "onderzoek": {
+      "kop": "Your own research",
+      "inhoud": [
+        "Choose one question, or think of your own.",
+        { "lijst":["How can you save a language that only a few people speak?","What does a day at the School of the Air look like now?","Why is the Great Barrier Reef in danger?"] },
+        { "stappen":["Write your question. It starts with *how*, *why* or *what*.","Find two sources. Who wrote them? When?","Write the answer in 60 to 80 words, in your own words.","Say where you found it."] },
+        { "support":["Our question is … . We found out that … . We read this on … , written by … ."] },
+        { "challenge":["Find something on which your two sources don’t agree. Which one do you believe, and why?"] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordeling van het onderzoek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Vraag",{"nl":"Een open vraag die past bij het land."},{"nl":"Een vraag met een antwoord van één woord."},{"nl":"Geen duidelijke vraag."}],["Bronnen",{"nl":"Twee bronnen, met naam en datum."},{"nl":"Eén bron, of een naam of datum ontbreekt."},{"nl":"Geen bron."}],["Eigen woorden",{"nl":"Zelf geschreven en goed te volgen."},{"nl":"Soms bijna overgeschreven."},{"nl":"Overgeschreven."}]]} }
+      ]
+    }
+  ]
+}

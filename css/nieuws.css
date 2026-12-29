@@ -1,0 +1,105 @@
+/* English Hub: Ten Past News (ten-past-news.html). Rustig, met één warme kleur. De knoppen voor niveau en steun
+   (.invalkeuze) en het printen (.pakket) staan in css/planner.css. De vragen en teksten staan in css/lesstof.css. */
+
+.tpnheld { display: grid; gap: 0.9rem; margin-top: 1.5rem; padding: clamp(1.1rem, 3vw, 2rem); border-radius: var(--hoek); background: #fdf1d7; }
+.tpnheld h1 { max-width: 22em; font-size: clamp(1.7rem, 1.2rem + 2vw, 2.6rem); line-height: 1.15; text-wrap: balance; }
+.tpnmerk { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; }
+.tpnmerk b { font-size: 1.25rem; }
+.tpndatum { font-weight: 700; }
+.tpnheld .zacht { color: #4a4434; }
+.tpnkern { max-width: 40em; font-size: 1.125rem; }
+.tpnkern .zacht { display: block; }
+.tpndemo { justify-self: start; padding: 0.5rem 0.9rem; border: 1.5px solid #8a6a12; border-radius: 10px; background: var(--wit); font-weight: 700; }
+.tpncorrectie { padding: 0.7rem 1rem; border-radius: 10px; background: var(--wit); }
+.tpnkeuzes { display: flex; flex-wrap: wrap; gap: 0.9rem 2.5rem; }
+.tpnkeuzes .invalkeuze span { background: var(--wit); }
+.tpnkeuzes .invalkeuze input:checked + span { background: var(--navy); }
+.tpnheld .knop.lijn { background: var(--wit); }
+
+.tpnh2 { margin-top: 2.25rem; }
+.tpnstappen { display: grid; gap: 1rem; margin-top: 1rem; padding: 0; list-style: none; }
+.tpnstappen > li { display: grid; border: 1px solid var(--lijn); border-radius: var(--hoek); background: var(--wit); overflow: hidden; }
+.tpnuitleg { display: grid; align-content: start; gap: 0.6rem; padding: 1.1rem 1.25rem; background: var(--mist); }
+.tpnklas { padding: 1.1rem 1.25rem 1.3rem; }
+.tpnstap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.2rem 1rem; }
+.tpnstap b { font-size: 1.2rem; }
+.tpnstap span { color: var(--zacht); font-variant-numeric: tabular-nums; }
+.tpnkop { font-size: 1.25em; }
+.tpnklas .lesstof > .tpnkop + * { margin-top: 0.7em; }
+.tpnklas .bladtekst { max-width: 38em; }
+/* De drie woorden naast elkaar: het woord, de betekenis en de uitleg */
+:is(.tpnklas, .tpnvlak) .woordlijst { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11em), 1fr)); gap: 0.6em; }
+:is(.tpnklas, .tpnvlak) .woordlijst div { display: block; padding: 0.5em 0.8em; border: 0; border-radius: 0.5em; background: #fdf1d7; }
+:is(.tpnklas, .tpnvlak) .woordlijst dd span { display: block; }
+:is(.tpnklas, .tpnvlak) .woordlijst .zacht { color: #4a4434; }
+.tpnbalk .tpndemo { padding: 0.35rem 0.8rem; }
+.tpnsamen { margin-top: 1rem; }
+@media (min-width: 60rem) { .tpnstappen > li { grid-template-columns: 19rem 1fr; } .tpnklas { padding: 1.3rem 1.75rem 1.6rem; } }
+
+.tpnmeer { margin-top: 0.75rem; border: 1px solid var(--lijn); border-radius: 12px; background: var(--wit); }
+.tpnmeer > summary { display: flex; align-items: center; min-height: 3.25rem; padding: 0.5rem 1.1rem; font-size: 1.125rem; font-weight: 700; cursor: pointer; }
+.tpnmeer > summary h3 { margin: 0; font: inherit; }
+.tpnmeer > summary::after { content: '+'; margin-left: auto; font-size: 1.5rem; line-height: 1; }
+.tpnmeer[open] > summary::after { content: '–'; }
+.tpnmeer > div { max-width: 52em; padding: 0.2rem 1.1rem 1.2rem; }
+.tpnmeer > div > * + * { margin-top: 0.8rem; }
+.tpnmeer .pakstappen { display: grid; gap: 0.8rem; padding-left: 1.3rem; list-style: decimal; }
+.tpnwoord b { font-size: 1.25rem; }
+.tpnarchief { display: grid; gap: 0.6rem; margin-top: 1rem; }
+.tpnarchief a { display: grid; gap: 0.1rem; padding: 0.8rem 1.1rem; border: 1px solid var(--lijn); border-radius: 12px; color: inherit; text-decoration: none; }
+.tpnleeg { margin-top: 1.5rem; }
+@media (hover: hover) and (pointer: fine) { .tpnarchief a:hover { border-color: var(--blauw); background: var(--blauw-licht); } .tpnmeer > summary:hover { background: var(--mist); } }
+
+/* ---------- Voor de klas: één stap tegelijk ---------- */
+#bord { display: none; }
+.tpnbord { overflow: hidden; }
+.tpnbord > :not(#bord) { display: none !important; }
+.tpnbord #bord { display: flex; flex-direction: column; height: 100dvh; background: var(--wit); }
+.tpnbalk, .tpnvoet { display: flex; flex: none; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; padding: 0.5rem 1rem; background: #fdf1d7; }
+.tpnbalk .tpnmerk { margin-right: auto; }
+.tpnbalk .tpnmerk img { width: 34px; height: 34px; }
+.tpnbalk .invalkeuze > div { margin-top: 0; }
+.tpnbalk .invalkeuze span { min-width: 3rem; padding-inline: 0.7rem; }
+.tpnbalk .knop, .tpnvoet .knop { min-height: 2.75rem; }
+.tpnbalk .knop.lijn, .tpnvoet .knop.lijn { background: var(--wit); }
+.tpnbalk .leesstand { margin-top: 0; }
+.tpnbalk .leestekst { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.tpnbalk .leesvak { position: absolute; z-index: 5; right: 1rem; width: min(34rem, calc(100vw - 2rem)); box-shadow: 0 24px 60px rgb(12 35 64 / 0.3); }
+.tpnvoet { justify-content: space-between; }
+.tpnvoet .knop { min-width: 8.5rem; justify-content: center; }
+.tpnvoet .knop:disabled { visibility: hidden; }
+.tpnvoet .knop:first-child .i { transform: scaleX(-1); }
+.tpnvoet .knop:last-child { flex-direction: row-reverse; }
+.tpnvoet .klok .kloktijd { font-size: 1.75rem; }
+.tpnvlak { flex: 1; overflow-y: auto; padding: clamp(1rem, 3vh, 2.25rem) clamp(1rem, 6vw, 7rem); font-size: clamp(1.25rem, 0.75rem + 1.25vw, 2.3rem); line-height: 1.45; }
+.tpnvlak:focus { outline: none; }
+.tpnbinnen { max-width: 40em; margin-inline: auto; }
+.tpnvlak .bladtekst { max-width: none; }
+.tpnvlak .tpnstap { justify-content: flex-start; font-size: 0.7em; }
+.tpnvlak .tpnstap b { font-size: 1.15em; }
+.tpnvlak .lesstof { margin-top: 0.7em; }
+.tpnvlak .tpnkop { font-size: 1.4em; line-height: 1.15; }
+.tpnvlak .knop { font-size: max(1rem, 0.65em); }
+.tpnvlak .bladtekst > h4 { display: none; }
+@media (max-width: 47.99rem) {
+  .tpnbalk .tpnmerk span, .tpnbalk > .knop > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tpnbalk .tpnmerk b { font-size: 1rem; }
+  .tpnbalk .tpndemo { order: 4; }
+  .tpnbalk .tpnvol { display: none; }
+  .tpnbalk > fieldset, .tpnbalk .tpnkeuzes { order: 5; width: 100%; }
+  .tpnbalk .invalkeuze > div { flex-wrap: nowrap; }
+  .tpnbalk .invalkeuze label { flex: 1; } .tpnbalk .invalkeuze span { width: 100%; }
+  .tpnvoet .knop { min-width: 0; padding-inline: 0.8rem; }
+  .tpnvoet .klok { order: 5; flex: 1 1 100%; justify-content: center; }
+}
+
+@media print {
+  .tpnmerk b { font-size: 12pt; }
+  body[data-pakket] #bord { display: none !important; }
+  body[data-pakket] .pakblok { margin-top: 4.5mm; }
+  body[data-pakket] .lesstof h4 { margin-top: 0; }
+  body[data-pakket] .woordlijst dd span { display: block; }
+  body[data-pakket='docent'] .pakket h2 { margin-top: 6mm; font-size: 14pt; break-after: avoid; }
+  body[data-pakket='docent'] .pakket > * + * { margin-top: 2.5mm; }
+  body[data-pakket='docent'] .pakket a::after { content: ' (' attr(href) ')'; font-weight: 400; word-break: break-all; }
+}

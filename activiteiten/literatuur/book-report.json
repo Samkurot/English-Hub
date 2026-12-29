@@ -1,0 +1,84 @@
+{
+  "groep": "boek",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "titel": "Book Report",
+  "nl": "Boekbespreking, met formulier en rubric",
+  "zin": "Een formulier voor elk boek, een uitgewerkt voorbeeld en een rubric van vijftien punten.",
+  "onderdeel": ["writing","speaking"],
+  "niveaus": ["A2","B1","B2"],
+  "werkvormen": ["alleen","tweetallen"],
+  "themas": ["boeken","schrijven"],
+  "onderwerpen": ["conjunctions-and-linking-words"],
+  "zoek": "book report boekverslag boekbespreking presentatie review formulier rubric beoordelen literature fictie",
+  "feiten": ["Formulier en rubric","15 punten"],
+  "rubricpunten": 15,
+  "doelen": ["Ik kan een boek kort samenvatten zonder het einde te verklappen.","Ik kan mijn mening geven met een voorbeeld uit het boek."],
+  "product": "Een geschreven boekbespreking of een presentatie van drie minuten.",
+  "nodig": ["Elke leerling heeft een boek of kort verhaal gelezen","Het formulier, geprint of overgenomen"],
+  "letop": ["Heeft een leerling geen boek uit? Laat die een van de korte verhalen van deze pagina gebruiken."],
+  "snelle": "Snelle leerlingen vergelijken het boek met een ander boek of een film.",
+  "stappen": [
+    {
+      "min": 6,
+      "kop": "Een voorbeeld bekijken",
+      "doe": "Leerlingen zoeken in het voorbeeld de mening en het voorbeeld uit het boek.",
+      "zeg": "Where is the opinion? Where is the proof?",
+      "blok": "voorbeeld"
+    },
+    { "min":5,"kop":"De rubric","doe":"Bespreek waar je punten voor krijgt.","zeg":"What do you need for three points?","blok":"rubric" },
+    { "min":14,"kop":"Het formulier","doe":"Leerlingen vullen het formulier in met steekwoorden.","zeg":"Key words only.","blok":"formulier","kern":true },
+    {
+      "min": 15,
+      "kop": "Schrijven of oefenen",
+      "doe": "Leerlingen schrijven de tekst, of oefenen de presentatie in tweetallen.",
+      "zeg": "Tell your partner about your book in three minutes.",
+      "blok": "schrijven",
+      "kern": true
+    },
+    { "min":5,"kop":"Feedback","doe":"Tweetallen geven elkaar één tip en één compliment met de rubric.","zeg":"One tip, one compliment.","blok":"rubric" }
+  ],
+  "blokken": {
+    "voorbeeld": {
+      "kop": "An example",
+      "inhoud": [
+        { "tekst":{"kop":"Lost Property","genre":"Book report","alineas":["“Lost Property” is a short story about Isra, who does her work placement in an office full of lost umbrellas. One day she finds a notebook, and the first sentence asks her *not* to give it back.","Isra is curious, but she also likes to do things right. You see that when she waits and thinks before she breaks the rule. I liked her boss too. He seems strict at first, but he gives her twenty minutes and looks the other way.","The best thing about the story is that the writer doesn’t explain everything. For example, you only read that Isra’s tea went cold, and then you understand how long she was reading. I also liked the end, but I won’t tell you why.","I would recommend this story to people who like small mysteries. If you want action, choose something else."],"noot":"Dit voorbeeld gaat over een kort verhaal van deze pagina."} }
+      ]
+    },
+    "formulier": {
+      "kop": "My book report form",
+      "inhoud": [
+        { "tabel":{"kop":["Part","My notes"],"rijen":[["*The book*: title, author, kind of book"," "],["*Edition*: original or simplified?"," "],["*Place and time*"," "],["*Main character*: what is he, she or they like? How do you know?"," "],["*The story* in three sentences, without the ending"," "],["*My opinion*, with an example from the book"," "],["*Who should read it?*"," "]]} }
+      ]
+    },
+    "schrijven": {
+      "kop": "Write it, or say it",
+      "inhoud": [
+        "*Write* 100 to 150 words, or *speak* for three minutes. Use your form.",
+        { "support":[{"invul":["The book is called … and it was written by …","It is about …, who …","I liked the part where …, because …","I would recommend it to …, because …"]}] },
+        { "challenge":["Explain how the writer creates a feeling: with short sentences, with colours, with what is left out?"] },
+        { "oppapier":18 }
+      ]
+    },
+    "rubric": {
+      "kop": "How your book report is marked",
+      "inhoud": [
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*Content*","The summary is short and correct, and it doesn’t give away the ending","The summary is correct, but too long or too short","Important parts are missing or wrong"],["*Opinion*","Two reasons with an example from the book","One reason with an example","An opinion without an example"],["*Characters*","You explain what a character is like and how you know it","You describe a character","You only give a name"],["*Language*","Few mistakes, and words that fit a book report","Some mistakes, but easy to understand","Mistakes make it hard to understand"],["*Presentation*","You speak freely, or your text is well organised","You sometimes read aloud, or some parts are out of order","You read everything aloud, or there is no order"]]} },
+        "The most you can get is *15 points*."
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordelen",
+      "inhoud": [
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*Content*","The summary is short and correct, and it doesn’t give away the ending","The summary is correct, but too long or too short","Important parts are missing or wrong"],["*Opinion*","Two reasons with an example from the book","One reason with an example","An opinion without an example"],["*Characters*","You explain what a character is like and how you know it","You describe a character","You only give a name"],["*Language*","Few mistakes, and words that fit a book report","Some mistakes, but easy to understand","Mistakes make it hard to understand"],["*Presentation*","You speak freely, or your text is well organised","You sometimes read aloud, or some parts are out of order","You read everything aloud, or there is no order"]]} },
+        { "nl":"Is er niets te zien bij een onderdeel? Geef dan 0 punten. Met Grade Studio reken je de punten om naar een cijfer." },
+        { "nl":"Je kunt een onderdeel weglaten, bijvoorbeeld *Presentation*. Het hoogste aantal is dan 12." }
+      ]
+    }
+  ]
+}

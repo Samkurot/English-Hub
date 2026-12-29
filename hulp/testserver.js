@@ -18,6 +18,8 @@ const soorten = {
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
   '.pdf': 'application/pdf',
+  '.mp3': 'audio/mpeg',
+  '.xml': 'application/xml; charset=utf-8',
   '.pptx': 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
 };
 
@@ -41,10 +43,27 @@ const server = http.createServer((vraag, antwoord) => {
 
   fs.readFile(bestand, (fout, inhoud) => {
     if (fout) return nietGevonden();
-    antwoord.writeHead(200, {
+    const koppen = {
       'Content-Type': soorten[path.extname(bestand).toLowerCase()] ?? 'application/octet-stream',
       'Cache-Control': 'no-store',
-    });
+      'Accept-Ranges': 'bytes',
+    };
+
+    // De browser vraagt soms een stukje van een bestand, bijvoorbeeld "bytes=5000-9999".
+    // Dat is nodig om in een opname naar een andere plek te springen.
+    const deel = /^bytes=(\d*)-(\d*)$/.exec(vraag.headers.range ?? '');
+    if (deel && (deel[1] || deel[2])) {
+      const van = deel[1] ? Number(deel[1]) : Math.max(0, inhoud.length - Number(deel[2]));
+      const tot = deel[1] && deel[2] ? Math.min(Number(deel[2]), inhoud.length - 1) : inhoud.length - 1;
+      if (van > tot) {
+        antwoord.writeHead(416, { ...koppen, 'Content-Range': `bytes */${inhoud.length}` });
+        return antwoord.end();
+      }
+      antwoord.writeHead(206, { ...koppen, 'Content-Range': `bytes ${van}-${tot}/${inhoud.length}`, 'Content-Length': tot - van + 1 });
+      return antwoord.end(inhoud.subarray(van, tot + 1));
+    }
+
+    antwoord.writeHead(200, { ...koppen, 'Content-Length': inhoud.length });
     antwoord.end(inhoud);
   });
 });

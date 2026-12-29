@@ -1,0 +1,155 @@
+{
+  "titel": "Jamaica",
+  "nl": "Jamaica",
+  "zin": "Een klein eiland met muziek en sport die de hele wereld kent.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "themas": ["landen","cultuur"],
+  "familie": "land",
+  "zoek": "land country study cultuur geschiedenis eten school tradities engelssprekend wereld kingston reggae caribbean caraiben bob marley usain bolt patois",
+  "feiten": ["8 onderwerpen","Quiz met 8 vragen"],
+  "land": { "vlag":"jm","hoofdstad":"Kingston","inwoners":"2.8 million (2024)","talen":"English and Jamaican Patois","geld":"Jamaican dollar ($)" },
+  "doelen": [
+    "Ik kan informatie over een land in een tekst vinden.",
+    "Ik kan een ander in het Engels vertellen wat ik heb gelezen.",
+    "Ik kan uitleggen welke talen mensen spreken en waarom."
+  ],
+  "product": "Een ingevuld landenblad en een eigen onderzoeksvraag.",
+  "nodig": ["Digibord","Landenboekje, geprint of op het bord"],
+  "letop": [
+    "Heeft een leerling familie in dit land? Laat die leerling zelf kiezen of die iets vertelt. Vraag er niet naar in de klas.",
+    "In elk land wonen heel verschillende mensen. Zeg liever *many people* dan *all people*.",
+    "Doe het accent of Patois niet na als grapje. Bespreek waarom een taal met minder status toch een echte taal is."
+  ],
+  "drietal": "Vier teksten, vier leerlingen per groep. Bij drie leerlingen doe je tekst 4 samen met de klas. Bij vijf delen twee leerlingen een tekst.",
+  "snelle": "Snelle leerlingen bedenken drie extra quizvragen, met het antwoord.",
+  "bron": [
+    { "naam":"Wikipedia (Engels): Jamaica","adres":"https://en.wikipedia.org/wiki/Jamaica","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Reggae","adres":"https://en.wikipedia.org/wiki/Reggae","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Jamaican Patois","adres":"https://en.wikipedia.org/wiki/Jamaican_Patois","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Ackee and saltfish","adres":"https://en.wikipedia.org/wiki/Ackee_and_saltfish","bij":"bekeken op 29 december 2026" },
+    {
+      "naam": "Wikipedia (Engels): Jamaica national bobsleigh team",
+      "adres": "https://en.wikipedia.org/wiki/Jamaica_national_bobsleigh_team",
+      "bij": "bekeken op 29 december 2026"
+    },
+    { "naam":"Wikipedia (Engels): Flag of Jamaica","adres":"https://en.wikipedia.org/wiki/Flag_of_Jamaica","bij":"bekeken op 29 december 2026" },
+    { "naam":"Kaart: Natural Earth","adres":"https://www.naturalearthdata.com/","bij":"publiek domein" }
+  ],
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":6,"kop":"De kaart","doe":"Laat de kaart en de feiten zien. Vraag wat leerlingen al weten.","zeg":"Jamaica is smaller than you think. What makes it so well known?","blok":"kaart" },
+        { "min":13,"kop":"Vier teksten","doe":"Elke leerling in een groepje leest één tekst en onderstreept drie dingen die hij wil vertellen.","zeg":"You are the expert. Choose three things to tell your group.","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":11,"kop":"Vertellen","doe":"Leerlingen vertellen om de beurt, zonder voor te lezen. De anderen vullen het schema in.","zeg":"Tell your group. Don’t read it out.","blok":"schema","kern":true },
+        { "min":8,"kop":"Quiz","doe":"Groepjes schrijven eerst hun antwoorden op. Daarna klik je ze open.","zeg":"Write down your answers first.","blok":"quiz","kern":true },
+        { "min":7,"kop":"Eigen onderzoek","doe":"Leerlingen kiezen een onderzoeksvraag en bedenken hoe ze het antwoord kunnen vinden.","zeg":"What would you like to find out?","blok":"onderzoek" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":4,"kop":"De kaart","doe":"Laat de kaart en de feiten zien.","zeg":"Jamaica is smaller than you think. What makes it so well known?","blok":"kaart" },
+        { "min":8,"kop":"Eén tekst","doe":"Kies met de klas één tekst en lees die samen.","zeg":"Which text shall we read?","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":8,"kop":"Quiz","doe":"Doe de vragen die bij jullie tekst passen.","zeg":"Which questions can you answer now?","blok":"quiz","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "kaart": {
+      "kop": "Where is Jamaica?",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/kaart/jamaica.svg","alt":"Kaart van Jamaica in de Caribische Zee, ten zuiden van Cuba, met Kingston"} },
+        { "tabel":{"kop":["Facts",""],"rijen":[["Capital","Kingston"],["People","2.8 million (2024)"],["Languages","English and Jamaican Patois"],["Money","Jamaican dollar ($)"]]} }
+      ]
+    },
+    "tekst1": {
+      "kop": "Text 1: Place and past",
+      "inhoud": [
+        { "kop":"The place" },
+        "Jamaica is an island in the Caribbean Sea, south of Cuba. It is the third-largest island in the Caribbean. In the east are the *Blue Mountains*. The highest point is 2,256 metres. Farmers grow a famous kind of coffee there.",
+        { "kop":"The past" },
+        "The Taíno people lived here first. The Spanish came around 1500, and in 1655 the British took the island. They brought hundreds of thousands of people from Africa and forced them to work on sugar plantations. Some people escaped to the mountains and lived there in freedom. They were called *Maroons*.",
+        "Slavery ended in the 1830s: people were completely free on *1 August 1838*. Jamaica became independent on *6 August 1962*."
+      ]
+    },
+    "tekst2": {
+      "kop": "Text 2: Everyday life",
+      "inhoud": [
+        { "kop":"Culture" },
+        "*Reggae* started in Jamaica at the end of the 1960s. The songs are often about freedom, love and injustice. *Bob Marley* made reggae famous everywhere. Sport is important too. Children train for *Champs*, a big athletics event for schools. *Usain Bolt* ran there before he became the fastest man in the world.",
+        { "kop":"Food" },
+        "The national dish is *ackee and saltfish*. Ackee is a yellow fruit that looks a bit like scrambled egg. *Jerk* chicken is spicy and cooked slowly over a fire. There are influences from Africa, India, China and Britain.",
+        { "kop":"School" },
+        "Schools have uniforms, and many students take pride in them. After five years of secondary school, students take exams that are the same in many Caribbean countries. Teachers use English, but at break time you mostly hear Patois."
+      ]
+    },
+    "tekst3": {
+      "kop": "Text 3: Things to see and to celebrate",
+      "inhoud": [
+        { "kop":"Places to visit" },
+        "At *Dunn’s River Falls* you can walk up a waterfall that runs straight to the beach. In Kingston, the house of Bob Marley is now a museum. Many tourists only see the hotels on the north coast, but most Jamaicans live in the towns and in the hills.",
+        { "kop":"Traditions" },
+        "In the first week of August, there are two celebrations: *Emancipation Day* on 1 August and *Independence Day* on 6 August. There is music, dancing and food, and people wear the colours of the flag: black, green and gold."
+      ]
+    },
+    "tekst4": {
+      "kop": "Text 4: Language and surprising facts",
+      "inhoud": [
+        { "kop":"Language" },
+        "English is the official language. You need it at school and for official letters. But almost everybody speaks *Jamaican Patois*. It isn’t “bad English”. It is a language with its own grammar. It grew when people from West Africa and Britain had to understand each other.",
+        "*Mi deh yah* means: I am here, I’m fine. *Wah gwaan?* means: what’s going on?",
+        { "kop":"Did you know?" },
+        { "lijst":["The Jamaican flag has no red, white or blue. No other national flag can say that.","In 1988 a Jamaican team took part in bobsleigh at the Winter Olympics, although there is no snow on the island.","The motto of the country is *Out of many, one people*."] }
+      ]
+    },
+    "schema": {
+      "kop": "What did you hear?",
+      "inhoud": [
+        { "tabel":{"kop":["Topic","What I want to remember"],"rijen":[["Place and past"," "],["Culture, food and school"," "],["Places and traditions"," "],["Language and facts"," "]]} },
+        { "support":["In … you can … . Many people … . A long time ago … . I didn’t know that …"] },
+        { "challenge":["Which fact changed your idea of this country? What did you think before?"] }
+      ]
+    },
+    "quiz": {
+      "kop": "Country quiz",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"In which sea is Jamaica?","antwoord":"the Caribbean Sea","uitleg":"Het ligt ten zuiden van Cuba." },
+        { "vraag":"Who were the Maroons?","keuzes":["British soldiers","people who escaped from slavery","coffee farmers"],"antwoord":"B","uitleg":"Ze leefden in vrijheid in de bergen." },
+        { "vraag":"What happened on 6 August 1962?","antwoord":"Jamaica became independent.","uitleg":"Het is nu een feestdag." },
+        { "vraag":"Which music started in Jamaica?","keuzes":["jazz","reggae","opera"],"antwoord":"B","uitleg":"Aan het eind van de jaren zestig." },
+        { "vraag":"What is ackee?","keuzes":["a fruit","a fish","a dance"],"antwoord":"A","uitleg":"Samen met zoute vis is het het nationale gerecht." },
+        { "vraag":"Is Patois “bad English”?","antwoord":"No. It is a language with its own grammar.","uitleg":"Het groeide uit West-Afrikaanse talen en Engels." },
+        { "vraag":"What is special about the Jamaican flag?","keuzes":["it has no red, white or blue","it is round","it has a map on it"],"antwoord":"A","uitleg":"De kleuren zijn zwart, groen en goud." },
+        { "vraag":"Why was the bobsleigh team of 1988 a surprise?","antwoord":"There is no snow in Jamaica.","uitleg":"Ze deden mee in Calgary, in Canada." }
+      ]
+    },
+    "onderzoek": {
+      "kop": "Your own research",
+      "inhoud": [
+        "Choose one question, or think of your own.",
+        { "lijst":["What are the songs of Bob Marley about? Choose one song.","Why are Jamaican runners so good? Find two explanations.","Which languages are part of Patois?"] },
+        { "stappen":["Write your question. It starts with *how*, *why* or *what*.","Find two sources. Who wrote them? When?","Write the answer in 60 to 80 words, in your own words.","Say where you found it."] },
+        { "support":["Our question is … . We found out that … . We read this on … , written by … ."] },
+        { "challenge":["Find something on which your two sources don’t agree. Which one do you believe, and why?"] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordeling van het onderzoek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Vraag",{"nl":"Een open vraag die past bij het land."},{"nl":"Een vraag met een antwoord van één woord."},{"nl":"Geen duidelijke vraag."}],["Bronnen",{"nl":"Twee bronnen, met naam en datum."},{"nl":"Eén bron, of een naam of datum ontbreekt."},{"nl":"Geen bron."}],["Eigen woorden",{"nl":"Zelf geschreven en goed te volgen."},{"nl":"Soms bijna overgeschreven."},{"nl":"Overgeschreven."}]]} }
+      ]
+    }
+  ]
+}

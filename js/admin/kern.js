@@ -16,6 +16,7 @@
 //   js/admin/generators.js  generators, schrijfcasussen, AI-limieten en verbruik
 //   js/admin/gebruik.js     cijfers over het gebruik
 //   js/admin/support.js     vragen, mededelingen, website en instellingen
+//   js/admin/nieuws.js      Ten Past News: de wekelijkse nieuwsles
 //   js/admin/beveiliging.js medewerkers, bewaking, privacy en logboek
 //
 // Elke pagina heeft een eigen adres achter het #, met de filters erbij. Met de terugknop komen die filters dus terug.
@@ -136,12 +137,12 @@ const Beheer = (() => {
     ['Overzicht en actielijst', 'dashboard', [['overzicht', 'Overzicht']]],
     ['Docentenbibliotheek', 'werkblad', [['winkel', 'Overzicht'], ['lespakketten', 'Lessen en pakketten'], ['collectie', 'Collectie controleren'], ['gratis-werkbladen', 'Gratis werkbladen'], ['gratis-lessen', 'Gratis en prijzen'], ['oefenbladen', 'Grammaticagenerator'], ['losse-bestellingen', 'Losse bestellingen'], ['abonnementen', 'Abonnementen'], ['winkelcijfers', 'Cijfers'], ['winkelservice', 'Homepage en service'], ['openbare-weergave', 'Openbare weergave'], ['bestaand-materiaal', 'Bestaand materiaal'], ['testomgeving', 'Testen zonder geld']]],
     ['Scholen, gebruikers en klassen', 'school', [['scholen', 'Scholen'], ['gebruikers', 'Gebruikers'], ['toegang', 'Controleer toegang'], ['klassen', 'Klassen'], ['importeren', 'Klassenlijst importeren'], ['schooljaarwissel', 'Nieuw schooljaar']]],
-    ['Lesmateriaal, bestanden en generators', 'lezen', [['bibliotheek', 'Bibliotheek'], ['bestanden', 'Bestanden'], ['generators', 'Generators'], ['casussen', 'Schrijfcasussen']]],
+    ['Lesmateriaal, bestanden en generators', 'lezen', [['bibliotheek', 'Bibliotheek'], ['bestanden', 'Bestanden'], ['generators', 'Generators'], ['casussen', 'Schrijfcasussen'], ['inhoud', 'Gratis materiaal controleren']]],
     ['Toegang & aanbod', 'link', [['aanbod', 'Alle onderdelen'], ['startindeling', 'Voorgestelde indeling'], ['gratis-accounts', 'Gratis accounts']]],
     ['Aanvragen, pilots, licenties en financiën', 'planner', [['aanvragen', 'Aanvragen'], ['offertes', 'Offertes'], ['contracten', 'Contracten en pilots'], ['prijzen', 'Prijzen en pakketten'], ['financieel', 'Financieel overzicht'], ['facturen', 'Facturen'], ['betalingen', 'Betalingen']]],
     ['Gebruik, rapportages en AI', 'voortgang', [['gebruik', 'Gebruik en resultaten'], ['gebruik-scholen', 'Gebruik per school'], ['limieten', 'AI-limieten'], ['verbruik', 'Verbruik en kosten']]],
     ['Support en communicatie', 'mail', [['meldingen', 'Vragen en problemen'], ['mededelingen', 'Mededelingen']]],
-    ['Website en instellingen', 'scherm', [['website', 'Website'], ['instellingen', 'Instellingen'], ['koppelingen', 'Koppelingen']]],
+    ['Website en instellingen', 'scherm', [['website', 'Website'], ['nieuws', 'Ten Past News'], ['instellingen', 'Instellingen'], ['koppelingen', 'Koppelingen']]],
     ['Beveiliging, privacy en logboek', 'vink', [['medewerkers', 'Medewerkers en rechten'], ['bewaking', 'Bewaking en taken'], ['privacy', 'Privacyverzoeken'], ['afspraken', 'Afspraken met scholen'], ['logboek', 'Logboek']]],
   ];
 

@@ -1,0 +1,180 @@
+/* English Hub: de spellen (spel.html). Het beginscherm is een gewone pagina. Speel je? Dan vult het spel het hele scherm.
+   De balk, de knoppen en de grote letters komen uit bord.css, net als bij een les op het digibord. */
+
+.spelpagina { padding-block: 1.25rem 3.5rem; }
+.spelverder { margin-left: 1.5rem; }
+.speltussen { margin: .75rem 0 0; }
+.spelbegin { display: grid; gap: 1.25rem; margin-top: 1.25rem; align-items: start; }
+.spelinfo { display: grid; gap: 1.25rem; }
+.spelinfo h2, .spelbegin .toolvorm h2 { font-size: 1.3125rem; }
+.spelinfo .kaart { box-shadow: none; }
+.spelinfo .kaart > * + * { margin-top: 0.75rem; }
+.spelregels summary, .foutgeraden summary { min-height: 2.75rem; padding-block: 0.6rem; color: var(--blauw-donker); font-weight: 700; cursor: pointer; }
+.voorbeeldstap { min-height: 6.5rem; padding: 1rem 1.2rem; border-radius: 12px; background: var(--blauw-licht); }
+.voorbeeldstap p { margin-top: 0.25rem; font-size: 1.125rem; }
+.teamvak { display: grid; gap: 0.6rem; border: 0; padding: 0; }
+.teamvak legend { margin-bottom: 0.4rem; font-weight: 700; }
+.teamnamen { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.6rem; }
+.teamveld { display: flex; align-items: center; gap: 0.6rem; }
+.teamveld input { flex: 1; }
+
+/* Elk team heeft een nummer en een kleur. Het nummer staat er altijd bij, dus de kleur is nooit het enige verschil. */
+.teambadge { display: inline-grid; flex: none; place-items: center; width: 2em; height: 2em; border-radius: 50%; background: var(--blauw); color: #fff; font-weight: 700; line-height: 1; }
+.team2 { background: var(--ww); } .team3 { background: var(--hulpww); } .team4 { background: #8a4b00; } .team5 { background: #a1265b; } .team6 { background: #37474f; }
+
+/* ---------- Het speelveld ---------- */
+.speelt { overflow: hidden; }
+.speelt > :not(main) { display: none; }
+.speelt main { max-width: none; padding: 0; }
+.speelveld { display: flex; position: fixed; z-index: 10; inset: 0; flex-direction: column; background: var(--wit); }
+.speelveld .bnaam { font-size: 1.25rem; }
+.speelveld .bbalk .bknop { min-height: 3rem; padding-inline: 0.9rem; }
+.speelveld .bbalk .bknop:disabled { visibility: visible; opacity: 0.45; }
+.speelvlak { font-size: clamp(1.125rem, 0.8rem + 0.95vw, 1.9rem); }
+.speelvlak h2, .speelvlak h3 { font-size: 1.3em; }
+.spelinhoud { display: flex; flex-direction: column; justify-content: center; gap: 0.9em; min-height: 100%; max-width: 46em; }
+.speelvlak .bknop { min-height: 3.4rem; font-size: max(1.0625rem, 0.85em); }
+.bknop.blijf:disabled { visibility: visible; opacity: 0.5; cursor: default; }
+.spelknoppen { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.wiebeurt { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4em; }
+.teamknop { padding-left: 0.6rem; }
+.spelwoord { font-size: clamp(2.2rem, 2.4em, 4.5rem); font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
+.spelwoord.klein { font-size: 1.6em; }
+.spelvraag { max-width: 26em; }
+.spelantwoord { font-size: 1.25em; font-weight: 700; }
+.goedvak:not(:empty) { padding: 0.8em 1em; border-radius: 0.6em; background: var(--ww-licht); }
+.goedvak .zacht { color: var(--inkt); font-size: 0.85em; }
+.uitslag { display: flex; align-items: center; gap: 0.5em; padding: 0.4em 0.8em; border-radius: 0.5em; background: #fdf1d7; }
+.uitslag.goed { background: var(--ww-licht); color: var(--ww); }
+.grootvink { padding: 0.5em 0.9em; border: 1.5px solid var(--rand); border-radius: 12px; }
+
+/* De stand onderaan */
+.scorevoet { border-top: 1px solid var(--lijn); background: var(--mist); }
+.scorebord { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; padding: 0.6rem max(1rem, env(safe-area-inset-left)); }
+.scorebord li { display: flex; flex: 0 1 19rem; align-items: center; gap: 0.5rem; padding: 0.35rem 0.6rem; border: 2px solid var(--lijn); border-radius: 12px; background: var(--wit); }
+.scorebord li.aan { border-color: var(--blauw); background: var(--blauw-licht); }
+.scorenaam { display: grid; flex: 1; overflow: hidden; font-weight: 700; text-overflow: ellipsis; }
+.scorenaam .zacht { font-weight: 400; }
+.scorepunten { min-width: 2.2ch; font-size: 1.5rem; text-align: center; font-variant-numeric: tabular-nums; }
+.scoreknop { display: grid; flex: none; place-items: center; width: 2.75rem; height: 2.75rem; border: 1.5px solid var(--lijn); border-radius: 10px; background: var(--wit); }
+.eindstand { display: grid; gap: 0.5rem; }
+.eindstand li { display: flex; align-items: center; gap: 0.7em; padding: 0.4em 0.8em; border-radius: 0.6em; background: var(--mist); }
+.eindstand li b { margin-left: auto; font-size: 1.3em; }
+.regelvak { width: min(44rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.5rem; border: 0; border-radius: var(--hoek); font-size: 1.125rem; }
+.regelvak > * + * { margin-top: 0.9rem; }
+.regelvak::backdrop { background: rgb(12 35 64 / 0.55); }
+
+/* ---------- De spellen zelf ---------- */
+.raambord { display: grid; grid-template-columns: repeat(var(--vakken), 1fr); gap: 0.8rem; }
+.raambord section { display: grid; gap: 0.6rem; align-content: start; }
+.raambord h3 { display: grid; align-items: end; min-height: 2.6em; font-size: 1em; text-align: center; }
+.raam { min-height: 3.4em; border: 3px solid var(--navy-3); border-radius: 0.5em; background: #fde9a9; color: var(--navy); font-weight: 700; }
+.raam:disabled { background: var(--navy-3); color: transparent; cursor: default; }
+
+.touw { display: flex; align-items: center; gap: 0.35rem; }
+.touw i { position: relative; flex: 1; height: 0.8rem; border-radius: 4px; background: #d9c08f; }
+.touw i.midden::after { position: absolute; top: -0.7rem; left: 50%; width: 3px; height: 2.2rem; background: var(--rand); content: ""; }
+.touw i.knoop::before { position: absolute; z-index: 1; top: 50%; left: 50%; width: 2.4rem; height: 2.4rem; border: 4px solid #fff; border-radius: 50%; background: #a4262c; box-shadow: var(--schaduw); content: ""; transform: translate(-50%, -50%); }
+.kaartachter:empty { display: none; }
+.speelvlak .kaartachter { color: var(--ww); font-size: 1.7em; font-weight: 700; }
+
+.nogokaart { display: grid; gap: 0.6em; padding: 1em 1.2em; border: 3px solid var(--navy); border-radius: 0.7em; }
+.nogokop { display: flex; align-items: center; gap: 0.4em; color: #8f1d22; font-weight: 700; }
+.nogokaart ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(7em, 1fr)); gap: 0.4em; }
+.nogokaart li { padding: 0.3em 0.7em; border-radius: 0.4em; background: #fbe4e2; font-weight: 700; }
+.gedaan { display: grid; gap: 0.3em; }
+.gedaan li { display: flex; align-items: center; gap: 0.5em; }
+.geheimvak { min-height: 5em; }
+.hintregel:not(:empty) { padding: 0.5em 0.8em; border-radius: 0.5em; background: var(--blauw-licht); }
+.doek { width: 100%; max-height: 52vh; border: 2px solid var(--rand); border-radius: 12px; background: #fff; cursor: crosshair; touch-action: none; }
+
+.torenvlak { display: grid; gap: 1em; align-items: center; }
+.toren svg { display: block; width: 100%; max-height: 38vh; }
+.torenvlak > div:last-child { display: grid; gap: 0.7em; }
+.letterrij { display: flex; flex-wrap: wrap; gap: 0.4em 0.9em; font-size: 1.7em; font-weight: 700; }
+.letterwoord { display: flex; gap: 0.18em; }
+.letterrij i { min-width: 1.1em; border-bottom: 4px solid var(--navy); font-style: normal; text-align: center; }
+.letterrij i.gemist { color: #8f1d22; }
+.lettertoetsen { display: grid; grid-template-columns: repeat(auto-fit, minmax(2.9rem, 1fr)); gap: 0.4rem; }
+.lettertoetsen button { min-height: 3rem; border: 1.5px solid var(--rand); border-radius: 8px; background: var(--wit); font-weight: 700; }
+.lettertoetsen .goed { border-color: var(--ww); background: var(--ww-licht); color: var(--ww); }
+.lettertoetsen .fout { border-style: dashed; background: var(--mist); color: var(--zacht); text-decoration: line-through; }
+
+.hints { display: grid; gap: 0.5em; padding: 0; counter-reset: hint; list-style: none; }
+.hints li { display: flex; align-items: center; gap: 0.7em; padding: 0.45em 0.8em; border-radius: 0.5em; background: var(--blauw-licht); counter-increment: hint; }
+.hints li::before { flex: none; font-weight: 700; content: counter(hint); }
+
+.vlagvlak { display: grid; gap: 1em; align-items: center; }
+.vlag { width: 100%; max-width: 30rem; height: auto; border: 1px solid var(--rand); border-radius: 6px; }
+.vlagvlak > div { display: grid; gap: 0.7em; }
+.vlagfeiten { display: grid; gap: 0.3em; }
+.vlagfeiten div { display: flex; flex-wrap: wrap; gap: 0 0.5em; }
+.vlagfeiten dd { font-weight: 700; }
+
+.getalvlak { display: grid; gap: 1rem; }
+.getalkaart { display: grid; gap: 0.3em; height: 100%; align-content: center; padding: 1em; border: 2px solid var(--navy-3); border-radius: 0.7em; text-align: center; }
+.getalkaart.dicht { border-style: dashed; background: var(--mist); }
+.getal { font-size: 2.6em; font-weight: 700; line-height: 1.1; }
+.getalactie { display: grid; gap: 0.7em; }
+
+.letterrush { display: grid; gap: 1em; align-items: center; }
+.grootletter { font-size: 6em; font-weight: 700; line-height: 1; text-align: center; }
+.categorieen { display: grid; gap: 0.35em; padding-left: 1.4em; }
+.letterstand { width: 100%; border-collapse: collapse; }
+.letterstand th, .letterstand td { padding: 0.25em 0.5em; border: 1px solid var(--lijn); text-align: center; }
+.letterstand th[scope="row"] { text-align: left; }
+.letterstand button { min-width: 3.2rem; min-height: 2.75rem; border: 1.5px solid var(--rand); border-radius: 8px; background: var(--wit); font-weight: 700; }
+.letterstand button[data-punten="1"] { background: var(--blauw-licht); } .letterstand button[data-punten="2"] { background: var(--ww-licht); }
+
+.vraagteller { display: grid; grid-template-columns: repeat(10, 1fr); gap: 0.35rem; padding: 0; list-style: none; }
+.vraagteller li { display: grid; place-items: center; min-height: 2.6rem; border: 1.5px solid var(--lijn); border-radius: 8px; color: var(--zacht); font-size: 1.125rem; }
+.vraagteller .yes { background: var(--ww-licht); color: var(--ww); } .vraagteller .no { background: #fbe4e2; color: #8f1d22; } .vraagteller .sometimes { background: #fdf1d7; color: var(--inkt); }
+.starters { padding: 0.5em 0.9em; border-radius: 0.5em; background: var(--mist); }
+
+.spelzin { font-size: 1.5em; font-weight: 700; line-height: 1.3; }
+.biedlijst { display: grid; gap: 0.5rem; }
+.biedlijst li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; padding: 0.45rem 0.8rem; border: 2px solid var(--lijn); border-radius: 12px; }
+.biedlijst li > span:nth-child(2), .biedlijst li > b { flex: 1 1 11rem; }
+.biedlijst .hoogste { border-color: var(--ww); background: var(--ww-licht); }
+.puntkeuze { display: inline-flex; gap: 0.35rem; }
+.puntkeuze button { min-width: 2.9rem; min-height: 2.9rem; border: 1.5px solid var(--rand); border-radius: 8px; background: var(--wit); font-weight: 700; }
+.puntkeuze button[aria-pressed="true"] { border-color: var(--blauw); background: var(--blauw); color: #fff; }
+.taaksoort { display: flex; align-items: center; gap: 0.5em; }
+
+.sloten { display: flex; gap: 0.6rem; padding: 0; list-style: none; }
+.sloten li { display: grid; flex: 0 1 5rem; justify-items: center; padding: 0.35rem; border: 2px solid var(--lijn); border-radius: 10px; background: var(--mist); }
+.sloten li.nu { border-color: var(--blauw); background: var(--blauw-licht); } .sloten li.open { border-color: var(--ww); background: var(--ww-licht); }
+.slotnaam { color: var(--zacht); font-size: 1rem; }
+.slotvraag { font-weight: 700; }
+.slotvorm { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.slotvorm input { flex: 1 1 14rem; min-height: 3.25rem; font-size: 1em; }
+.slotmelding:not(:empty) { font-weight: 700; color: #8f1d22; }
+.hintvak { display: grid; gap: 0.5em; } .hintvak:empty { display: none; } .hintvak p { padding: 0.5em 0.8em; border-radius: 0.5em; background: #fdf1d7; }
+.spelinhoud .bronvak { padding: 0.8em 1em; }
+
+.radvlak { display: grid; gap: 1.2em; align-items: center; justify-items: center; }
+.radvlak > div:last-child { display: grid; gap: 0.8em; width: 100%; }
+.radvak { position: relative; width: min(100%, 58vh, 32rem); }
+.radvak svg { display: block; width: 100%; }
+.rad { transform-origin: 150px 150px; }
+.rad text { fill: var(--navy); font-weight: 700; }
+.radpijl { position: absolute; top: -0.4rem; left: 50%; border: 0.9rem solid transparent; border-top: 1.6rem solid #a4262c; transform: translateX(-50%); }
+
+@media (min-width: 48rem) {
+  .torenvlak { grid-template-columns: minmax(10rem, 1fr) 2.4fr; }
+  .vlagvlak { grid-template-columns: 1fr 1fr; }
+  .getalvlak { grid-template-columns: 1fr 1fr; }
+  .letterrush { grid-template-columns: auto 1fr; gap: 2em; }
+  .radvlak { grid-template-columns: 1.1fr 1fr; }
+}
+@media (min-width: 62rem) { .spelbegin { grid-template-columns: 1.05fr 1fr; } }
+@media (max-width: 47.99rem) {
+  .raambord { gap: 0.4rem; } .raambord h3 { min-height: 3.9em; font-size: 1rem; }
+  .speelveld .bbalk { gap: 0.4rem; } .speelveld .bbalk .klok { order: 5; }
+  .scorebord { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; } .scorebord li { flex: 0 0 auto; }
+  .letterstand { font-size: 1rem; } .letterstand th, .letterstand td { padding: 0.25rem; } .letterstand button { min-width: 2.75rem; }
+}
+@media (hover: hover) and (pointer: fine) { .raam:not(:disabled):hover, .lettertoetsen button:not(:disabled):hover, .scoreknop:hover, .puntkeuze button:hover, .letterstand button:hover { border-color: var(--blauw); } .raam:not(:disabled):hover { background: #fff6d6; } }
+@media print { .speelveld { display: none; } }
+.spelinhoud .bladtabel th, .spelinhoud .bladtabel td { padding: 0.25em 0.7em; }
+@media (max-width: 47.99rem) { .toren svg { max-height: 24vh; } }

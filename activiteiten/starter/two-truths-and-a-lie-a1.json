@@ -1,0 +1,67 @@
+{
+  "titel": "Two Truths and a Lie",
+  "nl": "Twee keer waar, één keer niet",
+  "zin": "Leerlingen vertellen twee ware dingen en één leugen. De ander vraagt door.",
+  "onderdeel": ["speaking","writing"],
+  "niveaus": ["A1"],
+  "doelgroepen": ["vmbo","vmbo-bb","vmbo-kb"],
+  "leerjaren": [1,2],
+  "werkvormen": ["klassikaal","groepjes"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["kennismaken"],
+  "onderwerpen": ["present-tenses","questions"],
+  "familie": "starter/two-truths-and-a-lie",
+  "zoek": "starter warmer opwarmer begin van de les afsluiter finisher kennismaken icebreaker leugen waar raden",
+  "taal": "en",
+  "doelen": ["Ik kan drie zinnen over iemand vertellen en vragen beantwoorden."],
+  "product": "Elke leerling heeft drie zinnen gemaakt en er minstens twee vragen over beantwoord.",
+  "nodig": ["Digibord, of schrijf het op het bord"],
+  "letop": ["Leerlingen kiezen zelf wat ze vertellen. Wie liever niets over zichzelf vertelt, gebruikt het personage op het scherm."],
+  "drietal": "Dit werkt het best in drietallen: één vertelt, twee vragen door.",
+  "snelle": "Snelle leerlingen maken een tweede ronde over een bekend persoon.",
+  "stappen": [
+    {
+      "min": 3,
+      "kop": "Voorbeeld",
+      "doe": "Lees de drie zinnen voor. De klas stelt drie vragen en raadt dan.",
+      "zeg": "Two are true. One is a lie. Ask me questions!",
+      "blok": "voorbeeld"
+    },
+    {
+      "min": 4,
+      "kop": "Schrijven",
+      "doe": "Iedereen schrijft drie zinnen. Laat het personage op het bord staan.",
+      "zeg": "Write two true sentences and one lie.",
+      "blok": "personage",
+      "kern": true
+    },
+    {
+      "min": 6,
+      "kop": "Raden in groepjes",
+      "doe": "In groepjes van drie. Eén leest voor, de anderen stellen elk één vraag en raden.",
+      "zeg": "Read your sentences. Your group asks questions.",
+      "kern": true
+    },
+    { "min":2,"kop":"Afsluiten","doe":"Vraag twee leerlingen om de beste leugen van hun groepje.","zeg":"Tell me the best lie in your group." }
+  ],
+  "blokken": {
+    "voorbeeld": {
+      "kop": "One of these is not true",
+      "inhoud": [
+        { "stappen":["I have three cats.","I can play the guitar.","I don’t like chocolate."] },
+        { "toon":{"knop":"Show the lie","inhoud":["Number 3 is the lie. I love chocolate!"]} }
+      ]
+    },
+    "personage": {
+      "kop": "You can also be somebody else",
+      "inhoud": [
+        { "vak":{"kop":"Sam, 13","inhoud":[{"lijst":["lives in Leeds","has a little brother","plays basketball on Tuesday","can cook rice","is afraid of dogs"]}]} },
+        "Choose two facts. Then invent one lie about this person.",
+        { "support":[{"woorden":[["I have …","ik heb"],["I can …","ik kan"],["I like …","ik hou van"],["True or false?","waar of niet waar?"]]}] },
+        { "challenge":["Use *never* or *always* in one sentence."] }
+      ]
+    }
+  },
+  "nakijken": [{"kop":"Het voorbeeld","inhoud":[{"nl":"Zin 3 is niet waar."},"Number 3 is the lie. I love chocolate!"]}]
+}

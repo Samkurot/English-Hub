@@ -1,0 +1,110 @@
+{
+  "onderdeel": ["reading","writing","speaking"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5],
+  "werkvormen": ["groepjes"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "titel": "Escape Room",
+  "nl": "Maak een escaperoom",
+  "zin": "In één les maakt elk team een puzzel met een slot, en kraakt het de sloten van de anderen.",
+  "niveaus": ["A2","B1","B2"],
+  "themas": ["spellen","mysterie"],
+  "onderwerpen": ["imperatives","prepositions"],
+  "zoek": "project groepswerk eindproduct escape room puzzel maken code slot raadsel breakout zelf ontwerpen",
+  "doelen": ["Ik kan een korte, duidelijke opdracht in het Engels schrijven.","Ik kan een aanwijzing geven zonder het antwoord te verklappen."],
+  "product": "Een puzzel met een cijfercode, een oplossing en twee hints.",
+  "nodig": ["Per team twee vellen A4 en een envelop, of een dubbelgevouwen blad","Leerlingboekje, geprint of op het bord"],
+  "noot": "Wil je liever een kant-en-klare escaperoom spelen? Kijk dan bij het spel The Locked Library.",
+  "drietal": "Werk in groepjes van drie of vier. Bij een oneven aantal teams schuift de puzzel in een kring door.",
+  "snelle": "Snelle teams maken een tweede slot dat je alleen kunt openen met de code van het eerste.",
+  "korter": "Heb je 30 minuten? Laat elk team één andere puzzel oplossen.",
+  "rubricpunten": 9,
+  "lessen": [
+    {
+      "naam": "One lock, one lesson",
+      "product": "Een geteste puzzel in een envelop.",
+      "controle": "Komt de *Solver* zonder hulp op de goede code?",
+      "stappen": [
+        { "min":6,"kop":"Het voorbeeldslot","doe":"Laat de klas het voorbeeld kraken. Klap daarna de uitleg open.","zeg":"Can you open this lock?","blok":["voorbeeld"] },
+        { "min":4,"kop":"De opdracht","doe":"Leg uit wat er in de envelop komt en verdeel de rollen.","zeg":"Your puzzle ends with a code of three numbers.","blok":["opdracht","teamrollen"] },
+        { "min":15,"kop":"Maken","doe":"Teams kiezen een puzzelsoort en maken hun slot.","zeg":"Choose one type. Keep it simple.","blok":["soorten","maak"],"kern":true },
+        { "min":5,"kop":"Controlepunt","doe":"De *Solver* test de puzzel. Lukt het niet, dan past het team de tekst aan.","zeg":"Test it. Change one thing.","kern":true },
+        { "min":12,"kop":"Kraken","doe":"Geef de enveloppen door. Vier minuten per puzzel. Een hint kost één punt.","zeg":"Swap! You have four minutes.","blok":["score"],"kern":true },
+        { "min":3,"kop":"Terugkijken","doe":"Welke puzzel was lastig maar eerlijk?","zeg":"Which puzzle was difficult but fair?" }
+      ]
+    }
+  ],
+  "blokken": {
+    "opdracht": {
+      "kop": "Your project",
+      "inhoud": [
+        "Make a lock that other teams have to open. In your envelope there is:",
+        { "vakjes":["a story of two or three sentences","a puzzle that ends with a *code of three numbers*","in a folded paper: the solution and two hints"] }
+      ]
+    },
+    "soorten": {
+      "kop": "Four types of puzzles",
+      "inhoud": [
+        { "tabel":{"kop":["Type","How does it work?"],"rijen":[["*Count*","Hide things in a short text: how many animals, how many colours, how many verbs?"],["*Follow*","Give directions on a grid: *Go two squares up. Turn left.* The squares have numbers."],["*Order*","Mix the sentences of a story. The right order gives the code."],["*Choose*","Ask three grammar questions. Every right answer has its own number."]]} },
+        { "support":["Is it difficult to choose? Take *Count*. Write four sentences about a farm, a kitchen or a classroom."] },
+        { "challenge":["Combine two types: the answer to the first puzzle is the start of the second one."] }
+      ]
+    },
+    "maak": {
+      "kop": "Our lock",
+      "inhoud": [
+        { "invul":["Title","The story","What do you have to do?"] },
+        "*The puzzle*",
+        { "schrijf":6 },
+        { "invul":["Code: _ _ _","Hint 1 (small)","Hint 2 (bigger)","Why is this the only right code?"] }
+      ]
+    },
+    "score": {
+      "kop": "Score sheet",
+      "inhoud": [
+        "Open the lock: 3 points. One point less for each hint.",
+        { "tabel":{"kop":["Puzzle","Our code","Hints","Points"],"rijen":[[" "," "," "," "],[" "," "," "," "],[" "," "," "," "]]} }
+      ]
+    },
+    "teamrollen": {
+      "kop": "Team roles",
+      "inhoud": [
+        { "tabel":{"kop":["Role","Your job"],"rijen":[["*Puzzle maker*","decides how the puzzle works"],["*Writer*","writes the story and the task"],["*Solver*","tests the puzzle without looking at the answer"],["*Keeper*","writes the solution and two hints"]]} },
+        "Everybody speaks and everybody writes. Your role is something extra."
+      ]
+    },
+    "voorbeeld": {
+      "kop": "An example: The Baker’s Safe",
+      "inhoud": [
+        "The baker has forgotten the code of the safe. There is a note on the door.",
+        { "citaat":"I baked two cakes and an apple pie before breakfast. My brother ate three rolls, and a black cat was sleeping under the table next to a brown dog. The red kettle was singing." },
+        { "stappen":["Count the things you can *eat*. Not the words, but the things themselves.","Count the *animals*.","Count the *colours*."] },
+        { "groot":"Code: _ _ _" },
+        { "toon":{"knop":"Show the solution","inhoud":["*623.* Two cakes, one pie and three rolls are *6* things to eat. There are *2* animals: a cat and a dog. There are *3* colours: black, brown and red.","*Hint 1:* A pie counts too. *Hint 2:* The brother doesn’t count as an animal."]} }
+      ]
+    },
+    "logboek": {
+      "kop": "Team log",
+      "inhoud": [{"tabel":{"kop":["Lesson","This is what we made","Who did what?","Next time we need to …"],"rijen":[["1. One lock, one lesson"," "," "," "]]}}]
+    },
+    "rubric": {
+      "kop": "How your project is marked",
+      "inhoud": [
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*The puzzle*","There is one right code, and you can find it by thinking.","The code is right, but you need luck or a hint.","The puzzle doesn’t work."],["*The English*","The task is clear at once.","We had to read it twice.","We didn’t know what to do."],["*The hints*","They help without giving away the answer.","One hint gives away too much or too little.","There are no useful hints."]]} },
+        "Nothing to show for a part? Then you get no points for it. The most you can get is *9 points*."
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordelen",
+      "inhoud": [
+        { "nl":"Kijk of het team de puzzel na de test heeft verbeterd. Vraag aan een team dat hem oploste: was de opdracht duidelijk?" },
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*The puzzle*","There is one right code, and you can find it by thinking.","The code is right, but you need luck or a hint.","The puzzle doesn’t work."],["*The English*","The task is clear at once.","We had to read it twice.","We didn’t know what to do."],["*The hints*","They help without giving away the answer.","One hint gives away too much or too little.","There are no useful hints."]]} },
+        { "nl":"Tel de punten op. Het hoogste aantal is 9. Met Grade Studio reken je dat om naar een cijfer." }
+      ]
+    }
+  ]
+}

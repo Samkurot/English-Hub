@@ -1,0 +1,50 @@
+{
+  "titel": "Mystery Object",
+  "nl": "Het geheime voorwerp",
+  "zin": "De klas krijgt steeds één hint en raadt wat het is.",
+  "onderdeel": ["speaking","vocabulary"],
+  "niveaus": ["A1"],
+  "doelgroepen": ["vmbo","vmbo-bb","vmbo-kb"],
+  "leerjaren": [1,2],
+  "werkvormen": ["klassikaal","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["voorwerpen"],
+  "familie": "starter/mystery-object",
+  "zoek": "starter warmer opwarmer begin van de les afsluiter finisher raden hint raadsel voorwerp guess",
+  "taal": "en",
+  "doelen": ["Ik kan raden met behulp van hints."],
+  "product": "Elk tweetal maakt zelf drie hints.",
+  "nodig": ["Digibord, of schrijf het op het bord"],
+  "letop": ["Laat de hints één voor één zien. Verklap het antwoord niet te vroeg."],
+  "snelle": "Snelle leerlingen maken een vierde hint die in het begin niets verklapt.",
+  "stappen": [
+    {
+      "min": 3,
+      "kop": "Raden",
+      "doe": "Laat één hint zien. Na elke hint mogen twee leerlingen raden met een vraag.",
+      "zeg": "Is it a …? Ask me!",
+      "blok": "hints",
+      "kern": true
+    },
+    {
+      "min": 2,
+      "kop": "Zelf een voorwerp",
+      "doe": "Tweetallen kiezen iets uit het lokaal. De een geeft drie hints, de ander raadt.",
+      "zeg": "Choose something in this room. Give three clues.",
+      "blok": "zelf",
+      "kern": true
+    }
+  ],
+  "blokken": {
+    "hints": {
+      "kop": "What is it?",
+      "inhoud": [
+        { "stapvoorstap":{"knop":"Next clue","lijst":["It is red.","You can open it and close it.","You carry it in your hand.","You use it outside.","You need it when it rains."]} },
+        { "toon":{"knop":"Show the object","inhoud":[{"beeld":{"adres":"fotos/a2-als.webp","alt":"Iemand loopt in het donker met een grote rode paraplu. Op de achtergrond zijn gekleurde lichtjes."}},{"groot":"It’s an umbrella!"}]} }
+      ]
+    },
+    "zelf": { "kop":"Your own mystery object","inhoud":["*It is* … (colour)","*It has* …","*You use it to* …"] }
+  },
+  "nakijken": [{"kop":"Het voorwerp","inhoud":["*It’s an umbrella!*",{"nl":"een paraplu"}]}]
+}

@@ -19,7 +19,10 @@
       for (const o of alle) { const kan = mag.includes(o.value); o.disabled = !kan; o.textContent = kan ? o.value : `${o.value} (niet bij dit onderwerp)`; }
       if (!mag.includes(niveau.value)) { const hier = niveau.selectedIndex; niveau.value = alle.filter((o) => !o.disabled).sort((a, b) => Math.abs(a.index - hier) - Math.abs(b.index - hier))[0].value; }
     };
-    onderwerp.addEventListener('change', pasNiveau); pasNiveau();
+    // Bij some en any mag je alle thema's door elkaar kiezen. Bij de werkwoordstijden horen de zinnen altijd bij één thema.
+    const { thema } = vorm.elements, alle = [...thema.options].find((o) => o.value === 'alle');
+    const pasThema = () => { const mag = onderwerp.selectedOptions[0].dataset.alle === 'ja'; alle.disabled = alle.hidden = !mag; if (mag) thema.value = 'alle'; else if (thema.value === 'alle') thema.selectedIndex = 0; };
+    onderwerp.addEventListener('change', () => { pasNiveau(); pasThema(); }); pasNiveau(); if (thema.value === 'alle' || !vorm.querySelector('[name="thema"] [selected]')) pasThema(); else alle.disabled = alle.hidden = onderwerp.selectedOptions[0].dataset.alle !== 'ja';
     let verzoek = nummer();   // twee keer klikken is één oefenblad
     vorm.addEventListener('submit', (e) => {
       e.preventDefault(); toonFout(vak, ''); aantal.setAttribute('aria-invalid', 'false');
@@ -50,7 +53,17 @@
 
   function klaarzetten() {
     const { versie } = nu().dataset;
-    for (const knop of $$('[data-bversie]')) { const verzoek = nummer(); knop.addEventListener('click', () => doe(knop, 'We maken de B-versie…', 'b-versie', { verzoek }, () => ververs('#kop-vragen', 'De B-versie is klaar.', `/grammaticagenerator/${nu().dataset.id}?versie=B`).then(() => history.replaceState(null, '', nu().dataset.adres)))); }
+    // Een versie erbij, of andere vragen in de versie die je nu ziet. Vragen die vaststaan, houdt de server vast.
+    for (const knop of $$('[data-versie-erbij], [data-versie-nieuw]')) {
+      const erbij = knop.dataset.versieErbij, letter = erbij ?? knop.dataset.versieNieuw, verzoek = nummer(), adres = '/grammaticagenerator/' + nu().dataset.id + (letter === 'A' ? '' : '?versie=' + letter);
+      knop.addEventListener('click', () => doe(knop, 'We maken versie ' + letter + '…', 'versie', { verzoek, versie: letter }, () => ververs('#kop-vragen', erbij ? 'Versie ' + letter + ' is klaar.' : 'Versie ' + letter + ' heeft andere vragen.', adres).then(() => history.replaceState(null, '', nu().dataset.adres))));
+    }
+    for (const knop of $$('[data-vast]')) knop.addEventListener('click', () => { const nr = Number(knop.dataset.vast), vast = knop.getAttribute('aria-pressed') !== 'true'; doe(knop, 'Even geduld…', 'vast', { nr, versie, vast }, () => ververs('#vraag-' + nr, vast ? 'Vraag ' + nr + ' staat vast.' : 'Vraag ' + nr + ' staat los.')); });
+    // Alleen de titel, de tijd en de link gaan naar Mijn les. Dat lesplan staat in deze browser. De link werkt alleen voor jou.
+    for (const knop of $$('[data-mijnles]')) knop.addEventListener('click', () => {
+      MijnLes.voegToe({ eigen: 'Oefenblad: ' + nu().dataset.titel, min: Number(nu().dataset.minuten), wissel: 1, groep: '', noot: 'Open het blad: ' + location.origin + '/grammaticagenerator/' + nu().dataset.id });
+      const link = document.createElement('a'); link.href = '/mijn-les.html'; link.className = 'knop'; link.textContent = 'Toegevoegd. Open Mijn les'; knop.replaceWith(link); link.focus(); zeg('Het blad staat in Mijn les.');
+    });
     for (const knop of $$('[data-vervang]')) knop.addEventListener('click', () => { const nr = Number(knop.dataset.vervang); doe(knop, 'Even geduld…', 'vervang', { nr, versie }, () => ververs(`#vraag-${nr}`, `Vraag ${nr} heeft een andere zin.`)); });
     for (const knop of $$('[data-bevestig]')) knop.addEventListener('click', () => doe(knop, 'Even geduld…', 'bevestig', { maximum: Number(knop.dataset.bevestig) }, (uit) => ververs('#kop-cijfer', `Bevestigd: maximaal ${uit.maximum} punten.`)));
     for (const knop of $$('[data-weg]')) knop.addEventListener('click', () => doe(knop, 'Even geduld…', 'weg', {}, () => location.replace('/grammaticagenerator')));

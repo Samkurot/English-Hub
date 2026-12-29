@@ -469,7 +469,6 @@ section.kaart > * + * { margin-top: 0.7rem; }
 .wgenerator .wsectie > * + * { margin-top: 0.8rem; }
 .wgenerator .breed > .melding, .wgenprijs { margin-top: 1.1rem; }
 .wgenprijs + .knoppen { margin-top: 0.9rem; }
-.wgentwee { display: grid; gap: 0 3rem; }
 .woefen { display: grid; gap: 0.9rem; }
 .wvraaglijst { display: grid; }
 .woefen .wvraaglijst { gap: 1.1rem; padding-left: 1.5rem; list-style: decimal; }
@@ -477,8 +476,15 @@ section.kaart > * + * { margin-top: 0.7rem; }
 .wgat { display: inline-block; width: 6.5rem; height: 1.15em; margin: 0 0.15rem; border-bottom: 2px solid var(--rand); vertical-align: -0.1em; }
 .whint { color: var(--zacht); }
 .wantw { margin-top: 0.3rem; }
+.wvbblad { gap: 1.2rem; }
+.wvbblad h4, .wvbblad p { margin: 0; }
+.wvbblad h4 { font-size: 1.0625rem; }
+.wvbblad .wabc { padding-left: 0; }
+.wvbtwee { display: grid; gap: 1.8rem 2.5rem; }
+.wvbversie { display: grid; gap: 1.1rem; align-content: start; }
+.wvbversie .wvraaglijst { margin-top: 0.4rem; }
 .wgenstap { display: grid; gap: 1rem; counter-reset: stap; }
-.wgenstap li { position: relative; display: grid; gap: 0.2rem; padding-left: 3rem; counter-increment: stap; }
+.wgenstap li { position: relative; display: grid; align-content: start; gap: 0.2rem; padding-left: 3rem; counter-increment: stap; }
 .wgenstap li::before { content: counter(stap); position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--blauw-licht); color: var(--blauw-donker); font-weight: 700; }
 .wgenlijst { display: grid; border-bottom: 1px solid var(--lijn); }
 .wgenlijst > div { display: grid; gap: 0.1rem 1.5rem; padding: 0.7rem 0; border-top: 1px solid var(--lijn); }
@@ -487,13 +493,20 @@ section.kaart > * + * { margin-top: 0.7rem; }
 
 .wmaak { gap: 1.3rem !important; margin-top: 1.3rem; }
 .wmaak fieldset, .wkeusbew { min-width: 0; margin: 0; padding: 0; border: 0; }
+.wmeer > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; min-height: 2.75rem; font-weight: 700; cursor: pointer; }
+.wmeer > summary::before { content: ''; width: 0.55rem; height: 0.55rem; margin-right: 0.35rem; border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(-45deg); }
+.wmeer[open] > summary::before { transform: rotate(45deg); }
+.wmeer > summary .zacht { font-weight: 400; }
+.wmeerin { display: grid; gap: 1.3rem; padding-top: 0.8rem; }
+.wvb { padding: 0.6rem 0.9rem; border-radius: 10px; background: var(--mist); }
+.wvast { display: inline-flex; align-items: center; gap: 0.3rem; background: #dcf3e6; color: #14532d; }
 .wmaak legend { padding: 0; margin-bottom: 0.6rem; font-size: 1.15rem; font-weight: 700; }
 .wkiesrij { display: grid; gap: 1rem 1.25rem; }
 .wkies { display: grid; gap: 0.3rem; align-content: start; min-width: 0; }
 .wkies > label { font-weight: 700; }
 textarea { width: 100%; padding: 0.6rem 0.9rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); color: var(--inkt); font: inherit; resize: vertical; }
 .knop:disabled { opacity: 0.6; cursor: not-allowed; }
-.wbladen { border-bottom: 1px solid var(--lijn); }
+.wgenerator .wbladen { display: block; margin-top: 0.8rem; border-bottom: 1px solid var(--lijn); }
 .wbladen li { display: grid; gap: 0 1.5rem; align-items: center; padding: 0.7rem 0; border-top: 1px solid var(--lijn); }
 .wbladen a { display: grid; min-height: 2.75rem; align-content: center; text-decoration: none !important; }
 .wbladen a strong { text-decoration: underline; text-underline-offset: 0.18em; }
@@ -546,7 +559,8 @@ textarea { width: 100%; padding: 0.6rem 0.9rem; border: 1.5px solid var(--rand);
   .wbladen li { grid-template-columns: 1fr auto; }
 }
 @media (min-width: 60rem) {
-  .wgentwee { grid-template-columns: 1.1fr 1fr; }
+  .wvbtwee { grid-template-columns: 1fr 1fr; }
+  .wgenstap.rij { grid-template-columns: 1fr 1fr; gap: 1.4rem 2.5rem; }
   .wgenerator .wopties { gap: 2.5rem; }
   /* De knoppen staan naast de vraag. Pas je een vraag aan, dan krijgt het formulier de hele breedte. */
   .wvraag { grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.25rem; }

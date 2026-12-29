@@ -9,4 +9,5 @@ if errorlevel 1 (
   exit /b 1
 )
 node "hulp\materiaal-lijst.js" %*
+if not errorlevel 1 node "hulp\inhoudscontrole.js" --kort
 pause

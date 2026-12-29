@@ -1,0 +1,67 @@
+/* English Hub: de pagina Landen, met de kaart en de vergelijking. */
+
+.landenvlak { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
+/* Op een telefoon schuif je de kaart opzij. Zo blijven de namen groot genoeg om op te tikken. */
+.kaartrol { overflow-x: auto; border: 1px solid var(--lijn); border-radius: var(--hoek); background: #dfeaf6; }
+.kaartrol:focus-visible { outline: 3px solid var(--blauw); outline-offset: 2px; }
+.kaartvlak { position: relative; min-width: 46rem; margin: 1.6rem 0.5rem 2rem; }
+.kaartvlak svg { display: block; width: 100%; height: auto; overflow: visible; }
+.hubland { cursor: pointer; }
+.hubland.gekozen { fill: #1b4a9c; stroke: #0c2340; stroke-width: 1.2; }
+.wijzer { stroke: #0c2340; stroke-width: 1.2; pointer-events: none; }
+circle.wijzer { fill: #0c2340; stroke: #fff; }
+.landbord { position: absolute; transform: translate(-50%, -50%); min-height: 2.75rem; padding: 0.2rem 0.7rem; border: 1.5px solid var(--rand); border-radius: 10px; background: #fff; color: var(--inkt); font: inherit; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.landbord:hover { border-color: var(--blauw); }
+.landbord[aria-pressed="true"] { z-index: 2; border-color: var(--navy); background: var(--navy); color: #fff; }
+.landbord[aria-pressed="true"]::before { content: "✓ "; }
+
+.landzij { display: grid; gap: 1.25rem; align-content: start; }
+.landenlijst { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 0.5rem; list-style: none; padding: 0; margin: 0.6rem 0 0; }
+.landknop { display: flex; align-items: center; gap: 0.75rem; width: 100%; min-height: 3.25rem; padding: 0.4rem 0.75rem; border: 1.5px solid var(--lijn); border-radius: 10px; background: #fff; color: var(--inkt); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.landknop:hover { border-color: var(--blauw); }
+.landknop[aria-pressed="true"] { border-color: var(--navy); background: var(--blauw-licht); text-decoration: underline; text-underline-offset: 0.25em; text-decoration-thickness: 2px; }
+.landvlag { border: 1px solid var(--lijn); border-radius: 4px; object-fit: cover; }
+.landkop { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.6rem; }
+.landkop h2 { margin: 0; }
+.landfeiten { display: grid; gap: 0.35rem; margin: 0.8rem 0 1rem; }
+.landfeiten > div { display: grid; grid-template-columns: 7rem 1fr; gap: 0.75rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--lijn); }
+.landfeiten dt { color: var(--zacht); }
+.landfeiten dd { margin: 0; }
+
+#vergelijk { margin-top: 2.5rem; }
+.vergelijkkop a, .bronregel a { text-decoration: underline; text-underline-offset: 0.2em; }
+.bronregel { margin-top: 1.5rem; }
+.vergelijkblad h3:first-of-type { margin-top: 0; }
+
+.vergelijkvelden { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin-block: 1rem; }
+.vergelijkvelden label:not(.vink) { display: grid; gap: 0.35rem; font-weight: 700; }
+.vergelijkvelden select { min-height: 2.75rem; min-width: 12rem; padding: 0.3rem 0.6rem; border: 1.5px solid var(--rand); border-radius: 10px; background: #fff; color: var(--inkt); font: inherit; }
+.vergelijkvelden .vink { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; }
+.vergelijkvelden .vink input { width: 1.4rem; height: 1.4rem; }
+.vergelijkblad h3 { margin: 1.2rem 0 0.5rem; }
+.vergelijkblad .landvlag { vertical-align: middle; margin-right: 0.4rem; }
+.vergelijkblad thead td { border: 0; background: none; }
+.schrijfrij td { height: 3rem; }
+.alleenprint { display: none; }
+
+@media (min-width: 68rem) {
+  .landenvlak { grid-template-columns: 1fr; }
+  .landzij { grid-template-columns: 1fr 1.15fr; }
+  .landenlijst { grid-template-columns: 1fr 1fr; }
+}
+
+@media print {
+  .paginakop, .landenvlak, .vergelijkkop, .vergelijkvelden, .bronregel, .kop, .voet, .sla-over { display: none !important; }
+  .alleenprint { display: block; }
+  .printkop.alleenprint { display: grid; grid-template-columns: auto 1fr 14rem 8rem; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+  .printkop span { border-bottom: 1.5px solid #333; }
+  #vergelijk { margin: 0; }
+  .vergelijkblad { padding: 0; border: 0; box-shadow: none; font-size: 12pt; }
+  .vergelijkblad h3 { margin: 0.8rem 0 0.3rem; }
+  .vergelijkblad :is(p, li) { margin-block: 0.25rem; }
+  .vergelijkblad .bladtabel { width: 100%; table-layout: fixed; }
+  .schrijfrij td { height: 1.18cm; }
+  .vergelijkblad .punten { display: block; }
+  .vergelijkblad .punten li { margin: 0; padding-block: 0.1rem; }
+  .schrijfregel { height: 0.85cm; margin: 0; border-bottom: 1.2px solid #7e8da3; }
+}

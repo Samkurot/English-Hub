@@ -41,7 +41,9 @@ const Uitvoer = require('./uitvoer');
 const Winkel = require('../winkel/beheer');
 const Lespakketten = require('../winkel/materiaal');
 const Collectie = require('../winkel/collectiebeheer');
+const Inhoud = require('./inhoud');
 const Werkbladen = require('../winkel/werkbladbeheer');
+const Nieuws = require('../nieuws/beheer');
 const Generatorbeheer = require('../winkel/generatorkoppeling').beheer();
 
 // Geplande prijzen, contracten en lessen die vandaag ingaan
@@ -168,6 +170,8 @@ const BEHEER = [
   ['PUT prijzen/:id', ({ ik, deel, body }) => Prijzen.bewaarConcept(ik, deel.id, body)],
 
   // Lesmateriaal
+  ['GET inhoud', ({ ik, vraag }) => Inhoud.overzicht(ik, vraag)],
+  ['GET inhoud/csv', ({ ik, vraag }) => Inhoud.csv(ik, vraag)],
   ['GET bibliotheek', lijst(Bibliotheek.lijst)],
   ['POST bibliotheek', ({ ik, body }) => Bibliotheek.maak(ik, body)],
   ['GET bibliotheek-keuzes', ({ ik }) => { Rechten.eisEen(ik, ['redactie', 'publicatie']); return Bibliotheek.keuzes(ik); }],
@@ -292,6 +296,12 @@ const BEHEER = [
     ['POST winkel/test/scenario', ({ ik, body }) => Winkel.testScenario(ik, body)],
     ['POST winkel/test/storing', ({ ik, body }) => Winkel.testStoring(ik, body)],
   ] : []),
+
+  // Ten Past News: de wekelijkse nieuwsles
+  ['GET nieuws', ({ ik }) => Nieuws.overzicht(ik)],
+  ['POST nieuws-wachtrij', ({ ik, body }) => Nieuws.inWachtrij(ik, body)],
+  ['GET nieuws/:id', ({ ik, deel }) => Nieuws.toon(ik, deel.id)],
+  ['PUT nieuws/:id', ({ ik, deel, body }) => Nieuws.bewerk(ik, deel.id, body)],
 
   // Medewerkers: alleen de eigenaar
   ['GET medewerkers', ({ ik }) => Medewerkers.lijst(ik)],

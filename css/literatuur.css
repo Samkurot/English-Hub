@@ -1,0 +1,48 @@
+/* English Hub: de pagina's Film en Literatuur. */
+
+.filmlijst { display: grid; gap: 1.25rem; list-style: none; padding: 0; margin: 1.25rem 0 2rem; }
+.filmkaart { display: flex; flex-direction: column; align-items: start; gap: 0.5rem; }
+.filmkaart > * { margin: 0; }
+.filmkaart .knoppen { margin-top: auto; padding-top: 0.75rem; }
+.filmfeiten { display: grid; gap: 0.35rem; width: 100%; margin: 0.6rem 0; }
+.filmfeiten > div { display: grid; grid-template-columns: 7rem 1fr; gap: 0.75rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--lijn); }
+.filmfeiten dt { color: var(--zacht); }
+.filmfeiten dd { margin: 0; }
+@media (min-width: 68rem) { .filmlijst { grid-template-columns: repeat(3, 1fr); } .filmkaart .filmfeiten > div { grid-template-columns: 1fr; gap: 0; } }
+
+:is(.filmkaart, .boek) .niveaus { display: flex; gap: 0.35rem; }
+.genummerd { display: grid; gap: 0.4rem; margin: 0.4rem 0; padding-left: 1.6rem; list-style: decimal; }
+.genummerd li::marker { color: var(--blauw-donker); font-weight: 700; }
+.lesdeel > h2 { margin-bottom: 0.4rem; }
+.kiesrij { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-block: 0.75rem; }
+.kiesrij button { min-height: 2.75rem; padding: 0.3rem 1rem; border: 1.5px solid var(--rand); border-radius: 10px; background: var(--wit); color: var(--inkt); font: inherit; font-weight: 700; cursor: pointer; }
+.kiesrij button:hover { border-color: var(--blauw); }
+.kiesrij [aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: #fff; }
+.boekprintkop { display: none; }
+
+.paginanav { margin-top: 1rem; }
+.lesdeel { margin-top: 2.25rem; }
+.lesdeel a:not(.knop, .matten a) { text-decoration: underline; text-underline-offset: 0.2em; }
+
+.boekenlijst { display: grid; gap: 0.75rem; margin-top: 0.75rem; }
+.boek { padding: 0; }
+.boek > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; padding: 0.8rem 1.25rem; cursor: pointer; list-style: none; }
+.boek > summary::-webkit-details-marker { display: none; }
+.boek > summary::before { content: ""; flex: none; width: 0.55rem; height: 0.55rem; margin-left: 0.2rem; border: solid var(--blauw); border-width: 0 2.5px 2.5px 0; transform: rotate(-45deg); }
+.boek[open] > summary::before { transform: rotate(45deg); }
+.boektitel { display: grid; flex: 1; }
+.boektitel span { color: var(--zacht); }
+.boek > summary:hover b { color: var(--blauw); }
+.boekinhoud { padding: 0 1.25rem 1.25rem; }
+.boekinhoud h3 { margin: 1.1rem 0 0.4rem; }
+.boekinhoud .knop { margin-top: 1rem; }
+
+@media print {
+  body[data-print="boek"] :is(.paginakop, #verhalen, #boekbladen, #boeken > :not(.boekenlijst), .boek:not(.opprint), .lesdeel.kaart, .kop, .voet) { display: none !important; }
+  body[data-print="boek"] .boekprintkop { display: grid; grid-template-columns: auto 1fr 14rem 8rem; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+  .boekprintkop span { border-bottom: 1.5px solid #333; }
+  .genummerd li + li { margin-top: 0.6rem; }
+  body[data-print="boek"] .boek { display: flex; flex-direction: column; border: 0; box-shadow: none; }
+  body[data-print="boek"] .boek > summary::before { display: none; }
+  body[data-print="boek"] .lesdeel { margin: 0; }
+}

@@ -84,7 +84,10 @@ const Cijfer = (() => {
   // Voor de zin "voldoende vanaf 9,8 punten". Is de grens niet precies te schrijven, dan staat er "ongeveer" bij.
   function grensTekst({ K }) { const t = toon(K, 2), precies = gelijk(lees(t).waarde, K); return `${precies ? '' : 'ongeveer '}${t}`; }
 
-  return { lees, toon, maakNorm, bereken, tabel, grensTekst, STAPPEN: Object.keys(STAPPEN) };
+  // Is de grens geen heel getal, zoals 9,8? Dan is dit het eerste hele punt dat voldoende is. Anders: null. We ronden de grens zelf niet af.
+  const heelVanaf = ({ K, M }) => { const heel = K[0] / K[1]; return heel * K[1] === K[0] || groter([heel + 1n, 1n], M) ? null : String(heel + 1n); };
+
+  return { lees, toon, maakNorm, bereken, tabel, grensTekst, heelVanaf, STAPPEN: Object.keys(STAPPEN) };
 })();
 
 if (typeof module !== 'undefined') module.exports = Cijfer;   // voor de tests

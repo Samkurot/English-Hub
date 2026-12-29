@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Literatuur - English Hub</title>
+  <meta name="description" content="Eigen korte verhalen en een gedicht, bladen die bij elk boek passen en een boekenlijst van A1 tot C2.">
+  <link rel="canonical" href="literatuur.html">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="stylesheet" href="css/lesstof.css">
+  <link rel="stylesheet" href="css/literatuur.css">
+  <link rel="preload" href="materiaal.json" as="fetch" crossorigin>
+  <script src="js/hulp.js" defer></script>
+  <script src="js/onderwerpen.js" defer></script>
+  <script src="js/materiaal.js" defer></script>
+  <script src="js/boeken.js" defer></script>
+  <script src="js/literatuur.js" defer></script>
+</head>
+<body>
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <main id="inhoud" class="breed overzicht literatuur" tabindex="-1">
+    <div class="paginakop">
+      <h1>Literatuur</h1>
+      <p>Lees een kort verhaal met de klas, of laat leerlingen aan de slag gaan met hun eigen boek.</p>
+      <nav class="knoppen paginanav" aria-label="Op deze pagina"><a class="knop lijn" href="#verhalen">Korte verhalen</a><a class="knop lijn" href="#boekbladen">Bij elk boek</a><a class="knop lijn" href="#boeken">Een boek kiezen</a></nav>
+    </div>
+
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="laden" class="laden"><p>Het materiaal wordt geladen.</p></div>
+
+    <section class="lesdeel" id="verhalen"><h2>Korte verhalen en een gedicht</h2><p class="zacht">Zelf geschreven voor English Hub. Je hebt geen boek nodig.</p><ul class="matten rij" id="lijst-verhaal"></ul></section>
+    <section class="lesdeel" id="boekbladen"><h2>Bij elk boek</h2><p class="zacht">Deze bladen passen bij elk boek dat je leerlingen lezen.</p><ul class="matten rij" id="lijst-boek"></ul></section>
+
+    <section class="lesdeel" id="boeken">
+      <h2>Een boek kiezen</h2>
+      <p>Het niveau is onze eigen schatting voor de <b>originele</b> uitgave. Bij elk boek staan eigen vragen en een opdracht.</p>
+      <div class="kiesrij" role="group" aria-label="Kies een niveau" id="boekniveau"></div>
+      <p id="boekaantal" class="zacht" role="status"></p>
+      <div class="boekenlijst" id="boekenlijst"></div>
+    </section>
+
+    <section class="lesdeel kaart" aria-labelledby="gr-kop">
+      <h2 id="gr-kop">Origineel of vereenvoudigd?</h2>
+      <p>Een <b>originele uitgave</b> heeft de woorden van de schrijver. Een <b><span lang="en">graded reader</span></b> is geschreven of herschreven met gewonere woorden en kortere zinnen. Leerlingen lezen dan meer bladzijden en blijven in het verhaal.</p>
+      <ul class="punten">
+        <li>Staat er <i lang="en">retold</i>, <i lang="en">simplified</i> of <i lang="en">adapted</i> op het boek? Dan is het geen originele uitgave.</li>
+        <li>Elke uitgever heeft een eigen indeling in niveaus. Je kunt die niet zomaar met elkaar vergelijken.</li>
+        <li>Sommige <span lang="en">graded readers</span> zijn speciaal geschreven. Daar bestaat geen origineel van.</li>
+      </ul>
+      <p><a href="materiaal.html?id=literatuur/the-right-book">Laat de klas het verschil ontdekken in twintig minuten</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

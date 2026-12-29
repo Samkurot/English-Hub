@@ -1,0 +1,50 @@
+{
+  "titel": "Mystery Object",
+  "nl": "Het geheime voorwerp",
+  "zin": "De klas krijgt steeds één hint en raadt wat het is.",
+  "onderdeel": ["speaking","vocabulary"],
+  "niveaus": ["A2"],
+  "doelgroepen": ["vmbo","vmbo-kb","vmbo-gl/tl","havo"],
+  "leerjaren": [2,3],
+  "werkvormen": ["klassikaal","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["voorwerpen"],
+  "familie": "starter/mystery-object",
+  "zoek": "starter warmer opwarmer begin van de les afsluiter finisher raden hint raadsel voorwerp guess",
+  "taal": "en",
+  "doelen": ["Ik kan raden met behulp van hints."],
+  "product": "Elk tweetal maakt zelf drie hints.",
+  "nodig": ["Digibord, of schrijf het op het bord"],
+  "letop": ["Laat de hints één voor één zien. Verklap het antwoord niet te vroeg."],
+  "snelle": "Snelle leerlingen maken een vierde hint die in het begin niets verklapt.",
+  "stappen": [
+    {
+      "min": 3,
+      "kop": "Raden",
+      "doe": "Laat steeds één hint zien. Leerlingen schrijven na elke hint een nieuwe gok op.",
+      "zeg": "Write down a new guess after every clue.",
+      "blok": "hints",
+      "kern": true
+    },
+    {
+      "min": 2,
+      "kop": "Zelf hints maken",
+      "doe": "Tweetallen maken drie hints bij een voorwerp uit hun tas of huis.",
+      "zeg": "Think of an object at home. Give three clues.",
+      "blok": "zelf",
+      "kern": true
+    }
+  ],
+  "blokken": {
+    "hints": {
+      "kop": "What is it?",
+      "inhoud": [
+        { "stapvoorstap":{"knop":"Next clue","lijst":["It is older than your phone.","It is small, but quite heavy.","It has one round glass eye.","People took it with them on holiday.","Now most people use their phone for the same thing."]} },
+        { "toon":{"knop":"Show the object","inhoud":[{"beeld":{"adres":"fotos/a2-vroeger.webp","alt":"Een oud fototoestel van zwart en zilver metaal staat op de toetsen van een piano."}},{"groot":"It’s a camera!"}]} }
+      ]
+    },
+    "zelf": { "kop":"Your own mystery object","inhoud":["*People used it to* …","*It is made of* …","*You can find it in* …"] }
+  },
+  "nakijken": [{"kop":"Het voorwerp","inhoud":["*It’s a camera!*",{"nl":"een fotocamera"}]}]
+}

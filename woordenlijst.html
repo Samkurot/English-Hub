@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Woordenlijst gebruiken - English Hub</title>
+  <meta name="description" content="Van een woordenlijst naar flitskaarten, een dictee, een toets of een spel.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="icoon.svg">
+  <link rel="preload" href="lettertype/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/huisstijl.css">
+  <link rel="stylesheet" href="css/kop.css">
+  <link rel="stylesheet" href="css/docent.css">
+  <link rel="stylesheet" href="css/tools.css">
+  <script src="js/hulp.js" defer></script>
+  <script src="js/woordenlijst.js" defer></script>
+  <script src="js/tools/reken.js" defer></script>
+  <script src="js/tools/lijst.js" defer></script>
+  <script src="js/tools/basis.js" defer></script>
+  <script src="js/woordenpagina.js" defer></script>
+</head>
+<body>
+  <a class="sla-over" href="#inhoud">Ga naar de inhoud</a>
+
+  <!-- De balk bovenaan. js/kop.js zet er het hoofdmenu in. Dat menu staat dus maar op één plek. -->
+  <header class="kop donker" id="kop">
+    <div class="breed">
+      <a class="merk" href="index.html" lang="en"><img src="icoon.svg" alt="" width="36" height="36">English Hub</a>
+    </div>
+  </header>
+  <script src="js/mijnles.js"></script>
+  <script src="js/kop.js"></script>
+
+  <!-- Eén woordenlijst, zes manieren om hem te gebruiken. js/woordenpagina.js vult deze pagina. Het adres onthoudt de lijst: woordenlijst.html?lijst=idioms&doe=toets. -->
+
+  <main id="inhoud" class="breed toolpagina" tabindex="-1">
+    <a class="link terug geenprint" href="vocabulary.html"><span class="i i-pijl" aria-hidden="true"></span>Alle woordenlijsten</a>
+    <div class="paginakop geenprint">
+      <h1 id="paginatitel">Werken met een woordenlijst</h1>
+      <p>Kies een lijst of plak je eigen woorden. Kies daarna wat je ermee wilt doen.</p>
+    </div>
+    <noscript>
+      <h2>Deze pagina heeft JavaScript nodig</h2>
+      <p>Zet JavaScript aan in je browser en laad de pagina opnieuw.</p>
+    </noscript>
+    <div id="woordvlak" class="woordvlak"></div>
+  </main>
+
+  <footer class="voet donker">
+    <div class="breed">
+      <p>English Hub is er voor docenten Engels. Je hebt geen account nodig. Wat je bewaart, blijft in deze browser.</p>
+      <ul>
+        <li><a href="resources.html">Al het lesmateriaal</a></li>
+        <li><a href="grade-studio.html" lang="en">Grade Studio</a></li>
+        <li><a href="prijzen.html">Prijzen</a></li>
+        <li><a href="fotos.html">Foto's en lettertype</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

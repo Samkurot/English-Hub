@@ -1,0 +1,162 @@
+{
+  "titel": "Canada",
+  "nl": "Canada",
+  "zin": "Heel groot, soms heel koud en met twee officiële talen.",
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes","tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "themas": ["landen","cultuur"],
+  "familie": "land",
+  "zoek": "land country study cultuur geschiedenis eten school tradities engelssprekend wereld toronto ottawa quebec frans tweetalig inuit",
+  "feiten": ["8 onderwerpen","Quiz met 8 vragen"],
+  "land": {
+    "vlag": "ca",
+    "hoofdstad": "Ottawa",
+    "inwoners": "41.8 million (2026)",
+    "talen": "English and French. Also many Indigenous languages",
+    "geld": "Canadian dollar ($)"
+  },
+  "doelen": [
+    "Ik kan informatie over een land in een tekst vinden.",
+    "Ik kan een ander in het Engels vertellen wat ik heb gelezen.",
+    "Ik kan uitleggen welke talen mensen spreken en waarom."
+  ],
+  "product": "Een ingevuld landenblad en een eigen onderzoeksvraag.",
+  "nodig": ["Digibord","Landenboekje, geprint of op het bord"],
+  "letop": [
+    "Heeft een leerling familie in dit land? Laat die leerling zelf kiezen of die iets vertelt. Vraag er niet naar in de klas.",
+    "In elk land wonen heel verschillende mensen. Zeg liever *many people* dan *all people*.",
+    "De tekst noemt de kostscholen voor inheemse kinderen. Bespreek dat rustig en geef ruimte voor vragen."
+  ],
+  "drietal": "Vier teksten, vier leerlingen per groep. Bij drie leerlingen doe je tekst 4 samen met de klas. Bij vijf delen twee leerlingen een tekst.",
+  "snelle": "Snelle leerlingen bedenken drie extra quizvragen, met het antwoord.",
+  "bron": [
+    { "naam":"Wikipedia (Engels): Canada","adres":"https://en.wikipedia.org/wiki/Canada","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Nunavut","adres":"https://en.wikipedia.org/wiki/Nunavut","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Maple syrup","adres":"https://en.wikipedia.org/wiki/Maple_syrup","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Poutine","adres":"https://en.wikipedia.org/wiki/Poutine","bij":"bekeken op 29 december 2026" },
+    { "naam":"Wikipedia (Engels): Niagara Falls","adres":"https://en.wikipedia.org/wiki/Niagara_Falls","bij":"bekeken op 29 december 2026" },
+    {
+      "naam": "Wikipedia (Engels): National Day for Truth and Reconciliation",
+      "adres": "https://en.wikipedia.org/wiki/National_Day_for_Truth_and_Reconciliation",
+      "bij": "bekeken op 29 december 2026"
+    },
+    { "naam":"Kaart: Natural Earth","adres":"https://www.naturalearthdata.com/","bij":"publiek domein" }
+  ],
+  "routes": [
+    {
+      "naam": "Hele les",
+      "stappen": [
+        { "min":6,"kop":"De kaart","doe":"Laat de kaart en de feiten zien. Vraag wat leerlingen al weten.","zeg":"Why do packets in Canada have two languages on them?","blok":"kaart" },
+        { "min":13,"kop":"Vier teksten","doe":"Elke leerling in een groepje leest één tekst en onderstreept drie dingen die hij wil vertellen.","zeg":"You are the expert. Choose three things to tell your group.","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":11,"kop":"Vertellen","doe":"Leerlingen vertellen om de beurt, zonder voor te lezen. De anderen vullen het schema in.","zeg":"Tell your group. Don’t read it out.","blok":"schema","kern":true },
+        { "min":8,"kop":"Quiz","doe":"Groepjes schrijven eerst hun antwoorden op. Daarna klik je ze open.","zeg":"Write down your answers first.","blok":"quiz","kern":true },
+        { "min":7,"kop":"Eigen onderzoek","doe":"Leerlingen kiezen een onderzoeksvraag en bedenken hoe ze het antwoord kunnen vinden.","zeg":"What would you like to find out?","blok":"onderzoek" }
+      ]
+    },
+    {
+      "naam": "Kort",
+      "stappen": [
+        { "min":4,"kop":"De kaart","doe":"Laat de kaart en de feiten zien.","zeg":"Why do packets in Canada have two languages on them?","blok":"kaart" },
+        { "min":8,"kop":"Eén tekst","doe":"Kies met de klas één tekst en lees die samen.","zeg":"Which text shall we read?","blok":["tekst1","tekst2","tekst3","tekst4"],"kern":true },
+        { "min":8,"kop":"Quiz","doe":"Doe de vragen die bij jullie tekst passen.","zeg":"Which questions can you answer now?","blok":"quiz","kern":true }
+      ]
+    }
+  ],
+  "blokken": {
+    "kaart": {
+      "kop": "Where is Canada?",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/kaart/canada.svg","alt":"Kaart van Canada met Ottawa, Toronto, Montréal, Vancouver en Iqaluit"} },
+        { "tabel":{"kop":["Facts",""],"rijen":[["Capital","Ottawa"],["People","41.8 million (2026)"],["Languages","English and French. Also many Indigenous languages"],["Money","Canadian dollar ($)"]]} }
+      ]
+    },
+    "tekst1": {
+      "kop": "Text 1: Place and past",
+      "inhoud": [
+        { "kop":"The place" },
+        "Canada is the second-largest country in the world, but it doesn’t have many people. Most of them live in the south, not far from the United States. The country has ten *provinces* and three *territories*. It also has the longest coastline in the world.",
+        "The highest mountain is Mount Logan, in the north-west.",
+        { "kop":"The past" },
+        "First Nations and Inuit have lived here for thousands of years. Later, France and Britain both had colonies here. That is why there are two official languages. On *1 July 1867* Canada became a country of its own, but it was still part of the British Empire.",
+        "For more than a hundred years, many Indigenous children had to go to *residential schools*. They were taken away from their families and couldn’t speak their own language. Every year on 30 September, Canada remembers them."
+      ]
+    },
+    "tekst2": {
+      "kop": "Text 2: Everyday life",
+      "inhoud": [
+        { "kop":"Culture" },
+        "Ice hockey is part of winter for many people. In cold places, families make an ice rink in their own garden. Toronto is one of the most mixed cities in the world: people from almost every country live there.",
+        { "kop":"Food" },
+        "*Poutine* comes from the province of Québec: chips with cheese and a hot brown sauce. Québec also makes about 70% of all the *maple syrup* in the world. It comes from trees.",
+        { "kop":"School" },
+        "Every province has its own schools and rules. Many English-speaking children go to a *French immersion* school. They have most of their lessons in French, although nobody speaks it at home."
+      ]
+    },
+    "tekst3": {
+      "kop": "Text 3: Things to see and to celebrate",
+      "inhoud": [
+        { "kop":"Places to visit" },
+        "*Niagara Falls* are on the border with the United States. The largest waterfall, Horseshoe Falls, lies mostly in Canada. The *CN Tower* in Toronto is 553 metres high. In the Rocky Mountains you can see lakes that are bright blue, because of very fine stone powder in the water.",
+        { "kop":"Traditions" },
+        "*Canada Day* is on 1 July. Canadian *Thanksgiving* is on the second Monday of October, more than a month before the American one. In Québec, 24 June is a big day with music and bonfires."
+      ]
+    },
+    "tekst4": {
+      "kop": "Text 4: Language and surprising facts",
+      "inhoud": [
+        { "kop":"Language" },
+        "In Québec, most people speak French. In the rest of the country, most people speak English, but signs from the government are always in two languages. In *Nunavut*, a territory in the far north, Inuit languages are official too.",
+        "Canadian English is a mix: people write *colour*, like the British, but say *truck*, like the Americans.",
+        { "kop":"Did you know?" },
+        { "lijst":["*Nunavut* is the youngest territory. It started in 1999.","The word *Canada* probably comes from an Indigenous word for *village*.","A one-dollar coin is called a *loonie*, after the bird on it: the loon."] }
+      ]
+    },
+    "schema": {
+      "kop": "What did you hear?",
+      "inhoud": [
+        { "tabel":{"kop":["Topic","What I want to remember"],"rijen":[["Place and past"," "],["Culture, food and school"," "],["Places and traditions"," "],["Language and facts"," "]]} },
+        { "support":["In … you can … . Many people … . A long time ago … . I didn’t know that …"] },
+        { "challenge":["Which fact changed your idea of this country? What did you think before?"] }
+      ]
+    },
+    "quiz": {
+      "kop": "Country quiz",
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"What are the two official languages?","antwoord":"English and French","uitleg":"Er waren vroeger Franse en Britse kolonies." },
+        { "vraag":"What is the capital?","keuzes":["Toronto","Ottawa","Vancouver"],"antwoord":"B","uitleg":"Toronto is groter, maar Ottawa is de hoofdstad." },
+        { "vraag":"Where do most people live?","keuzes":["in the far north","in the south, near the US","on the islands"],"antwoord":"B","uitleg":"In het noorden is het veel kouder." },
+        { "vraag":"What is poutine?","antwoord":"chips with cheese and a hot brown sauce","uitleg":"Het komt uit Québec." },
+        { "vraag":"Where does maple syrup come from?","keuzes":["from bees","from trees","from the sea"],"antwoord":"B","uitleg":"Het is het sap van een esdoorn." },
+        { "vraag":"What does Canada remember on 30 September?","antwoord":"Indigenous children who had to go to residential schools","uitleg":"Ze werden bij hun familie weggehaald." },
+        { "vraag":"What happens at a French immersion school?","antwoord":"Children have most of their lessons in French.","uitleg":"Thuis spreken ze vaak Engels." },
+        { "vraag":"When is Canadian Thanksgiving?","keuzes":["in October","in November","in December"],"antwoord":"A","uitleg":"Op de tweede maandag van oktober." }
+      ]
+    },
+    "onderzoek": {
+      "kop": "Your own research",
+      "inhoud": [
+        "Choose one question, or think of your own.",
+        { "lijst":["What is a normal school day like in Nunavut?","How do people make maple syrup?","Why do some people in Québec want to protect French?"] },
+        { "stappen":["Write your question. It starts with *how*, *why* or *what*.","Find two sources. Who wrote them? When?","Write the answer in 60 to 80 words, in your own words.","Say where you found it."] },
+        { "support":["Our question is … . We found out that … . We read this on … , written by … ."] },
+        { "challenge":["Find something on which your two sources don’t agree. Which one do you believe, and why?"] },
+        { "oppapier":8 }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordeling van het onderzoek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Vraag",{"nl":"Een open vraag die past bij het land."},{"nl":"Een vraag met een antwoord van één woord."},{"nl":"Geen duidelijke vraag."}],["Bronnen",{"nl":"Twee bronnen, met naam en datum."},{"nl":"Eén bron, of een naam of datum ontbreekt."},{"nl":"Geen bron."}],["Eigen woorden",{"nl":"Zelf geschreven en goed te volgen."},{"nl":"Soms bijna overgeschreven."},{"nl":"Overgeschreven."}]]} }
+      ]
+    }
+  ]
+}

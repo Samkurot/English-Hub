@@ -1,0 +1,67 @@
+{
+  "titel": "Picture of the Day: Rush Hour",
+  "nl": "Foto van de dag: spitsuur",
+  "zin": "Leerlingen beschrijven een drukke hal en vermoeden wat er gebeurt.",
+  "onderdeel": ["speaking"],
+  "niveaus": ["B1"],
+  "doelgroepen": ["vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [3,4],
+  "werkvormen": ["klassikaal"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "themas": ["reizen","stad"],
+  "onderwerpen": ["modal-verbs"],
+  "familie": "starter/picture-of-the-day",
+  "zoek": "starter warmer opwarmer begin van de les afsluiter finisher foto plaatje beschrijven photo speculate modals",
+  "taal": "en",
+  "doelen": ["Ik kan vermoedens uitspreken met *might*, *could* en *must*."],
+  "product": "Elk groepje maakt drie vermoedens over één persoon op de foto.",
+  "nodig": ["Digibord, of schrijf het op het bord"],
+  "snelle": "Snelle groepjes schrijven de gedachten van hun persoon op in vijf zinnen.",
+  "stappen": [
+    {
+      "min": 2,
+      "kop": "Kijken",
+      "doe": "Laat de foto zien. Vraag eerst wat zeker is, daarna wat we alleen denken.",
+      "zeg": "What do we know? What do we only think?",
+      "blok": ["foto","zinnen"]
+    },
+    {
+      "min": 5,
+      "kop": "Vermoeden",
+      "doe": "Groepjes kiezen één persoon in de menigte en bedenken drie zinnen: waar gaat die heen, waarom, en wat gaat er mis?",
+      "zeg": "Choose one person. Where might they be going?",
+      "blok": "vragen",
+      "kern": true
+    },
+    {
+      "min": 3,
+      "kop": "Delen",
+      "doe": "Elk groepje leest één zin voor. De klas zegt hoe zeker de spreker is.",
+      "zeg": "How sure is this group: 30, 60 or 90 per cent?",
+      "kern": true
+    }
+  ],
+  "blokken": {
+    "foto": {
+      "kop": "Look at the picture",
+      "inhoud": [
+        { "beeld":{"adres":"fotos/b1-mensen.webp","alt":"Een grote, drukke stationshal met roltrappen. Veel mensen lopen door elkaar. Sommige mensen zijn vaag, omdat ze bewegen. Links hangt een bord van de Londense metro."} }
+      ]
+    },
+    "zinnen": {
+      "kop": "How sure are you?",
+      "inhoud": [
+        { "tabel":{"kop":["You are …","Say"],"rijen":[["almost sure","She *must* be late."],["not sure","She *might* be meeting a friend. / She *could* be a tourist."],["almost sure it is not true","She *can’t* be on holiday."]]} }
+      ]
+    },
+    "vragen": {
+      "kop": "One person in the crowd",
+      "vragen": [
+        { "vraag":"Where might this person be going?","open":true,"antwoord":"He might be going to a job interview." },
+        { "vraag":"How do you know?","open":true,"antwoord":"He must be nervous, because he is checking his watch.","uitleg":"Het bewijs mag ook bedacht zijn, als het maar bij de foto past." },
+        { "vraag":"What could go wrong?","open":true,"antwoord":"He could miss his train if he takes the wrong escalator." }
+      ]
+    }
+  }
+}

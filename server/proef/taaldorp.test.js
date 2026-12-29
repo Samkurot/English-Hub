@@ -58,7 +58,7 @@ test('T3. Het menu wijst de weg naar Taaldorp', () => {
   }
   // De pagina's van de schoolserver hebben een zijmenu. Alle andere pagina's hebben de balk van js/kop.js.
   assert.ok(leerling >= 5 && docent >= 6, `${leerling} pagina's voor leerlingen, ${docent} voor docenten`);
-  assert.ok(JSON.stringify(require('../../js/kop.js').MENU).includes('"adres":"taaldorp-docent.html"')); assert.match(lees('index.html'), /href="taaldorp-docent\.html"/);
+  assert.ok(JSON.stringify(require('../../js/kop.js').MENU).includes('"adres":"taaldorp-docent.html"'));   // op de homepage staat het in het menu, onder Lespakketten
 });
 
 test('T4. In de docentenbibliotheek werkt het dorp ook, met dezelfde tekst als op de website', async () => {

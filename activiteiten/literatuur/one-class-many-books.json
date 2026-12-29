@@ -1,0 +1,105 @@
+{
+  "groep": "boek",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "titel": "One Class, Many Books",
+  "nl": "Project: een boekenmarkt in de klas",
+  "zin": "In drie lessen kiest elk groepje een boek, onderzoekt het en verkoopt het aan de klas.",
+  "onderdeel": ["reading","speaking","writing"],
+  "niveaus": ["A2","B1","B2"],
+  "werkvormen": ["groepjes"],
+  "themas": ["boeken","samenwerken"],
+  "zoek": "project boekenmarkt boek pitch presenteren kiezen bibliotheek world book day literature fictie",
+  "feiten": ["3 lessen"],
+  "doelen": ["Ik kan een boek kiezen dat bij mij past.","Ik kan anderen nieuwsgierig maken naar een boek."],
+  "product": "Een kraam met een poster, een voorleesstukje en een pitch van één minuut.",
+  "nodig": ["Per groepje één boek, uit de mediatheek of van thuis","Groot papier en stiften"],
+  "letop": [
+    "De groep hoeft het boek niet helemaal uit te lezen. De eerste twintig bladzijden zijn genoeg voor de pitch.",
+    "Houd eenvoudige en originele uitgaven apart op tafel, en vertel het verschil."
+  ],
+  "snelle": "Snelle leerlingen schrijven een tekst voor de achterkant van het boek.",
+  "lessen": [
+    {
+      "naam": "Choose a book",
+      "product": "Een gekozen boek met drie redenen.",
+      "controle": "Kan elk groepje zeggen waarom dit boek past?",
+      "stappen": [
+        { "min":6,"kop":"Wat helpt bij kiezen?","doe":"Leerlingen bekijken voorkant, achterkant en eerste zin.","zeg":"What do you look at first?","blok":"kiezen" },
+        { "min":16,"kop":"Proeflezen","doe":"Geef elk groepje drie boeken. Ze lezen van elk boek één bladzijde.","zeg":"Read one page. Would you turn it?","blok":"proef","kern":true },
+        { "min":8,"kop":"Beslissen","doe":"Het groepje kiest met redenen.","zeg":"Give three reasons.","blok":"proef","kern":true },
+        { "min":15,"kop":"Beginnen","doe":"Groepjes lezen het begin samen.","zeg":"Stop when somebody has a question.","kern":true }
+      ]
+    },
+    {
+      "naam": "Get to know the book",
+      "product": "Een plan voor de kraam.",
+      "controle": "Staat er in het plan wat de klas te zien, te horen en te doen krijgt?",
+      "stappen": [
+        { "min":15,"kop":"Verder lezen","doe":"Groepjes lezen verder en maken aantekeningen.","zeg":"Write down three good moments.","blok":"notities","kern":true },
+        { "min":8,"kop":"Het voorleesstukje","doe":"Het groepje kiest vijf tot acht zinnen om voor te lezen.","zeg":"Stop at an exciting moment.","blok":"voorlezen","kern":true },
+        { "min":18,"kop":"De kraam","doe":"Groepjes maken een poster en verdelen de taken.","zeg":"No spoilers!","blok":"kraam","kern":true },
+        { "min":4,"kop":"Controle","doe":"Elk groepje laat zien wat er nog moet.","zeg":"What is still missing?" }
+      ]
+    },
+    {
+      "naam": "The book market",
+      "product": "Een boekenmarkt en een eigen leeslijst.",
+      "controle": "Heeft iedereen twee boeken op zijn leeslijst?",
+      "stappen": [
+        { "min":8,"kop":"Oefenen","doe":"Groepjes oefenen de pitch van één minuut.","zeg":"Look at your customers.","blok":"kraam" },
+        { "min":26,"kop":"De markt","doe":"De helft van de klas verkoopt, de andere helft loopt rond. Wissel na dertien minuten.","zeg":"Ask one question at every stall.","blok":"lijst","kern":true },
+        { "min":7,"kop":"Mijn leeslijst","doe":"Leerlingen kiezen twee boeken en schrijven waarom.","zeg":"Which two books, and why?","blok":"lijst","kern":true },
+        { "min":4,"kop":"Afsluiten","doe":"Welk boek werd het vaakst gekozen?","zeg":"Raise your hand." }
+      ]
+    }
+  ],
+  "blokken": {
+    "kiezen": {
+      "kop": "How do you choose a book?",
+      "inhoud": [
+        { "lijst":["the cover","the text on the back","the first sentence","how thick it is","what a friend says","the size of the letters"] },
+        "Put them in order. What helps you most? What can be misleading?"
+      ]
+    },
+    "proef": {
+      "kop": "One page of three books",
+      "inhoud": [
+        { "tabel":{"kop":["Title","New words on one page","I want to read on: 1 to 5","Why?"],"rijen":[[" "," "," "," "],[" "," "," "," "],[" "," "," "," "]],"rijkop":false} },
+        "More than five new words on one page? The book may be hard to read alone.",
+        { "invul":["We choose …, because …","It isn’t too difficult, because …"] }
+      ]
+    },
+    "notities": {
+      "kop": "Notes while you read",
+      "inhoud": [{"tabel":{"kop":["A good moment","A person","A question"],"rijen":[[" "," "," "],[" "," "," "],[" "," "," "]],"rijkop":false}}]
+    },
+    "voorlezen": {
+      "kop": "Your reading",
+      "inhoud": [
+        { "stappen":["Choose five to eight sentences.","Mark the words that need more voice.","Decide who reads what.","Stop just before something happens."] }
+      ]
+    },
+    "kraam": {
+      "kop": "Your book stall",
+      "inhoud": [
+        { "lijst":["*To see:* a poster with the title, the author and one question.","*To hear:* your reading and a pitch of one minute.","*To do:* a small task for visitors, such as “Guess what is in her bag”."] },
+        { "support":[{"invul":["Do you like …? Then this is your book.","It is about …, but one day …","What would you do if …?"]}] },
+        { "challenge":["Sell the book to somebody who says: “I hate reading.”"] }
+      ]
+    },
+    "lijst": { "kop":"My reading list","inhoud":[{"tabel":{"kop":["Title and author","Why I want to read it"],"rijen":[[" "," "],[" "," "]],"rijkop":false}}] }
+  },
+  "nakijken": [
+    {
+      "kop": "Waar let je op?",
+      "inhoud": [
+        { "nl":"Gebruik voor een cijfer de rubric van *Book Report*. Vervang *Content* door: de pitch is kort, klopt en verklapt niets." },
+        { "lijst":[{"nl":"Heeft de kraam iets te zien, te horen en te doen?"},{"nl":"Kan elke leerling een vraag over het boek beantwoorden?"},{"nl":"Heeft iedereen een eigen leeslijst met een reden?"}] }
+      ]
+    }
+  ]
+}

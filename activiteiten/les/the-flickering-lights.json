@@ -1,0 +1,130 @@
+{
+  "onderdeel": ["speaking"],
+  "niveaus": ["A2"],
+  "doelgroepen": ["vmbo","vmbo-bb","vmbo-kb"],
+  "leerjaren": [3,4],
+  "werkvormen": ["tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "letop": ["Dit is een gesprek over een klacht. Leerlingen voeren geen echte reparatie uit.","Namen, bedragen en nummers zijn verzonnen."],
+  "noot": "Meer lessen per profiel staan bij Vocational English.",
+  "drietal": "De derde leerling is de *supervisor*: die luistert mee en kruist aan welke vragen gesteld zijn. Na elke ronde wisselen de rollen.",
+  "snelle": "Snelle leerlingen schrijven een bericht van vier zinnen aan de klant waarin staat wat er is afgesproken.",
+  "korter": "Heb je 20 minuten? Speel alleen ronde 1 en vul samen het formulier in.",
+  "stappen": [
+    {
+      "min": 5,
+      "kop": "De situatie",
+      "doe": "Lees de situatie voor. Vraag: wat moet je weten voordat je iets kunt doen?",
+      "zeg": "What do you need to know first?",
+      "blok": "situatie"
+    },
+    {
+      "min": 8,
+      "kop": "Zinnen oefenen",
+      "doe": "Zeg de zinnen voor, de klas zegt ze na. Laat daarna tweetallen de vragen bij de antwoorden zoeken.",
+      "zeg": "Repeat after me. Then match the questions and answers.",
+      "blok": ["zinnen","oefen"],
+      "kern": true
+    },
+    {
+      "min": 4,
+      "kop": "Voorbereiden",
+      "doe": "A leest alleen kaart A, B alleen kaart B. Ze bedenken stil wat ze gaan zeggen.",
+      "zeg": "Read your own card only. You have four minutes.",
+      "blok": "rollen",
+      "kern": true
+    },
+    {
+      "min": 12,
+      "kop": "Het gesprek",
+      "doe": "Twee rondes van vijf minuten. In ronde 2 wisselen ze van rol en komt de verrassing erbij.",
+      "zeg": "Round two: swap roles. There is a new problem!",
+      "blok": ["formulier","verrassing"],
+      "kern": true
+    },
+    {
+      "min": 6,
+      "kop": "Controleren",
+      "doe": "Vergelijk de formulieren met de kaarten. Eén tweetal speelt het einde voor.",
+      "zeg": "Check your form. Is everything correct?",
+      "blok": "controle",
+      "kern": true
+    }
+  ],
+  "titel": "The Flickering Lights",
+  "nl": "De knipperende lampen (PIE)",
+  "zin": "Een klant belt over een storing. De monteur vraagt door en maakt een afspraak.",
+  "themas": ["werk","techniek","beroep"],
+  "familie": "les/beroep-pie",
+  "zoek": "pie produceren installeren energie storing monteur elektricien klant telefoon klacht afspraak vocational beroep rollenspel electrician",
+  "doelen": ["Ik kan een storing uitleggen of er goede vragen over stellen.","Ik kan een afspraak maken en herhalen."],
+  "product": "Een ingevuld meldingsformulier.",
+  "nodig": ["Digibord","Pen en papier"],
+  "blokken": {
+    "situatie": {
+      "kop": "The situation",
+      "inhoud": [
+        "You work for *BrightFix*, a small company that installs and repairs lights. The phone rings. A customer has a problem.",
+        { "nl":"De monteur belt eerst en gaat pas later langs. Hij wil weten wat hij mee moet nemen, en of het veilig is." },
+        { "groot":"What do you need to know?" }
+      ]
+    },
+    "zinnen": {
+      "kop": "Useful sentences",
+      "inhoud": [
+        { "tabel":{"kop":["Technician","Customer"],"rijen":[["*What seems to be the problem?*","*The lights keep flickering.*"],["*When did it start?*","*It started on Monday.*"],["*Does it happen all the time?*","*Only when I turn on the kettle.*"],["*Can you turn off the switch, please?*","*OK, it’s off now.*"],["*So, that’s Thursday at two.*","*That’s right. Thank you.*"]]} },
+        { "woorden":[["to flicker","knipperen"],["a switch","een schakelaar"],["a fuse box","een meterkast"],["a smell of burning","een brandlucht"],["a socket","een stopcontact"]] }
+      ]
+    },
+    "oefen": {
+      "kop": "Match the answer",
+      "opdracht": "Which answer fits?",
+      "vragen": [
+        { "vraag":"“When did it start?”","keuzes":["In the kitchen.","Two days ago.","Yes, it did."],"antwoord":"B","uitleg":"*When* vraagt naar een moment." },
+        { "vraag":"“How many lights are there?”","keuzes":["Six.","Very bright.","Upstairs."],"antwoord":"A","uitleg":"*How many* vraagt naar een aantal." },
+        { "vraag":"“Is there a smell of burning?”","keuzes":["It’s a kitchen.","No, nothing.","On Friday."],"antwoord":"B","uitleg":"Dit is een belangrijke vraag voor de veiligheid." }
+      ]
+    },
+    "rollen": {
+      "kop": "Role cards",
+      "inhoud": [
+        { "rollen":[{"naam":"Card A: Customer (Mrs Lang)","inhoud":[{"lijst":["Six lights in your kitchen flicker.","It started on Monday evening.","It only happens when the oven is on.","You are home on Wednesday morning and on Friday.","Your address: 14 Mill Road."]}]},{"naam":"Card B: Technician","inhoud":[{"lijst":["Find out: which room, how many lights, since when, when exactly?","Always ask about a smell of burning.","You are free on Wednesday at 2 p.m. or on Friday at 10 a.m.","Repeat the address and the time."]}]}] }
+      ]
+    },
+    "formulier": {
+      "kop": "Report form",
+      "inhoud": [
+        { "invul":["Name","Address","Room and number of lights","Since when?","When does it happen?","Smell of burning? yes / no","Appointment: day and time"] }
+      ]
+    },
+    "verrassing": {
+      "kop": "Round 2: a new problem",
+      "inhoud": [
+        { "toon":{"knop":"Show the new problem","inhoud":["*Customer:* While you are talking, you notice a strange smell near the switch.","*Technician:* Stay calm. Ask the customer to turn off the lights, not to touch the switch and to call you back from another room. Come *today*."]} }
+      ]
+    },
+    "controle": {
+      "kop": "Check your conversation",
+      "inhoud": [
+        { "vakjes":["I understood the problem.","I asked at least three questions.","I repeated the important information.","We agreed on a clear next step.","I was polite."] }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Zo ziet het formulier eruit na ronde 1",
+      "inhoud": [
+        { "tabel":{"rijen":[["Name","Mrs Lang"],["Address","14 Mill Road"],["Room and number of lights","kitchen, six lights"],["Since when?","Monday evening"],["When does it happen?","when the oven is on"],["Smell of burning?","no"],["Appointment","Friday, 10 a.m."]]} },
+        { "nl":"Woensdag kan niet: de klant is er ’s ochtends, de monteur kan pas om twee uur. Alleen vrijdag om tien uur past." }
+      ]
+    },
+    {
+      "kop": "Beoordeling van het gesprek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Taak",{"nl":"Alle gegevens kloppen en de afspraak past bij allebei."},{"nl":"Er ontbreekt één ding."},{"nl":"De afspraak is niet duidelijk."}],["Begrijpelijk",{"nl":"Ik versta alles."},{"nl":"Soms moet ik goed luisteren."},{"nl":"Ik versta veel niet."}],["Interactie",{"nl":"Vraagt door en herhaalt informatie."},{"nl":"Stelt vragen, maar herhaalt niets."},{"nl":"Geeft alleen antwoord."}],["Taalgebruik",{"nl":"Gebruikt de zinnen van de les goed."},{"nl":"Gebruikt losse woorden en korte zinnen."},{"nl":"Gebruikt vooral Nederlands."}]]} }
+      ]
+    }
+  ]
+}

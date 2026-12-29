@@ -190,3 +190,19 @@ test('Bestaand materiaal wordt een concept dat je niet kunt verkopen, en wie gee
   assert.equal((await red.probeer.GET(`lespakketten/${id}`)).status, 404);
   const gast = hub.bezoeker(); assert.equal((await gast.vraag('GET', '/api/beheer/winkel')).status, 401);
 });
+
+test('Gratis materiaal controleren: de telling, een filter en een csv. Wie geen recht heeft, ziet niets', async () => {
+  const o = await ik.haal('inhoud'); assert.equal(o.telling.klaar, o.telling.materiaal); assert.equal(o.telling.onvolledig, 0); assert.deepEqual(Object.keys(o.soorten), ['bestand', 'dubbel', 'antwoord', 'tijd', 'som', 'pagina', 'openbaar', 'vakdocent', 'bron', 'concept']);
+  for (const soort of ['bestand', 'dubbel', 'antwoord', 'tijd', 'som', 'pagina', 'openbaar']) assert.equal(o.soorten[soort].aantal, 0, soort);
+  const concept = await ik.haal('inhoud?soort=concept'); assert.equal(concept.totaal, o.soorten.concept.aantal); assert.ok(concept.punten.every((p) => p.soort === 'concept'));
+  const csv = await ik.vraag('GET', '/api/beheer/inhoud/csv?soort=concept'); assert.equal(csv.status, 200); assert.match(csv.koppen.get('content-type'), /text\/csv/);
+  assert.ok([401, 403, 404].includes((await hub.bezoeker().pak('/api/beheer/inhoud')).status)); assert.ok([401, 403, 404].includes((await hub.bezoeker().pak('/api/beheer/inhoud/csv')).status));
+});
+
+test('De voorvertoning laat een les zien als bezoeker en als koper. Er wordt niets gekocht en niemand anders ziet hem', async () => {
+  const id = await hub.maakConcept('Two Views', { erk: ['B1'] }), telt = () => D.rij('SELECT COUNT(*) AS a FROM winkel_bestellingen').a, voor = telt(), kijk = async (wie_, extra) => { const a = await fetch(`${hub.adres}/voorvertoning/${id}${extra}`, { redirect: 'manual', headers: { cookie: [...wie_.koekjes].map(([n, w]) => `${n}=${w}`).join('; ') } }); return [a.status, await a.text()]; };
+  const [s1, bezoeker] = await kijk(ik, ''), [s2, koper] = await kijk(ik, '?als=koper'); assert.deepEqual([s1, s2], [200, 200]);
+  assert.match(bezoeker, /nog niets heeft gekocht/); assert.match(bezoeker, /Bekijk als koper/); assert.doesNotMatch(bezoeker, /Je hebt toegang|Kan dit downloaden/);
+  assert.match(koper, /die deze les heeft gekocht/); assert.match(koper, /Je hebt toegang/); assert.match(koper, /Kan dit downloaden/); assert.match(koper, /<aside[^>]* inert/);
+  for (const wie_ of [hub.bezoeker()]) for (const extra of ['', '?als=koper']) assert.equal((await kijk(wie_, extra))[0], 404); assert.equal(telt(), voor);
+});

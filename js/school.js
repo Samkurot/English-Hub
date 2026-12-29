@@ -271,13 +271,13 @@ const School = (() => {
   function zetInKop(ik) {
     if (!ik) { Kop.lijst.append(maak('li', { class: 'kopdeel' }, maak('a', { class: 'kopknop', href: '/inloggen.html', lang: 'en' }, 'Sign in'))); return; }
     const link = ([adres, teken, naam]) => ({ adres, teken, naam });
-    if (ik.rol === 'leerling') { Kop.lijst.replaceChildren(); document.querySelector('.kopzoek')?.remove(); }   // een leerling ziet het eigen werk, niet het menu van de docent
+    if (ik.rol === 'leerling') { Kop.lijst.replaceChildren(); document.querySelector('.kopzoek')?.remove(); document.querySelector('.kopmijn')?.remove(); }   // een leerling ziet het eigen werk, niet het menu van de docent
     const links = {
       docent: [['teacher.html', 'dashboard', 'Dashboard'], ...NIEUW.docent, ...(ik.beheerder ? [['beheer.html', 'school', 'School']] : [])],
       leerling: [['student.html', 'grammatica', 'Practise'], ...NIEUW.leerling],
       persoonlijk: [['gratis-account.html', 'docent', 'Gratis account']],
     }[ik.rol] ?? [];
-    const deel = Kop.maakDeel({ naam: { docent: 'My classes', leerling: 'My work' }[ik.rol] ?? 'Account', id: 'school', kolommen: [{ links: [...links, ...(ik.beheer ? [['/admin.html', 'school', 'Beheer']] : [])].map(link) }] });
+    const deel = Kop.maakDeel({ taal: 'en', naam: { docent: 'My classes', leerling: 'My work' }[ik.rol] ?? 'Account', id: 'school', kolommen: [{ links: [...links, ...(ik.beheer ? [['/admin.html', 'school', 'Beheer']] : [])].map(link) }] });
     deel.querySelector('.kopkolom').append(maak('div', { class: 'kopaccount', 'data-prive': true }, maak('b', {}, ik.naam), knop('Sign out', 'knop lijn', logUit)));
   }
 

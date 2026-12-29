@@ -1,0 +1,125 @@
+{
+  "onderdeel": ["speaking"],
+  "niveaus": ["A2"],
+  "doelgroepen": ["vmbo","vmbo-bb","vmbo-kb"],
+  "leerjaren": [3,4],
+  "werkvormen": ["tweetallen"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "letop": ["Dit is een gesprek over een klacht. Leerlingen voeren geen echte reparatie uit.","Namen, bedragen en nummers zijn verzonnen."],
+  "noot": "Meer lessen per profiel staan bij Vocational English.",
+  "drietal": "De derde leerling is de *supervisor*: die luistert mee en kruist aan welke vragen gesteld zijn. Na elke ronde wisselen de rollen.",
+  "snelle": "Snelle leerlingen schrijven een bericht van vier zinnen aan de klant waarin staat wat er is afgesproken.",
+  "korter": "Heb je 20 minuten? Speel alleen ronde 1 en vul samen het formulier in.",
+  "stappen": [
+    {
+      "min": 5,
+      "kop": "De situatie",
+      "doe": "Lees de situatie voor. Vraag: wat moet je weten voordat je iets kunt doen?",
+      "zeg": "What do you need to know first?",
+      "blok": "situatie"
+    },
+    {
+      "min": 8,
+      "kop": "Zinnen oefenen",
+      "doe": "Zeg de zinnen voor, de klas zegt ze na. Laat daarna tweetallen de vragen bij de antwoorden zoeken.",
+      "zeg": "Repeat after me. Then match the questions and answers.",
+      "blok": ["zinnen","oefen"],
+      "kern": true
+    },
+    {
+      "min": 4,
+      "kop": "Voorbereiden",
+      "doe": "A leest alleen kaart A, B alleen kaart B. Ze bedenken stil wat ze gaan zeggen.",
+      "zeg": "Read your own card only. You have four minutes.",
+      "blok": "rollen",
+      "kern": true
+    },
+    {
+      "min": 12,
+      "kop": "Het gesprek",
+      "doe": "Twee rondes van vijf minuten. In ronde 2 wisselen ze van rol en komt de verrassing erbij.",
+      "zeg": "Round two: swap roles. There is a new problem!",
+      "blok": ["formulier","verrassing"],
+      "kern": true
+    },
+    {
+      "min": 6,
+      "kop": "Controleren",
+      "doe": "Vergelijk de formulieren met de kaarten. Eén tweetal speelt het einde voor.",
+      "zeg": "Check your form. Is everything correct?",
+      "blok": "controle",
+      "kern": true
+    }
+  ],
+  "titel": "The Double Booking",
+  "nl": "De dubbele reservering (D&P)",
+  "zin": "Een bezoeker heeft een zaal gereserveerd, maar die is al bezet. Samen zoeken ze een oplossing.",
+  "themas": ["werk","evenementen","beroep"],
+  "familie": "les/beroep-dp",
+  "zoek": "d&p dp dienstverlening producten reservering fout balie bezoeker evenement zaal klacht oplossing vocational beroep rollenspel booking",
+  "doelen": ["Ik kan een probleem met een reservering uitleggen of oplossen.","Ik kan een voorstel doen en vragen of het goed is."],
+  "product": "Een ingevulde nieuwe reservering die voor allebei klopt.",
+  "nodig": ["Digibord","Pen en papier"],
+  "blokken": {
+    "situatie": {
+      "kop": "The situation",
+      "inhoud": [
+        "You work at the front desk of *The Loft*, a building with rooms for parties and workshops. A visitor comes in with a printed confirmation. But another group is already in the room.",
+        { "nl":"Er is iets misgegaan. Je zoekt niet naar wie er schuld heeft. Je zoekt een oplossing." },
+        { "groot":"What can you offer?" }
+      ]
+    },
+    "zinnen": {
+      "kop": "Useful sentences",
+      "inhoud": [
+        { "tabel":{"kop":["Front desk","Visitor"],"rijen":[["*How can I help you?*","*I booked a room for this afternoon.*"],["*Can I see your confirmation, please?*","*Here you are.*"],["*I’m sorry, there has been a mistake.*","*What can you do about it?*"],["*I can offer you* …","*How many people can sit there?*"],["*Would that be all right?*","*Yes, that would be fine.*"]]} },
+        { "woorden":[["a booking","een reservering"],["a confirmation","een bevestiging"],["available","beschikbaar"],["a projector","een beamer"],["a discount","korting"]] }
+      ]
+    },
+    "oefen": {
+      "kop": "Match the answer",
+      "opdracht": "Which answer is the most polite and helpful?",
+      "vragen": [
+        { "vraag":"“But I booked this room!”","keuzes":["That’s not my problem.","I’m sorry about that. Let me see what I can do.","No, you didn’t."],"antwoord":"B","uitleg":"Je zegt sorry en gaat meteen op zoek naar een oplossing." },
+        { "vraag":"“Is there a projector?”","keuzes":["Yes, there is one in room 3.","Yes, please.","I like films."],"antwoord":"A","uitleg":"Je geeft precies de informatie die de bezoeker nodig heeft." },
+        { "vraag":"“Would half past two be all right?”","keuzes":["It was yesterday.","That’s a bit late. Is two o’clock possible?","I am all right, thanks."],"antwoord":"B","uitleg":"Je zegt wat het probleem is en doet een ander voorstel." }
+      ]
+    },
+    "rollen": {
+      "kop": "Role cards",
+      "inhoud": [
+        { "rollen":[{"naam":"Card A: Visitor (Mr Osman)","inhoud":[{"lijst":["You booked the Blue Room for a workshop today, from 2 to 4.","You are with 18 people.","You need a projector.","You can start half an hour later, but not more.","You must finish before 5."]}]},{"naam":"Card B: Front desk","inhoud":[{"lijst":["The Blue Room is taken until 6.","*Green Room*: 12 chairs, projector, free now.","*Attic*: 24 chairs, projector, free from half past two.","*Garden Room*: 30 chairs, no projector, free now.","You can give a 20% discount."]}]}] }
+      ]
+    },
+    "formulier": { "kop":"New booking","inhoud":[{"invul":["Name of the visitor","Number of people","Equipment","New room","Time: from … to …","Discount"]}] },
+    "verrassing": {
+      "kop": "Round 2: a new problem",
+      "inhoud": [
+        { "toon":{"knop":"Show the new problem","inhoud":["*Visitor:* Two people in your group use a wheelchair.","*Front desk:* The lift to the Attic is broken today. The Garden Room is on the ground floor. You have one spare projector on wheels, but it is free only until four o’clock."]} }
+      ]
+    },
+    "controle": {
+      "kop": "Check your conversation",
+      "inhoud": [
+        { "vakjes":["I understood the problem.","I asked at least three questions.","I repeated the important information.","We agreed on a clear next step.","I was polite."] }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Welke oplossing past?",
+      "inhoud": [
+        { "nl":"Ronde 1: alleen de *Attic* past. De Green Room is te klein voor 18 mensen en de Garden Room heeft geen beamer. De tijd wordt 14.30 tot 16.30 uur. Dat is een half uur later en voor vijf uur klaar." },
+        { "nl":"Ronde 2: de *Garden Room* met de losse beamer. De groep kan om twee uur beginnen en is om vier uur klaar, precies zolang de beamer vrij is." }
+      ]
+    },
+    {
+      "kop": "Beoordeling van het gesprek",
+      "inhoud": [
+        { "tabel":{"kop":["Punt","2 punten","1 punt","0 punten"],"rijen":[["Taak",{"nl":"De zaal past bij het aantal, de beamer en de tijd."},{"nl":"Er ontbreekt één ding."},{"nl":"De afspraak is niet duidelijk."}],["Begrijpelijk",{"nl":"Ik versta alles."},{"nl":"Soms moet ik goed luisteren."},{"nl":"Ik versta veel niet."}],["Interactie",{"nl":"Vraagt door en herhaalt informatie."},{"nl":"Stelt vragen, maar herhaalt niets."},{"nl":"Geeft alleen antwoord."}],["Taalgebruik",{"nl":"Gebruikt de zinnen van de les goed."},{"nl":"Gebruikt losse woorden en korte zinnen."},{"nl":"Gebruikt vooral Nederlands."}]]} }
+      ]
+    }
+  ]
+}

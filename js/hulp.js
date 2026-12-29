@@ -16,6 +16,15 @@ function maak(soort, kenmerken = {}, ...kinderen) {
   return element;
 }
 
+// Voor zoekmachines: het vaste adres en de beschrijving van wat er nu op de pagina staat.
+// Eén les kan op meer manieren open (met een tijd, met steun, uit Mijn les). Google hoort er maar één te onthouden.
+function vindbaar(adres, zin) {
+  const zoek = (wat, soort, kenmerken) => document.head.querySelector(wat) ?? document.head.appendChild(maak(soort, kenmerken));
+  if (adres) zoek('link[rel="canonical"]', 'link', { rel: 'canonical' }).href = new URL(adres, location.href).href;
+  else zoek('meta[name="robots"]', 'meta', { name: 'robots' }).content = 'noindex';   // deze les bestaat niet
+  if (zin) zoek('meta[name="description"]', 'meta', { name: 'description' }).content = String(zin).replace(/\*/g, '');
+}
+
 // Maakt een icoontje. De tekeningen staan in css/huisstijl.css.
 const icoon = (naam) => maak('span', { class: `i i-${naam}`, 'aria-hidden': 'true' });
 

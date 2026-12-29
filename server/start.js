@@ -314,6 +314,7 @@ async function start() {
   });
   if (!server.alleenLijstje) {
     require('./kopie').houdBij();
+    require('./nieuws/beheer').houdBij();   // Ten Past News: elke minuut kijken of er iets moet gebeuren
     // Elk uur: ingeplande prijzen, contracten en lessen laten ingaan
     setInterval(() => { try { require('./admin/wegen').bijwerken(); require('./admin/systeem').ruimOp(); } catch (fout) { console.error(`Bijwerken is niet gelukt: ${fout.message}`); } }, UUR).unref();
     // De winkel: gemiste meldingen, betalingen van een nieuwe maand en mails die nog weg moeten

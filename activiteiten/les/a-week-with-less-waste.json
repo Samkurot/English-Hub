@@ -1,0 +1,66 @@
+{
+  "onderdeel": ["reading","speaking"],
+  "niveaus": ["A2","B1","B2"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4],
+  "werkvormen": ["groepjes"],
+  "printer": "nee",
+  "apparaat": "nee",
+  "taal": "en",
+  "nodig": ["Digibord","Pen en papier"],
+  "titel": "A Week with Less Waste",
+  "nl": "Milieu: een plan voor de school",
+  "zin": "Leerlingen lezen wat er in de prullenbakken van een verzonnen school ligt en kiezen één plan.",
+  "themas": ["milieu","school"],
+  "onderwerpen": ["modal-verbs"],
+  "zoek": "kalender environment milieu afval plastic school plan juni duurzaam recycling should",
+  "feiten": ["Tabel met verzonnen cijfers"],
+  "doelen": ["Ik kan gegevens uit een tabel gebruiken in een argument.","Ik kan advies geven met *should* en *could*."],
+  "product": "Eén voorstel in drie zinnen.",
+  "letop": ["De cijfers zijn verzonnen voor deze les. Zeg dat erbij. Wil je echte cijfers? Laat de klas een week tellen."],
+  "snelle": "Snelle leerlingen bedenken hoe je meet of het plan werkt.",
+  "stappen": [
+    { "min":6,"kop":"De tabel","doe":"Leerlingen lezen de tabel en maken de vragen.","zeg":"What is the biggest problem?","blok":"tabel","kern":true },
+    { "min":8,"kop":"Een plan kiezen","doe":"Groepjes kiezen een plan en bedenken een nadeel.","zeg":"What could go wrong?","blok":"plannen","kern":true },
+    { "min":6,"kop":"Voorstellen","doe":"Elk groepje geeft een voorstel van drie zinnen.","zeg":"You should …, because …","blok":"voorstel","kern":true }
+  ],
+  "blokken": {
+    "tabel": {
+      "kop": "Hillside School: one week of rubbish",
+      "inhoud": [
+        { "tabel":{"kop":["What was in the bins?","Kilos"],"rijen":[["Food","48"],["Paper and cardboard","35"],["Plastic bottles and packaging","22"],["Other","15"],["*Total*","*120*"]]} },
+        "We made up the school and the numbers for this lesson."
+      ],
+      "opdracht": "Answer the questions.",
+      "vragen": [
+        { "vraag":"What was the biggest group?","antwoord":"Food, with 48 kilos." },
+        { "vraag":"Which part of the rubbish was food?","keuzes":["a quarter","40 per cent","more than half"],"antwoord":"B","uitleg":"48 van de 120 kilo is 40 procent." },
+        { "vraag":"The school wants to throw away half as much plastic. How many kilos is that?","antwoord":"11 kilos","uitleg":"De helft van 22." }
+      ]
+    },
+    "plannen": {
+      "kop": "Three plans",
+      "inhoud": [
+        { "kaartjes":[["Plan A: The sharing table","Students put food that they don’t want on a table. Others can take it."],["Plan B: Bottles back","The school shop only sells drinks to people who bring their own bottle."],["Plan C: Paper Friday","On Fridays, nobody uses paper."]] },
+        { "lijst":["Which plan fits the numbers best?","What could go wrong?","Who has to do extra work?"] }
+      ]
+    },
+    "voorstel": {
+      "kop": "Your proposal",
+      "inhoud": [
+        { "invul":["We should start with …, because …","A problem could be …","To solve that, we could …"] },
+        { "support":[{"woorden":[["rubbish","afval"],["a bin","een prullenbak"],["packaging","verpakking"],["to share","delen"]]}] },
+        { "challenge":["Use a number from the table in your proposal."] }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Tips bij de plannen",
+      "inhoud": [
+        { "lijst":[{"nl":"Plan A past het best bij de cijfers, want eten is de grootste groep. Denk wel aan allergieën en aan eten dat bederft."},{"nl":"Plan B gaat over de kleinste van de drie groepen, maar is makkelijk te controleren."},{"nl":"Plan C lijkt streng. Vraag wat er met de toetsen op vrijdag gebeurt."}] },
+        { "nl":"Een ander antwoord is goed als het groepje een cijfer en een reden noemt." }
+      ]
+    }
+  ]
+}

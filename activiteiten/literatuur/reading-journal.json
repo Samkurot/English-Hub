@@ -1,0 +1,71 @@
+{
+  "groep": "boek",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "titel": "Reading Journal",
+  "nl": "Leeslogboek",
+  "zin": "Een logboek voor vier weken lezen, met korte vragen die bij elk boek passen.",
+  "onderdeel": ["reading","writing"],
+  "niveaus": ["A2","B1","B2","C1"],
+  "werkvormen": ["alleen"],
+  "themas": ["boeken","lezen"],
+  "zoek": "reading journal log leeslogboek vrij lezen stillezen boek literature fictie",
+  "feiten": ["Voor 4 weken lezen"],
+  "doelen": ["Ik kan bijhouden wat ik lees en wat ik ervan vind."],
+  "product": "Een logboek met acht korte aantekeningen.",
+  "nodig": ["Elke leerling heeft een boek","Het logboek, geprint of overgenomen in een schrift"],
+  "letop": [
+    "Kijk naar regelmaat, niet naar het aantal bladzijden. Een langzame lezer doet het niet slechter.",
+    "Kies met de leerling een ander boek als het na twee weken niet lukt."
+  ],
+  "snelle": "Snelle leerlingen kiezen elke week ook een vraag uit de lijst *Go further*.",
+  "stappen": [
+    { "min":3,"kop":"Uitleg","doe":"Laat het voorbeeld zien. Spreek af op welke dagen de klas leest.","zeg":"Two short notes a week.","blok":"voorbeeld" },
+    { "min":12,"kop":"Lezen","doe":"De klas leest in stilte. Jij leest ook.","zeg":"Read. No phones, no questions.","kern":true },
+    {
+      "min": 5,
+      "kop": "Aantekening",
+      "doe": "Leerlingen vullen één regel in en beantwoorden één vraag.",
+      "zeg": "Write two or three sentences.",
+      "blok": ["logboek","vragen"],
+      "kern": true
+    }
+  ],
+  "blokken": {
+    "voorbeeld": {
+      "kop": "An example",
+      "inhoud": [
+        { "tabel":{"kop":["Date","Pages","What happened?","My question or idea"],"rijen":[["12 Jan","1–9","Isra finds a notebook that nobody wants back.","Why does everybody write in it? I think people want to be heard."]]} },
+        "The example is about our own story “Lost Property”."
+      ]
+    },
+    "logboek": {
+      "kop": "My reading journal",
+      "inhoud": [
+        "*Title:* ______________________________  *Author:* ______________________________",
+        { "tabel":{"kop":["Date","Pages","What happened?","My question or idea"],"rijen":[[" "," "," "," "],[" "," "," "," "],[" "," "," "," "],[" "," "," "," "],[" "," "," "," "],[" "," "," "," "],[" "," "," "," "],[" "," "," "," "]],"rijkop":false} }
+      ]
+    },
+    "vragen": {
+      "kop": "Questions for every book",
+      "inhoud": [
+        { "lijst":["Which person would you like to meet? What would you ask?","What surprised you?","Which sentence did you like? Copy it, and say why.","What will happen next? Why do you think so?","Which new word do you want to keep?","What would you do in this situation?"] },
+        { "support":[{"invul":["I didn’t expect that …","I think … will …, because …","I liked the sentence “…”, because …"]}] },
+        { "challenge":["*Go further:* What does the writer *not* tell you?","*Go further:* How would the chapter change with another narrator?"] }
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Hoe beoordeel je een logboek?",
+      "inhoud": [
+        { "nl":"Geef geen cijfer voor de mening. Kijk of de leerling regelmatig las en of de aantekeningen over het boek gaan." },
+        { "lijst":[{"nl":"Voldoende: acht aantekeningen, met steeds iets uit het verhaal en iets van de leerling zelf."},{"nl":"Nog niet voldoende: minder dan zes aantekeningen, of alleen een samenvatting."}] },
+        { "nl":"Twijfel je of iemand las? Voer een gesprek van twee minuten over één aantekening." }
+      ]
+    }
+  ]
+}

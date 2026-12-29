@@ -3,13 +3,14 @@
 // English Hub: haalt de inhoud van één les op en zet die klaar in drie delen.
 // De lespagina (js/lespagina.js) en het digibord (js/bord.js) gebruiken allebei dit bestand.
 //
-// Lesinhoud.laad(materiaal) geeft terug:
+// Lesinhoud.laad(materiaal, { tijd, hulp }) geeft terug:
 //   doelen     wat de klas leert
 //   nodig      wat je klaarlegt
 //   stappen    hoe je de les kunt geven
 //   blokken    wat de klas mag zien: uitleg, teksten en vragen. Hier staat nooit een antwoord in de tekst zelf.
 //              Een blok met vragen heeft: vragen(set) -> [{ nr, maak, antwoord, uitleg }]. Een antwoord maak je pas als de docent erom vraagt.
 //   nakijken   wat alleen voor de docent is: voorbeeldteksten, tips en de rubric
+// Starters, invallessen, projecten en andere activiteiten staan in de map activiteiten. Die maakt js/blad.js klaar.
 //
 // De hulpjes maak(), icoon() en haal() komen uit js/hulp.js. Voor leesteksten gebruiken we ook js/leeshulp.js.
 
@@ -229,6 +230,11 @@ const Lesinhoud = (() => {
     };
   }
 
-  const MAKERS = { grammar, reading, listening, writing, opdracht, taaldorp, isk, vocational };
-  return { laad: (x) => MAKERS[x.soort](x), kan: (x) => Object.hasOwn(MAKERS, x.soort) };
+  // ==================== ACTIVITEITEN ====================
+  // Eén bestand per activiteit. js/blad.js maakt er een les van. tijd en hulp zijn keuzes van de docent.
+
+  const activiteit = async (x, keuze) => Blad.maak(await haal(`activiteiten/${x.id}.json`), keuze);
+
+  const MAKERS = { grammar, reading, listening, writing, opdracht, taaldorp, isk, vocational, ...Object.fromEntries(Materiaal.ACTIVITEITEN.map((soort) => [soort, activiteit])) };
+  return { laad: (x, keuze = {}) => MAKERS[x.soort](x, keuze), kan: (x) => Object.hasOwn(MAKERS, x.soort) };
 })();

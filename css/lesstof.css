@@ -45,6 +45,7 @@ b.ww { color: var(--ww); }
 .woordlijst.breed1 { grid-template-columns: 1fr; }
 .woordlijst div { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; padding-block: 0.4em; border-top: 1px solid var(--lijn); }
 .woordlijst dt { font-weight: 700; }
+.woordlijst dd > .zacht { display: block; }
 .bronvak { padding: 0.9em 1em; border: 1.5px solid var(--lijn); border-radius: 0.7em; background: var(--wit); }
 .bronvak h4 { margin: 0 0 0.4em; }
 .bronvak h4 .bijnl { font-weight: 400; }
@@ -54,3 +55,64 @@ b.ww { color: var(--ww); }
 .model p + p { margin-top: 0.7em; }
 .lesstof .tekst h2 { font-size: 1.35em; }
 .lesstof .tekst .genre, .lesstof .tekst .foto figcaption, .lesstof .tekst .woordenlijst, .lesstof .tekst .noot { font-size: max(1rem, 0.85em); }
+
+/* Stukjes uit een activiteit (js/blad.js) */
+.groot { font-size: 1.35em; font-weight: 700; line-height: 1.3; }
+.tabelvak { overflow-x: auto; }
+.bladtabel { width: 100%; border-collapse: collapse; }
+.bladtabel :is(th, td) { padding: 0.5em 0.7em; border: 1px solid var(--lijn); text-align: left; vertical-align: top; }
+.bladtabel thead th { background: var(--navy); color: #fff; }
+.bladtabel thead .bijnl { color: var(--op-navy); }
+.bladtabel tbody { background: var(--wit); }
+.rollen { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15em), 1fr)); gap: 0.8em; }
+.rol { padding: 0.8em 1em; border: 1.5px solid var(--blauw-midden); border-radius: 0.7em; background: var(--wit); break-inside: avoid; }
+.lesstof .rol h4 { margin: 0 0 0.4em; }
+.rol > * + * { margin-top: 0.45em; }
+.bladtekst h4 { margin-top: 0; font-size: 1.25em; }
+.alineas { display: grid; gap: 0.8em; margin-top: 0.6em; padding-left: 2.2em; list-style: decimal; }
+.alineas.enkel { padding-left: 0; list-style: none; }
+.alineas li::marker { color: var(--blauw-donker); font-weight: 700; }
+.gedicht { display: grid; gap: 1em; }
+.schrijflijnen { display: grid; }
+.schrijflijnen i { height: 2.1em; border-bottom: 1.5px solid var(--rand); }
+.invullen { display: grid; gap: 0.6em; }
+.invullen p { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.6em; }
+.invullen i { flex: 1 1 10em; height: 1.6em; border-bottom: 1.5px solid var(--rand); }
+.bladbeeld { margin: 0; }
+.bladbeeld img { max-width: 100%; max-height: 22em; height: auto; border-radius: 0.6em; }
+.bladbeeld figcaption { margin-top: 0.4em; color: var(--zacht); }
+.afvinken { display: grid; gap: 0.5em; }
+.afvinken li { display: flex; gap: 0.7em; align-items: flex-start; }
+.afvinken i { flex: none; width: 1.2em; height: 1.2em; margin-top: 0.15em; border: 2px solid var(--rand); border-radius: 0.25em; }
+.vraagpunten { color: var(--zacht); font-size: max(1rem, 0.85em); }
+/* Op papier krijgen lege vakken en open vragen ruimte om te schrijven. Een kleine tabel blijft heel. */
+.schrijflijnen.opblad { display: none; }
+@media print { .bladtabel td.leeg { height: 2.7rem; } .bladtabel.klein { break-inside: avoid; } .bladtabel .leegkolom { width: 24%; } .bladtabel .leegkolom:nth-child(2):last-child { width: 55%; } .lesstof p:has(+ .tabelvak) { break-inside: avoid; break-after: avoid; } .lesstof :is(p, li) { orphans: 3; widows: 3; } .schrijflijnen.opblad { display: grid; } }
+@media print { .bladtabel thead th { background: none; color: #000; border-bottom: 2px solid #000; } .bladtabel thead .bijnl { color: #333; } .bladtabel tr { break-inside: avoid; } }
+
+/* Wisselen, tonen en stap voor stap (js/blad.js) */
+.lesstof :is(.wisselvak, .toongeheel, .stapvoorstap) > * + * { margin-top: 1rem; }
+.lesstof .wisselinhoud > * + *, .lesstof .toonvak > * + * { margin-top: 0.75rem; }
+.lesstof .toonvak:empty { display: none; }
+.lesstof .toonvak { padding: 0.9rem 1.1rem; border-radius: 12px; background: var(--ww-licht); }
+.stapvoorstap li { font-size: 1.15em; }
+.alleenprint { display: none; }
+.alleenprint > * + * { margin-top: 0.75rem; }
+@media print { .invulgat { display: inline-block; width: 3.4cm; overflow: hidden; vertical-align: bottom; border-bottom: 1px solid #000; color: transparent; white-space: nowrap; } .invulgat.lang { width: 7cm; } .alleenprint { display: block; } .geenprint { display: none !important; } .stapvoorstap li[hidden] { display: list-item !important; } }
+
+/* Woorden met betekenis, voorbeeldzin en een tip */
+.begrippen { display: grid; grid-template-columns: repeat(auto-fit, minmax(19em, 1fr)); gap: 0.75em; }
+.begrippen > div { padding: 0.75em 1em; border: 1px solid var(--lijn); border-radius: 0.7em; background: var(--wit); break-inside: avoid; }
+.begrippen dt { font-size: 1.15em; font-weight: 700; line-height: 1.3; }
+.begrippen .bnl { color: var(--blauw-donker); font-weight: 700; }
+.begrippen dd + dd { margin-top: 0.25em; }
+.begrippen .bvb { font-style: italic; }
+.begrippen .blet { color: var(--zacht); }
+@media print { .begrippen { grid-template-columns: 1fr 1fr; gap: 0.4em; } .begrippen > div { padding: 0.45em 0.7em; } }
+
+/* Kaartjes om uit te knippen, bijvoorbeeld bij een spel */
+.knipkaartjes { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); border: 1px dashed var(--rand); }
+.knipkaartjes > div { display: grid; align-content: start; gap: 0.3rem; padding: 0.7rem 0.8rem; border: 1px dashed var(--rand); break-inside: avoid; }
+.knipkaartjes b { font-size: 1.1em; }
+.knipkaartjes ul { padding-left: 1.1rem; }
+@media print { .knipkaartjes { grid-template-columns: repeat(3, 1fr); } }

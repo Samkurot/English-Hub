@@ -1,0 +1,154 @@
+{
+  "onderdeel": ["reading","speaking","writing"],
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [2,3,4,5],
+  "werkvormen": ["groepjes"],
+  "printer": "ja",
+  "apparaat": "nee",
+  "taal": "en",
+  "titel": "Murder Mystery",
+  "nl": "Moord op de zender",
+  "zin": "Wie deed het? Teams verdelen de aanwijzingen, strepen verdachten weg en schrijven het politierapport.",
+  "niveaus": ["A2","B1","B2"],
+  "themas": ["misdaad","mysterie"],
+  "onderwerpen": ["past-tenses","questions"],
+  "zoek": "project groepswerk eindproduct moord mysterie detective verdachte alibi aanwijzing past simple past continuous cluedo raadsel",
+  "doelen": [
+    "Ik kan informatie uit korte teksten combineren.",
+    "Ik kan vertellen wat iemand deed op een bepaald moment.",
+    "Ik kan een conclusie uitleggen met bewijs."
+  ],
+  "product": "Een politierapport met dader, motief en drie bewijzen.",
+  "nodig": ["Per team één geprinte set met tien aanwijzingen, los geknipt","Leerlingboekje"],
+  "letop": [
+    "Het verhaal gaat over een moord, zonder nare details. Vraag je bij gevoelige klassen af of dit past. Je kunt het woord *murdered* vervangen door *poisoned, and now in hospital*.",
+    "Verklap de oplossing pas aan het eind van les 2."
+  ],
+  "drietal": "Werk in groepjes van drie tot vijf. Verdeel de tien aanwijzingen zo eerlijk mogelijk. Niemand laat zijn kaartjes zien.",
+  "snelle": "Snelle teams schrijven het gesprek waarin de politie de dader ondervraagt.",
+  "korter": "Heb je één les? Geef teams alleen aanwijzing 1 tot en met 8 en laat ze de conclusie mondeling geven.",
+  "rubricpunten": 12,
+  "lessen": [
+    {
+      "naam": "The evidence",
+      "product": "Een ingevulde tijdlijn en een lijst met alibi’s.",
+      "controle": "Kan het team zeggen in welke twintig minuten het gebeurde?",
+      "stappen": [
+        { "min":7,"kop":"De zaak","doe":"Lees de zaak voor, liefst met een spannende stem. Vraag wat de politie als eerste wil weten.","zeg":"Something terrible has happened at Harbour FM.","blok":["zaak"] },
+        { "min":6,"kop":"De opdracht","doe":"Verdeel de rollen en de kaartjes. Leg uit: je leest je kaartje voor of je vertelt het na, maar je laat het niet zien.","zeg":"Don’t show your clues. Read them out loud.","blok":["opdracht","teamrollen"] },
+        { "min":8,"kop":"Vragen stellen","doe":"Oefen de vragen over het verleden.","zeg":"Where was she at nine o’clock?","blok":["vragen"] },
+        { "min":18,"kop":"Aanwijzingen delen","doe":"Teams wisselen hun aanwijzingen uit en vullen de tijdlijn in.","zeg":"Put the clues in order.","blok":["aanwijzingen","tijdlijn"],"kern":true },
+        { "min":6,"kop":"Controlepunt","doe":"Vraag: wanneer kwam het gif in de beker? Alle teams moeten hetzelfde antwoord hebben.","zeg":"When did the poison go into the cup?" }
+      ]
+    },
+    {
+      "naam": "The report",
+      "product": "Het politierapport.",
+      "controle": "Heeft elke andere verdachte een alibi in het rapport?",
+      "stappen": [
+        { "min":6,"kop":"Terugblik","doe":"Zet de vijf verdachten op het bord. De klas noemt bij elk één feit.","zeg":"What do we know about each person?" },
+        { "min":12,"kop":"Wie kan het niet zijn?","doe":"Teams strepen verdachten weg. Een alibi telt alleen als er bewijs voor is.","zeg":"Who has a real alibi?","blok":["verdachten"],"kern":true },
+        { "min":5,"kop":"Het voorbeeld","doe":"Lees samen hoe je een conclusie opbouwt.","zeg":"What makes this a good conclusion?","blok":["voorbeeld"] },
+        { "min":14,"kop":"Het rapport","doe":"Ieder schrijft een eigen rapport, met hulp van het team.","zeg":"Explain who did it, why, and how you know.","blok":["rapport"],"kern":true },
+        { "min":8,"kop":"De oplossing","doe":"Twee of drie teams vertellen hun conclusie. Lees daarna de oplossing voor.","zeg":"And now … the truth." }
+      ]
+    }
+  ],
+  "blokken": {
+    "opdracht": {
+      "kop": "Your project",
+      "inhoud": [
+        "You are detectives. Every member of your team has some of the clues. You can only solve the case together.",
+        { "lijst":["A *timeline* of the evening","A list of *alibis*","A *police report* with your conclusion"] }
+      ]
+    },
+    "zaak": {
+      "kop": "The case",
+      "inhoud": [
+        { "tekst":{"kop":"Murder at Harbour FM","alineas":["It is Wednesday evening, the fourteenth of October. Rain is falling on the small town of Saltby. At 9.28 p.m. the cleaner of radio station Harbour FM opens the door of Studio 2. The owner of the station, Victor Hale, is dead in his chair. There is a cup of cold tea in front of him. The tea is poisoned.","Five people were in or near the building that evening."]} },
+        { "tabel":{"kop":["Name","Who?"],"rijen":[["*Nora Finch*","presenter of the evening show"],["*Leo Grant*","sound engineer"],["*Dr Iris Bell*","plant expert, guest on the show"],["*Tom Hale*","Victor’s nephew"],["*Maggie Stone*","cleaner"]]} }
+      ]
+    },
+    "vragen": {
+      "kop": "Asking about the past",
+      "inhoud": [
+        { "tabel":{"kop":["Question","Answer"],"rijen":[["*Where was* Leo at nine?","He *was* in his office."],["*What was* Nora *doing*?","She *was talking* on the radio."],["*When did* Iris *leave*?","She *left* before nine."],["*Who saw* Tom?","A waiter *saw* him."]]} }
+      ]
+    },
+    "aanwijzingen": {
+      "kop": "Ten clues",
+      "inhoud": [
+        { "kaartjes":[["Clue 1","Victor made a pot of tea at 8.45 p.m. and took a cup to Studio 2. Nora drank tea from the same pot at 8.50. She was fine."],["Clue 2","At 9.10 p.m. Victor started to record a message in Studio 2. You hear him say: “Oh, my tea is cold.” He drinks. A minute later the message stops."],["Clue 3","You need a key card for Studio 2. The computer shows three entries that evening: 8.46 Victor’s card, 8.56 card number 4, 9.28 Maggie’s card. Between 8.50 and 9.05 Victor was not in the studio: he was looking for a file upstairs, alone."],["Clue 4","Card number 4 belongs to Leo. At 7.30 p.m. he sent an e-mail to Victor: “I can’t find my key card. I think I lost it at lunch.”"],["Clue 5","The phone company says: somebody used the phone in Leo’s office from 8.40 to 9.15 p.m. The woman at the other end knows Leo well and says it was him all the time."],["Clue 6","Nora’s show was live from 8 to 9 p.m. in Studio 1. Thousands of people heard her. There was no music between 8.52 and 9.00, only Nora, talking."],["Clue 7","Dr Bell knows a lot about poisonous plants. Her interview ended at 8.50. A taxi driver picked her up outside at 8.54 and drove her to the station."],["Clue 8","Tom Hale says: “I was in the café across the road from half past eight until half past nine.” The café closes at nine on Wednesdays. The waiter says: “He paid at 8.48 and left. He was completely dry when he came in, at half past eight.”"],["Clue 9","It rained from 8.45 to 9.10 p.m. After the murder the police found a wet umbrella inside the building, behind the front door. The letters T.H. are on it."],["Clue 10","Tom had lunch with Leo that day. Victor wanted to sell the station the next morning. Tom, who hoped to run it himself, was very angry. Maggie was cleaning the third floor with a machine that records its own times: 8.50 to 9.25, without a break."]] }
+      ]
+    },
+    "tijdlijn": {
+      "kop": "Timeline",
+      "inhoud": [
+        { "tabel":{"kop":["Time","What happened?","Clue"],"rijen":[["8.45"," "," "],["8.46"," "," "],["8.48"," "," "],["8.50"," "," "],["8.54"," "," "],["8.56"," "," "],["9.00"," "," "],["9.10"," "," "],["9.28"," "," "]]} },
+        { "support":["The poison went into the cup *after* … because … . It went into the cup *before* … because … ."] },
+        { "challenge":["One clue seems to point to the wrong person. Which one? Why did the killer like that?"] }
+      ]
+    },
+    "verdachten": {
+      "kop": "Who has an alibi?",
+      "inhoud": [
+        { "tabel":{"kop":["Name","Where was he or she at 8.56?","How do we know?","Possible?"],"rijen":[["Nora Finch"," "," ","yes / no"],["Leo Grant"," "," ","yes / no"],["Dr Iris Bell"," "," ","yes / no"],["Tom Hale"," "," ","yes / no"],["Maggie Stone"," "," ","yes / no"]]} }
+      ]
+    },
+    "rapport": {
+      "kop": "Police report",
+      "inhoud": [
+        "Write 80 to 120 words. Use the past tense.",
+        { "lijst":["Who killed Victor Hale?","Why? What was the motive?","How did the killer do it? Give three pieces of evidence.","Why can’t it be the other four?"] },
+        { "support":["We think that … killed Victor Hale, because … .","At … he / she … . We know this because … .","It can’t be …, because he / she was … at that moment."] },
+        { "challenge":["Use *must have*, *can’t have* and *could have* at least once each."] },
+        { "schrijf":10 }
+      ]
+    },
+    "teamrollen": {
+      "kop": "Team roles",
+      "inhoud": [
+        { "tabel":{"kop":["Role","Your job"],"rijen":[["*Chief*","makes sure that every clue is heard"],["*Timekeeper*","fills in the timeline"],["*Secretary*","writes down who has an alibi"],["*Reporter*","explains the solution to the class"]]} },
+        "Everybody speaks and everybody writes. Your role is something extra."
+      ]
+    },
+    "voorbeeld": {
+      "kop": "An example from another case",
+      "inhoud": [
+        { "tekst":{"kop":"The missing cake","alineas":["We think that Ben took the cake. He was hungry, because he forgot his lunch. The cake disappeared between two and three o’clock. Ben says he was playing football then, but his football shoes were dry and it was raining. Kim can’t be the thief, because she was at the dentist until half past three, and the dentist remembers her."]} },
+        { "nl":"Een goede conclusie noemt de dader, het motief en het bewijs. En hij legt uit waarom de anderen het niet kunnen zijn." }
+      ]
+    },
+    "logboek": {
+      "kop": "Team log",
+      "inhoud": [
+        { "tabel":{"kop":["Lesson","This is what we made","Who did what?","Next time we need to …"],"rijen":[["1. The evidence"," "," "," "],["2. The report"," "," "," "]]} }
+      ]
+    },
+    "rubric": {
+      "kop": "How your project is marked",
+      "inhoud": [
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*The conclusion*","The right person, with a clear motive.","The right person, but the motive is unclear.","A name without a reason."],["*The evidence*","Three pieces of evidence that fit together.","Two good pieces of evidence.","One piece, or evidence that proves nothing."],["*The other suspects*","All four have a clear alibi in the report.","Two or three alibis are explained.","One alibi, or none."],["*The past tense*","Almost always correct.","Mistakes, but the order of events is clear.","We can’t follow what happened when."]]} },
+        "Nothing to show for a part? Then you get no points for it. The most you can get is *12 points*."
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Beoordelen",
+      "inhoud": [
+        { "nl":"Heeft een leerling een andere dader, maar wel goed bewijs en een kloppende redenering? Geef dan twee punten voor de conclusie. De redenering is belangrijker dan de naam." },
+        { "tabel":{"kop":["We look at","3 points","2 points","1 point"],"rijen":[["*The conclusion*","The right person, with a clear motive.","The right person, but the motive is unclear.","A name without a reason."],["*The evidence*","Three pieces of evidence that fit together.","Two good pieces of evidence.","One piece, or evidence that proves nothing."],["*The other suspects*","All four have a clear alibi in the report.","Two or three alibis are explained.","One alibi, or none."],["*The past tense*","Almost always correct.","Mistakes, but the order of events is clear.","We can’t follow what happened when."]]} },
+        { "nl":"Tel de punten op. Het hoogste aantal is 12. Met Grade Studio reken je dat om naar een cijfer." }
+      ]
+    },
+    {
+      "kop": "De oplossing",
+      "inhoud": [
+        { "nl":"*Tom Hale* heeft het gedaan." },
+        { "tabel":{"kop":["Vraag","Antwoord"],"rijen":[[{"nl":"Wanneer kwam het gif in de thee?"},{"nl":"Tussen 8.50 en 9.10 uur. Om 8.50 was de pot nog goed. Om 8.56 ging de deur van Studio 2 open met kaart 4."}],[{"nl":"Waarom Tom?"},{"nl":"Hij wilde de zender zelf leiden, maar zijn oom wilde die de volgende ochtend verkopen."}],[{"nl":"Hoe kwam hij binnen?"},{"nl":"Met de kaart van Leo. Die kon hij pakken tijdens de lunch."}],[{"nl":"Welke leugen valt op?"},{"nl":"Hij zegt dat hij tot half tien in het café zat, maar hij betaalde om 8.48 en het café sluit om negen uur."}],[{"nl":"Wat bewijst de paraplu?"},{"nl":"Tom was droog om half negen. De regen begon om 8.45. Zijn natte paraplu stond binnen, dus hij is na 8.48 het gebouw in gegaan."}]]} },
+        { "tabel":{"kop":["Niet de dader","Alibi om 8.56 uur"],"rijen":[["Nora",{"nl":"Ze praatte live op de radio."}],["Leo",{"nl":"Hij zat aan de telefoon in zijn kantoor."}],["Dr Bell",{"nl":"Ze zat al twee minuten in de taxi. Dat ze veel van giftige planten weet, is een dwaalspoor."}],["Maggie",{"nl":"Ze maakte de derde verdieping schoon. De machine hield de tijd bij."}]]} }
+      ]
+    }
+  ]
+}

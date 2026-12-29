@@ -1,6 +1,6 @@
 'use strict';
 
-// Proef: de website voor docenten. Eén balk met vier delen, zoeken in al het materiaal en oude links die blijven werken.
+// Proef: de website voor docenten. Eén balk met vijf delen, zoeken in al het materiaal en oude links die blijven werken.
 // Starten: node --test server/proef/docentensite.test.js
 
 const test = require('node:test');
@@ -19,9 +19,10 @@ const { GRAMMATICA, GRAMMATICAGROEPEN } = require('../../js/onderwerpen.js');
 const materiaal = JSON.parse(lees('materiaal.json')), index = Zoeken.maakIndex(materiaal, GRAMMATICA);
 const vind = (tekst) => Zoeken.zoek(index, tekst).gevonden;
 const past = (filters) => materiaal.filter((x) => Zoeken.past(x, filters));
-const links = Kop.MENU.flatMap((deel) => deel.kolommen.flatMap((kolom) => kolom.links));
+const links = Kop.MENU.flatMap((deel) => (deel.kolommen ?? []).flatMap((kolom) => kolom.links));
 
 // De pagina's van de schoolserver houden hun eigen menu. Daar werken klassen met een account.
+const VAARDIGHEDEN = ['grammar', 'reading', 'listening', 'speaking', 'writing', 'vocabulary'];
 const SCHOOLSERVER = ['admin', 'beheer', 'bibliotheek', 'gratis-account', 'gratis-les', 'help', 'inloggen', 'klassen', 'lesmaker', 'meedoen', 'mijn-lessen', 'speler'];
 const VERHUISD = ['teacher', 'student', 'lezen', 'luisteren', 'schrijven'];   // deze sturen op de openbare website door
 const LESBALK = ['les', 'leesles', 'luisterles', 'schrijfles', 'schrijfopdracht', 'schrijven-presentatie', 'present'];   // rustige pagina's voor op het bord
@@ -35,7 +36,7 @@ test('D1. De lijst met materiaal is nieuw en klopt', () => {
 });
 
 test('D2. In de lijst staan geen antwoorden en geen transcripten', () => {
-  const velden = new Set(['id', 'soort', 'titel', 'titeltaal', 'nl', 'zin', 'zintaal', 'voorbeeld', 'onderdeel', 'niveaus', 'onderwerpen', 'minuten', 'werkvormen', 'doelgroepen', 'feiten', 'vraagtypen', 'delen', 'plek', 'familie', 'zoek', 'adres', 'sinds']);
+  const velden = new Set(['id', 'soort', 'titel', 'titeltaal', 'nl', 'zin', 'zintaal', 'voorbeeld', 'onderdeel', 'niveaus', 'onderwerpen', 'minuten', 'lesuren', 'werkvormen', 'doelgroepen', 'leerjaren', 'printer', 'apparaat', 'steun', 'punten', 'themas', 'feiten', 'vraagtypen', 'delen', 'plek', 'familie', 'zoek', 'adres', 'sinds', 'land', 'groep', 'kijktijd', 'gevoelig', 'toegang']);
   for (const x of materiaal) for (const veld of Object.keys(x)) assert.ok(velden.has(veld), `${x.id}: ${veld}`);
   const tekst = lees('materiaal.json');
   for (const x of materiaal) for (const deel of x.delen ?? []) { assert.equal(deel.length, 3, x.id); assert.ok(deel[1].length < 40, `${x.id}: ${deel[1]}`); }
@@ -45,23 +46,25 @@ test('D2. In de lijst staan geen antwoorden en geen transcripten', () => {
 });
 
 test('D3. In het menu staat alleen wat er echt is', () => {
-  assert.deepEqual(Kop.MENU.map((deel) => deel.naam), ['Grammar', 'Skills', 'Resources', 'Tools']);
+  assert.deepEqual(Kop.MENU.map((deel) => deel.naam), ['Lesmateriaal', 'Lespakketten', 'Ten Past News', 'Tools', 'Prijzen']);
+  for (const deel of Kop.MENU.filter((d) => d.adres)) assert.ok(paginas.includes(deel.adres.slice(0, -5)), deel.adres);
   for (const { naam, adres, niveaus = [] } of links) {
     const [bestand, rest = ''] = adres.split(/[?#]/); assert.ok(fs.existsSync(path.join(website, bestand)), adres);
-    const onderdeel = ['grammar', 'reading', 'listening', 'writing', 'speaking'].find((o) => bestand === `${o}.html`);
+    const onderdeel = VAARDIGHEDEN.find((o) => bestand === `${o}.html`);
     for (const niveau of niveaus) assert.ok(past({ onderdeel: [onderdeel], niveau: [niveau.toLowerCase()] }).length > 0, `${naam} ${niveau} is leeg`);
+    const filters = [...new URLSearchParams(adres.split('?')[1]?.split('#')[0] ?? '')].filter(([k]) => Zoeken.FILTERS.some((f) => f.id === k)); if (bestand === 'resources.html') assert.ok(past(Object.fromEntries(filters.map(([k, w]) => [k, w.split(',')]))).length > 0, `${naam} is leeg`);
     if (adres.includes('?materiaal=')) assert.ok(past({ materiaal: [rest.split('=')[1]] }).length > 0, `${naam} is leeg`);
     if (adres.startsWith('grammar.html#')) assert.ok(GRAMMATICAGROEPEN.some((g) => (g.id ?? g) === rest || (g.naam ?? g).toLowerCase().replace(/[^a-z]+/g, '-') === rest), adres);
   }
   // Andersom: is er een niveau met inhoud, dan staat het ook in het menu
-  for (const onderdeel of ['grammar', 'reading', 'listening', 'writing', 'speaking']) { const link = links.find((l) => l.adres === `${onderdeel}.html`); assert.deepEqual(link.niveaus, ['A1', 'A2', 'B1', 'B2'].filter((n) => past({ onderdeel: [onderdeel], niveau: [n.toLowerCase()] }).length), onderdeel); }
-  // De groepen voor later staan er nog niet
-  for (const later of ['Vocabulary', 'Activities', 'Assessment', 'Topics', 'Teachers']) assert.ok(!links.some((l) => l.naam === later) && !Kop.MENU.some((d) => d.naam === later), later);
+  for (const onderdeel of VAARDIGHEDEN) { const link = links.find((l) => l.adres === `${onderdeel}.html`); if (!link) { assert.ok(!paginas.includes(onderdeel), `${onderdeel}.html staat niet in het menu`); continue; } assert.deepEqual(link.niveaus, ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter((n) => past({ onderdeel: [onderdeel], niveau: [n.toLowerCase()] }).length), onderdeel); }
+  // Elke verzamelpagina die er is, staat ook in het menu
+  for (const naam of ['inval', 'starters', 'spellen', 'projecten', 'film', 'kalender', 'examens', 'landen', 'literatuur', 'tools', 'vocabulary']) assert.equal(paginas.includes(naam), links.some((l) => l.adres === `${naam}.html`), naam);
 });
 
 test('D4. De cijferrekenaar staat bovenaan bij Tools en gaat meteen open', () => {
   const [eerste] = Kop.MENU.find((d) => d.naam === 'Tools').kolommen[0].links;
-  assert.equal(eerste.naam, 'Grade Calculator'); assert.equal(eerste.adres, 'grade-studio.html'); assert.match(lees('grade-studio.html'), /src="js\/cijfer\.js"/);
+  assert.equal(eerste.naam, 'Grade Studio'); assert.equal(eerste.adres, 'grade-studio.html'); assert.match(lees('grade-studio.html'), /src="js\/cijfer\.js"/);
   assert.match(lees('index.html'), /href="grade-studio\.html"/);
 });
 
@@ -103,7 +106,8 @@ test('D9. Filters uit verschillende groepen gelden allemaal tegelijk', () => {
   assert.ok(een.length > twee.length && twee.length >= beide.length && beide.length > 0);
   assert.equal(past({ niveau: ['a1', 'a2'] }).length, materiaal.filter((x) => x.niveaus?.some((n) => ['A1', 'A2'].includes(n))).length);
   assert.ok(past({ doelgroep: ['vmbo-kb'] }).every((x) => x.doelgroepen.includes('vmbo-kb')));
-  assert.equal(past({ doelgroep: ['havo'] }).length, 0);   // er is nog niets met een label voor de havo
+  for (const x of past({ doelgroep: ['havo'], hulp: ['printvrij', 'geenapparaat'] })) assert.ok(x.doelgroepen.includes('havo') && x.printer === 'nee' && x.apparaat === 'nee', x.id);
+  for (const x of past({ doelgroep: ['vmbo'], leerjaar: ['3'] })) assert.ok(x.leerjaren.includes(3), x.id);
 });
 
 test('D10. Oude links sturen door naar de goede plek, en op de schoolserver juist niet', () => {

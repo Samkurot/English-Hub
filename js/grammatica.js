@@ -68,7 +68,7 @@
     const mijn = vanOnderwerp(o), heeft = NIVEAUS.filter(([id]) => opNiveau(mijn, id).length);
     const niveau = heeft.some(([id]) => id === wens) ? wens : '', naamVan = (id) => NIVEAUS.find(([n]) => n === id)[1];
     const lijst = niveau ? opNiveau(mijn, niveau) : mijn;
-    document.title = `${o.naam}${niveau ? ` ${naamVan(niveau)}` : ''} - Grammar - English Hub`;
+    document.title = `${o.naam}${niveau ? ` ${naamVan(niveau)}` : ''} - Grammar - English Hub`; vindbaar(`grammar.html?onderwerp=${o.id}`, `${o.naam}: ${o.nl}. Lessen met uitleg, oefeningen, PowerPoint, werkbladen en antwoorden voor docenten Engels.`);
 
     // Wisselen van niveau. Het onderwerp blijft gelijk. Een niveau zonder lessen zie je wel, maar je kunt het niet kiezen.
     const tabs = maak('nav', { class: 'niveaurij', 'aria-label': `${o.naam}: kies een niveau` },

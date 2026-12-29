@@ -29,7 +29,10 @@
 
   // ---------- De pagina opbouwen ----------
   const MANIER = { lineair: 'Lineair', nietlineair: 'Niet-lineair' };
-  const max = veld('c-max', 'Maximaal aantal punten', vak.dataset.max ?? '', vak.dataset.max ? 'Overgenomen van de les. Je kunt het veranderen.' : 'Hoeveel punten kun je halen?');
+  // Kom je uit een les (&punten=12&les=...)? Dan staat het maximum klaar. In het adres staan nooit cijfers of namen van leerlingen.
+  const adres = new URLSearchParams(location.search), wens = /^\d{1,3}(?:[.,]\d{1,2})?$/.test(adres.get('punten') ?? '') ? adres.get('punten').replace('.', ',') : '', lesnaam = (adres.get('les') ?? '').slice(0, 100);
+  const begin = wens || vak.dataset.max || '';
+  const max = veld('c-max', 'Maximaal aantal punten', begin, begin ? `Overgenomen van ${wens && lesnaam ? `“${lesnaam}”` : 'de les'}. Je kunt het veranderen.` : 'Hoeveel punten kun je halen?');
   const procent = veld('c-procent', 'Nodig voor een voldoende', '55', 'Hoeveel procent van de punten?', '%');
   const grens = keuzes('c-grens', 'Welk cijfer hoort bij die grens?', [['5,5', '5,5'], ['6,0', '6,0']], '5,5');
   const manier = keuzes('c-manier', 'Hoe reken je?', [['lineair', 'Lineair', 'Elk punt telt even zwaar, ook onder de grens.'], ['nietlineair', 'Niet-lineair', 'Nul punten is een 1,0. Onder de grens loopt het cijfer langzamer of sneller op dan erboven.'], ['beide', 'Vergelijk beide', 'Je ziet de twee cijfers naast elkaar.']], 'lineair');
@@ -74,12 +77,13 @@
     tabelvak.replaceChildren(...Array.from({ length: kolommen }, (_, k) => rijen.slice(k * hoog, (k + 1) * hoog)).filter((d) => d.length).map((d) => maak('table', { class: 'ccijfertabel' }, maak('thead', {}, maak('tr', {}, maak('th', { scope: 'col' }, 'Punten'), ...welke.map((m) => maak('th', { scope: 'col' }, welke.length > 1 ? MANIER[m] : 'Cijfer')))),
       maak('tbody', {}, ...d.map((r) => maak('tr', { class: r.voldoende ? 'goed' : undefined }, maak('th', { scope: 'row' }, r.punten), ...welke.map((m) => maak('td', {}, r[m]))))))));
   }
+  const heelpunt = () => { const heel = Cijfer.heelVanaf(norm); return heel ? ` Geef je alleen hele punten? Dan is dat ${heel} punten.` : ''; };
   function alles() {
     norm = Cijfer.maakNorm({ max: max.invoer.value, procent: procent.invoer.value, grens: grens.waarde() });
     welke = manier.waarde() === 'beide' ? ['lineair', 'nietlineair'] : [manier.waarde()];
     // Een leeg vak is nog geen fout. Dan ben je gewoon nog bezig.
     zetFout(max, max.invoer.value.trim() ? norm.fouten?.max : ''); zetFout(procent, procent.invoer.value.trim() ? norm.fouten?.procent : '');
-    grensregel.textContent = norm.fouten ? '' : `Voldoende vanaf ${Cijfer.grensTekst(norm)} punten.`;
+    grensregel.textContent = norm.fouten ? '' : `Voldoende vanaf ${Cijfer.grensTekst(norm)} punten.${heelpunt()}`;
     toonScore(); toonTabel();
   }
   function leeg() { score.invoer.value = ''; toonScore(); score.invoer.focus(); }

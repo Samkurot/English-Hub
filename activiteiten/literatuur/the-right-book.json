@@ -1,0 +1,62 @@
+{
+  "groep": "boek",
+  "taal": "en",
+  "printer": "nee",
+  "apparaat": "nee",
+  "doelgroepen": ["vmbo-bb","vmbo-kb","vmbo-gl/tl","havo","vwo"],
+  "leerjaren": [1,2,3,4,5,6],
+  "titel": "Is This Book Right for Me?",
+  "nl": "Een boek kiezen dat bij je past",
+  "zin": "Dezelfde bladzijde op drie manieren. Leerlingen ontdekken wat een vereenvoudigde uitgave is.",
+  "onderdeel": ["reading"],
+  "niveaus": ["A2","B1","B2"],
+  "werkvormen": ["tweetallen"],
+  "themas": ["boeken","lezen"],
+  "zoek": "graded reader vereenvoudigd boek kiezen niveau origineel five finger mediatheek literature fictie",
+  "feiten": ["Drie versies van één bladzijde"],
+  "doelen": ["Ik kan inschatten of een boek te makkelijk, goed of te moeilijk is.","Ik weet het verschil tussen een originele en een vereenvoudigde uitgave."],
+  "product": "Een keuze voor een boek, met een reden.",
+  "nodig": ["Een stapel boeken, of een bezoek aan de mediatheek"],
+  "letop": ["Een vereenvoudigde uitgave is geen boek voor zwakke leerlingen. Je leest er juist veel bladzijden mee."],
+  "snelle": "Snelle leerlingen maken zelf een eenvoudigere versie van een alinea.",
+  "stappen": [
+    {
+      "min": 8,
+      "kop": "Drie versies",
+      "doe": "Leerlingen lezen de drie versies en zoeken verschillen.",
+      "zeg": "What is different? What is the same?",
+      "blok": "versies",
+      "kern": true
+    },
+    { "min":4,"kop":"De vijfvingertest","doe":"Leg de test uit.","zeg":"One finger for every new word.","blok":"test","kern":true },
+    { "min":6,"kop":"Zelf proberen","doe":"Leerlingen doen de test met een boek.","zeg":"Read one page.","blok":"test","kern":true },
+    { "min":2,"kop":"Kiezen","doe":"Leerlingen zeggen welk boek ze nemen.","zeg":"I choose this book, because …" }
+  ],
+  "blokken": {
+    "versies": {
+      "kop": "One page, three versions",
+      "inhoud": [
+        { "wissel":{"papier":true,"knop":"Next version","lijst":[[{"tekst":{"kop":"Version A","alineas":["It was a cold night. Tom walked home. There was a light in the old house. Nobody lived in the old house. Tom stopped."]}}],[{"tekst":{"kop":"Version B","alineas":["It was a cold night, and Tom was walking home. Suddenly he saw a light in the window of the old house. That was strange, because nobody had lived there for years. He stopped."]}}],[{"tekst":{"kop":"Version C","alineas":["The cold had teeth that night. Tom had his collar up and his mind on supper when the old house, which had not known a lamp since the Harveys left, winked at him. He stood quite still, one glove halfway to his mouth."]}}]]} },
+        { "lijst":["What happens in all three versions?","Which version is easy, and which one is the original, do you think?","What do you win with version C? What do you win with version A?"] },
+        { "support":[{"woorden":[["a collar","een kraag"],["supper","avondeten"],["to wink","knipogen"]]}] }
+      ]
+    },
+    "test": {
+      "kop": "The five-finger test",
+      "inhoud": [
+        { "stappen":["Open the book in the middle. Read one page.","Put up one finger for every word that you don’t know and that you need.","*No fingers or one:* easy. Good for speed.","*Two or three:* just right.","*Four or five:* difficult. Read it with help, or choose another edition."] },
+        "Look at the cover and the first pages. Does it say *retold*, *simplified* or *adapted*? Then it isn’t the original text."
+      ]
+    }
+  },
+  "nakijken": [
+    {
+      "kop": "Wat is het verschil?",
+      "inhoud": [
+        { "lijst":[{"nl":"Een *originele uitgave* heeft de woorden van de schrijver."},{"nl":"Een *vereenvoudigde uitgave* (graded reader) vertelt hetzelfde verhaal met minder en gewonere woorden. Vaak is het verhaal ook korter."},{"nl":"Sommige graded readers zijn speciaal geschreven. Daar bestaat geen origineel van."}] },
+        { "nl":"Elke uitgever heeft een eigen indeling in niveaus. Vergelijk ze dus niet met elkaar. Kijk op het boek zelf en doe de vijfvingertest." },
+        { "nl":"Versie C is het origineel. A en B zijn vereenvoudigd. De tekst is van English Hub." }
+      ]
+    }
+  ]
+}
